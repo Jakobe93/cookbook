@@ -1,5 +1,7 @@
 import { useMemo } from 'react';
 import Svg, { Circle, Defs, Ellipse, RadialGradient, Rect, Stop } from 'react-native-svg';
+
+// 'thumb' is the small square crop in list rows: plate only, nothing at the edges to get cut off.
 import type { Dish } from '@/lib/library';
 
 // Stand-in artwork until real photos exist: a top-down plate whose colours
@@ -43,7 +45,7 @@ function foodKey(d: Dish): keyof typeof FOOD {
   return 'plant';
 }
 
-export default function DishArt({ dish, size = 'card' }: { dish: Dish; size?: 'card' | 'hero' }) {
+export default function DishArt({ dish, size = 'card' }: { dish: Dish; size?: 'thumb' | 'card' | 'hero' }) {
   const art = useMemo(() => {
     const h = hash(dish.id);
     const [light, dark] = FOOD[foodKey(dish)];
@@ -71,7 +73,15 @@ export default function DishArt({ dish, size = 'card' }: { dish: Dish; size?: 'c
         </RadialGradient>
       </Defs>
       <Rect width="240" height="150" fill={`url(#${id}bg)`} />
-      {art.side ? <Ellipse cx="42" cy="118" rx="44" ry="26" fill="#E6BE85" opacity={0.9} /> : <Circle cx="38" cy="34" r="26" fill="#ECE5DA" />}
+      {/* A side in the bottom-left corner, clear of the tag (top-left) and the price (top-right). */}
+      {size === 'thumb' ? null : art.side ? (
+        <Ellipse cx="50" cy="122" rx="28" ry="16" fill="#E6BE85" opacity={0.92} />
+      ) : (
+        <>
+          <Circle cx="48" cy="118" r="21" fill="#ECE5DA" />
+          <Circle cx="48" cy="118" r="14" fill={art.garnish} opacity={0.85} />
+        </>
+      )}
       <Circle cx="126" cy="80" r="64" fill="#000" opacity={0.35} />
       <Circle cx="120" cy="75" r="62" fill="#2E2C2A" />
       <Circle cx="120" cy="75" r="52" fill={`url(#${id}food)`} />
