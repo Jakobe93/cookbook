@@ -1,0 +1,12 @@
+<!-- Mise mark: a steaming bowl. 1024 box, content roughly x 232-792, y 240-830. -->
+<g>
+  <g fill="none" stroke="#F2F4F7" stroke-width="46" stroke-linecap="round">
+    <path d="M412 268 c-42 52 42 84 0 136"/>
+    <path d="M512 240 c-42 56 42 92 0 164"/>
+    <path d="M612 268 c-42 52 42 84 0 136"/>
+  </g>
+  <path d="M222 520 A290 260 0 0 0 802 520 Z" fill="#34C9E8"/>
+  <ellipse cx="512" cy="520" rx="290" ry="58" fill="#E8492A"/>
+  <ellipse cx="512" cy="520" rx="290" ry="58" fill="none" stroke="#34C9E8" stroke-width="22"/>
+  <rect x="402" y="790" width="220" height="42" rx="21" fill="#34C9E8"/>
+</g>

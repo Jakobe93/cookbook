@@ -1,0 +1,1001 @@
+Dish,Collection,Meal type,Occasion,Cuisine,Main protein,Time (min),Cost per serving (CAD),Diet tags,Pairs well with,Status
+Garlic Butter Shrimp Linguine,Quick & Easy,Dinner,Everyday,Italian,Shrimp,20,4.80,,"Garlic Bread, Caesar Salad",Idea
+Honey Garlic Chicken Stir-Fry,Quick & Easy,Dinner,Everyday,Chinese,Chicken,25,3.90,Dairy-free,"Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Beef & Broccoli Rice Bowls,Quick & Easy,"Lunch, Dinner",Everyday,Chinese,Beef,25,4.60,Dairy-free,"Garlic Bok Choy, Smashed Cucumber Salad",Idea
+Chicken Quesadillas with Pico,Quick & Easy,"Lunch, Dinner",Everyday,Mexican,Chicken,20,3.40,Kid-friendly,"Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Creamy Tuscan Chicken,Quick & Easy,Dinner,Everyday,Italian,Chicken,30,4.70,"One-pan, Gluten-free","Lemon Herb Orzo, Garlic Roasted Asparagus, Caesar Salad",Idea
+Korean Beef Bowls,Quick & Easy,"Lunch, Dinner",Everyday,Korean,Ground beef,20,3.80,Dairy-free,"Quick Pickled Vegetables, Kimchi Cucumber Salad",Idea
+Pesto Gnocchi with Cherry Tomatoes,Quick & Easy,Dinner,Everyday,Italian,None,20,3.30,Vegetarian,"Garlic Bread, Caesar Salad",Idea
+Teriyaki Salmon with Rice,Quick & Easy,Dinner,Everyday,Japanese,Salmon,25,6.20,Dairy-free,"Miso Soup, Edamame with Sea Salt",Idea
+Turkey Taco Lettuce Wraps,Quick & Easy,"Lunch, Dinner",Everyday,Mexican,Ground turkey,20,3.90,"Gluten-free, Low-carb","Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Chicken Fajita Sheet Pan,Quick & Easy,Dinner,Everyday,Tex-Mex,Chicken,30,3.70,"Sheet-pan, Gluten-free, Dairy-free","Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Shrimp Fried Rice,Quick & Easy,Dinner,Everyday,Chinese,Shrimp,20,3.60,Dairy-free,"Garlic Bok Choy, Smashed Cucumber Salad",Idea
+Black Bean Tostadas,Quick & Easy,"Lunch, Dinner",Everyday,Mexican,Beans,15,2.40,Vegetarian,"Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Lemon Pepper Pork Chops with Green Beans,Quick & Easy,Dinner,Everyday,Canadian,Pork,25,4.20,Gluten-free,"Maple Roasted Carrots, Garlic Mashed Potatoes, Roasted Brussels Sprouts with Bacon",Idea
+Spicy Peanut Noodles,Quick & Easy,Dinner,Everyday,Thai,None,20,2.70,"Vegan, Spicy","Smashed Cucumber Salad, Vegetable Spring Rolls",Idea
+Steak Tacos with Chimichurri,Quick & Easy,"Lunch, Dinner","Everyday, BBQ",Mexican,Beef,25,5.40,Dairy-free,"Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Caprese Chicken,Quick & Easy,Dinner,Everyday,Italian,Chicken,25,4.30,"Gluten-free, Low-carb","Lemon Herb Orzo, Garlic Roasted Asparagus, Caesar Salad",Idea
+Cajun Shrimp & Sausage Skillet,Quick & Easy,Dinner,Everyday,Cajun,Shrimp,25,5.10,"One-pan, Gluten-free, Spicy","Cornbread, Creamy Coleslaw",Idea
+Greek Chicken Pitas with Tzatziki,Quick & Easy,"Lunch, Dinner",Everyday,Greek,Chicken,25,3.90,,"Greek Salad, Lemon Roasted Greek Potatoes",Idea
+Tomato Basil Tortellini,Quick & Easy,Dinner,Everyday,Italian,None,15,3.20,"Vegetarian, Kid-friendly","Garlic Bread, Caesar Salad",Idea
+Sesame Ginger Chicken Noodles,Quick & Easy,Dinner,Everyday,Chinese,Chicken,25,3.60,Dairy-free,"Garlic Bok Choy, Smashed Cucumber Salad",Idea
+Chorizo & Egg Breakfast Tacos,Quick & Easy,Breakfast,Everyday,Mexican,Pork sausage,15,2.90,Spicy,"Crispy Hash Browns, Fresh Fruit Salad",Idea
+Pan-Seared Cod with Lemon Butter,Quick & Easy,Dinner,Everyday,Canadian,Cod,20,5.80,Gluten-free,"Garlic Roasted Asparagus, Wild Rice Pilaf, Lemon Garlic Green Beans",Idea
+Thai Basil Chicken (Pad Kra Pao),Quick & Easy,Dinner,Everyday,Thai,Chicken,20,3.70,"Dairy-free, Spicy","Coconut Rice, Smashed Cucumber Salad",Idea
+Chicken Caesar Wraps,Quick & Easy,"Lunch, Dinner",Everyday,American,Chicken,15,3.80,,"Oven Fries, Creamy Coleslaw",Idea
+Mushroom Stroganoff,Quick & Easy,Dinner,Everyday,Russian,None,25,3.10,Vegetarian,"Simple Green Salad, Lemon Garlic Green Beans",Idea
+Bang Bang Shrimp Rice Bowls,Quick & Easy,"Lunch, Dinner",Everyday,Asian fusion,Shrimp,25,4.90,Spicy,"Smashed Cucumber Salad, Vegetable Spring Rolls",Idea
+Chicken & Rice Skillet,Budget,Dinner,Everyday,Canadian,Chicken,35,2.60,"One-pan, Gluten-free","Simple Green Salad, Lemon Garlic Green Beans",Idea
+Black Bean & Sweet Potato Chili,Budget,Dinner,Everyday,Tex-Mex,Beans,40,1.90,"Vegan, Gluten-free",Pico de Gallo & Guacamole,Idea
+Sausage & Peppers Pasta,Budget,Dinner,Everyday,Italian,Pork sausage,30,2.80,,"Garlic Bread, Caesar Salad",Idea
+Egg Fried Rice with Veggies,Budget,Dinner,Everyday,Chinese,Eggs,20,1.70,"Vegetarian, Dairy-free","Garlic Bok Choy, Smashed Cucumber Salad",Idea
+Lentil Sloppy Joes,Budget,Dinner,"Everyday, Game Day",American,Lentils,30,1.80,Vegan,"Lemon Garlic Green Beans, Simple Green Salad",Idea
+Baked Potato Bar,Budget,Dinner,Everyday,Canadian,None,60,1.90,"Vegetarian, Gluten-free, Kid-friendly","Simple Green Salad, Lemon Garlic Green Beans",Idea
+Beef & Bean Burritos,Budget,"Lunch, Dinner",Everyday,Mexican,Ground beef,30,2.70,Kid-friendly,"Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Chickpea Curry,Budget,Dinner,Everyday,Indian,Chickpeas,30,1.80,"Vegan, Gluten-free",Cumin Basmati Rice,Idea
+Tuna Melt Sandwiches,Budget,"Lunch, Dinner",Everyday,American,Tuna,15,2.20,,"Oven Fries, Creamy Coleslaw",Idea
+Pasta e Fagioli,Budget,Dinner,Everyday,Italian,Beans,35,1.90,Vegetarian,"Garlic Bread, Caesar Salad",Idea
+Ground Turkey Sweet Potato Hash,Budget,Dinner,Everyday,American,Ground turkey,30,2.90,"Gluten-free, Dairy-free","Simple Green Salad, Lemon Garlic Green Beans",Idea
+Shakshuka with Crusty Bread,Budget,"Breakfast, Dinner","Everyday, Brunch",Middle Eastern,Eggs,30,2.10,Vegetarian,"Crispy Hash Browns, Fresh Fruit Salad",Idea
+Chicken Drumsticks with Roasted Carrots,Budget,Dinner,Everyday,Canadian,Chicken,45,2.40,"Sheet-pan, Gluten-free","Garlic Mashed Potatoes, Lemon Garlic Green Beans, Simple Green Salad",Idea
+Cheesy Broccoli Rice Casserole,Budget,Dinner,Everyday,American,None,40,1.90,"Vegetarian, Kid-friendly","Simple Green Salad, Lemon Garlic Green Beans",Idea
+Ramen Noodle Stir-Fry,Budget,"Lunch, Dinner",Everyday,Japanese,Eggs,20,1.60,Vegetarian,"Miso Soup, Edamame with Sea Salt",Idea
+Split Pea Soup with Ham,Budget,"Lunch, Dinner",Everyday,Canadian,Ham,90,1.50,"Gluten-free, Dairy-free","Garlic Bread, Simple Green Salad",Idea
+Bean & Cheese Enchiladas,Budget,Dinner,Everyday,Mexican,Beans,40,2.20,Vegetarian,"Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Kielbasa Cabbage Skillet,Budget,Dinner,Everyday,Polish,Pork sausage,30,2.50,"Gluten-free, Low-carb","Maple Roasted Carrots, Garlic Mashed Potatoes, Roasted Brussels Sprouts with Bacon",Idea
+Pierogi with Onions & Sour Cream,Budget,Dinner,Everyday,Polish,None,25,2.30,Vegetarian,"Simple Green Salad, Lemon Garlic Green Beans",Idea
+Spaghetti Aglio e Olio,Budget,Dinner,Everyday,Italian,None,20,1.40,Vegan,Simple Green Salad,Idea
+Dal Tadka with Rice,Budget,Dinner,Everyday,Indian,Lentils,35,1.60,"Vegan, Gluten-free",Simple Green Salad,Idea
+Chicken Thigh Fried Rice,Budget,Dinner,Everyday,Chinese,Chicken,25,2.40,Dairy-free,"Garlic Bok Choy, Smashed Cucumber Salad",Idea
+Corn & Potato Chowder,Budget,"Lunch, Dinner",Everyday,Canadian,None,40,2.00,"Vegetarian, Gluten-free","Garlic Bread, Simple Green Salad",Idea
+Breakfast-for-Dinner Hash,Budget,"Breakfast, Dinner",Everyday,Canadian,Eggs,25,2.20,Gluten-free,"Crispy Hash Browns, Fresh Fruit Salad",Idea
+Minestrone,Budget,Dinner,Everyday,Italian,Beans,45,1.80,Vegan,Garlic Roasted Asparagus,Idea
+Cabbage Roll Casserole,Budget,"Lunch, Dinner",Everyday,Ukrainian,Ground beef,60,2.70,Gluten-free,"Oven Fries, Creamy Coleslaw",Idea
+Classic Spaghetti & Meatballs,Family-Friendly,Dinner,Everyday,Italian,Ground beef,40,3.40,Kid-friendly,"Garlic Bread, Caesar Salad",Idea
+Crispy Chicken Tenders with Fries,Family-Friendly,Dinner,Everyday,American,Chicken,35,3.60,Kid-friendly,"Oven Fries, Creamy Coleslaw",Idea
+Homemade Mac & Cheese with Ham,Family-Friendly,Dinner,Everyday,American,Ham,30,2.90,Kid-friendly,"Simple Green Salad, Lemon Garlic Green Beans",Idea
+Sheet Pan Pizza,Family-Friendly,Dinner,"Everyday, Game Day",Italian,Pepperoni,35,2.80,"Sheet-pan, Kid-friendly",Caesar Salad,Idea
+Cheeseburger Sliders,Family-Friendly,"Lunch, Dinner","Everyday, Game Day, BBQ",American,Ground beef,30,3.30,Kid-friendly,"Oven Fries, Creamy Coleslaw",Idea
+Chicken Pot Pie,Family-Friendly,Dinner,Everyday,Canadian,Chicken,60,3.50,Kid-friendly,"Simple Green Salad, Lemon Garlic Green Beans",Idea
+Taco Night,Family-Friendly,Dinner,Everyday,Tex-Mex,Ground beef,25,3.20,"Gluten-free, Kid-friendly","Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Shepherd's Pie,Family-Friendly,Dinner,Everyday,British,Ground beef,60,3.40,Gluten-free,"Maple Roasted Carrots, Lemon Garlic Green Beans",Idea
+Baked Ziti,Family-Friendly,Dinner,Everyday,Italian,Ground beef,50,3.10,Kid-friendly,"Garlic Bread, Caesar Salad",Idea
+Sloppy Joes,Family-Friendly,Dinner,"Everyday, Game Day",American,Ground beef,25,2.80,Kid-friendly,"Garlic Roasted Asparagus, Crispy Smashed Potatoes, Caesar Salad",Idea
+Chicken Noodle Soup,Family-Friendly,"Lunch, Dinner",Everyday,Canadian,Chicken,45,2.60,Dairy-free,"Garlic Bread, Simple Green Salad",Idea
+BBQ Pulled Chicken Sandwiches,Family-Friendly,"Lunch, Dinner","Everyday, BBQ",American,Chicken,30,3.40,Kid-friendly,"Oven Fries, Creamy Coleslaw",Idea
+Meatloaf with Mashed Potatoes,Family-Friendly,Dinner,Everyday,Canadian,Ground beef,70,3.50,,"Lemon Garlic Green Beans, Maple Roasted Carrots",Idea
+Fish Sticks with Coleslaw,Family-Friendly,Dinner,Everyday,Canadian,White fish,30,3.30,Kid-friendly,Oven Fries,Idea
+Chicken Parmesan,Family-Friendly,Dinner,Everyday,Italian,Chicken,40,4.10,,"Lemon Herb Orzo, Garlic Roasted Asparagus, Caesar Salad",Idea
+Hawaiian Chicken Skewers,Family-Friendly,Dinner,"Everyday, BBQ",Polynesian,Chicken,35,3.70,"Gluten-free, Dairy-free","Coconut Rice, Simple Green Salad",Idea
+Turkey Burgers with Sweet Potato Fries,Family-Friendly,"Lunch, Dinner","Everyday, Game Day, BBQ",American,Ground turkey,35,3.90,Kid-friendly,"Sweet Potato Fries, Creamy Coleslaw",Idea
+Lasagna Roll-Ups,Family-Friendly,"Lunch, Dinner",Everyday,Italian,None,50,2.90,"Vegetarian, Kid-friendly","Garlic Bread, Caesar Salad",Idea
+Finnish Pancakes with Berries,Family-Friendly,Breakfast,"Everyday, Brunch",Finnish,Eggs,30,1.80,"Vegetarian, Kid-friendly",Fresh Fruit Salad,Idea
+Chili Cheese Dogs,Family-Friendly,Dinner,"Everyday, Game Day",American,Hot dogs,20,2.40,Kid-friendly,"Oven Fries, Creamy Coleslaw",Idea
+French Toast Bake,Family-Friendly,Breakfast,"Everyday, Brunch",Canadian,Eggs,45,2.10,Vegetarian,Fresh Fruit Salad,Idea
+Honey Mustard Chicken Drumsticks,Family-Friendly,Dinner,Everyday,Canadian,Chicken,45,2.70,"Sheet-pan, Gluten-free","Garlic Mashed Potatoes, Lemon Garlic Green Beans, Simple Green Salad",Idea
+Mini Meatball Subs,Family-Friendly,"Lunch, Dinner",Everyday,Italian,Ground beef,35,3.30,Kid-friendly,Caesar Salad,Idea
+Cheesy Chicken Enchilada Bake,Family-Friendly,Dinner,Everyday,Tex-Mex,Chicken,45,3.40,Kid-friendly,"Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Grilled Cheese & Tomato Soup,Family-Friendly,"Lunch, Dinner",Everyday,Canadian,None,25,2.00,"Vegetarian, Kid-friendly","Garlic Bread, Simple Green Salad",Idea
+Beef Stew with Biscuits,Family-Friendly,Dinner,Everyday,Canadian,Beef,120,4.20,,"Garlic Bread, Simple Green Salad",Idea
+Lemon Herb Chicken with Quinoa,Calorie-Smart,Dinner,Everyday,Mediterranean,Chicken,30,4.10,"Gluten-free, Dairy-free","Greek Salad, Hummus & Warm Pita",Idea
+Shrimp Poke Bowls,Calorie-Smart,"Lunch, Dinner",Everyday,Hawaiian,Shrimp,25,5.60,Dairy-free,Simple Green Salad,Idea
+Turkey Meatballs with Zucchini Noodles,Calorie-Smart,Dinner,Everyday,Italian,Ground turkey,30,4.00,"Gluten-free, Low-carb","Garlic Bread, Caesar Salad",Idea
+Miso Glazed Salmon with Bok Choy,Calorie-Smart,Dinner,Everyday,Japanese,Salmon,25,6.40,Dairy-free,"Steamed Jasmine Rice, Miso Soup, Quick Pickled Vegetables",Idea
+Chicken Burrito Bowls,Calorie-Smart,"Lunch, Dinner",Everyday,Mexican,Chicken,30,3.90,Gluten-free,"Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Mediterranean Chicken Sheet Pan,Calorie-Smart,Dinner,Everyday,Mediterranean,Chicken,35,4.00,"Sheet-pan, Gluten-free","Lemon Roasted Greek Potatoes, Greek Salad, Hummus & Warm Pita",Idea
+Cilantro Lime Shrimp with Cauliflower Rice,Calorie-Smart,Dinner,Everyday,Mexican,Shrimp,20,5.20,"Gluten-free, Low-carb","Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Thai Larb Chicken Salad,Calorie-Smart,"Lunch, Dinner",Everyday,Thai,Ground chicken,20,3.80,"Gluten-free, Dairy-free, Spicy","Coconut Rice, Smashed Cucumber Salad",Idea
+Baked Cod with Roasted Vegetables,Calorie-Smart,Dinner,Everyday,Canadian,Cod,30,5.50,"Sheet-pan, Gluten-free","Garlic Roasted Asparagus, Wild Rice Pilaf, Lemon Garlic Green Beans",Idea
+Chicken Souvlaki Bowls,Calorie-Smart,"Lunch, Dinner","Everyday, BBQ",Greek,Chicken,30,4.30,,"Greek Salad, Hummus & Warm Pita",Idea
+Turkey Chili,Calorie-Smart,Dinner,Everyday,American,Ground turkey,40,3.20,"Gluten-free, Dairy-free","Cornbread, Simple Green Salad",Idea
+Steak Salad with Balsamic,Calorie-Smart,"Lunch, Dinner",Everyday,Canadian,Beef,25,6.10,"Gluten-free, Low-carb","Garlic Roasted Asparagus, Crispy Smashed Potatoes, Caesar Salad",Idea
+Tofu Veggie Stir-Fry,Calorie-Smart,Dinner,Everyday,Chinese,Tofu,25,2.80,Vegan,"Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Pork Tenderloin with Roasted Apples,Calorie-Smart,Dinner,Everyday,Canadian,Pork,35,4.40,Gluten-free,"Maple Roasted Carrots, Garlic Mashed Potatoes, Roasted Brussels Sprouts with Bacon",Idea
+Chicken Tikka Skewers with Cucumber Salad,Calorie-Smart,"Lunch, Dinner","Everyday, BBQ",Indian,Chicken,35,4.00,Gluten-free,"Garlic Naan, Cumin Basmati Rice, Cucumber Raita",Idea
+Egg Roll in a Bowl,Calorie-Smart,"Lunch, Dinner",Everyday,Chinese,Ground pork,20,2.90,"Low-carb, Dairy-free","Garlic Bok Choy, Smashed Cucumber Salad",Idea
+Sweet Chili Salmon Bowls,Calorie-Smart,"Lunch, Dinner",Everyday,Asian fusion,Salmon,25,6.30,Dairy-free,"Smashed Cucumber Salad, Vegetable Spring Rolls",Idea
+Cauliflower Fried Rice with Chicken,Calorie-Smart,Dinner,Everyday,Chinese,Chicken,25,3.60,Low-carb,"Garlic Bok Choy, Smashed Cucumber Salad",Idea
+Grilled Chicken Cobb Salad,Calorie-Smart,"Lunch, Dinner","Everyday, BBQ",American,Chicken,25,4.60,"Gluten-free, Low-carb","Garlic Mashed Potatoes, Lemon Garlic Green Beans, Simple Green Salad",Idea
+Shrimp & Veggie Skewers,Calorie-Smart,Dinner,"Everyday, BBQ",Mediterranean,Shrimp,25,5.30,"Gluten-free, Dairy-free","Lemon Roasted Greek Potatoes, Greek Salad, Hummus & Warm Pita",Idea
+Turkey & Black Bean Stuffed Peppers,Calorie-Smart,Dinner,Everyday,Tex-Mex,Ground turkey,45,3.70,Gluten-free,"Cilantro Lime Rice, Refried Black Beans, Pico de Gallo & Guacamole",Idea
+Spaghetti Squash Bolognese,Calorie-Smart,Dinner,Everyday,Italian,Ground beef,50,3.80,"Gluten-free, Low-carb","Garlic Bread, Caesar Salad",Idea
+Chicken Shawarma Salad,Calorie-Smart,"Lunch, Dinner",Everyday,Middle Eastern,Chicken,30,4.20,Gluten-free,"Lemon Roasted Greek Potatoes, Greek Salad, Hummus & Warm Pita",Idea
+Hoisin Pork Lettuce Cups,Calorie-Smart,"Lunch, Dinner",Everyday,Chinese,Ground pork,20,3.30,Dairy-free,"Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Lemon Dill Trout with Asparagus,Calorie-Smart,Dinner,Everyday,Canadian,Trout,25,6.00,Gluten-free,"Garlic Roasted Asparagus, Wild Rice Pilaf, Lemon Garlic Green Beans",Idea
+Harissa Chickpea & Veggie Bowls,Calorie-Smart,"Lunch, Dinner",Everyday,North African,Chickpeas,30,2.60,"Vegan, Gluten-free, Spicy","Herbed Couscous, Roasted Cauliflower with Tahini",Idea
+Garlic Butter Steak Bites,Low-Carb / Keto,Dinner,"Everyday, BBQ",American,Beef,20,6.50,"Gluten-free, Low-carb","Garlic Roasted Asparagus, Cauliflower Mash",Idea
+Chicken Alfredo with Zucchini Noodles,Low-Carb / Keto,Dinner,Everyday,Italian,Chicken,25,4.30,"Gluten-free, Low-carb","Roasted Broccoli with Parmesan, Garlic Parmesan Zucchini, Arugula Salad with Lemon & Parmesan",Idea
+Bacon-Wrapped Chicken Thighs,Low-Carb / Keto,Dinner,Everyday,American,Chicken,40,3.90,"Gluten-free, Low-carb","Roasted Broccoli with Parmesan, Cauliflower Mash",Idea
+Salmon with Creamy Spinach,Low-Carb / Keto,Dinner,Everyday,Canadian,Salmon,25,6.80,"Gluten-free, Low-carb","Garlic Roasted Asparagus, Garlic Parmesan Zucchini",Idea
+Cheeseburger Lettuce Wraps,Low-Carb / Keto,"Lunch, Dinner","Everyday, BBQ",American,Ground beef,20,3.70,"Gluten-free, Low-carb","Oven Fries, Creamy Coleslaw",Idea
+Cauliflower Mac & Cheese with Sausage,Low-Carb / Keto,Dinner,Everyday,American,Pork sausage,35,3.60,"Gluten-free, Low-carb","Roasted Brussels Sprouts with Bacon, Cauliflower Mash",Idea
+Pork Chops with Mushroom Cream Sauce,Low-Carb / Keto,Dinner,Everyday,French,Pork,30,4.40,"Gluten-free, Low-carb","Roasted Brussels Sprouts with Bacon, Cauliflower Mash",Idea
+Chicken Cordon Bleu Bake,Low-Carb / Keto,Dinner,Everyday,French,Chicken,40,4.50,"Gluten-free, Low-carb","Roasted Broccoli with Parmesan, Cauliflower Mash",Idea
+Buffalo Chicken Stuffed Peppers,Low-Carb / Keto,Dinner,Everyday,American,Chicken,35,3.80,"Gluten-free, Low-carb, Spicy","Roasted Broccoli with Parmesan, Cauliflower Mash",Idea
+Zucchini Lasagna,Low-Carb / Keto,Dinner,Everyday,Italian,Ground beef,60,4.20,"Gluten-free, Low-carb","Roasted Broccoli with Parmesan, Garlic Parmesan Zucchini, Arugula Salad with Lemon & Parmesan",Idea
+Garlic Shrimp Scampi with Zoodles,Low-Carb / Keto,Dinner,Everyday,Italian,Shrimp,20,5.40,"Gluten-free, Low-carb","Roasted Broccoli with Parmesan, Garlic Parmesan Zucchini, Arugula Salad with Lemon & Parmesan",Idea
+Philly Cheesesteak Skillet,Low-Carb / Keto,Dinner,Everyday,American,Beef,25,5.20,"Gluten-free, Low-carb","Garlic Roasted Asparagus, Cauliflower Mash",Idea
+Crustless Spinach Quiche,Low-Carb / Keto,"Breakfast, Lunch","Everyday, Brunch",French,Eggs,45,2.40,"Vegetarian, Gluten-free, Low-carb","Crispy Hash Browns, Fresh Fruit Salad",Idea
+Chicken Thighs with Toum & Roasted Cauliflower,Low-Carb / Keto,Dinner,Everyday,Middle Eastern,Chicken,35,4.10,"Gluten-free, Low-carb","Greek Salad, Roasted Cauliflower with Tahini",Idea
+Pizza Chicken,Low-Carb / Keto,Dinner,"Everyday, Game Day",Italian,Chicken,30,3.90,"Gluten-free, Low-carb","Roasted Broccoli with Parmesan, Garlic Parmesan Zucchini, Arugula Salad with Lemon & Parmesan",Idea
+Taco Stuffed Avocados,Low-Carb / Keto,Dinner,Everyday,Mexican,Ground beef,20,4.10,"Gluten-free, Low-carb","Pico de Gallo & Guacamole, Simple Green Salad",Idea
+Thai Coconut Curry Chicken over Greens,Low-Carb / Keto,Dinner,Everyday,Thai,Chicken,30,4.00,"Gluten-free, Dairy-free, Low-carb","Smashed Cucumber Salad, Garlic Bok Choy",Idea
+Ribeye with Herb Butter & Broccolini,Low-Carb / Keto,Dinner,Everyday,American,Beef,25,9.50,"Gluten-free, Low-carb","Garlic Roasted Asparagus, Cauliflower Mash",Idea
+Mozzarella Stuffed Meatballs in Marinara,Low-Carb / Keto,Dinner,Everyday,Italian,Ground beef,40,3.90,Low-carb,"Roasted Broccoli with Parmesan, Garlic Parmesan Zucchini, Arugula Salad with Lemon & Parmesan",Idea
+Chicken Caesar Salad with Parmesan Crisps,Low-Carb / Keto,"Lunch, Dinner",Everyday,Italian,Chicken,20,4.20,"Gluten-free, Low-carb","Roasted Broccoli with Parmesan, Garlic Parmesan Zucchini, Arugula Salad with Lemon & Parmesan",Idea
+Unstuffed Cabbage Roll Skillet,Low-Carb / Keto,"Lunch, Dinner",Everyday,Ukrainian,Ground beef,30,3.10,"Gluten-free, Low-carb","Oven Fries, Creamy Coleslaw",Idea
+Lamb Kofta with Tzatziki,Low-Carb / Keto,Dinner,"Everyday, BBQ",Middle Eastern,Ground lamb,30,5.90,"Gluten-free, Low-carb","Greek Salad, Roasted Cauliflower with Tahini",Idea
+Jalapeño Popper Chicken,Low-Carb / Keto,Dinner,Everyday,American,Chicken,35,3.80,"Gluten-free, Low-carb, Spicy","Roasted Broccoli with Parmesan, Cauliflower Mash",Idea
+Cauliflower Crust Margherita Pizza,Low-Carb / Keto,Dinner,"Everyday, Game Day",Italian,None,40,3.40,"Vegetarian, Gluten-free, Low-carb","Roasted Broccoli with Parmesan, Garlic Parmesan Zucchini, Arugula Salad with Lemon & Parmesan",Idea
+Tuscan Salmon,Low-Carb / Keto,Dinner,Everyday,Italian,Salmon,25,6.90,"Gluten-free, Low-carb","Roasted Broccoli with Parmesan, Garlic Parmesan Zucchini, Arugula Salad with Lemon & Parmesan",Idea
+Bunless Mushroom Swiss Burgers,Low-Carb / Keto,"Lunch, Dinner","Everyday, Game Day, BBQ",American,Ground beef,25,4.00,"Gluten-free, Low-carb","Oven Fries, Creamy Coleslaw",Idea
+Crispy Tofu Pad Thai,Plant-Based,Dinner,Everyday,Thai,Tofu,30,3.20,"Vegan, Gluten-free","Smashed Cucumber Salad, Vegetable Spring Rolls",Idea
+Chickpea Shawarma Wraps,Plant-Based,"Lunch, Dinner",Everyday,Middle Eastern,Chickpeas,25,2.60,Vegan,Lemon Roasted Greek Potatoes,Idea
+Black Bean Burgers,Plant-Based,"Lunch, Dinner","Everyday, Game Day, BBQ",American,Beans,30,2.40,Vegan,Oven Fries,Idea
+Mushroom & Lentil Bolognese,Plant-Based,Dinner,Everyday,Italian,Lentils,40,2.30,Vegan,Garlic Roasted Asparagus,Idea
+Vegetable Coconut Curry,Plant-Based,Dinner,Everyday,Indian,Chickpeas,30,2.40,"Vegan, Gluten-free",Cumin Basmati Rice,Idea
+Cauliflower Tacos with Chipotle Crema,Plant-Based,"Lunch, Dinner",Everyday,Mexican,None,30,2.70,"Vegan, Spicy",Pico de Gallo & Guacamole,Idea
+Sesame Tofu Rice Bowls,Plant-Based,"Lunch, Dinner",Everyday,Japanese,Tofu,25,2.80,Vegan,"Miso Soup, Edamame with Sea Salt",Idea
+Falafel Bowls with Tahini,Plant-Based,"Lunch, Dinner",Everyday,Middle Eastern,Chickpeas,35,2.90,Vegan,Hummus & Warm Pita,Idea
+Sweet Potato & Black Bean Enchiladas,Plant-Based,Dinner,Everyday,Mexican,Beans,45,2.50,"Vegan, Gluten-free",Pico de Gallo & Guacamole,Idea
+Mapo Tofu,Plant-Based,Dinner,Everyday,Chinese,Tofu,25,2.30,"Vegan, Spicy","Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Vegan Chili Mac,Plant-Based,Dinner,Everyday,American,Beans,30,2.20,"Vegan, Kid-friendly",Simple Green Salad,Idea
+Teriyaki Tempeh Stir-Fry,Plant-Based,Dinner,Everyday,Japanese,Tempeh,25,3.30,Vegan,"Steamed Jasmine Rice, Miso Soup, Quick Pickled Vegetables",Idea
+Chana Masala,Plant-Based,Dinner,Everyday,Indian,Chickpeas,35,1.70,"Vegan, Gluten-free",Cumin Basmati Rice,Idea
+Portobello Steak Frites,Plant-Based,Dinner,Everyday,French,Mushroom,35,3.60,"Vegan, Gluten-free","Simple Green Salad, Lemon Garlic Green Beans",Idea
+Red Lentil Soup,Plant-Based,"Lunch, Dinner",Everyday,Turkish,Lentils,35,1.40,"Vegan, Gluten-free",Hummus & Warm Pita,Idea
+BBQ Jackfruit Sandwiches,Plant-Based,"Lunch, Dinner","Everyday, BBQ",American,Jackfruit,30,3.10,Vegan,Oven Fries,Idea
+Peanut Tofu Satay Bowls,Plant-Based,"Lunch, Dinner",Everyday,Indonesian,Tofu,30,2.90,"Vegan, Gluten-free","Smashed Cucumber Salad, Vegetable Spring Rolls",Idea
+Vegetable Paella,Plant-Based,Dinner,Everyday,Spanish,None,45,3.00,"Vegan, Gluten-free",Simple Green Salad,Idea
+Gochujang Glazed Cauliflower,Plant-Based,Dinner,Everyday,Korean,None,35,2.60,"Vegan, Spicy","Steamed Jasmine Rice, Quick Pickled Vegetables, Kimchi Cucumber Salad",Idea
+Roasted Veggie Quinoa Buddha Bowl,Plant-Based,"Lunch, Dinner",Everyday,Fusion,Quinoa,35,3.00,"Vegan, Gluten-free","Simple Green Salad, Lemon Garlic Green Beans",Idea
+Lentil Shepherd's Pie,Plant-Based,Dinner,Everyday,British,Lentils,60,2.20,"Vegan, Gluten-free","Simple Green Salad, Lemon Garlic Green Beans",Idea
+Tofu Scramble Breakfast Burritos,Plant-Based,Breakfast,Everyday,Mexican,Tofu,20,2.40,Vegan,"Crispy Hash Browns, Fresh Fruit Salad",Idea
+Creamy Cashew Tomato Pasta,Plant-Based,Dinner,Everyday,Italian,None,25,2.30,Vegan,Simple Green Salad,Idea
+Thai Red Curry Noodle Soup,Plant-Based,"Lunch, Dinner",Everyday,Thai,Tofu,30,2.90,"Vegan, Gluten-free, Spicy","Smashed Cucumber Salad, Vegetable Spring Rolls",Idea
+Moroccan Chickpea Tagine,Plant-Based,Dinner,Everyday,Moroccan,Chickpeas,45,2.40,"Vegan, Gluten-free","Herbed Couscous, Roasted Cauliflower with Tahini",Idea
+Edamame Soba Noodle Salad,Plant-Based,"Lunch, Dinner",Everyday,Japanese,Edamame,20,2.70,Vegan,"Miso Soup, Edamame with Sea Salt",Idea
+Chicken & Chorizo Paella,Gluten-Free,Dinner,Everyday,Spanish,Chicken,50,4.60,"Gluten-free, Dairy-free",Simple Green Salad,Idea
+Steak with Chimichurri & Roasted Potatoes,Gluten-Free,Dinner,"Everyday, BBQ",Argentinian,Beef,35,6.80,"Gluten-free, Dairy-free","Garlic Roasted Asparagus, Simple Green Salad",Idea
+Thai Green Curry Chicken,Gluten-Free,Dinner,Everyday,Thai,Chicken,30,4.00,"Gluten-free, Dairy-free, Spicy","Coconut Rice, Smashed Cucumber Salad",Idea
+Butter Chicken,Gluten-Free,Dinner,Everyday,Indian,Chicken,45,3.10,Gluten-free,"Garlic Naan, Cumin Basmati Rice, Cucumber Raita",Idea
+Beef Pho,Gluten-Free,"Lunch, Dinner",Everyday,Vietnamese,Beef,40,4.30,"Gluten-free, Dairy-free",Smashed Cucumber Salad,Idea
+Chicken Tinga Rice Bowls,Gluten-Free,"Lunch, Dinner",Everyday,Mexican,Chicken,35,3.50,"Gluten-free, Spicy","Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Rosemary Pork Loin with Root Vegetables,Gluten-Free,Dinner,Everyday,Canadian,Pork,60,3.90,"Sheet-pan, Gluten-free, Dairy-free","Maple Roasted Carrots, Garlic Mashed Potatoes, Roasted Brussels Sprouts with Bacon",Idea
+Blackened Salmon with Mango Salsa,Gluten-Free,Dinner,Everyday,Cajun,Salmon,25,6.50,"Gluten-free, Dairy-free, Spicy",Creamy Coleslaw,Idea
+Chicken Tikka Masala,Gluten-Free,Dinner,Everyday,Indian,Chicken,45,3.60,Gluten-free,"Cumin Basmati Rice, Cucumber Raita",Idea
+Beef Bulgogi Rice Bowls,Gluten-Free,"Lunch, Dinner",Everyday,Korean,Beef,30,4.70,"Gluten-free, Dairy-free","Quick Pickled Vegetables, Kimchi Cucumber Salad",Idea
+Mushroom & Pea Risotto,Gluten-Free,Dinner,Everyday,Italian,None,40,3.10,"Vegetarian, Gluten-free",Caesar Salad,Idea
+Jerk Chicken with Rice & Peas,Gluten-Free,Dinner,Everyday,Jamaican,Chicken,45,3.40,"Gluten-free, Dairy-free, Spicy",Grilled Vegetable Platter,Idea
+Shrimp & Grits,Gluten-Free,Dinner,Everyday,Southern US,Shrimp,35,5.10,Gluten-free,Simple Green Salad,Idea
+Chicken Adobo,Gluten-Free,Dinner,Everyday,Filipino,Chicken,45,2.90,"Gluten-free, Dairy-free","Coconut Rice, Smashed Cucumber Salad",Idea
+Polenta with Sausage Ragù,Gluten-Free,Dinner,Everyday,Italian,Pork sausage,40,3.40,Gluten-free,Caesar Salad,Idea
+Huevos Rancheros,Gluten-Free,"Breakfast, Lunch","Everyday, Brunch",Mexican,Eggs,25,2.30,"Vegetarian, Gluten-free","Crispy Hash Browns, Fresh Fruit Salad",Idea
+Lamb Rogan Josh,Gluten-Free,Dinner,Everyday,Indian,Lamb,75,6.20,"Gluten-free, Spicy","Cumin Basmati Rice, Cucumber Raita",Idea
+Peruvian Roast Chicken with Green Sauce,Gluten-Free,Dinner,Everyday,Peruvian,Chicken,60,3.60,"Gluten-free, Dairy-free","Crispy Smashed Potatoes, Simple Green Salad",Idea
+Lemongrass Pork Noodle Bowls,Gluten-Free,"Lunch, Dinner",Everyday,Vietnamese,Pork,35,3.90,"Gluten-free, Dairy-free",Smashed Cucumber Salad,Idea
+Stuffed Bell Peppers with Rice & Beef,Gluten-Free,Dinner,Everyday,Canadian,Ground beef,50,3.40,Gluten-free,"Garlic Roasted Asparagus, Simple Green Salad",Idea
+Mexican Street Corn Chicken Bowls,Gluten-Free,"Lunch, Dinner",Everyday,Mexican,Chicken,30,3.70,Gluten-free,"Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Coconut Fish Curry,Gluten-Free,Dinner,Everyday,Sri Lankan,White fish,30,5.00,"Gluten-free, Dairy-free","Cumin Basmati Rice, Cucumber Raita",Idea
+Chicken Biryani,Gluten-Free,Dinner,Everyday,Indian,Chicken,60,3.40,Gluten-free,Cucumber Raita,Idea
+Swedish Meatballs over Mashed Potatoes,Gluten-Free,Dinner,Everyday,Swedish,Ground beef,45,3.70,Gluten-free,"Lemon Garlic Green Beans, Cranberry Sauce",Idea
+Carnitas Rice Bowls,Gluten-Free,"Lunch, Dinner",Everyday,Mexican,Pork,180,3.20,"Gluten-free, Dairy-free","Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Walleye with Wild Rice Pilaf,Gluten-Free,Dinner,Everyday,Canadian,Walleye,35,7.50,Gluten-free,"Garlic Roasted Asparagus, Lemon Garlic Green Beans",Idea
+Pan-Seared Duck Breast with Cherry Sauce,Restaurant-Style,Dinner,Date Night,French,Duck,40,11.50,Gluten-free,"Garlic Roasted Asparagus, Garlic Mashed Potatoes, Maple Roasted Carrots",Idea
+Steak Frites with Peppercorn Sauce,Restaurant-Style,Dinner,Date Night,French,Beef,40,9.80,,"Garlic Roasted Asparagus, Arugula Salad with Lemon & Parmesan",Idea
+Seared Scallops with Lemon Risotto,Restaurant-Style,Dinner,Date Night,Italian,Scallops,45,12.00,Gluten-free,"Garlic Bread, Caesar Salad",Idea
+Braised Short Ribs with Polenta,Restaurant-Style,Dinner,Date Night,American,Beef,180,10.40,Gluten-free,"Garlic Roasted Asparagus, Simple Green Salad",Idea
+Lobster Mac & Cheese,Restaurant-Style,Dinner,Date Night,American,Lobster,40,12.50,,"Garlic Roasted Asparagus, Lemon Garlic Green Beans",Idea
+Chicken Marsala,Restaurant-Style,Dinner,Date Night,Italian,Chicken,35,4.80,,"Lemon Herb Orzo, Garlic Roasted Asparagus, Caesar Salad",Idea
+Miso Black Cod,Restaurant-Style,Dinner,Date Night,Japanese,Black cod,30,13.00,"Gluten-free, Dairy-free","Steamed Jasmine Rice, Miso Soup, Quick Pickled Vegetables",Idea
+Lamb Chops with Mint Gremolata,Restaurant-Style,Dinner,Date Night,Mediterranean,Lamb,30,11.00,"Gluten-free, Low-carb","Lemon Roasted Greek Potatoes, Greek Salad, Hummus & Warm Pita",Idea
+Seafood Linguine Fra Diavolo,Restaurant-Style,Dinner,Date Night,Italian,Shrimp,35,7.80,Spicy,"Garlic Bread, Caesar Salad",Idea
+Coq au Vin,Restaurant-Style,Dinner,Date Night,French,Chicken,90,5.20,Gluten-free,"Garlic Mashed Potatoes, Lemon Garlic Green Beans, Simple Green Salad",Idea
+Beef Wellington Bites,Restaurant-Style,Dinner,Date Night,British,Beef,60,9.00,,"Garlic Roasted Asparagus, Crispy Smashed Potatoes, Caesar Salad",Idea
+Mushroom Truffle Risotto,Restaurant-Style,Dinner,Date Night,Italian,None,40,4.90,"Vegetarian, Gluten-free","Garlic Bread, Caesar Salad",Idea
+Tuna Tataki with Ponzu,Restaurant-Style,Dinner,Date Night,Japanese,Tuna,20,9.50,Dairy-free,"Steamed Jasmine Rice, Miso Soup, Quick Pickled Vegetables",Idea
+Maple Glazed Pork Belly with Apple Slaw,Restaurant-Style,Dinner,Date Night,Canadian,Pork,120,5.60,Gluten-free,"Maple Roasted Carrots, Garlic Mashed Potatoes, Roasted Brussels Sprouts with Bacon",Idea
+Chicken Piccata,Restaurant-Style,Dinner,Date Night,Italian,Chicken,30,4.50,,"Lemon Herb Orzo, Garlic Roasted Asparagus, Caesar Salad",Idea
+Cedar Plank Salmon,Restaurant-Style,Dinner,Date Night,Canadian,Salmon,35,7.20,"Gluten-free, Dairy-free","Garlic Roasted Asparagus, Wild Rice Pilaf, Corn on the Cob with Herb Butter",Idea
+Shrimp & Chorizo Tacos with Mango Slaw,Restaurant-Style,"Lunch, Dinner",Date Night,Mexican,Shrimp,30,5.60,Spicy,"Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Osso Buco,Restaurant-Style,Dinner,Date Night,Italian,Veal,150,12.00,Gluten-free,"Lemon Herb Orzo, Garlic Roasted Asparagus, Caesar Salad",Idea
+Gnocchi with Brown Butter & Sage,Restaurant-Style,Dinner,Date Night,Italian,None,30,3.60,Vegetarian,"Garlic Bread, Caesar Salad",Idea
+Korean Fried Chicken Sandwiches,Restaurant-Style,"Lunch, Dinner",Date Night,Korean,Chicken,45,4.60,Spicy,"Quick Pickled Vegetables, Kimchi Cucumber Salad",Idea
+Halibut with Beurre Blanc,Restaurant-Style,Dinner,Date Night,French,Halibut,30,12.50,Gluten-free,"Garlic Roasted Asparagus, Wild Rice Pilaf, Lemon Garlic Green Beans",Idea
+Wild Mushroom Pappardelle,Restaurant-Style,Dinner,Date Night,Italian,None,30,4.80,Vegetarian,"Garlic Bread, Caesar Salad",Idea
+Chicken Saltimbocca,Restaurant-Style,Dinner,Date Night,Italian,Chicken,35,5.30,Gluten-free,"Lemon Herb Orzo, Garlic Roasted Asparagus, Caesar Salad",Idea
+Smash Burgers with Special Sauce,Restaurant-Style,"Lunch, Dinner",Date Night,American,Ground beef,25,4.40,,"Oven Fries, Creamy Coleslaw",Idea
+Pork Tonkatsu with Curry Sauce,Restaurant-Style,Dinner,Date Night,Japanese,Pork,40,4.30,,"Steamed Jasmine Rice, Miso Soup, Quick Pickled Vegetables",Idea
+Grilled Swordfish with Salsa Verde,Restaurant-Style,Dinner,Date Night,Mediterranean,Swordfish,25,10.50,"Gluten-free, Dairy-free","Lemon Roasted Greek Potatoes, Greek Salad, Hummus & Warm Pita",Idea
+Honey Sesame Chicken Prep Bowls,Meal Prep,"Lunch, Dinner",Everyday,Asian fusion,Chicken,40,3.30,Dairy-free,"Smashed Cucumber Salad, Vegetable Spring Rolls",Idea
+Turkey Taco Rice Prep Boxes,Meal Prep,"Lunch, Dinner","Everyday, Lunchbox",Tex-Mex,Ground turkey,35,3.00,Gluten-free,"Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Greek Chicken Grain Bowls,Meal Prep,"Lunch, Dinner",Everyday,Greek,Chicken,45,3.60,,"Greek Salad, Hummus & Warm Pita",Idea
+Beef & Broccoli Freezer Packs,Meal Prep,"Lunch, Dinner",Everyday,Chinese,Beef,30,4.10,Dairy-free,"Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Slow Cooker Salsa Chicken,Meal Prep,"Lunch, Dinner",Everyday,Mexican,Chicken,240,2.70,"Gluten-free, Dairy-free","Cilantro Lime Rice, Refried Black Beans, Pico de Gallo & Guacamole",Idea
+Breakfast Egg Muffins,Meal Prep,Breakfast,Everyday,Canadian,Eggs,30,1.40,"Vegetarian, Gluten-free, Low-carb","Crispy Hash Browns, Fresh Fruit Salad",Idea
+Overnight Oats (5 flavours),Meal Prep,Breakfast,Everyday,Canadian,None,10,1.30,Vegetarian,Fresh Fruit Salad,Idea
+Freezer Breakfast Burritos,Meal Prep,Breakfast,Everyday,Mexican,Pork sausage,45,2.10,,"Crispy Hash Browns, Fresh Fruit Salad",Idea
+Big-Batch Beef Chili,Meal Prep,"Lunch, Dinner","Everyday, Game Day",American,Ground beef,60,2.80,"Gluten-free, Dairy-free","Cornbread, Simple Green Salad",Idea
+Instant Pot Chicken Tikka,Meal Prep,"Lunch, Dinner",Everyday,Indian,Chicken,40,3.20,Gluten-free,"Garlic Naan, Cumin Basmati Rice, Cucumber Raita",Idea
+Sheet Pan Sausage & Veggies,Meal Prep,"Lunch, Dinner",Everyday,Canadian,Pork sausage,40,2.90,"Sheet-pan, Gluten-free, Dairy-free","Maple Roasted Carrots, Garlic Mashed Potatoes, Roasted Brussels Sprouts with Bacon",Idea
+Teriyaki Chicken & Rice Prep,Meal Prep,"Lunch, Dinner",Everyday,Japanese,Chicken,40,3.10,Dairy-free,"Miso Soup, Edamame with Sea Salt",Idea
+Pesto Chicken Pasta Salad Jars,Meal Prep,"Lunch, Dinner","Everyday, Lunchbox",Italian,Chicken,30,3.20,,"Garlic Bread, Caesar Salad",Idea
+Hearty Vegetable Barley Soup,Meal Prep,"Lunch, Dinner",Everyday,Canadian,None,60,1.50,Vegan,Simple Green Salad,Idea
+Pulled Pork (3 ways),Meal Prep,"Lunch, Dinner","Everyday, Game Day",American,Pork,480,2.90,"Gluten-free, Dairy-free","Creamy Coleslaw, Maple Baked Beans, Cornbread",Idea
+Cajun Chicken & Sweet Potato Boxes,Meal Prep,"Lunch, Dinner","Everyday, Lunchbox",Cajun,Chicken,40,3.20,"Gluten-free, Dairy-free, Spicy","Simple Green Salad, Cornbread",Idea
+Lasagna Soup,Meal Prep,"Lunch, Dinner",Everyday,Italian,Ground beef,45,2.90,,"Garlic Bread, Arugula Salad with Lemon & Parmesan",Idea
+Salmon Rice Ball Bento Boxes,Meal Prep,"Lunch, Dinner","Everyday, Lunchbox",Japanese,Salmon,45,4.20,Dairy-free,"Miso Soup, Edamame with Sea Salt",Idea
+Freezer Meatballs (batch of 60),Meal Prep,"Lunch, Dinner",Everyday,Italian,Ground beef,50,1.80,Kid-friendly,"Lemon Herb Orzo, Garlic Roasted Asparagus, Caesar Salad",Idea
+Chickpea Salad Sandwiches,Meal Prep,"Lunch, Dinner","Everyday, Lunchbox",Canadian,Chickpeas,15,1.70,Vegan,Oven Fries,Idea
+Baked Oatmeal Squares,Meal Prep,Breakfast,Everyday,Canadian,None,45,0.90,"Vegetarian, Kid-friendly",Fresh Fruit Salad,Idea
+Mason Jar Thai Peanut Salads,Meal Prep,"Lunch, Dinner","Everyday, Lunchbox",Thai,Chicken,30,3.40,Dairy-free,"Coconut Rice, Smashed Cucumber Salad",Idea
+Shredded Beef Barbacoa,Meal Prep,"Lunch, Dinner",Everyday,Mexican,Beef,300,4.30,"Gluten-free, Dairy-free","Cilantro Lime Rice, Refried Black Beans, Pico de Gallo & Guacamole",Idea
+Chicken Sausage & Quinoa Bowls,Meal Prep,"Lunch, Dinner",Everyday,Mediterranean,Chicken sausage,35,3.50,Gluten-free,"Greek Salad, Hummus & Warm Pita",Idea
+Stuffed Shells Freezer Pan,Meal Prep,"Lunch, Dinner",Everyday,Italian,None,60,2.40,"Vegetarian, Kid-friendly","Garlic Bread, Caesar Salad",Idea
+Pork Dumplings (freeze 50),Meal Prep,"Lunch, Dinner",Everyday,Chinese,Ground pork,90,1.60,Dairy-free,"Garlic Bok Choy, Smashed Cucumber Salad",Idea
+General Tso's Chicken,Takeout Fakeout,Dinner,Everyday,Chinese,Chicken,35,3.40,"Dairy-free, Spicy","Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Orange Chicken,Takeout Fakeout,Dinner,Everyday,Chinese,Chicken,35,3.30,Dairy-free,"Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Shrimp Pad Thai,Takeout Fakeout,Dinner,Everyday,Thai,Shrimp,30,4.10,"Gluten-free, Dairy-free","Smashed Cucumber Salad, Vegetable Spring Rolls",Idea
+Chicken Shawarma Wraps with Garlic Sauce,Takeout Fakeout,"Lunch, Dinner",Everyday,Middle Eastern,Chicken,35,3.40,,"Greek Salad, Lemon Roasted Greek Potatoes",Idea
+Homemade Pepperoni Pizza,Takeout Fakeout,Dinner,"Everyday, Game Day",Italian,Pepperoni,90,2.60,Kid-friendly,Caesar Salad,Idea
+Crispy Fish & Chips,Takeout Fakeout,Dinner,Everyday,British,Haddock,40,4.60,,"Creamy Coleslaw, Mushy Peas",Idea
+Chicken Pad See Ew,Takeout Fakeout,Dinner,Everyday,Thai,Chicken,25,3.30,Dairy-free,"Coconut Rice, Smashed Cucumber Salad",Idea
+Sweet & Sour Pork,Takeout Fakeout,Dinner,Everyday,Chinese,Pork,35,3.40,Dairy-free,"Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Donair with Sweet Sauce,Takeout Fakeout,Dinner,"Everyday, Game Day",Canadian,Ground beef,40,3.60,,"Garlic Roasted Asparagus, Crispy Smashed Potatoes, Caesar Salad",Idea
+Poutine with Homemade Gravy,Takeout Fakeout,Dinner,"Everyday, Game Day",Canadian,None,45,2.80,,Simple Green Salad,Idea
+Chicken Souvlaki Plate with Lemon Potatoes,Takeout Fakeout,Dinner,"Everyday, BBQ",Greek,Chicken,45,4.20,Gluten-free,"Greek Salad, Hummus & Warm Pita",Idea
+Tonkotsu-Style Pork Ramen,Takeout Fakeout,"Lunch, Dinner",Everyday,Japanese,Pork,60,4.40,Dairy-free,"Miso Soup, Edamame with Sea Salt",Idea
+Honey Garlic & Buffalo Wings,Takeout Fakeout,Dinner,"Everyday, Game Day",American,Chicken,50,3.90,"Gluten-free, Spicy","Garlic Mashed Potatoes, Lemon Garlic Green Beans, Simple Green Salad",Idea
+Kung Pao Chicken,Takeout Fakeout,Dinner,Everyday,Chinese,Chicken,25,3.30,"Dairy-free, Spicy","Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Chicken Katsu Curry,Takeout Fakeout,Dinner,Everyday,Japanese,Chicken,45,3.80,,"Steamed Jasmine Rice, Miso Soup, Quick Pickled Vegetables",Idea
+Lamb Gyros,Takeout Fakeout,"Lunch, Dinner",Everyday,Greek,Ground lamb,40,5.00,,"Greek Salad, Lemon Roasted Greek Potatoes",Idea
+Chicken Korma,Takeout Fakeout,Dinner,Everyday,Indian,Chicken,40,3.50,Gluten-free,"Garlic Naan, Cumin Basmati Rice, Cucumber Raita",Idea
+Loaded Nachos Supreme,Takeout Fakeout,Dinner,"Everyday, Game Day",Tex-Mex,Ground beef,25,2.90,Gluten-free,"Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Banh Mi Sandwiches,Takeout Fakeout,"Lunch, Dinner",Everyday,Vietnamese,Pork,35,3.40,Dairy-free,"Smashed Cucumber Salad, Vegetable Spring Rolls",Idea
+Spicy Crispy Chicken Sandwich,Takeout Fakeout,"Lunch, Dinner",Everyday,American,Chicken,35,3.70,Spicy,"Oven Fries, Creamy Coleslaw",Idea
+Singapore Noodles,Takeout Fakeout,Dinner,Everyday,Chinese,Shrimp,25,3.60,"Dairy-free, Spicy","Garlic Bok Choy, Smashed Cucumber Salad",Idea
+Panzerotti,Takeout Fakeout,Dinner,"Everyday, Game Day",Italian,Pepperoni,45,2.70,,"Lemon Herb Orzo, Garlic Roasted Asparagus, Caesar Salad",Idea
+Salmon Sushi Bake,Takeout Fakeout,Dinner,Everyday,Japanese,Salmon,40,5.20,,"Miso Soup, Edamame with Sea Salt",Idea
+Massaman Beef Curry,Takeout Fakeout,Dinner,Everyday,Thai,Beef,90,4.60,"Gluten-free, Dairy-free","Coconut Rice, Smashed Cucumber Salad",Idea
+Philly Cheesesteak Subs,Takeout Fakeout,"Lunch, Dinner","Everyday, Game Day",American,Beef,30,5.00,,"Oven Fries, Creamy Coleslaw",Idea
+Chicken Pakora with Mint Chutney,Takeout Fakeout,Dinner,Everyday,Indian,Chicken,35,3.00,Gluten-free,"Garlic Naan, Cumin Basmati Rice, Cucumber Raita",Idea
+Fluffy Buttermilk Pancakes,Family-Friendly,Breakfast,"Everyday, Brunch",Canadian,None,25,1.20,"Vegetarian, Kid-friendly",Fresh Fruit Salad,Idea
+Eggs Benedict,Restaurant-Style,Breakfast,Brunch,American,Ham,35,3.40,,"Crispy Hash Browns, Fresh Fruit Salad",Idea
+Avocado Toast with Jammy Eggs,Quick & Easy,Breakfast,Everyday,Canadian,Eggs,10,2.60,Vegetarian,,Idea
+Greek Yogurt Parfaits,Calorie-Smart,Breakfast,Everyday,Greek,None,5,1.90,"Vegetarian, Gluten-free",,Idea
+Western Omelette,Low-Carb / Keto,Breakfast,Everyday,American,Ham,15,2.20,"Gluten-free, Low-carb",Crispy Hash Browns,Idea
+Peameal Bacon Breakfast Sandwiches,Quick & Easy,Breakfast,Everyday,Canadian,Pork,15,2.80,,Fresh Fruit Salad,Idea
+Steel-Cut Oats with Maple & Apples,Budget,Breakfast,Everyday,Canadian,None,30,0.90,"Vegan, Dairy-free",,Idea
+Chia Pudding,Plant-Based,Breakfast,Everyday,Fusion,None,5,1.60,"Vegan, Gluten-free",,Idea
+Sheet Pan Breakfast Bake,Meal Prep,Breakfast,"Everyday, Brunch",Canadian,Pork sausage,40,2.30,"Sheet-pan, Gluten-free",Fresh Fruit Salad,Idea
+Belgian Waffles with Berries,Family-Friendly,Breakfast,Brunch,Belgian,None,25,1.50,"Vegetarian, Kid-friendly",,Idea
+Smoothie Bowls,Plant-Based,Breakfast,Everyday,Fusion,None,10,2.40,"Vegan, Gluten-free",,Idea
+Breakfast Quesadillas,Quick & Easy,Breakfast,Everyday,Mexican,Eggs,15,1.90,"Vegetarian, Kid-friendly",Pico de Gallo & Guacamole,Idea
+Bacon & Egg Cups,Low-Carb / Keto,Breakfast,Everyday,American,Pork,25,1.70,"Gluten-free, Low-carb",,Idea
+Crepes with Strawberries & Chocolate,Family-Friendly,Breakfast,Brunch,French,None,25,1.60,"Vegetarian, Kid-friendly",,Idea
+Smoked Salmon Bagels,Quick & Easy,Breakfast,Brunch,Canadian,Smoked salmon,10,4.20,,,Idea
+Congee with Ginger & Scallions,Budget,Breakfast,Everyday,Chinese,Chicken,60,1.40,"Gluten-free, Dairy-free",,Idea
+Hash Brown Breakfast Casserole,Family-Friendly,Breakfast,"Brunch, Holiday",American,Pork sausage,60,2.20,Gluten-free,Fresh Fruit Salad,Idea
+Protein Pancakes,Calorie-Smart,Breakfast,Everyday,Canadian,Eggs,15,1.80,Vegetarian,Fresh Fruit Salad,Idea
+Menemen (Turkish Scrambled Eggs),Quick & Easy,Breakfast,Everyday,Turkish,Eggs,15,1.70,"Vegetarian, Gluten-free",,Idea
+Chicken Salad Croissants,Quick & Easy,Lunch,Everyday,Canadian,Chicken,15,3.20,,Simple Green Salad,Idea
+Italian Sub,Quick & Easy,Lunch,"Everyday, Game Day",Italian,Deli meats,10,3.90,,,Idea
+Tomato Bisque,Budget,Lunch,Everyday,Canadian,None,35,1.60,"Vegetarian, Gluten-free",Garlic Bread,Idea
+Turkey Club Sandwiches,Quick & Easy,Lunch,Everyday,American,Turkey,15,3.60,,Oven Fries,Idea
+Broccoli Cheddar Soup,Family-Friendly,Lunch,Everyday,American,None,35,2.10,Vegetarian,Garlic Bread,Idea
+Quinoa Tabbouleh,Plant-Based,Lunch,Everyday,Middle Eastern,Quinoa,20,1.90,"Vegan, Gluten-free",Hummus & Warm Pita,Idea
+Caprese Paninis,Quick & Easy,Lunch,Everyday,Italian,None,15,2.80,Vegetarian,Arugula Salad with Lemon & Parmesan,Idea
+Tuna Onigiri,Budget,Lunch,Lunchbox,Japanese,Tuna,25,1.30,"Gluten-free, Dairy-free",Miso Soup,Idea
+Buffalo Chicken Wraps,Quick & Easy,Lunch,"Everyday, Lunchbox",American,Chicken,15,3.40,Spicy,,Idea
+Egg Salad Sandwiches,Budget,Lunch,Lunchbox,Canadian,Eggs,15,1.20,Vegetarian,,Idea
+Vietnamese Fresh Spring Rolls,Calorie-Smart,Lunch,Everyday,Vietnamese,Shrimp,30,3.10,"Gluten-free, Dairy-free",,Idea
+French Onion Soup,Restaurant-Style,Lunch,Everyday,French,None,75,2.60,Vegetarian,Simple Green Salad,Idea
+Kale Caesar with Crispy Chickpeas,Plant-Based,Lunch,Everyday,Fusion,Chickpeas,20,2.40,"Vegan, Gluten-free",,Idea
+Cold Sesame Noodles,Quick & Easy,Lunch,Lunchbox,Chinese,None,15,1.70,Vegan,Smashed Cucumber Salad,Idea
+Roast Turkey with Herb Butter,Family-Friendly,Dinner,Holiday,Canadian,Turkey,240,4.20,Gluten-free,"Garlic Mashed Potatoes, Classic Stuffing, Cranberry Sauce, Roasted Brussels Sprouts with Bacon",Idea
+Honey Glazed Ham,Family-Friendly,Dinner,Holiday,American,Ham,150,3.60,"Gluten-free, Dairy-free","Scalloped Potatoes, Lemon Garlic Green Beans",Idea
+Tourtière,Family-Friendly,Dinner,Holiday,Québécois,Ground pork,90,3.10,,"Simple Green Salad, Quick Pickled Vegetables",Idea
+Prime Rib Roast,Restaurant-Style,Dinner,Holiday,Canadian,Beef,180,11.00,"Gluten-free, Dairy-free","Yorkshire Puddings, Garlic Mashed Potatoes, Garlic Roasted Asparagus",Idea
+Lemon Garlic Shrimp Orzo,Quick & Easy,Dinner,Everyday,Mediterranean,Shrimp,20,4.60,One-pan,"Greek Salad, Hummus & Warm Pita",Idea
+Mongolian Beef,Quick & Easy,Dinner,Everyday,Chinese,Beef,25,4.70,Dairy-free,"Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Chicken Satay Noodles,Quick & Easy,Dinner,Everyday,Thai,Chicken,25,3.70,Dairy-free,"Smashed Cucumber Salad, Vegetable Spring Rolls",Idea
+Gnocchi Sausage Skillet,Quick & Easy,Dinner,Everyday,Italian,Pork sausage,20,3.40,One-pan,"Garlic Bread, Caesar Salad",Idea
+Fish Tacos with Lime Crema,Quick & Easy,"Lunch, Dinner",Everyday,Mexican,White fish,25,4.40,,"Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Ginger Scallion Pork Noodles,Quick & Easy,Dinner,Everyday,Chinese,Ground pork,20,2.90,Dairy-free,"Garlic Bok Choy, Smashed Cucumber Salad",Idea
+Pesto Chicken & Veggie Skillet,Quick & Easy,Dinner,Everyday,Italian,Chicken,25,4.00,"One-pan, Gluten-free","Lemon Herb Orzo, Garlic Roasted Asparagus, Caesar Salad",Idea
+Black Pepper Tofu,Quick & Easy,Dinner,Everyday,Chinese,Tofu,25,2.60,Vegan,"Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Chili Lime Shrimp Tacos,Quick & Easy,"Lunch, Dinner",Everyday,Mexican,Shrimp,20,4.70,Spicy,"Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Beef Stroganoff,Quick & Easy,Dinner,Everyday,Russian,Beef,30,4.60,,"Garlic Roasted Asparagus, Simple Green Salad",Idea
+Chicken Lo Mein,Quick & Easy,Dinner,Everyday,Chinese,Chicken,25,3.20,Dairy-free,"Garlic Bok Choy, Smashed Cucumber Salad",Idea
+Spinach Ricotta Ravioli with Brown Butter,Quick & Easy,Dinner,Everyday,Italian,None,15,3.30,Vegetarian,"Garlic Bread, Caesar Salad",Idea
+Sausage & Kale Orecchiette,Quick & Easy,Dinner,Everyday,Italian,Pork sausage,25,3.50,,"Garlic Bread, Caesar Salad",Idea
+Moo Shu Pork,Quick & Easy,Dinner,Everyday,Chinese,Pork,25,3.40,Dairy-free,"Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Turkey Pesto Burgers,Quick & Easy,"Lunch, Dinner","Everyday, Game Day, BBQ",Italian,Ground turkey,25,3.80,,"Garlic Bread, Caesar Salad",Idea
+Za'atar Chicken with Couscous,Quick & Easy,Dinner,Everyday,Middle Eastern,Chicken,25,3.80,Dairy-free,"Greek Salad, Hummus & Warm Pita",Idea
+Penne alla Vodka,Quick & Easy,Dinner,Everyday,Italian,None,25,2.90,Vegetarian,"Garlic Bread, Caesar Salad",Idea
+Salmon Burgers with Dill Sauce,Quick & Easy,"Lunch, Dinner","Everyday, Game Day, BBQ",Canadian,Salmon,25,5.40,,"Oven Fries, Creamy Coleslaw",Idea
+Japchae (Glass Noodle Stir-Fry),Quick & Easy,Dinner,Everyday,Korean,Beef,30,4.10,"Gluten-free, Dairy-free","Quick Pickled Vegetables, Kimchi Cucumber Salad",Idea
+Chicken Yakisoba,Quick & Easy,Dinner,Everyday,Japanese,Chicken,20,3.30,Dairy-free,"Miso Soup, Edamame with Sea Salt",Idea
+Sausage Tortellini Soup,Quick & Easy,"Lunch, Dinner",Everyday,Italian,Pork sausage,25,3.20,,"Garlic Bread, Arugula Salad with Lemon & Parmesan",Idea
+Cumin Lamb Stir-Fry,Quick & Easy,Dinner,Everyday,Chinese,Lamb,20,5.80,"Dairy-free, Spicy","Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Coconut Shrimp Curry,Quick & Easy,Dinner,Everyday,Thai,Shrimp,25,5.20,"Gluten-free, Dairy-free","Coconut Rice, Smashed Cucumber Salad",Idea
+Chicken Tortilla Soup,Budget,"Lunch, Dinner",Everyday,Mexican,Chicken,35,2.40,"Gluten-free, Dairy-free","Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Bean & Rice Burrito Bowls,Budget,"Lunch, Dinner",Everyday,Mexican,Beans,25,1.70,"Vegan, Gluten-free",Pico de Gallo & Guacamole,Idea
+Potato Leek Soup,Budget,"Lunch, Dinner",Everyday,French,None,40,1.40,"Vegetarian, Gluten-free","Garlic Bread, Simple Green Salad",Idea
+Cheeseburger Pasta Skillet,Budget,"Lunch, Dinner","Everyday, BBQ",American,Ground beef,25,2.60,"One-pan, Kid-friendly","Oven Fries, Creamy Coleslaw",Idea
+Coconut Lentil Curry,Budget,Dinner,Everyday,Indian,Lentils,35,1.60,"Vegan, Gluten-free",Cumin Basmati Rice,Idea
+Beef Goulash,Budget,Dinner,Everyday,Hungarian,Ground beef,40,2.70,Dairy-free,"Garlic Bread, Simple Green Salad",Idea
+Baked Chicken Thighs with Potatoes,Budget,Dinner,Everyday,Canadian,Chicken,50,2.30,"Sheet-pan, Gluten-free, Dairy-free","Simple Green Salad, Lemon Garlic Green Beans",Idea
+Egg Drop Noodle Soup,Budget,"Lunch, Dinner",Everyday,Chinese,Eggs,20,1.20,"Vegetarian, Dairy-free","Garlic Bok Choy, Smashed Cucumber Salad",Idea
+Mujadara (Lentils & Rice),Budget,Dinner,Everyday,Middle Eastern,Lentils,45,1.30,"Vegan, Gluten-free",Hummus & Warm Pita,Idea
+Haluski (Cabbage & Noodles),Budget,Dinner,Everyday,Polish,None,25,1.40,Vegetarian,"Simple Green Salad, Lemon Garlic Green Beans",Idea
+Tuna Noodle Casserole,Budget,Dinner,Everyday,American,Tuna,40,2.10,Kid-friendly,"Garlic Roasted Asparagus, Lemon Garlic Green Beans",Idea
+Omurice (Omelette Rice),Budget,Dinner,Everyday,Japanese,Eggs,25,1.90,Vegetarian,"Miso Soup, Edamame with Sea Salt",Idea
+Sausage & White Bean Stew,Budget,Dinner,Everyday,French,Pork sausage,50,2.60,"Gluten-free, Dairy-free","Garlic Bread, Simple Green Salad",Idea
+Red Beans & Rice,Budget,Dinner,Everyday,Cajun,Beans,60,1.50,"Vegan, Gluten-free",Simple Green Salad,Idea
+Ground Turkey Stir-Fry,Budget,Dinner,Everyday,Chinese,Ground turkey,20,2.70,Dairy-free,"Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Pasta Puttanesca,Budget,Dinner,Everyday,Italian,None,25,1.80,Dairy-free,"Garlic Bread, Caesar Salad",Idea
+Chicken & Dumplings,Budget,Dinner,Everyday,American,Chicken,60,2.40,Kid-friendly,"Simple Green Salad, Lemon Garlic Green Beans",Idea
+Bubble & Squeak with Fried Eggs,Budget,Dinner,Everyday,British,Eggs,30,1.50,"Vegetarian, Gluten-free","Garlic Mashed Potatoes, Lemon Garlic Green Beans, Simple Green Salad",Idea
+Garlic Butter Noodles with Peas,Budget,Dinner,Everyday,Fusion,None,15,1.30,"Vegetarian, Kid-friendly","Simple Green Salad, Lemon Garlic Green Beans",Idea
+Spanish Rice with Chorizo,Budget,Dinner,Everyday,Spanish,Pork sausage,35,2.20,"Gluten-free, Dairy-free",Simple Green Salad,Idea
+Cuban Black Bean Soup,Budget,"Lunch, Dinner",Everyday,Cuban,Beans,40,1.30,"Vegan, Gluten-free",Simple Green Salad,Idea
+Pork & Cabbage Stir-Fry,Budget,Dinner,Everyday,Chinese,Pork,20,2.30,"Gluten-free, Dairy-free","Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Kitchen Sink Frittata,Budget,Dinner,Everyday,Italian,Eggs,25,1.80,"Vegetarian, Gluten-free","Lemon Herb Orzo, Garlic Roasted Asparagus, Caesar Salad",Idea
+Baked Chicken Taquitos,Family-Friendly,Dinner,Everyday,Mexican,Chicken,35,2.70,Kid-friendly,"Cilantro Lime Rice, Refried Black Beans, Pico de Gallo & Guacamole",Idea
+Sticky Honey Garlic Meatballs,Family-Friendly,Dinner,Everyday,Asian fusion,Ground pork,35,3.00,Kid-friendly,"Coconut Rice, Smashed Cucumber Salad",Idea
+Mini Meatloaf Muffins,Family-Friendly,Dinner,Everyday,Canadian,Ground beef,35,3.00,Kid-friendly,"Garlic Roasted Asparagus, Crispy Smashed Potatoes, Caesar Salad",Idea
+Hamburger Soup,Family-Friendly,"Lunch, Dinner","Everyday, BBQ",Canadian,Ground beef,45,2.50,"Gluten-free, Dairy-free","Oven Fries, Creamy Coleslaw",Idea
+Pizza Pasta Bake,Family-Friendly,Dinner,"Everyday, Game Day",Italian,Pepperoni,40,2.70,Kid-friendly,Caesar Salad,Idea
+Corn Dog Muffins,Family-Friendly,Dinner,Everyday,American,Hot dogs,30,1.90,Kid-friendly,"Garlic Mashed Potatoes, Lemon Garlic Green Beans, Simple Green Salad",Idea
+Pork Schnitzel with Spaetzle,Family-Friendly,Dinner,Everyday,German,Pork,40,3.60,,"Simple Green Salad, Lemon Garlic Green Beans",Idea
+Chicken Alfredo Bake,Family-Friendly,Dinner,Everyday,Italian,Chicken,45,3.40,Kid-friendly,"Lemon Herb Orzo, Garlic Roasted Asparagus, Caesar Salad",Idea
+Crunchy Taco Cups,Family-Friendly,Dinner,Everyday,Tex-Mex,Ground beef,30,2.80,Kid-friendly,"Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Sweet & Sour Meatballs,Family-Friendly,Dinner,Everyday,Canadian,Ground beef,40,3.00,"Dairy-free, Kid-friendly","Garlic Roasted Asparagus, Crispy Smashed Potatoes, Caesar Salad",Idea
+Ranch Chicken Sheet Pan,Family-Friendly,Dinner,Everyday,American,Chicken,40,3.10,"Sheet-pan, Gluten-free","Garlic Mashed Potatoes, Lemon Garlic Green Beans, Simple Green Salad",Idea
+Pepperoni Calzones,Family-Friendly,Dinner,"Everyday, Game Day",Italian,Pepperoni,40,2.60,Kid-friendly,Caesar Salad,Idea
+Tater Tot Casserole,Family-Friendly,Dinner,Everyday,American,Ground beef,50,2.90,"Gluten-free, Kid-friendly","Garlic Roasted Asparagus, Simple Green Salad",Idea
+Teriyaki Chicken Meatballs,Family-Friendly,Dinner,Everyday,Japanese,Ground chicken,35,3.20,"Dairy-free, Kid-friendly","Steamed Jasmine Rice, Miso Soup, Quick Pickled Vegetables",Idea
+Baked Chicken Nuggets with Honey Mustard,Family-Friendly,Dinner,Everyday,American,Chicken,30,2.80,Kid-friendly,"Oven Fries, Creamy Coleslaw",Idea
+Spaghetti Bolognese,Family-Friendly,Dinner,Everyday,Italian,Ground beef,60,3.10,Kid-friendly,"Garlic Bread, Caesar Salad",Idea
+Stuffed Shells with Meat Sauce,Family-Friendly,Dinner,Everyday,Italian,Ground beef,60,3.20,Kid-friendly,"Garlic Bread, Caesar Salad",Idea
+BBQ Chicken Pizza,Family-Friendly,Dinner,"Everyday, Game Day, BBQ",American,Chicken,35,3.10,Kid-friendly,Caesar Salad,Idea
+Chicken & Broccoli Rice Bake,Family-Friendly,Dinner,Everyday,American,Chicken,50,2.90,"Gluten-free, Kid-friendly","Simple Green Salad, Lemon Garlic Green Beans",Idea
+Crispy Cod Burgers with Tartar Sauce,Family-Friendly,"Lunch, Dinner","Everyday, Game Day, BBQ",Canadian,Cod,30,4.20,,"Oven Fries, Creamy Coleslaw",Idea
+Beef Enchilada Casserole,Family-Friendly,Dinner,Everyday,Tex-Mex,Ground beef,50,3.10,Kid-friendly,"Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Ham & Cheese Sliders,Family-Friendly,"Lunch, Dinner","Everyday, Game Day",American,Ham,25,2.40,Kid-friendly,"Oven Fries, Creamy Coleslaw",Idea
+Cheesy Potato & Ham Soup,Family-Friendly,"Lunch, Dinner",Everyday,Canadian,Ham,40,2.30,Gluten-free,"Garlic Bread, Simple Green Salad",Idea
+Lemon Chicken Orzo Soup,Calorie-Smart,"Lunch, Dinner",Everyday,Greek,Chicken,35,2.80,Dairy-free,"Greek Salad, Hummus & Warm Pita",Idea
+Grilled Tilapia with Mango Salsa,Calorie-Smart,Dinner,"Everyday, BBQ",Caribbean,Tilapia,25,4.10,"Gluten-free, Dairy-free","Coconut Rice, Simple Green Salad",Idea
+Turkey Zucchini Skillet,Calorie-Smart,Dinner,Everyday,Mexican,Ground turkey,25,3.30,"One-pan, Gluten-free, Low-carb","Cilantro Lime Rice, Refried Black Beans, Pico de Gallo & Guacamole",Idea
+Shrimp & Broccoli Stir-Fry,Calorie-Smart,Dinner,Everyday,Chinese,Shrimp,20,4.80,Dairy-free,"Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Greek Turkey Meatball Bowls,Calorie-Smart,"Lunch, Dinner",Everyday,Greek,Ground turkey,35,3.80,,"Greek Salad, Hummus & Warm Pita",Idea
+Chicken Pho,Calorie-Smart,"Lunch, Dinner",Everyday,Vietnamese,Chicken,40,3.20,"Gluten-free, Dairy-free","Smashed Cucumber Salad, Vegetable Spring Rolls",Idea
+Soy Ginger Tuna Steaks,Calorie-Smart,Dinner,Everyday,Japanese,Tuna,20,7.40,Dairy-free,"Steamed Jasmine Rice, Miso Soup, Quick Pickled Vegetables",Idea
+Southwest Chicken Quinoa Salad,Calorie-Smart,"Lunch, Dinner",Everyday,Tex-Mex,Chicken,25,3.90,Gluten-free,"Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Lentil & Spinach Stew,Calorie-Smart,Dinner,Everyday,Mediterranean,Lentils,40,1.60,"Vegan, Gluten-free",Hummus & Warm Pita,Idea
+Parmesan Crusted Haddock,Calorie-Smart,Dinner,Everyday,Canadian,Haddock,25,4.90,,"Garlic Roasted Asparagus, Wild Rice Pilaf, Lemon Garlic Green Beans",Idea
+Chicken Kebabs with Herb Yogurt,Calorie-Smart,Dinner,"Everyday, BBQ",Middle Eastern,Chicken,35,3.90,Gluten-free,"Lemon Roasted Greek Potatoes, Greek Salad, Hummus & Warm Pita",Idea
+Stuffed Zucchini Boats,Calorie-Smart,Dinner,Everyday,Italian,Ground turkey,40,3.30,"Gluten-free, Low-carb","Garlic Bread, Caesar Salad",Idea
+Hot & Sour Soup with Tofu,Calorie-Smart,"Lunch, Dinner",Everyday,Chinese,Tofu,30,2.10,"Vegan, Spicy","Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Asian Chopped Chicken Salad,Calorie-Smart,"Lunch, Dinner",Everyday,Asian fusion,Chicken,20,3.70,Dairy-free,"Coconut Rice, Smashed Cucumber Salad",Idea
+Pork Souvlaki Skewers,Calorie-Smart,Dinner,"Everyday, BBQ",Greek,Pork,35,3.60,Gluten-free,"Lemon Roasted Greek Potatoes, Greek Salad, Hummus & Warm Pita",Idea
+Chicken Enchilada Soup,Calorie-Smart,"Lunch, Dinner",Everyday,Mexican,Chicken,35,3.00,Gluten-free,"Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Baked Salmon with Dill Yogurt,Calorie-Smart,Dinner,Everyday,Canadian,Salmon,25,6.20,Gluten-free,"Garlic Roasted Asparagus, Wild Rice Pilaf, Lemon Garlic Green Beans",Idea
+Thai Peanut Chicken Zoodles,Calorie-Smart,Dinner,Everyday,Thai,Chicken,25,3.80,"Gluten-free, Dairy-free, Low-carb","Coconut Rice, Smashed Cucumber Salad",Idea
+Spicy Shrimp Lettuce Tacos,Calorie-Smart,"Lunch, Dinner",Everyday,Mexican,Shrimp,20,5.00,"Gluten-free, Low-carb, Spicy","Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Chicken Florentine Skillet,Calorie-Smart,Dinner,Everyday,Italian,Chicken,25,4.00,"One-pan, Gluten-free, Low-carb","Lemon Herb Orzo, Garlic Roasted Asparagus, Caesar Salad",Idea
+Tandoori Chicken with Kachumber Salad,Calorie-Smart,"Lunch, Dinner",Everyday,Indian,Chicken,40,3.50,Gluten-free,"Garlic Naan, Cumin Basmati Rice, Cucumber Raita",Idea
+Moroccan Chicken with Cauliflower Couscous,Calorie-Smart,Dinner,Everyday,Moroccan,Chicken,35,3.80,"Gluten-free, Dairy-free, Low-carb","Herbed Couscous, Roasted Cauliflower with Tahini",Idea
+Trout with Warm Lentil Salad,Calorie-Smart,"Lunch, Dinner",Everyday,French,Trout,30,5.60,"Gluten-free, Dairy-free","Garlic Roasted Asparagus, Wild Rice Pilaf, Lemon Garlic Green Beans",Idea
+Chicken with Creamy Garlic Mushrooms,Low-Carb / Keto,Dinner,Everyday,French,Chicken,30,3.80,"Gluten-free, Low-carb","Roasted Broccoli with Parmesan, Cauliflower Mash",Idea
+Carnitas Lettuce Wraps,Low-Carb / Keto,"Lunch, Dinner",Everyday,Mexican,Pork,180,3.30,"Gluten-free, Dairy-free, Low-carb","Pico de Gallo & Guacamole, Simple Green Salad",Idea
+Steak Fajita Bowls (No Rice),Low-Carb / Keto,"Lunch, Dinner",Everyday,Tex-Mex,Beef,25,6.10,"Gluten-free, Low-carb","Pico de Gallo & Guacamole, Simple Green Salad",Idea
+No-Bean Keto Chili,Low-Carb / Keto,Dinner,Everyday,American,Ground beef,45,3.40,"Gluten-free, Dairy-free, Low-carb","Cornbread, Simple Green Salad",Idea
+Lemon Butter Cod with Spinach,Low-Carb / Keto,Dinner,Everyday,French,Cod,20,5.60,"Gluten-free, Low-carb","Garlic Roasted Asparagus, Garlic Parmesan Zucchini",Idea
+Bacon Cheeseburger Casserole,Low-Carb / Keto,"Lunch, Dinner","Everyday, BBQ",American,Ground beef,40,3.60,"Gluten-free, Low-carb","Oven Fries, Creamy Coleslaw",Idea
+Chicken Parmesan Meatballs,Low-Carb / Keto,Dinner,Everyday,Italian,Ground chicken,35,3.70,"Gluten-free, Low-carb","Roasted Broccoli with Parmesan, Garlic Parmesan Zucchini, Arugula Salad with Lemon & Parmesan",Idea
+Chicken Pot Pie Bowls (No Crust),Low-Carb / Keto,"Lunch, Dinner",Everyday,Canadian,Chicken,35,3.90,"Gluten-free, Low-carb","Roasted Broccoli with Parmesan, Cauliflower Mash",Idea
+Shrimp Alfredo with Broccoli,Low-Carb / Keto,Dinner,Everyday,Italian,Shrimp,25,5.30,"Gluten-free, Low-carb","Roasted Broccoli with Parmesan, Garlic Parmesan Zucchini, Arugula Salad with Lemon & Parmesan",Idea
+Pesto Salmon,Low-Carb / Keto,Dinner,Everyday,Italian,Salmon,20,6.80,"Gluten-free, Low-carb","Roasted Broccoli with Parmesan, Garlic Parmesan Zucchini, Arugula Salad with Lemon & Parmesan",Idea
+Korean Beef Lettuce Wraps,Low-Carb / Keto,"Lunch, Dinner",Everyday,Korean,Ground beef,20,3.90,"Gluten-free, Dairy-free, Low-carb","Kimchi Cucumber Salad, Garlic Bok Choy",Idea
+Spinach & Feta Stuffed Pork Tenderloin,Low-Carb / Keto,Dinner,Everyday,Greek,Pork,45,4.70,"Gluten-free, Low-carb","Greek Salad, Roasted Cauliflower with Tahini",Idea
+Crumbless Eggplant Parmesan,Low-Carb / Keto,Dinner,Everyday,Italian,None,50,3.20,"Vegetarian, Gluten-free, Low-carb","Roasted Broccoli with Parmesan, Garlic Parmesan Zucchini, Arugula Salad with Lemon & Parmesan",Idea
+Pork Rind Crusted Fried Chicken,Low-Carb / Keto,Dinner,"Everyday, Game Day",American,Chicken,40,3.60,"Gluten-free, Low-carb","Oven Fries, Creamy Coleslaw",Idea
+Greek Lamb Burgers with Feta,Low-Carb / Keto,"Lunch, Dinner","Everyday, Game Day, BBQ",Greek,Ground lamb,25,5.40,"Gluten-free, Low-carb","Greek Salad, Roasted Cauliflower with Tahini",Idea
+Creamy Cajun Chicken,Low-Carb / Keto,Dinner,Everyday,Cajun,Chicken,25,3.90,"Gluten-free, Low-carb, Spicy","Roasted Broccoli with Parmesan, Cauliflower Mash",Idea
+Spinach Artichoke Stuffed Chicken,Low-Carb / Keto,Dinner,Everyday,American,Chicken,40,4.20,"Gluten-free, Low-carb","Roasted Broccoli with Parmesan, Cauliflower Mash",Idea
+Keto Beef & Broccoli,Low-Carb / Keto,Dinner,Everyday,Chinese,Beef,20,5.20,"Gluten-free, Dairy-free, Low-carb","Garlic Bok Choy, Smashed Cucumber Salad",Idea
+Mussels in Garlic Cream,Low-Carb / Keto,Dinner,Everyday,French,Mussels,20,5.50,"Gluten-free, Low-carb","Garlic Roasted Asparagus, Garlic Parmesan Zucchini",Idea
+Chicken Tikka Cauliflower Bowls,Low-Carb / Keto,"Lunch, Dinner",Everyday,Indian,Chicken,35,3.80,"Gluten-free, Low-carb","Cucumber Raita, Kachumber Salad",Idea
+Lasagna Stuffed Peppers,Low-Carb / Keto,Dinner,Everyday,Italian,Ground beef,45,3.90,"Gluten-free, Low-carb","Roasted Broccoli with Parmesan, Garlic Parmesan Zucchini, Arugula Salad with Lemon & Parmesan",Idea
+Pork Chile Verde,Low-Carb / Keto,Dinner,Everyday,Mexican,Pork,120,3.80,"Gluten-free, Dairy-free, Low-carb","Pico de Gallo & Guacamole, Simple Green Salad",Idea
+Halloumi & Veggie Skewers,Low-Carb / Keto,Dinner,"Everyday, BBQ",Mediterranean,Halloumi,25,3.90,"Vegetarian, Gluten-free, Low-carb","Greek Salad, Roasted Cauliflower with Tahini",Idea
+Butter Chickpeas,Plant-Based,Dinner,Everyday,Indian,Chickpeas,30,1.90,"Vegan, Gluten-free",Cumin Basmati Rice,Idea
+Tofu Pho,Plant-Based,"Lunch, Dinner",Everyday,Vietnamese,Tofu,40,2.60,"Vegan, Gluten-free","Smashed Cucumber Salad, Vegetable Spring Rolls",Idea
+Lentil Tacos,Plant-Based,"Lunch, Dinner",Everyday,Mexican,Lentils,30,1.80,"Vegan, Gluten-free",Pico de Gallo & Guacamole,Idea
+Vegan Lasagna with Cashew Ricotta,Plant-Based,Dinner,Everyday,Italian,None,75,3.10,Vegan,Simple Green Salad,Idea
+Tofu Tikka Masala,Plant-Based,Dinner,Everyday,Indian,Tofu,35,2.60,"Vegan, Gluten-free",Cumin Basmati Rice,Idea
+Black Bean Stuffed Sweet Potatoes,Plant-Based,Dinner,Everyday,Mexican,Beans,50,1.90,"Vegan, Gluten-free",Pico de Gallo & Guacamole,Idea
+Kung Pao Tofu,Plant-Based,Dinner,Everyday,Chinese,Tofu,25,2.50,"Vegan, Spicy","Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Chickpea Noodle Soup,Plant-Based,"Lunch, Dinner",Everyday,Canadian,Chickpeas,35,1.60,Vegan,Simple Green Salad,Idea
+Mushroom Bourguignon,Plant-Based,Dinner,Everyday,French,Mushroom,60,3.20,"Vegan, Gluten-free","Creamy Polenta, Simple Green Salad",Idea
+Sofritas Burrito Bowls,Plant-Based,"Lunch, Dinner",Everyday,Mexican,Tofu,30,2.70,"Vegan, Gluten-free",Pico de Gallo & Guacamole,Idea
+Thai Green Curry with Vegetables,Plant-Based,Dinner,Everyday,Thai,Tofu,30,2.80,"Vegan, Gluten-free, Spicy","Coconut Rice, Smashed Cucumber Salad",Idea
+Spaghetti with Lentil Meatballs,Plant-Based,Dinner,Everyday,Italian,Lentils,45,2.20,Vegan,Simple Green Salad,Idea
+Butternut Squash Mac & Cheese,Plant-Based,Dinner,Everyday,American,None,35,2.00,"Vegan, Kid-friendly","Simple Green Salad, Lemon Garlic Green Beans",Idea
+Misir Wat (Spiced Red Lentils),Plant-Based,Dinner,Everyday,Ethiopian,Lentils,45,1.50,"Vegan, Gluten-free, Spicy",Simple Green Salad,Idea
+Tempeh Tacos with Pineapple Salsa,Plant-Based,"Lunch, Dinner",Everyday,Mexican,Tempeh,25,3.10,"Vegan, Gluten-free",Pico de Gallo & Guacamole,Idea
+Vegan Jambalaya,Plant-Based,Dinner,Everyday,Cajun,Beans,45,2.30,"Vegan, Gluten-free, Spicy",Simple Green Salad,Idea
+Aloo Gobi,Plant-Based,Dinner,Everyday,Indian,None,35,1.40,"Vegan, Gluten-free",Cumin Basmati Rice,Idea
+Miso Ramen with Tofu,Plant-Based,"Lunch, Dinner",Everyday,Japanese,Tofu,35,2.80,Vegan,"Miso Soup, Edamame with Sea Salt",Idea
+White Bean & Kale Stew,Plant-Based,Dinner,Everyday,Italian,Beans,35,1.70,"Vegan, Gluten-free",Simple Green Salad,Idea
+Quinoa & Lentil Stuffed Peppers,Plant-Based,Dinner,Everyday,Mediterranean,Lentils,50,2.30,"Vegan, Gluten-free",Hummus & Warm Pita,Idea
+Tofu Vegetable Fried Rice,Plant-Based,Dinner,Everyday,Chinese,Tofu,20,1.90,Vegan,"Garlic Bok Choy, Smashed Cucumber Salad",Idea
+Saag Tofu,Plant-Based,Dinner,Everyday,Indian,Tofu,30,2.50,"Vegan, Gluten-free",Cumin Basmati Rice,Idea
+Cauliflower Steaks with Chimichurri,Plant-Based,Dinner,"Everyday, BBQ",Argentinian,None,35,2.40,"Vegan, Gluten-free",Simple Green Salad,Idea
+Arroz con Pollo,Gluten-Free,Dinner,Everyday,Spanish,Chicken,50,2.90,"Gluten-free, Dairy-free",Simple Green Salad,Idea
+Lemon Rosemary Roast Chicken,Gluten-Free,Dinner,Everyday,Canadian,Chicken,80,3.20,"Gluten-free, Dairy-free","Garlic Mashed Potatoes, Lemon Garlic Green Beans, Simple Green Salad",Idea
+Pork Pozole,Gluten-Free,Dinner,Everyday,Mexican,Pork,90,3.10,"Gluten-free, Dairy-free","Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Chicken Satay with Peanut Sauce,Gluten-Free,Dinner,Everyday,Indonesian,Chicken,35,3.60,"Gluten-free, Dairy-free","Coconut Rice, Smashed Cucumber Salad",Idea
+Salmon Niçoise Salad,Gluten-Free,"Lunch, Dinner",Everyday,French,Salmon,30,6.40,"Gluten-free, Dairy-free","Garlic Roasted Asparagus, Wild Rice Pilaf, Lemon Garlic Green Beans",Idea
+Moroccan Lamb Tagine,Gluten-Free,Dinner,Everyday,Moroccan,Lamb,120,6.40,"Gluten-free, Dairy-free",Roasted Cauliflower with Tahini,Idea
+Garlic Shrimp with Saffron Rice,Gluten-Free,Dinner,Everyday,Spanish,Shrimp,30,5.20,"Gluten-free, Dairy-free",Simple Green Salad,Idea
+Beef Rendang,Gluten-Free,Dinner,Everyday,Indonesian,Beef,150,5.30,"Gluten-free, Dairy-free, Spicy","Coconut Rice, Smashed Cucumber Salad",Idea
+Chicken Cacciatore over Polenta,Gluten-Free,Dinner,Everyday,Italian,Chicken,50,3.40,"Gluten-free, Dairy-free",Caesar Salad,Idea
+Vietnamese Caramel Pork,Gluten-Free,Dinner,Everyday,Vietnamese,Pork,40,3.30,"Gluten-free, Dairy-free","Coconut Rice, Smashed Cucumber Salad",Idea
+Grilled Pork Chops with Peach Salsa,Gluten-Free,Dinner,"Everyday, BBQ",Canadian,Pork,30,4.00,"Gluten-free, Dairy-free","Maple Roasted Carrots, Garlic Mashed Potatoes, Roasted Brussels Sprouts with Bacon",Idea
+Tom Kha Gai,Gluten-Free,Dinner,Everyday,Thai,Chicken,30,3.40,"Gluten-free, Dairy-free",Smashed Cucumber Salad,Idea
+Chicken Tamale Pie,Gluten-Free,Dinner,Everyday,Tex-Mex,Chicken,55,3.10,Gluten-free,"Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Persian Saffron Chicken with Rice,Gluten-Free,Dinner,Everyday,Persian,Chicken,60,3.50,"Gluten-free, Dairy-free",Greek Salad,Idea
+Ropa Vieja,Gluten-Free,Dinner,Everyday,Cuban,Beef,150,4.60,"Gluten-free, Dairy-free","Mexican Red Rice, Simple Green Salad",Idea
+Goan Fish Curry,Gluten-Free,Dinner,Everyday,Indian,White fish,35,4.80,"Gluten-free, Dairy-free, Spicy","Cumin Basmati Rice, Cucumber Raita",Idea
+Pineapple Fried Rice,Gluten-Free,Dinner,Everyday,Thai,Shrimp,25,3.60,"Gluten-free, Dairy-free",Smashed Cucumber Salad,Idea
+Chicken Mole,Gluten-Free,Dinner,Everyday,Mexican,Chicken,90,3.60,"Gluten-free, Dairy-free","Cilantro Lime Rice, Refried Black Beans, Pico de Gallo & Guacamole",Idea
+Feijoada (Black Bean & Pork Stew),Gluten-Free,Dinner,Everyday,Brazilian,Pork,180,3.90,"Gluten-free, Dairy-free",Simple Green Salad,Idea
+Hainanese Chicken Rice,Gluten-Free,Dinner,Everyday,Singaporean,Chicken,60,3.20,"Gluten-free, Dairy-free",Smashed Cucumber Salad,Idea
+Bibimbap,Gluten-Free,Dinner,Everyday,Korean,Beef,40,4.20,"Gluten-free, Dairy-free","Steamed Jasmine Rice, Quick Pickled Vegetables, Kimchi Cucumber Salad",Idea
+Ceviche Tostadas,Gluten-Free,"Lunch, Dinner",Everyday,Peruvian,White fish,30,5.20,"Gluten-free, Dairy-free",Simple Green Salad,Idea
+Chicken Tagine with Olives & Lemon,Gluten-Free,Dinner,Everyday,Moroccan,Chicken,60,3.70,"Gluten-free, Dairy-free",Roasted Cauliflower with Tahini,Idea
+Beef Bourguignon,Restaurant-Style,Dinner,Date Night,French,Beef,180,7.20,Dairy-free,"Garlic Mashed Potatoes, Glazed Snap Peas",Idea
+Chicken Kyiv,Restaurant-Style,Dinner,Date Night,Ukrainian,Chicken,50,4.30,,"Garlic Mashed Potatoes, Lemon Garlic Green Beans, Simple Green Salad",Idea
+Lake Superior Whitefish with Lemon Caper Butter,Restaurant-Style,Dinner,Date Night,Canadian,Whitefish,25,6.40,Gluten-free,"Garlic Roasted Asparagus, Wild Rice Pilaf, Lemon Garlic Green Beans",Idea
+Herb-Crusted Rack of Lamb,Restaurant-Style,Dinner,Date Night,French,Lamb,45,14.00,,"Garlic Roasted Asparagus, Garlic Mashed Potatoes, Maple Roasted Carrots",Idea
+Lobster Rolls,Restaurant-Style,"Lunch, Dinner",Date Night,Canadian,Lobster,20,13.50,,"Oven Fries, Creamy Coleslaw",Idea
+Bouillabaisse,Restaurant-Style,Dinner,Date Night,French,Mixed seafood,60,10.20,"Gluten-free, Dairy-free","Garlic Roasted Asparagus, Wild Rice Pilaf, Lemon Garlic Green Beans",Idea
+Duck Confit with Lentils,Restaurant-Style,Dinner,Date Night,French,Duck,180,10.80,"Gluten-free, Dairy-free","Garlic Roasted Asparagus, Garlic Mashed Potatoes, Maple Roasted Carrots",Idea
+Filet Mignon with Red Wine Jus,Restaurant-Style,Dinner,Date Night,French,Beef,35,15.00,Gluten-free,"Garlic Roasted Asparagus, Crispy Smashed Potatoes, Caesar Salad",Idea
+Chicken Supreme with Mushroom Cream,Restaurant-Style,Dinner,Date Night,French,Chicken,40,5.40,Gluten-free,"Garlic Mashed Potatoes, Lemon Garlic Green Beans, Simple Green Salad",Idea
+Cacio e Pepe,Restaurant-Style,Dinner,Date Night,Italian,None,20,2.60,Vegetarian,"Garlic Bread, Caesar Salad",Idea
+Short Rib Ragù Pappardelle,Restaurant-Style,Dinner,Date Night,Italian,Beef,180,7.80,,"Garlic Bread, Caesar Salad",Idea
+Peking-Style Duck Pancakes,Restaurant-Style,Dinner,Date Night,Chinese,Duck,120,9.80,Dairy-free,"Garlic Bok Choy, Smashed Cucumber Salad",Idea
+Spaghetti alle Vongole,Restaurant-Style,Dinner,Date Night,Italian,Clams,25,6.20,Dairy-free,"Garlic Bread, Caesar Salad",Idea
+Butter-Poached Lobster Tails,Restaurant-Style,Dinner,Date Night,American,Lobster,30,16.00,Gluten-free,"Garlic Roasted Asparagus, Wild Rice Pilaf, Lemon Garlic Green Beans",Idea
+Porchetta-Style Pork Roast,Restaurant-Style,Dinner,Date Night,Italian,Pork,150,6.20,"Gluten-free, Dairy-free","Lemon Herb Orzo, Garlic Roasted Asparagus, Caesar Salad",Idea
+Salmon en Papillote,Restaurant-Style,Dinner,Date Night,French,Salmon,30,7.00,"Gluten-free, Dairy-free","Garlic Roasted Asparagus, Wild Rice Pilaf, Lemon Garlic Green Beans",Idea
+Bistecca with Arugula & Parmesan,Restaurant-Style,Dinner,Date Night,Italian,Beef,30,11.50,Gluten-free,"Lemon Herb Orzo, Garlic Roasted Asparagus, Caesar Salad",Idea
+Gnocchi alla Sorrentina,Restaurant-Style,Dinner,Date Night,Italian,None,35,3.40,Vegetarian,"Garlic Bread, Caesar Salad",Idea
+Shrimp Étouffée,Restaurant-Style,Dinner,Date Night,Cajun,Shrimp,50,6.10,Spicy,"Cornbread, Creamy Coleslaw",Idea
+Pork Belly Bao Buns,Restaurant-Style,Dinner,Date Night,Taiwanese,Pork,150,4.90,Dairy-free,"Garlic Bok Choy, Smashed Cucumber Salad",Idea
+Lobster Ravioli in Tomato Cream,Restaurant-Style,Dinner,Date Night,Italian,Lobster,35,11.20,,"Garlic Bread, Caesar Salad",Idea
+Venison Medallions with Blueberry Sauce,Restaurant-Style,Dinner,Date Night,Canadian,Venison,35,12.00,Gluten-free,"Garlic Roasted Asparagus, Simple Green Salad",Idea
+Mushroom Wellington,Restaurant-Style,Dinner,Date Night,British,Mushroom,75,4.60,Vegetarian,"Garlic Mashed Potatoes, Lemon Garlic Green Beans, Simple Green Salad",Idea
+Beef Burrito Freezer Pack,Meal Prep,"Lunch, Dinner",Everyday,Mexican,Ground beef,45,2.40,,"Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Chicken Shawarma Prep Bowls,Meal Prep,"Lunch, Dinner",Everyday,Middle Eastern,Chicken,45,3.30,Gluten-free,"Greek Salad, Hummus & Warm Pita",Idea
+Slow Cooker Beef Stew,Meal Prep,"Lunch, Dinner",Everyday,Canadian,Beef,480,3.90,"Gluten-free, Dairy-free","Garlic Bread, Simple Green Salad",Idea
+Turkey Meatballs with Rice & Broccoli,Meal Prep,"Lunch, Dinner",Everyday,Italian,Ground turkey,40,3.20,Dairy-free,"Garlic Bread, Caesar Salad",Idea
+Freezer Chicken Enchiladas,Meal Prep,"Lunch, Dinner",Everyday,Mexican,Chicken,50,2.80,,"Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Slow Cooker Butter Chicken,Meal Prep,"Lunch, Dinner",Everyday,Indian,Chicken,300,3.00,Gluten-free,"Garlic Naan, Cumin Basmati Rice, Cucumber Raita",Idea
+Instant Pot Chicken Burrito Bowls,Meal Prep,"Lunch, Dinner",Everyday,Mexican,Chicken,35,2.90,Gluten-free,"Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Steak & Sweet Potato Prep Boxes,Meal Prep,"Lunch, Dinner","Everyday, Lunchbox",Canadian,Beef,40,5.10,"Gluten-free, Dairy-free","Garlic Roasted Asparagus, Simple Green Salad",Idea
+Gochujang Chicken Prep Bowls,Meal Prep,"Lunch, Dinner",Everyday,Korean,Chicken,40,3.30,"Dairy-free, Spicy","Quick Pickled Vegetables, Kimchi Cucumber Salad",Idea
+Mediterranean Chickpea Salad Jars,Meal Prep,"Lunch, Dinner","Everyday, Lunchbox",Mediterranean,Chickpeas,20,2.00,"Vegan, Gluten-free","Lemon Roasted Greek Potatoes, Hummus & Warm Pita",Idea
+Individual Freezer Shepherd's Pies,Meal Prep,"Lunch, Dinner",Everyday,British,Ground beef,75,3.00,Gluten-free,"Garlic Roasted Asparagus, Simple Green Salad",Idea
+Slow Cooker Honey Garlic Chicken,Meal Prep,"Lunch, Dinner",Everyday,Asian fusion,Chicken,300,2.80,Dairy-free,"Coconut Rice, Smashed Cucumber Salad",Idea
+Chicken Fajita Freezer Kits,Meal Prep,"Lunch, Dinner",Everyday,Tex-Mex,Chicken,20,2.90,"Gluten-free, Dairy-free","Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Slow Cooker Salsa Verde Pork,Meal Prep,"Lunch, Dinner",Everyday,Mexican,Pork,360,3.20,"Gluten-free, Dairy-free","Cilantro Lime Rice, Refried Black Beans, Pico de Gallo & Guacamole",Idea
+Freezer Breakfast Sandwiches,Meal Prep,Breakfast,"Everyday, Lunchbox",Canadian,Eggs,40,1.60,,,Idea
+Chicken & Veggie Quinoa Prep Bowls,Meal Prep,"Lunch, Dinner",Everyday,Fusion,Chicken,40,3.30,"Gluten-free, Dairy-free","Simple Green Salad, Lemon Garlic Green Beans",Idea
+Baked Falafel Prep Boxes,Meal Prep,"Lunch, Dinner","Everyday, Lunchbox",Middle Eastern,Chickpeas,45,2.10,Vegan,"Lemon Roasted Greek Potatoes, Hummus & Warm Pita",Idea
+Mini Freezer Chicken Pot Pies,Meal Prep,"Lunch, Dinner",Everyday,Canadian,Chicken,70,3.00,,"Simple Green Salad, Lemon Garlic Green Beans",Idea
+Slow Cooker Italian Beef Sandwiches,Meal Prep,"Lunch, Dinner","Everyday, Lunchbox",American,Beef,480,4.10,,"Oven Fries, Creamy Coleslaw",Idea
+Protein Snack Boxes,Meal Prep,Lunch,Lunchbox,Canadian,Eggs,20,3.20,Gluten-free,,Idea
+Sausage & Lentil Soup,Meal Prep,"Lunch, Dinner",Everyday,Italian,Pork sausage,50,2.10,"Gluten-free, Dairy-free","Garlic Bread, Arugula Salad with Lemon & Parmesan",Idea
+Lemon Pepper Salmon Prep Boxes,Meal Prep,"Lunch, Dinner","Everyday, Lunchbox",Canadian,Salmon,30,5.60,"Gluten-free, Dairy-free","Garlic Roasted Asparagus, Wild Rice Pilaf, Lemon Garlic Green Beans",Idea
+Freezer Cabbage Rolls,Meal Prep,"Lunch, Dinner",Everyday,Ukrainian,Ground beef,120,2.60,Gluten-free,"Oven Fries, Creamy Coleslaw",Idea
+Szechuan Beef,Takeout Fakeout,Dinner,Everyday,Chinese,Beef,25,4.80,"Dairy-free, Spicy","Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Honey Garlic Ribs,Takeout Fakeout,Dinner,"Everyday, Game Day, BBQ",Chinese,Pork,90,4.60,Dairy-free,"Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Chicken Chow Mein,Takeout Fakeout,Dinner,Everyday,Chinese,Chicken,25,3.10,Dairy-free,"Garlic Bok Choy, Smashed Cucumber Salad",Idea
+Canadian-Chinese Lemon Chicken,Takeout Fakeout,Dinner,Everyday,Chinese,Chicken,35,3.20,Dairy-free,"Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Calgary-Style Ginger Beef,Takeout Fakeout,Dinner,Everyday,Chinese,Beef,35,4.40,"Dairy-free, Spicy","Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Chicken Balls with Sweet & Sour Sauce,Takeout Fakeout,Dinner,Everyday,Chinese,Chicken,35,2.90,Dairy-free,"Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Panang Curry Chicken,Takeout Fakeout,Dinner,Everyday,Thai,Chicken,30,3.70,"Gluten-free, Dairy-free","Coconut Rice, Smashed Cucumber Salad",Idea
+Drunken Noodles (Pad Kee Mao),Takeout Fakeout,Dinner,Everyday,Thai,Chicken,25,3.40,"Dairy-free, Spicy","Smashed Cucumber Salad, Vegetable Spring Rolls",Idea
+Palak Paneer,Takeout Fakeout,Dinner,Everyday,Indian,Paneer,35,2.90,"Vegetarian, Gluten-free","Garlic Naan, Cumin Basmati Rice, Cucumber Raita",Idea
+Lamb Vindaloo,Takeout Fakeout,Dinner,Everyday,Indian,Lamb,75,6.00,"Gluten-free, Dairy-free, Spicy","Garlic Naan, Cucumber Raita",Idea
+Crunchwrap Supreme,Takeout Fakeout,"Lunch, Dinner","Everyday, Game Day",Tex-Mex,Ground beef,25,2.80,,"Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Carne Asada Burritos,Takeout Fakeout,"Lunch, Dinner",Everyday,Mexican,Beef,35,4.60,,"Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Double Bacon Cheeseburgers,Takeout Fakeout,"Lunch, Dinner","Everyday, Game Day, BBQ",American,Ground beef,25,4.60,,"Oven Fries, Creamy Coleslaw",Idea
+Buffalo Chicken Pizza,Takeout Fakeout,Dinner,"Everyday, Game Day",American,Chicken,35,3.20,Spicy,Caesar Salad,Idea
+Gyudon (Beef Rice Bowl),Takeout Fakeout,"Lunch, Dinner",Everyday,Japanese,Beef,20,4.20,Dairy-free,"Miso Soup, Edamame with Sea Salt",Idea
+California Roll Bowls,Takeout Fakeout,"Lunch, Dinner",Everyday,Japanese,Imitation crab,20,3.60,Dairy-free,"Miso Soup, Edamame with Sea Salt",Idea
+Chicken Karaage,Takeout Fakeout,Dinner,Everyday,Japanese,Chicken,35,3.00,Dairy-free,"Steamed Jasmine Rice, Miso Soup, Quick Pickled Vegetables",Idea
+Chicken Döner Kebab,Takeout Fakeout,Dinner,"Everyday, BBQ",Turkish,Chicken,40,3.30,,"Lemon Roasted Greek Potatoes, Greek Salad, Hummus & Warm Pita",Idea
+Butter Chicken Pizza,Takeout Fakeout,Dinner,"Everyday, Game Day",Fusion,Chicken,40,3.40,,Caesar Salad,Idea
+Crispy Fried Chicken Bucket,Takeout Fakeout,Dinner,"Everyday, Game Day",American,Chicken,60,3.20,,"Oven Fries, Creamy Coleslaw",Idea
+Egg Foo Young,Takeout Fakeout,Dinner,Everyday,Chinese,Eggs,25,1.90,Dairy-free,"Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Montreal Smoked Meat Sandwiches,Takeout Fakeout,"Lunch, Dinner",Everyday,Canadian,Beef,20,5.40,Dairy-free,"Oven Fries, Creamy Coleslaw",Idea
+Peri-Peri Chicken with Rice,Takeout Fakeout,Dinner,Everyday,Portuguese,Chicken,45,3.40,"Gluten-free, Dairy-free, Spicy",Simple Green Salad,Idea
+Lemon Ricotta Pancakes,Restaurant-Style,Breakfast,Brunch,Italian,None,25,1.90,Vegetarian,Fresh Fruit Salad,Idea
+Blueberry Buckwheat Pancakes,Gluten-Free,Breakfast,Everyday,Canadian,None,25,1.40,"Vegetarian, Gluten-free",,Idea
+Pumpkin Spice Pancakes,Family-Friendly,Breakfast,"Everyday, Holiday",Canadian,None,25,1.20,Vegetarian,,Idea
+Chocolate Chip Pancakes,Family-Friendly,Breakfast,Everyday,Canadian,None,20,1.10,"Vegetarian, Kid-friendly",Fresh Fruit Salad,Idea
+Dutch Baby Pancake,Restaurant-Style,Breakfast,Brunch,German,Eggs,30,1.20,Vegetarian,,Idea
+Japanese Soufflé Pancakes,Restaurant-Style,Breakfast,Brunch,Japanese,Eggs,40,1.40,Vegetarian,,Idea
+Vegan Banana Pancakes,Plant-Based,Breakfast,Everyday,Canadian,None,20,0.90,Vegan,,Idea
+Cream Cheese Keto Pancakes,Low-Carb / Keto,Breakfast,Everyday,American,Eggs,15,1.30,"Vegetarian, Gluten-free, Low-carb",,Idea
+Fried Chicken & Cornmeal Waffles,Restaurant-Style,"Breakfast, Lunch",Brunch,Southern US,Chicken,45,4.20,,Creamy Coleslaw,Idea
+Chocolate Waffles with Strawberries,Family-Friendly,Breakfast,Brunch,Belgian,None,25,1.60,"Vegetarian, Kid-friendly",,Idea
+Cheddar Chive Waffles,Quick & Easy,Breakfast,Everyday,American,Eggs,25,1.40,Vegetarian,,Idea
+Cream Cheese Stuffed French Toast,Restaurant-Style,Breakfast,Brunch,American,None,30,2.10,Vegetarian,Fresh Fruit Salad,Idea
+Brioche French Toast with Maple Syrup,Family-Friendly,Breakfast,"Everyday, Brunch",Canadian,Eggs,20,1.70,Vegetarian,,Idea
+Croque Madame,Restaurant-Style,"Breakfast, Lunch",Brunch,French,Ham,25,3.10,,Simple Green Salad,Idea
+Classic Bacon & Eggs with Toast,Quick & Easy,Breakfast,Everyday,Canadian,Pork,15,2.40,,Crispy Hash Browns,Idea
+Lumberjack Breakfast,Family-Friendly,Breakfast,"Brunch, Holiday",Canadian,Pork,35,3.60,,,Idea
+Eggs in Purgatory,Quick & Easy,Breakfast,Everyday,Italian,Eggs,20,1.60,"Vegetarian, Gluten-free, Spicy",,Idea
+Turkish Eggs (Çılbır),Restaurant-Style,Breakfast,Brunch,Turkish,Eggs,15,1.90,Vegetarian,,Idea
+Spinach & Feta Omelette,Calorie-Smart,Breakfast,Everyday,Greek,Eggs,15,1.80,"Vegetarian, Gluten-free, Low-carb",,Idea
+Cheesy Scrambled Eggs on Sourdough,Budget,Breakfast,Everyday,Canadian,Eggs,10,1.20,Vegetarian,,Idea
+Egg White Veggie Scramble,Calorie-Smart,Breakfast,Everyday,Canadian,Eggs,15,1.70,"Vegetarian, Gluten-free, Low-carb",,Idea
+Mushroom & Gruyère Omelette,Restaurant-Style,Breakfast,Brunch,French,Eggs,15,2.20,"Vegetarian, Gluten-free, Low-carb",,Idea
+Spanish Tortilla,Budget,"Breakfast, Lunch",Everyday,Spanish,Eggs,35,1.40,"Vegetarian, Gluten-free",Simple Green Salad,Idea
+Quiche Lorraine,Restaurant-Style,"Breakfast, Lunch",Brunch,French,Pork,60,2.40,,Simple Green Salad,Idea
+Broccoli Cheddar Quiche,Family-Friendly,"Breakfast, Lunch",Brunch,French,Eggs,60,1.90,Vegetarian,,Idea
+Breakfast Pizza,Family-Friendly,Breakfast,Brunch,American,Pork sausage,30,2.20,Kid-friendly,,Idea
+Biscuits & Sausage Gravy,Family-Friendly,Breakfast,Brunch,Southern US,Pork sausage,40,2.10,,,Idea
+Breakfast Burrito Bowls,Calorie-Smart,Breakfast,Everyday,Mexican,Eggs,20,2.30,Gluten-free,,Idea
+Chilaquiles Rojos,Restaurant-Style,Breakfast,Brunch,Mexican,Eggs,30,2.10,"Vegetarian, Gluten-free, Spicy",,Idea
+Migas,Quick & Easy,Breakfast,Everyday,Tex-Mex,Eggs,15,1.60,"Vegetarian, Gluten-free",,Idea
+Breakfast Enchiladas,Family-Friendly,Breakfast,Brunch,Mexican,Pork sausage,45,2.40,,,Idea
+Green Shakshuka,Calorie-Smart,Breakfast,Everyday,Middle Eastern,Eggs,25,2.20,"Vegetarian, Gluten-free",,Idea
+Ful Medames (Fava Beans),Plant-Based,Breakfast,Everyday,Egyptian,Beans,20,1.10,"Vegan, Gluten-free",,Idea
+Japanese Breakfast Set,Restaurant-Style,Breakfast,Everyday,Japanese,Salmon,30,4.60,Dairy-free,Miso Soup,Idea
+Tamagoyaki on Rice,Quick & Easy,Breakfast,Everyday,Japanese,Eggs,15,1.20,"Vegetarian, Dairy-free",,Idea
+Korean Egg Bread (Gyeran-ppang),Family-Friendly,Breakfast,Everyday,Korean,Eggs,25,1.10,Vegetarian,,Idea
+Jianbing (Chinese Breakfast Crepe),Takeout Fakeout,Breakfast,Everyday,Chinese,Eggs,25,1.30,"Vegetarian, Dairy-free",,Idea
+Masala Omelette,Quick & Easy,Breakfast,Everyday,Indian,Eggs,15,1.30,"Vegetarian, Gluten-free, Spicy",,Idea
+Poha (Flattened Rice with Peas),Budget,Breakfast,Everyday,Indian,None,20,0.90,"Vegan, Gluten-free",,Idea
+Upma,Budget,Breakfast,Everyday,Indian,None,20,0.80,Vegan,,Idea
+Aloo Paratha with Yogurt,Budget,Breakfast,Everyday,Indian,None,40,1.10,Vegetarian,,Idea
+Rava Dosa with Coconut Chutney,Plant-Based,Breakfast,Everyday,Indian,None,35,1.20,Vegan,,Idea
+Besan Chilla (Chickpea Flour Omelette),Plant-Based,Breakfast,Everyday,Indian,Chickpeas,20,0.90,"Vegan, Gluten-free",,Idea
+Full English Breakfast,Family-Friendly,Breakfast,Brunch,British,Pork,35,4.10,,,Idea
+Irish Boxty with Eggs,Budget,Breakfast,Brunch,Irish,Eggs,35,1.40,Vegetarian,,Idea
+Croissant Breakfast Sandwiches,Quick & Easy,Breakfast,Everyday,French,Ham,15,2.60,,,Idea
+Bagel Breakfast Sandwiches,Quick & Easy,Breakfast,Everyday,Canadian,Pork,15,2.40,,,Idea
+Bacon & Egg Breakfast Grilled Cheese,Family-Friendly,Breakfast,Everyday,American,Pork,15,2.20,Kid-friendly,,Idea
+English Muffin Breakfast Pizzas,Family-Friendly,Breakfast,Everyday,American,Ham,15,1.70,Kid-friendly,,Idea
+Breakfast Sliders,Family-Friendly,Breakfast,"Brunch, Holiday",American,Ham,30,2.30,,,Idea
+Peanut Butter Banana Baked Oats,Budget,Breakfast,Everyday,Canadian,None,30,0.90,"Vegetarian, Kid-friendly",,Idea
+Savoury Oatmeal with Fried Egg,Budget,Breakfast,Everyday,Fusion,Eggs,15,0.90,Vegetarian,,Idea
+Quinoa Breakfast Bowls with Berries,Calorie-Smart,Breakfast,Everyday,Canadian,Quinoa,20,1.80,"Vegan, Gluten-free",,Idea
+Maple Pecan Granola with Yogurt,Meal Prep,Breakfast,Everyday,Canadian,None,40,1.30,Vegetarian,,Idea
+Berry Smoothie Packs,Meal Prep,Breakfast,Everyday,Canadian,None,10,1.70,"Vegan, Gluten-free",,Idea
+Green Protein Smoothie,Calorie-Smart,Breakfast,Everyday,Canadian,None,5,2.10,"Vegetarian, Gluten-free",,Idea
+Acai Bowls,Plant-Based,Breakfast,Everyday,Brazilian,None,10,3.20,"Vegan, Gluten-free",,Idea
+Peanut Butter Banana Toast,Quick & Easy,Breakfast,Everyday,Canadian,None,5,0.80,"Vegan, Kid-friendly",,Idea
+Cottage Cheese Toast with Tomato,Calorie-Smart,Breakfast,Everyday,Canadian,None,5,1.40,Vegetarian,,Idea
+Ricotta Toast with Honey & Figs,Restaurant-Style,Breakfast,Brunch,Italian,None,10,2.20,Vegetarian,,Idea
+Mushroom Toast with Poached Egg,Restaurant-Style,Breakfast,Brunch,British,Eggs,20,2.40,Vegetarian,,Idea
+Potato & Egg Breakfast Tacos,Budget,Breakfast,Everyday,Tex-Mex,Eggs,25,1.30,"Vegetarian, Gluten-free",,Idea
+Steak & Eggs,Low-Carb / Keto,Breakfast,Brunch,American,Beef,20,6.40,"Gluten-free, Low-carb",,Idea
+Keto Breakfast Casserole,Low-Carb / Keto,Breakfast,Everyday,American,Pork sausage,45,2.40,"Gluten-free, Low-carb",,Idea
+Smoked Salmon Scrambled Eggs,Low-Carb / Keto,Breakfast,Brunch,Canadian,Smoked salmon,10,3.90,"Gluten-free, Low-carb",,Idea
+Avocado Baked Eggs,Low-Carb / Keto,Breakfast,Everyday,Mexican,Eggs,20,2.30,"Vegetarian, Gluten-free, Low-carb",,Idea
+Chaffle Breakfast Sandwiches,Low-Carb / Keto,Breakfast,Everyday,American,Pork sausage,20,2.20,"Gluten-free, Low-carb",,Idea
+Cauliflower Hash Breakfast Bowls,Low-Carb / Keto,Breakfast,Everyday,American,Pork,25,2.60,"Gluten-free, Low-carb",,Idea
+Tofu Shakshuka,Plant-Based,Breakfast,Everyday,Middle Eastern,Tofu,25,1.60,"Vegan, Gluten-free",,Idea
+Vegan Breakfast Hash,Plant-Based,Breakfast,Everyday,Canadian,Beans,30,1.40,"Vegan, Gluten-free",,Idea
+Vegan French Toast,Plant-Based,Breakfast,Brunch,Canadian,None,20,1.00,Vegan,,Idea
+Chickpea Scramble Wraps,Plant-Based,Breakfast,Everyday,Fusion,Chickpeas,15,1.30,Vegan,,Idea
+Coconut Yogurt Bowls with Mango,Plant-Based,Breakfast,Everyday,Fusion,None,5,2.20,"Vegan, Gluten-free",,Idea
+Banana Oat Pancakes,Gluten-Free,Breakfast,Everyday,Canadian,None,15,0.90,"Vegetarian, Gluten-free",,Idea
+Hash Brown Egg Nests,Gluten-Free,Breakfast,Everyday,Canadian,Eggs,30,1.10,"Vegetarian, Gluten-free",,Idea
+Sweet Potato Breakfast Hash with Sausage,Gluten-Free,Breakfast,Everyday,Canadian,Pork sausage,30,2.20,"Gluten-free, Dairy-free",,Idea
+Polenta Breakfast Bowls with Eggs,Gluten-Free,Breakfast,Everyday,Italian,Eggs,20,1.40,"Vegetarian, Gluten-free",,Idea
+Cinnamon Rice Porridge (Riisipuuro),Gluten-Free,Breakfast,"Everyday, Holiday",Finnish,None,30,0.70,"Vegetarian, Gluten-free",,Idea
+Breakfast Fried Rice,Budget,Breakfast,Everyday,Chinese,Eggs,15,1.20,"Vegetarian, Dairy-free",,Idea
+Corned Beef Hash,Budget,Breakfast,Brunch,Canadian,Beef,30,2.40,"Gluten-free, Dairy-free",,Idea
+Sausage & Egg Freezer Muffins,Meal Prep,Breakfast,Lunchbox,Canadian,Pork sausage,35,1.60,,,Idea
+Make-Ahead Breakfast Bowls,Meal Prep,Breakfast,Everyday,Canadian,Eggs,40,2.10,Gluten-free,,Idea
+Freezer Waffles,Meal Prep,Breakfast,Everyday,Canadian,None,40,0.70,"Vegetarian, Kid-friendly",,Idea
+Freezer Pancakes,Meal Prep,Breakfast,Everyday,Canadian,None,40,0.60,"Vegetarian, Kid-friendly",,Idea
+Bacon Gruyère Egg Bites,Meal Prep,Breakfast,Everyday,American,Pork,40,1.60,"Gluten-free, Low-carb",,Idea
+Yogurt Parfait Jars,Meal Prep,Breakfast,Lunchbox,Canadian,None,15,1.70,Vegetarian,,Idea
+Drive-Thru Style Egg Muffin Sandwiches,Takeout Fakeout,Breakfast,Everyday,Canadian,Pork,15,1.90,,Crispy Hash Browns,Idea
+Diner-Style Big Breakfast Platter,Takeout Fakeout,Breakfast,Brunch,Canadian,Pork,35,3.40,,,Idea
+Breakfast Crunchwrap,Takeout Fakeout,Breakfast,Everyday,Tex-Mex,Pork sausage,20,2.30,,,Idea
+Diner-Style Western Sandwich,Takeout Fakeout,"Breakfast, Lunch",Everyday,Canadian,Ham,15,2.10,,,Idea
+Café-Style Egg & Avocado Bagel,Takeout Fakeout,Breakfast,Everyday,Canadian,Eggs,10,2.40,Vegetarian,,Idea
+Eggs Florentine,Restaurant-Style,Breakfast,Brunch,French,Eggs,30,2.40,Vegetarian,,Idea
+Crab Cake Benedict,Restaurant-Style,Breakfast,Brunch,American,Crab,40,6.80,,,Idea
+Huevos Divorciados,Restaurant-Style,Breakfast,Brunch,Mexican,Eggs,25,1.90,"Vegetarian, Gluten-free, Spicy",,Idea
+Bananas Foster French Toast,Restaurant-Style,Breakfast,Brunch,American,None,25,1.90,Vegetarian,,Idea
+Sausage & Spinach Breakfast Strata,Family-Friendly,Breakfast,"Brunch, Holiday",American,Pork sausage,60,2.20,,,Idea
+Eggnog French Toast,Family-Friendly,Breakfast,Holiday,Canadian,Eggs,20,1.50,Vegetarian,,Idea
+Gingerbread Pancakes,Family-Friendly,Breakfast,Holiday,Canadian,None,25,1.10,"Vegetarian, Kid-friendly",,Idea
+Ham & Asparagus Quiche,Restaurant-Style,"Breakfast, Lunch","Brunch, Holiday",French,Ham,60,2.60,,,Idea
+Wild Blueberry Pancakes,Family-Friendly,Breakfast,Everyday,Canadian,None,25,1.30,"Vegetarian, Kid-friendly",,Idea
+Bannock with Jam,Budget,Breakfast,Everyday,Indigenous Canadian,None,30,0.50,Vegetarian,,Idea
+Mexican Breakfast Torta,Quick & Easy,Breakfast,Everyday,Mexican,Eggs,15,2.10,Vegetarian,,Idea
+Arepas with Eggs & Cheese,Gluten-Free,Breakfast,Everyday,Venezuelan,Eggs,30,1.50,"Vegetarian, Gluten-free",,Idea
+Gallo Pinto with Eggs,Gluten-Free,Breakfast,Everyday,Costa Rican,Beans,25,1.30,"Vegetarian, Gluten-free",,Idea
+Kaya Toast with Soft Eggs,Restaurant-Style,Breakfast,Everyday,Singaporean,Eggs,15,1.40,Vegetarian,,Idea
+Swedish Pancakes with Lingonberry,Family-Friendly,Breakfast,Brunch,Swedish,None,25,1.30,Vegetarian,,Idea
+Naleśniki (Polish Cheese Crepes),Family-Friendly,Breakfast,Everyday,Polish,None,30,1.40,Vegetarian,,Idea
+Syrniki (Cottage Cheese Pancakes),Family-Friendly,Breakfast,Everyday,Ukrainian,None,25,1.30,Vegetarian,,Idea
+Soft-Boiled Eggs & Soldiers,Quick & Easy,Breakfast,Everyday,British,Eggs,10,0.80,"Vegetarian, Kid-friendly",,Idea
+Breakfast Nachos,Family-Friendly,Breakfast,Brunch,Tex-Mex,Eggs,25,1.90,"Vegetarian, Gluten-free",,Idea
+Sweet Potato Toast with Almond Butter,Plant-Based,Breakfast,Everyday,Canadian,None,15,1.20,"Vegan, Gluten-free",,Idea
+Classic BLT,Quick & Easy,Lunch,Everyday,American,Pork,10,2.20,,Oven Fries,Idea
+Chicken Avocado BLT Wraps,Quick & Easy,Lunch,Lunchbox,American,Chicken,15,3.40,,,Idea
+Reuben Sandwiches,Takeout Fakeout,Lunch,Everyday,American,Beef,15,4.20,,,Idea
+Cuban Sandwiches,Takeout Fakeout,Lunch,Everyday,Cuban,Pork,20,3.80,,,Idea
+Muffuletta,Restaurant-Style,Lunch,Party,Cajun,Deli meats,20,4.10,,,Idea
+Croque Monsieur,Restaurant-Style,Lunch,Everyday,French,Ham,25,2.90,,Simple Green Salad,Idea
+Pesto Chicken Paninis,Quick & Easy,Lunch,Everyday,Italian,Chicken,15,3.30,,,Idea
+Turkey Cranberry Brie Sandwiches,Restaurant-Style,Lunch,"Everyday, Holiday",Canadian,Turkey,10,3.70,,,Idea
+Roast Beef & Horseradish Sandwiches,Quick & Easy,Lunch,Lunchbox,Canadian,Beef,10,3.90,,,Idea
+Grilled Veggie & Hummus Wraps,Plant-Based,Lunch,Lunchbox,Mediterranean,Chickpeas,20,2.30,Vegan,,Idea
+Falafel Pitas with Tahini Slaw,Plant-Based,Lunch,Everyday,Middle Eastern,Chickpeas,30,2.40,Vegan,,Idea
+Chicken Tikka Wraps,Quick & Easy,Lunch,Lunchbox,Indian,Chicken,25,3.30,,,Idea
+Thai Peanut Chicken Wraps,Quick & Easy,Lunch,Lunchbox,Thai,Chicken,20,3.30,Dairy-free,,Idea
+Spicy Tuna Wraps,Quick & Easy,Lunch,Lunchbox,Japanese,Tuna,10,2.60,"Dairy-free, Spicy",,Idea
+Hummus Turkey Pinwheels,Family-Friendly,Lunch,Lunchbox,Canadian,Turkey,10,2.10,Kid-friendly,,Idea
+PB&J Sushi Rolls,Family-Friendly,Lunch,Lunchbox,Canadian,None,5,0.60,"Vegetarian, Kid-friendly",,Idea
+Chicken Bacon Ranch Melts,Family-Friendly,Lunch,Everyday,American,Chicken,20,3.40,,,Idea
+Chicken Parm Sandwiches,Takeout Fakeout,Lunch,Everyday,Italian,Chicken,30,3.60,,,Idea
+Pulled Pork Sandwiches with Slaw,Family-Friendly,"Lunch, Dinner",BBQ,American,Pork,20,3.10,,"Oven Fries, Creamy Coleslaw",Idea
+Fried Fish Sandwiches,Takeout Fakeout,Lunch,Everyday,American,White fish,25,3.40,,Creamy Coleslaw,Idea
+Shrimp Po' Boys,Restaurant-Style,Lunch,Everyday,Cajun,Shrimp,30,5.20,Spicy,,Idea
+Crab Salad Rolls,Restaurant-Style,Lunch,Everyday,Canadian,Imitation crab,15,3.30,,,Idea
+Mediterranean Tuna Salad Sandwiches,Calorie-Smart,Lunch,Lunchbox,Mediterranean,Tuna,10,2.40,Dairy-free,,Idea
+Curry Chicken Salad Sandwiches,Quick & Easy,Lunch,Lunchbox,Fusion,Chicken,15,2.70,,,Idea
+Smoked Salmon Smørrebrød,Restaurant-Style,Lunch,Everyday,Danish,Smoked salmon,10,4.10,,,Idea
+Lemongrass Tofu Bánh Mì,Plant-Based,Lunch,Everyday,Vietnamese,Tofu,30,2.40,Vegan,,Idea
+Veggie Quesadillas,Budget,Lunch,Everyday,Mexican,Beans,15,1.60,"Vegetarian, Kid-friendly",,Idea
+Steak Sandwiches with Caramelized Onions,Restaurant-Style,"Lunch, Dinner",Everyday,American,Beef,30,6.20,,"Oven Fries, Creamy Coleslaw",Idea
+Peanut Butter Banana Wraps,Budget,Lunch,Lunchbox,Canadian,None,5,0.80,"Vegan, Kid-friendly",,Idea
+Tuna Salad Lettuce Cups,Low-Carb / Keto,Lunch,Lunchbox,American,Tuna,10,2.30,"Gluten-free, Dairy-free, Low-carb",,Idea
+BLT Lettuce Wraps,Low-Carb / Keto,Lunch,Everyday,American,Pork,10,2.40,"Gluten-free, Dairy-free, Low-carb",,Idea
+Cloud Bread Turkey Sandwiches,Low-Carb / Keto,Lunch,Lunchbox,American,Turkey,30,2.60,"Gluten-free, Low-carb",,Idea
+Egg Salad Stuffed Avocados,Low-Carb / Keto,Lunch,Everyday,American,Eggs,10,2.20,"Vegetarian, Gluten-free, Low-carb",,Idea
+Rice Paper Chicken Rolls,Gluten-Free,Lunch,Lunchbox,Vietnamese,Chicken,25,2.80,"Gluten-free, Dairy-free",,Idea
+Chicken Waldorf Salad,Calorie-Smart,Lunch,Everyday,American,Chicken,15,3.20,Gluten-free,,Idea
+Chopped Italian Salad,Quick & Easy,Lunch,Everyday,Italian,Deli meats,15,3.40,Gluten-free,,Idea
+Grilled Halloumi Salad,Restaurant-Style,Lunch,Everyday,Mediterranean,Halloumi,15,3.60,"Vegetarian, Gluten-free",,Idea
+Fattoush,Plant-Based,Lunch,Everyday,Middle Eastern,None,15,1.80,Vegan,,Idea
+Taco Salad,Family-Friendly,Lunch,Everyday,Tex-Mex,Ground beef,20,3.10,Gluten-free,,Idea
+Chef's Salad,Quick & Easy,Lunch,Everyday,American,Ham,15,3.20,"Gluten-free, Low-carb",,Idea
+Thai Beef Salad,Calorie-Smart,Lunch,Everyday,Thai,Beef,20,4.80,"Gluten-free, Dairy-free, Spicy",,Idea
+Panzanella,Budget,Lunch,"Everyday, BBQ",Italian,None,15,1.60,Vegan,,Idea
+Lentil Feta Salad,Calorie-Smart,Lunch,Lunchbox,Mediterranean,Lentils,15,1.90,"Vegetarian, Gluten-free",,Idea
+Strawberry Spinach Salad with Chicken,Calorie-Smart,Lunch,"Everyday, BBQ",Canadian,Chicken,15,3.80,Gluten-free,,Idea
+Sesame Ginger Salmon Salad,Calorie-Smart,Lunch,Everyday,Japanese,Salmon,20,5.90,"Gluten-free, Dairy-free",,Idea
+Black Bean & Corn Salad,Plant-Based,Lunch,"Lunchbox, BBQ",Mexican,Beans,15,1.30,"Vegan, Gluten-free",,Idea
+Buffalo Chicken Salad,Low-Carb / Keto,Lunch,Everyday,American,Chicken,20,3.60,"Gluten-free, Low-carb, Spicy",,Idea
+Roasted Beet & Goat Cheese Salad,Restaurant-Style,Lunch,Everyday,French,None,45,2.60,"Vegetarian, Gluten-free",,Idea
+Harvest Salad with Apples & Pecans,Gluten-Free,Lunch,"Everyday, Holiday",Canadian,None,15,2.40,"Vegetarian, Gluten-free",,Idea
+Shrimp Louie Salad,Low-Carb / Keto,Lunch,Everyday,American,Shrimp,20,5.40,"Gluten-free, Low-carb",,Idea
+Quinoa Power Salad,Plant-Based,Lunch,Lunchbox,Fusion,Quinoa,25,2.40,"Vegan, Gluten-free",,Idea
+German Potato & Bacon Salad,Budget,Lunch,BBQ,German,Pork,30,1.60,"Gluten-free, Dairy-free",,Idea
+Smoked Trout Salad,Calorie-Smart,Lunch,Everyday,Canadian,Trout,15,4.20,Gluten-free,,Idea
+Butternut Squash Soup,Plant-Based,Lunch,"Everyday, Holiday",Canadian,None,45,1.40,"Vegan, Gluten-free",Garlic Bread,Idea
+Cream of Mushroom Soup,Budget,Lunch,Everyday,French,None,35,1.60,"Vegetarian, Gluten-free",,Idea
+New England Clam Chowder,Restaurant-Style,"Lunch, Dinner",Everyday,American,Clams,45,4.10,Gluten-free,Garlic Bread,Idea
+Italian Wedding Soup,Family-Friendly,"Lunch, Dinner",Everyday,Italian,Ground beef,45,2.60,Dairy-free,Garlic Bread,Idea
+Mulligatawny Soup,Gluten-Free,"Lunch, Dinner",Everyday,Indian,Chicken,45,2.40,"Gluten-free, Dairy-free","Cumin Basmati Rice, Cucumber Raita",Idea
+Borscht,Budget,"Lunch, Dinner",Everyday,Ukrainian,Beef,90,2.00,Gluten-free,"Garlic Bread, Simple Green Salad",Idea
+Wonton Soup,Takeout Fakeout,"Lunch, Dinner",Everyday,Chinese,Ground pork,45,2.40,Dairy-free,"Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Roasted Red Pepper Soup,Plant-Based,Lunch,Everyday,Spanish,None,40,1.50,"Vegan, Gluten-free",,Idea
+Gazpacho,Plant-Based,Lunch,BBQ,Spanish,None,15,1.60,"Vegan, Gluten-free",,Idea
+Carrot Ginger Soup,Calorie-Smart,Lunch,Everyday,Canadian,None,35,1.10,"Vegan, Gluten-free",,Idea
+Turkey & Wild Rice Soup,Gluten-Free,"Lunch, Dinner","Everyday, Holiday",Canadian,Turkey,50,2.40,"Gluten-free, Dairy-free",Simple Green Salad,Idea
+Loaded Baked Potato Soup,Family-Friendly,Lunch,Everyday,American,Pork,40,1.90,Gluten-free,,Idea
+Beef Barley Soup,Budget,"Lunch, Dinner",Everyday,Canadian,Beef,90,2.30,Dairy-free,"Garlic Bread, Simple Green Salad",Idea
+Zuppa Toscana,Takeout Fakeout,"Lunch, Dinner",Everyday,Italian,Pork sausage,35,2.80,Gluten-free,"Lemon Herb Orzo, Garlic Roasted Asparagus, Caesar Salad",Idea
+Tom Yum Soup,Calorie-Smart,Lunch,Everyday,Thai,Shrimp,25,3.90,"Gluten-free, Dairy-free, Spicy",,Idea
+Pasta e Ceci,Budget,Lunch,Everyday,Italian,Chickpeas,30,1.30,Vegan,,Idea
+Caldo Verde,Budget,Lunch,Everyday,Portuguese,Pork sausage,40,1.90,"Gluten-free, Dairy-free",,Idea
+Finnish Salmon Soup (Lohikeitto),Restaurant-Style,"Lunch, Dinner",Everyday,Finnish,Salmon,35,4.80,Gluten-free,"Garlic Bread, Simple Green Salad",Idea
+Matzo Ball Soup,Family-Friendly,Lunch,Holiday,Jewish,Chicken,90,2.20,Dairy-free,,Idea
+Maritime Seafood Chowder,Restaurant-Style,"Lunch, Dinner",Everyday,Canadian,Mixed seafood,45,6.20,Gluten-free,"Garlic Bread, Simple Green Salad",Idea
+Cauliflower Cheese Soup,Low-Carb / Keto,Lunch,Everyday,British,None,30,1.70,"Vegetarian, Gluten-free, Low-carb",,Idea
+Mushroom Barley Soup,Plant-Based,Lunch,Everyday,Polish,Mushroom,60,1.50,Vegan,,Idea
+Spicy Tuna Poke Bowls,Restaurant-Style,Lunch,Everyday,Hawaiian,Tuna,20,6.40,"Dairy-free, Spicy",Edamame with Sea Salt,Idea
+Sushi Burritos,Takeout Fakeout,Lunch,Everyday,Japanese,Salmon,30,5.40,Dairy-free,,Idea
+Mediterranean Mezze Plate,Plant-Based,Lunch,Everyday,Mediterranean,Chickpeas,20,2.80,Vegetarian,,Idea
+Bulgogi Tofu Bowls,Plant-Based,Lunch,Everyday,Korean,Tofu,25,2.40,"Vegan, Gluten-free",,Idea
+Ploughman's Lunch,Quick & Easy,Lunch,Lunchbox,British,None,10,3.20,Vegetarian,,Idea
+Homemade Lunch Kit Boxes,Family-Friendly,Lunch,Lunchbox,Canadian,Deli meats,10,2.20,Kid-friendly,,Idea
+Instant Noodle Jars with Chicken,Meal Prep,Lunch,Lunchbox,Fusion,Chicken,15,1.90,Dairy-free,,Idea
+Greek Orzo Salad Jars,Meal Prep,Lunch,Lunchbox,Greek,None,25,1.70,Vegetarian,,Idea
+Chicken Caesar Pasta Salad,Meal Prep,Lunch,Lunchbox,Italian,Chicken,25,2.90,,,Idea
+Turkey & Hummus Bento Boxes,Meal Prep,Lunch,Lunchbox,Mediterranean,Turkey,15,3.10,Dairy-free,,Idea
+Taco Pasta Salad,Meal Prep,Lunch,"Lunchbox, BBQ",Tex-Mex,Ground beef,25,2.40,,,Idea
+Tuna Pasta Salad,Budget,Lunch,Lunchbox,Canadian,Tuna,20,1.50,,,Idea
+Margherita Flatbread,Quick & Easy,Lunch,Everyday,Italian,None,20,2.20,Vegetarian,Caesar Salad,Idea
+Chicken Pesto Flatbread,Quick & Easy,Lunch,Everyday,Italian,Chicken,20,3.10,,Simple Green Salad,Idea
+Mushroom & Caramelized Onion Flatbread,Restaurant-Style,Lunch,Everyday,French,Mushroom,35,2.40,Vegetarian,,Idea
+Lahmacun (Turkish Flatbread),Takeout Fakeout,Lunch,Everyday,Turkish,Ground lamb,40,2.80,Dairy-free,,Idea
+Mediterranean Naan Pizzas,Family-Friendly,Lunch,Everyday,Mediterranean,None,15,1.90,Vegetarian,,Idea
+Pita Pizzas,Family-Friendly,Lunch,Lunchbox,Italian,Pepperoni,15,1.60,Kid-friendly,,Idea
+Beef Empanadas,Takeout Fakeout,"Lunch, Dinner",Party,Argentinian,Ground beef,60,2.40,,Simple Green Salad,Idea
+Cornish Pasties,Family-Friendly,Lunch,Everyday,British,Beef,75,2.60,,,Idea
+Finnish Meat Pies (Lihapiirakka),Family-Friendly,Lunch,Everyday,Finnish,Ground beef,60,2.20,,,Idea
+Jamaican Beef Patties,Takeout Fakeout,Lunch,Everyday,Jamaican,Ground beef,60,2.20,Spicy,,Idea
+Spanakopita,Restaurant-Style,Lunch,Party,Greek,None,60,2.10,Vegetarian,Greek Salad,Idea
+Sausage Rolls,Family-Friendly,Lunch,"Party, Holiday",British,Pork sausage,40,1.80,,,Idea
+Stromboli,Family-Friendly,Lunch,Game Day,Italian,Deli meats,40,2.60,,,Idea
+Patty Melts,Takeout Fakeout,Lunch,Everyday,American,Ground beef,25,3.60,,Oven Fries,Idea
+Newfoundland Fish Cakes,Budget,"Lunch, Dinner",Everyday,Canadian,Cod,40,2.20,Dairy-free,Creamy Coleslaw,Idea
+Salmon Cakes with Lemon Aioli,Calorie-Smart,"Lunch, Dinner",Everyday,Canadian,Salmon,30,3.60,Dairy-free,Simple Green Salad,Idea
+Sweet Potato Black Bean Wraps,Plant-Based,Lunch,Lunchbox,Mexican,Beans,25,1.70,Vegan,,Idea
+Hot Turkey Sandwich with Gravy,Family-Friendly,Lunch,"Everyday, Holiday",Canadian,Turkey,20,2.90,,,Idea
+Diner-Style Hot Chicken Sandwich,Takeout Fakeout,Lunch,Everyday,Canadian,Chicken,20,2.80,,Oven Fries,Idea
+Greek Salad Wraps,Calorie-Smart,Lunch,Lunchbox,Greek,None,10,1.90,Vegetarian,,Idea
+Chicken Vermicelli Bowls (Bún Gà),Calorie-Smart,Lunch,Everyday,Vietnamese,Chicken,30,3.40,"Gluten-free, Dairy-free",,Idea
+Spam Musubi,Budget,Lunch,Lunchbox,Hawaiian,Pork,20,1.40,"Gluten-free, Dairy-free",,Idea
+Gimbap,Restaurant-Style,Lunch,Lunchbox,Korean,Beef,40,2.60,Dairy-free,,Idea
+Inari Sushi,Plant-Based,Lunch,Lunchbox,Japanese,Tofu,20,1.60,Vegan,,Idea
+Mushroom Shawarma Wraps,Plant-Based,Lunch,Everyday,Middle Eastern,Mushroom,25,2.20,Vegan,,Idea
+Sabich (Eggplant & Egg Pita),Restaurant-Style,Lunch,Everyday,Israeli,Eggs,30,2.20,Vegetarian,,Idea
+Turkey & Cheese Roll-Ups,Family-Friendly,Lunch,Lunchbox,Canadian,Turkey,5,1.70,"Gluten-free, Low-carb, Kid-friendly",,Idea
+Pizza Grilled Cheese,Family-Friendly,Lunch,Everyday,American,Pepperoni,15,1.70,Kid-friendly,,Idea
+Upgraded Instant Ramen with Egg & Greens,Budget,Lunch,Everyday,Japanese,Eggs,10,1.20,Vegetarian,,Idea
+Sopa de Fideo,Budget,Lunch,Everyday,Mexican,None,25,1.00,Vegan,,Idea
+Farro Bowls with Roasted Veg,Plant-Based,Lunch,Lunchbox,Italian,None,40,2.20,Vegan,,Idea
+Mediterranean Couscous Salad,Budget,Lunch,"Lunchbox, BBQ",Mediterranean,Chickpeas,20,1.40,Vegan,,Idea
+BBQ Chicken Salad,Family-Friendly,Lunch,"Everyday, BBQ",American,Chicken,20,3.40,Gluten-free,,Idea
+Nordic Shrimp & Egg Open Sandwiches,Restaurant-Style,Lunch,Everyday,Swedish,Shrimp,10,3.40,Dairy-free,,Idea
+Tantanmen Ramen,Restaurant-Style,"Lunch, Dinner",Everyday,Japanese,Ground pork,35,3.60,Spicy,"Miso Soup, Edamame with Sea Salt",Idea
+Udon Noodle Soup,Quick & Easy,"Lunch, Dinner",Everyday,Japanese,None,20,2.20,Vegan,"Miso Soup, Edamame with Sea Salt",Idea
+Laksa,Restaurant-Style,"Lunch, Dinner",Everyday,Malaysian,Shrimp,40,4.60,"Gluten-free, Dairy-free, Spicy","Smashed Cucumber Salad, Vegetable Spring Rolls",Idea
+Khao Soi,Restaurant-Style,"Lunch, Dinner",Everyday,Thai,Chicken,45,3.80,"Dairy-free, Spicy","Smashed Cucumber Salad, Vegetable Spring Rolls",Idea
+Dan Dan Noodles,Takeout Fakeout,"Lunch, Dinner",Everyday,Chinese,Ground pork,25,2.60,"Dairy-free, Spicy","Garlic Bok Choy, Smashed Cucumber Salad",Idea
+Zha Jiang Mian,Takeout Fakeout,"Lunch, Dinner",Everyday,Chinese,Ground pork,25,2.40,Dairy-free,"Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Cold Soba with Dipping Sauce,Calorie-Smart,Lunch,Everyday,Japanese,None,15,1.80,Vegan,,Idea
+Ham & Cheese Croissants,Quick & Easy,Lunch,Everyday,French,Ham,10,2.40,,,Idea
+Smoked Turkey & Apple Paninis,Restaurant-Style,Lunch,Everyday,Canadian,Turkey,15,3.30,,,Idea
+Buffalo Cauliflower Wraps,Plant-Based,Lunch,Everyday,American,None,30,2.00,"Vegan, Spicy",,Idea
+Tempeh BLT,Plant-Based,Lunch,Everyday,American,Tempeh,20,2.60,Vegan,,Idea
+Harira (Moroccan Lentil Soup),Plant-Based,"Lunch, Dinner",Everyday,Moroccan,Lentils,60,1.60,Vegan,"Herbed Couscous, Roasted Cauliflower with Tahini",Idea
+Velvet Chicken Corn Soup,Quick & Easy,Lunch,Everyday,Chinese,Chicken,20,1.90,"Gluten-free, Dairy-free",,Idea
+Sweet Potato & Black Bean Quesadillas,Plant-Based,Lunch,Everyday,Mexican,Beans,20,1.70,Vegetarian,,Idea
+Turkey Avocado Wraps,Calorie-Smart,Lunch,Lunchbox,Canadian,Turkey,10,3.10,Dairy-free,,Idea
+Tandoori Chicken Naan Wraps,Takeout Fakeout,Lunch,Everyday,Indian,Chicken,30,3.20,,,Idea
+Katsu Sando,Restaurant-Style,Lunch,Everyday,Japanese,Pork,30,3.40,Dairy-free,,Idea
+Japanese Egg Sando,Takeout Fakeout,Lunch,Lunchbox,Japanese,Eggs,15,1.30,Vegetarian,,Idea
+Bacon Ranch Pasta Salad,Family-Friendly,Lunch,"Lunchbox, BBQ",American,Pork,25,2.10,,,Idea
+Ham & Bean Soup,Budget,"Lunch, Dinner",Everyday,Canadian,Ham,90,1.60,"Gluten-free, Dairy-free","Garlic Bread, Simple Green Salad",Idea
+Pimento Cheese Sandwiches,Budget,Lunch,Lunchbox,Southern US,None,10,1.30,Vegetarian,,Idea
+Garlic Parmesan Chicken Cutlets,Quick & Easy,Dinner,Everyday,Italian,Chicken,25,3.50,,"Lemon Herb Orzo, Garlic Roasted Asparagus, Caesar Salad",Idea
+Hawaiian Pork Chops,Quick & Easy,Dinner,Everyday,Polynesian,Pork,25,3.80,"Gluten-free, Dairy-free","Coconut Rice, Simple Green Salad",Idea
+One-Pot Chicken Taco Pasta,Quick & Easy,Dinner,Everyday,Tex-Mex,Chicken,25,2.90,One-pan,"Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Sheet Pan Shrimp Boil,Quick & Easy,Dinner,Everyday,Cajun,Shrimp,30,5.40,"Sheet-pan, Gluten-free, Dairy-free","Cornbread, Creamy Coleslaw",Idea
+Honey Mustard Salmon,Quick & Easy,Dinner,Everyday,Canadian,Salmon,20,6.10,"Gluten-free, Dairy-free","Garlic Roasted Asparagus, Wild Rice Pilaf, Lemon Garlic Green Beans",Idea
+Pork & Snow Pea Stir-Fry,Quick & Easy,Dinner,Everyday,Chinese,Pork,20,3.40,Dairy-free,"Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Kimchi Fried Rice,Quick & Easy,Dinner,Everyday,Korean,Pork,20,2.60,"Dairy-free, Spicy","Quick Pickled Vegetables, Kimchi Cucumber Salad",Idea
+Udon Beef Stir-Fry,Quick & Easy,Dinner,Everyday,Japanese,Beef,20,4.20,Dairy-free,"Miso Soup, Edamame with Sea Salt",Idea
+Chicken Gnocchi Soup,Quick & Easy,"Lunch, Dinner",Everyday,American,Chicken,25,3.00,,"Garlic Bread, Simple Green Salad",Idea
+Shrimp Tostadas,Quick & Easy,"Lunch, Dinner",Everyday,Mexican,Shrimp,20,4.40,Gluten-free,"Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Beef Taco Skillet,Quick & Easy,Dinner,Everyday,Tex-Mex,Ground beef,20,2.90,"One-pan, Gluten-free","Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Spicy Sausage Rigatoni,Quick & Easy,Dinner,Everyday,Italian,Pork sausage,25,3.10,Spicy,"Garlic Bread, Caesar Salad",Idea
+Chicken Milanese with Arugula,Quick & Easy,Dinner,Everyday,Italian,Chicken,25,4.10,,"Lemon Herb Orzo, Garlic Roasted Asparagus, Caesar Salad",Idea
+Gochujang Pork Stir-Fry,Quick & Easy,Dinner,Everyday,Korean,Pork,20,3.60,"Dairy-free, Spicy","Steamed Jasmine Rice, Quick Pickled Vegetables, Kimchi Cucumber Salad",Idea
+Lamb Keema with Peas,Quick & Easy,Dinner,Everyday,Indian,Ground lamb,25,4.60,"Gluten-free, Dairy-free","Garlic Naan, Cumin Basmati Rice, Cucumber Raita",Idea
+Pasta Primavera,Quick & Easy,Dinner,Everyday,Italian,None,20,2.40,Vegetarian,"Garlic Bread, Caesar Salad",Idea
+Blackened Chicken Alfredo,Quick & Easy,Dinner,Everyday,Cajun,Chicken,25,3.70,Spicy,"Cornbread, Creamy Coleslaw",Idea
+Smoked Sausage & Pepper Rice Skillet,Quick & Easy,Dinner,Everyday,Cajun,Pork sausage,25,2.80,"One-pan, Gluten-free, Dairy-free","Simple Green Salad, Cornbread",Idea
+Hoisin Glazed Salmon,Quick & Easy,Dinner,Everyday,Chinese,Salmon,20,6.20,Dairy-free,"Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Skillet Ravioli Lasagna,Quick & Easy,Dinner,Everyday,Italian,Ground beef,25,3.20,One-pan,"Garlic Bread, Caesar Salad",Idea
+Sheet Pan Pierogi & Kielbasa,Quick & Easy,Dinner,Everyday,Polish,Pork sausage,30,2.70,Sheet-pan,"Simple Green Salad, Lemon Garlic Green Beans",Idea
+Firecracker Chicken,Quick & Easy,Dinner,Everyday,Asian fusion,Chicken,25,3.30,"Dairy-free, Spicy","Coconut Rice, Smashed Cucumber Salad",Idea
+Potato & Chorizo Tacos,Budget,"Lunch, Dinner",Everyday,Mexican,Pork sausage,30,1.70,Gluten-free,"Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Fried Cabbage with Bacon,Budget,Dinner,Everyday,Southern US,Pork,25,1.50,"Gluten-free, Dairy-free, Low-carb","Cornbread, Creamy Coleslaw",Idea
+Chicken & Rice Soup,Budget,"Lunch, Dinner",Everyday,Canadian,Chicken,40,1.70,"Gluten-free, Dairy-free","Garlic Bread, Simple Green Salad",Idea
+Rajma (Kidney Bean Curry),Budget,Dinner,Everyday,Indian,Beans,40,1.30,"Vegan, Gluten-free",Cumin Basmati Rice,Idea
+Ground Beef & Potato Skillet,Budget,Dinner,Everyday,Canadian,Ground beef,30,2.30,"One-pan, Gluten-free, Dairy-free","Garlic Roasted Asparagus, Simple Green Salad",Idea
+Baked BBQ Drumsticks,Budget,Dinner,"Everyday, BBQ",American,Chicken,45,1.90,"Sheet-pan, Gluten-free, Dairy-free","Garlic Mashed Potatoes, Lemon Garlic Green Beans, Simple Green Salad",Idea
+Pasta with Peas & Ham,Budget,Dinner,Everyday,Italian,Ham,20,1.80,,"Garlic Bread, Caesar Salad",Idea
+Zucchini Fritters with Yogurt Sauce,Budget,Dinner,Everyday,Greek,None,30,1.40,Vegetarian,"Lemon Roasted Greek Potatoes, Greek Salad, Hummus & Warm Pita",Idea
+Spanish Chickpea & Spinach Stew,Budget,Dinner,Everyday,Spanish,Chickpeas,30,1.30,"Vegan, Gluten-free",Simple Green Salad,Idea
+Egg Curry,Budget,Dinner,Everyday,Indian,Eggs,30,1.20,"Vegetarian, Gluten-free","Garlic Naan, Cumin Basmati Rice, Cucumber Raita",Idea
+Sardine Pasta with Lemon & Breadcrumbs,Budget,Dinner,Everyday,Italian,Sardines,20,1.60,Dairy-free,"Garlic Bread, Caesar Salad",Idea
+Polenta with Mushroom Ragù,Budget,Dinner,Everyday,Italian,Mushroom,35,1.80,"Vegan, Gluten-free",Simple Green Salad,Idea
+Beans on Toast,Budget,Dinner,Everyday,British,Beans,15,0.90,Vegetarian,Simple Green Salad,Idea
+Turkey Meatloaf,Budget,Dinner,Everyday,Canadian,Ground turkey,60,2.60,Dairy-free,"Garlic Mashed Potatoes, Lemon Garlic Green Beans, Simple Green Salad",Idea
+Cheesy Rice & Beans Skillet,Budget,Dinner,Everyday,Tex-Mex,Beans,25,1.40,"One-pan, Vegetarian, Gluten-free","Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Pancit Canton,Budget,Dinner,Everyday,Filipino,Chicken,30,2.20,Dairy-free,"Smashed Cucumber Salad, Vegetable Spring Rolls",Idea
+Arroz Caldo,Budget,Dinner,Everyday,Filipino,Chicken,45,1.60,"Gluten-free, Dairy-free","Smashed Cucumber Salad, Vegetable Spring Rolls",Idea
+Vegetable Lo Mein,Budget,Dinner,Everyday,Chinese,None,20,1.60,Vegan,"Garlic Bok Choy, Smashed Cucumber Salad",Idea
+Corned Beef & Cabbage,Budget,Dinner,Everyday,Irish,Beef,180,3.10,"Gluten-free, Dairy-free",Garlic Mashed Potatoes,Idea
+Homemade Potato Gnocchi in Marinara,Budget,Dinner,Everyday,Italian,None,60,1.30,Vegetarian,"Garlic Bread, Caesar Salad",Idea
+Black-Eyed Pea Stew,Budget,Dinner,Everyday,Southern US,Beans,40,1.40,"Vegan, Gluten-free",Simple Green Salad,Idea
+Yu Xiang Eggplant with Pork,Budget,Dinner,Everyday,Chinese,Ground pork,25,2.10,"Dairy-free, Spicy","Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Chicken Pot Pie Soup,Family-Friendly,"Lunch, Dinner",Everyday,Canadian,Chicken,40,2.70,,"Garlic Bread, Simple Green Salad",Idea
+Cheeseburger Pie,Family-Friendly,"Lunch, Dinner","Everyday, BBQ",American,Ground beef,45,2.80,Kid-friendly,"Oven Fries, Creamy Coleslaw",Idea
+Soft Chicken Tacos with Corn Salsa,Family-Friendly,"Lunch, Dinner",Everyday,Mexican,Chicken,25,3.10,"Gluten-free, Kid-friendly","Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Baked Mac & Cheese with Crispy Topping,Family-Friendly,Dinner,Everyday,American,None,45,1.80,"Vegetarian, Kid-friendly","Simple Green Salad, Lemon Garlic Green Beans",Idea
+Chicken Noodle Casserole,Family-Friendly,Dinner,Everyday,American,Chicken,45,2.50,Kid-friendly,"Simple Green Salad, Lemon Garlic Green Beans",Idea
+Hawaiian Pizza,Family-Friendly,Dinner,"Everyday, Game Day",Canadian,Ham,35,2.60,Kid-friendly,Caesar Salad,Idea
+Popcorn Shrimp with Fries,Family-Friendly,Dinner,Everyday,American,Shrimp,30,4.10,Kid-friendly,"Garlic Roasted Asparagus, Lemon Garlic Green Beans",Idea
+Sweet & Sour Chicken,Family-Friendly,Dinner,Everyday,Chinese,Chicken,30,3.00,"Dairy-free, Kid-friendly","Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Meatball Stroganoff,Family-Friendly,Dinner,Everyday,Russian,Ground beef,35,3.00,Kid-friendly,"Garlic Roasted Asparagus, Simple Green Salad",Idea
+Crispy Coated Baked Pork Chops,Family-Friendly,Dinner,Everyday,Canadian,Pork,35,3.20,Kid-friendly,"Maple Roasted Carrots, Garlic Mashed Potatoes, Roasted Brussels Sprouts with Bacon",Idea
+French Bread Pizza,Family-Friendly,Dinner,"Everyday, Game Day",American,Pepperoni,25,2.20,Kid-friendly,Caesar Salad,Idea
+Cheesy Taco Pasta,Family-Friendly,Dinner,Everyday,Tex-Mex,Ground beef,25,2.60,"One-pan, Kid-friendly","Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Classic Chicken Cordon Bleu,Family-Friendly,Dinner,Everyday,French,Chicken,45,3.80,Kid-friendly,"Garlic Mashed Potatoes, Lemon Garlic Green Beans, Simple Green Salad",Idea
+BBQ Pork Ribs,Family-Friendly,Dinner,"Everyday, Game Day, BBQ",American,Pork,180,4.80,"Gluten-free, Dairy-free","Corn on the Cob with Herb Butter, Creamy Coleslaw, Cornbread",Idea
+Spaghetti Pie,Family-Friendly,Dinner,Everyday,Italian,Ground beef,50,2.60,Kid-friendly,"Garlic Bread, Caesar Salad",Idea
+Cheesy Chicken & Rice Burritos,Family-Friendly,"Lunch, Dinner",Everyday,Tex-Mex,Chicken,30,2.70,Kid-friendly,"Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Pierogi Lasagna,Family-Friendly,Dinner,Everyday,Polish,None,60,2.10,"Vegetarian, Kid-friendly","Simple Green Salad, Lemon Garlic Green Beans",Idea
+Chicken & Mushroom Crêpes,Family-Friendly,Dinner,Everyday,French,Chicken,40,3.20,,"Simple Green Salad, Lemon Garlic Green Beans",Idea
+Cheesy Ham & Potato Casserole,Family-Friendly,Dinner,Everyday,American,Ham,60,2.40,"Gluten-free, Kid-friendly","Simple Green Salad, Lemon Garlic Green Beans",Idea
+White Chicken Chili,Family-Friendly,Dinner,Everyday,American,Chicken,45,2.90,Gluten-free,"Cornbread, Simple Green Salad",Idea
+Taco Pizza,Family-Friendly,Dinner,"Everyday, Game Day",Tex-Mex,Ground beef,35,2.80,Kid-friendly,"Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Breaded Chicken Burgers,Family-Friendly,"Lunch, Dinner","Everyday, Game Day, BBQ",Canadian,Chicken,30,3.20,Kid-friendly,"Oven Fries, Creamy Coleslaw",Idea
+Lemon Pepper Tilapia,Calorie-Smart,Dinner,Everyday,Canadian,Tilapia,20,3.90,"Gluten-free, Dairy-free","Garlic Roasted Asparagus, Wild Rice Pilaf, Lemon Garlic Green Beans",Idea
+Mexican Cauliflower Rice Bowls,Calorie-Smart,"Lunch, Dinner",Everyday,Mexican,Ground turkey,25,3.40,"Gluten-free, Low-carb","Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Pesto Shrimp Zoodles,Calorie-Smart,Dinner,Everyday,Italian,Shrimp,20,5.20,"Gluten-free, Low-carb","Lemon Herb Orzo, Garlic Roasted Asparagus, Caesar Salad",Idea
+Baked Chicken with Salsa Verde,Calorie-Smart,Dinner,Everyday,Mexican,Chicken,30,3.40,"Gluten-free, Dairy-free","Cilantro Lime Rice, Refried Black Beans, Pico de Gallo & Guacamole",Idea
+Asian Turkey Meatball Soup,Calorie-Smart,"Lunch, Dinner",Everyday,Asian fusion,Ground turkey,35,2.90,Dairy-free,"Smashed Cucumber Salad, Vegetable Spring Rolls",Idea
+Shrimp & Quinoa Stir-Fry,Calorie-Smart,Dinner,Everyday,Asian fusion,Shrimp,25,4.70,"Gluten-free, Dairy-free","Smashed Cucumber Salad, Vegetable Spring Rolls",Idea
+Herb Baked Haddock with Tomatoes,Calorie-Smart,Dinner,Everyday,Mediterranean,Haddock,25,4.80,"Gluten-free, Dairy-free","Lemon Roasted Greek Potatoes, Greek Salad, Hummus & Warm Pita",Idea
+Light Chicken & Vegetable Curry,Calorie-Smart,Dinner,Everyday,Indian,Chicken,35,3.20,"Gluten-free, Dairy-free","Garlic Naan, Cumin Basmati Rice, Cucumber Raita",Idea
+Turkey Stuffed Acorn Squash,Calorie-Smart,Dinner,Everyday,Canadian,Ground turkey,60,3.40,"Gluten-free, Dairy-free","Garlic Mashed Potatoes, Lemon Garlic Green Beans, Simple Green Salad",Idea
+Grilled Chicken with Strawberry Salsa,Calorie-Smart,Dinner,"Everyday, BBQ",Canadian,Chicken,30,3.80,"Gluten-free, Dairy-free","Garlic Mashed Potatoes, Lemon Garlic Green Beans, Simple Green Salad",Idea
+Ginger Scallion Steamed Fish,Calorie-Smart,Dinner,Everyday,Chinese,White fish,25,4.60,"Gluten-free, Dairy-free","Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Chicken Cabbage Stir-Fry,Calorie-Smart,Dinner,Everyday,Chinese,Chicken,20,2.70,"Gluten-free, Dairy-free, Low-carb","Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Veggie-Packed Turkey Bolognese,Calorie-Smart,Dinner,Everyday,Italian,Ground turkey,40,3.10,Dairy-free,"Lemon Herb Orzo, Garlic Roasted Asparagus, Caesar Salad",Idea
+Shrimp Fajita Bowls,Calorie-Smart,"Lunch, Dinner",Everyday,Tex-Mex,Shrimp,25,4.90,"Gluten-free, Dairy-free","Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Shish Tawook,Calorie-Smart,Dinner,Everyday,Lebanese,Chicken,40,3.50,Gluten-free,"Lemon Roasted Greek Potatoes, Greek Salad, Hummus & Warm Pita",Idea
+Turkey Burger Bowls,Calorie-Smart,"Lunch, Dinner","Everyday, BBQ",American,Ground turkey,25,3.30,Gluten-free,"Sweet Potato Fries, Creamy Coleslaw",Idea
+Five-Spice Pork Tenderloin,Calorie-Smart,Dinner,Everyday,Chinese,Pork,35,4.00,"Gluten-free, Dairy-free","Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Teriyaki Chicken Lettuce Wraps,Calorie-Smart,"Lunch, Dinner",Everyday,Japanese,Chicken,20,3.20,Dairy-free,"Miso Soup, Edamame with Sea Salt",Idea
+Turkey Taco Soup,Calorie-Smart,"Lunch, Dinner",Everyday,Tex-Mex,Ground turkey,30,2.80,"Gluten-free, Dairy-free","Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Lemongrass Chicken Skewers,Calorie-Smart,Dinner,"Everyday, BBQ",Vietnamese,Chicken,35,3.40,"Gluten-free, Dairy-free","Coconut Rice, Smashed Cucumber Salad",Idea
+Moroccan Spiced Salmon,Calorie-Smart,Dinner,Everyday,Moroccan,Salmon,25,6.10,"Gluten-free, Dairy-free","Herbed Couscous, Roasted Cauliflower with Tahini",Idea
+Cauliflower-Topped Shepherd's Pie,Calorie-Smart,Dinner,Everyday,British,Ground turkey,50,3.20,"Gluten-free, Low-carb","Simple Green Salad, Lemon Garlic Green Beans",Idea
+Bacon-Wrapped Pork Tenderloin,Low-Carb / Keto,Dinner,Everyday,American,Pork,45,4.60,"Gluten-free, Dairy-free, Low-carb","Roasted Brussels Sprouts with Bacon, Cauliflower Mash",Idea
+Keto Meatloaf,Low-Carb / Keto,Dinner,Everyday,American,Ground beef,60,3.40,"Gluten-free, Low-carb","Garlic Roasted Asparagus, Cauliflower Mash",Idea
+Chicken Bacon Ranch Casserole,Low-Carb / Keto,Dinner,Everyday,American,Chicken,40,3.70,"Gluten-free, Low-carb","Roasted Broccoli with Parmesan, Cauliflower Mash",Idea
+Cajun Shrimp & Cauliflower Grits,Low-Carb / Keto,Dinner,Everyday,Cajun,Shrimp,30,5.20,"Gluten-free, Low-carb, Spicy","Garlic Roasted Asparagus, Garlic Parmesan Zucchini",Idea
+Chicken Thighs with Pesto Cream,Low-Carb / Keto,Dinner,Everyday,Italian,Chicken,30,3.80,"Gluten-free, Low-carb","Roasted Broccoli with Parmesan, Garlic Parmesan Zucchini, Arugula Salad with Lemon & Parmesan",Idea
+Keto Pizza Casserole,Low-Carb / Keto,Dinner,"Everyday, Game Day",Italian,Pepperoni,35,3.20,"Gluten-free, Low-carb","Roasted Broccoli with Parmesan, Garlic Parmesan Zucchini, Arugula Salad with Lemon & Parmesan",Idea
+Beef Kebabs with Chimichurri,Low-Carb / Keto,Dinner,"Everyday, BBQ",Argentinian,Beef,30,6.20,"Gluten-free, Dairy-free, Low-carb","Garlic Roasted Asparagus, Cauliflower Mash",Idea
+Garlic Butter Pork Chops with Green Beans,Low-Carb / Keto,Dinner,Everyday,American,Pork,25,4.10,"Gluten-free, Low-carb","Roasted Brussels Sprouts with Bacon, Cauliflower Mash",Idea
+Coconut Curry Shrimp over Greens,Low-Carb / Keto,Dinner,Everyday,Thai,Shrimp,25,5.20,"Gluten-free, Dairy-free, Low-carb","Smashed Cucumber Salad, Garlic Bok Choy",Idea
+Cheese Shell Chicken Enchiladas,Low-Carb / Keto,Dinner,Everyday,Mexican,Chicken,40,3.90,"Gluten-free, Low-carb","Pico de Gallo & Guacamole, Simple Green Salad",Idea
+Grilled Salmon with Avocado Salsa,Low-Carb / Keto,Dinner,"Everyday, BBQ",Mexican,Salmon,25,7.00,"Gluten-free, Dairy-free, Low-carb","Pico de Gallo & Guacamole, Simple Green Salad",Idea
+Meatza (Meat Crust Pizza),Low-Carb / Keto,Dinner,"Everyday, Game Day",American,Ground beef,40,4.20,"Gluten-free, Low-carb",Caesar Salad,Idea
+Shirataki Noodle Stir-Fry,Low-Carb / Keto,Dinner,Everyday,Japanese,Chicken,20,3.60,"Gluten-free, Dairy-free, Low-carb","Miso Soup, Edamame with Sea Salt",Idea
+Turkey Kofta with Tahini,Low-Carb / Keto,Dinner,"Everyday, BBQ",Middle Eastern,Ground turkey,30,3.40,"Gluten-free, Dairy-free, Low-carb","Greek Salad, Roasted Cauliflower with Tahini",Idea
+Keto Gumbo,Low-Carb / Keto,Dinner,Everyday,Cajun,Pork sausage,60,4.40,"Gluten-free, Dairy-free, Low-carb, Spicy","Cornbread, Simple Green Salad",Idea
+Cabbage Rolls with Cauliflower Rice,Low-Carb / Keto,"Lunch, Dinner",Everyday,Ukrainian,Ground beef,75,3.60,"Gluten-free, Low-carb","Oven Fries, Creamy Coleslaw",Idea
+Skirt Steak with Blue Cheese Butter,Low-Carb / Keto,Dinner,Everyday,American,Beef,20,7.80,"Gluten-free, Low-carb","Garlic Roasted Asparagus, Cauliflower Mash",Idea
+Keto Chicken Marsala,Low-Carb / Keto,Dinner,Everyday,Italian,Chicken,30,4.30,"Gluten-free, Low-carb","Roasted Broccoli with Parmesan, Garlic Parmesan Zucchini, Arugula Salad with Lemon & Parmesan",Idea
+Parmesan Crusted Pork Chops,Low-Carb / Keto,Dinner,Everyday,Italian,Pork,25,3.90,"Gluten-free, Low-carb","Roasted Broccoli with Parmesan, Garlic Parmesan Zucchini, Arugula Salad with Lemon & Parmesan",Idea
+Beef & Zucchini Skillet,Low-Carb / Keto,Dinner,Everyday,Mediterranean,Ground beef,20,3.20,"One-pan, Gluten-free, Dairy-free, Low-carb","Greek Salad, Roasted Cauliflower with Tahini",Idea
+Caprese Stuffed Chicken,Low-Carb / Keto,Dinner,Everyday,Italian,Chicken,35,4.10,"Gluten-free, Low-carb","Roasted Broccoli with Parmesan, Garlic Parmesan Zucchini, Arugula Salad with Lemon & Parmesan",Idea
+Trout Amandine,Low-Carb / Keto,Dinner,Everyday,French,Trout,20,6.20,"Gluten-free, Low-carb","Garlic Roasted Asparagus, Garlic Parmesan Zucchini",Idea
+Vegan Enchiladas Verdes,Plant-Based,Dinner,Everyday,Mexican,Beans,45,2.30,"Vegan, Gluten-free",Pico de Gallo & Guacamole,Idea
+Chickpea Pot Pie,Plant-Based,Dinner,Everyday,Canadian,Chickpeas,60,2.30,Vegan,"Simple Green Salad, Lemon Garlic Green Beans",Idea
+Three-Bean Vegan Chili,Plant-Based,Dinner,Everyday,American,Beans,45,1.60,"Vegan, Gluten-free",Simple Green Salad,Idea
+Tofu Katsu Curry,Plant-Based,Dinner,Everyday,Japanese,Tofu,40,2.60,Vegan,"Steamed Jasmine Rice, Miso Soup, Quick Pickled Vegetables",Idea
+Mushroom & Bok Choy Noodles,Plant-Based,Dinner,Everyday,Chinese,Mushroom,20,2.40,Vegan,"Garlic Bok Choy, Smashed Cucumber Salad",Idea
+Vegan Pad See Ew,Plant-Based,Dinner,Everyday,Thai,Tofu,25,2.40,Vegan,"Coconut Rice, Smashed Cucumber Salad",Idea
+Seitan Gyros,Plant-Based,"Lunch, Dinner",Everyday,Greek,Seitan,30,2.90,Vegan,Lemon Roasted Greek Potatoes,Idea
+Lentil Loaf,Plant-Based,Dinner,Everyday,Canadian,Lentils,70,1.90,Vegan,"Lemon Garlic Green Beans, Simple Green Salad",Idea
+Baingan Masala (Eggplant Curry),Plant-Based,Dinner,Everyday,Indian,None,35,1.80,"Vegan, Gluten-free",Cumin Basmati Rice,Idea
+Vegan Bibimbap,Plant-Based,Dinner,Everyday,Korean,Tofu,40,2.60,"Vegan, Gluten-free","Steamed Jasmine Rice, Quick Pickled Vegetables, Kimchi Cucumber Salad",Idea
+Stuffed Portobello Mushrooms,Plant-Based,Dinner,Everyday,Italian,Mushroom,35,2.80,"Vegan, Gluten-free",Garlic Roasted Asparagus,Idea
+Lemon Pea Risotto (Vegan),Plant-Based,Dinner,Everyday,Italian,None,40,2.10,"Vegan, Gluten-free",Simple Green Salad,Idea
+General Tso's Tofu,Plant-Based,Dinner,Everyday,Chinese,Tofu,35,2.40,"Vegan, Spicy","Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Mushroom al Pastor Tacos,Plant-Based,"Lunch, Dinner",Everyday,Mexican,Mushroom,30,2.60,"Vegan, Gluten-free",Pico de Gallo & Guacamole,Idea
+Vegetable Korma (Cashew Cream),Plant-Based,Dinner,Everyday,Indian,Cashews,35,2.70,"Vegan, Gluten-free",Cumin Basmati Rice,Idea
+Chickpea Fajitas,Plant-Based,Dinner,Everyday,Tex-Mex,Chickpeas,25,1.90,"Vegan, Gluten-free",Pico de Gallo & Guacamole,Idea
+Ratatouille,Plant-Based,Dinner,Everyday,French,None,60,2.20,"Vegan, Gluten-free","Lemon Garlic Green Beans, Simple Green Salad",Idea
+Tofu Ricotta Stuffed Shells,Plant-Based,Dinner,Everyday,Italian,Tofu,60,2.30,Vegan,Simple Green Salad,Idea
+West African Peanut Stew,Plant-Based,Dinner,Everyday,West African,Peanuts,40,1.80,"Vegan, Gluten-free",Simple Green Salad,Idea
+Jackfruit Curry,Plant-Based,Dinner,Everyday,Sri Lankan,Jackfruit,40,2.70,"Vegan, Gluten-free",Cumin Basmati Rice,Idea
+Vegan Sushi Bowls,Plant-Based,"Lunch, Dinner",Everyday,Japanese,Tofu,25,2.80,Vegan,"Miso Soup, Edamame with Sea Salt",Idea
+Gnocchi with Vegan Pesto & Peas,Plant-Based,Dinner,Everyday,Italian,None,20,2.30,Vegan,Simple Green Salad,Idea
+Thai Yellow Curry Chicken,Gluten-Free,Dinner,Everyday,Thai,Chicken,30,3.50,"Gluten-free, Dairy-free","Coconut Rice, Smashed Cucumber Salad",Idea
+Korean BBQ Short Ribs (Galbi),Gluten-Free,Dinner,"Everyday, Game Day, BBQ",Korean,Beef,40,7.80,"Gluten-free, Dairy-free","Steamed Jasmine Rice, Quick Pickled Vegetables, Kimchi Cucumber Salad",Idea
+Lamb Kleftiko,Gluten-Free,Dinner,Everyday,Greek,Lamb,180,7.40,"Gluten-free, Dairy-free","Lemon Roasted Greek Potatoes, Greek Salad",Idea
+Brazilian Picanha Steak,Gluten-Free,Dinner,"Everyday, BBQ",Brazilian,Beef,30,8.20,"Gluten-free, Dairy-free","Crispy Smashed Potatoes, Simple Green Salad",Idea
+Chicken Fricassée,Gluten-Free,Dinner,Everyday,French,Chicken,50,3.40,Gluten-free,"Garlic Mashed Potatoes, Lemon Garlic Green Beans, Simple Green Salad",Idea
+Bún Chả (Grilled Pork & Noodles),Gluten-Free,Dinner,"Everyday, BBQ",Vietnamese,Pork,40,3.70,"Gluten-free, Dairy-free",Smashed Cucumber Salad,Idea
+Turmeric Chicken with Coconut Rice,Gluten-Free,Dinner,Everyday,Indian,Chicken,35,3.30,"Gluten-free, Dairy-free",Cucumber Raita,Idea
+Pernil (Puerto Rican Roast Pork),Gluten-Free,Dinner,Everyday,Puerto Rican,Pork,240,3.60,"Gluten-free, Dairy-free","Mexican Red Rice, Simple Green Salad",Idea
+Pollo Asado,Gluten-Free,Dinner,Everyday,Mexican,Chicken,45,3.10,"Gluten-free, Dairy-free","Cilantro Lime Rice, Refried Black Beans, Pico de Gallo & Guacamole",Idea
+Escovitch Fish,Gluten-Free,Dinner,Everyday,Jamaican,White fish,35,4.60,"Gluten-free, Dairy-free, Spicy","Coconut Rice, Simple Green Salad",Idea
+Doro Wat (Ethiopian Chicken Stew),Gluten-Free,Dinner,Everyday,Ethiopian,Chicken,90,3.60,"Gluten-free, Spicy",Simple Green Salad,Idea
+Shrimp Creole,Gluten-Free,Dinner,Everyday,Cajun,Shrimp,45,5.20,"Gluten-free, Dairy-free, Spicy",Creamy Coleslaw,Idea
+Chicken & Sausage Jambalaya,Gluten-Free,Dinner,Everyday,Cajun,Chicken,50,3.40,"Gluten-free, Dairy-free, Spicy",Simple Green Salad,Idea
+Saffron Risotto with Seared Shrimp,Gluten-Free,Dinner,Everyday,Italian,Shrimp,40,5.60,Gluten-free,Caesar Salad,Idea
+Kerala Beef Fry,Gluten-Free,Dinner,Everyday,Indian,Beef,60,5.10,"Gluten-free, Dairy-free, Spicy","Cumin Basmati Rice, Cucumber Raita",Idea
+Thai Basil Pork with Fried Egg,Gluten-Free,Dinner,Everyday,Thai,Ground pork,20,2.90,"Gluten-free, Dairy-free, Spicy","Coconut Rice, Smashed Cucumber Salad",Idea
+Greek Sheet Pan Chicken & Potatoes,Gluten-Free,Dinner,Everyday,Greek,Chicken,50,3.20,"Sheet-pan, Gluten-free, Dairy-free",Greek Salad,Idea
+Pollo al Ajillo (Spanish Garlic Chicken),Gluten-Free,Dinner,Everyday,Spanish,Chicken,35,3.30,"Gluten-free, Dairy-free","Crispy Smashed Potatoes, Simple Green Salad",Idea
+Blackened Catfish with Dirty Rice,Gluten-Free,Dinner,Everyday,Cajun,Catfish,40,4.40,"Gluten-free, Dairy-free, Spicy",Simple Green Salad,Idea
+Seafood Paella,Gluten-Free,Dinner,Everyday,Spanish,Mixed seafood,50,7.40,"Gluten-free, Dairy-free",Simple Green Salad,Idea
+Lamb Biryani,Gluten-Free,Dinner,Everyday,Indian,Lamb,90,6.20,Gluten-free,Cucumber Raita,Idea
+Jollof Rice with Chicken,Gluten-Free,Dinner,Everyday,West African,Chicken,60,3.10,"Gluten-free, Dairy-free, Spicy",Simple Green Salad,Idea
+Chicken Française,Restaurant-Style,Dinner,Date Night,Italian,Chicken,35,4.40,,"Lemon Herb Orzo, Garlic Roasted Asparagus, Caesar Salad",Idea
+Veal Parmesan,Restaurant-Style,Dinner,Date Night,Italian,Veal,45,7.20,,"Lemon Herb Orzo, Garlic Roasted Asparagus, Caesar Salad",Idea
+Maple Glazed Arctic Char,Restaurant-Style,Dinner,Date Night,Canadian,Arctic char,25,8.40,"Gluten-free, Dairy-free","Garlic Roasted Asparagus, Wild Rice Pilaf, Lemon Garlic Green Beans",Idea
+Seafood Risotto,Restaurant-Style,Dinner,Date Night,Italian,Mixed seafood,45,8.20,Gluten-free,"Garlic Bread, Caesar Salad",Idea
+Pork Medallions with Cider Cream,Restaurant-Style,Dinner,Date Night,French,Pork,35,5.20,Gluten-free,"Simple Green Salad, Lemon Garlic Green Beans",Idea
+Steak Diane,Restaurant-Style,Dinner,Date Night,American,Beef,30,10.40,Gluten-free,"Garlic Roasted Asparagus, Crispy Smashed Potatoes, Caesar Salad",Idea
+Lobster Thermidor,Restaurant-Style,Dinner,Date Night,French,Lobster,50,16.50,Gluten-free,"Garlic Roasted Asparagus, Wild Rice Pilaf, Lemon Garlic Green Beans",Idea
+Lobster Bisque,Restaurant-Style,Dinner,Date Night,French,Lobster,75,9.80,Gluten-free,"Garlic Bread, Simple Green Salad",Idea
+Truffle Tagliatelle,Restaurant-Style,Dinner,Date Night,Italian,None,25,5.40,Vegetarian,"Garlic Bread, Caesar Salad",Idea
+Crab Cakes with Remoulade,Restaurant-Style,Dinner,Date Night,American,Crab,35,9.20,,"Garlic Roasted Asparagus, Wild Rice Pilaf, Lemon Garlic Green Beans",Idea
+Sea Bass with Lemon Herb Butter,Restaurant-Style,Dinner,Date Night,Mediterranean,Sea bass,25,12.50,Gluten-free,"Lemon Roasted Greek Potatoes, Greek Salad, Hummus & Warm Pita",Idea
+Moules Frites,Restaurant-Style,Dinner,Date Night,Belgian,Mussels,35,6.40,,"Garlic Roasted Asparagus, Lemon Garlic Green Beans",Idea
+Bucatini all'Amatriciana,Restaurant-Style,Dinner,Date Night,Italian,Pork,30,3.60,Dairy-free,"Garlic Bread, Caesar Salad",Idea
+Spaghetti Carbonara,Restaurant-Style,Dinner,Date Night,Italian,Pork,20,3.10,,"Garlic Bread, Caesar Salad",Idea
+Eggplant Involtini,Restaurant-Style,Dinner,Date Night,Italian,None,60,3.20,"Vegetarian, Gluten-free","Lemon Herb Orzo, Garlic Roasted Asparagus, Caesar Salad",Idea
+Duck à l'Orange,Restaurant-Style,Dinner,Date Night,French,Duck,60,11.80,Gluten-free,"Garlic Roasted Asparagus, Garlic Mashed Potatoes, Maple Roasted Carrots",Idea
+Braised Lamb Shanks,Restaurant-Style,Dinner,Date Night,Mediterranean,Lamb,180,10.60,"Gluten-free, Dairy-free","Lemon Roasted Greek Potatoes, Greek Salad, Hummus & Warm Pita",Idea
+Grilled Octopus with Potatoes,Restaurant-Style,Dinner,Date Night,Greek,Octopus,90,11.00,"Gluten-free, Dairy-free","Greek Salad, Hummus & Warm Pita",Idea
+Beef Tenderloin with Mushroom Ragout,Restaurant-Style,Dinner,Date Night,French,Beef,45,13.50,Gluten-free,"Garlic Roasted Asparagus, Crispy Smashed Potatoes, Caesar Salad",Idea
+Butternut Squash Ravioli with Sage Butter,Restaurant-Style,Dinner,Date Night,Italian,None,45,4.20,Vegetarian,"Garlic Bread, Caesar Salad",Idea
+Salmon Wellington,Restaurant-Style,Dinner,Date Night,British,Salmon,60,8.60,,"Garlic Roasted Asparagus, Wild Rice Pilaf, Lemon Garlic Green Beans",Idea
+Lemon Thyme Cornish Hens,Restaurant-Style,Dinner,Date Night,French,Cornish hen,70,6.80,"Gluten-free, Dairy-free","Garlic Roasted Asparagus, Garlic Mashed Potatoes, Maple Roasted Carrots",Idea
+Slow Cooker Beef Ragù,Meal Prep,"Lunch, Dinner",Everyday,Italian,Beef,480,3.80,"Gluten-free, Dairy-free","Lemon Herb Orzo, Garlic Roasted Asparagus, Caesar Salad",Idea
+Instant Pot Pot Roast,Meal Prep,"Lunch, Dinner",Everyday,Canadian,Beef,90,4.40,"Gluten-free, Dairy-free","Garlic Roasted Asparagus, Crispy Smashed Potatoes, Caesar Salad",Idea
+Freezer Lasagna,Meal Prep,"Lunch, Dinner",Everyday,Italian,Ground beef,90,3.00,,"Garlic Bread, Caesar Salad",Idea
+Chicken & Black Bean Freezer Burritos,Meal Prep,"Lunch, Dinner",Everyday,Mexican,Chicken,45,2.30,,"Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Slow Cooker Chicken Curry,Meal Prep,"Lunch, Dinner",Everyday,Indian,Chicken,300,2.70,"Gluten-free, Dairy-free","Garlic Naan, Cumin Basmati Rice, Cucumber Raita",Idea
+Instant Pot Lentil Soup,Meal Prep,"Lunch, Dinner",Everyday,Mediterranean,Lentils,40,1.20,"Vegan, Gluten-free",Hummus & Warm Pita,Idea
+Slow Cooker BBQ Pulled Chicken,Meal Prep,"Lunch, Dinner","Everyday, BBQ",American,Chicken,300,2.60,"Gluten-free, Dairy-free","Garlic Mashed Potatoes, Lemon Garlic Green Beans, Simple Green Salad",Idea
+Teriyaki Beef Prep Bowls,Meal Prep,"Lunch, Dinner",Everyday,Japanese,Beef,35,4.20,Dairy-free,"Miso Soup, Edamame with Sea Salt",Idea
+Ground Turkey & Veggie Prep Boxes,Meal Prep,"Lunch, Dinner","Everyday, Lunchbox",Asian fusion,Ground turkey,30,2.90,"Gluten-free, Dairy-free","Coconut Rice, Smashed Cucumber Salad",Idea
+Freezer Pizza Pockets,Meal Prep,"Lunch, Dinner","Everyday, Game Day",Italian,Pepperoni,60,1.40,Kid-friendly,Caesar Salad,Idea
+Fried Rice Freezer Packs,Meal Prep,"Lunch, Dinner",Everyday,Chinese,Chicken,30,1.90,Dairy-free,"Garlic Bok Choy, Smashed Cucumber Salad",Idea
+Slow Cooker Mongolian Beef,Meal Prep,"Lunch, Dinner",Everyday,Chinese,Beef,300,4.30,Dairy-free,"Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Sheet Pan Shrimp & Broccoli Prep,Meal Prep,"Lunch, Dinner",Everyday,Asian fusion,Shrimp,25,4.60,"Sheet-pan, Gluten-free, Dairy-free","Coconut Rice, Smashed Cucumber Salad",Idea
+Big-Batch Freezer Meat Sauce,Meal Prep,"Lunch, Dinner",Everyday,Italian,Ground beef,60,1.80,"Gluten-free, Dairy-free","Lemon Herb Orzo, Garlic Roasted Asparagus, Caesar Salad",Idea
+Slow Cooker Lamb Curry,Meal Prep,"Lunch, Dinner",Everyday,Indian,Lamb,360,5.60,"Gluten-free, Dairy-free","Garlic Naan, Cumin Basmati Rice, Cucumber Raita",Idea
+Big-Batch Taco Meat,Meal Prep,"Lunch, Dinner",Everyday,Tex-Mex,Ground beef,25,2.40,"Gluten-free, Dairy-free","Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Shredded Chicken (3 Ways),Meal Prep,"Lunch, Dinner",Everyday,Canadian,Chicken,40,2.20,"Gluten-free, Dairy-free","Garlic Mashed Potatoes, Lemon Garlic Green Beans, Simple Green Salad",Idea
+Freezer Stuffed Peppers,Meal Prep,"Lunch, Dinner",Everyday,Canadian,Ground beef,60,3.10,Gluten-free,"Garlic Roasted Asparagus, Crispy Smashed Potatoes, Caesar Salad",Idea
+Vegan Freezer Burritos,Meal Prep,"Lunch, Dinner",Everyday,Mexican,Beans,45,1.40,Vegan,Pico de Gallo & Guacamole,Idea
+Instant Pot Jambalaya,Meal Prep,"Lunch, Dinner",Everyday,Cajun,Chicken,35,3.20,"Gluten-free, Dairy-free, Spicy","Simple Green Salad, Cornbread",Idea
+Homemade Freezer Perogies,Meal Prep,"Lunch, Dinner",Everyday,Ukrainian,None,120,0.90,Vegetarian,"Simple Green Salad, Lemon Garlic Green Beans",Idea
+Lemon Herb Chicken & Couscous Prep,Meal Prep,"Lunch, Dinner",Everyday,Mediterranean,Chicken,35,3.10,Dairy-free,"Greek Salad, Hummus & Warm Pita",Idea
+Takeout-Style Crispy Beef,Takeout Fakeout,Dinner,Everyday,Chinese,Beef,35,4.40,Dairy-free,"Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Sesame Chicken,Takeout Fakeout,Dinner,Everyday,Chinese,Chicken,30,3.10,Dairy-free,"Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Cashew Chicken,Takeout Fakeout,Dinner,Everyday,Chinese,Chicken,25,3.40,Dairy-free,"Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Salt & Pepper Shrimp,Takeout Fakeout,Dinner,Everyday,Chinese,Shrimp,25,4.80,Dairy-free,"Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Butter Chicken Poutine,Takeout Fakeout,Dinner,"Everyday, Game Day",Fusion,Chicken,45,3.60,Gluten-free,"Simple Green Salad, Lemon Garlic Green Beans",Idea
+Mexican Pizza,Takeout Fakeout,Dinner,"Everyday, Game Day",Tex-Mex,Ground beef,30,2.60,,"Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Nashville Hot Chicken,Takeout Fakeout,Dinner,"Everyday, Game Day",American,Chicken,45,3.40,Spicy,"Garlic Mashed Potatoes, Lemon Garlic Green Beans, Simple Green Salad",Idea
+Bourbon Street Chicken,Takeout Fakeout,Dinner,Everyday,Cajun,Chicken,30,3.20,Dairy-free,"Cornbread, Creamy Coleslaw",Idea
+Chicago Deep Dish Pizza,Takeout Fakeout,Dinner,"Everyday, Game Day",American,Pork sausage,75,3.10,,Caesar Salad,Idea
+Detroit-Style Pizza,Takeout Fakeout,Dinner,"Everyday, Game Day",American,Pepperoni,90,2.80,,Caesar Salad,Idea
+Mandarin Chicken,Takeout Fakeout,Dinner,Everyday,Chinese,Chicken,30,3.10,Dairy-free,"Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea
+Baja Fish Tacos,Takeout Fakeout,"Lunch, Dinner",Everyday,Mexican,White fish,30,4.20,Dairy-free,"Mexican Street Corn (Elote), Pico de Gallo & Guacamole",Idea
+Spicy Salmon Sushi Rolls,Takeout Fakeout,"Lunch, Dinner",Everyday,Japanese,Salmon,45,4.80,"Dairy-free, Spicy","Miso Soup, Edamame with Sea Salt",Idea
+Food Court Teriyaki Chicken,Takeout Fakeout,Dinner,Everyday,Japanese,Chicken,25,3.00,Dairy-free,"Steamed Jasmine Rice, Miso Soup, Quick Pickled Vegetables",Idea
+Tteokbokki (Spicy Rice Cakes),Takeout Fakeout,Dinner,Everyday,Korean,None,25,2.10,"Dairy-free, Spicy","Quick Pickled Vegetables, Kimchi Cucumber Salad",Idea
+Chicken Jalfrezi,Takeout Fakeout,Dinner,Everyday,Indian,Chicken,35,3.30,"Gluten-free, Dairy-free, Spicy","Garlic Naan, Cumin Basmati Rice, Cucumber Raita",Idea
+Paneer Butter Masala,Takeout Fakeout,Dinner,Everyday,Indian,Paneer,35,3.00,"Vegetarian, Gluten-free","Garlic Naan, Cumin Basmati Rice, Cucumber Raita",Idea
+Moussaka,Takeout Fakeout,Dinner,Everyday,Greek,Ground lamb,90,4.40,,"Greek Salad, Hummus & Warm Pita",Idea
+Beef Kafta Plates,Takeout Fakeout,Dinner,Everyday,Lebanese,Ground beef,30,3.60,Gluten-free,"Lemon Roasted Greek Potatoes, Greek Salad, Hummus & Warm Pita",Idea
+Double Decker Special Sauce Burgers,Takeout Fakeout,"Lunch, Dinner","Everyday, Game Day, BBQ",American,Ground beef,25,3.80,,"Oven Fries, Creamy Coleslaw",Idea
+Rotisserie-Style Chicken with Dipping Sauce,Takeout Fakeout,Dinner,Everyday,Canadian,Chicken,90,3.20,"Gluten-free, Dairy-free","Garlic Mashed Potatoes, Lemon Garlic Green Beans, Simple Green Salad",Idea
+Orange Beef,Takeout Fakeout,Dinner,Everyday,Chinese,Beef,30,4.40,Dairy-free,"Steamed Jasmine Rice, Garlic Bok Choy, Vegetable Spring Rolls",Idea

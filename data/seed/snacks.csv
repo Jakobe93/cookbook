@@ -1,0 +1,247 @@
+Dish,Category,Occasion,Cuisine,Time (min),Cost per serving (CAD),Diet tags,Status
+Spinach Artichoke Dip,Dips & Spreads,"Party, Game Day",American,30,1.80,"Vegetarian, Gluten-free",Idea
+Hummus with Veggie Sticks,Dips & Spreads,"Everyday, Lunchbox",Middle Eastern,10,1.10,"Vegan, Gluten-free",Idea
+Seven-Layer Dip,Dips & Spreads,"Game Day, Party",Tex-Mex,20,1.90,"Vegetarian, Gluten-free",Idea
+Tzatziki & Pita Chips,Dips & Spreads,Everyday,Greek,15,1.00,Vegetarian,Idea
+Salsa Fresca & Tortilla Chips,Dips & Spreads,Everyday,Mexican,15,1.00,"Vegan, Gluten-free",Idea
+Guacamole & Chips,Dips & Spreads,"Everyday, Game Day",Mexican,10,1.60,"Vegan, Gluten-free",Idea
+Buffalo Chicken Dip,Dips & Spreads,Game Day,American,30,2.10,"Gluten-free, Spicy",Idea
+French Onion Dip,Dips & Spreads,Party,American,40,0.90,"Vegetarian, Gluten-free",Idea
+Queso Dip,Dips & Spreads,Game Day,Tex-Mex,15,1.40,"Vegetarian, Gluten-free",Idea
+Baba Ganoush,Dips & Spreads,Everyday,Middle Eastern,45,1.20,"Vegan, Gluten-free",Idea
+Muhammara (Red Pepper Walnut Dip),Dips & Spreads,Party,Middle Eastern,20,1.50,Vegan,Idea
+Whipped Feta Dip with Honey,Dips & Spreads,Party,Greek,10,1.70,"Vegetarian, Gluten-free",Idea
+Spicy Black Bean Dip,Dips & Spreads,Game Day,Tex-Mex,10,0.80,"Vegan, Gluten-free, Spicy",Idea
+Hot Crab Dip,Dips & Spreads,"Party, Holiday",American,30,3.40,Gluten-free,Idea
+Smoked Salmon Dip,Dips & Spreads,"Party, Holiday",Canadian,10,2.60,Gluten-free,Idea
+Pimento Cheese Dip,Dips & Spreads,Party,Southern US,10,1.20,"Vegetarian, Gluten-free",Idea
+Roasted Red Pepper Hummus,Dips & Spreads,Everyday,Middle Eastern,10,1.00,"Vegan, Gluten-free",Idea
+White Bean & Rosemary Dip,Dips & Spreads,Everyday,Italian,10,0.80,"Vegan, Gluten-free",Idea
+Pub Cheese Dip with Pretzels,Dips & Spreads,Game Day,American,15,1.50,Vegetarian,Idea
+Layered Taco Dip,Dips & Spreads,"Game Day, Party",Tex-Mex,15,1.70,"Vegetarian, Gluten-free",Idea
+Mango Salsa with Plantain Chips,Dips & Spreads,"Everyday, BBQ",Caribbean,20,1.60,"Vegan, Gluten-free",Idea
+Edamame Hummus,Dips & Spreads,Everyday,Fusion,10,1.10,"Vegan, Gluten-free",Idea
+Hot Pizza Dip,Dips & Spreads,Game Day,Italian,25,1.60,Kid-friendly,Idea
+Mozzarella Sticks,Finger Foods,"Game Day, Party",American,30,1.70,"Vegetarian, Kid-friendly",Idea
+Loaded Potato Skins,Finger Foods,Game Day,American,60,1.90,Gluten-free,Idea
+Air Fryer Pickles,Finger Foods,Game Day,American,20,0.90,Vegetarian,Idea
+Jalapeño Poppers,Finger Foods,"Game Day, Party",Tex-Mex,35,1.40,"Gluten-free, Low-carb, Spicy",Idea
+Buffalo Cauliflower Bites,Finger Foods,Game Day,American,35,1.30,"Vegan, Spicy",Idea
+Pigs in a Blanket,Finger Foods,"Holiday, Party, Game Day",American,30,0.90,Kid-friendly,Idea
+Deviled Eggs,Finger Foods,"Party, Holiday",American,25,0.60,"Vegetarian, Gluten-free, Low-carb",Idea
+Caprese Skewers,Finger Foods,Party,Italian,15,1.60,"Vegetarian, Gluten-free, Low-carb",Idea
+Boneless Wing Bites,Finger Foods,Game Day,American,30,2.40,Spicy,Idea
+Cocktail Meatballs,Finger Foods,"Party, Holiday",American,40,1.60,Dairy-free,Idea
+Bacon-Wrapped Dates,Finger Foods,"Party, Holiday",Spanish,25,1.80,"Gluten-free, Dairy-free",Idea
+Stuffed Mushrooms,Finger Foods,"Party, Holiday",Italian,35,1.40,Vegetarian,Idea
+Mini Egg Rolls,Finger Foods,Party,Chinese,40,0.90,Dairy-free,Idea
+Vegetable Samosas,Finger Foods,Party,Indian,60,0.80,Vegan,Idea
+Vegetable Pakoras,Finger Foods,Everyday,Indian,30,0.70,"Vegan, Gluten-free",Idea
+Arancini (Risotto Balls),Finger Foods,Party,Italian,60,1.20,Vegetarian,Idea
+Scotch Eggs,Finger Foods,Party,British,45,1.40,,Idea
+Mini Quiches,Finger Foods,"Party, Holiday",French,40,0.90,Vegetarian,Idea
+Coconut Shrimp,Finger Foods,Party,Caribbean,30,3.20,Dairy-free,Idea
+Korean Corn Dogs,Finger Foods,Everyday,Korean,30,1.60,Kid-friendly,Idea
+Crispy Mini Tacos,Finger Foods,Game Day,Mexican,30,1.40,Kid-friendly,Idea
+Crispy Wontons with Sweet Chili,Finger Foods,Party,Chinese,30,0.80,Dairy-free,Idea
+Fried Cheese Curds,Finger Foods,Game Day,Canadian,20,1.80,Vegetarian,Idea
+Beer-Free Battered Onion Rings,Finger Foods,Game Day,American,30,0.70,Vegan,Idea
+Loaded Tater Tots,Finger Foods,Game Day,American,30,1.50,Gluten-free,Idea
+Pierogi Bites with Sour Cream,Finger Foods,"Party, Game Day",Polish,25,1.10,Vegetarian,Idea
+Mac & Cheese Bites,Finger Foods,"Game Day, Party",American,45,0.90,"Vegetarian, Kid-friendly",Idea
+Zucchini Fries,Finger Foods,Everyday,Italian,30,0.80,Vegetarian,Idea
+Tomato Bruschetta,Finger Foods,Party,Italian,15,1.10,Vegan,Idea
+Chicken Satay Bites,Finger Foods,Party,Indonesian,30,1.90,"Gluten-free, Dairy-free",Idea
+Spanakopita Triangles,Finger Foods,"Party, Holiday",Greek,60,1.10,Vegetarian,Idea
+Blueberry Muffins,Baked Snacks,Everyday,Canadian,35,0.70,"Vegetarian, Kid-friendly",Idea
+Banana Bread,Baked Snacks,Everyday,Canadian,70,0.60,"Vegetarian, Kid-friendly",Idea
+Homemade Soft Pretzels,Baked Snacks,Game Day,German,90,0.70,"Vegetarian, Kid-friendly",Idea
+Cheddar Chive Scones,Baked Snacks,Everyday,British,30,0.80,Vegetarian,Idea
+Zucchini Bread,Baked Snacks,Everyday,Canadian,70,0.50,Vegetarian,Idea
+Morning Glory Muffins,Baked Snacks,"Everyday, Lunchbox",Canadian,40,0.70,Vegetarian,Idea
+Puff Pastry Cheese Twists,Baked Snacks,Party,French,25,0.60,Vegetarian,Idea
+Rosemary Focaccia,Baked Snacks,Everyday,Italian,180,0.40,Vegan,Idea
+Garlic Knots,Baked Snacks,Game Day,Italian,60,0.40,Vegetarian,Idea
+Pão de Queijo (Brazilian Cheese Bread),Baked Snacks,Everyday,Brazilian,35,0.70,"Vegetarian, Gluten-free",Idea
+Pulla (Finnish Cardamom Bread),Baked Snacks,"Everyday, Holiday",Finnish,180,0.50,Vegetarian,Idea
+Hot Cross Buns,Baked Snacks,Holiday,British,180,0.50,Vegetarian,Idea
+Bran Muffins,Baked Snacks,Everyday,Canadian,35,0.50,Vegetarian,Idea
+Pumpkin Spice Muffins,Baked Snacks,"Everyday, Holiday",Canadian,35,0.60,Vegetarian,Idea
+Lemon Poppy Seed Loaf,Baked Snacks,Everyday,Canadian,70,0.60,Vegetarian,Idea
+Apple Cinnamon Muffins,Baked Snacks,"Everyday, Lunchbox",Canadian,35,0.60,"Vegetarian, Kid-friendly",Idea
+Pizza Scrolls,Baked Snacks,Lunchbox,Australian,45,0.80,Kid-friendly,Idea
+Everything Bagel Bites,Baked Snacks,Everyday,Canadian,40,0.70,Vegetarian,Idea
+Buttermilk Cheese Biscuits,Baked Snacks,Everyday,Southern US,25,0.50,Vegetarian,Idea
+Gougères (Cheese Puffs),Baked Snacks,"Party, Holiday",French,45,0.70,Vegetarian,Idea
+No-Bake Energy Bites,Healthy Bites,Lunchbox,Canadian,15,0.50,"Vegetarian, Kid-friendly",Idea
+Crispy Roasted Chickpeas,Healthy Bites,Lunchbox,Fusion,35,0.60,"Vegan, Gluten-free",Idea
+Homemade Trail Mix,Healthy Bites,Lunchbox,Canadian,5,0.80,"Vegan, Gluten-free",Idea
+Apple Slices with Peanut Butter,Healthy Bites,"Everyday, Lunchbox",Canadian,5,0.70,"Vegan, Gluten-free, Kid-friendly",Idea
+Ants on a Log,Healthy Bites,Lunchbox,American,5,0.50,"Vegan, Gluten-free, Kid-friendly",Idea
+Baked Kale Chips,Healthy Bites,Everyday,Canadian,20,0.70,"Vegan, Gluten-free",Idea
+Spiced Roasted Almonds,Healthy Bites,"Everyday, Holiday",Spanish,20,0.90,"Vegan, Gluten-free",Idea
+Cottage Cheese Fruit Cups,Healthy Bites,Lunchbox,Canadian,5,1.20,"Vegetarian, Gluten-free",Idea
+Hard-Boiled Egg Snack Packs,Healthy Bites,Lunchbox,Canadian,15,0.90,"Vegetarian, Gluten-free, Low-carb",Idea
+Cucumber Sushi Bites,Healthy Bites,Party,Japanese,20,1.60,"Gluten-free, Dairy-free",Idea
+Date & Nut Bars,Healthy Bites,Lunchbox,Canadian,20,0.70,"Vegan, Gluten-free",Idea
+Homemade Granola Bars,Healthy Bites,Lunchbox,Canadian,35,0.50,"Vegetarian, Kid-friendly",Idea
+Rice Cakes with Avocado,Healthy Bites,Everyday,Fusion,5,1.00,"Vegan, Gluten-free",Idea
+Homemade Fruit Leather,Healthy Bites,Lunchbox,Canadian,240,0.60,"Vegan, Gluten-free, Kid-friendly",Idea
+Baked Apple Chips,Healthy Bites,Lunchbox,Canadian,120,0.50,"Vegan, Gluten-free",Idea
+Smoked Salmon Cucumber Bites,Healthy Bites,"Party, Holiday",Canadian,15,2.20,"Gluten-free, Low-carb",Idea
+Almond Butter Stuffed Dates,Healthy Bites,Everyday,Middle Eastern,5,1.10,"Vegan, Gluten-free",Idea
+Roasted Pumpkin Seeds,Healthy Bites,"Everyday, Holiday",Canadian,30,0.30,"Vegan, Gluten-free",Idea
+Banana Sushi,Healthy Bites,Lunchbox,Fusion,5,0.60,"Vegetarian, Kid-friendly",Idea
+Greek Yogurt Berry Pops,Healthy Bites,Everyday,Canadian,240,0.70,"Vegetarian, Gluten-free, Kid-friendly",Idea
+Popcorn Three Ways,Crunchy Snacks,Everyday,Canadian,10,0.40,"Vegetarian, Gluten-free",Idea
+Nuts & Bolts Snack Mix,Crunchy Snacks,"Holiday, Party",Canadian,75,0.60,Vegetarian,Idea
+Homemade Potato Chips,Crunchy Snacks,Game Day,Canadian,40,0.50,"Vegan, Gluten-free",Idea
+Kettle Corn,Crunchy Snacks,Everyday,American,10,0.30,"Vegan, Gluten-free",Idea
+Homemade Tortilla Chips,Crunchy Snacks,Game Day,Mexican,20,0.30,"Vegan, Gluten-free",Idea
+Baked Pita Chips,Crunchy Snacks,Everyday,Middle Eastern,15,0.30,Vegan,Idea
+Sweet Potato Chips,Crunchy Snacks,Everyday,Canadian,40,0.50,"Vegan, Gluten-free",Idea
+Spicy Roasted Peanuts,Crunchy Snacks,Game Day,Fusion,20,0.50,"Vegan, Gluten-free, Spicy",Idea
+Parmesan Crisps,Crunchy Snacks,Everyday,Italian,15,0.80,"Vegetarian, Gluten-free, Low-carb",Idea
+Seasoned Pretzel Bites,Crunchy Snacks,Game Day,American,20,0.50,Vegan,Idea
+Caramel Popcorn,Crunchy Snacks,"Holiday, Party",American,40,0.50,"Vegetarian, Gluten-free",Idea
+Furikake Snack Mix,Crunchy Snacks,Everyday,Hawaiian,40,0.70,Vegetarian,Idea
+Cinnamon Sugar Pita Chips,Crunchy Snacks,Everyday,Fusion,15,0.40,Vegan,Idea
+Homemade Bagel Chips,Crunchy Snacks,Everyday,Canadian,20,0.40,Vegan,Idea
+Chicharrones (Pork Rinds),Crunchy Snacks,Game Day,Mexican,90,0.80,"Gluten-free, Dairy-free, Low-carb",Idea
+Plantain Chips,Crunchy Snacks,Everyday,Caribbean,25,0.50,"Vegan, Gluten-free",Idea
+Crispy Roasted Edamame,Crunchy Snacks,Lunchbox,Japanese,30,0.70,"Vegan, Gluten-free",Idea
+Mini Pizza Bagels,Kids' Snacks,Lunchbox,Canadian,15,1.20,Kid-friendly,Idea
+Rainbow Fruit Kabobs,Kids' Snacks,"Everyday, Party",Canadian,15,1.10,"Vegan, Gluten-free, Kid-friendly",Idea
+Cheese & Cracker Stacks,Kids' Snacks,Lunchbox,Canadian,5,0.80,"Vegetarian, Kid-friendly",Idea
+Homemade Frozen Yogurt Tubes,Kids' Snacks,Everyday,Canadian,240,0.50,"Vegetarian, Gluten-free, Kid-friendly",Idea
+Pizza Pinwheels,Kids' Snacks,Lunchbox,Italian,30,0.70,Kid-friendly,Idea
+Homemade Animal Crackers,Kids' Snacks,Lunchbox,American,40,0.30,"Vegetarian, Kid-friendly",Idea
+Homemade Cheese Crackers,Kids' Snacks,Lunchbox,American,40,0.50,"Vegetarian, Kid-friendly",Idea
+Apple Nachos,Kids' Snacks,Everyday,American,10,0.90,"Vegetarian, Gluten-free, Kid-friendly",Idea
+Homemade Fruit Gummies,Kids' Snacks,Lunchbox,Canadian,180,0.40,"Gluten-free, Dairy-free, Kid-friendly",Idea
+Hidden Veggie Muffins,Kids' Snacks,Lunchbox,Canadian,35,0.50,"Vegetarian, Kid-friendly",Idea
+Mini Pancake Skewers,Kids' Snacks,Party,Canadian,25,0.80,"Vegetarian, Kid-friendly",Idea
+Frozen Grapes,Kids' Snacks,Everyday,Canadian,120,0.60,"Vegan, Gluten-free, Kid-friendly",Idea
+Cheesy Quesadilla Triangles,Kids' Snacks,Lunchbox,Mexican,10,0.80,"Vegetarian, Kid-friendly",Idea
+Strawberry Yogurt Bites,Kids' Snacks,Everyday,Canadian,180,0.60,"Vegetarian, Gluten-free, Kid-friendly",Idea
+Mini Muffin Tin Omelettes,Kids' Snacks,Lunchbox,Canadian,25,0.60,"Vegetarian, Gluten-free, Kid-friendly",Idea
+Cheese & Charcuterie Board,Party Platters,"Party, Holiday",European,20,4.80,"Gluten-free, Low-carb",Idea
+Baked Brie with Cranberry,Party Platters,"Holiday, Party",French,25,2.10,Vegetarian,Idea
+Crudité Platter with Dip,Party Platters,"Party, Holiday",French,20,1.40,"Vegetarian, Gluten-free",Idea
+Shrimp Cocktail Platter,Party Platters,"Party, Holiday",American,20,4.20,"Gluten-free, Dairy-free",Idea
+Antipasto Skewers,Party Platters,Party,Italian,20,2.40,"Gluten-free, Low-carb",Idea
+Build-Your-Own Nacho Bar,Party Platters,"Game Day, Party",Tex-Mex,30,2.20,Gluten-free,Idea
+Fruit Platter with Yogurt Dip,Party Platters,"Party, Holiday",Canadian,20,1.80,"Vegetarian, Gluten-free",Idea
+Bruschetta Bar,Party Platters,Party,Italian,30,1.60,Vegetarian,Idea
+Smoked Salmon Platter,Party Platters,"Holiday, Brunch",Canadian,20,4.60,Gluten-free,Idea
+Holiday Cheese Ball,Party Platters,Holiday,American,15,1.40,"Vegetarian, Gluten-free",Idea
+Tortilla Pinwheel Platter,Party Platters,"Party, Game Day",American,30,1.30,,Idea
+Crescent Veggie Pizza,Party Platters,Party,American,30,1.10,Vegetarian,Idea
+Brie Bites in Phyllo,Party Platters,"Holiday, Party",French,25,1.40,Vegetarian,Idea
+Prosciutto-Wrapped Melon,Party Platters,"Party, BBQ",Italian,15,2.40,"Gluten-free, Dairy-free",Idea
+Christmas Tree Veggie Platter,Party Platters,Holiday,Canadian,20,1.30,"Vegan, Gluten-free, Kid-friendly",Idea
+Sausage Cheese Balls,Party Platters,Holiday,Southern US,35,0.90,,Idea
+Hot Wing Platter,Party Platters,Game Day,American,50,3.60,"Gluten-free, Spicy",Idea
+Latke Bites with Applesauce,Party Platters,Holiday,Jewish,40,0.80,"Vegetarian, Dairy-free",Idea
+Smoked Trout Pâté on Crackers,Party Platters,Party,Canadian,15,2.20,,Idea
+Mini Caprese Toasts,Party Platters,Party,Italian,15,1.20,Vegetarian,Idea
+Caramelized Onion & Bacon Dip,Dips & Spreads,"Party, Game Day",American,45,1.40,Gluten-free,Idea
+Beet Hummus,Dips & Spreads,Party,Middle Eastern,10,0.90,"Vegan, Gluten-free",Idea
+Cowboy Caviar,Dips & Spreads,"BBQ, Game Day",Tex-Mex,15,1.10,"Vegan, Gluten-free",Idea
+Spicy Feta Dip (Tirokafteri),Dips & Spreads,Party,Greek,10,1.50,"Vegetarian, Gluten-free, Spicy",Idea
+Artichoke Pesto Dip,Dips & Spreads,Party,Italian,15,1.60,"Vegetarian, Gluten-free",Idea
+Labneh with Za'atar,Dips & Spreads,Everyday,Middle Eastern,10,1.20,"Vegetarian, Gluten-free",Idea
+Pumpkin Hummus,Dips & Spreads,Holiday,Middle Eastern,10,0.80,"Vegan, Gluten-free",Idea
+Black Olive Tapenade,Dips & Spreads,Party,French,10,1.40,"Vegan, Gluten-free",Idea
+Hot Corn Dip,Dips & Spreads,"Game Day, BBQ",Southern US,30,1.20,"Vegetarian, Gluten-free",Idea
+Jalapeño Popper Dip,Dips & Spreads,Game Day,Tex-Mex,30,1.50,"Gluten-free, Spicy",Idea
+Peanut Satay Dip with Veggies,Dips & Spreads,Everyday,Indonesian,10,1.10,"Vegan, Gluten-free",Idea
+Ranch Dip with Veggies,Dips & Spreads,"Everyday, Lunchbox",American,10,1.00,"Vegetarian, Gluten-free",Idea
+Roasted Garlic White Bean Hummus,Dips & Spreads,Everyday,Mediterranean,45,0.80,"Vegan, Gluten-free",Idea
+Mini Crab Cakes,Finger Foods,"Party, Holiday",American,40,2.80,,Idea
+Bacon-Wrapped Scallops,Finger Foods,"Party, Holiday",American,25,4.20,"Gluten-free, Dairy-free",Idea
+Pork Potstickers,Finger Foods,Everyday,Chinese,60,1.10,Dairy-free,Idea
+Vegetable Gyoza,Finger Foods,Everyday,Japanese,60,0.80,Vegan,Idea
+Shrimp Tempura Bites,Finger Foods,Party,Japanese,30,3.10,Dairy-free,Idea
+Fried Calamari,Finger Foods,Party,Italian,30,3.20,Dairy-free,Idea
+Homemade Pizza Rolls,Finger Foods,Game Day,American,45,0.90,Kid-friendly,Idea
+Chicken Wonton Cups,Finger Foods,Party,Asian fusion,35,1.40,,Idea
+Mini Shepherd's Pie Bites,Finger Foods,"Party, Holiday",British,50,1.20,,Idea
+Tostones with Garlic Mojo,Finger Foods,Everyday,Caribbean,30,0.70,"Vegan, Gluten-free",Idea
+Elote Cups,Finger Foods,"BBQ, Party",Mexican,15,0.90,"Vegetarian, Gluten-free",Idea
+Cheese Empanaditas,Finger Foods,Party,Argentinian,50,0.80,Vegetarian,Idea
+Falafel Bites with Tahini,Finger Foods,Party,Middle Eastern,40,0.70,Vegan,Idea
+Halloumi Fries,Finger Foods,Party,Mediterranean,20,2.10,"Vegetarian, Gluten-free",Idea
+Popcorn Chicken,Finger Foods,Game Day,American,30,1.80,Kid-friendly,Idea
+Scallion Pancake Wedges,Finger Foods,Everyday,Chinese,30,0.50,Vegan,Idea
+Takoyaki,Finger Foods,Party,Japanese,40,1.60,Dairy-free,Idea
+Mini Tourtière Bites,Finger Foods,Holiday,Québécois,60,1.10,,Idea
+Vegetable Tempura,Finger Foods,Everyday,Japanese,30,1.00,Vegan,Idea
+Dolmas (Stuffed Grape Leaves),Finger Foods,Party,Greek,90,1.10,"Vegan, Gluten-free",Idea
+Potato Croquettes,Finger Foods,Party,Spanish,50,0.60,Vegetarian,Idea
+Ham & Cheese Croquetas,Finger Foods,Party,Spanish,60,0.90,,Idea
+Sweet & Sour Chicken Bites,Finger Foods,Game Day,Chinese,30,1.60,Dairy-free,Idea
+Rosemary Parmesan Crackers,Baked Snacks,Party,Italian,40,0.40,Vegetarian,Idea
+Savoury Zucchini Muffins,Baked Snacks,Lunchbox,Canadian,35,0.50,Vegetarian,Idea
+Cranberry Orange Scones,Baked Snacks,"Holiday, Brunch",British,35,0.70,Vegetarian,Idea
+Double Chocolate Muffins,Baked Snacks,Everyday,American,35,0.60,"Vegetarian, Kid-friendly",Idea
+Cranberry Nut Bread,Baked Snacks,Holiday,Canadian,70,0.60,Vegetarian,Idea
+Irish Soda Bread,Baked Snacks,Holiday,Irish,50,0.30,Vegetarian,Idea
+Soft Pretzel Buns,Baked Snacks,Game Day,German,90,0.50,Vegetarian,Idea
+Ham & Cheese Scones,Baked Snacks,Lunchbox,British,35,0.80,,Idea
+Spinach Feta Muffins,Baked Snacks,Lunchbox,Greek,35,0.70,Vegetarian,Idea
+Coffee Cake Muffins,Baked Snacks,Brunch,American,35,0.50,Vegetarian,Idea
+Carrot Cake Muffins,Baked Snacks,Everyday,Canadian,35,0.60,Vegetarian,Idea
+Lemon Blueberry Muffins,Baked Snacks,Everyday,Canadian,35,0.70,Vegetarian,Idea
+Chocolate Zucchini Bread,Baked Snacks,Everyday,Canadian,70,0.50,Vegetarian,Idea
+Maple Oat Scones,Baked Snacks,"Everyday, Brunch",Canadian,35,0.50,Vegetarian,Idea
+Hummus Cucumber Cups,Healthy Bites,Party,Middle Eastern,15,0.80,"Vegan, Gluten-free",Idea
+Chocolate Protein Bites,Healthy Bites,Lunchbox,Canadian,15,0.70,"Vegetarian, Gluten-free",Idea
+Fruit & Nut Clusters,Healthy Bites,Lunchbox,Canadian,20,0.80,"Vegan, Gluten-free",Idea
+Cucumber Tomato Feta Cups,Healthy Bites,Party,Greek,15,0.90,"Vegetarian, Gluten-free, Low-carb",Idea
+Baked Zucchini Chips,Healthy Bites,Everyday,Italian,60,0.50,"Vegan, Gluten-free",Idea
+Pear & Cheddar Slices,Healthy Bites,Lunchbox,Canadian,5,1.10,"Vegetarian, Gluten-free",Idea
+Celery with Cream Cheese & Everything Spice,Healthy Bites,Everyday,American,5,0.60,"Vegetarian, Gluten-free, Low-carb",Idea
+Bell Pepper Hummus Nachos,Healthy Bites,Everyday,Fusion,10,1.10,"Vegan, Gluten-free",Idea
+Tuna Cucumber Boats,Healthy Bites,Lunchbox,Canadian,10,1.40,"Gluten-free, Dairy-free, Low-carb",Idea
+Oat & Date Bites,Healthy Bites,Lunchbox,Middle Eastern,15,0.50,Vegan,Idea
+Sweet Potato Toast Bites,Healthy Bites,Party,Canadian,30,0.80,"Vegetarian, Gluten-free",Idea
+Watermelon Feta Mint Skewers,Healthy Bites,"BBQ, Party",Greek,15,0.90,"Vegetarian, Gluten-free",Idea
+Mango Chili Lime Cups,Healthy Bites,"Everyday, BBQ",Mexican,10,1.00,"Vegan, Gluten-free, Spicy",Idea
+Jicama Sticks with Tajín,Healthy Bites,Everyday,Mexican,10,0.70,"Vegan, Gluten-free",Idea
+Pistachio Date Balls,Healthy Bites,Holiday,Middle Eastern,20,1.00,"Vegan, Gluten-free",Idea
+Homemade Taro Chips,Crunchy Snacks,Everyday,Hawaiian,40,0.70,"Vegan, Gluten-free",Idea
+Beet Chips,Crunchy Snacks,Everyday,Canadian,60,0.60,"Vegan, Gluten-free",Idea
+Garlic Parmesan Pretzels,Crunchy Snacks,Game Day,American,25,0.50,Vegetarian,Idea
+Ranch Oyster Crackers,Crunchy Snacks,"Game Day, Holiday",American,20,0.30,Vegetarian,Idea
+Sweet & Spicy Pecans,Crunchy Snacks,Holiday,Southern US,25,1.00,"Vegetarian, Gluten-free, Spicy",Idea
+Rosemary Roasted Cashews,Crunchy Snacks,"Party, Holiday",Fusion,20,1.20,"Vegan, Gluten-free",Idea
+Baked Wonton Chips,Crunchy Snacks,Everyday,Chinese,15,0.30,Vegan,Idea
+Crispy Roasted Lentils,Crunchy Snacks,Lunchbox,Indian,40,0.40,"Vegan, Gluten-free",Idea
+Maple Granola Clusters,Crunchy Snacks,Lunchbox,Canadian,40,0.60,Vegetarian,Idea
+Honey Roasted Peanuts,Crunchy Snacks,Game Day,American,20,0.50,"Vegetarian, Gluten-free",Idea
+Homemade Corn Nuts,Crunchy Snacks,Lunchbox,Mexican,60,0.30,"Vegan, Gluten-free",Idea
+Senbei (Japanese Rice Crackers),Crunchy Snacks,Everyday,Japanese,60,0.40,"Vegan, Dairy-free",Idea
+Peanut Butter Apple Sandwiches,Kids' Snacks,Lunchbox,Canadian,5,0.70,"Vegetarian, Gluten-free, Kid-friendly",Idea
+Ham & Cheese Pinwheels,Kids' Snacks,Lunchbox,Canadian,15,0.80,Kid-friendly,Idea
+Mini Corn Muffins,Kids' Snacks,Lunchbox,Southern US,25,0.30,"Vegetarian, Kid-friendly",Idea
+Homemade Veggie Tots,Kids' Snacks,Lunchbox,Canadian,40,0.50,"Vegetarian, Kid-friendly",Idea
+Pizza Muffins,Kids' Snacks,Lunchbox,Italian,30,0.60,Kid-friendly,Idea
+Frozen Banana Bites,Kids' Snacks,Everyday,Canadian,60,0.40,"Vegetarian, Gluten-free, Kid-friendly",Idea
+Homemade Bear-Shaped Graham Crackers,Kids' Snacks,Lunchbox,American,45,0.30,"Vegetarian, Kid-friendly",Idea
+Cinnamon Apple Rings,Kids' Snacks,Everyday,Canadian,20,0.40,"Vegetarian, Kid-friendly",Idea
+Chocolate Pretzel Rod Dippers,Kids' Snacks,"Party, Holiday",American,20,0.40,"Vegetarian, Kid-friendly",Idea
+Bunny Bait Snack Mix,Kids' Snacks,Holiday,American,15,0.50,"Vegetarian, Kid-friendly",Idea
+Mozzarella Stick Mummies,Kids' Snacks,Holiday,American,25,0.80,"Vegetarian, Kid-friendly",Idea
+Grazing Board,Party Platters,"Party, Holiday",European,30,4.20,Gluten-free,Idea
+Homemade Maki Platter,Party Platters,Party,Japanese,60,3.40,Dairy-free,Idea
+Mediterranean Mezze Board,Party Platters,Party,Mediterranean,30,2.80,Vegetarian,Idea
+Bagel & Lox Board,Party Platters,"Brunch, Holiday",Canadian,20,4.10,,Idea
+Loaded Hummus Platter,Party Platters,Party,Middle Eastern,20,1.60,"Vegan, Gluten-free",Idea
+Tea Sandwich Platter,Party Platters,"Party, Brunch",British,30,1.80,,Idea
+Relish Tray,Party Platters,Holiday,Canadian,15,1.20,"Vegetarian, Gluten-free",Idea
+Italian Antipasto Platter,Party Platters,"Party, Holiday",Italian,20,3.60,Gluten-free,Idea
+Halloween Mummy Dogs,Party Platters,Holiday,American,30,0.90,Kid-friendly,Idea
+Game Day Snack Stadium,Party Platters,Game Day,American,60,3.00,,Idea
+Crostini Bar,Party Platters,"Party, Holiday",Italian,30,1.70,Vegetarian,Idea
+Poutine Bar,Party Platters,"Game Day, Party",Canadian,45,2.60,,Idea

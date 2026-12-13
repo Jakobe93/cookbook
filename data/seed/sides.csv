@@ -1,0 +1,153 @@
+Dish,Category,Occasion,Cuisine,Time (min),Cost per serving (CAD),Diet tags,Status
+Garlic Roasted Asparagus,Vegetables,Everyday,Canadian,15,1.60,"Vegan, Gluten-free, Low-carb",Idea
+Lemon Garlic Green Beans,Vegetables,Everyday,Canadian,12,0.90,"Vegan, Gluten-free, Low-carb",Idea
+Maple Roasted Carrots,Vegetables,"Everyday, Holiday",Canadian,30,0.50,"Vegan, Gluten-free",Idea
+Roasted Broccoli with Parmesan,Vegetables,Everyday,Italian,20,0.90,"Vegetarian, Gluten-free, Low-carb",Idea
+Roasted Brussels Sprouts with Bacon,Vegetables,"Everyday, Holiday",Canadian,30,1.20,"Gluten-free, Low-carb",Idea
+Garlic Parmesan Zucchini,Vegetables,Everyday,Italian,15,0.80,"Vegetarian, Gluten-free, Low-carb",Idea
+Garlic Bok Choy,Vegetables,Everyday,Chinese,10,0.80,"Vegan, Gluten-free, Low-carb",Idea
+Mexican Street Corn (Elote),Vegetables,"Everyday, BBQ",Mexican,20,0.90,"Vegetarian, Gluten-free",Idea
+Corn on the Cob with Herb Butter,Vegetables,BBQ,Canadian,15,0.60,"Vegetarian, Gluten-free",Idea
+Honey Glazed Carrots & Parsnips,Vegetables,Holiday,Canadian,35,0.60,"Vegetarian, Gluten-free",Idea
+Sautéed Spinach with Garlic,Vegetables,Everyday,Italian,10,0.90,"Vegan, Gluten-free, Low-carb",Idea
+Creamed Spinach,Vegetables,"Everyday, Holiday",American,15,1.10,"Vegetarian, Gluten-free, Low-carb",Idea
+Green Bean Casserole,Vegetables,Holiday,American,45,0.90,Vegetarian,Idea
+Grilled Vegetable Platter,Vegetables,BBQ,Mediterranean,25,1.20,"Vegan, Gluten-free",Idea
+Roasted Cauliflower with Tahini,Vegetables,Everyday,Middle Eastern,30,0.90,"Vegan, Gluten-free, Low-carb",Idea
+Glazed Snap Peas,Vegetables,Everyday,Canadian,10,1.10,"Vegan, Gluten-free",Idea
+Ratatouille Skillet Vegetables,Vegetables,Everyday,French,35,1.10,"Vegan, Gluten-free",Idea
+Roasted Beets with Orange,Vegetables,Holiday,Canadian,50,0.70,"Vegan, Gluten-free",Idea
+Braised Red Cabbage,Vegetables,Holiday,German,60,0.50,"Vegan, Gluten-free",Idea
+Stir-Fried Mixed Vegetables,Vegetables,Everyday,Chinese,10,0.90,"Vegan, Gluten-free",Idea
+Garlic Butter Mushrooms,Vegetables,Everyday,French,15,1.00,"Vegetarian, Gluten-free, Low-carb",Idea
+Cauliflower Mash,Vegetables,Everyday,Canadian,20,0.90,"Vegetarian, Gluten-free, Low-carb",Idea
+Crispy Smashed Potatoes,Potatoes,Everyday,Canadian,45,0.60,"Vegetarian, Gluten-free",Idea
+Garlic Mashed Potatoes,Potatoes,"Everyday, Holiday",Canadian,30,0.70,"Vegetarian, Gluten-free",Idea
+Scalloped Potatoes,Potatoes,Holiday,Canadian,90,1.10,"Vegetarian, Gluten-free",Idea
+Sweet Potato Fries,Potatoes,Everyday,American,35,0.70,"Vegan, Gluten-free",Idea
+Oven Fries,Potatoes,Everyday,Canadian,35,0.40,"Vegan, Gluten-free",Idea
+Crispy Hash Browns,Potatoes,"Everyday, Brunch",Canadian,25,0.40,"Vegan, Gluten-free",Idea
+Sweet Potato Casserole with Pecans,Potatoes,Holiday,American,60,1.20,"Vegetarian, Gluten-free",Idea
+Potato Latkes with Applesauce,Potatoes,Holiday,Jewish,40,0.80,"Vegetarian, Dairy-free",Idea
+Lemon Roasted Greek Potatoes,Potatoes,Everyday,Greek,50,0.60,"Vegan, Gluten-free",Idea
+Baked Potatoes with Sour Cream & Chives,Potatoes,Everyday,Canadian,60,0.60,"Vegetarian, Gluten-free",Idea
+Potato Salad,Potatoes,BBQ,Canadian,30,0.70,"Vegetarian, Gluten-free",Idea
+Duchess Potatoes,Potatoes,Holiday,French,50,0.70,"Vegetarian, Gluten-free",Idea
+Hasselback Potatoes,Potatoes,Everyday,Swedish,60,0.70,"Vegetarian, Gluten-free",Idea
+Bombay Potatoes,Potatoes,Everyday,Indian,30,0.50,"Vegan, Gluten-free, Spicy",Idea
+Steamed Jasmine Rice,Rice & Grains,Everyday,Thai,20,0.30,"Vegan, Gluten-free",Idea
+Cumin Basmati Rice,Rice & Grains,Everyday,Indian,20,0.40,"Vegan, Gluten-free",Idea
+Cilantro Lime Rice,Rice & Grains,Everyday,Mexican,20,0.40,"Vegan, Gluten-free",Idea
+Coconut Rice,Rice & Grains,Everyday,Thai,25,0.60,"Vegan, Gluten-free",Idea
+Wild Rice Pilaf,Rice & Grains,Everyday,Canadian,50,1.10,"Vegan, Gluten-free",Idea
+Lemon Herb Orzo,Rice & Grains,Everyday,Mediterranean,15,0.50,Vegetarian,Idea
+Mexican Red Rice,Rice & Grains,Everyday,Mexican,30,0.40,"Vegan, Gluten-free",Idea
+Herbed Couscous,Rice & Grains,Everyday,Moroccan,10,0.40,Vegan,Idea
+Garlic Parmesan Risotto,Rice & Grains,Date Night,Italian,35,1.10,"Vegetarian, Gluten-free",Idea
+Quinoa Pilaf with Herbs,Rice & Grains,Everyday,Fusion,20,0.70,"Vegan, Gluten-free",Idea
+Egg Fried Rice (Side),Rice & Grains,Everyday,Chinese,15,0.50,"Vegetarian, Dairy-free",Idea
+Dirty Rice,Rice & Grains,Everyday,Cajun,35,0.80,"Gluten-free, Dairy-free",Idea
+Jeera Rice,Rice & Grains,Everyday,Indian,20,0.40,"Vegan, Gluten-free",Idea
+Creamy Polenta,Rice & Grains,Everyday,Italian,25,0.50,"Vegetarian, Gluten-free",Idea
+Caesar Salad,Salads,Everyday,Italian,10,1.30,,Idea
+Simple Green Salad,Salads,Everyday,Canadian,5,0.90,"Vegan, Gluten-free",Idea
+Greek Salad,Salads,Everyday,Greek,10,1.40,"Vegetarian, Gluten-free",Idea
+Smashed Cucumber Salad,Salads,Everyday,Chinese,10,0.60,Vegan,Idea
+Creamy Coleslaw,Salads,"Everyday, BBQ",American,10,0.50,"Vegetarian, Gluten-free",Idea
+Italian Pasta Salad,Salads,"Lunchbox, BBQ",Italian,20,1.40,Vegetarian,Idea
+Macaroni Salad,Salads,BBQ,American,25,0.60,Vegetarian,Idea
+Three-Bean Salad,Salads,BBQ,Canadian,10,0.60,"Vegan, Gluten-free",Idea
+Arugula Salad with Lemon & Parmesan,Salads,Everyday,Italian,5,1.10,"Vegetarian, Gluten-free, Low-carb",Idea
+Kachumber Salad,Salads,Everyday,Indian,10,0.50,"Vegan, Gluten-free",Idea
+Asian Sesame Slaw,Salads,Everyday,Asian fusion,10,0.60,"Vegan, Gluten-free",Idea
+Watermelon Feta Salad,Salads,BBQ,Greek,10,1.00,"Vegetarian, Gluten-free",Idea
+Broccoli Bacon Salad,Salads,BBQ,American,15,1.00,Gluten-free,Idea
+Fresh Fruit Salad,Salads,"Everyday, Brunch",Canadian,10,1.20,"Vegan, Gluten-free",Idea
+Quick Pickled Vegetables,Salads,Everyday,Korean,10,0.50,"Vegan, Gluten-free",Idea
+Kimchi Cucumber Salad,Salads,Everyday,Korean,10,0.50,"Vegan, Gluten-free, Spicy",Idea
+Garlic Bread,Breads,Everyday,Italian,15,0.50,Vegetarian,Idea
+Garlic Naan,Breads,Everyday,Indian,90,0.40,Vegetarian,Idea
+Cornbread,Breads,"Everyday, BBQ",Southern US,30,0.40,Vegetarian,Idea
+Hummus & Warm Pita,Breads,Everyday,Middle Eastern,10,0.90,Vegan,Idea
+Yorkshire Puddings,Breads,Holiday,British,35,0.40,Vegetarian,Idea
+Dinner Rolls,Breads,"Everyday, Holiday",Canadian,120,0.30,Vegetarian,Idea
+Classic Stuffing,Breads,Holiday,Canadian,60,0.90,Vegetarian,Idea
+Cheddar Bay-Style Biscuits,Breads,Everyday,American,25,0.40,Vegetarian,Idea
+Homemade Flour Tortillas,Breads,Everyday,Mexican,40,0.20,Vegetarian,Idea
+Fluffy Steamed Buns (Mantou),Breads,Everyday,Chinese,90,0.30,Vegan,Idea
+Refried Black Beans,Beans & Legumes,Everyday,Mexican,15,0.50,"Vegan, Gluten-free",Idea
+Maple Baked Beans,Beans & Legumes,"BBQ, Brunch",Canadian,180,0.50,"Gluten-free, Dairy-free",Idea
+Charro Beans,Beans & Legumes,BBQ,Mexican,60,0.60,"Gluten-free, Dairy-free",Idea
+Edamame with Sea Salt,Beans & Legumes,Everyday,Japanese,8,0.80,"Vegan, Gluten-free",Idea
+Garlicky White Beans,Beans & Legumes,Everyday,Italian,15,0.50,"Vegan, Gluten-free",Idea
+Mushy Peas,Beans & Legumes,Everyday,British,15,0.40,"Vegetarian, Gluten-free",Idea
+Cucumber Raita,Sauces & Condiments,Everyday,Indian,10,0.50,"Vegetarian, Gluten-free",Idea
+Pico de Gallo & Guacamole,Sauces & Condiments,Everyday,Mexican,15,1.40,"Vegan, Gluten-free",Idea
+Cranberry Sauce,Sauces & Condiments,Holiday,Canadian,15,0.40,"Vegan, Gluten-free",Idea
+Turkey Gravy,Sauces & Condiments,Holiday,Canadian,15,0.30,Dairy-free,Idea
+Miso Soup,Soups,Everyday,Japanese,10,0.70,Vegan,Idea
+Egg Drop Soup (Side),Soups,Everyday,Chinese,15,0.40,"Vegetarian, Gluten-free, Dairy-free",Idea
+Vegetable Spring Rolls,Appetizers,Everyday,Chinese,40,0.70,Vegan,Idea
+Roasted Root Vegetables,Vegetables,"Everyday, Holiday",Canadian,45,0.70,"Vegan, Gluten-free",Idea
+Honey Balsamic Brussels Sprouts,Vegetables,"Everyday, Holiday",Italian,30,1.10,"Vegetarian, Gluten-free",Idea
+Sesame Green Beans,Vegetables,Everyday,Japanese,12,0.90,"Vegan, Gluten-free",Idea
+Blistered Shishito Peppers,Vegetables,Party,Japanese,10,1.40,"Vegan, Gluten-free, Low-carb",Idea
+Maple Roasted Acorn Squash,Vegetables,Holiday,Canadian,50,0.80,"Vegan, Gluten-free",Idea
+Creamed Corn,Vegetables,"Everyday, Holiday",Southern US,20,0.70,"Vegetarian, Gluten-free",Idea
+Southern Collard Greens,Vegetables,Everyday,Southern US,60,0.80,"Gluten-free, Dairy-free",Idea
+Charred Broccolini with Lemon,Vegetables,Date Night,Italian,15,1.50,"Vegan, Gluten-free, Low-carb",Idea
+Buttered Peas with Mint,Vegetables,Everyday,British,10,0.50,"Vegetarian, Gluten-free",Idea
+Steamed Broccoli with Lemon,Vegetables,Everyday,Canadian,10,0.60,"Vegan, Gluten-free, Low-carb",Idea
+Roasted Butternut Squash,Vegetables,"Everyday, Holiday",Canadian,40,0.70,"Vegan, Gluten-free",Idea
+Fried Okra,Vegetables,Everyday,Southern US,25,0.90,Vegan,Idea
+Dry-Fried Szechuan Green Beans,Vegetables,Everyday,Chinese,15,1.00,"Vegan, Gluten-free, Spicy",Idea
+Roasted Radishes,Vegetables,Everyday,Canadian,25,0.60,"Vegan, Gluten-free, Low-carb",Idea
+Ginger Garlic Carrots,Vegetables,Everyday,Chinese,15,0.40,"Vegan, Gluten-free",Idea
+Parmesan Roasted Potatoes,Potatoes,Everyday,Italian,45,0.70,"Vegetarian, Gluten-free",Idea
+Seasoned Potato Wedges,Potatoes,"Everyday, Game Day",Canadian,40,0.40,"Vegan, Gluten-free",Idea
+Mashed Sweet Potatoes,Potatoes,"Everyday, Holiday",Canadian,30,0.70,"Vegetarian, Gluten-free",Idea
+Rösti,Potatoes,Brunch,Swiss,30,0.50,"Vegetarian, Gluten-free",Idea
+Colcannon,Potatoes,Holiday,Irish,30,0.60,"Vegetarian, Gluten-free",Idea
+Potatoes Dauphinoise,Potatoes,"Date Night, Holiday",French,90,1.20,"Vegetarian, Gluten-free",Idea
+Patatas Bravas,Potatoes,Party,Spanish,40,0.70,"Vegan, Gluten-free, Spicy",Idea
+Twice-Baked Potatoes,Potatoes,"Everyday, Holiday",American,75,0.90,"Vegetarian, Gluten-free",Idea
+Lyonnaise Potatoes,Potatoes,Everyday,French,35,0.60,"Vegetarian, Gluten-free",Idea
+Brown Rice Pilaf,Rice & Grains,Everyday,Canadian,45,0.50,"Vegan, Gluten-free",Idea
+Saffron Rice,Rice & Grains,Everyday,Persian,25,0.80,"Vegan, Gluten-free",Idea
+Lemon Rice,Rice & Grains,Everyday,Indian,25,0.40,"Vegan, Gluten-free",Idea
+Coconut Lime Quinoa,Rice & Grains,Everyday,Fusion,20,0.80,"Vegan, Gluten-free",Idea
+Mushroom Barley Pilaf,Rice & Grains,Everyday,Polish,50,0.60,Vegan,Idea
+Bulgur Pilaf,Rice & Grains,Everyday,Turkish,25,0.40,Vegan,Idea
+Ghee Rice,Rice & Grains,Everyday,Indian,25,0.50,"Vegetarian, Gluten-free",Idea
+Sticky Rice,Rice & Grains,Everyday,Thai,40,0.40,"Vegan, Gluten-free",Idea
+Garlic Butter Rice,Rice & Grains,Everyday,Filipino,20,0.40,"Vegetarian, Gluten-free",Idea
+Orzo with Parmesan & Peas,Rice & Grains,Everyday,Italian,15,0.60,Vegetarian,Idea
+Apple Walnut Slaw,Salads,"Everyday, Holiday",Canadian,10,0.80,"Vegetarian, Gluten-free",Idea
+Creamy Cucumber Dill Salad,Salads,"Everyday, BBQ",Polish,10,0.50,"Vegetarian, Gluten-free",Idea
+Tomato Cucumber Salad,Salads,"Everyday, BBQ",Mediterranean,10,0.60,"Vegan, Gluten-free",Idea
+Beet & Arugula Salad,Salads,Everyday,Canadian,10,1.00,"Vegetarian, Gluten-free",Idea
+Orzo Feta Salad,Salads,"BBQ, Lunchbox",Greek,20,0.90,Vegetarian,Idea
+Caprese Salad,Salads,"Everyday, Date Night",Italian,10,1.60,"Vegetarian, Gluten-free, Low-carb",Idea
+Spinach Salad with Warm Bacon Dressing,Salads,Everyday,American,15,1.20,"Gluten-free, Dairy-free",Idea
+Mango Avocado Salad,Salads,BBQ,Mexican,10,1.40,"Vegan, Gluten-free",Idea
+Ambrosia Salad,Salads,Holiday,Southern US,15,0.80,"Vegetarian, Gluten-free",Idea
+Japanese Ginger Dressing Salad,Salads,Everyday,Japanese,10,0.70,"Vegan, Gluten-free",Idea
+Classic Tabbouleh,Salads,Everyday,Lebanese,20,0.70,Vegan,Idea
+Grilled Corn Salad,Salads,BBQ,Canadian,20,0.70,"Vegetarian, Gluten-free",Idea
+Cheesy Garlic Pull-Apart Bread,Breads,"Game Day, Party",American,30,0.60,Vegetarian,Idea
+Parker House Rolls,Breads,Holiday,American,150,0.30,Vegetarian,Idea
+Whole Wheat Roti,Breads,Everyday,Indian,30,0.20,Vegan,Idea
+Homemade Pita Bread,Breads,Everyday,Middle Eastern,90,0.20,Vegan,Idea
+Homemade Corn Tortillas,Breads,Everyday,Mexican,30,0.20,"Vegan, Gluten-free",Idea
+Brioche Buns,Breads,"Everyday, BBQ",French,180,0.40,Vegetarian,Idea
+Herb Popovers,Breads,Holiday,American,40,0.30,Vegetarian,Idea
+Cumin Black Beans,Beans & Legumes,Everyday,Cuban,15,0.40,"Vegan, Gluten-free",Idea
+Braised Chickpeas with Tomato,Beans & Legumes,Everyday,Mediterranean,30,0.50,"Vegan, Gluten-free",Idea
+Frijoles de la Olla,Beans & Legumes,Everyday,Mexican,120,0.40,"Vegan, Gluten-free",Idea
+Edamame Succotash,Beans & Legumes,BBQ,Southern US,20,0.80,"Vegetarian, Gluten-free",Idea
+Garlic Butter Lima Beans,Beans & Legumes,Everyday,American,15,0.60,"Vegetarian, Gluten-free",Idea
+Chimichurri,Sauces & Condiments,BBQ,Argentinian,10,0.40,"Vegan, Gluten-free",Idea
+Tzatziki Sauce,Sauces & Condiments,Everyday,Greek,10,0.40,"Vegetarian, Gluten-free",Idea
+Mint Chutney,Sauces & Condiments,Everyday,Indian,10,0.30,"Vegan, Gluten-free",Idea
+Mushroom Gravy,Sauces & Condiments,"Everyday, Holiday",Canadian,20,0.40,Vegan,Idea
+Hollandaise Sauce,Sauces & Condiments,Brunch,French,15,0.50,"Vegetarian, Gluten-free",Idea

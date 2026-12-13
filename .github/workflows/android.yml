@@ -1,0 +1,92 @@
+# Builds the Android APK on every push to main (or by hand from the Actions tab).
+# The APK goes to:
+#   1. this run's artifacts and a release in this (private) repo, and
+#   2. the public Jakobe93/cookbook-releases repo, if the RELEASES_TOKEN secret is set.
+#      The app's "Check for updates" reads that public repo.
+name: Android APK
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: android-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      BUILD_NUMBER: ${{ github.run_number }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - run: npm ci
+
+      - name: Typecheck and data
+        run: |
+          npm run typecheck
+          npm run data
+          git diff --exit-code src/data/library.json || (echo "library.json is out of date: run npm run data and commit" && exit 1)
+
+      - name: Generate the Android project
+        run: npx expo prebuild --platform android --no-install --clean
+
+      # Release builds are signed with the template's debug key for now: stable, so updates
+      # install over each other, but fine for testing only. Swap in a private key before sharing.
+      # arm64 only: every current Android phone, and half the build time.
+      - name: Build APK
+        working-directory: android
+        run: ./gradlew assembleRelease --no-daemon -PreactNativeArchitectures=arm64-v8a
+
+      - name: Name the APK
+        id: apk
+        run: |
+          VERSION=$(node -p "require('./app.json').expo.version")
+          NAME="mise-${VERSION}-b${BUILD_NUMBER}.apk"
+          cp android/app/build/outputs/apk/release/app-release.apk "$NAME"
+          echo "name=$NAME" >> "$GITHUB_OUTPUT"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.apk.outputs.name }}
+          path: ${{ steps.apk.outputs.name }}
+
+      - name: Release in this repo
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "b${BUILD_NUMBER}" "${{ steps.apk.outputs.name }}" \
+            --title "Mise ${{ steps.apk.outputs.version }} (build ${BUILD_NUMBER})" \
+            --notes "$(git log -1 --pretty=%s)"
+
+      - name: Publish to the public releases repo
+        env:
+          GH_TOKEN: ${{ secrets.RELEASES_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::notice::RELEASES_TOKEN is not set, so the in-app update check will not see this build."
+            exit 0
+          fi
+          gh release create "b${BUILD_NUMBER}" "${{ steps.apk.outputs.name }}" \
+            --repo Jakobe93/cookbook-releases \
+            --title "Mise ${{ steps.apk.outputs.version }} (build ${BUILD_NUMBER})" \
+            --notes "$(git log -1 --pretty=%s)"

@@ -1,0 +1,32 @@
+Dish,Category,Occasion,Cuisine,Time (min),Cost per serving (CAD),Diet tags,Status
+Homemade Eggnog,Hot & Cozy,Holiday,Canadian,20,0.90,"Vegetarian, Gluten-free",Idea
+Hot Chocolate Bar,Hot & Cozy,Holiday,Canadian,15,0.80,"Vegetarian, Gluten-free, Kid-friendly",Idea
+Spiced Apple Cider,Hot & Cozy,Holiday,Canadian,20,0.60,"Vegan, Gluten-free, Kid-friendly",Idea
+Masala Chai,Hot & Cozy,Everyday,Indian,15,0.40,"Vegetarian, Gluten-free",Idea
+London Fog Latte,Hot & Cozy,Everyday,Canadian,10,0.70,"Vegetarian, Gluten-free",Idea
+Golden Milk (Turmeric Latte),Hot & Cozy,Everyday,Indian,10,0.60,"Vegan, Gluten-free",Idea
+Mexican Hot Chocolate,Hot & Cozy,Holiday,Mexican,10,0.70,"Vegetarian, Gluten-free",Idea
+Pumpkin Spice Latte,Hot & Cozy,Holiday,Canadian,10,0.90,"Vegetarian, Gluten-free",Idea
+Peppermint Mocha,Hot & Cozy,Holiday,American,10,0.90,"Vegetarian, Gluten-free",Idea
+Berry Banana Smoothie,Smoothies & Shakes,Everyday,Canadian,5,1.40,"Vegetarian, Gluten-free, Kid-friendly",Idea
+Mango Lassi,Smoothies & Shakes,Everyday,Indian,5,1.00,"Vegetarian, Gluten-free",Idea
+Peanut Butter Chocolate Protein Shake,Smoothies & Shakes,Everyday,American,5,1.60,"Vegetarian, Gluten-free",Idea
+Tropical Green Smoothie,Smoothies & Shakes,Everyday,Fusion,5,1.50,"Vegan, Gluten-free",Idea
+Classic Vanilla Milkshake,Smoothies & Shakes,"Everyday, Party",American,5,1.20,"Vegetarian, Gluten-free, Kid-friendly",Idea
+Strawberry Milkshake,Smoothies & Shakes,BBQ,American,5,1.30,"Vegetarian, Gluten-free, Kid-friendly",Idea
+Wild Blueberry Smoothie,Smoothies & Shakes,Everyday,Canadian,5,1.50,"Vegan, Gluten-free",Idea
+Cold Brew Coffee Shake,Smoothies & Shakes,Everyday,American,5,1.10,"Vegetarian, Gluten-free",Idea
+Fresh Lemonade,Lemonades & Iced Teas,BBQ,Canadian,10,0.40,"Vegan, Gluten-free, Kid-friendly",Idea
+Strawberry Basil Lemonade,Lemonades & Iced Teas,BBQ,Canadian,15,0.60,"Vegan, Gluten-free",Idea
+Southern Sweet Tea,Lemonades & Iced Teas,BBQ,Southern US,15,0.20,"Vegan, Gluten-free",Idea
+Peach Iced Tea,Lemonades & Iced Teas,BBQ,Canadian,15,0.40,"Vegan, Gluten-free",Idea
+Thai Iced Tea,Lemonades & Iced Teas,Everyday,Thai,15,0.70,"Vegetarian, Gluten-free",Idea
+Agua Fresca (Watermelon),Lemonades & Iced Teas,BBQ,Mexican,10,0.40,"Vegan, Gluten-free, Kid-friendly",Idea
+Horchata,Lemonades & Iced Teas,Everyday,Mexican,480,0.40,"Vegan, Gluten-free",Idea
+Virgin Mojito,Mocktails,"Party, BBQ",Cuban,10,0.70,"Vegan, Gluten-free",Idea
+Cranberry Spritzer,Mocktails,"Holiday, Party",Canadian,5,0.60,"Vegan, Gluten-free",Idea
+Sparkling Pomegranate Punch,Mocktails,"Holiday, Party",Canadian,10,0.80,"Vegan, Gluten-free",Idea
+Virgin Caesar,Mocktails,Brunch,Canadian,5,0.90,"Vegan, Gluten-free, Spicy",Idea
+Shirley Temple,Mocktails,Party,American,5,0.50,"Vegan, Gluten-free, Kid-friendly",Idea
+Cucumber Mint Cooler,Mocktails,BBQ,Canadian,10,0.50,"Vegan, Gluten-free",Idea
+Sparkling Apple Cider Punch,Mocktails,Holiday,Canadian,10,0.60,"Vegan, Gluten-free, Kid-friendly",Idea
