@@ -50,7 +50,7 @@ export const palettes: Record<'dark' | 'light', Palette> = {
     danger: '#F5556D',
     check: '#84CC16',
     onCheck: '#0E1A04',
-    aisle: { Meat: '#F5556D', Dairy: '#7FB2F5', Produce: '#84CC16', Pantry: '#F5A524', Other: '#97A3B2' },
+    aisle: { Meat: '#F5556D', Dairy: '#7FB2F5', Produce: '#84CC16', Bakery: '#E8B07A', Frozen: '#8FE3F5', Pantry: '#F5A524', Other: '#97A3B2' },
   },
   light: {
     dark: false,
@@ -73,7 +73,7 @@ export const palettes: Record<'dark' | 'light', Palette> = {
     danger: '#C62828',
     check: '#23803A',
     onCheck: '#FFFFFF',
-    aisle: { Meat: '#D9603E', Dairy: '#3D7FD9', Produce: '#3E9A2E', Pantry: '#C9921A', Other: '#8A8279' },
+    aisle: { Meat: '#D9603E', Dairy: '#3D7FD9', Produce: '#3E9A2E', Bakery: '#A8743A', Frozen: '#2A93AD', Pantry: '#C9921A', Other: '#8A8279' },
   },
 };
 

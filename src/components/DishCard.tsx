@@ -4,7 +4,6 @@ import { Pressable, Text, View } from 'react-native';
 import Svg, { Defs, LinearGradient, Rect, Stop } from 'react-native-svg';
 import DishArt from './DishArt';
 import { minutesLabel, money, type Dish } from '@/lib/library';
-import { recipes } from '@/lib/recipes';
 import { useTheme } from '@/lib/store';
 import { F, R } from '@/lib/theme';
 
@@ -54,7 +53,6 @@ export function DishRow({ dish, saved }: { dish: Dish; saved?: boolean }) {
         </Text>
         <Text style={{ fontFamily: F.body, fontSize: 12, color: c.muted }}>
           {minutesLabel(dish.minutes)} · <Text style={{ color: c.money, fontFamily: F.bodySemi }}>{money(dish.cost)}</Text>/serving
-          {recipes[dish.id] ? <Text style={{ color: c.link, fontFamily: F.bodySemi }}> · Full recipe</Text> : null}
         </Text>
       </View>
       {saved ? <Feather name="bookmark" size={18} color={c.link} style={{ alignSelf: 'center' }} /> : null}

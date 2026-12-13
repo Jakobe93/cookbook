@@ -5,7 +5,7 @@ import { ScrollView, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Body, Button, Card, IconButton, Label, Screen, Segmented } from '@/components/ui';
 import { getDish, money } from '@/lib/library';
-import { packSize, recipes, sampleDistanceKm, samplePrices } from '@/lib/recipes';
+import { packOf, priceOf, recipes, sampleDistanceKm } from '@/lib/recipes';
 import { useApp, useTheme } from '@/lib/store';
 import { F } from '@/lib/theme';
 
@@ -24,11 +24,11 @@ export default function Shop() {
   const plans = useMemo(() => {
     if (!full) return null;
     const skip = (have ?? '').split(',').filter(Boolean);
-    const items = full.ingredients.filter((i) => !skip.includes(i.key));
-    const stores = state.stores.filter((s) => samplePrices[s]);
+    const items = full.ingredients.filter((i) => !i.staple && !skip.includes(i.key));
+    const stores = state.stores.filter((s) => sampleDistanceKm[s] !== undefined);
     if (!stores.length || !items.length) return { items, stores, plans: null };
     const single = (s: string): Stop[] => {
-      const rows = items.map((i) => ({ key: i.key, name: i.name, aisle: i.aisle, price: samplePrices[s][i.key] ?? 0 }));
+      const rows = items.map((i) => ({ key: i.key, name: i.name, aisle: i.aisle, price: priceOf(s, i) }));
       return [{ store: s, items: rows, subtotal: rows.reduce((a, r) => a + r.price, 0) }];
     };
     const total = (st: Stop[]) => st.reduce((a, s) => a + s.subtotal, 0);
@@ -42,8 +42,8 @@ export default function Shop() {
         const [a, b] = [stores[x], stores[y]];
         const stops: Stop[] = [{ store: a, items: [], subtotal: 0 }, { store: b, items: [], subtotal: 0 }];
         for (const i of items) {
-          const pa = samplePrices[a][i.key] ?? 0;
-          const pb = samplePrices[b][i.key] ?? 0;
+          const pa = priceOf(a, i);
+          const pb = priceOf(b, i);
           const s = pa <= pb ? stops[0] : stops[1];
           const price = Math.min(pa, pb);
           s.items.push({ key: i.key, name: i.name, aisle: i.aisle, price });
@@ -100,7 +100,7 @@ export default function Shop() {
 
   const addAll = () => {
     update((s) => ({
-      list: [...s.list, ...stops.flatMap((st) => st.items.map((i) => ({ id: `${dish.id}-${i.key}-${Date.now()}`, text: `${i.name} · ${packSize[i.key] ?? ''} · ${st.store}`, aisle: i.aisle, done: false, from: dish.name })))],
+      list: [...s.list, ...stops.flatMap((st) => st.items.map((i) => ({ id: `${dish.id}-${i.key}-${Date.now()}`, text: [i.name, packOf(i.key), st.store].filter(Boolean).join(' · '), aisle: i.aisle, done: false, from: dish.name })))],
     }));
     router.push('/list');
   };
@@ -143,7 +143,7 @@ export default function Shop() {
               <View key={i.key} style={{ minHeight: 44, flexDirection: 'row', alignItems: 'center', gap: 10, paddingHorizontal: 14 }}>
                 <View style={{ width: 7, height: 7, borderRadius: 4, backgroundColor: c.aisle[i.aisle] }} />
                 <Text style={{ flex: 1, fontFamily: F.body, fontSize: 15, color: c.text }}>
-                  {i.name} <Text style={{ color: c.muted, fontSize: 13 }}>· {packSize[i.key]}</Text>
+                  {i.name}{packOf(i.key) ? <Text style={{ color: c.muted, fontSize: 13 }}> · {packOf(i.key)}</Text> : null}
                 </Text>
                 <Text style={{ fontFamily: F.display, fontSize: 17, color: c.text }}>{money(i.price)}</Text>
               </View>

@@ -32,7 +32,8 @@
     "android": "expo run:android",
     "typecheck": "tsc --noEmit",
     "data": "node scripts/build-data.mjs",
-    "icons": "node scripts/make-icons.cjs"
+    "icons": "node scripts/make-icons.cjs",
+    "recipes": "node scripts/build-recipes.mjs"
   },
   "private": true
 }

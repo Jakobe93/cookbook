@@ -6,7 +6,7 @@ import { Body, Button, Card, Label, Screen, Title } from '@/components/ui';
 import { useApp, useTheme, type ListItem } from '@/lib/store';
 import { F } from '@/lib/theme';
 
-const AISLES = ['Produce', 'Meat', 'Dairy', 'Pantry', 'Other'];
+const AISLES = ['Produce', 'Bakery', 'Meat', 'Dairy', 'Frozen', 'Pantry', 'Other'];
 
 export default function ListScreen() {
   const c = useTheme();

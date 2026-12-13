@@ -44,7 +44,8 @@ jobs:
         run: |
           npm run typecheck
           npm run data
-          git diff --exit-code src/data/library.json || (echo "library.json is out of date: run npm run data and commit" && exit 1)
+          npm run recipes
+          git diff --exit-code src/data || (echo "src/data is out of date: run npm run data and npm run recipes, then commit" && exit 1)
 
       - name: Generate the Android project
         run: npx expo prebuild --platform android --no-install --clean

@@ -39,7 +39,7 @@ export default function RecipeScreen() {
   const { state, update } = useApp();
   const [tab, setTab] = useState<'ing' | 'steps'>('ing');
   const [serves, setServes] = useState(full?.serves ?? state.prefs.household);
-  const [have, setHave] = useState<string[]>([]);
+  const [have, setHave] = useState<string[]>(() => full?.ingredients.filter((i) => i.staple).map((i) => i.key) ?? []);
 
   const similar = useMemo(
     () => (dish ? dailyShuffle(library.filter((d) => d.kind === dish.kind && d.group === dish.group && d.id !== dish.id), 11).slice(0, 8) : []),
