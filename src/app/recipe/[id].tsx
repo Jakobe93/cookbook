@@ -1,9 +1,10 @@
 import Feather from '@expo/vector-icons/Feather';
 import { router, useLocalSearchParams } from 'expo-router';
 import { useMemo, useState } from 'react';
-import { Pressable, ScrollView, Share, Text, View } from 'react-native';
+import { Linking, Pressable, ScrollView, Share, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import DishArt from '@/components/DishArt';
+import { photos } from '@/data/photos';
 import { DishTile } from '@/components/DishCard';
 import { Body, Button, Card, Label, Screen, Segmented, Title } from '@/components/ui';
 import { dailyShuffle, getDish, library, minutesLabel, money } from '@/lib/library';
@@ -91,6 +92,24 @@ export default function RecipeScreen() {
             <Text style={{ fontFamily: F.display, fontSize: 40, lineHeight: 38, color: '#FFFFFF', textTransform: 'uppercase' }}>{dish.name}</Text>
           </View>
         </View>
+
+        {photos[dish.id] ? (
+          <View style={{ flexDirection: 'row', justifyContent: 'space-between', paddingHorizontal: 20, paddingTop: 8 }}>
+            <Pressable onPress={() => Linking.openURL(photos[dish.id].link).catch(() => {})} accessibilityRole="link" hitSlop={8}>
+              <Text style={{ fontFamily: F.body, fontSize: 11, color: c.muted }}>Photo: {photos[dish.id].by} on Pixabay</Text>
+            </Pressable>
+            <Pressable
+              onPress={() =>
+                Linking.openURL(
+                  `https://github.com/Jakobe93/cookbook/issues/new?title=${encodeURIComponent(`Wrong photo: ${dish.id}`)}&body=${encodeURIComponent(`The photo for ${dish.name} doesn't match. Better search words (optional):`)}`,
+                ).catch(() => {})
+              }
+              accessibilityRole="link"
+              hitSlop={8}>
+              <Text style={{ fontFamily: F.body, fontSize: 11, color: c.link }}>Wrong photo?</Text>
+            </Pressable>
+          </View>
+        ) : null}
 
         <View style={{ padding: 20, gap: 16 }}>
           <Card style={{ flexDirection: 'row' }}>

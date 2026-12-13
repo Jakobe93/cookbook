@@ -1,12 +1,14 @@
 import { useMemo } from 'react';
+import { Image } from 'react-native';
 import Svg, { Circle, Defs, Ellipse, RadialGradient, Rect, Stop } from 'react-native-svg';
 
 // 'thumb' is the small square crop in list rows: plate only, nothing at the edges to get cut off.
 import type { Dish } from '@/lib/library';
+import { photos } from '@/data/photos';
 
-// Stand-in artwork until real photos exist: a top-down plate whose colours
-// come from the dish, so every card looks different and the same dish always
-// looks the same.
+// Shows the dish's photo when it has one (src/data/photos.ts, from scripts/fetch-photos.mjs).
+// Otherwise falls back to drawn art: a top-down plate whose colours come from the dish,
+// so every card looks different and the same dish always looks the same.
 
 const FOOD: Record<string, [string, string]> = {
   chicken: ['#F2B45E', '#C9772F'],
@@ -45,7 +47,17 @@ function foodKey(d: Dish): keyof typeof FOOD {
   return 'plant';
 }
 
-export default function DishArt({ dish, size = 'card' }: { dish: Dish; size?: 'thumb' | 'card' | 'hero' }) {
+type Props = { dish: Dish; size?: 'thumb' | 'card' | 'hero' };
+
+export default function DishArt({ dish, size = 'card' }: Props) {
+  const photo = photos[dish.id];
+  if (photo) {
+    return <Image source={photo.src} resizeMode="cover" fadeDuration={150} accessibilityIgnoresInvertColors style={{ width: '100%', height: '100%', backgroundColor: '#1E1C1A' }} />;
+  }
+  return <PlateArt dish={dish} size={size} />;
+}
+
+function PlateArt({ dish, size = 'card' }: Props) {
   const art = useMemo(() => {
     const h = hash(dish.id);
     const [light, dark] = FOOD[foodKey(dish)];

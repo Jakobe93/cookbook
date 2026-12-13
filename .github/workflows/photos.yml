@@ -1,0 +1,62 @@
+# Finds a Pixabay photo for every dish that doesn't have one yet, commits them,
+# then starts a new app build. Run it by hand from the Actions tab.
+# The key lives only in the PIXABAY_KEY repository secret; GitHub hides it from logs.
+name: Dish photos
+
+on:
+  workflow_dispatch:
+    inputs:
+      redo:
+        description: 'Dish ids to pick again, comma separated ("all" for every dish). Leave blank for new dishes only.'
+        required: false
+        default: ''
+
+concurrency:
+  group: photos
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+      - run: npm install --no-save sharp@0.35.6
+
+      - name: Find photos
+        env:
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+          REDO: ${{ inputs.redo }}
+        run: node scripts/fetch-photos.mjs
+
+      # Runs even if the search stopped early, so finished photos aren't lost.
+      - name: Commit photos
+        if: always()
+        id: commit
+        run: |
+          node scripts/fetch-photos.mjs --generate
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/photos data/photos.json src/data/photos.ts
+          if git diff --cached --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git commit -m "Photos: update dish photos"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      # A push made by this workflow doesn't start other workflows, so start the app build directly.
+      - name: Build the app
+        if: always() && steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run android.yml --ref main
