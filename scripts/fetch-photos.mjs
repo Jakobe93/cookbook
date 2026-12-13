@@ -70,7 +70,7 @@ fs.mkdirSync(OUT_DIR, { recursive: true });
 
 // Words that say nothing about what the food looks like.
 const STOP = new Set(
-  'a an and the with of in on au de la le du da al alla con y or for to style classic homemade easy quick simple best mini one pan sheet skillet instant pot slow cooker baked fresh my our s from bar platter board night'.split(' '),
+  'a an and the with of in on au de la le du da al alla con y or for to style classic homemade easy quick simple best mini one pan sheet skillet instant pot slow cooker fresh my our s from night free'.split(' '),
 );
 const words = (s) =>
   s
@@ -80,7 +80,13 @@ const words = (s) =>
     .replace(/[^a-z\s-]/g, ' ')
     .split(/[\s-]+/)
     .filter((w) => w.length > 2 && !STOP.has(w));
-const stem = (w) => w.replace(/(ies)$/, 'y').replace(/(es|s)$/, '');
+// Rough singular form so "cookies" matches "cookie" and "sandwiches" matches "sandwich".
+const stem = (w) =>
+  w
+    .replace(/ies$/, 'y')
+    .replace(/(oes|ches|shes|sses|xes)$/, (m) => m.slice(0, -2))
+    .replace(/([^s])s$/, '$1')
+    .replace(/ie$/, 'y');
 
 function queriesFor(d) {
   const o = overrides[d.id];
@@ -88,9 +94,9 @@ function queriesFor(d) {
   const name = d.name.replace(/&/g, 'and');
   const plain = name.replace(/\([^)]*\)/g, '').trim();
   const inner = (name.match(/\(([^)]*)\)/) || [])[1];
-  const noWith = plain.split(/\s+with\s+|\s+and\s+/i)[0];
-  const w = words(noWith);
-  const qs = [plain, inner, noWith, w.slice(-2).join(' '), w.slice(-1).join(' ')];
+  const noWith = mainPart(d);
+  const w = words(noWith).filter((x) => !WEAK.has(stem(x)));
+  const qs = [plain, inner, noWith, w.slice(-2).join(' '), w.slice(0, 1).concat(w.slice(-1)).join(' ')];
   return [...new Set(qs.filter((q) => q && q.trim().length > 2).map((q) => q.trim()))];
 }
 
@@ -125,29 +131,49 @@ async function search(q, foodOnly) {
   throw new Error('Pixabay kept rate limiting');
 }
 
-const used = new Set(Object.values(cache).map((p) => p?.pid).filter(Boolean));
+const redo = (process.env.REDO || '').split(',').map((s) => s.trim()).filter(Boolean);
+const used = new Set(redo.includes('all') ? [] : Object.values(cache).map((p) => p?.pid).filter(Boolean));
 
+// Words that name a serving format rather than the food, so they can't be the main word.
+const WEAK = new Set(['bite', 'bowl', 'cup', 'tray', 'board', 'platter', 'box', 'stack', 'side', 'bar', 'kit', 'boat', 'pack']);
+const plainName = (d) => d.name.replace(/&/g, 'and').replace(/\([^)]*\)/g, '').trim();
+const mainPart = (d) => plainName(d).split(/\s+with\s+|\s+and\s+|\s+on\s+|\s+over\s+/i)[0];
+
+// The word that says what the dish is: the last real word before "with ...".
+function headOf(d) {
+  const w = words(mainPart(d)).map(stem);
+  const strong = w.filter((x) => !WEAK.has(x));
+  return (strong.length ? strong : w).at(-1);
+}
+
+// A photo counts only if its tags include the main word AND, for longer names,
+// at least one other word from the name. Better no photo than a wrong one.
 function pick(d, hits) {
-  const want = [...new Set(words(d.name.replace(/\([^)]*\)/g, '')).map(stem))];
-  const need = want.length >= 3 ? 2 : 1;
+  const want = [...new Set(words(plainName(d)).map(stem))];
+  const head = headOf(d);
+  const need = Math.min(2, want.length);
   let best = null;
   for (const h of hits) {
-    const tags = new Set(String(h.tags).toLowerCase().split(/[,\s]+/).map(stem));
+    const tagList = String(h.tags).toLowerCase().split(/[,\s]+/).map(stem);
+    const tags = new Set(tagList);
+    if (!tags.has(head)) continue;
     const matched = want.filter((w) => tags.has(w)).length;
-    const score = matched * 10 + Math.log10((h.likes || 0) + (h.downloads || 0) / 50 + 1) - (used.has(h.id) ? 8 : 0);
-    if (!best || score > best.score) best = { h, matched, score };
+    if (matched < need) continue;
+    const score = matched * 10 + (tagList[0] === head ? 2 : 0) + Math.log10((h.likes || 0) + (h.downloads || 0) / 50 + 1) - (used.has(h.id) ? 15 : 0);
+    if (!best || score > best.score) best = { h, matched, score, tags: h.tags };
   }
-  return best && best.matched >= Math.min(need, want.length) ? best : null;
+  return best;
 }
 
 async function find(d) {
-  let fallback = null;
+  let best = null;
+  const want = new Set(words(plainName(d)).map(stem)).size;
   for (const q of queriesFor(d)) {
-    const best = pick(d, await search(q, true));
-    if (best && best.matched >= Math.min(2, words(d.name).length)) return { ...best, q };
-    if (best && (!fallback || best.score > fallback.score)) fallback = { ...best, q };
+    const b = pick(d, await search(q, true));
+    if (b && (!best || b.score > best.score)) best = { ...b, q };
+    if (best && best.matched >= Math.min(3, want) && !used.has(best.h.id)) break;
   }
-  return fallback;
+  return best;
 }
 
 async function save(d, h) {
@@ -157,7 +183,6 @@ async function save(d, h) {
   await sharp(buf).resize({ width: WIDTH, withoutEnlargement: true }).webp({ quality: QUALITY }).toFile(path.join(OUT_DIR, `${d.id}.webp`));
 }
 
-const redo = (process.env.REDO || '').split(',').map((s) => s.trim()).filter(Boolean);
 const todo = dishes.filter((d) => {
   if (redo.includes('all') || redo.includes(d.id)) return true;
   if (d.id in overrides && overrides[d.id] === null) return false;
@@ -171,18 +196,20 @@ let missing = 0;
 for (const [i, d] of todo.entries()) {
   if (overrides[d.id] === null) {
     cache[d.id] = { none: true };
+    fs.rmSync(path.join(OUT_DIR, `${d.id}.webp`), { force: true });
     continue;
   }
   try {
     const best = await find(d);
     if (!best) {
       cache[d.id] = { none: true };
+      fs.rmSync(path.join(OUT_DIR, `${d.id}.webp`), { force: true });
       missing++;
       console.log(`  no match  ${d.id}`);
     } else {
       await save(d, best.h);
       used.add(best.h.id);
-      cache[d.id] = { pid: best.h.id, by: best.h.user, link: best.h.pageURL, q: overrides[d.id] ?? best.q };
+      cache[d.id] = { pid: best.h.id, by: best.h.user, link: best.h.pageURL, q: overrides[d.id] ?? best.q, tags: best.tags };
       found++;
     }
   } catch (e) {
