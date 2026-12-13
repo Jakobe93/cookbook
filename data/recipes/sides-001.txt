@@ -603,7 +603,7 @@ Salt | taste | S
 # jeera-rice | 4 | Easy
 Basmati rice | 1 1/2 cup | P
 Cumin seeds | 2 tsp | P
-Ghee or oil | 2 tbsp | S
+Vegetable oil | 2 tbsp | S
 Bay leaf | 1 | P
 Water | 2 1/4 cup | S
 Fresh cilantro | 2 tbsp | V

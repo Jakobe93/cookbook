@@ -609,7 +609,7 @@ Salt | 1/4 tsp | S
 # fruit-popsicles | 8 | Easy
 Strawberries or mango | 2 cup | V
 Orange juice | 1 cup | P
-Honey or maple syrup | 2 tbsp | P
+Maple syrup | 2 tbsp | P
 Kiwi, sliced | 2 | V
 Blueberries | 1/2 cup | V
 - Blend | | Blend the strawberries or mango with the orange juice and maple syrup.

@@ -490,7 +490,7 @@ Salt | taste | S
 # portobello-steak-frites | 4 | Easy
 Portobello mushroom caps | 6 | V
 Balsamic vinegar | 2 tbsp | P
-Soy sauce | 1 tbsp | P
+Tamari (gluten-free soy sauce) | 1 tbsp | P
 Garlic | 3 cloves | V
 Fresh thyme | 3 | V
 Russet potatoes | 4 | V
@@ -500,7 +500,7 @@ Dijon mustard | 1 tsp | P
 Olive oil | 5 tbsp | S
 Salt and pepper | taste | S
 - Fries | 30 | Heat the oven to 220°C (425°F). Cut the potatoes into fries, toss with 3 tbsp oil and salt and roast, turning once, until crisp.
-- Marinate | 10 | Whisk the balsamic, soy sauce, 1 grated garlic clove, thyme and the rest of the oil and brush over the mushrooms.
+- Marinate | 10 | Whisk the balsamic, tamari, 1 grated garlic clove, thyme and the rest of the oil and brush over the mushrooms.
 - Sear | 8 | Sear the mushrooms in a hot pan, gill-side up first, until tender and browned. Slice thickly.
 - Serve | | Toss the fries with parsley and the rest of the garlic, minced. Serve with the mushrooms and mustard mayo.
 

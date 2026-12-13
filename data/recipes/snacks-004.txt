@@ -136,7 +136,7 @@ Vegetable oil for frying | 1 l | S
 
 # fried-calamari | 4 | Easy
 Squid tubes and tentacles | 500 g | M
-Buttermilk or milk | 1/2 cup | D
+Unsweetened oat milk | 1/2 cup | P
 All-purpose flour | 3/4 cup | P
 Cornstarch | 1/4 cup | P
 Paprika | 1 tsp | P
@@ -145,7 +145,7 @@ Lemon | 1 | V
 Marinara sauce | 1 cup | P
 Vegetable oil for frying | 1 l | S
 Salt | 1 tsp | S
-- Prep | 15 | Cut the tubes into rings and soak everything in the milk for 15 minutes. (For dairy-free, use oat milk.)
+- Prep | 15 | Cut the tubes into rings and soak everything in the oat milk for 15 minutes.
 - Coat | | Drain and toss in the flour, cornstarch, paprika, garlic powder and salt.
 - Fry | 3 | Fry at 190°C (375°F) in small batches for about 1 1/2 minutes, just until golden. Any longer and it turns rubbery.
 - Serve | | Salt, then serve with lemon wedges and marinara.
