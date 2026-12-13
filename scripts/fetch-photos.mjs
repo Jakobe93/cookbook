@@ -177,7 +177,12 @@ async function find(d) {
 }
 
 async function save(d, h) {
-  const res = await fetch(h.webformatURL);
+  let res;
+  for (let attempt = 0; attempt < 5; attempt++) {
+    res = await fetch(h.webformatURL);
+    if (res.status !== 429) break;
+    await sleep(15000 * (attempt + 1)); // the image server throttles too; back off and retry
+  }
   if (!res.ok) throw new Error(`image download failed: HTTP ${res.status}`);
   const buf = Buffer.from(await res.arrayBuffer());
   await sharp(buf).resize({ width: WIDTH, withoutEnlargement: true }).webp({ quality: QUALITY }).toFile(path.join(OUT_DIR, `${d.id}.webp`));
