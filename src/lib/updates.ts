@@ -10,7 +10,7 @@ export type UpdateResult =
   | { status: 'available'; build: number; latest: number; title: string; notes: string; url: string }
   | { status: 'error'; build: number; message: string };
 
-const repo: string = Constants.expoConfig?.extra?.updatesRepo ?? 'Jakobe93/cookbook-releases';
+const repo: string = Constants.expoConfig?.extra?.updatesRepo ?? 'Jakobe93/cookbook';
 
 export function currentBuild(): number {
   return Number(Application.nativeBuildVersion ?? Constants.expoConfig?.extra?.buildNumber ?? 0);

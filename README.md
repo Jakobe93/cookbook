@@ -15,18 +15,15 @@ Every push to `main` builds a new APK in GitHub Actions (about 15–25 minutes).
 2. **After that:** Settings → Updates → *Check for updates* in the app. It downloads the newest
    build and Android installs it over the old one, keeping your saved recipes and list.
 
-### One-time setup for in-app updates
+### How updates find new builds
 
-The app checks a **public** repo for new builds, because this repo is private and the app must
-never hold a token.
+The app reads this repo's latest release, which works because the repo is public and needs no
+token in the app. If the repo is ever made private:
 
-1. Create a public repo named `cookbook-releases` and tick *Add a README* (it needs one commit).
-2. Create a fine-grained token (GitHub → Settings → Developer settings → Fine-grained tokens):
-   repository access *only* `cookbook-releases`, permission *Contents: Read and write*.
-3. In this repo: Settings → Secrets and variables → Actions → New secret named
-   `RELEASES_TOKEN` with that token.
-
-Without the secret, builds still work; they just don't show up in the in-app update check.
+1. Create a public repo `cookbook-releases` with a README (it needs one commit).
+2. Make a fine-grained token with access to only that repo, *Contents: Read and write*, and save
+   it here as the Actions secret `RELEASES_TOKEN`. CI then copies each APK there.
+3. Change `extra.updatesRepo` in `app.json` to `Jakobe93/cookbook-releases`.
 
 ## Working on it
 
@@ -65,7 +62,7 @@ Rules, adapted from the nxt-md guides, for everything we add:
   my account button that really deletes. Only collect the diet and allergy data the features
   need.
 - **Updates:** the app only downloads APKs from
-  `github.com/Jakobe93/cookbook-releases/releases/download/`.
+  the releases of the repo in `app.json` (`extra.updatesRepo`).
 - **Signing:** CI currently signs with Expo's shared debug key so builds install over each
   other while testing. Switch to a private upload key (kept in Actions secrets) before giving
   the app to anyone else; Android will need one uninstall when that happens.

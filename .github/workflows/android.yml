@@ -1,8 +1,8 @@
 # Builds the Android APK on every push to main (or by hand from the Actions tab).
-# The APK goes to:
-#   1. this run's artifacts and a release in this (private) repo, and
-#   2. the public Jakobe93/cookbook-releases repo, if the RELEASES_TOKEN secret is set.
-#      The app's "Check for updates" reads that public repo.
+# The APK goes to this run's artifacts and a release in this repo, tagged b<run number>.
+# The app's "Check for updates" reads this repo's latest release (app.json extra.updatesRepo).
+# If this repo is ever made private, the app can't read it: create a public
+# Jakobe93/cookbook-releases repo, add a RELEASES_TOKEN secret, and point updatesRepo there.
 name: Android APK
 
 on:
@@ -78,14 +78,11 @@ jobs:
             --title "Mise ${{ steps.apk.outputs.version }} (build ${BUILD_NUMBER})" \
             --notes "$(git log -1 --pretty=%s)"
 
-      - name: Publish to the public releases repo
+      - name: Copy to a public releases repo (only if this repo goes private)
         env:
           GH_TOKEN: ${{ secrets.RELEASES_TOKEN }}
         run: |
-          if [ -z "$GH_TOKEN" ]; then
-            echo "::notice::RELEASES_TOKEN is not set, so the in-app update check will not see this build."
-            exit 0
-          fi
+          if [ -z "$GH_TOKEN" ]; then exit 0; fi
           gh release create "b${BUILD_NUMBER}" "${{ steps.apk.outputs.name }}" \
             --repo Jakobe93/cookbook-releases \
             --title "Mise ${{ steps.apk.outputs.version }} (build ${BUILD_NUMBER})" \
