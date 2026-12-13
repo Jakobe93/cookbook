@@ -33,6 +33,7 @@ const slug = (s) => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, 
 function parseAmount(raw, where, errors) {
   const t = raw.trim();
   if (t === 'taste') return { amount: 0, unit: 'taste' };
+  if (t === 'pinch') return { amount: 1, unit: 'pinch' };
   const m = /^(\d+(?:\.\d+)?)(?:\s+(\d+)\/(\d+)|\/(\d+))?\s*([a-z]*)$/i.exec(t);
   if (!m) { errors.push(`${where}: bad amount "${raw}"`); return { amount: 0, unit: '' }; }
   let amount = Number(m[1]);
