@@ -536,7 +536,7 @@ Vegan mayonnaise | 1/4 cup | P
 Olive oil | 1 tbsp | S
 Salt | taste | S
 - Prep | | Drain and rinse the jackfruit, cut off the hard core pieces and shred the rest with your fingers.
-- Cook | 15 | Soften the onion in the oil, add the garlic, paprika and jackfruit and cook until starting to brown. Add the BBQ sauce, vinegar and 1/4 cup water and simmer until thick.
+- Cook | 25 | Soften the onion in the oil, add the garlic, paprika and jackfruit and cook until starting to brown. Add the BBQ sauce, vinegar and 1/4 cup water, cover and simmer, shredding with two forks as it softens, until thick, about 20 minutes.
 - Slaw | | Toss the coleslaw mix with the mayonnaise and a pinch of salt.
 - Build | | Pile the jackfruit on toasted buns and top with slaw.
 
@@ -562,7 +562,7 @@ Vegetable oil | 2 tbsp | S
 
 # vegetable-paella | 4 | Medium
 Short-grain rice (bomba or arborio) | 1 1/2 cup | P
-Vegetable broth | 1 l | P
+Vegetable broth | 900 ml | P
 Saffron threads | pinch | P
 Smoked paprika | 2 tsp | P
 Onion | 1 | V
@@ -595,7 +595,7 @@ Vegetable oil | 3 tbsp | S
 Salt | pinch | S
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
 - Coat | | Heat the oven to 220°C (425°F). Whisk the cornstarch with 1/2 cup water and the salt, toss the florets in it, then with the oil.
-- Roast | 25 | Roast on a lined pan, turning once, until crisp and golden.
+- Roast | 30 | Roast on a lined pan, turning once, until crisp and golden, about 30 minutes.
 - Glaze | 2 | Simmer the gochujang, soy sauce, maple syrup, vinegar and garlic until glossy. Toss with the cauliflower and top with sesame seeds and green onions. Serve with rice.
 
 # roasted-veggie-quinoa-buddha-bowl | 4 | Easy
@@ -737,7 +737,7 @@ Sesame seeds | 1 tbsp | P
 Chicken thighs, boneless | 500 g | M
 Cured chorizo, gluten-free | 150 g | M
 Short-grain rice (bomba or arborio) | 2 cup | P
-Chicken broth | 1.25 l | P
+Chicken broth | 1.2 l | P
 Saffron threads | pinch | P
 Smoked paprika | 2 tsp | P
 Onion | 1 | V

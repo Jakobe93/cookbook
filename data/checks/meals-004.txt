@@ -148,3 +148,82 @@ ok  Macaroni cooked in the pot with broth, a 796 ml can of tomatoes, beans and c
 src Eat With Clarity | https://eatwithclarity.com/teriyaki-tempeh-stir-fry/
 src Vegan on Board | https://veganonboard.com/wprm_print/teriyaki-tempeh-stir-fry
 ok  Tempeh steamed first to take the bitterness out (Eat With Clarity: about 10 minutes, optional), fried golden, vegetables stir-fried, soy-sweetener-vinegar sauce thickened with cornstarch, matches Vegan on Board
+
+# chana-masala
+src Cookie and Kate | https://cookieandkate.com/quick-vegan-chana-masala/
+src Love and Lemons | https://loveandlemons.com/chana-masala/
+ok  Cumin seeds bloomed, onion cooked deep golden, garlic, ginger, chili, coriander, garam masala and turmeric, tomatoes cooked down, 2 cans of chickpeas simmered until thick (10-25 minutes across both), matches both
+
+# portobello-steak-frites
+src Farm to People | https://farmtopeople.com/blog/recipe/portobello-steak-frites
+src Food Network | https://www.foodnetwork.com/recipes/portobello-mushrooms-grilled-like-a-steak-recipe-2129444.amp
+ok  Portobellos brushed with a balsamic, olive oil, garlic and thyme marinade and seared until tender, as both do; ours adds tamari; oven fries at 220°C about 30 minutes in place of Farm to People's deep-fried ones
+
+# red-lentil-soup
+src Love and Lemons | https://www.loveandlemons.com/red-lentil-soup
+src Harvard Nutrition Source | https://nutritionsource.hsph.harvard.edu/curried-red-lentil-soup/
+ok  1 1/2 cups red lentils in 1.5 litres broth simmered until they fall apart, then pureed with lemon, matches Harvard Nutrition Source exactly (1 1/2 cups to 6 cups liquid, about 15 minutes) and Love and Lemons (mostly blended)
+
+# bbq-jackfruit-sandwiches
+src Minimalist Baker | https://minimalistbaker.com/bbq-jackfruit-sandwiches-with-avocado-slaw/
+src Pinch of Yum | https://pinchofyum.com/bbq-jackfruit-sandwiches
+fix Simmer covered about 20 minutes, shredding as it softens (Minimalist Baker: 20 minutes covered, then shred); 15 wasn't enough for the jackfruit to pull apart
+ok  Young jackfruit in water or brine, rinsed, cores cut off, browned, then BBQ sauce, as both do
+
+# peanut-tofu-satay-bowls
+src Rainbow Plant Life | https://rainbowplantlife.com/baked-peanut-tofu
+src Delish Knowledge | https://www.delishknowledge.com/tofu-satay-bowls/
+ok  Pressed tofu baked at 220°C (425°F) about 20 minutes until golden, peanut sauce with coconut milk, soy, lime, garlic and a sweetener, matches both (Rainbow Plant Life: 425°F 20 minutes)
+
+# vegetable-paella
+src Food52 | https://food52.com/recipes/86139-best-vegetarian-paella-recipe
+src Tienda | https://tienda.com/blogs/recipes/vegetarian-paella
+fix Broth 1 litre -> 900 ml for 1 1/2 cups rice (about 1:2.5): Food52 uses 2 cups rice to 5 cups stock, Tienda 1 1/2 to 3
+ok  Saffron broth, sofrito of onion, pepper, garlic, paprika and grated tomato, rice spread and not stirred, then a short blast of heat for the socarrat and a rest, matches Food52
+
+# gochujang-glazed-cauliflower
+src Vegan Richa | https://www.veganricha.com/gochujang-cauliflower-baked/
+src The Foodie Takes Flight | https://thefoodietakesflight.com/korean-gochujang-cauliflower-vegan-recipe/
+fix Roast 25 -> about 30 minutes (Vegan Richa: 425°F 30 minutes)
+ok  Florets in a cornstarch batter, baked crisp, tossed in gochujang, soy, maple and vinegar glaze, matches both
+
+# roasted-veggie-quinoa-buddha-bowl
+src Two Peas & Their Pod | https://www.twopeasandtheirpod.com/roasted-cauliflower-sweet-potato-chickpea-bowl/
+src Minimalist Baker | https://minimalistbaker.com/sweet-potato-chickpea-buddha-bowl/
+ok  Sweet potato, broccoli, onion and chickpeas roasted about 25 minutes (Two Peas & Their Pod: 400°F 25-30; Minimalist Baker: about 25 in stages), with kale and a tahini-lemon-maple dressing as Minimalist Baker
+
+# lentil-shepherd-s-pie
+src Rainbow Plant Life | https://rainbowplantlife.com/healthy-vegan-lentil-shepherds-pie
+src A Virtual Vegan | https://avirtualvegan.com/lentil-shepherds-pie/
+ok  1 cup dried brown lentils simmered about 30 minutes in broth until tender (Rainbow Plant Life: 1 1/2 cups, about 30 minutes), mash of 1 kg Yukon Golds, baked at 200°C until golden, matches A Virtual Vegan (1 kg potatoes, 400°F)
+
+# tofu-scramble-breakfast-burritos
+src Rainbow Plant Life | https://rainbowplantlife.com/eggy-tofu-scramble/
+src Cooking for Peanuts | https://cookingforpeanuts.com/vegan-high-protein-tofu-scramble-breakfast-burrito/
+ok  Crumbled firm tofu with nutritional yeast, turmeric and black salt, cooked until hot and lightly browned, rolled in tortillas, matches both
+
+# creamy-cashew-tomato-pasta
+src Minimalist Baker | https://minimalistbaker.com/creamy-vegan-pink-pasta-30-minutes/
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/vegan-creamy-tomato-pasta/
+ok  Cashews soaked in boiling water, blended silky with water and blended into a simmered tomato sauce, tossed with pasta, matches Minimalist Baker (3/4 cup cashews, 15-20 minute soak, 10 minute simmer)
+
+# thai-red-curry-noodle-soup
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/red-curry-noodle-soup/
+src From My Bowl | https://frommybowl.com/thai-red-curry-vegetable-soup/
+ok  Curry paste fried, then coconut milk and broth, tofu and vegetables simmered until tender, over rice noodles, matches both (3-4 tbsp paste, 4 cups broth)
+
+# moroccan-chickpea-tagine
+src Rainbow Plant Life | https://rainbowplantlife.com/vegan-tagine-with-chickpeas/
+src The Doctor's Kitchen | https://www.thedoctorskitchen.com/recipes/apricot-squash-and-chickpea-tagine
+ok  Squash, chickpeas, tomatoes, broth and dried apricots with warm spices, simmered until the squash is tender, matches both (The Doctor's Kitchen uses the same apricot, squash and chickpea trio; Rainbow Plant Life bakes it 40 minutes)
+
+# edamame-soba-noodle-salad
+src Love and Lemons | https://www.loveandlemons.com/sesame-soba-noodles/
+src delicious. magazine | https://www.deliciousmagazine.co.uk/recipes/soba-noodle-and-edamame-salad/
+ok  Soba cooked with the edamame added for the last few minutes, rinsed well in cold water, dressed with soy, rice vinegar, sesame oil, ginger and a little maple, matches both
+
+# chicken-and-chorizo-paella
+src Cooking For My Soul | https://cookingformysoul.com/chicken-chorizo-paella/
+src Where Is My Spoon | https://whereismyspoon.co/chorizo-chicken-paella
+fix Broth 1.25 -> 1.2 litres for 2 cups rice (about 1:2.5): ours simmers uncovered so needs a little more than their covered 1:2, but 1.25 litres ran wet
+ok  500 g boneless thighs and cured Spanish chorizo browned first, sofrito, saffron broth, rice not stirred, socarrat at the end, matches both
