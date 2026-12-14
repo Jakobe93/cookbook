@@ -5,9 +5,35 @@ import { defaultPrefs, type Prefs } from './library';
 import { palettes, type Palette } from './theme';
 
 // Everything the app remembers lives on the phone only (AsyncStorage).
-// Nothing is sent anywhere; the only network call is the update check.
+// Network calls: the update check, and flyer price lookups, which send only
+// the postal code area (e.g. P7C) and an ingredient name.
 
-export type ListItem = { id: string; text: string; aisle?: string; done: boolean; from?: string };
+/** key/amount/unit are set for items that came from a recipe, so weekly lists can merge them.
+ *  week marks items added by "Add week to list", so re-adding replaces them instead of doubling. */
+export type ListItem = {
+  id: string; text: string; aisle?: string; done: boolean; from?: string;
+  key?: string; name?: string; week?: string; deal?: string;
+};
+export type Slot = 'breakfast' | 'lunch' | 'dinner' | 'snack';
+export type PlanSettings = {
+  /** 0 = Sunday … 6 = Saturday. */
+  groceryDay: number;
+  slots: Slot[];
+  /** Work lunches Monday to Friday only, or every day. */
+  lunchDays: 'weekdays' | 'all';
+  /** Cook one extra serving at dinner and pack it for the next day's lunch. */
+  leftoverLunch: boolean;
+  reminder: boolean;
+  reminderHour: number;
+};
+export type PlanDay = {
+  date: string; // YYYY-MM-DD
+  meals: Partial<Record<Slot, string>>;
+  locked: Slot[];
+  /** Slots deliberately left empty (eating out, leftovers night). */
+  skipped: Slot[];
+};
+export type WeekPlan = { start: string; days: PlanDay[]; seed: number };
 export type ThemeChoice = 'system' | 'dark' | 'light';
 export type Units = 'metric' | 'imperial';
 
@@ -22,9 +48,16 @@ export type AppState = {
   autoUpdateCheck: boolean;
   lastUpdateCheck: number;
   reduceMotion: boolean;
+  /** Canadian postal code or its first three characters. Only the first three are sent. */
+  postal: string;
+  hiddenStores: string[];
+  planSettings: PlanSettings;
+  plan: WeekPlan | null;
 };
 
-export const STORES = ['No Frills', 'Walmart', 'Real Canadian Superstore', 'Safeway'];
+export const defaultPlanSettings: PlanSettings = {
+  groceryDay: 0, slots: ['lunch', 'dinner'], lunchDays: 'weekdays', leftoverLunch: false, reminder: false, reminderHour: 9,
+};
 
 const initial: AppState = {
   onboarded: false,
@@ -32,11 +65,15 @@ const initial: AppState = {
   theme: 'system',
   saved: [],
   list: [],
-  stores: [...STORES],
+  stores: [],
   units: 'metric',
   autoUpdateCheck: true,
   lastUpdateCheck: 0,
   reduceMotion: false,
+  postal: 'P7C',
+  hiddenStores: [],
+  planSettings: defaultPlanSettings,
+  plan: null,
 };
 
 const KEY = 'mise.state.v1';
@@ -60,7 +97,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
       .then((json) => {
         if (!json) return;
         const saved = JSON.parse(json) as Partial<AppState>;
-        setState({ ...initial, ...saved, prefs: { ...defaultPrefs, ...saved.prefs } });
+        setState({ ...initial, ...saved, prefs: { ...defaultPrefs, ...saved.prefs }, planSettings: { ...defaultPlanSettings, ...saved.planSettings } });
       })
       .catch(() => {})
       .finally(() => {

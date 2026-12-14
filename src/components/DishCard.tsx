@@ -30,7 +30,7 @@ export function DishTile({ dish, width = 158 }: { dish: Dish; width?: number }) 
       <View style={{ padding: 10, gap: 4 }}>
         <Text numberOfLines={2} style={{ fontFamily: F.display, fontSize: 18, lineHeight: 19, color: c.text }}>{dish.name}</Text>
         <Text style={{ fontFamily: F.body, fontSize: 12, color: c.muted }}>
-          {minutesLabel(dish.minutes)} · <Text style={{ color: c.money, fontFamily: F.bodySemi }}>{money(dish.cost)}</Text> ea
+          {minutesLabel(dish.minutes)} · <Text style={{ color: c.money, fontFamily: F.bodySemi }}>~{money(dish.cost)}</Text> ea
         </Text>
       </View>
     </Pressable>
@@ -52,7 +52,7 @@ export function DishRow({ dish, saved }: { dish: Dish; saved?: boolean }) {
           {dish.group} · {dish.cuisine}
         </Text>
         <Text style={{ fontFamily: F.body, fontSize: 12, color: c.muted }}>
-          {minutesLabel(dish.minutes)} · <Text style={{ color: c.money, fontFamily: F.bodySemi }}>{money(dish.cost)}</Text>/serving
+          {minutesLabel(dish.minutes)} · <Text style={{ color: c.money, fontFamily: F.bodySemi }}>~{money(dish.cost)}</Text>/serving
         </Text>
       </View>
       {saved ? <Feather name="bookmark" size={18} color={c.link} style={{ alignSelf: 'center' }} /> : null}
@@ -80,7 +80,7 @@ export function HeroCard({ dish, eyebrow }: { dish: Dish; eyebrow: string }) {
       </Svg>
       <Tag text={dish.group} />
       <View style={{ position: 'absolute', right: 12, top: 12, backgroundColor: 'rgba(10,10,12,0.72)', borderRadius: R.tag, paddingHorizontal: 8, paddingVertical: 3 }}>
-        <Text style={{ fontFamily: F.display, fontSize: 13, letterSpacing: 1, color: '#A3E635' }}>{money(dish.cost)} / SERVING</Text>
+        <Text style={{ fontFamily: F.display, fontSize: 13, letterSpacing: 1, color: '#A3E635' }}>~{money(dish.cost)} / SERVING</Text>
       </View>
       <View style={{ position: 'absolute', left: 16, right: 16, bottom: 14, gap: 4 }}>
         <Text style={{ fontFamily: F.label, fontSize: 13, letterSpacing: 1.6, color: '#E8E4DE' }}>{eyebrow.toUpperCase()}</Text>

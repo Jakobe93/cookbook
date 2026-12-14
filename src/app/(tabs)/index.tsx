@@ -5,6 +5,7 @@ import { Alert, Pressable, ScrollView, Text, View } from 'react-native';
 import { DishTile, HeroCard } from '@/components/DishCard';
 import { Body, Card, IconButton, Label, Screen, Title } from '@/components/ui';
 import { dailyShuffle, fitsPrefs, getDish, library, mealSlot, type Dish } from '@/lib/library';
+import { today, weekStart } from '@/lib/plan';
 import { useApp, useTheme } from '@/lib/store';
 import { F } from '@/lib/theme';
 import { useUpdates } from '@/lib/useUpdates';
@@ -62,7 +63,10 @@ export default function Home() {
     return { pick, styleRows, quick, season, seasonal, sweets, snacks, count: meals.length };
   }, [p, slot, month]);
 
-  const sample = getDish('butter-chicken');
+  const start = weekStart(state.planSettings.groceryDay);
+  const plan = state.plan && state.plan.start === start ? state.plan : null;
+  const todayPlan = plan?.days.find((d) => d.date === today());
+  const tonight = todayPlan?.meals.dinner ? getDish(todayPlan.meals.dinner) : undefined;
   const heading = slot === 'Breakfast' ? "What's for breakfast?" : slot === 'Lunch' ? "What's for lunch?" : "What's for dinner?";
 
   return (
@@ -112,20 +116,20 @@ export default function Home() {
           <HeroCard dish={data.pick} eyebrow={`${data.count} meals match your preferences`} />
         </View>
 
-        {sample ? (
-          <Pressable onPress={() => router.push({ pathname: '/recipe/[id]', params: { id: sample.id } })} accessibilityRole="button" style={{ marginHorizontal: 20 }}>
-            <Card style={{ padding: 14, flexDirection: 'row', alignItems: 'center', gap: 12 }}>
-              <View style={{ width: 44, height: 44, borderRadius: 12, backgroundColor: c.accentSoft, alignItems: 'center', justifyContent: 'center' }}>
-                <Feather name="star" size={20} color={c.link} />
-              </View>
-              <View style={{ flex: 1 }}>
-                <Text style={{ fontFamily: F.display, fontSize: 18, color: c.text }}>TRY A FULL RECIPE</Text>
-                <Body style={{ fontSize: 13, color: c.muted }}>Butter Chicken: scale servings, tick off what you have, compare store prices.</Body>
-              </View>
-              <Feather name="chevron-right" size={20} color={c.muted} />
-            </Card>
-          </Pressable>
-        ) : null}
+        <Pressable onPress={() => router.push(tonight ? { pathname: '/recipe/[id]', params: { id: tonight.id } } : '/plan')} accessibilityRole="button" style={{ marginHorizontal: 20 }}>
+          <Card style={{ padding: 14, flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+            <View style={{ width: 44, height: 44, borderRadius: 12, backgroundColor: c.accentSoft, alignItems: 'center', justifyContent: 'center' }}>
+              <Feather name={tonight ? 'clock' : 'calendar'} size={20} color={c.link} />
+            </View>
+            <View style={{ flex: 1 }}>
+              <Text style={{ fontFamily: F.display, fontSize: 18, color: c.text }}>{tonight ? 'ON THE PLAN TONIGHT' : plan ? 'YOUR WEEK' : 'PLAN YOUR WEEK'}</Text>
+              <Body style={{ fontSize: 13, color: c.muted }} numberOfLines={2}>
+                {tonight ? tonight.name : plan ? 'Nothing planned for dinner tonight. Open your plan.' : 'Pick a week of meals in one tap, then turn it into one grocery list with deals near you.'}
+              </Body>
+            </View>
+            <Feather name="chevron-right" size={20} color={c.muted} />
+          </Card>
+        </Pressable>
 
         {data.styleRows.map((r) => <Shelf key={r.title} title={r.title} dishes={r.dishes} />)}
         <Shelf title="Weeknight, 30 min or less" dishes={data.quick} more={() => router.push({ pathname: '/browse', params: { quick: '1' } })} />

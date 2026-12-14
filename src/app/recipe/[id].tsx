@@ -68,7 +68,7 @@ export default function RecipeScreen() {
     update((s) => ({
       list: [
         ...s.list,
-        ...toBuy.map((i) => ({ id: `${dish.id}-${i.key}-${Date.now()}`, text: `${i.name} · ${formatAmount(i.amount, i.unit, scale, imperial)}`, aisle: i.aisle, done: false, from: dish.name })),
+        ...toBuy.map((i) => ({ id: `${dish.id}-${i.key}-${Date.now()}`, text: `${i.name} · ${formatAmount(i.amount, i.unit, scale, imperial)}`, name: i.name, key: i.key, aisle: i.aisle, done: false, from: dish.name })),
       ],
     }));
     router.push('/list');
@@ -114,7 +114,7 @@ export default function RecipeScreen() {
         <View style={{ padding: 20, gap: 16 }}>
           <Card style={{ flexDirection: 'row' }}>
             <Stat label="Time" value={minutesLabel(dish.minutes).toUpperCase()} />
-            <Stat label="Per serving" value={money(dish.cost)} color={c.money} />
+            <Stat label="Per serving (est.)" value={`~${money(dish.cost)}`} color={c.money} />
             <Stat label={full ? 'Level' : 'Protein'} value={(full?.level ?? (dish.protein === 'None' || !dish.protein ? 'Veg' : dish.protein)).toUpperCase()} />
           </Card>
 
@@ -229,7 +229,7 @@ export default function RecipeScreen() {
       {full ? (
         <View style={{ position: 'absolute', left: 0, right: 0, bottom: 0, paddingHorizontal: 16, paddingTop: 12, paddingBottom: insets.bottom + 12, backgroundColor: c.nav, borderTopWidth: 1, borderTopColor: c.navLine, flexDirection: 'row', gap: 10 }}>
           <Button label="Add to list" icon="plus" kind="secondary" onPress={addToList} disabled={!toBuy.length} style={{ flex: 1 }} />
-          <Button label="Find prices" icon="tag" onPress={() => router.push({ pathname: '/shop/[id]', params: { id: dish.id, have: have.join(',') } })} style={{ flex: 1 }} />
+          <Button label="Find prices" icon="tag" onPress={() => router.push({ pathname: '/prices', params: { dish: dish.id, have: have.join(',') } })} style={{ flex: 1 }} />
         </View>
       ) : (
         <View style={{ position: 'absolute', left: 0, right: 0, bottom: 0, paddingHorizontal: 16, paddingTop: 12, paddingBottom: insets.bottom + 12, backgroundColor: c.nav, borderTopWidth: 1, borderTopColor: c.navLine }}>

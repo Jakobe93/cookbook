@@ -38,6 +38,7 @@ export default function TabsLayout() {
     >
       <Tabs.Screen name="index" options={{ title: 'HOME', tabBarLabel: label('HOME'), tabBarIcon: icon('home') }} />
       <Tabs.Screen name="browse" options={{ title: 'RECIPES', tabBarLabel: label('RECIPES'), tabBarIcon: icon('book-open') }} />
+      <Tabs.Screen name="plan" options={{ title: 'PLAN', tabBarLabel: label('PLAN'), tabBarIcon: icon('calendar') }} />
       <Tabs.Screen
         name="list"
         options={{ title: 'LIST', tabBarLabel: label('LIST'), tabBarIcon: icon('check-square'), tabBarBadge: listCount || undefined, tabBarBadgeStyle: { backgroundColor: c.accent, color: c.onAccent } }}

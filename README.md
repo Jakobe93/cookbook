@@ -66,3 +66,14 @@ Rules, adapted from the nxt-md guides, for everything we add:
 - **Signing:** CI currently signs with Expo's shared debug key so builds install over each
   other while testing. Switch to a private upload key (kept in Actions secrets) before giving
   the app to anyone else; Android will need one uninstall when that happens.
+
+## Prices and the weekly plan
+
+- **Prices** come from Flipp's flyer search (the data behind the Flipp and reebee apps): this week's sale
+  prices at stores near the postal code set in Settings, anywhere in Canada, plus Walmart.ca's everyday price.
+  It's unofficial and needs no key; only the postal code area (e.g. `P7C`) and ingredient names are sent.
+  Matching lives in `src/lib/flyerMatch.ts` (pure, testable in Node); fetching and the 12-hour cache in `src/lib/flyers.ts`.
+- **Weekly plan** (`src/lib/plan.ts`, Plan tab): the week starts on the grocery day. Filling it avoids the same protein
+  two nights running, spreads cuisines, and reuses fresh ingredients. "Add week to list" merges every recipe into one
+  list scaled to the household; re-adding replaces the week's items instead of doubling them.
+- **Reminders** (`src/lib/reminders.ts`): optional weekly notifications, scheduled on the phone.

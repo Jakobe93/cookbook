@@ -4,13 +4,15 @@ import { DMSans_400Regular } from '@expo-google-fonts/dm-sans/400Regular';
 import { DMSans_500Medium } from '@expo-google-fonts/dm-sans/500Medium';
 import { DMSans_600SemiBold } from '@expo-google-fonts/dm-sans/600SemiBold';
 import { useFonts } from 'expo-font';
-import { Stack } from 'expo-router';
+import * as Notifications from 'expo-notifications';
+import { router, Stack } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
 import * as SystemUI from 'expo-system-ui';
 import { useEffect } from 'react';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { AppProvider, useApp, useTheme } from '@/lib/store';
+import { scheduleGroceryReminder } from '@/lib/reminders';
 import { UpdateProvider } from '@/lib/useUpdates';
 
 SplashScreen.preventAutoHideAsync().catch(() => {});
@@ -47,6 +49,22 @@ function Shell({ fontsReady }: { fontsReady: boolean }) {
     if (ready && fontsReady) SplashScreen.hideAsync().catch(() => {});
   }, [ready, fontsReady]);
 
+  // Keep the weekly grocery-day reminder in step with Settings.
+  const { reminder, groceryDay, reminderHour } = state.planSettings;
+  useEffect(() => {
+    if (!ready) return;
+    scheduleGroceryReminder(reminder, groceryDay, reminderHour).catch(() => {});
+  }, [ready, reminder, groceryDay, reminderHour]);
+
+  // Tapping a reminder opens the plan or the list.
+  useEffect(() => {
+    const sub = Notifications.addNotificationResponseReceivedListener((r) => {
+      const open = r.notification.request.content.data?.open;
+      if (open === '/plan' || open === '/list') router.push(open);
+    });
+    return () => sub.remove();
+  }, []);
+
   if (!ready || !fontsReady) return null;
 
   return (
@@ -56,7 +74,7 @@ function Shell({ fontsReady }: { fontsReady: boolean }) {
         <Stack.Screen name="(tabs)" />
         <Stack.Screen name="onboarding" options={{ animation: 'fade', gestureEnabled: false }} />
         <Stack.Screen name="recipe/[id]" />
-        <Stack.Screen name="shop/[id]" />
+        <Stack.Screen name="prices" />
       </Stack>
     </>
   );

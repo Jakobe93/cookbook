@@ -3,6 +3,7 @@ import { router } from 'expo-router';
 import { useState } from 'react';
 import { Pressable, ScrollView, Text, TextInput, View } from 'react-native';
 import { Body, Button, Card, Label, Screen, Title } from '@/components/ui';
+import { postalArea } from '@/lib/flyers';
 import { useApp, useTheme, type ListItem } from '@/lib/store';
 import { F } from '@/lib/theme';
 
@@ -25,6 +26,7 @@ export default function ListScreen() {
 
   const left = state.list.filter((i) => !i.done).length;
   const done = state.list.length - left;
+  const area = postalArea(state.postal);
 
   return (
     <Screen>
@@ -54,10 +56,15 @@ export default function ListScreen() {
           </Pressable>
         </View>
 
+        {left ? (
+          <Button label={area ? `Check prices near ${area}` : 'Check prices near you'} icon="tag" onPress={() => router.push('/prices')} />
+        ) : null}
+
         {!state.list.length ? (
           <Card style={{ padding: 18, gap: 8 }}>
             <Text style={{ fontFamily: F.display, fontSize: 20, color: c.text }}>YOUR LIST IS EMPTY</Text>
-            <Body style={{ color: c.muted }}>Open a full recipe and tap Add to list, or type items above.</Body>
+            <Body style={{ color: c.muted }}>Plan your week and add it here in one tap, add a recipe from its page, or type items above.</Body>
+            <Button label="Plan my week" icon="calendar" onPress={() => router.push('/plan')} />
             <Button label="Browse recipes" kind="secondary" icon="book-open" onPress={() => router.push('/browse')} />
           </Card>
         ) : (
@@ -79,6 +86,12 @@ export default function ListScreen() {
                       <View style={{ flex: 1 }}>
                         <Text style={{ fontFamily: F.bodyMedium, fontSize: 15, color: i.done ? c.muted : c.text, textDecorationLine: i.done ? 'line-through' : 'none' }}>{i.text}</Text>
                         {i.from ? <Text style={{ fontFamily: F.body, fontSize: 12, color: c.muted }}>For {i.from}</Text> : null}
+                        {i.deal ? (
+                          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 5, marginTop: 2 }}>
+                            <Feather name="tag" size={12} color={c.money} />
+                            <Text style={{ fontFamily: F.bodyMedium, fontSize: 12, color: c.money }}>{i.deal}</Text>
+                          </View>
+                        ) : null}
                       </View>
                     </Pressable>
                     <Pressable onPress={() => remove(i)} accessibilityRole="button" accessibilityLabel={`Remove ${i.text}`} hitSlop={6}

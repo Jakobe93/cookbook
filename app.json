@@ -41,6 +41,12 @@
             "backgroundColor": "#141A20"
           }
         }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#34C9E8"
+        }
       ]
     ],
     "extra": {

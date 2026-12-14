@@ -1,10 +1,14 @@
 import Feather from '@expo/vector-icons/Feather';
 import { router } from 'expo-router';
 import type { ReactNode } from 'react';
-import { ActivityIndicator, Alert, Pressable, ScrollView, Text, View } from 'react-native';
+import { useState } from 'react';
+import { ActivityIndicator, Alert, Pressable, ScrollView, Text, TextInput, View } from 'react-native';
 import { Card, Chip, Divider, Label, Row, Screen, Segmented, Title, ToggleRow } from '@/components/ui';
 import { library } from '@/lib/library';
-import { STORES, useApp, useTheme, type ThemeChoice, type Units } from '@/lib/store';
+import { postalArea } from '@/lib/flyers';
+import { SLOTS, WEEKDAYS } from '@/lib/plan';
+import { allowReminders } from '@/lib/reminders';
+import { useApp, useTheme, type PlanSettings, type Slot, type ThemeChoice, type Units } from '@/lib/store';
 import { F } from '@/lib/theme';
 import { currentBuild, currentVersion } from '@/lib/updates';
 import { useUpdates } from '@/lib/useUpdates';
@@ -35,6 +39,22 @@ export default function Settings() {
   const { result, checking, check, install } = useUpdates();
   const p = state.prefs;
   const setPrefs = (patch: Partial<typeof p>) => update((s) => ({ prefs: { ...s.prefs, ...patch } }));
+  const ps = state.planSettings;
+  const setPlan = (patch: Partial<PlanSettings>) => update((s) => ({ planSettings: { ...s.planSettings, ...patch } }));
+  const [postal, setPostal] = useState(state.postal);
+  const postalOk = postalArea(postal);
+  const savePostal = () => {
+    if (postalOk) update({ postal: postalOk });
+    else setPostal(state.postal);
+  };
+  const toggleSlot = (slot: Slot) => setPlan({ slots: ps.slots.includes(slot) ? ps.slots.filter((x) => x !== slot) : [...ps.slots, slot] });
+  const toggleReminder = async (on: boolean) => {
+    if (on && !(await allowReminders().catch(() => false))) {
+      Alert.alert('Notifications are off', 'Turn on notifications for Mise in your phone settings to get the grocery-day reminder.');
+      return;
+    }
+    setPlan({ reminder: on });
+  };
 
   const prefSummary = [
     p.diets.length ? p.diets.join(', ') : 'No diet limits',
@@ -104,14 +124,63 @@ export default function Settings() {
           </Inline>
         </Section>
 
-        <Section title="Stores">
-          {STORES.map((s, i) => (
-            <View key={s}>
-              {i ? <Divider /> : null}
-              <ToggleRow icon="shopping-bag" title={s} value={state.stores.includes(s)}
-                onChange={(on) => update((st) => ({ stores: on ? [...st.stores, s] : st.stores.filter((x) => x !== s) }))} />
+        <Section title="Shopping">
+          <Row icon="map-pin" title="Postal code" detail="Finds flyer prices near you, anywhere in Canada. Only the first three characters are used." />
+          <Inline>
+            <TextInput
+              value={postal}
+              onChangeText={setPostal}
+              onBlur={savePostal}
+              onSubmitEditing={savePostal}
+              autoCapitalize="characters"
+              autoCorrect={false}
+              maxLength={7}
+              placeholder="P7C"
+              placeholderTextColor={c.muted}
+              accessibilityLabel="Postal code"
+              style={{ minHeight: 48, borderRadius: 10, backgroundColor: c.field, borderWidth: 1, borderColor: postal && !postalOk ? c.danger : c.line, paddingHorizontal: 14, fontFamily: F.bodySemi, fontSize: 17, letterSpacing: 2, color: c.text }}
+            />
+            {postal && !postalOk ? <Text style={{ fontFamily: F.body, fontSize: 12, color: c.danger, marginTop: 6 }}>That isn&apos;t a Canadian postal code.</Text> : null}
+          </Inline>
+          {state.hiddenStores.length ? (
+            <>
+              <Divider />
+              <Row icon="eye-off" title={`${state.hiddenStores.length} hidden ${state.hiddenStores.length === 1 ? 'store' : 'stores'}`} detail={`${state.hiddenStores.join(', ')}. Tap to show them all again.`} onPress={() => update({ hiddenStores: [] })} />
+            </>
+          ) : null}
+        </Section>
+
+        <Section title="Weekly plan">
+          <Row icon="shopping-cart" title="Grocery day" detail="Your week starts on this day" />
+          <Inline>
+            <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+              {WEEKDAYS.map((d, i) => <Chip key={d} label={d.slice(0, 3)} on={ps.groceryDay === i} onPress={() => setPlan({ groceryDay: i })} />)}
             </View>
-          ))}
+          </Inline>
+          <Divider />
+          <Row icon="calendar" title="Meals to plan" />
+          <Inline>
+            <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+              {SLOTS.map((s) => <Chip key={s.id} label={s.label} on={ps.slots.includes(s.id)} onPress={() => toggleSlot(s.id)} />)}
+            </View>
+          </Inline>
+          {ps.slots.includes('lunch') ? (
+            <>
+              <Divider />
+              <Row icon="briefcase" title="Lunches" detail="Work lunches on weekdays, or every day" />
+              <Inline>
+                <Segmented<'weekdays' | 'all'> options={[{ id: 'weekdays', label: 'Mon to Fri' }, { id: 'all', label: 'Every day' }]} value={ps.lunchDays} onChange={(lunchDays) => setPlan({ lunchDays })} />
+              </Inline>
+              {ps.slots.includes('dinner') ? (
+                <>
+                  <Divider />
+                  <ToggleRow icon="package" title="Pack dinner leftovers for lunch" detail="Cooks one extra serving at dinner instead of a separate lunch" value={ps.leftoverLunch} onChange={(leftoverLunch) => setPlan({ leftoverLunch })} />
+                </>
+              ) : null}
+            </>
+          ) : null}
+          <Divider />
+          <ToggleRow icon="bell" title="Grocery day reminder" detail={`The night before: plan your week. ${WEEKDAYS[ps.groceryDay]} at ${ps.reminderHour} a.m.: your list is ready.`} value={ps.reminder} onChange={toggleReminder} />
         </Section>
 
         <Section title="Appearance">
@@ -150,7 +219,9 @@ export default function Settings() {
         <Section title="About">
           <Row icon="book" title="Recipe library" detail={`${library.length.toLocaleString()} dishes: meals, snacks, desserts, sides and drinks`} />
           <Divider />
-          <Row icon="lock" title="Privacy" detail="Your preferences, list and saved recipes stay on this phone. The only thing Mise sends out is the update check." />
+          <Row icon="lock" title="Privacy" detail="Your preferences, plan, list and saved recipes stay on this phone. Mise only sends out the update check and, for prices, your postal code area and ingredient names." />
+          <Divider />
+          <Row icon="tag" title="Prices" detail="Flyer prices from Flipp's flyer search; everyday prices from Walmart.ca. Per-serving costs on recipe cards are estimates." />
           <Divider />
           <Row icon="type" title="Fonts" detail="Barlow Condensed and DM Sans, SIL Open Font License" />
         </Section>

@@ -33,35 +33,3 @@ export function formatAmount(amount: number, unit: string, scale: number, imperi
   if (u === 'pinch' && q > 1) u = 'pinches';
   return `${whole ? whole : ''}${frac || (whole ? '' : '0')} ${u}`.trim();
 }
-
-// Sample flyer prices for the price-compare demo. Real prices replace these
-// once the price finder has a data source.
-export type StorePrices = Record<string, Record<string, number>>;
-// Hand-entered flyer prices by ingredient key go here; everything else is estimated.
-export const samplePrices: StorePrices = {};
-export const sampleDistanceKm: Record<string, number> = {
-  'No Frills': 2.1, Walmart: 4.3, 'Real Canadian Superstore': 3.1, Safeway: 1.2,
-};
-// Any ingredient without a hand-entered sample price gets a steady made-up one,
-// from its aisle and name, so every recipe can show the price compare.
-const BASE: Record<string, number> = { Meat: 9, Dairy: 4.2, Produce: 2.6, Bakery: 3.6, Frozen: 4.8, Pantry: 3.4 };
-const STORE_FACTOR: Record<string, number> = { 'No Frills': 0.94, Walmart: 0.95, 'Real Canadian Superstore': 0.98, Safeway: 1.14 };
-
-function hash(s: string) {
-  let h = 2166136261;
-  for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619);
-  return (h >>> 0) / 4294967295;
-}
-
-export function priceOf(store: string, ing: Ingredient): number {
-  const set = samplePrices[store]?.[ing.key];
-  if (set !== undefined) return set;
-  const base = (BASE[ing.aisle] ?? 3.5) * (0.6 + hash(ing.key) * 0.9);
-  const jitter = 0.92 + hash(store + ing.key) * 0.16;
-  const v = base * (STORE_FACTOR[store] ?? 1) * jitter;
-  return Math.round((Math.floor(v * 10) / 10 + 0.09) * 100) / 100; // shelf-style .x9 prices
-}
-
-export const packOf = (key: string) => packSize[key] ?? '';
-
-export const packSize: Record<string, string> = {};
