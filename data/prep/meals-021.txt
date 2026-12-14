@@ -1,0 +1,46 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+chicken-thighs-with-pesto-cream | keeps 3
+keto-pizza-casserole | keeps 4 ; freezes ; ahead 1 @1-3: Assemble the casserole, cover and refrigerate; bake 10 minutes longer
+beef-kebabs-with-chimichurri | keeps 2 ; ahead 2 @1: Make the chimichurri ; window 2-24h @2: Cube the steak and toss with some of the chimichurri, then refrigerate
+garlic-butter-pork-chops-with-green-beans | keeps 2 ; ahead 3: Trim the green beans
+coconut-curry-shrimp-over-greens | keeps 2 ; ahead 2: Slice the pepper and grate the ginger
+cheese-shell-chicken-enchiladas | keeps 3 ; ahead 1 @1-3: Bake the cheese shells, fill and roll them in the dish, then refrigerate
+grilled-salmon-with-avocado-salsa | keeps 1
+meatza-meat-crust-pizza | keeps 3 ; ahead 1 @1: Bake the meat crust, cool and refrigerate
+shirataki-noodle-stir-fry | keeps 2 ; ahead 1: Slice the chicken and cut the broccoli and pepper
+turkey-kofta-with-tahini | keeps 3 ; freezes ; ahead 1 @1: Mix and shape the kofta and refrigerate ; ahead 4 @3: Make the tahini sauce
+keto-gumbo | keeps 4 ; freezes ; twice ; ahead 2 @1-3: Make the gumbo without the shrimp and refrigerate; add the shrimp on the night
+cabbage-rolls-with-cauliflower-rice | keeps 4 ; freezes ; ahead 1 @1-3: Roll the cabbage rolls and refrigerate in the sauced dish; bake 10 minutes longer
+skirt-steak-with-blue-cheese-butter | keeps 2 ; ahead 5 @1: Make the blue cheese butter and refrigerate
+keto-chicken-marsala | keeps 3 ; ahead 1: Pound the cutlets and slice the mushrooms
+parmesan-crusted-pork-chops | keeps 2 ; ahead 1 @1: Coat the chops and refrigerate on a rack
+beef-and-zucchini-skillet | keeps 3 ; freezes
+caprese-stuffed-chicken | keeps 2 ; ahead 1 @1-2: Stuff and season the chicken and refrigerate
+trout-amandine | keeps 1 ; ahead 2: Trim the green beans
+vegan-enchiladas-verdes | keeps 4 ; freezes ; ahead 3 @2: Make the cashew crema ; ahead 1 @1,3: Make the filling and roll the enchiladas in the dish, then refrigerate
+chickpea-pot-pie | keeps 3 ; freezes ; ahead 2 @1: Make the filling and refrigerate in the dish
+three-bean-vegan-chili | keeps 5 ; freezes ; twice ; ahead 3: Chop the onion and peppers
+tofu-katsu-curry | keeps 2 ; freezes ; ahead 3 @1: Make the curry sauce and refrigerate ; ahead 1: Press and slice the tofu
+mushroom-and-bok-choy-noodles | keeps 2 ; ahead 2: Slice the mushrooms and halve the bok choy
+vegan-pad-see-ew | keeps 2 ; ahead 2: Cube the tofu and chop the greens
+seitan-gyros | keeps 3 ; window 1-24h @1: Toss the seitan with the marinade and refrigerate ; ahead 2 @3: Make the dairy-free tzatziki
+lentil-loaf | keeps 4 ; freezes ; ahead 3 @1: Cook the lentils ; ahead 1 @1-3: Mix and pack the loaf into the pan, cover and refrigerate
+baingan-masala-eggplant-curry | keeps 4 ; freezes ; twice ; ahead 3 @1: Cook the rice, cool it quickly and refrigerate
+vegan-bibimbap | keeps 2 ; ahead 2 @3: Blanch and season the spinach and sprouts and cut the other vegetables ; ahead 5: Mix the gochujang sauce
+stuffed-portobello-mushrooms | keeps 2 ; ahead 3 @1: Cook the quinoa ; ahead 1 @1-3: Roast the caps and make the filling, then refrigerate separately
+lemon-pea-risotto-vegan | keeps 2 ; ahead 2: Chop the shallots and garlic
+general-tso-s-tofu | keeps 2 ; ahead 2: Press the tofu and cut the broccoli
+mushroom-al-pastor-tacos | keeps 3 ; ahead 3 @1: Blend the al pastor marinade and refrigerate
+vegetable-korma-cashew-cream | keeps 4 ; freezes ; twice ; ahead 3 @1: Make the cashew cream ; ahead 2: Cut the cauliflower, carrots and potato (potato in cold water)
+chickpea-fajitas | keeps 3 ; ahead 2: Slice the peppers and onion
+ratatouille | keeps 5 ; freezes ; twice ; ahead 2 @1: Make the tomato sauce base and refrigerate
+tofu-ricotta-stuffed-shells | keeps 4 ; freezes ; thaw: frozen spinach ; ahead 1 @1-3: Fill the shells and assemble the dish, then cover and refrigerate
+west-african-peanut-stew | keeps 5 ; freezes ; twice ; ahead 3: Cube the sweet potatoes (in cold water) and chop the onion and pepper
+jackfruit-curry | keeps 4 ; freezes ; twice
+vegan-sushi-bowls | keeps 1 ; ahead 1: Slice the cucumber and shred the carrot
+gnocchi-with-vegan-pesto-and-peas | keeps 2 ; ahead 3 @1: Blend the pesto and cover the surface with oil
+thai-yellow-curry-chicken | keeps 4 ; freezes ; twice ; ahead 2: Cube the chicken, potatoes (in cold water), onion and carrot
+korean-bbq-short-ribs-galbi | keeps 3 ; window 4-24h @1: Mix the galbi marinade and soak the ribs in it, refrigerated
+lamb-kleftiko | keeps 4 ; freezes ; window 4-24h @1: Stud the lamb with garlic and rub it with the oil, lemon, oregano and salt, then refrigerate
+brazilian-picanha-steak | keeps 2 ; window 8-24h @1: Cut and score the picanha, rub with coarse salt and refrigerate uncovered ; ahead 1 @2: Make the molho à campanha salsa
+chicken-fricassee | keeps 4 ; freezes ; twice ; ahead 2: Slice the onion, mushrooms and carrots

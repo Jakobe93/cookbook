@@ -1,0 +1,46 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+one-pot-chicken-taco-pasta | keeps 3 ; freezes ; ahead 1: Dice the chicken
+sheet-pan-shrimp-boil | keeps 2 ; ahead 2: Halve the potatoes (in cold water), cut the corn into chunks and slice the sausage
+honey-mustard-salmon | keeps 2 ; ahead 4 @1: Mix the honey mustard glaze ; ahead 2: Trim the green beans
+pork-and-snow-pea-stir-fry | keeps 2 ; ahead 1: Slice the pork and pepper ; ahead 3 @1: Cook the rice, cool it quickly and refrigerate
+kimchi-fried-rice | keeps 2 ; ahead 3: Cook the rice, spread it out to cool and refrigerate (day-old rice fries best)
+udon-beef-stir-fry | keeps 2 ; ahead 1: Slice the beef, onion, mushrooms and cabbage
+chicken-gnocchi-soup | keeps 3 ; ahead 2: Dice the chicken, onion, carrots and celery
+shrimp-tostadas | keeps 0
+beef-taco-skillet | keeps 4 ; freezes
+spicy-sausage-rigatoni | keeps 3 ; freezes ; ahead 3 @2-3: Make the sausage tomato sauce and refrigerate
+chicken-milanese-with-arugula | keeps 1 ; ahead 1 @1: Pound and bread the cutlets and refrigerate on a rack
+gochujang-pork-stir-fry | keeps 3 ; window 1-24h @1: Toss the pork in the gochujang marinade and refrigerate
+lamb-keema-with-peas | keeps 4 ; freezes ; twice ; ahead 2: Chop the onion, garlic, ginger and tomatoes
+pasta-primavera | keeps 2 ; ahead 2: Cut the asparagus, zucchini and pepper
+blackened-chicken-alfredo | keeps 2
+smoked-sausage-and-pepper-rice-skillet | keeps 3 ; freezes ; ahead 2: Slice the sausage, peppers and onion
+hoisin-glazed-salmon | keeps 2 ; ahead 4 @2: Mix the hoisin glaze ; ahead 3 @1: Cook the rice, cool it quickly and refrigerate
+skillet-ravioli-lasagna | keeps 3
+sheet-pan-pierogi-and-kielbasa | keeps 2 ; ahead 2: Halve the sprouts and cut the onion and kielbasa
+firecracker-chicken | keeps 2 ; ahead 4 @4: Make the firecracker sauce
+potato-and-chorizo-tacos | keeps 3 ; ahead 2 @1: Boil the diced potatoes and refrigerate
+fried-cabbage-with-bacon | keeps 3
+chicken-and-rice-soup | keeps 4 ; freezes ; ahead 3: Chop the onion, carrots and celery
+rajma-kidney-bean-curry | keeps 5 ; freezes ; twice ; ahead 3 @2-3: Make the rajma and refrigerate
+ground-beef-and-potato-skillet | keeps 3 ; ahead 2: Dice the potatoes (in cold water), onion and pepper
+baked-bbq-drumsticks | keeps 3 ; window 1-24h @1: Rub the drumsticks with the oil, spices and sugar and refrigerate
+pasta-with-peas-and-ham | keeps 2
+zucchini-fritters-with-yogurt-sauce | keeps 2 ; ahead 2 @4: Make the yogurt sauce
+spanish-chickpea-and-spinach-stew | keeps 4 ; freezes
+egg-curry | keeps 3 ; ahead 3 @1: Boil, cool and peel the eggs ; ahead 3 @3: Make the masala and refrigerate
+sardine-pasta-with-lemon-and-breadcrumbs | keeps 1 ; ahead 3 @1: Toast the lemony breadcrumbs and keep them in a jar
+polenta-with-mushroom-ragu | keeps 3 ; ahead 3 @1: Make the mushroom ragù and refrigerate
+beans-on-toast | keeps 3 ; ahead 4 @1: Make the beans and refrigerate
+turkey-meatloaf | keeps 4 ; freezes ; twice ; ahead 1 @1-2: Mix and shape the meatloaf, cover and refrigerate
+cheesy-rice-and-beans-skillet | keeps 4
+pancit-canton | keeps 2 ; ahead 1: Slice the chicken, onion, carrot and cabbage
+arroz-caldo | keeps 3 ; ahead 3: Fry the garlic chips and keep them in a jar ; ahead 3: Boil and peel the eggs
+vegetable-lo-mein | keeps 3 ; ahead 2: Slice the mushrooms, pepper, carrot and bok choy
+corned-beef-and-cabbage | keeps 4 ; twice ; ahead 2 @1: Simmer the corned beef and refrigerate it in its liquid; bring back to a simmer and add the vegetables
+homemade-potato-gnocchi-in-marinara | keeps 2 ; freezes 2 ; ahead 1 @1-3: Make and shape the gnocchi and refrigerate on a floured tray (or freeze)
+black-eyed-pea-stew | keeps 5 ; freezes ; twice ; ahead 3: Chop the onion, pepper and celery and cube the sweet potato
+yu-xiang-eggplant-with-pork | keeps 3 ; ahead 3 @1: Cook the rice, cool it quickly and refrigerate
+chicken-pot-pie-soup | keeps 3 ; freezes ; ahead 3 @1: Bake the pastry squares and keep them in a tin
+cheeseburger-pie | keeps 3
+soft-chicken-tacos-with-corn-salsa | keeps 2 ; window 1-24h: Rub the chicken with the spices and salt and refrigerate ; ahead 2 @2: Make the corn salsa
