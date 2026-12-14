@@ -1,0 +1,55 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+caesar-salad | keeps 1 ; ahead 3 @1: Bake the croutons and keep them in a tin ; ahead 2 @2: Make the dressing and refrigerate
+simple-green-salad | keeps 1 ; ahead 7 @1: Shake the vinaigrette in a jar
+greek-salad | keeps 1
+smashed-cucumber-salad | keeps 1 ; ahead 5 @2: Mix the dressing
+creamy-coleslaw | keeps 3 ; window 1-24h @1-2: Toss the coleslaw and chill
+italian-pasta-salad | keeps 4 ; window 1-48h @1-3: Make the pasta salad and chill (add the basil before serving)
+macaroni-salad | keeps 4 ; window 1-48h @1-3: Make the macaroni salad and chill
+three-bean-salad | keeps 5 ; window 1-72h @1-3: Make the bean salad and chill
+arugula-salad-with-lemon-and-parmesan | keeps 0
+kachumber-salad | keeps 0 ; ahead 1: Dice the vegetables (salt and dress them just before serving)
+asian-sesame-slaw | keeps 2 ; ahead 5 @1: Whisk the dressing ; ahead 2: Shred the cabbages and carrots
+watermelon-feta-salad | keeps 0 ; ahead 1: Cut the watermelon and refrigerate
+broccoli-bacon-salad | keeps 3 ; ahead 3: Cook and crumble the bacon ; window 1-24h @1-2: Toss the broccoli salad and chill
+fresh-fruit-salad | keeps 2
+quick-pickled-vegetables | keeps 14 ; window 1-336h @1-3: Pack and brine the pickles and chill
+kimchi-cucumber-salad | keeps 2
+garlic-bread | keeps 2 ; freezes 2 ; ahead 2 @1-2: Spread the loaf with the garlic butter, wrap and refrigerate (or freeze)
+garlic-naan | keeps 2 ; freezes 2 ; window 12-48h @1-2: Make the dough and let it rise slowly in the fridge
+cornbread | keeps 3 ; freezes ; ahead 3: Whisk the dry ingredients together in a covered bowl
+hummus-and-warm-pita | keeps 5 ; ahead 5 @1-2: Make the hummus and refrigerate
+yorkshire-puddings | keeps 2 ; freezes 2 ; window 1-24h @1: Whisk the batter and refrigerate; let it warm up while the oven heats
+dinner-rolls | keeps 3 ; freezes 3 ; window 8-24h @1-3: Make, shape and pan the rolls, cover and refrigerate overnight; let them warm up an hour before baking
+classic-stuffing | keeps 4 ; freezes ; ahead 3 @1: Toast the bread cubes and keep them in a bag ; ahead 1 @2-3: Assemble the stuffing in the dish, cover and refrigerate
+cheddar-bay-style-biscuits | keeps 2 ; freezes 2
+homemade-flour-tortillas | keeps 4 ; freezes 3
+fluffy-steamed-buns-mantou | keeps 3 ; freezes 3
+refried-black-beans | keeps 5 ; freezes
+maple-baked-beans | keeps 5 ; freezes ; twice ; window 8-24h @1: Soak the navy beans in plenty of cold water ; ahead 3 @2-3: Bake the beans and refrigerate
+charro-beans | keeps 5 ; freezes
+edamame-with-sea-salt | keeps 2
+garlicky-white-beans | keeps 4
+mushy-peas | keeps 3 ; freezes
+cucumber-raita | keeps 3
+pico-de-gallo-and-guacamole | keeps 1 ; ahead 1 @1: Make the pico de gallo
+cranberry-sauce | keeps 10 ; freezes ; window 4-240h @1-2: Make the cranberry sauce and chill
+turkey-gravy | keeps 4 ; freezes
+miso-soup | keeps 2 ; window 1-24h @1: Soak the kombu and shiitake in the water in the fridge
+egg-drop-soup-side | keeps 1
+vegetable-spring-rolls | keeps 2 ; freezes 2 ; thaw: spring roll wrappers ; ahead 1 @1-2: Make the filling and roll the spring rolls, then refrigerate on a tray (or freeze)
+roasted-root-vegetables | keeps 4 ; ahead 2 @1: Cut the vegetables (sweet potato in cold water)
+honey-balsamic-brussels-sprouts | keeps 3 ; ahead 3: Trim and halve the sprouts
+sesame-green-beans | keeps 2 ; ahead 2 @1: Blanch the beans and refrigerate
+blistered-shishito-peppers | keeps 1
+maple-roasted-acorn-squash | keeps 3 ; ahead 2 @1: Cut the squash
+creamed-corn | keeps 3 ; freezes
+southern-collard-greens | keeps 5 ; freezes ; ahead 2 @1: Make the smoky broth and refrigerate ; ahead 2: Strip and slice the collards
+charred-broccolini-with-lemon | keeps 2
+buttered-peas-with-mint | keeps 2
+steamed-broccoli-with-lemon | keeps 2 ; ahead 3: Cut the broccoli
+roasted-butternut-squash | keeps 4 ; ahead 3: Peel and cube the squash
+fried-okra | keeps 0
+dry-fried-szechuan-green-beans | keeps 2 ; ahead 2: Trim and dry the green beans
+roasted-radishes | keeps 2 ; ahead 3: Trim and halve the radishes
+ginger-garlic-carrots | keeps 3 ; ahead 3: Peel and slice the carrots

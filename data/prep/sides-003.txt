@@ -1,0 +1,49 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+parmesan-roasted-potatoes | keeps 2 ; ahead 2: Halve the potatoes and keep them in cold water
+seasoned-potato-wedges | keeps 1 ; ahead 1: Cut the wedges and keep them in cold water; dry well before seasoning
+mashed-sweet-potatoes | keeps 4 ; freezes ; ahead 2 @1-2: Make the mash and refrigerate
+rosti | keeps 1 ; ahead 2 @1: Par-boil the potatoes and refrigerate (cold potatoes grate and crisp best)
+colcannon | keeps 3 ; freezes
+potatoes-dauphinoise | keeps 4 ; ahead 1 @1-3: Bake the dauphinoise, cool and refrigerate; reheat covered at 160°C (325°F)
+patatas-bravas | keeps 1 ; ahead 3 @3: Make the bravas sauce and refrigerate ; ahead 2 @1: Par-boil the potatoes and refrigerate
+twice-baked-potatoes | keeps 3 ; freezes 2 ; ahead 2 @1-3: Bake, scoop and fill the potatoes, then refrigerate; bake 10 minutes longer
+lyonnaise-potatoes | keeps 2 ; ahead 2 @1: Par-boil, peel and slice the potatoes and refrigerate
+brown-rice-pilaf | keeps 4 ; freezes
+saffron-rice | keeps 4 ; freezes
+lemon-rice | keeps 2 ; ahead 3: Cook the basmati rice and refrigerate
+coconut-lime-quinoa | keeps 4
+mushroom-barley-pilaf | keeps 4 ; freezes
+bulgur-pilaf | keeps 4
+ghee-rice | keeps 3 ; freezes
+sticky-rice | keeps 1 ; window 4-24h @1: Soak the sticky rice in plenty of water
+garlic-butter-rice | keeps 4 ; freezes
+orzo-with-parmesan-and-peas | keeps 2
+apple-walnut-slaw | keeps 1 ; ahead 3 @1: Whisk the dressing
+creamy-cucumber-dill-salad | keeps 2 ; window 1-24h @1-2: Salt the cucumbers, dress and chill
+tomato-cucumber-salad | keeps 1
+beet-and-arugula-salad | keeps 1 ; ahead 5 @1: Whisk the dressing
+orzo-feta-salad | keeps 3 ; window 1-24h @1-3: Make the orzo salad and chill
+caprese-salad | keeps 0
+spinach-salad-with-warm-bacon-dressing | keeps 0 ; ahead 3: Hard-boil and peel the eggs
+mango-avocado-salad | keeps 0
+ambrosia-salad | keeps 2 ; window 2-24h @1-3: Make the ambrosia and chill
+japanese-ginger-dressing-salad | keeps 1 ; ahead 5 @1: Blend the ginger dressing
+classic-tabbouleh | keeps 2
+grilled-corn-salad | keeps 2
+cheesy-garlic-pull-apart-bread | keeps 1 ; ahead 1 @1-2: Cut and stuff the loaf, wrap in foil and refrigerate
+parker-house-rolls | keeps 3 ; freezes 3 ; window 8-24h @1-3: Make, shape and pan the rolls, cover and refrigerate overnight; let them warm up an hour before baking
+whole-wheat-roti | keeps 2 ; freezes 2 ; ahead 1 @1: Make the dough, rub with oil and refrigerate
+homemade-pita-bread | keeps 3 ; freezes 3 ; window 12-48h @1-2: Make the dough and let it rise slowly in the fridge
+homemade-corn-tortillas | keeps 3 ; freezes 2
+brioche-buns | keeps 3 ; freezes 3 ; window 12-24h @1-2: Make the dough and let it rise slowly in the fridge
+herb-popovers | keeps 1 ; window 1-24h @1: Whisk the batter and refrigerate
+cumin-black-beans | keeps 5 ; freezes
+braised-chickpeas-with-tomato | keeps 4 ; freezes
+frijoles-de-la-olla | keeps 5 ; freezes ; window 8-24h @1: Soak the pinto beans in plenty of cold water
+edamame-succotash | keeps 2
+garlic-butter-lima-beans | keeps 3
+chimichurri | keeps 3 ; window 1-72h @1-2: Make the chimichurri and refrigerate
+tzatziki-sauce | keeps 4 ; window 1-96h @1-2: Make the tzatziki and chill
+mint-chutney | keeps 3
+mushroom-gravy | keeps 4 ; freezes
+hollandaise-sauce | keeps 0

@@ -1,0 +1,51 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+garlic-roasted-asparagus | keeps 2 ; ahead 2: Snap the woody ends off the asparagus
+lemon-garlic-green-beans | keeps 3 ; ahead 2 @1: Blanch the beans, cool in ice water and refrigerate
+maple-roasted-carrots | keeps 4 ; ahead 3: Peel and cut the carrots
+roasted-broccoli-with-parmesan | keeps 2 ; ahead 3: Cut the broccoli into florets
+roasted-brussels-sprouts-with-bacon | keeps 3 ; ahead 3: Trim and halve the sprouts and chop the bacon
+garlic-parmesan-zucchini | keeps 2 ; ahead 1: Cut the zucchini into spears
+garlic-bok-choy | keeps 1
+mexican-street-corn-elote | keeps 1 ; ahead 3: Mix the mayo and crema
+corn-on-the-cob-with-herb-butter | keeps 2 ; ahead 5 @1: Make the herb butter
+honey-glazed-carrots-and-parsnips | keeps 4 ; ahead 3 @1: Peel and cut the carrots and parsnips
+sauteed-spinach-with-garlic | keeps 1
+creamed-spinach | keeps 3 ; ahead 2 @1-3: Make the creamed spinach and refrigerate; reheat gently
+green-bean-casserole | keeps 3 ; ahead 1 @1-3: Assemble the casserole without the onion topping, cover and refrigerate; add the onions and bake 10 minutes longer
+grilled-vegetable-platter | keeps 3 ; ahead 2: Slice the vegetables
+roasted-cauliflower-with-tahini | keeps 3 ; ahead 5 @2: Whisk the tahini sauce ; ahead 3: Cut the cauliflower
+glazed-snap-peas | keeps 2 ; ahead 2: String the snap peas
+ratatouille-skillet-vegetables | keeps 4 ; freezes
+roasted-beets-with-orange | keeps 4 ; ahead 4 @1: Roast and peel the beets and refrigerate
+braised-red-cabbage | keeps 5 ; freezes ; ahead 3 @1-3: Braise the cabbage and refrigerate; it's even better the next day
+stir-fried-mixed-vegetables | keeps 2 ; ahead 2: Cut the broccoli, carrot and pepper
+garlic-butter-mushrooms | keeps 3
+cauliflower-mash | keeps 3 ; freezes ; ahead 2 @1-2: Make the mash and refrigerate; reheat with a little butter
+crispy-smashed-potatoes | keeps 2 ; ahead 2 @1: Boil the potatoes, drain and refrigerate (they crisp even better cold)
+garlic-mashed-potatoes | keeps 3 ; freezes ; ahead 2 @1-2: Make the mash and refrigerate; reheat with a splash of milk
+scalloped-potatoes | keeps 4 ; ahead 1 @1-2: Assemble the dish, cover and refrigerate; bake 15 minutes longer
+sweet-potato-fries | keeps 1 ; ahead 2: Cut the sweet potatoes into fries and refrigerate in a bag
+oven-fries | keeps 1 ; window 1-24h @1: Cut the potatoes into fries and soak them in cold water in the fridge
+crispy-hash-browns | keeps 1
+sweet-potato-casserole-with-pecans | keeps 4 ; freezes ; ahead 1 @1-3: Assemble the casserole, cover and refrigerate; bake 10 minutes longer
+potato-latkes-with-applesauce | keeps 2 ; freezes 2
+lemon-roasted-greek-potatoes | keeps 3 ; ahead 2: Cut the potatoes into wedges and keep them in cold water
+baked-potatoes-with-sour-cream-and-chives | keeps 3 ; ahead 3: Scrub and dry the potatoes
+potato-salad | keeps 3 ; window 2-48h @1-3: Make the potato salad and chill
+duchess-potatoes | keeps 2 ; freezes 2 ; ahead 1 @1-3: Pipe the rosettes and refrigerate them on the tray, covered
+hasselback-potatoes | keeps 2 ; ahead 1: Slice the potatoes and keep them in cold water
+bombay-potatoes | keeps 3 ; ahead 2 @1: Par-boil the potatoes and refrigerate
+steamed-jasmine-rice | keeps 4 ; freezes
+cumin-basmati-rice | keeps 4 ; freezes
+cilantro-lime-rice | keeps 4 ; freezes
+coconut-rice | keeps 4 ; freezes
+wild-rice-pilaf | keeps 4 ; freezes ; ahead 3 @1-2: Cook the wild rice and refrigerate; reheat and fold in the rest
+lemon-herb-orzo | keeps 3
+mexican-red-rice | keeps 4 ; freezes ; ahead 3 @1: Blend the tomato purée
+herbed-couscous | keeps 3
+garlic-parmesan-risotto | keeps 2
+quinoa-pilaf-with-herbs | keeps 4 ; freezes
+egg-fried-rice-side | keeps 2 ; ahead 3: Cook the rice, spread it out to cool and refrigerate (day-old rice fries best)
+dirty-rice | keeps 3 ; freezes
+jeera-rice | keeps 4 ; freezes
+creamy-polenta | keeps 3
