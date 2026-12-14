@@ -375,7 +375,7 @@ Salt | taste | S
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
 - Base | 8 | Soften the onion in the oil, then add the garlic, ginger, chili and spices for a minute, then the chopped tomatoes.
 - Simmer | 8 | Pour in the coconut milk and simmer until slightly thick. Season.
-- Fish | 6 | Add the fish in chunks, cover and simmer gently until it flakes. Finish with lime juice and cilantro.
+- Fish | 7 | Add the fish in chunks, cover and simmer gently until it flakes and reaches 70°C, 5 to 8 minutes. Finish with lime juice and cilantro.
 
 # chicken-biryani | 6 | Hard
 Chicken thighs, boneless | 800 g | M
@@ -396,10 +396,10 @@ Fresh cilantro | 1/2 cup | V
 Ghee or butter | 3 tbsp | D
 Vegetable oil | 1/4 cup | S
 Salt | taste | S
-- Marinate | 30 | Mix the chicken with the yogurt, spices, garlic, ginger and salt.
+- Marinate | 60 | Mix the chicken with the yogurt, spices, garlic, ginger and salt. Marinate at least 1 hour, or overnight in the fridge.
 - Fried onions | 15 | Fry the thinly sliced onions in the oil until deep brown and crisp. Mix half into the chicken.
 - Par-cook the rice | 6 | Soak the rice for 20 minutes, then boil in salted water with the cardamom and bay leaves until about 70% done. Drain. Warm the saffron in the milk.
-- Layer and steam | 30 | Spread the chicken in a heavy pot, top with half the herbs, then the rice, the saffron milk, ghee, remaining herbs and onions. Cover tightly and cook on very low heat until the chicken is done.
+- Layer and steam | 35 | Spread the raw chicken in an even layer in a heavy pot, top with half the herbs, then the rice, the saffron milk, ghee, remaining herbs and onions. Seal with foil and a tight lid. Cook on medium-high for 10 minutes until steam builds, then on very low for 25 minutes. Check a piece from the bottom: it should be cooked through (74°C).
 - Rest | 10 | Rest, then gently fold to mix the layers as you serve.
 
 # swedish-meatballs-over-mashed-potatoes | 4 | Medium
@@ -420,7 +420,7 @@ Lingonberry or cranberry sauce | 1/2 cup | P
 Salt and pepper | taste | S
 - Meatballs | 15 | Soak the crumbs in the milk, then mix with the meats, egg, grated onion, spices, salt and pepper. Roll small meatballs and brown in 1 tbsp butter. Set aside.
 - Mash | 20 | Boil the potatoes until tender and mash with the rest of the butter and a splash of milk. Season.
-- Gravy | 8 | Whisk the cornstarch into the broth, add to the pan and simmer until thick. Stir in the cream and return the meatballs to finish cooking.
+- Gravy | 12 | Whisk the cornstarch into the broth, add to the pan and simmer until thick. Return the meatballs and simmer, turning now and then, until they're cooked through (71°C), 8 to 10 minutes. Stir in the cream and simmer 2 minutes more.
 - Serve | | Serve over the mash with lingonberry sauce.
 
 # carnitas-rice-bowls | 6 | Easy
@@ -437,7 +437,7 @@ Pico de gallo | 1 cup | V
 Avocado | 2 | V
 Fresh cilantro | 1/4 cup | V
 Salt | taste | S
-- Braise | 150 | Cut the pork into large chunks and rub with the spices and salt. Put in a Dutch oven with the halved onion, garlic, orange juice and halves, lime juice and 1/2 cup water. Cover and cook at 160°C (325°F) until falling apart.
+- Braise | 180 | Cut the pork into large chunks and rub with the spices and salt. Put in a Dutch oven with the halved onion, garlic, orange juice and halves, lime juice and 1/2 cup water. Cover and cook at 160°C (325°F) until falling apart, about 3 hours.
 - Crisp | 10 | Shred the pork, spread on a sheet pan with some of the cooking liquid and broil until crisp at the edges.
 - Rice | 15 | Cook the rice with 2 1/2 cups water, covered, on low until tender.
 - Bowls | | Serve the carnitas over rice with warm beans, pico, avocado, cilantro and lime.
@@ -456,8 +456,8 @@ Fresh dill | 2 tbsp | V
 Cornmeal | 1/4 cup | P
 Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
-- Pilaf | 40 | Soften the onion, celery and mushrooms in 1 tbsp butter. Add the wild rice and broth, cover and simmer until tender. Stir in the cranberries.
-- Fish | 6 | Season the walleye and dust with cornmeal. Fry in the oil and 1 tbsp butter until golden, about 3 minutes a side.
+- Pilaf | 40 | Soften the onion, celery and mushrooms in 1 tbsp butter. Add the wild rice and broth, cover and simmer until tender, adding a splash of water if it dries out first. Stir in the cranberries.
+- Fish | 6 | Season the walleye and dust with cornmeal. Fry in the oil and 1 tbsp butter over medium-high until golden and it flakes easily (70°C), 2 to 3 minutes a side.
 - Finish | 1 | Melt the last of the butter with lemon juice and dill and spoon over the fish. Serve on the pilaf.
 
 # pan-seared-duck-breast-with-cherry-sauce | 2 | Medium

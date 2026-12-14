@@ -133,3 +133,40 @@ src Food Network (Ree Drummond) | https://www.foodnetwork.com/recipes/ree-drummo
 fix Beef browned until no pink is left
 ok  Cooked rice in the filling matches Once Upon a Chef, which says raw rice won't cook through in the peppers
 ok  Baked covered at 190°C for 35 minutes, then uncovered with cheese, sits between Ree Drummond (180°C, 30 covered plus 15-20) and Once Upon a Chef (220°C, 20 plus 10-15)
+
+# mexican-street-corn-chicken-bowls
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/street-corn-chicken-rice-bowls
+src Chelsea's Messy Apron | https://www.chelseasmessyapron.com/street-corn-chicken-rice-bowl/
+ok  Chili-seasoned chicken cooked to 74°C matches Tastes Better From Scratch (165°F)
+ok  Corn charred in a hot pan about 6 minutes, then mixed with mayonnaise, sour cream, garlic, cotija, lime and cilantro, matches both (high heat, 4-8 minutes)
+
+# coconut-fish-curry
+src Seasons and Suppers | https://www.seasonsandsuppers.ca/coconut-fish-curry
+src Olive Magazine | https://www.olivemagazine.com/recipes/fish-and-seafood/coconut-fish-curry
+fix Fish simmered 5 to 8 minutes to 70°C, not a flat 6 (Seasons and Suppers: 5-8 minutes; Olive: 7 minutes covered on low)
+ok  Onion, garlic, ginger and spices, then tomatoes and a can of coconut milk, with white fish added last, matches both
+
+# chicken-biryani
+src Cubes N Juliennes | https://www.cubesnjuliennes.com/chicken-dum-biryani/
+src Swasthi's Recipes | https://www.indianhealthyrecipes.com/chicken-dum-biryani/
+fix Marinade raised from 30 minutes to at least 1 hour (Cubes N Juliennes: 1 hour)
+fix Raw-chicken (kachchi) dum made safer: sealed, 10 minutes on medium-high until steam builds, then 25 on very low, and checked at 74°C (Cubes N Juliennes: 15-17 minutes high plus 15-18 low for raw chicken); the old 30 minutes on very low alone might not cook the bottom layer
+ok  Rice soaked and boiled with whole spices to about 70%, saffron milk, ghee, herbs and fried onions layered over the chicken, matches both
+
+# swedish-meatballs-over-mashed-potatoes
+src RecipeTin Eats | https://www.recipetineats.com/wprm_print/swedish-meatballs-homemade-ikea-meatballs
+src Tasting Table | https://www.tastingtable.com/1059616/classic-swedish-meatballs-recipe?mode=print
+fix Meatballs now simmer in the gravy 8 to 10 minutes to 71°C before the cream goes in, then 2 minutes more (RecipeTin: browned only, raw inside, then 8-10 minutes in the gravy and 2 with cream); "finish cooking" had no time
+ok  Beef and pork with soaked crumbs, egg, grated onion, allspice and nutmeg, and a broth and cream gravy, matches both (RecipeTin: 300 g each, 1/4 tsp each spice, 2 cups broth, 1/2 cup cream)
+
+# carnitas-rice-bowls
+src The Seasoned Mom | https://www.theseasonedmom.com/wprm_print/dutch-oven-carnitas
+src Dinner then Dessert | https://dinnerthendessert.com/pork-carnitas-oven/
+fix Braise raised from 2 1/2 to about 3 hours for 1.5 kg (The Seasoned Mom: 3-4 lb at 325°F for 3-3 1/2 hours; Dinner then Dessert: 3-4 hours)
+ok  Spiced shoulder chunks covered in a Dutch oven with orange and lime juice at 160°C, then shredded and crisped under heat with some of the liquid, matches both (Dinner then Dessert roasts it at 400°F with cooking liquid)
+
+# walleye-with-wild-rice-pilaf
+src Taste of Home | https://www.tasteofhome.com/recipes/cornmeal-crusted-walleye/
+src Chew Out Loud | https://www.chewoutloud.com/wprm_print/pan-fried-walleye
+fix Fish fried over medium-high 2 to 3 minutes a side until it flakes (70°C) (Taste of Home: 2-3 minutes a side; Chew Out Loud: about 3 minutes a side, medium heat so the centre cooks)
+ok  Fillets dusted in seasoned cornmeal and pan-fried matches Taste of Home (1/2 cup cornmeal for 4 fillets)
