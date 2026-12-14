@@ -7,6 +7,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Button } from '@/components/ui';
 import { getDish } from '@/lib/library';
 import { formatAmount, recipes } from '@/lib/recipes';
+import { fillDoneness } from '@/lib/doneness';
 import { useApp, useTheme, type CookTimer } from '@/lib/store';
 import { F } from '@/lib/theme';
 import { askExactAlarms, cancelTimer, clock, exactAlarmsAllowed, extendTimer, startTimer } from '@/lib/timers';
@@ -160,7 +161,7 @@ export default function CookMode() {
         ) : null}
 
         <Text style={{ fontFamily: F.display, fontSize: 34, lineHeight: 36, color: c.text }}>{s.title.toUpperCase()}</Text>
-        <Text style={{ fontFamily: F.body, fontSize: 22, lineHeight: 33, color: c.text }}>{s.text}</Text>
+        <Text style={{ fontFamily: F.body, fontSize: 22, lineHeight: 33, color: c.text }}>{fillDoneness(s.text, state.doneness)}</Text>
 
         {s.timerMin ? (
           stepTimer ? (

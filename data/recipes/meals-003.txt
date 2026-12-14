@@ -117,7 +117,7 @@ Garlic | 2 cloves | V
 Sesame seeds | 1 tsp | P
 Vegetable oil | 1 tbsp | S
 - Glaze | | Whisk the miso, maple syrup, vinegar, soy sauce and ginger.
-- Broil | 10 | Brush the salmon with the glaze and broil on a lined pan, about 15 cm below the element, until caramelised and it flakes easily (70°C), 8 to 10 minutes. Tent with foil if the glaze darkens too fast.
+- Broil | 10 | Brush the salmon with the glaze and broil on a lined pan, about 15 cm below the element, until caramelised and it flakes easily ({fish}), 8 to 10 minutes. Tent with foil if the glaze darkens too fast.
 - Bok choy | 4 | Halve the bok choy and stir-fry with the garlic in the oil, adding a splash of water, until tender-crisp.
 - Serve | | Serve the salmon with the bok choy and a sprinkle of sesame seeds.
 
@@ -253,7 +253,7 @@ Balsamic vinegar | 2 tbsp | P
 Dijon mustard | 1 tsp | P
 Olive oil | 5 tbsp | S
 Salt and pepper | taste | S
-- Steak | 8 | Season the steak well and sear in 1 tbsp oil over high heat, about 4 minutes a side, to 60°C; it climbs to about 63°C, medium-rare, as it rests.
+- Steak | 8 | Season the steak well and sear in 1 tbsp oil over high heat, about 4 minutes a side, to {red}.
 - Rest | 5 | Rest the steak, then slice thinly against the grain.
 - Dressing | | Whisk the vinegar, mustard and the rest of the oil with salt and pepper.
 - Salad | | Toss the greens, tomatoes and sliced onion with the dressing and top with the steak, cheese and walnuts.
@@ -288,7 +288,7 @@ Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Squash | 15 | Heat the oven to 220°C (425°F). Toss the squash with half the remaining oil, salt and pepper and roast on a sheet pan for 15 minutes so it gets a head start.
 - Sear | 6 | Meanwhile season the pork and sear in 1 tbsp oil in a skillet until browned all over.
-- Roast | 20 | Brush the pork with the mustard and maple syrup. Toss the apple and onion wedges and thyme with the last of the oil, add them to the squash, set the pork on top and roast until the pork reaches 71°C, 18 to 22 minutes.
+- Roast | 20 | Brush the pork with the mustard and maple syrup. Toss the apple and onion wedges and thyme with the last of the oil, add them to the squash, set the pork on top and roast until the pork reaches {pork}, 18 to 22 minutes.
 - Rest | 5 | Rest the pork, then slice and serve with the roasted fruit and vegetables.
 
 # chicken-tikka-skewers-with-cucumber-salad | 4 | Easy
@@ -337,7 +337,7 @@ Green onions | 2 | V
 Sesame seeds | 1 tsp | P
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
 - Glaze | | Mix the sweet chili sauce, soy sauce and lime juice.
-- Bake | 13 | Brush the salmon with half the glaze and bake at 200°C (400°F) until it flakes and reaches 70°C, 12 to 15 minutes. Boil the edamame for 3 minutes.
+- Bake | 13 | Brush the salmon with half the glaze and bake at 200°C (400°F) until it flakes and reaches {fish}, 12 to 15 minutes. Boil the edamame for 3 minutes.
 - Bowls | | Serve the salmon over rice with edamame, cucumber, shredded carrot, green onions, sesame seeds and the rest of the glaze.
 
 # cauliflower-fried-rice-with-chicken | 4 | Easy
@@ -470,7 +470,7 @@ Butter | 2 tbsp | D
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Asparagus | 10 | Heat the oven to 220°C (425°F). Toss the trimmed asparagus with 1 tbsp oil and salt on a sheet pan and roast for 5 minutes.
-- Trout | 8 | Add the trout skin-side down, brush with the rest of the oil, season and top with lemon slices. Roast until it flakes and reaches 70°C, 8 to 10 minutes.
+- Trout | 8 | Add the trout skin-side down, brush with the rest of the oil, season and top with lemon slices. Roast until it flakes and reaches {fish}, 8 to 10 minutes.
 - Lemon butter | 1 | Melt the butter with the garlic, dill and a squeeze of lemon and spoon over the fish.
 
 # harissa-chickpea-and-veggie-bowls | 4 | Easy
@@ -501,7 +501,7 @@ Green beans | 400 g | V
 Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
 - Beans | 5 | Steam or sauté the green beans until crisp-tender. Season and set aside.
-- Sear | 5 | Cut the steak into 2.5 cm (1 in) cubes, season well and sear in the oil over very high heat in batches, about 2 minutes a side, until browned outside and still pink in the centre (63°C for medium-rare).
+- Sear | 5 | Cut the steak into 2.5 cm (1 in) cubes, season well and sear in the oil over very high heat in batches, about 2 minutes a side, until browned outside and the centre reaches {redfinal}.
 - Garlic butter | 1 | Lower the heat, add the butter, garlic and pepper flakes and toss the steak until coated. Finish with parsley.
 
 # chicken-alfredo-with-zucchini-noodles | 4 | Easy
@@ -543,7 +543,7 @@ Parmesan, grated | 30 g | D
 Lemon | 1 | V
 Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
-- Sear | 8 | Season the salmon and sear in the oil, skin-side down, until crisp, about 5 minutes, then flip and cook until it flakes and reaches 70°C, 3 to 4 minutes more. Set aside.
+- Sear | 8 | Season the salmon and sear in the oil, skin-side down, until crisp, about 5 minutes, then flip and cook until it flakes and reaches {fish}, 3 to 4 minutes more. Set aside.
 - Sauce | 3 | Melt the butter with the garlic, then stir in the cream cheese, cream and parmesan until smooth.
 - Spinach | 2 | Add the spinach and stir until wilted. Season and add a squeeze of lemon.
 - Serve | | Spoon the creamy spinach onto plates and top with the salmon.
@@ -590,7 +590,7 @@ Fresh thyme | 3 | V
 Butter | 1 tbsp | D
 Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
-- Sear | 10 | Season the chops and sear in the oil until golden and 71°C inside. Rest on a plate.
+- Sear | 10 | Season the chops and sear in the oil until golden and {pork} inside. Rest on a plate.
 - Mushrooms | 6 | Add the butter and sliced mushrooms and cook until browned, then the shallot, garlic and thyme.
 - Sauce | 5 | Add the broth and scrape up the bits, then the cream and mustard. Simmer until thick.
 - Serve | | Return the chops and any juices and spoon the sauce over.

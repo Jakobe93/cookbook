@@ -9,6 +9,7 @@ import { photos } from '@/data/photos';
 import checks from '@/data/checks.json';
 import { DishTile } from '@/components/DishCard';
 import { Body, Button, Card, Label, Screen, Segmented, Title } from '@/components/ui';
+import DonenessPicker from '@/components/DonenessPicker';
 import { dailyShuffle, getDish, library, minutesLabel, money } from '@/lib/library';
 import { nutritionFor } from '@/lib/nutrition';
 import { baseName } from '@/lib/pantry';
@@ -17,6 +18,7 @@ import { planFor, today, weekStart } from '@/lib/plan';
 import { at, backTime, prepOf, thawNeeds } from '@/lib/prep';
 import { remindStart } from '@/lib/reminders';
 import { describe, formatAmount, recipes } from '@/lib/recipes';
+import { fillDoneness, hasDoneness, hasRed } from '@/lib/doneness';
 import { useApp, useTheme } from '@/lib/store';
 import { F } from '@/lib/theme';
 
@@ -475,6 +477,7 @@ export default function RecipeScreen() {
                 </View>
               ) : (
                 <View style={{ gap: 8 }}>
+                  {full.steps.some((s) => hasDoneness(s.text)) ? <DonenessPicker red={full.steps.some((s) => hasRed(s.text))} /> : null}
                   {full.steps.map((s, n) => (
                     <Card key={s.title} style={{ padding: 14, flexDirection: 'row', gap: 14 }}>
                       <View style={{ width: 32, height: 32, borderRadius: 16, borderWidth: 2, borderColor: c.accent, alignItems: 'center', justifyContent: 'center' }}>
@@ -482,7 +485,7 @@ export default function RecipeScreen() {
                       </View>
                       <View style={{ flex: 1, gap: 6 }}>
                         <Text style={{ fontFamily: F.display, fontSize: 18, letterSpacing: 0.8, color: c.text }}>{s.title.toUpperCase()}</Text>
-                        <Body>{s.text}</Body>
+                        <Body>{fillDoneness(s.text, state.doneness)}</Body>
                         {s.timerMin ? (
                           <View style={{ alignSelf: 'flex-start', flexDirection: 'row', alignItems: 'center', gap: 6, paddingHorizontal: 12, paddingVertical: 6, borderRadius: 999, backgroundColor: c.accentSoft }}>
                             <Feather name="clock" size={14} color={c.link} />

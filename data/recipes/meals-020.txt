@@ -115,7 +115,7 @@ Olive oil | 3 tbsp | S
 Salt and pepper | taste | S
 - Potatoes | 15 | Heat the oven to 220°C (425°F). Roast the halved potatoes with 1 tbsp oil and salt.
 - Coat | | Season the chops and brush with the mustard mixed with mayo. Press into the panko mixed with the parmesan, spices and 1 tbsp oil.
-- Bake | 20 | Add the chops to a rack over the pan and the green beans tossed in the rest of the oil to the potatoes. Bake until golden and the pork reaches 71°C.
+- Bake | 20 | Add the chops to a rack over the pan and the green beans tossed in the rest of the oil to the potatoes. Bake until golden and the pork reaches {pork}.
 
 # french-bread-pizza | 4 | Easy
 French bread loaf | 1 | B
@@ -596,7 +596,7 @@ Green onions | 2 | V
 Vegetable oil | 1 tbsp | S
 - Marinate | 15 | Rub the pork with the five-spice, tamari, honey, garlic and ginger.
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
-- Roast | 22 | Sear the pork in the oil in an oven-safe pan, then roast at 200°C (400°F) until 71°C inside, adding the halved bok choy for the last 5 minutes.
+- Roast | 22 | Sear the pork in the oil in an oven-safe pan, then roast at 200°C (400°F) until {pork} inside, adding the halved bok choy for the last 5 minutes.
 - Serve | 5 | Rest, slice and serve with the bok choy, rice and green onions.
 
 # teriyaki-chicken-lettuce-wraps | 4 | Easy
@@ -698,7 +698,7 @@ Brussels sprouts | 400 g | V
 Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
 - Wrap | | Heat the oven to 200°C (400°F). Season the pork, brush with mustard and sprinkle with garlic powder and thyme. Wrap tightly in overlapping bacon.
-- Roast | 30 | Roast seam-side down with the halved sprouts tossed in oil around it, until the pork reaches 71°C and the bacon is crisp. Broil briefly if needed.
+- Roast | 30 | Roast seam-side down with the halved sprouts tossed in oil around it, until the pork reaches {pork} and the bacon is crisp. Broil briefly if needed.
 - Rest | 5 | Rest, then slice.
 
 # keto-meatloaf | 6 | Easy

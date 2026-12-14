@@ -37,7 +37,7 @@ export function readBackup(text: string): Backup {
   if (data?.kind !== KIND || typeof data.state !== 'object' || !data.state) throw new Error("That file isn't a Mise backup.");
   const s = data.state;
   const arrays = ['saved', 'list', 'plans', 'custom', 'pantry', 'cooked', 'stores', 'hiddenStores', 'freezer', 'prepDone', 'leftovers'];
-  const objects = ['prefs', 'planSettings', 'ratings', 'notes', 'routine'];
+  const objects = ['prefs', 'planSettings', 'ratings', 'notes', 'routine', 'doneness'];
   for (const k of arrays) if (k in s && !Array.isArray(s[k])) throw new Error('That backup is damaged and can\'t be restored.');
   for (const k of objects) if (k in s && (typeof s[k] !== 'object' || s[k] === null || Array.isArray(s[k]))) throw new Error('That backup is damaged and can\'t be restored.');
   if (Array.isArray(s.custom) && s.custom.some((c: any) => !c?.dish?.id || !Array.isArray(c?.recipe?.ingredients))) {

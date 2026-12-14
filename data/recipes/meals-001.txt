@@ -207,7 +207,7 @@ Garlic | 2 cloves | V
 Olive oil | 1 tbsp | S
 Salt | taste | S
 - Season | | Pat the chops dry and season with salt, the pepper, garlic powder and lemon zest.
-- Sear | 10 | Cook in the oil over medium-high until golden and 71°C inside, 4 to 6 minutes a side. Rest on a plate.
+- Sear | 10 | Cook in the oil over medium-high until golden and {pork} inside, 4 to 6 minutes a side. Rest on a plate.
 - Beans | 6 | In the same pan, cook the trimmed beans with a splash of water, covered, until crisp-tender. Uncover, add the butter and minced garlic and toss.
 - Finish | | Squeeze lemon juice over the chops and beans and serve.
 
@@ -241,7 +241,7 @@ Red onion | 1/2 | V
 Olive oil | 1/2 cup | S
 Salt and pepper | taste | S
 - Chimichurri | | Finely chop the parsley, oregano and garlic and stir with the vinegar, pepper flakes, all but 1 tbsp of the oil and a pinch of salt.
-- Sear the steak | 8 | Season the steak with salt, pepper and cumin and sear in the remaining oil over high heat, 3 to 5 minutes a side, to 60°C; it climbs to about 63°C, medium-rare, as it rests.
+- Sear the steak | 8 | Season the steak with salt, pepper and cumin and sear in the remaining oil over high heat, 3 to 5 minutes a side, to {red}.
 - Rest and slice | 5 | Rest the steak, then slice thinly against the grain.
 - Serve | | Warm the tortillas, fill with steak and diced onion and spoon over the chimichurri.
 

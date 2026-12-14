@@ -4,6 +4,7 @@ import { useColorScheme } from 'react-native';
 import { defaultPrefs, setCustomDishes, type Dish, type Prefs } from './library';
 import { setCustomRecipes, type FullRecipe } from './recipes';
 import { defaultRoutine, type Routine } from './prep';
+import { defaultDoneness, type Doneness } from './doneness';
 import { palettes, type Palette } from './theme';
 
 // Everything the app remembers lives on the phone only (AsyncStorage).
@@ -91,6 +92,8 @@ export type AppState = {
   leftovers: { name: string; until: number }[];
   /** Your week: work hours, dinner time, fresh or frozen meat, busy nights. */
   routine: Routine;
+  /** Health Canada temperatures or chef doneness, and how the person likes beef and lamb. */
+  doneness: Doneness;
   /** Cooked meals in the freezer, ready for busy nights. */
   freezer: { id: string; dish: string; servings: number; at: number }[];
   /** Prep jobs ticked off (prep.ts Job ids). Old ones are dropped with their week. */
@@ -124,6 +127,7 @@ const initial: AppState = {
   timers: [],
   leftovers: [],
   routine: defaultRoutine,
+  doneness: defaultDoneness,
   freezer: [],
   prepDone: [],
 };
@@ -134,7 +138,7 @@ const KEY = 'mise.state.v1';
 export function hydrate(saved: Partial<AppState> & { plan?: WeekPlan | null }): AppState {
   const { plan, ...rest } = saved;
   const plans = rest.plans ?? (plan ? [plan] : []); // builds before b22 kept a single plan
-  return { ...initial, ...rest, plans, prefs: { ...defaultPrefs, ...rest.prefs }, planSettings: { ...defaultPlanSettings, ...rest.planSettings }, routine: { ...defaultRoutine, ...rest.routine } };
+  return { ...initial, ...rest, plans, prefs: { ...defaultPrefs, ...rest.prefs }, planSettings: { ...defaultPlanSettings, ...rest.planSettings }, routine: { ...defaultRoutine, ...rest.routine }, doneness: { ...defaultDoneness, ...rest.doneness } };
 }
 
 type Ctx = {

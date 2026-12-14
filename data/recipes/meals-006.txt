@@ -120,7 +120,7 @@ Salt and pepper | taste | S
 - Curry | 25 | Soften the onion in 1 tbsp oil, add the diced carrot and potato and 600 ml water and simmer until tender. Stir in the roux until thick.
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
 - Bread | | Pound the chops to 1 cm (1/2 in), season, then dip in flour, beaten egg and panko.
-- Fry | 8 | Shallow-fry in 2 cm of oil at 170°C (340°F) until golden and 71°C inside. Drain, rest and slice.
+- Fry | 8 | Shallow-fry in 2 cm of oil at 170°C (340°F) until golden and {pork} inside. Drain, rest and slice.
 - Serve | | Serve the pork over rice with the curry and shredded cabbage.
 
 # grilled-swordfish-with-salsa-verde | 4 | Easy

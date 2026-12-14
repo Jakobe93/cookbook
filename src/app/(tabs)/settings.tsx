@@ -14,6 +14,7 @@ import { useApp, useTheme, type PlanSettings, type Slot, type ThemeChoice, type 
 import { F } from '@/lib/theme';
 import { currentBuild, currentVersion } from '@/lib/updates';
 import { useUpdates } from '@/lib/useUpdates';
+import DonenessPicker from '@/components/DonenessPicker';
 
 const TIMES: { v: number | null; label: string }[] = [
   { v: 20, label: '20 min' }, { v: 30, label: '30 min' }, { v: 45, label: '45 min' }, { v: null, label: 'Any' },
@@ -188,6 +189,11 @@ export default function Settings() {
           <Row icon="activity" title="Units" />
           <Inline>
             <Segmented<Units> options={[{ id: 'metric', label: 'Metric' }, { id: 'imperial', label: 'Imperial' }]} value={state.units} onChange={(units) => update({ units })} />
+          </Inline>
+          <Divider />
+          <Row icon="thermometer" title="Doneness" detail="Meat and fish temperatures in the steps" />
+          <Inline>
+            <DonenessPicker card={false} />
           </Inline>
         </Section>
 

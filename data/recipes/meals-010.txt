@@ -67,7 +67,7 @@ Olive oil | 3 tbsp | S
 Salt and pepper | taste | S
 - Marinate | 20 | Cube the pork and toss with the oil, the juice of one lemon, 3 garlic cloves, oregano, salt and pepper.
 - Skewer | | Thread onto skewers with chunks of red onion.
-- Grill | 10 | Grill or broil, turning, until charred and 71°C inside.
+- Grill | 10 | Grill or broil, turning, until charred and {pork} inside.
 - Serve | | Mix the yogurt with grated cucumber and the last garlic clove. Serve the skewers with tzatziki, sliced tomatoes and lemon wedges.
 
 # chicken-enchilada-soup | 6 | Easy
@@ -414,7 +414,7 @@ Salt and pepper | taste | S
 - Filling | 3 | Wilt the spinach with the garlic in 1 tbsp oil. Cool, squeeze dry and mix with the feta and sun-dried tomatoes.
 - Butterfly | | Cut the tenderloin lengthwise without cutting all the way through and open it like a book. Pound to an even thickness.
 - Stuff | | Spread with the filling, roll up and tie with string. Rub with the rest of the oil, oregano, salt and pepper.
-- Roast | 25 | Sear on all sides, then roast at 200°C (400°F) until 71°C inside. Rest 5 minutes, slice and squeeze lemon over.
+- Roast | 25 | Sear on all sides, then roast at 200°C (400°F) until {pork} inside. Rest 5 minutes, slice and squeeze lemon over.
 
 # crumbless-eggplant-parmesan | 4 | Medium
 Eggplants | 2 | V

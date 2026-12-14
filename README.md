@@ -99,6 +99,11 @@ Rules, adapted from the nxt-md guides, for everything we add:
 - **Cook mode** (`src/app/cook/[id].tsx`): one step at a time, screen kept awake, step timers that ring through a
   local notification (`src/lib/timers.ts`) even with the phone locked. Exact timing on Android 12+ needs "Alarms and
   reminders", which cook mode offers to turn on.
+- **Doneness** (`src/lib/doneness.ts`, on the recipe page and in Settings): Health Canada's safe internal temperatures
+  (the default) or chef doneness, plus a level for beef and lamb. Recipe steps write `{red}`, `{red:N}`, `{redfinal}`,
+  `{pork}`, `{duck}`, `{venison}` or `{fish}` (salmon and trout) where the temperature goes. In chef mode, a step whose
+  temperature is below Health Canada's gets a one-line note with their number. Poultry, ground meat and other fish
+  stay fixed at the safe temperature.
 - **Share to Mise**: Chrome's or YouTube's Share → Mise opens the importer with the link (expo-share-intent, Android only).
 - **Import** (`src/lib/importParse.ts`): recipe pages (JSON-LD), YouTube (the recipe link in the description, else the
   description itself), TikTok (the caption, via oEmbed), and pasted text (`parseRecipeText`).

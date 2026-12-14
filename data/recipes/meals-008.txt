@@ -161,7 +161,7 @@ Coarse salt | 2 tbsp | S
 Black pepper | 1 tbsp | S
 - Season | 60 | Rub the roast with the salt the day before if you can, and let it sit out for an hour before roasting.
 - Herb paste | | Mash the garlic, chopped herbs, mustard, oil and pepper and rub over the roast.
-- Slow roast | 150 | Roast bone-side down at 120°C (250°F) until the centre reaches 57°C. The rest and the final sear take it to about 63°C, medium-rare.
+- Slow roast | 150 | Roast bone-side down at 120°C (250°F) until the centre reaches {red:6}. The rest and the final sear take it to {redfinal}.
 - Sear | 10 | Rest 20 minutes, then roast at 260°C (500°F) until deeply browned. Slice between the bones and serve with horseradish.
 
 # lemon-garlic-shrimp-orzo | 4 | Easy
