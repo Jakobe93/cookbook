@@ -1,0 +1,91 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+
+# steak-with-chimichurri-and-roasted-potatoes
+src Damn Delicious | https://damndelicious.net/2020/02/09/steak-and-potatoes-with-5-minute-chimichurri-sauce/
+src Williams Sonoma | https://www.williams-sonoma.com/m/recipe/chimichurri-steak.amp.html
+fix Steak now cooks to your chosen doneness with a temperature (neither source gives one, only times)
+ok  Halved baby potatoes roasted at 220°C (425°F) about 30 minutes matches Damn Delicious (2 lb, 425°F, 25-30 minutes)
+ok  Chimichurri of parsley, garlic, oregano, red wine vinegar, pepper flakes and olive oil matches both (Damn Delicious 2 tbsp vinegar to 1/2 cup oil; Williams Sonoma uses 1/2-3/4 tsp pepper flakes)
+
+# thai-green-curry-chicken
+src RecipeTin Eats | https://www.recipetineats.com/Thai-green-curry/
+src Hot Thai Kitchen | https://hot-thai-kitchen.com/green-curry-new-2
+fix Curry paste raised from 3 to 4 tbsp for 600 g chicken (Hot Thai Kitchen: 3 1/2 tbsp for 1 lb; RecipeTin: 4-6 tbsp for 350 g)
+fix Added 250 ml chicken broth: both thin the coconut milk with about a cup of stock, and RecipeTin says the sauce should be thin
+fix Paste fried until the oil separates (Hot Thai Kitchen 3-5 minutes, RecipeTin 2-3); chicken cooked to 74°C
+ok  Thighs simmered about 10 minutes with vegetables added near the end, basil and lime off the heat, matches both
+
+# beef-pho
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/1-hour-beef-pho-12572145
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/quick-beef-pho.html
+fix Broth simmer raised from 25 to 30 minutes (both simmer 30)
+fix Broth brought back to a rolling boil before it goes over the raw beef, and the beef sliced very thin after 30 minutes in the freezer, as Food Network does
+ok  Charred onion and ginger, star anise, cinnamon and cloves in store-bought broth, seasoned with fish sauce and sugar, matches both
+ok  Raw beef cooked by the boiling broth in the bowl matches Food Network (Once Upon a Chef poaches it 1 minute instead)
+
+# chicken-tinga-rice-bowls
+src Downshiftology | https://downshiftology.com/recipes/chicken-tinga/
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/chicken-tinga
+fix Onion softened about 8 minutes, a spoonful of adobo blended in with the chipotles, sauce simmered 5 minutes then 5 more with the chicken (Downshiftology: 8-10, 5-7 and 5 minutes, 2 tbsp adobo)
+fix Chicken poached to 74°C
+ok  Chicken poached 18 minutes in broth matches Downshiftology (15-20 minutes)
+
+# rosemary-pork-loin-with-root-vegetables
+src Ontario Foodland | https://www.ontario.ca/foodland/recipes/pork-roast-and-root-vegetable-bake
+src Taste of Home | https://www.tasteofhome.com/recipes/rosemary-pork-roast-with-vegetables/
+ok  Pork follows the doneness setting; Health Canada's 71°C matches Ontario Foodland (160°F/71°C)
+ok  1.2 kg loin at 200°C for about 55 minutes sits between Ontario Foodland (750 g at 220°C, 20-25 minutes) and Taste of Home (2 1/2 lb at 325°F, 2 hours); rest 10 minutes as Taste of Home does
+ok  Rosemary, garlic, carrots, parsnips and potatoes roasted around the pork matches both
+
+# blackened-salmon-with-mango-salsa
+src Kitchen Swagger | https://kitchenswagger.com/blackened-salmon-with-mango-salsa/
+src Skinnytaste | https://www.skinnytaste.com/blackened-salmon-with-mango-salsa/
+fix Seared over medium-high (not very high, which burns the spices) 3 to 4 minutes a side without moving it, to the fish temperature (Kitchen Swagger: medium-high, 3-4 minutes a side; Skinnytaste: medium, 2-3 then 5-6 minutes)
+ok  Paprika, garlic powder, onion powder, cayenne and thyme rub matches Kitchen Swagger's homemade blend
+ok  Mango, red onion, jalapeño, lime and cilantro salsa matches Kitchen Swagger
+
+# chicken-tikka-masala
+src Jessica Gavin | https://www.jessicagavin.com/chicken-tikka-masala/
+src Swasthi's Recipes | https://indianhealthyrecipes.com/chicken-tikka-masala
+fix Marinade raised from 15 to at least 30 minutes, up to a day (Jessica Gavin: 30 minutes to 24 hours; Swasthi: 3 hours minimum, 8 best)
+fix Chicken simmered in the sauce about 10 minutes to 74°C (Jessica Gavin simmers it 10 minutes after searing)
+ok  Thighs charred first and finished in the sauce, onion cooked golden, spices bloomed, tomato simmered thick, cream at the end, matches both
+ok  180 ml cream matches Jessica Gavin (3/4 cup)
+
+# beef-bulgogi-rice-bowls
+src Korean Bapsang | https://www.koreanbapsang.com/bulgogi-korean-bbq-beef/
+src Maangchi | https://www.maangchi.com/recipe/bulgogi
+fix Marinade raised from 20 to at least 30 minutes, or overnight (both say 30 minutes minimum)
+fix Beef cooked in batches without crowding until caramelised and no pink is left (Korean Bapsang: hot pan, don't crowd)
+ok  600 g thin rib-eye or sirloin with 1/4 cup tamari, 2 tbsp brown sugar, grated pear, garlic, ginger, sesame oil and green onion sits between Korean Bapsang (2 lb: 6 tbsp soy, 4 tbsp sugar) and Maangchi (1 lb: 2 tbsp soy, 2 tbsp sugar)
+
+# mushroom-and-pea-risotto
+src Food Network (Giada De Laurentiis) | https://www.foodnetwork.com/recipes/giada-de-laurentiis/mushroom-risotto-with-peas-recipe-1915007
+src Williams Sonoma | https://www.williams-sonoma.com/m/recipe/wild-mushroom-risotto-with-peas.html
+fix Stirring time given as 20 to 25 minutes, with hot water if the broth runs out (Williams Sonoma about 24 minutes, Giada about 30)
+ok  1 1/2 cups Arborio toasted, wine absorbed, hot broth a ladle at a time, peas near the end, butter and parmesan off the heat, matches both
+ok  1.25 l broth for 1 1/2 cups rice is close to Williams Sonoma (5 1/2 cups broth and 1 cup wine for 2 cups rice)
+
+# jerk-chicken-with-rice-and-peas
+src RecipeTin Eats | https://www.recipetineats.com/jamaican-jerk-chicken-drumsticks-with-caribbean-rice-with-beans/comment-page-2/
+src Food Network (Nigella Lawson) | https://www.foodnetwork.com/recipes/nigella-lawson/homestyle-jerk-chicken-recipe-2012806
+fix Marinade time raised from 30 minutes to at least 4 hours or overnight (RecipeTin: 4-24 hours; Nigella: 2-4 hours or overnight)
+fix Rice and peas brought to a boil, covered on low until absorbed, then rested 10 minutes (RecipeTin: about 20 minutes, rest 10)
+ok  Scotch bonnet, allspice, thyme, garlic, brown sugar, soy and lime marinade matches RecipeTin
+ok  Bone-in thighs roasted at 220°C to 80°C at the bone; RecipeTin bakes drumsticks about 50 minutes at 180°C fan
+ok  1 1/2 cups rice to a can of coconut milk and 1 cup water matches RecipeTin's ratio (1 cup rice, 1 cup coconut milk, 3/4-1 cup water)
+
+# shrimp-and-grits
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/shrimp-and-grits.html
+src Williams Sonoma | https://www.williams-sonoma.com/m/recipe/shrimp-and-grits.amp.html
+fix Stone-ground grits need about 45 minutes, not 25 (Williams Sonoma: 45-60 minutes covered on low); quick grits and polenta follow the package
+fix Shrimp cooked until pink and opaque all the way through, 2 to 3 minutes (both)
+ok  1 cup grits to 1 litre milk and broth matches Once Upon a Chef (4 cups liquid); cheddar and butter stirred in off the heat as both do
+ok  Bacon cooked crisp and the shrimp cooked in its fat with Cajun seasoning matches Once Upon a Chef
+
+# chicken-adobo
+src RecipeTin Eats | https://www.recipetineats.com/filipino-chicken-adobo/
+src Kawaling Pinoy | https://www.kawalingpinoy.com/chicken-adobo/
+fix Vinegar boiled a few minutes without stirring before covering (Kawaling Pinoy: 2-4 minutes), and the chicken braised to 74°C at the bone
+ok  Equal soy and vinegar with a whole head of garlic, bay and peppercorns, braised covered about 30 minutes, matches Kawaling Pinoy (20-30 minutes)
+ok  Sauce reduced to a glossy glaze with a little brown sugar matches RecipeTin (2 tbsp brown sugar, reduced to a jammy syrup)

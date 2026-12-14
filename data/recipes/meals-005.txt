@@ -10,13 +10,14 @@ Olive oil | 2/3 cup | S
 Salt and pepper | taste | S
 - Potatoes | 30 | Heat the oven to 220°C (425°F). Halve the potatoes, toss with 2 tbsp oil and salt and roast until crisp and golden.
 - Chimichurri | | Finely chop the parsley and garlic and mix with the oregano, vinegar, pepper flakes, most of the remaining oil and salt.
-- Steak | 8 | Season the steaks and sear in the last of the oil over high heat, 3 to 4 minutes a side for medium-rare.
+- Steak | 8 | Season the steaks and sear in the last of the oil over high heat, 3 to 4 minutes a side, to {red}.
 - Rest and serve | 5 | Rest, slice against the grain and serve with the potatoes and plenty of chimichurri.
 
 # thai-green-curry-chicken | 4 | Easy
 Chicken thighs, boneless | 600 g | M
-Thai green curry paste | 3 tbsp | P
+Thai green curry paste | 4 tbsp | P
 Coconut milk | 400 ml | P
+Chicken broth | 250 ml | P
 Fish sauce | 1 tbsp | P
 Brown sugar | 1 tsp | P
 Green beans | 200 g | V
@@ -27,8 +28,8 @@ Lime | 1 | V
 Jasmine rice | 1 1/2 cup | P
 Vegetable oil | 1 tbsp | S
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
-- Paste | 2 | Fry the curry paste in the oil with a few spoonfuls of the thick coconut cream until fragrant.
-- Simmer | 12 | Add the sliced chicken, then the rest of the coconut milk, fish sauce and sugar. Simmer until the chicken is cooked, adding the beans, pepper and bamboo shoots for the last 5 minutes.
+- Paste | 3 | Fry the curry paste in the oil with a few spoonfuls of the thick coconut cream, stirring, until fragrant and the oil separates.
+- Simmer | 12 | Add the sliced chicken, then the rest of the coconut milk, the broth, fish sauce and sugar. Simmer gently until the chicken is cooked through (74°C), adding the beans, pepper and bamboo shoots for the last 5 minutes.
 - Finish | | Stir in the basil and a squeeze of lime. Serve over rice.
 
 # beef-pho | 4 | Medium
@@ -48,9 +49,9 @@ Limes | 2 | V
 Jalapeño | 1 | V
 Hoisin sauce, gluten-free | 1/4 cup | P
 - Char | 8 | Halve the onion and ginger and char them in a dry pan until blackened in spots. Toast the star anise, cinnamon and cloves until fragrant.
-- Broth | 25 | Simmer the broth with the onion, ginger, spices, fish sauce and sugar. Strain and season.
+- Broth | 30 | Simmer the broth with the onion, ginger, spices, fish sauce and sugar. Strain and season.
 - Noodles | 5 | Soak or cook the noodles as the package says and divide among big bowls.
-- Serve | | Lay the raw beef over the noodles and ladle the boiling broth on top, which cooks it. Serve with sprouts, basil, lime, sliced jalapeño and hoisin.
+- Serve | | Bring the broth back to a rolling boil. Lay the raw beef, sliced as thin as you can (30 minutes in the freezer makes it easier), over the noodles and ladle the boiling broth on top, which cooks it. Serve with sprouts, basil, lime, sliced jalapeño and hoisin.
 
 # chicken-tinga-rice-bowls | 4 | Easy
 Chicken breasts | 700 g | M
@@ -67,9 +68,9 @@ Queso fresco | 75 g | D
 Pickled red onion | 1/2 cup | P
 Vegetable oil | 1 tbsp | S
 Salt | taste | S
-- Poach | 18 | Simmer the chicken in the broth until cooked, then shred it. Keep the broth.
+- Poach | 18 | Simmer the chicken in the broth until cooked through (74°C), then shred it. Keep the broth.
 - Rice | 15 | Cook the rice with 2 cups water, covered, on low until tender.
-- Tinga sauce | 10 | Soften the sliced onion in the oil, add the garlic, then blend the tomatoes, chipotles, oregano and a ladle of broth and add to the pan. Simmer and stir in the chicken.
+- Tinga sauce | 15 | Soften the sliced onion in the oil, about 8 minutes, add the garlic, then blend the tomatoes, chipotles with a spoonful of their adobo, oregano and a ladle of broth and add to the pan. Simmer 5 minutes, stir in the chicken and simmer 5 more.
 - Bowls | | Serve over rice with warm beans, avocado, crumbled queso fresco and pickled onion.
 
 # rosemary-pork-loin-with-root-vegetables | 6 | Easy
@@ -106,7 +107,7 @@ Olive oil | 2 tbsp | S
 Salt | taste | S
 - Rice | 15 | Cook the rice with 2 cups water, covered, on low until tender.
 - Salsa | | Dice the mango, pepper, onion and jalapeño and toss with lime juice, cilantro and salt.
-- Blacken | 8 | Mix the spices with salt, coat the salmon and sear in the oil in a very hot pan until dark and crusty, then flip and cook until it flakes.
+- Blacken | 8 | Mix the spices with salt, coat the salmon and sear in the oil in a cast-iron pan over medium-high heat, 3 to 4 minutes a side without moving it, until dark and crusty and it flakes and reaches {fish}.
 - Serve | | Serve the salmon over rice with the salsa on top.
 
 # chicken-tikka-masala | 4 | Medium
@@ -126,10 +127,10 @@ Basmati rice | 1 1/2 cup | P
 Fresh cilantro | 2 tbsp | V
 Vegetable oil | 1 tbsp | S
 Salt | taste | S
-- Marinate | 15 | Toss the cubed chicken with the yogurt, half of each spice and salt.
+- Marinate | 30 | Toss the cubed chicken with the yogurt, half of each spice and salt. Refrigerate at least 30 minutes, or up to a day for the most tender chicken.
 - Char | 10 | Broil or sear the chicken in batches until charred at the edges. It finishes cooking in the sauce.
 - Sauce | 15 | Cook the onion in the butter and oil until golden, add the garlic, ginger and remaining spices, then the tomato purée. Simmer until thick.
-- Finish | 10 | Stir in the cream and chicken and simmer until cooked through. Cook the rice meanwhile, and top with cilantro.
+- Finish | 10 | Stir in the cream and chicken and simmer gently until the chicken is cooked through (74°C), about 10 minutes. Cook the rice meanwhile, and top with cilantro.
 
 # beef-bulgogi-rice-bowls | 4 | Easy
 Beef rib-eye or sirloin, very thinly sliced | 600 g | M
@@ -145,9 +146,9 @@ Kimchi | 1 cup | P
 English cucumber | 1 | V
 Sesame seeds | 1 tbsp | P
 Vegetable oil | 1 tbsp | S
-- Marinate | 20 | Mix the tamari, sugar, pear, garlic, ginger, sesame oil and green onion whites and toss with the beef.
+- Marinate | 30 | Mix the tamari, sugar, pear, garlic, ginger, sesame oil and green onion whites and toss with the beef. Marinate at least 30 minutes, or overnight in the fridge.
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
-- Sear | 5 | Cook the beef in batches in the oil in a very hot pan until caramelised.
+- Sear | 5 | Cook the beef in batches in the oil in a very hot pan, without crowding it, until caramelised and no longer pink.
 - Bowls | | Serve over rice with kimchi, sliced cucumber, green onion tops and sesame seeds.
 
 # mushroom-and-pea-risotto | 4 | Medium
@@ -165,7 +166,7 @@ Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Mushrooms | 6 | Brown the sliced mushrooms in the oil with the thyme. Set half aside for the top.
 - Toast | 3 | Keep the broth hot. Soften the shallots and garlic in 1 tbsp butter with the mushrooms, add the rice and stir until the edges turn clear. Add the wine and stir until absorbed.
-- Stir | 20 | Add the broth a ladle at a time, stirring often, waiting until each is mostly absorbed. Add the peas for the last 3 minutes.
+- Stir | 22 | Add the broth a ladle at a time, stirring often, waiting until each is mostly absorbed, until the rice is creamy and just tender, 20 to 25 minutes. If the broth runs out first, use hot water. Add the peas for the last 3 minutes.
 - Finish | | Off the heat, beat in the rest of the butter and the parmesan. It should flow slowly on the plate. Top with the reserved mushrooms.
 
 # jerk-chicken-with-rice-and-peas | 4 | Medium
@@ -183,9 +184,9 @@ Red kidney beans (540 ml can) | 1 | P
 Coconut milk | 400 ml | P
 Vegetable oil | 2 tbsp | S
 Salt | taste | S
-- Marinade | 30 | Blend the green onions, scotch bonnet (wear gloves), garlic, thyme leaves, allspice, sugar, tamari, lime juice, oil and salt. Coat the chicken and marinate (or overnight).
+- Marinade | | Blend the green onions, scotch bonnet (wear gloves), garlic, thyme leaves, allspice, sugar, tamari, lime juice, oil and salt. Coat the chicken and marinate in the fridge at least 4 hours, or overnight.
 - Roast | 40 | Roast at 220°C (425°F) until charred and the chicken reaches 80°C, or grill over medium heat.
-- Rice and peas | 20 | Simmer the rice with the coconut milk, rinsed beans, 1 cup water, a sprig of thyme and salt, covered, until tender.
+- Rice and peas | 20 | Bring the rice, coconut milk, rinsed beans, 1 cup water, a sprig of thyme and salt to a boil, then cover and cook on low until the liquid is absorbed. Rest 10 minutes off the heat, covered.
 - Serve | | Serve the chicken over rice and peas with lime wedges.
 
 # shrimp-and-grits | 4 | Medium
@@ -201,9 +202,9 @@ Green onions | 3 | V
 Lemon | 1/2 | V
 Cajun seasoning | 1 tsp | P
 Salt and pepper | taste | S
-- Grits | 25 | Bring the milk and broth to a simmer, whisk in the grits and cook on low, stirring often, until thick and creamy. Stir in the cheese and 2 tbsp butter. Season.
+- Grits | 45 | Bring the milk and broth to a simmer, whisk in the grits and cook covered on low, stirring often, until thick and creamy: about 45 minutes for stone-ground, less for polenta or quick grits (follow the package). Add a splash of water if it gets too thick. Stir in the cheese and 2 tbsp butter. Season.
 - Bacon | 6 | Cook the chopped bacon until crisp. Leave the fat in the pan.
-- Shrimp | 4 | Toss the shrimp with the Cajun seasoning and cook in the bacon fat with the garlic until pink. Add the last of the butter and a squeeze of lemon.
+- Shrimp | 4 | Toss the shrimp with the Cajun seasoning and cook in the bacon fat with the garlic until pink and opaque all the way through, 2 to 3 minutes. Add the last of the butter and a squeeze of lemon.
 - Serve | | Spoon the shrimp over the grits and top with bacon and green onions.
 
 # chicken-adobo | 4 | Easy
@@ -218,7 +219,7 @@ Jasmine rice | 1 1/2 cup | P
 Green onions | 2 | V
 Vegetable oil | 1 tbsp | S
 Water | 1/2 cup | S
-- Braise | 30 | Put the chicken, tamari, vinegar, smashed garlic cloves, bay leaves, peppercorns and water in a pot. Simmer, covered, until tender.
+- Braise | 30 | Put the chicken, tamari, vinegar, smashed garlic cloves, bay leaves, peppercorns and water in a pot. Bring to a boil and let it bubble a few minutes without stirring, to mellow the vinegar, then cover and simmer until tender and cooked through (74°C at the bone).
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
 - Crisp | 6 | Lift out the chicken and brown it skin-side down in the oil. Meanwhile boil the sauce with the sugar until reduced and glossy.
 - Serve | | Spoon the sauce over the chicken and rice and top with green onions.
