@@ -687,7 +687,7 @@ Vegetable oil | 1 tbsp | S
 Salt and pepper | taste | S
 - Ponzu | | Mix the soy sauce, lemon and lime juice, vinegar and mirin.
 - Sear | 2 | Season the tuna, roll it in sesame seeds and sear in a smoking hot oiled pan for 20 to 30 seconds a side. The inside stays raw.
-- Chill | 5 | Plunge into ice water for a moment, pat dry and slice thinly.
+- Chill | 5 | Plunge into ice water for a moment to stop the cooking (or cool it on a plate in the fridge), pat dry and slice thinly.
 - Serve | | Fan over the greens, top with grated daikon and green onions and spoon the ponzu over.
 
 # maple-glazed-pork-belly-with-apple-slaw | 4 | Medium
@@ -703,8 +703,8 @@ Fresh parsley | 1/4 cup | V
 Dijon mustard | 1 tsp | P
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
-- Roast | 90 | Cut the pork belly into thick slabs, season with salt, pepper and paprika and roast at 160°C (325°F) until tender.
-- Glaze | 15 | Simmer the maple syrup, tamari, 1 tbsp vinegar and garlic until syrupy. Brush over the pork, raise the oven to 220°C (425°F) and roast, brushing twice more, until sticky and caramelised.
+- Roast | 105 | Cut the pork belly into thick slabs, season with salt, pepper and paprika, add a splash of water to the pan, cover with foil and roast at 160°C (325°F) until tender, 1 1/2 to 2 hours. Drain the fat.
+- Glaze | 15 | Simmer the maple syrup, tamari, 1 tbsp vinegar and garlic until syrupy. Brush over the pork, raise the oven to 220°C (425°F) and roast uncovered, brushing twice more, until sticky and caramelised.
 - Slaw | | Toss the matchstick apples, cabbage and parsley with the rest of the vinegar, the mustard, oil, salt and pepper.
 - Serve | | Slice the pork and serve with the slaw.
 
@@ -724,7 +724,7 @@ Salt and pepper | taste | S
 - Cutlets | | Halve the breasts horizontally and pound thin. Season and dredge in flour.
 - Sear | 6 | Cook in the oil and 1 tbsp butter until golden, about 3 minutes a side. Set aside.
 - Sauce | 5 | Add the garlic, wine, broth, lemon juice and capers and reduce by half. Swirl in the rest of the butter.
-- Serve | 4 | Cook the pasta meanwhile. Return the chicken to the sauce, scatter with parsley and serve over the pasta.
+- Serve | 4 | Cook the pasta meanwhile. Return the chicken to the sauce and simmer until cooked through (74°C), scatter with parsley and serve over the pasta.
 
 # cedar-plank-salmon | 4 | Easy
 Salmon side, skin-on | 800 g | M
@@ -739,7 +739,7 @@ Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
 - Soak | 60 | Soak the cedar plank in water for at least an hour so it smokes instead of burning.
 - Glaze | | Mix the maple syrup, mustard, grated garlic and lemon zest.
-- Grill | 20 | Season the salmon, set it skin-down on the plank and brush with glaze. Grill over medium heat with the lid closed until it flakes, or bake at 200°C (400°F).
+- Grill | 20 | Season the salmon, set it skin-down on the plank and brush with glaze. Grill over medium heat with the lid closed until it flakes and reaches {fish}, or bake at 200°C (400°F).
 - Serve | 5 | Grill or roast the oiled asparagus alongside. Scatter dill over the salmon and serve with lemon.
 
 # shrimp-and-chorizo-tacos-with-mango-slaw | 4 | Easy
@@ -756,8 +756,8 @@ Sour cream | 1/2 cup | D
 Chili powder | 1 tsp | P
 Salt | taste | S
 - Slaw | | Toss the cabbage, diced mango, sliced onion and jalapeño with the juice of one lime, cilantro and salt.
-- Chorizo | 5 | Cook the chorizo, crumbled, until crisp.
-- Shrimp | 3 | Add the shrimp with the chili powder and cook in the chorizo fat until pink.
+- Chorizo | 9 | Cook the chorizo, crumbled, until crisp and no pink is left, 8 to 10 minutes.
+- Shrimp | 3 | Add the shrimp with the chili powder and cook in the chorizo fat until pink and opaque, about 3 minutes.
 - Assemble | | Warm the tortillas and fill with shrimp and chorizo, slaw and sour cream mixed with the rest of the lime juice.
 
 # osso-buco | 4 | Hard

@@ -249,3 +249,42 @@ src Food Network (Tyler Florence) | https://www.foodnetwork.com/recipes/tyler-fl
 src Sur La Table | https://www.surlatable.com/wild-mushroom-risotto-with-truffle-oil/REC-344007.html
 ok  Porcini soaked and their liquid added to the broth, fresh mushrooms browned, matches Tyler Florence
 ok  Shallots softened, rice toasted, wine, hot broth a ladle at a time about 22 minutes, finished off the heat with butter, parmesan and truffle oil, matches Sur La Table (16-20 minutes)
+
+# tuna-tataki-with-ponzu
+src Just One Cookbook | https://www.justonecookbook.com/wprm_print/tuna-tataki
+src RecipeTin Japan | https://japan.recipetineats.com/wprm_print/tuna-tataki-seared-tuna-with-ponzu
+fix Ice-water plunge made optional, with cooling on a plate in the fridge as the alternative (neither source plunges the tuna)
+ok  Sashimi-grade tuna seared in a smoking pan 20 to 30 seconds a side with the centre raw matches both (Just One Cookbook 30 seconds; RecipeTin 15-20)
+ok  Ponzu of soy, citrus, vinegar and mirin served over thin slices matches both
+
+# maple-glazed-pork-belly-with-apple-slaw
+src Foodle Club | https://www.foodleclub.com/slow-roasted-pork-belly-slices-maple-glaze/
+src The Endless Meal | https://www.theendlessmeal.com/wprm_print/maple-glazed-pork-belly-with-crispy-crackling-recipe
+fix Slabs now roast covered with a splash of water for 1 1/2 to 2 hours, fat drained, then glazed uncovered (Foodle Club: covered with apple juice at 170°C 1.5-2 hours; The Endless Meal: 2 hours at 135°C); 90 minutes uncovered risked dry, tough edges
+ok  Maple glaze brushed on at 220°C for about 15 minutes, basting, matches Foodle Club (240°C, 15 minutes, basting every 5)
+
+# chicken-piccata
+src Natasha's Kitchen | https://natashaskitchen.com/chicken-piccata-recipe/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/chicken-piccata.html
+fix Chicken returned to the sauce and simmered to 74°C (Natasha's Kitchen: 165°F)
+ok  Halved, pounded, floured cutlets seared about 3 minutes a side, then wine, broth, lemon and capers reduced and butter swirled in, matches both (2-4 minutes a side; sauce about 2 minutes)
+
+# cedar-plank-salmon
+src Sur La Table | https://www.surlatable.com/cedar-plank-salmon-with-maple-mustard-glaze/REC-315684.html
+src Barbecue Bible (Steven Raichlen) | https://barbecuebible.com/recipe/planked-salmon-with-maple-mustard-glaze/
+fix Salmon now cooks to the fish temperature from the doneness setting
+ok  Plank soaked at least an hour, maple-mustard glaze, medium heat with the lid closed, matches both
+ok  About 20 minutes for an 800 g side matches Barbecue Bible (20-30 minutes for a side); Sur La Table's 8-10 minutes is for 2.5 cm fillets
+
+# shrimp-and-chorizo-tacos-with-mango-slaw
+src Food Network (Jeff Mauro) | https://www.foodnetwork.com/recipes/jeff-mauro/chorizo-and-shrimp-tacos-19577366
+src All Ways Delicious | https://allwaysdelicious.com/shrimp-and-chorizo-tacos/
+fix Fresh chorizo cooked until no pink is left, 8 to 10 minutes, not 5 (Jeff Mauro: about 12 minutes until cooked through)
+fix Shrimp cooked in the chorizo fat until pink and opaque, about 3 minutes (Jeff Mauro 3-4; All Ways Delicious 4-5 for raw shrimp)
+ok  Warm corn tortillas with shrimp, chorizo, sour cream and lime matches All Ways Delicious
+
+# osso-buco
+src RecipeTin Eats | https://www.recipetineats.com/osso-buco/
+src Williams Sonoma | https://www.williams-sonoma.com/m/recipe/osso-buco-with-gremolata.amp.html
+ok  Shanks tied, browned, soffritto, wine reduced, tomatoes, broth, thyme and bay, braised about 2 hours until nearly falling off the bone, matches both (RecipeTin 1 1/2-2 hours; Williams Sonoma 1 1/2 hours)
+ok  Gremolata of parsley, garlic and lemon zest matches both
