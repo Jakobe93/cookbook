@@ -1,0 +1,49 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+
+# garlic-butter-shrimp-linguine
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/shrimp-scampi-linguine/
+src Preppy Kitchen | https://preppykitchen.com/shrimp-linguine/
+ok  450 g shrimp to 350 g linguine, 4 tbsp butter, 6 cloves garlic and 1/2 tsp chili flakes match (both use 1 lb shrimp; 12 oz-1 lb pasta)
+ok  Garlic cooked gently and not browned; shrimp 1-3 minutes a side until pink, as both do
+ok  Lemon is on the light side (sources use 1/4-1/3 cup juice); left as is, taste and add more
+
+# honey-garlic-chicken-stir-fry
+src Dinner at the Zoo | https://www.dinneratthezoo.com/honey-garlic-chicken-stir-fry/
+src Chef Savvy | https://chefsavvy.com/honey-garlic-chicken-stir-fry/
+ok  1/4 cup each honey and soy sauce matches both (3 tbsp-1/4 cup honey, 1/4 cup soy) for about 1 lb chicken
+ok  Chicken on high heat until golden and cooked through; sauce bubbled until it thickens, as both do
+
+# beef-and-broccoli-rice-bowls
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/beef-broccoli.html
+src Brown Eyed Baker | https://www.browneyedbaker.com/chinese-beef-and-broccoli-recipe/
+ok  Thin-sliced flank against the grain tossed in cornstarch, seared on high in batches, broccoli steamed with water in the pan, as both do
+ok  Sauce of soy, oyster sauce, sugar and water is within their range (1/4 cup soy + 1/4 cup oyster sauce per lb at the most)
+
+# chicken-quesadillas-with-pico
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/chicken-quesadillas.html
+src Spend With Pennies | https://www.spendwithpennies.com/chicken-quesadillas/
+ok  4 large tortillas, 200 g cheese (2 cups) and 400 g chicken match (2-3 cups cheese, 1 1/2 cups+ chicken)
+ok  Medium heat until golden and melted (Spend With Pennies uses medium-low)
+
+# creamy-tuscan-chicken
+src Natasha's Kitchen | https://natashaskitchen.com/tuscan-chicken/
+src Salt & Lavender | https://www.saltandlavender.com/creamy-tuscan-chicken/
+ok  Breasts thinned and seared on medium-high to 74°C (165°F), as both do (they halve the breasts into cutlets: 3-5 minutes a side)
+ok  250 ml cream with 125 ml broth, parmesan, spinach and sun-dried tomatoes is in their range (1-1 1/2 cups cream)
+
+# korean-beef-bowls
+src Damn Delicious | https://damndelicious.net/korean-beef-bowl
+src The Big Man's World | https://thebigmansworld.com/korean-beef-bowl-recipe/
+ok  1/4 cup each brown sugar and soy sauce, 2 tsp sesame oil, garlic and ginger per 500 g beef matches Damn Delicious exactly; gochujang is the heat The Big Man's World suggests
+
+# pesto-gnocchi-with-cherry-tomatoes
+src The Mediterranean Dish | https://www.themediterraneandish.com/crispy-gnocchi-with-cherry-tomato-sauce
+src Love and Lemons | https://www.loveandlemons.com/pesto-gnocchi/
+fix Gnocchi crisped in two batches, about 2 minutes a side over medium; one batch of 900 g crowds the pan and steams (The Mediterranean Dish fries one package at a time)
+ok  1/2 cup pesto and cherry tomatoes cooked until they burst match Love and Lemons; pan-frying straight from the pack matches The Mediterranean Dish
+
+# teriyaki-salmon-with-rice
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/teriyaki-salmon.html
+src Rasa Malaysia | https://rasamalaysia.com/salmon-teriyaki
+ok  Sauce of 1/4 cup soy with mirin and a sweetener, reduced until thick, is in line with both (they use 1/4-1/2 cup mirin and sugar)
+ok  Seared skin-side down on medium-high until crisp, then flipped and cooked until it flakes

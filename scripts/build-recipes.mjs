@@ -234,6 +234,38 @@ if (process.argv[2] !== 'todo' && process.env.ALLOW_UNTAGGED !== '1' && untagged
   errors.push(`${untagged.length} dish(es) have no prep tags, e.g. ${untagged.slice(0, 5).map((d) => d.id).join(', ')}`);
 }
 
+// Recipe checks (data/checks/*.txt): each dish compared against well-rated published recipes.
+//   # butter-chicken
+//   src RecipeTin Eats | https://www.recipetineats.com/butter-chicken/
+//   fix Cream 180 ml -> 250 ml (all three sources use 250-300 ml for 900 g chicken)
+//   ok  Ratios, oven temperature and times match
+// Every checked dish needs at least two sources. "fix" lines record what changed in data/recipes,
+// "ok" lines what was confirmed. Shown on the recipe page as "Checked against …".
+const checksDir = join(root, 'data/checks');
+const checks = {};
+for (const file of readdirSync(checksDir).filter((f) => f.endsWith('.txt')).sort()) {
+  let cur = null;
+  readFileSync(join(checksDir, file), 'utf8').split(/\r?\n/).forEach((line, n) => {
+    const where = `checks/${file}:${n + 1}`;
+    const l = line.trim();
+    if (!l || l.startsWith('//')) return;
+    let m;
+    if ((m = /^# (\S+)$/.exec(l))) {
+      if (!recipes[m[1]]) errors.push(`${where}: no recipe "${m[1]}"`);
+      if (checks[m[1]]) errors.push(`${where}: "${m[1]}" checked twice`);
+      cur = checks[m[1]] = { sources: [], fixes: [], ok: [], where };
+    } else if (!cur) errors.push(`${where}: expected "# id" first`);
+    else if ((m = /^src (.+?) \| (https:\/\/\S+)$/.exec(l))) cur.sources.push({ site: m[1], url: m[2] });
+    else if ((m = /^fix (.+)$/.exec(l))) cur.fixes.push(m[1]);
+    else if ((m = /^ok (.+)$/.exec(l))) cur.ok.push(m[1]);
+    else errors.push(`${where}: expected "src Site | https://…", "fix …" or "ok …"`);
+  });
+}
+for (const [id, c] of Object.entries(checks)) {
+  if (c.sources.length < 2) errors.push(`${c.where}: "${id}" needs at least two sources`);
+  if (!c.fixes.length && !c.ok.length) errors.push(`${c.where}: "${id}" needs a "fix" or "ok" line`);
+}
+
 const missing = library.filter((d) => !recipes[d.id]);
 
 if (process.argv[2] === 'todo') {
@@ -274,7 +306,9 @@ writeFileSync(join(root, 'src/data/recipes.json'), JSON.stringify(ordered) + '\n
 writeFileSync(join(root, 'src/data/nutrition.json'), JSON.stringify(perServing) + '\n');
 const prepOrdered = Object.fromEntries(library.filter((d) => prep[d.id]).map((d) => [d.id, prep[d.id]]));
 writeFileSync(join(root, 'src/data/prep.json'), JSON.stringify(prepOrdered) + '\n');
+const checksOrdered = Object.fromEntries(library.filter((d) => checks[d.id]).map((d) => [d.id, checks[d.id].sources]));
+writeFileSync(join(root, 'src/data/checks.json'), JSON.stringify(checksOrdered) + '\n');
 const byKind = {};
 for (const d of missing) byKind[d.kind] = (byKind[d.kind] ?? 0) + 1;
-console.log(`Wrote ${Object.keys(ordered).length} recipes to src/data/recipes.json (${sectioned} with ingredient sections, ${described} described, ${Object.keys(perServing).length} with nutrition, ${Object.keys(prepOrdered).length} with prep tags)`);
+console.log(`Wrote ${Object.keys(ordered).length} recipes to src/data/recipes.json (${sectioned} with ingredient sections, ${described} described, ${Object.keys(perServing).length} with nutrition, ${Object.keys(prepOrdered).length} with prep tags, ${Object.keys(checksOrdered).length} checked against published recipes)`);
 console.log(missing.length ? `Still to write: ${JSON.stringify(byKind)}` : 'Every dish has a recipe.');

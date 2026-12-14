@@ -6,6 +6,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import AddToPlan from '@/components/AddToPlan';
 import DishArt from '@/components/DishArt';
 import { photos } from '@/data/photos';
+import checks from '@/data/checks.json';
 import { DishTile } from '@/components/DishCard';
 import { Body, Button, Card, Label, Screen, Segmented, Title } from '@/components/ui';
 import { dailyShuffle, getDish, library, minutesLabel, money } from '@/lib/library';
@@ -35,6 +36,25 @@ function RoundButton({ icon, label, onPress, color }: { icon: 'chevron-left' | '
       style={{ width: 44, height: 44, borderRadius: 22, backgroundColor: 'rgba(10,10,12,0.72)', alignItems: 'center', justifyContent: 'center' }}>
       <Feather name={icon} size={20} color={color ?? '#FFFFFF'} />
     </Pressable>
+  );
+}
+
+/** Built-in recipes compared against well-rated published versions (data/checks). */
+function CheckedAgainst({ id }: { id: string }) {
+  const c = useTheme();
+  const list = (checks as Record<string, { site: string; url: string }[]>)[id];
+  if (!list?.length) return null;
+  return (
+    <View style={{ gap: 4 }}>
+      <Text style={{ fontFamily: F.body, fontSize: 12, color: c.muted }}>Amounts, temperatures and times checked against:</Text>
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap', columnGap: 12, rowGap: 4 }}>
+        {list.map((s) => (
+          <Pressable key={s.url} onPress={() => Linking.openURL(s.url).catch(() => {})} accessibilityRole="link" hitSlop={6}>
+            <Text style={{ fontFamily: F.body, fontSize: 12, color: c.link }}>{s.site}</Text>
+          </Pressable>
+        ))}
+      </View>
+    </View>
   );
 }
 
@@ -490,6 +510,7 @@ export default function RecipeScreen() {
           {full ? <MakeAhead id={dish.id} serves={serves} /> : null}
           {full ? <NutritionCard id={dish.id} /> : null}
           {full ? <YourTake id={dish.id} /> : null}
+          <CheckedAgainst id={dish.id} />
 
           {pairs.length ? (
             <View style={{ gap: 10 }}>
