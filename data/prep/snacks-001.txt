@@ -1,0 +1,51 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+spinach-artichoke-dip | keeps 4 ; thaw: frozen spinach ; ahead 2 @1: Mix the dip in the baking dish, cover and refrigerate; bake 10 minutes longer
+hummus-with-veggie-sticks | keeps 5 ; ahead 5 @1: Make the hummus ; ahead 2: Cut the vegetables into sticks and keep them in water in the fridge
+seven-layer-dip | keeps 1 ; window 1-8h @1-2: Layer the dip, cover and refrigerate (add the tomatoes and onions last)
+tzatziki-and-pita-chips | keeps 4 ; ahead 4 @1: Make the tzatziki ; ahead 3 @2: Bake the pita chips and keep them in a tin
+salsa-fresca-and-tortilla-chips | keeps 2 ; window 1-24h @1-2: Make the salsa and refrigerate
+guacamole-and-chips | keeps 0
+buffalo-chicken-dip | keeps 4 ; ahead 2 @1: Mix the dip in the baking dish, cover and refrigerate; bake 10 minutes longer
+french-onion-dip | keeps 5 ; ahead 4 @1: Caramelize the onions and refrigerate ; window 2-72h @2-3: Mix the dip and chill
+queso-dip | keeps 3
+baba-ganoush | keeps 4 ; ahead 3 @1-3: Make the baba ganoush and refrigerate
+muhammara-red-pepper-walnut-dip | keeps 5
+whipped-feta-dip-with-honey | keeps 4 ; ahead 3 @1: Whip the feta and refrigerate (add the honey when serving)
+spicy-black-bean-dip | keeps 4
+hot-crab-dip | keeps 2 ; ahead 1 @1: Mix the dip in the baking dish, cover and refrigerate; bake 10 minutes longer
+smoked-salmon-dip | keeps 3 ; window 1-48h @1-2: Mix the dip and chill
+pimento-cheese-dip | keeps 5
+roasted-red-pepper-hummus | keeps 5
+white-bean-and-rosemary-dip | keeps 4
+pub-cheese-dip-with-pretzels | keeps 7 ; window 1-96h @1-2: Blend the pub cheese and chill
+layered-taco-dip | keeps 2 ; window 1-12h @1-3: Layer the dip, cover and refrigerate (add the tomatoes and onions last)
+mango-salsa-with-plantain-chips | keeps 1 ; ahead 1 @1: Make the mango salsa
+edamame-hummus | keeps 4
+hot-pizza-dip | keeps 3 ; ahead 1 @1-2: Layer the dip in the pie dish, cover and refrigerate; bake 10 minutes longer
+mozzarella-sticks | keeps 1 ; freezes 2 ; ahead 3 @1: Bread the cheese sticks and freeze them on a tray (fry from frozen)
+loaded-potato-skins | keeps 2 ; freezes 2 ; ahead 2 @1-2: Bake and scoop the potatoes and cook the bacon, then refrigerate
+air-fryer-pickles | keeps 0
+jalapeno-poppers | keeps 2 ; freezes 2 ; ahead 1 @1-3: Fill and wrap the poppers and refrigerate on the rack
+buffalo-cauliflower-bites | keeps 1 ; ahead 2: Cut the cauliflower into florets
+pigs-in-a-blanket | keeps 2 ; freezes 2 ; ahead 1 @1: Wrap the sausages and refrigerate on the tray; bake straight from the fridge
+deviled-eggs | keeps 2 ; ahead 2 @1-2: Boil the eggs and make the yolk filling; keep the whites and filling separately and fill before serving
+caprese-skewers | keeps 1 ; window 0-6h @1: Make the skewers and refrigerate (drizzle when serving)
+boneless-wing-bites | keeps 2 ; window 1-24h: Cut the chicken and soak it in the buttermilk, refrigerated
+cocktail-meatballs | keeps 4 ; freezes ; ahead 2 @1: Bake the meatballs, cool and refrigerate
+bacon-wrapped-dates | keeps 2 ; ahead 1 @1-2: Stuff and wrap the dates and refrigerate on the rack
+stuffed-mushrooms | keeps 2 ; ahead 1 @1-2: Make the filling and fill the caps, then refrigerate; bake 5 minutes longer
+mini-egg-rolls | keeps 2 ; freezes 2 ; thaw: wrappers ; ahead 1 @1-2: Make the filling and roll the egg rolls, then refrigerate on a tray (or freeze)
+vegetable-samosas | keeps 3 ; freezes 3 ; ahead 2 @1-2: Make the dough and the filling and refrigerate both
+vegetable-pakoras | keeps 1 ; ahead 1: Slice the onion and potato (potato in cold water) and chop the spinach
+arancini-risotto-balls | keeps 2 ; freezes 2 ; ahead 2 @1-3: Mix, shape and coat the arancini and refrigerate (or freeze)
+scotch-eggs | keeps 3 ; ahead 1 @1-3: Boil, wrap and coat the eggs and refrigerate
+mini-quiches | keeps 3 ; freezes 2
+coconut-shrimp | keeps 1 ; ahead 1 @1: Coat the shrimp and refrigerate on a rack
+korean-corn-dogs | keeps 1
+crispy-mini-tacos | keeps 1 ; ahead 3 @1: Cook the taco beef and refrigerate
+crispy-wontons-with-sweet-chili | keeps 1 ; freezes 2 ; thaw: wonton wrappers ; ahead 1 @1-2: Make the filling and fold the wontons, then refrigerate on a floured tray (or freeze)
+fried-cheese-curds | keeps 0
+beer-free-battered-onion-rings | keeps 0 ; ahead 2: Slice the onions into rings and separate them
+loaded-tater-tots | keeps 1 ; ahead 3: Cook and crumble the bacon
+pierogi-bites-with-sour-cream | keeps 2 ; ahead 3 @2: Cook the onions (and bacon) and refrigerate
+mac-and-cheese-bites | keeps 3 ; freezes 2 ; ahead 1 @1: Make the mac and cheese and refrigerate; fill the tin and bake from cold

@@ -1,0 +1,51 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+zucchini-fries | keeps 0 ; ahead 1: Cut the zucchini into sticks and keep them on paper towels in the fridge
+tomato-bruschetta | keeps 0 ; ahead 2 @2: Toast the baguette slices and keep them in a tin
+chicken-satay-bites | keeps 3 ; window 2-24h @1: Cut the chicken and toss it with the satay marinade, then refrigerate ; ahead 3 @3: Make the peanut sauce
+spanakopita-triangles | keeps 3 ; freezes 3 ; thaw: frozen spinach ; ahead 1 @1-2: Make and fold the triangles, then refrigerate on the pan (or freeze and bake from frozen)
+blueberry-muffins | keeps 3 ; freezes 3
+banana-bread | keeps 4 ; freezes 3
+homemade-soft-pretzels | keeps 2 ; freezes 2 ; window 8-24h @1-2: Make the dough and let it rise slowly in the fridge
+cheddar-chive-scones | keeps 2 ; freezes 3 ; ahead 1 @1-3: Shape and cut the scones and refrigerate on the pan (or freeze and bake from frozen)
+zucchini-bread | keeps 4 ; freezes 3
+morning-glory-muffins | keeps 4 ; freezes 3
+puff-pastry-cheese-twists | keeps 5
+rosemary-focaccia | keeps 2 ; freezes 2 ; window 12-48h @1-2: Mix the dough and let it rise slowly in the fridge instead (pan it 2 hours before baking)
+garlic-knots | keeps 2 ; freezes 2 ; window 8-24h: If the pizza dough is frozen, move it to the fridge to thaw, in an oiled bag
+pao-de-queijo-brazilian-cheese-bread | keeps 1 ; freezes 3 ; ahead 2 @1-3: Make the dough, roll the balls and freeze them on a tray (bake from frozen, a few minutes longer)
+pulla-finnish-cardamom-bread | keeps 3 ; freezes 3 ; window 8-24h @1-2: Make the dough and let it rise slowly in the fridge
+hot-cross-buns | keeps 2 ; freezes 3 ; window 8-24h @1-3: Make and shape the buns, cover and refrigerate overnight; let them warm up an hour before baking
+bran-muffins | keeps 4 ; freezes 3 ; window 1-72h @1-2: Make the batter and refrigerate (bran muffin batter keeps for days)
+pumpkin-spice-muffins | keeps 4 ; freezes 3
+lemon-poppy-seed-loaf | keeps 4 ; freezes 3
+apple-cinnamon-muffins | keeps 3 ; freezes 3
+pizza-scrolls | keeps 3 ; freezes 3 ; window 8-24h: If the pizza dough is frozen, move it to the fridge to thaw, in an oiled bag
+everything-bagel-bites | keeps 3 ; freezes 2
+buttermilk-cheese-biscuits | keeps 2 ; freezes 3
+gougeres-cheese-puffs | keeps 2 ; freezes 2 ; ahead 2 @1-3: Pipe the dough and freeze on the tray (bake from frozen, a few minutes longer)
+no-bake-energy-bites | keeps 7 ; freezes 3
+crispy-roasted-chickpeas | keeps 3
+homemade-trail-mix | keeps 30
+apple-slices-with-peanut-butter | keeps 0
+ants-on-a-log | keeps 1
+baked-kale-chips | keeps 2
+spiced-roasted-almonds | keeps 14
+cottage-cheese-fruit-cups | keeps 2
+hard-boiled-egg-snack-packs | keeps 4
+cucumber-sushi-bites | keeps 0 ; ahead 1 @2: Mix the crab filling
+date-and-nut-bars | keeps 14 ; freezes 3
+homemade-granola-bars | keeps 7
+rice-cakes-with-avocado | keeps 0
+homemade-fruit-leather | keeps 14
+baked-apple-chips | keeps 14
+smoked-salmon-cucumber-bites | keeps 0 ; ahead 2: Mix the dill cream cheese
+almond-butter-stuffed-dates | keeps 7
+roasted-pumpkin-seeds | keeps 7
+banana-sushi | keeps 0
+greek-yogurt-berry-pops | keeps 30 ; window 4-720h @1-3: Fill the moulds and freeze
+popcorn-three-ways | keeps 2
+nuts-and-bolts-snack-mix | keeps 21
+homemade-potato-chips | keeps 3
+kettle-corn | keeps 3
+homemade-tortilla-chips | keeps 4
+baked-pita-chips | keeps 7
