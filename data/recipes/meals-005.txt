@@ -237,8 +237,8 @@ Parmesan, grated | 60 g | D
 Olive oil | 1 tbsp | S
 Water | 1 l | S
 Salt | taste | S
-- Ragù | 25 | Brown the sausage, removed from its casings, in the oil. Add the onion and garlic until soft, then the tomatoes and pepper flakes and simmer until thick.
-- Polenta | 20 | Bring the salted water to a boil, whisk in the cornmeal slowly and cook on low, stirring often, until thick and creamy. Stir in the butter and half the parmesan.
+- Ragù | 25 | Brown the sausage, removed from its casings, in the oil until no pink is left. Add the onion and garlic until soft, then the tomatoes and pepper flakes and simmer until thick.
+- Polenta | 20 | Bring the salted water to a boil, whisk in the cornmeal slowly and cook covered on low, stirring often, until thick and creamy, 20 to 30 minutes for coarse cornmeal. Add a splash of hot water if it gets too stiff. Stir in the butter and half the parmesan.
 - Serve | | Spoon the polenta into bowls and top with ragù, basil and the rest of the parmesan.
 
 # huevos-rancheros | 4 | Easy
@@ -257,7 +257,7 @@ Vegetable oil | 3 tbsp | S
 Salt | taste | S
 - Ranchero sauce | 10 | Soften the onion, garlic and jalapeño in 1 tbsp oil, add the tomatoes and cumin and simmer until thick. Season.
 - Beans | 5 | Warm the beans with a splash of their liquid and mash roughly.
-- Tortillas and eggs | 8 | Crisp the tortillas lightly in a little oil. Fry the eggs in the rest of the oil.
+- Tortillas and eggs | 8 | Crisp the tortillas lightly in a little oil. Fry the eggs in the rest of the oil until the whites are set.
 - Build | | Top each pair of tortillas with beans, two eggs, sauce, avocado, cheese and cilantro.
 
 # lamb-rogan-josh | 4 | Medium
@@ -278,7 +278,7 @@ Vegetable oil | 3 tbsp | S
 Salt | taste | S
 - Brown | 10 | Brown the lamb in batches in the oil and set aside.
 - Base | 12 | Fry the cardamom and cinnamon, then the sliced onions until deep golden. Add the garlic, ginger, ground spices and tomato paste.
-- Braise | 50 | Return the lamb, stir in the yogurt a spoonful at a time, add 1 cup water and salt, cover and simmer until the lamb is tender.
+- Braise | 90 | Return the lamb, stir in the yogurt a spoonful at a time, add 1 1/2 cups water and salt, cover and simmer on low until the lamb is fork-tender, about 1 1/2 hours. Add a splash of water if it gets dry, and uncover for the last 10 minutes to thicken the sauce.
 - Serve | 15 | Cook the rice and serve with the curry, sprinkled with garam masala.
 
 # peruvian-roast-chicken-with-green-sauce | 4 | Medium
@@ -294,8 +294,8 @@ Mayonnaise | 1/2 cup | P
 Baby potatoes | 600 g | V
 Olive oil | 3 tbsp | S
 Salt and pepper | taste | S
-- Marinate | 20 | Mix 4 grated garlic cloves, the spices, the juice of one lime, 2 tbsp oil, salt and pepper. Rub all over the chicken.
-- Roast | 45 | Heat the oven to 220°C (425°F). Roast the chicken on a pan with the halved potatoes around it, tossed in the last of the oil, until the thigh reaches 80°C.
+- Marinate | 30 | Mix 4 grated garlic cloves, the spices, the juice of one lime, 2 tbsp oil, salt and pepper. Rub all over the chicken, some under the breast skin, and marinate at least 30 minutes, or up to a day in the fridge.
+- Roast | 45 | Heat the oven to 220°C (425°F). Roast the chicken on a pan with the halved potatoes around it, tossed in the last of the oil, until the thigh reaches 82°C, Health Canada's temperature for a whole bird.
 - Green sauce | | Blend the cilantro, jalapeños, remaining garlic, mayonnaise, the other lime's juice and salt until smooth.
 - Serve | 10 | Rest the chicken, carve and serve with the potatoes and green sauce.
 
@@ -315,10 +315,10 @@ Fresh cilantro | 1/2 cup | V
 Lime | 2 | V
 Roasted peanuts | 1/4 cup | P
 Vegetable oil | 2 tbsp | S
-- Marinate | 20 | Finely mince the lemongrass, garlic and shallot and mix with 2 tbsp fish sauce, 1 tbsp sugar and the oil. Toss with the pork.
+- Marinate | 30 | Finely mince the lemongrass, garlic and shallot and mix with 2 tbsp fish sauce, 1 tbsp sugar and the oil. Toss with the pork and marinate at least 30 minutes, or overnight in the fridge.
 - Sauce | | Stir the rest of the fish sauce and sugar with the lime juice and 1/3 cup water.
 - Noodles | 5 | Cook the vermicelli, rinse in cold water and drain.
-- Grill | 8 | Cook the pork in a very hot pan or grill until caramelised.
+- Grill | 8 | Cook the pork in batches in a very hot pan or grill, 1 to 2 minutes a side, until caramelised and cooked through with no pink.
 - Bowls | | Layer lettuce, noodles, cucumber, shredded carrot, herbs and pork. Pour over the sauce and top with peanuts.
 
 # stuffed-bell-peppers-with-rice-and-beef | 4 | Easy
@@ -333,7 +333,7 @@ Mozzarella, shredded | 120 g | D
 Fresh parsley | 2 tbsp | V
 Salt and pepper | taste | S
 - Peppers | | Heat the oven to 190°C (375°F). Cut the tops off the peppers and remove the seeds.
-- Filling | 10 | Brown the beef with the onion and garlic, drain, then stir in the rice, half the tomato sauce, seasoning, salt and pepper.
+- Filling | 10 | Brown the beef with the onion and garlic until no pink is left, drain, then stir in the rice, half the tomato sauce, seasoning, salt and pepper.
 - Bake | 35 | Stand the peppers in a dish, fill them, pour the rest of the sauce around and cover with foil. Bake until tender.
 - Cheese | 5 | Uncover, top with mozzarella and bake until melted. Sprinkle with parsley.
 
