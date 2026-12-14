@@ -165,3 +165,68 @@ src America's Test Kitchen | https://www.americastestkitchen.com/lessons/recipes
 src Black People's Recipes | https://blackpeoplesrecipes.com/pulled-chicken-stove-top/
 fix Simmer 20 -> 25 minutes over medium-low, until it shreds easily (America's Test Kitchen: covered about 25 minutes on medium-low)
 ok  Boneless thighs simmered covered in liquid and sauce, shredded, then tossed with more sauce, as both do
+
+# meatloaf-with-mashed-potatoes
+src Spend With Pennies | https://www.spendwithpennies.com/best-meatloaf-recipe/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/meatloaf.html
+fix Bake 50 -> 55-65 minutes to 71°C (Spend With Pennies: about 55 minutes at 350°F for 2 lb; Once Upon a Chef: 75-80 for 2 1/2 lb)
+ok  900 g beef, 3/4 cup breadcrumbs soaked in milk, 2 eggs, Worcestershire and a ketchup-brown sugar glaze match Spend With Pennies (2 lb, 3/4 cup, 2 eggs)
+
+# fish-sticks-with-coleslaw
+src Chelsea's Messy Apron | https://www.chelseasmessyapron.com/fish-sticks/
+src Inspired Taste | https://inspiredtaste.net/38466/homemade-fish-sticks-recipe
+fix Fish baked to 70°C, Health Canada's temperature for fish
+ok  Flour, egg, oiled panko, at 220°C (425°F) for about 14 minutes matches Chelsea's Messy Apron (425°F, 9-13 minutes)
+
+# chicken-parmesan
+src A Simple Palate | https://asimplepalate.com/blog/chicken-parmigiana/
+src Natasha's Kitchen | https://natashaskitchen.com/wprm_print/chicken-parmesan
+fix Added 2-3 minutes a side for frying and 74°C after the bake
+ok  Breasts halved into cutlets, flour-egg-crumb with parmesan, shallow-fried then baked at 220°C (425°F) with sauce and mozzarella, matches both (425°F, 10-15 minutes)
+
+# hawaiian-chicken-skewers
+src Jessica Gavin | https://www.jessicagavin.com/hawaiian-chicken-skewers/
+src Averie Cooks | https://www.averiecooks.com/hawaiian-chicken-kabobs/
+fix Marinate at least 30 minutes, up to 12 hours (both marinate 30 minutes to a few hours; Averie Cooks caps pineapple marinades at 3-4 hours, Jessica Gavin allows overnight); the Get ahead window now runs 30 minutes to 12 hours instead of up to 24
+fix Chicken to 74°C (Averie Cooks: 165°F after resting; Jessica Gavin: 175°F)
+ok  Soy (tamari), pineapple juice, sugar, garlic and ginger marinade with thighs, pineapple, pepper and onion on medium-high, as both do
+
+# turkey-burgers-with-sweet-potato-fries
+src Well Plated | https://www.wellplated.com/turkey-burgers/
+src Skinnytaste | https://www.skinnytaste.com/turkey-burger-recipe/
+ok  Turkey with 1/4 cup breadcrumbs, an egg and Worcestershire matches Well Plated; cooked to 74°C (165°F), about 5 minutes a side, as both do
+
+# lasagna-roll-ups
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/spinach-lasagna-roll-ups/
+src Cooking Classy | https://www.cookingclassy.com/?p=13533
+ok  Ricotta, squeezed frozen spinach, egg and parmesan filling, about 10 noodles, at 190°C (375°F) covered then uncovered, matches both (12 noodles, 15 oz ricotta, 10 oz spinach, 375°F; Feel Good Foodie bakes 35 + 5 for raw-ish sheets, Cooking Classy 20-28)
+
+# finnish-pancakes-with-berries
+src The Recipe Critic | https://therecipecritic.com/wprm_print/pannukkau-finnish-pancake
+src Wholefully | https://wholefully.com/pannukakku-finnish-oven-pancakes/
+fix Oven 220 -> 200°C and 20 -> 25-30 minutes, until set in the middle (both bake at 400°F; The Recipe Critic 28-30 minutes in a 9x13)
+ok  4 eggs, 1 cup flour, milk, sugar and butter melted in a hot 9x13 dish match The Recipe Critic (they use 2 1/2 cups milk; ours 2 cups is a little firmer)
+
+# chili-cheese-dogs
+src Spend With Pennies | https://www.spendwithpennies.com/chili-cheese-dogs/
+src RecipeTin Eats | https://www.recipetineats.com/chili-dogs/
+fix Beef browned until no pink is left; hot dogs heated until steaming all the way through (Health Canada: 74°C for hot dogs)
+ok  300 g beef with a small can of tomato sauce and 2 tsp chili powder, simmered until thick, matches Spend With Pennies (1/2 lb, 8 oz sauce, 1 tbsp chili powder, 15 minutes)
+
+# french-toast-bake
+src A Spicy Perspective | https://www.aspicyperspective.com/overnight-french-toast-casserole/
+src Well Plated | https://www.wellplated.com/overnight-french-toast/
+ok  A day-old loaf with 8 eggs, soaked 15 minutes or overnight, baked until puffed and set in the middle, matches both (8 eggs per 16 oz loaf; 375°F for 30-40 minutes); ours 180°C for 40 minutes
+ok  Ours uses 2 cups milk where A Spicy Perspective uses 3 1/2 cups half-and-half: a firmer, less custardy bake
+
+# honey-mustard-chicken-drumsticks
+src RecipeTin Eats | https://www.recipetineats.com/wprm_print/honey-mustard-baked-chicken-drumsticks
+src Budget Bytes | https://www.budgetbytes.com/sheet-pan-honey-mustard-chicken-and-veggies/
+ok  Dijon plus grainy mustard with honey and garlic matches RecipeTin Eats (2 tbsp + 1 tbsp mustard, 1/4 cup honey per 8 drumsticks); sauce added in two goes so it doesn't burn
+ok  220°C for about 40 minutes to 80°C at the bone; RecipeTin Eats goes 60-65 minutes at 180°C. Potatoes and green beans on the same pan, as Budget Bytes does
+
+# mini-meatball-subs
+src The Recipe Rebel | https://www.thereciperebel.com/wprm_print/meatball-sub-recipe
+src The Mom 100 | https://themom100.com/recipe/meatball-sub-sandwich
+fix Meatballs baked to 71°C in the centre (The Recipe Rebel: at least 160°F)
+ok  500 g meat with breadcrumbs, egg and parmesan, 2 cups marinara and mozzarella melted on top for 4 subs, matches The Recipe Rebel (1 lb meat, 2 cups sauce, 2 cups mozzarella)

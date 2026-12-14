@@ -477,7 +477,7 @@ Yukon Gold potatoes | 1 kg | V
 Butter | 3 tbsp | D
 Salt and pepper | taste | S
 - Mix | | Heat the oven to 180°C (350°F). Soak the breadcrumbs in the milk, then mix with the beef, grated onion, eggs, Worcestershire, salt and pepper. Shape into a loaf on a lined pan.
-- Bake | 50 | Mix the ketchup and sugar, spread over the top and bake until the centre reaches 71°C.
+- Bake | 60 | Mix the ketchup and sugar, spread over the top and bake until the centre reaches 71°C, 55 to 65 minutes.
 - Mash | 20 | Boil the potatoes until tender, then mash with the butter, a splash of milk, salt and pepper.
 - Rest | 10 | Rest the meatloaf before slicing.
 
@@ -497,7 +497,7 @@ Vegetable oil | 3 tbsp | S
 Salt | taste | S
 - Slaw | | Toss the coleslaw mix with the mayonnaise, vinegar, sugar and a pinch of salt. Chill while you cook.
 - Bread | | Cut the fish into fingers. Dip in seasoned flour, then beaten egg, then panko mixed with the paprika and oil.
-- Bake | 14 | Bake on a lined pan at 220°C (425°F), flipping once, until golden and the fish flakes.
+- Bake | 14 | Bake on a lined pan at 220°C (425°F), flipping once, until golden and the fish flakes and reaches 70°C.
 - Serve | | Serve with the slaw, tartar sauce and lemon wedges.
 
 # chicken-parmesan | 4 | Medium
@@ -513,8 +513,8 @@ Fresh basil | 1/4 cup | V
 Vegetable oil | 1/3 cup | S
 Salt and pepper | taste | S
 - Prep | | Halve the breasts horizontally into 4 cutlets and pound thin. Season, then dip in flour, egg and the panko mixed with half the parmesan.
-- Fry | 8 | Shallow-fry in the oil over medium-high until golden on both sides. Heat the oven to 220°C (425°F).
-- Bake | 10 | Put the cutlets in a baking dish, top with sauce, mozzarella and the rest of the parmesan, and bake until bubbling.
+- Fry | 8 | Shallow-fry in the oil over medium-high until golden, 2 to 3 minutes a side. Heat the oven to 220°C (425°F).
+- Bake | 10 | Put the cutlets in a baking dish, top with sauce, mozzarella and the rest of the parmesan, and bake until bubbling and the chicken reaches 74°C, 10 to 14 minutes.
 - Pasta | 10 | Cook the spaghetti and toss with the remaining warm sauce. Serve with the chicken and basil.
 
 # hawaiian-chicken-skewers | 4 | Easy
@@ -529,10 +529,10 @@ Garlic | 2 cloves | V
 Fresh ginger, grated | 1 tsp | V
 Jasmine rice | 1 1/2 cup | P
 Vegetable oil | 1 tbsp | S
-- Marinate | 15 | Whisk the tamari, juice, sugar, garlic, ginger and oil. Toss with the cubed chicken.
+- Marinate | 30 | Whisk the tamari, juice, sugar, garlic, ginger and oil. Toss with the cubed chicken and marinate at least 30 minutes, or up to 12 hours in the fridge.
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
 - Skewer | | Thread the chicken, pineapple, pepper and onion onto skewers. Boil the leftover marinade for 2 minutes to use as a glaze.
-- Grill | 12 | Grill or broil, turning and brushing with glaze, until charred and the chicken is cooked through. Serve over rice.
+- Grill | 12 | Grill or broil, turning and brushing with glaze, until charred and the chicken reaches 74°C. Serve over rice.
 
 # turkey-burgers-with-sweet-potato-fries | 4 | Easy
 Ground turkey | 600 g | M
@@ -578,9 +578,9 @@ Vanilla extract | 1 tsp | P
 Mixed berries | 2 cup | V
 Maple syrup | 1/4 cup | P
 Salt | pinch | S
-- Batter | 10 | Whisk the eggs, milk, sugar, vanilla and salt, then whisk in the flour until smooth. Rest while the oven heats to 220°C (425°F).
+- Batter | 10 | Whisk the eggs, milk, sugar, vanilla and salt, then whisk in the flour until smooth. Rest while the oven heats to 200°C (400°F).
 - Heat the pan | 3 | Melt the butter in a 23 x 33 cm (9 x 13 in) baking dish in the oven until sizzling.
-- Bake | 20 | Pour in the batter and bake until puffed and deep golden at the edges.
+- Bake | 25 | Pour in the batter and bake until puffed, deep golden at the edges and set in the middle, 25 to 30 minutes.
 - Serve | | Cut into squares and top with berries and maple syrup.
 
 # chili-cheese-dogs | 4 | Easy
@@ -593,8 +593,8 @@ Ground cumin | 1/2 tsp | P
 Cheddar, shredded | 150 g | D
 Onion | 1/2 | V
 Yellow mustard | 2 tbsp | P
-- Chili | 12 | Brown the beef, drain, then add the tomato sauce, spices and 1/4 cup water and simmer until thick.
-- Hot dogs | 6 | Grill or pan-fry the hot dogs until browned.
+- Chili | 12 | Brown the beef until no pink is left, drain, then add the tomato sauce, spices and 1/4 cup water and simmer until thick.
+- Hot dogs | 6 | Grill or pan-fry the hot dogs until browned and steaming hot all the way through.
 - Build | | Put the dogs in toasted buns and top with chili, cheese, diced onion and mustard.
 
 # french-toast-bake | 8 | Easy
@@ -636,6 +636,6 @@ Marinara sauce | 2 cup | P
 Small sub rolls | 8 | B
 Mozzarella, shredded | 200 g | D
 Salt and pepper | taste | S
-- Meatballs | 18 | Heat the oven to 200°C (400°F). Mix the beef, breadcrumbs, egg, parmesan, seasoning, salt and pepper. Roll small meatballs and bake until cooked through.
+- Meatballs | 18 | Heat the oven to 200°C (400°F). Mix the beef, breadcrumbs, egg, parmesan, seasoning, salt and pepper. Roll small meatballs and bake until cooked through, 71°C in the centre.
 - Sauce | 5 | Warm the marinara and add the meatballs.
 - Build | 5 | Split the rolls, fill with meatballs and sauce, top with mozzarella and bake until the cheese melts.

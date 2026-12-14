@@ -31,7 +31,7 @@ bbq-pulled-chicken-sandwiches | keeps 4 ; freezes ; ahead 3 @1-2: Cook and shred
 meatloaf-with-mashed-potatoes | keeps 4 ; freezes ; twice ; ahead 1 @1: Mix and shape the meatloaf, cover and refrigerate
 fish-sticks-with-coleslaw | keeps 1 ; ahead 1 @1: Make the coleslaw
 chicken-parmesan | keeps 3 ; freezes ; ahead 1 @1: Bread the cutlets and refrigerate them on a rack
-hawaiian-chicken-skewers | keeps 3 ; window 2-24h @1: Make the marinade and toss it with the cubed chicken, then refrigerate ; ahead 2: Cut the pineapple, pepper and onion for the skewers
+hawaiian-chicken-skewers | keeps 3 ; window 0.5-12h @1: Make the marinade and toss it with the cubed chicken, then refrigerate ; ahead 2: Cut the pineapple, pepper and onion for the skewers
 turkey-burgers-with-sweet-potato-fries | keeps 2 ; freezes ; ahead 1 @2: Mix and shape the patties, cover and refrigerate ; ahead 2: Cut the sweet potatoes into wedges (cover with cold water in the fridge)
 lasagna-roll-ups | keeps 4 ; freezes ; twice ; thaw: frozen spinach ; ahead 1 @1-3: Roll and sauce the lasagna, cover and refrigerate; bake 10 minutes longer covered
 finnish-pancakes-with-berries | keeps 2 ; window 1-24h @1: Whisk the batter and refrigerate; let it sit out while the oven heats
