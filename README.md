@@ -31,7 +31,7 @@ token in the app. If the repo is ever made private:
 npm install
 npm run typecheck
 npm run data      # rebuild src/data/library.json from data/seed/*.csv
-npm run recipes   # rebuild src/data/recipes.json and nutrition.json (and check them)
+npm run recipes   # rebuild src/data/recipes.json, nutrition.json and prep.json (and check them)
 npm run icons     # re-render the icons from assets/brand/mark.svg (needs Playwright)
 npm run android   # local build to a connected phone (needs Android Studio)
 ```
@@ -42,6 +42,7 @@ npm run android   # local build to a connected phone (needs Android Studio)
 | `data/recipes/*.txt` | Every recipe: ingredients and steps (format at the top of `scripts/build-recipes.mjs`) |
 | `data/sections.txt` | Ingredient sections ("Sauce", "Dough") for recipes with parts |
 | `data/descriptions/*.txt` | The one- or two-sentence description of each dish |
+| `data/prep/*.txt` | Prep tags for every dish: how long it keeps, freezing, make-ahead jobs, timed windows, thawing (format in `scripts/build-recipes.mjs`) |
 | `data/nutrition-rules.txt`, `data/cnf/` | Ingredient → Canadian Nutrient File food, for per-serving nutrition estimates |
 | `src/lib/recipes.ts` | Loads the built recipes |
 | `src/lib/store.tsx` | Everything the app saves on the phone |
@@ -104,3 +105,19 @@ Rules, adapted from the nxt-md guides, for everything we add:
 - **Backup** (`src/lib/backup.ts`, Settings → Your data): everything as one JSON file the user saves wherever they like;
   restoring replaces what's on the phone. Use it before the signing-key switch, which needs a reinstall.
 - **Grocery list** shares as plain text grouped by aisle (`src/lib/shareList.ts`).
+
+## Getting ahead
+
+`src/lib/prep.ts` (pure, testable in Node) turns the week's plan and the routine in Settings → Your week into timed jobs;
+`src/app/prep.tsx` is the Get ahead screen and `schedulePrep` in `src/lib/reminders.ts` the notifications.
+
+- **Thawing** follows Health Canada's "Safely defrosting foods": in the fridge, about 24 hours for most meat and 24 hours
+  per 2.5 kg for poultry, started at a moment you're home (before work, when you get home, or the evening check), with spare
+  time so it's done before cooking. In "Bought fresh" mode, meat that won't keep until its night is frozen on grocery day
+  and thawed from there. An "Is it thawed?" check comes three hours before cooking, with the cold-water method as the backup.
+- **Prep Day**: make-ahead jobs that would start on grocery day are grouped an hour after shopping.
+- **Tonight, for tomorrow**: other make-ahead jobs and marinades land the evening before.
+- **Ready at**: each recipe counts back from your dinner time ("Start the rice at 5:33").
+- **Cook once, eat twice**: dishes that keep three days or more can come back two nights later (Settings).
+- **Freezer stash**: "Double it" on a plan cooks twice as much and freezes half; busy nights use the stash first,
+  else a dish ready in 25 minutes or less.
