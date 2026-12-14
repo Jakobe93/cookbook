@@ -230,7 +230,7 @@ Green onions | 2 | V
 Vegetable oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Potatoes | 12 | Dice the potatoes and cook in the oil in a large covered skillet, stirring now and then, until tender and browned.
-- Sausage and veg | 6 | Add the sliced sausage, onion and pepper and cook until the sausage is browned.
+- Sausage and veg | 6 | Add the sliced sausage, onion and pepper and cook until the sausage is browned and cooked through, with no pink left.
 - Eggs | 6 | Make 4 wells, crack in the eggs, sprinkle with cheese, cover and cook until the whites set.
 - Serve | | Season and top with green onions.
 
@@ -263,11 +263,12 @@ Diced tomatoes (796 ml can) | 1 | P
 Paprika | 1 tsp | P
 Dried dill | 1 tsp | P
 Brown sugar | 1 tbsp | P
+Water | 250 ml | S
 Salt and pepper | taste | S
 - Brown | 8 | Heat the oven to 180°C (350°F). Brown the beef with the onion and garlic and drain.
-- Mix | | Stir in the rice, paprika, dill, salt and pepper. Mix the tomato sauce, diced tomatoes and sugar.
+- Mix | | Stir in the rice, paprika, dill, salt and pepper. Mix the tomato sauce, diced tomatoes, sugar and water (the raw rice needs it).
 - Layer | | Layer half the chopped cabbage, half the beef and half the sauce in a large baking dish, then repeat.
-- Bake | 60 | Cover tightly and bake until the rice and cabbage are tender. Rest for 10 minutes before serving.
+- Bake | 60 | Cover tightly and bake until the rice and cabbage are tender; if the rice is still firm, give it 10 to 15 minutes more. Rest for 10 minutes before serving.
 
 # classic-spaghetti-and-meatballs | 4 | Easy
 Lean ground beef | 500 g | M
@@ -282,7 +283,7 @@ Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Mix | | Mix the beef, breadcrumbs, egg, half the parmesan, 1 garlic clove, the parsley, salt and pepper. Roll into 20 meatballs.
 - Brown | 8 | Brown the meatballs in the oil in a deep skillet, turning, then pour off the fat.
-- Simmer | 15 | Add the rest of the garlic and the marinara, cover and simmer until the meatballs are cooked through.
+- Simmer | 15 | Add the rest of the garlic and the marinara, cover and simmer until the meatballs are cooked through, 71°C in the centre.
 - Pasta | 10 | Cook the spaghetti in salted water and drain. Serve with the meatballs and sauce and the rest of the parmesan.
 
 # crispy-chicken-tenders-with-fries | 4 | Easy
@@ -298,7 +299,7 @@ Vegetable oil | 3 tbsp | S
 Salt | taste | S
 - Heat the oven | | Heat the oven to 220°C (425°F) and bake the fries on one sheet pan as the bag says.
 - Bread | | Season the flour with salt, paprika and garlic powder. Dip the tenders in flour, then beaten egg, then panko mixed with the oil.
-- Bake | 18 | Bake the tenders on a rack or lined sheet pan, flipping once, until golden and cooked through.
+- Bake | 18 | Bake the tenders on a rack or lined sheet pan, flipping once, until golden and 74°C inside.
 - Serve | | Serve with the fries and dipping sauce.
 
 # homemade-mac-and-cheese-with-ham | 4 | Easy

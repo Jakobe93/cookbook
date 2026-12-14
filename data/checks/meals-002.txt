@@ -72,3 +72,51 @@ ok  Onion, garlic, ginger and tomato masala, then a hot tadka of cumin, mustard 
 src Omnivore's Cookbook | https://omnivorescookbook.com/chicken-fried-rice/
 src Well Plated | https://www.wellplated.com/chicken-fried-rice/
 ok  4 cups day-old rice, 3 tbsp soy and 1 tbsp oyster sauce match Omnivore's Cookbook exactly; diced thighs cooked first on high and set aside, as both do
+
+# corn-and-potato-chowder
+src Little Broken | https://www.littlebroken.com/potato-corn-chowder/
+src Well Plated | https://www.wellplated.com/corn-chowder/
+ok  700 g Yukon Golds, 3 cups corn and 1 litre broth match Little Broken (1 lb potatoes, 3 cups corn, 4 cups broth); potatoes simmered until tender before the dairy goes in, as both do
+ok  Thickened with cornstarch and some mashed potato instead of a flour roux; both suggest blending part of the soup as an alternative
+
+# breakfast-for-dinner-hash
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/easy-breakfast-skillet/
+src Jo Cooks | https://www.jocooks.com/recipes/sausage-potato-hash/
+fix Sausage cooked until no pink is left (raw breakfast sausage)
+ok  Diced potatoes cooked until tender and crisp, onion and pepper, then eggs cracked into wells, covered on low until the whites set, with cheddar, as Tastes Better From Scratch does
+
+# minestrone
+src Cooking Classy | https://www.cookingclassy.com/?p=21158
+src The Endless Meal | https://www.theendlessmeal.com/best-kale-minestrone-soup-recipe/
+ok  Onion, carrot, celery and zucchini with a 796 ml can of tomatoes, 1.5 litres broth, one can of kidney beans and kale match both (6 cups broth, a 28 oz can, one can of beans); simmer 15 minutes, then pasta and kale
+
+# cabbage-roll-casserole
+src Spend With Pennies | https://spendwithpennies.com/cabbage-roll-casserole/
+src The Forked Spoon | https://theforkedspoon.com/cabbage-roll-casserole/
+fix Added 250 ml water to the sauce: raw rice needs liquid to cook in, and The Forked Spoon adds 3 cups broth to its tomato sauce for 1 cup raw rice
+fix Bake step says to give it 10-15 minutes more if the rice is still firm (The Forked Spoon: 45 covered + 10-20 uncovered)
+ok  Beef, onion, garlic, paprika and dill with a 796 ml can of diced tomatoes and tomato sauce match Spend With Pennies
+
+# classic-spaghetti-and-meatballs
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/spaghetti-and-meatballs.html
+src I Heart Naptime | https://www.iheartnaptime.net/spaghetti-and-meatballs
+fix Meatballs simmered to 71°C in the centre, Health Canada's safe temperature for ground beef
+ok  500 g beef with 1/2 cup breadcrumbs, an egg and parmesan, browned then finished in marinara (about 10-15 minutes), as Once Upon a Chef does
+
+# crispy-chicken-tenders-with-fries
+src RecipeTin Eats | https://www.recipetineats.com/wprm_print/crispy-oven-baked-chicken-tenders
+src Spend With Pennies | https://www.spendwithpennies.com/crispy-oven-chicken-tenders/
+fix Baked to 74°C inside
+ok  Flour, egg, then panko tossed with oil, at 220°C (425°F) for about 18 minutes matches Spend With Pennies (425°F, 18-22); RecipeTin Eats also oils the panko so it browns
+
+# homemade-mac-and-cheese-with-ham
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/5711-skillet-macaroni-and-cheese-with-ham-and-peas
+src Berly's Kitchen | https://www.berlyskitchen.com/mac-and-cheese-with-ham/
+ok  350 g macaroni with 300 g cheddar, ham and frozen peas matches America's Test Kitchen (12 oz pasta, 12 oz cheese, 4 oz ham, 1/2 cup peas)
+ok  Roux of 3 tbsp butter and flour with 3 cups milk matches Berly's Kitchen (1/4 cup each, 3 cups milk)
+
+# sheet-pan-pizza
+src Damn Delicious | https://damndelicious.net/2022/05/06/sheet-pan-pizza/
+src Love and Lemons | https://www.loveandlemons.com/sheet-pan-pizza/
+ok  Dough stretched into an oiled sheet pan, rested if it springs back, baked on the lowest rack until golden underneath, as Damn Delicious does (1 1/2 lb dough for a 15x10 pan; ours 900 g for a full sheet pan)
+ok  230°C (450°F) for about 18 minutes matches Love and Lemons (450°F, 20-25) and sits under Damn Delicious (500°F, 16-18)
