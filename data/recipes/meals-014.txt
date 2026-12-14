@@ -9,7 +9,7 @@ Red enchilada sauce | 540 ml | P
 Green onions | 3 | V
 Sour cream | 1/2 cup | D
 Salt and pepper | taste | S
-- Filling | 12 | Heat the oven to 190°C (375°F). Brown the sausage with the pepper and onion, then add the beaten eggs and scramble until just set. Season.
+- Filling | 12 | Heat the oven to 190°C (375°F). Brown the sausage with the pepper and onion, then add the beaten eggs and scramble until just set. Season. Make sure no pink is left in the sausage (71°C).
 - Roll | | Fill the tortillas with the egg mixture and a little cheese, roll up and lay seam-side down in a baking dish over a little sauce.
 - Bake | 20 | Pour the rest of the sauce over, top with the remaining cheese and bake until bubbling.
 - Serve | | Top with green onions and sour cream.
@@ -474,7 +474,7 @@ Garlic | 1 clove | V
 Cherry tomatoes | 150 g | V
 Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
-- Steak | 8 | Season the steak and sear in the oil over high heat to medium-rare, basting with the butter and smashed garlic at the end. Rest.
+- Steak | 8 | Season the steak and sear in the oil over high heat, 3 to 4 minutes a side, to {red}, basting with the butter and smashed garlic at the end. Rest.
 - Eggs | 3 | Fry the eggs in the same pan. Blister the tomatoes alongside.
 - Serve | | Slice the steak and serve with the eggs and tomatoes.
 
@@ -488,7 +488,7 @@ Red bell pepper | 1 | V
 Onion | 1/2 | V
 Dry mustard | 1/2 tsp | P
 Salt and pepper | taste | S
-- Sausage | 10 | Heat the oven to 180°C (350°F). Brown the sausage with the onion and pepper. Wilt in the spinach.
+- Sausage | 10 | Heat the oven to 180°C (350°F). Brown the sausage with the onion and pepper. Wilt in the spinach. Make sure no pink is left in the sausage (71°C).
 - Layer | | Spread in a greased 23 x 33 cm (9 x 13 in) dish and top with most of the cheese.
 - Custard | | Whisk the eggs, cream, mustard, salt and pepper and pour over. Sprinkle with the rest of the cheese.
 - Bake | 35 | Bake until set in the middle. Keeps 4 days.
@@ -525,7 +525,7 @@ Breakfast sausage patties, gluten-free | 2 | M
 Cheddar slices | 2 | D
 Butter | 1 tsp | D
 - Chaffles | 12 | Mix 2 eggs, the mozzarella and almond flour. Cook 4 small chaffles in a hot greased waffle iron until crisp and golden. Let them crisp on a rack.
-- Fillings | 8 | Cook the sausage patties. Fry the other 2 eggs in the butter.
+- Fillings | 8 | Cook the sausage patties. Fry the other 2 eggs in the butter. Make sure no pink is left in the sausage (71°C).
 - Build | | Sandwich a sausage, egg and slice of cheese between two chaffles.
 
 # cauliflower-hash-breakfast-bowls | 2 | Easy

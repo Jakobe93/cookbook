@@ -99,6 +99,9 @@ Rules, adapted from the nxt-md guides, for everything we add:
 - **Cook mode** (`src/app/cook/[id].tsx`): one step at a time, screen kept awake, step timers that ring through a
   local notification (`src/lib/timers.ts`) even with the phone locked. Exact timing on Android 12+ needs "Alarms and
   reminders", which cook mode offers to turn on.
+- **Safety sweep** (`node scripts/safety-check.mjs`, after the recipe build): flags raw meat, poultry, fish or
+  shellfish with no way to tell it's done, whole birds under 82°C, ground meat with no "no pink", steak doneness
+  written as words instead of a token, and marinades with no fridge time. It should report 0 issues.
 - **Doneness** (`src/lib/doneness.ts`, on the recipe page and in Settings): Health Canada's safe internal temperatures
   (the default) or chef doneness, plus a level for beef and lamb. Recipe steps write `{red}`, `{red:N}`, `{redfinal}`,
   `{pork}`, `{duck}`, `{venison}` or `{fish}` (salmon and trout) where the temperature goes. In chef mode, a step whose

@@ -25,7 +25,7 @@ Ketchup | 1 tbsp | P
 Worcestershire sauce | 1 tsp | P
 Salt and pepper | taste | S
 - Onions | 20 | Cook the thinly sliced onions in 1 tbsp butter over medium-low until soft and golden.
-- Patties | 6 | Shape 4 thin oval patties to fit the bread, season and sear in a hot pan to just cooked.
+- Patties | 6 | Shape 4 thin oval patties to fit the bread, season and sear in a hot pan to just cooked. Make sure no pink is left in the meat (71°C).
 - Build | | Mix the mayo, ketchup and Worcestershire. Spread on the bread and stack Swiss, a patty, onions and more Swiss.
 - Grill | 8 | Butter the outsides and cook over medium-low until golden and melted.
 
@@ -137,7 +137,7 @@ Limes | 2 | V
 Red chili | 1 | V
 Roasted peanuts | 1/4 cup | P
 Vegetable oil | 1 tbsp | S
-- Marinate | 15 | Mix the minced lemongrass, 2 garlic cloves, 1 tbsp fish sauce, 1 tbsp sugar and the oil and coat the chicken.
+- Marinate | 15 | Mix the minced lemongrass, 2 garlic cloves, 1 tbsp fish sauce, 1 tbsp sugar and the oil and coat the chicken. 15 minutes works; 1 hour or more in the fridge (up to a day) gives the best flavour.
 - Nuoc cham | | Stir the rest of the fish sauce and sugar with the lime juice, last garlic clove, chili and 1/3 cup water.
 - Grill | 12 | Grill or pan-fry the chicken until caramelised and cooked through. Slice.
 - Bowls | 4 | Cook the noodles and rinse in cold water. Build bowls of lettuce, noodles, cucumber, carrot, herbs and chicken. Pour over the nuoc cham and top with peanuts.
@@ -361,7 +361,7 @@ Baby bok choy | 4 | V
 Green onions | 3 | V
 Sesame seeds | 1 tbsp | P
 Vegetable oil | 1 tbsp | S
-- Pork | 6 | Fry the pork in the oil until browned, then add the garlic, ginger and bean paste and 1 tbsp soy sauce. Set aside.
+- Pork | 6 | Fry the pork in the oil until browned, then add the garlic, ginger and bean paste and 1 tbsp soy sauce. Set aside. Make sure no pink is left in the meat (71°C).
 - Broth | 8 | Whisk the tahini and the rest of the soy sauce in a pot, then slowly whisk in the broth and soy milk. Heat without boiling.
 - Noodles | 3 | Cook the noodles with the halved bok choy.
 - Serve | | Divide the noodles among bowls, ladle over the broth, top with pork, bok choy, chili oil, green onions and sesame seeds.
@@ -417,7 +417,7 @@ Fresh cilantro | 1/4 cup | V
 Chili oil | 1 tbsp | P
 Vegetable oil for frying | 1 cup | S
 - Curry | 3 | Fry the curry paste, curry powder and turmeric with half a cup of coconut cream until fragrant.
-- Simmer | 35 | Add the chicken, the rest of the coconut milk, broth, fish sauce and sugar and simmer until the chicken is tender.
+- Simmer | 35 | Add the chicken, the rest of the coconut milk, broth, fish sauce and sugar and simmer until the chicken is tender. The chicken is done at 74°C, with no pink left.
 - Crispy noodles | 3 | Fry a small handful of the noodles in the oil until crisp. Boil the rest.
 - Serve | | Divide the boiled noodles among bowls, add a piece of chicken and curry and top with crispy noodles. Serve with sliced shallots, pickled greens, lime, cilantro and chili oil.
 
@@ -437,7 +437,7 @@ Baby bok choy | 4 | V
 Roasted peanuts | 1/4 cup | P
 Green onions | 2 | V
 Vegetable oil | 1 tbsp | S
-- Pork | 6 | Fry the pork in the oil until crisp and brown, then add the preserved vegetable and wine.
+- Pork | 6 | Fry the pork in the oil until crisp and brown, then add the preserved vegetable and wine. Make sure no pink is left in the meat (71°C).
 - Sauce | | In each bowl, mix some of the tahini, soy sauce, vinegar, chili oil, Sichuan pepper, sugar and minced garlic with a spoonful of hot water.
 - Noodles | 5 | Cook the noodles with the bok choy and divide among the bowls.
 - Serve | | Top with the pork, chopped peanuts and green onions. Toss well before eating.
@@ -456,7 +456,7 @@ English cucumber | 1 | V
 Carrot | 1 | V
 Bean sprouts | 1 cup | V
 Vegetable oil | 2 tbsp | S
-- Sauce | 12 | Fry the pork in the oil until browned. Add the garlic, ginger and green onion whites, then the bean sauce, soybean paste, soy sauce, sugar and 1/2 cup water. Simmer until thick and glossy.
+- Sauce | 12 | Fry the pork in the oil until browned. Add the garlic, ginger and green onion whites, then the bean sauce, soybean paste, soy sauce, sugar and 1/2 cup water. Simmer until thick and glossy. Make sure no pink is left in the meat (71°C).
 - Noodles | 5 | Cook the noodles and rinse briefly under warm water.
 - Serve | | Top the noodles with the sauce and piles of cucumber and carrot matchsticks, blanched sprouts and green onion tops. Toss to eat.
 
@@ -567,7 +567,7 @@ Green onions | 3 | V
 Salt | taste | S
 - Chicken | | Mince the chicken finely and mix with 1 tbsp cornstarch and an egg white so it stays silky.
 - Soup | 6 | Simmer the broth with both corns, ginger and tamari.
-- Chicken in | 3 | Stir in the chicken, breaking it up, and simmer until white.
+- Chicken in | 3 | Stir in the chicken, breaking it up, and simmer until white. The chicken is done at 74°C, with no pink left.
 - Finish | 2 | Thicken with the rest of the cornstarch mixed with water, then slowly drizzle in the second beaten egg white while stirring. Finish with sesame oil, white pepper and green onions.
 
 # sweet-potato-and-black-bean-quesadillas | 4 | Easy
@@ -611,7 +611,7 @@ Fresh mint | 2 tbsp | V
 Fresh cilantro | 2 tbsp | V
 Shredded lettuce | 1 cup | V
 Salt | taste | S
-- Marinate | 20 | Mix 1/3 cup yogurt, the tandoori masala, garlic, half the lemon juice and salt and coat the chicken.
+- Marinate | 20 | Mix 1/3 cup yogurt, the tandoori masala, garlic, half the lemon juice and salt and coat the chicken. 20 minutes works; 2 hours or more in the fridge (up to a day) gives the best flavour.
 - Cook | 15 | Broil or grill until charred and cooked through. Slice.
 - Mint sauce | | Blend or chop the mint and cilantro into the rest of the yogurt with the rest of the lemon juice and salt.
 - Wrap | | Warm the naan and fill with lettuce, chicken, sliced onion and cucumber and mint sauce.

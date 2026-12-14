@@ -261,7 +261,7 @@ Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Brown | 10 | Season the chicken with cumin, oregano, salt and pepper and brown in the oil. Set aside.
 - Sofrito | 6 | Cook the onion, pepper and garlic in the fat until soft. Add the rice and turmeric and stir to coat.
-- Simmer | 25 | Add the tomato sauce and broth, nestle in the chicken, cover and cook on low until the rice is tender and the chicken done.
+- Simmer | 25 | Add the tomato sauce and broth, nestle in the chicken, cover and cook on low until the rice is tender and the chicken done. The chicken is done at 74°C, with no pink left.
 - Finish | 5 | Scatter the peas and olives over, cover for 5 minutes, then top with cilantro.
 
 # lemon-rosemary-roast-chicken | 4 | Easy
@@ -311,10 +311,10 @@ Lime | 1 | V
 Jasmine rice | 1 1/2 cup | P
 English cucumber | 1 | V
 Salt | taste | S
-- Marinate | 20 | Slice the chicken into strips and toss with 1/3 cup coconut milk, curry powder, turmeric, half the sugar, 1 tbsp tamari and salt.
+- Marinate | 20 | Slice the chicken into strips and toss with 1/3 cup coconut milk, curry powder, turmeric, half the sugar, 1 tbsp tamari and salt. 20 minutes works; 2 hours or more in the fridge (up to a day) gives the best flavour.
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
 - Peanut sauce | 5 | Simmer the rest of the coconut milk with the peanut butter, curry paste, the rest of the sugar and tamari and lime juice until smooth.
-- Grill | 8 | Thread onto skewers and grill or broil until charred. Serve with the sauce, rice and cucumber.
+- Grill | 8 | Thread onto skewers and grill or broil until charred and cooked through (74°C). Serve with the sauce, rice and cucumber.
 
 # salmon-nicoise-salad | 4 | Easy
 Salmon fillets | 4 | M
@@ -417,7 +417,7 @@ Water | 1 l | S
 Salt and pepper | taste | S
 - Brown | 10 | Season the chicken and brown in 2 tbsp oil. Set aside.
 - Vegetables | 8 | Cook the onion, peppers and mushrooms in the fat, then the garlic. Add the wine and reduce.
-- Simmer | 30 | Add the tomatoes and rosemary, return the chicken and simmer, covered, until tender. Add the olives.
+- Simmer | 30 | Add the tomatoes and rosemary, return the chicken and simmer, covered, until tender. Add the olives. The chicken is done at 74°C, with no pink left.
 - Polenta | 20 | Whisk the cornmeal into the boiling salted water and cook on low, stirring, until thick. Stir in the last of the oil. Serve the chicken over it with basil.
 
 # vietnamese-caramel-pork | 4 | Easy
@@ -469,7 +469,7 @@ Limes | 2 | V
 Thai chilies | 2 | V
 Fresh cilantro | 1/4 cup | V
 - Infuse | 8 | Bruise and cut the lemongrass, slice the galangal and tear the lime leaves. Simmer in the broth and coconut milk.
-- Cook | 10 | Add the thinly sliced chicken and mushrooms and simmer until cooked.
+- Cook | 10 | Add the thinly sliced chicken and mushrooms and simmer until cooked. The chicken is done at 74°C, with no pink left.
 - Season | | Off the heat, add the fish sauce, sugar, lime juice and crushed chilies. It should taste sour, salty and creamy. Top with cilantro. (Don't eat the lemongrass and galangal pieces.)
 
 # chicken-tamale-pie | 6 | Medium
@@ -507,7 +507,7 @@ Sugar | 1 tsp | P
 Olive oil | 1/4 cup | S
 Salt and pepper | taste | S
 - Bloom saffron | 10 | Grind the saffron with a pinch of sugar and steep in 1/4 cup hot water.
-- Chicken | 45 | Brown the chicken in 2 tbsp oil, then add the sliced onions, turmeric, half the saffron water, the juice of one lemon, 1 cup water, salt and pepper. Cover and simmer until tender.
+- Chicken | 45 | Brown the chicken in 2 tbsp oil, then add the sliced onions, turmeric, half the saffron water, the juice of one lemon, 1 cup water, salt and pepper. Cover and simmer until tender. The chicken is done at 74°C, with no pink left.
 - Rice | 25 | Parboil the rinsed rice for 6 minutes and drain. Put 2 tbsp oil in a nonstick pot, spoon in the rice in a mound, poke a few holes, cover with a towel-wrapped lid and steam on low until fluffy with a crisp golden crust (tahdig) on the bottom.
 - Serve | 2 | Warm the barberries with the sugar and a little oil. Mix a cup of rice with the rest of the saffron water and spoon over. Top with barberries and pistachios and serve with the chicken.
 
@@ -593,7 +593,7 @@ Salt | taste | S
 - Chicken | 35 | Simmer the chicken in the broth until tender. Keep the broth.
 - Toast | 8 | Stem and seed the chilies and toast briefly in a dry pan, then soak in hot water. Toast the nuts and 2 tbsp sesame seeds, and char the onion, garlic and tomatoes.
 - Blend | | Blend the drained chilies, charred vegetables, raisins, nuts, sesame, spices, torn tortilla and 2 cups broth until very smooth.
-- Simmer | 25 | Fry the sauce in the oil, stirring, until darkened. Add the chocolate and more broth until it coats a spoon. Season and add the chicken.
+- Simmer | 25 | Fry the sauce in the oil, stirring, until darkened. Add the chocolate and more broth until it coats a spoon. Season and add the chicken. The chicken is done at 74°C, with no pink left.
 - Serve | 15 | Serve with rice, sprinkled with the rest of the sesame seeds.
 
 # feijoada-black-bean-and-pork-stew | 8 | Medium
@@ -652,7 +652,7 @@ Sesame seeds | 1 tbsp | P
 Vegetable oil | 2 tbsp | S
 Salt | taste | S
 - Rice | 20 | Cook the rice with 2 1/2 cups water, covered, on low until tender.
-- Beef | 4 | Marinate the beef in 2 tbsp tamari, sugar, 1 tsp sesame oil and 1 garlic clove, then sear in a hot pan.
+- Beef | 4 | Marinate the beef in 2 tbsp tamari, sugar, 1 tsp sesame oil and 1 garlic clove, then sear in a hot pan. 4 minutes works; 1 hour or more in the fridge (up to a day) gives the best flavour.
 - Vegetables | 12 | Blanch the spinach and sprouts and season each with sesame oil, salt and garlic. Quickly sauté the carrot and zucchini matchsticks and sliced mushrooms separately with a little oil and salt.
 - Eggs and sauce | 3 | Fry the eggs sunny-side up. Mix the gochujang with the vinegar, 1 tsp sesame oil and a little water.
 - Bowls | | Top rice with each vegetable in its own section, the beef and an egg. Add sauce and sesame seeds and mix everything together to eat.
@@ -690,7 +690,7 @@ Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Brown | 10 | Season and brown the chicken in the oil. Set aside.
 - Base | 8 | Cook the sliced onions until soft, then the garlic, ginger and spices.
-- Braise | 35 | Add the broth and saffron, return the chicken, cover and simmer until tender. Add the chopped preserved lemon rind and olives for the last 10 minutes.
+- Braise | 35 | Add the broth and saffron, return the chicken, cover and simmer until tender. Add the chopped preserved lemon rind and olives for the last 10 minutes. The chicken is done at 74°C, with no pink left.
 - Serve | 15 | Cook the quinoa. Serve the chicken and sauce over it with plenty of herbs.
 
 # beef-bourguignon | 6 | Hard
@@ -745,7 +745,7 @@ Green beans | 300 g | V
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Sides | 15 | Boil the potatoes until tender, adding the green beans for the last 4 minutes. Drain and toss with 1 tbsp butter and salt.
-- Fish | 6 | Season the fish, dust lightly with cornstarch and fry in the oil skin-side down until crisp, then flip for a minute.
+- Fish | 6 | Season the fish, dust lightly with cornstarch and fry in the oil skin-side down until crisp, then flip for a minute. The fish is done when it flakes easily (70°C).
 - Sauce | 2 | Melt the rest of the butter until foamy and lightly browned, then add the lemon juice, capers and dill.
 - Serve | | Spoon the butter over the fish and serve with the potatoes and beans.
 

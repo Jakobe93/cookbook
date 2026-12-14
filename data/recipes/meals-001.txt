@@ -98,7 +98,7 @@ English cucumber | 1 | V
 Green onions | 3 | V
 Sesame seeds | 1 tbsp | P
 - Cook the rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
-- Brown the beef | 6 | Cook the beef in a large skillet over medium-high, breaking it up, until browned. Drain any fat.
+- Brown the beef | 6 | Cook the beef in a large skillet over medium-high, breaking it up, until browned. Drain any fat. Make sure no pink is left in the meat (71°C).
 - Sauce | 3 | Stir in the garlic and ginger for a minute, then the sugar, soy sauce, gochujang and sesame oil. Simmer until the beef is glazed.
 - Bowls | | Serve over rice with sliced cucumber, green onions and sesame seeds.
 
@@ -367,7 +367,7 @@ Eggs | 4 | D
 Vegetable oil | 3 tbsp | S
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
 - Chop | | Finely chop the chicken, or pulse it in a food processor. Pound or mince the garlic and chilies together and slice the shallots.
-- Stir-fry | 6 | Fry the garlic, chilies and shallots in 2 tbsp oil over high heat for 30 seconds, then add the chicken and cook until done.
+- Stir-fry | 6 | Fry the garlic, chilies and shallots in 2 tbsp oil over high heat for 30 seconds, then add the chicken and cook until done. The chicken is done at 74°C, with no pink left.
 - Sauce | 1 | Add the oyster sauce, soy sauce, fish sauce and sugar, then stir in the basil until wilted.
 - Fried eggs | 3 | Fry the eggs in the remaining oil until crisp at the edges. Serve the chicken over rice with an egg on top.
 

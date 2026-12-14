@@ -8,7 +8,7 @@ Smoked paprika | 1 tsp | P
 Chili powder | 1 tsp | P
 Salt | 1 tsp | S
 - Load | | Put the sliced onion and garlic in the slow cooker, add the chicken seasoned with the spices and salt, and pour over 1 cup BBQ sauce and the vinegar.
-- Cook | 300 | Cook on low for 5 hours until the chicken shreds easily.
+- Cook | 300 | Cook on low for 5 hours until the chicken shreds easily. The chicken is done at 74°C, with no pink left.
 - Shred | | Shred in the pot and stir in the rest of the sauce. Use in sandwiches, bowls or baked potatoes. Keeps 4 days, freezes well.
 
 # teriyaki-beef-prep-bowls | 5 | Easy
@@ -45,7 +45,7 @@ Green onions | 3 | V
 Olive oil | 2 tbsp | S
 Salt | taste | S
 - Roast | 25 | Heat the oven to 220°C (425°F). Roast the cubed sweet potatoes with 1 tbsp oil and salt.
-- Turkey | 10 | Brown the turkey in the rest of the oil with the garlic and ginger, then add the chopped broccoli, pepper and zucchini until crisp-tender.
+- Turkey | 10 | Brown the turkey in the rest of the oil with the garlic and ginger, then add the chopped broccoli, pepper and zucchini until crisp-tender. Make sure no pink is left in the meat (74°C).
 - Sauce | 1 | Add the tamari, vinegar, sesame oil and sriracha.
 - Pack | | Divide among 5 containers with the sweet potatoes and green onions. Keeps 4 days.
 
@@ -125,7 +125,7 @@ Red wine (optional) | 1 cup | P
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Base | 10 | Cook the finely chopped onions, carrots and celery in the oil in a large pot until soft.
-- Meat | 15 | Add the meats and brown, breaking them up. Add the garlic and tomato paste, then the wine.
+- Meat | 15 | Add the meats and brown, breaking them up. Add the garlic and tomato paste, then the wine. Make sure no pink is left in the meat (71°C).
 - Simmer | 45 | Add the tomatoes, seasoning and bay leaves and simmer, stirring now and then, until thick. Season.
 - Freeze | | Cool and portion into containers or freezer bags. Keeps 4 months. Makes enough for about 3 family pasta dinners.
 
@@ -159,7 +159,7 @@ Dried oregano | 1 tsp | P
 Tomato paste | 3 tbsp | P
 Water | 1 cup | S
 Salt | 2 tsp | S
-- Brown | 15 | Brown the beef with the onion in batches in a large pan and drain.
+- Brown | 15 | Brown the beef with the onion in batches in a large pan and drain. Make sure no pink is left in the meat (71°C).
 - Season | 8 | Add the garlic, spices, tomato paste, salt and water and simmer until saucy.
 - Store | | Cool and portion. Keeps 4 days in the fridge or 3 months frozen. Use for tacos, nachos, burrito bowls and taco salads.
 
@@ -190,7 +190,7 @@ Dried Italian seasoning | 2 tsp | P
 Mozzarella, shredded | 200 g | D
 Tomato sauce | 398 ml | P
 Salt and pepper | taste | S
-- Filling | 10 | Brown the beef with the onion and garlic, drain and mix with the rice, diced tomatoes, seasoning, salt and pepper.
+- Filling | 10 | Brown the beef with the onion and garlic, drain and mix with the rice, diced tomatoes, seasoning, salt and pepper. Make sure no pink is left in the meat (71°C).
 - Fill | | Cut the tops off the peppers, seed them and fill. Stand in foil pans.
 - Freeze or bake | 45 | To bake now: pour the tomato sauce around, cover and bake at 190°C (375°F) for 40 minutes, then top with cheese for 5. To freeze, cover tightly unbaked for up to 3 months and bake from frozen for about 75 minutes.
 
@@ -228,7 +228,7 @@ Diced tomatoes (398 ml can) | 1 | P
 Chicken broth | 1 1/2 cup | P
 Green onions | 3 | V
 Vegetable oil | 1 tbsp | S
-- Sauté | 8 | On sauté, brown the sausage and chicken in the oil, then add the onion, pepper, celery, garlic and seasoning.
+- Sauté | 8 | On sauté, brown the sausage and chicken in the oil, then add the onion, pepper, celery, garlic and seasoning. The chicken is done at 74°C, with no pink left.
 - Pressure cook | 8 | Add the rinsed rice, tomatoes and broth without stirring. Seal and cook on high for 8 minutes. Release naturally for 10.
 - Shrimp | 3 | Stir in the shrimp, close the lid and let them cook in the heat for 3 to 5 minutes until pink. Top with green onions.
 
@@ -262,7 +262,7 @@ Cherry tomatoes | 300 g | V
 Fresh parsley | 1/2 cup | V
 Olive oil | 4 tbsp | S
 Salt and pepper | taste | S
-- Marinate | 10 | Toss the chicken with 2 tbsp oil, the juice of one lemon, garlic, oregano, salt and pepper.
+- Marinate | 10 | Toss the chicken with 2 tbsp oil, the juice of one lemon, garlic, oregano, salt and pepper. 10 minutes works; 2 hours or more in the fridge (up to a day) gives the best flavour.
 - Cook | 15 | Bake at 220°C (425°F) or grill until 74°C. Rest and slice.
 - Couscous | 5 | Pour the boiling broth over the couscous, cover for 5 minutes and fluff. Toss with the chickpeas, chopped vegetables, parsley, the rest of the oil and the second lemon's juice.
 - Pack | | Divide among 5 containers. Keeps 4 days.
@@ -302,7 +302,7 @@ Broccoli | 1 | V
 Jasmine rice | 1 1/2 cup | P
 Vegetable oil | 1/3 cup | S
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender. Steam the broccoli.
-- Chicken | 10 | Cube the chicken, toss with the egg, then most of the cornstarch, and fry in the oil until crisp.
+- Chicken | 10 | Cube the chicken, toss with the egg, then most of the cornstarch, and fry in the oil until crisp. The chicken is done at 74°C, with no pink left.
 - Sauce | 3 | Simmer the soy sauce, honey, vinegar, sesame oil, garlic and the last spoonful of cornstarch mixed with 1/3 cup water until glossy.
 - Toss | | Toss the chicken in the sauce with the sesame seeds. Top with green onions.
 
@@ -322,7 +322,7 @@ Rice vinegar | 1 tsp | P
 Jasmine rice | 1 1/2 cup | P
 Vegetable oil | 2 tbsp | S
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
-- Chicken | 6 | Toss the diced chicken with the cornstarch and stir-fry in the oil until cooked.
+- Chicken | 6 | Toss the diced chicken with the cornstarch and stir-fry in the oil until cooked. The chicken is done at 74°C, with no pink left.
 - Veg | 3 | Add the pepper, celery, onion, garlic and ginger and stir-fry until crisp-tender.
 - Sauce | 1 | Add the sauces, vinegar, 2 tbsp water and cashews and toss until glossy.
 
@@ -342,7 +342,7 @@ Salt | 1 tsp | S
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
 - Seasoning | | Mix the salt, peppers and sugar.
 - Fry | 4 | Pat the shrimp dry, toss in cornstarch and fry at 190°C (375°F) in batches until crisp. Drain.
-- Toss | 2 | In a spoonful of the oil, fry the minced garlic, sliced jalapeños and green onions until fragrant. Add the shrimp and seasoning and toss.
+- Toss | 2 | In a spoonful of the oil, fry the minced garlic, sliced jalapeños and green onions until fragrant. Add the shrimp and seasoning and toss. The shrimp are done when pink and opaque.
 
 # butter-chicken-poutine | 4 | Medium
 Chicken thighs, boneless | 400 g | M
@@ -357,7 +357,7 @@ Fresh cheese curds | 250 g | D
 Fresh cilantro | 2 tbsp | V
 Vegetable oil for frying | 2 l | S
 Salt | taste | S
-- Butter chicken | 20 | Brown the diced chicken with half the garam masala in 1 tbsp butter. Add the rest of the butter, garlic, ginger and garam masala, then the passata. Simmer, add the cream and season.
+- Butter chicken | 20 | Brown the diced chicken with half the garam masala in 1 tbsp butter. Add the rest of the butter, garlic, ginger and garam masala, then the passata. Simmer, add the cream and season. The chicken is done at 74°C, with no pink left.
 - Fries | 8 | Cut the potatoes into fries, soak, dry and fry at 150°C (300°F) until soft. Drain.
 - Crisp | 4 | Fry again at 185°C (365°F) until golden. Salt.
 - Assemble | | Pile fries and curds in bowls, pour the hot butter chicken over and top with cilantro.
@@ -373,7 +373,7 @@ Tomato | 1 | V
 Green onions | 2 | V
 Black olives, sliced | 1/4 cup | P
 Vegetable oil | 2 tbsp | S
-- Beef | 8 | Brown the beef, drain and stir in the taco seasoning and 1/4 cup water.
+- Beef | 8 | Brown the beef, drain and stir in the taco seasoning and 1/4 cup water. Make sure no pink is left in the meat (71°C).
 - Crisp | 6 | Fry or bake the tortillas with a little oil until crisp.
 - Build | | Heat the oven to 200°C (400°F). On each of 4 tortillas, spread beans and beef, then top with a second tortilla, enchilada sauce and cheese.
 - Bake | 8 | Bake until the cheese melts. Top with diced tomato, green onions and olives.
@@ -391,7 +391,7 @@ White bread slices | 4 | B
 Dill pickle slices | 1/2 cup | P
 Vegetable oil for frying | 1 l | S
 Salt | taste | S
-- Brine | 30 | Soak the chicken in the buttermilk, hot sauce and salt.
+- Brine | 30 | Soak the chicken in the buttermilk, hot sauce and salt. 30 minutes works; 2 hours or more in the fridge (up to a day) gives the best flavour.
 - Dredge | | Season the flour with salt, then coat the chicken, dip back in the buttermilk and coat again for a thick crust.
 - Fry | 12 | Fry at 175°C (350°F) until deep golden and 80°C inside. Drain on a rack.
 - Hot oil | | Whisk 1/2 cup of the hot frying oil with the cayenne, sugar, paprika and garlic powder and brush all over the chicken.
@@ -413,7 +413,7 @@ Green onions | 2 | V
 Vegetable oil | 1 tbsp | S
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
 - Chicken | 10 | Cube the chicken and sear in the oil until browned and cooked.
-- Glaze | 5 | Add the soy sauce, sugar, bourbon, apple juice, ketchup, garlic, ginger and pepper flakes and simmer until it coats the chicken. Thicken with the cornstarch mixed in a little water.
+- Glaze | 5 | Add the soy sauce, sugar, bourbon, apple juice, ketchup, garlic, ginger and pepper flakes and simmer until it coats the chicken. Thicken with the cornstarch mixed in a little water. The chicken is done at 74°C, with no pink left.
 - Serve | | Serve over rice with green onions.
 
 # chicago-deep-dish-pizza | 6 | Hard
@@ -467,7 +467,7 @@ Jasmine rice | 1 1/2 cup | P
 Green onions | 2 | V
 Vegetable oil | 1/3 cup | S
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
-- Chicken | 10 | Cube the chicken, toss with the egg and most of the cornstarch and fry in the oil until crisp.
+- Chicken | 10 | Cube the chicken, toss with the egg and most of the cornstarch and fry in the oil until crisp. The chicken is done at 74°C, with no pink left.
 - Sauce | 3 | Simmer the orange juice, mandarin syrup from the can, soy sauce, sugar, vinegar, garlic and ginger, then thicken with the rest of the cornstarch mixed in a little water.
 - Toss | | Toss the chicken in the sauce with the mandarin segments. Top with green onions.
 
@@ -487,7 +487,7 @@ Vegetable oil for frying | 1 l | S
 Salt | taste | S
 - Sauce | | Blend the mayo with the chipotle and lime juice. Thin with water.
 - Batter | | Whisk 3/4 cup flour, baking powder and salt with the cold beer until just smooth.
-- Fry | 6 | Cut the fish into strips, dust with the rest of the flour, dip in batter and fry at 180°C (350°F) until golden and crisp.
+- Fry | 6 | Cut the fish into strips, dust with the rest of the flour, dip in batter and fry at 180°C (350°F) until golden and crisp. The fish is done when it flakes easily (70°C).
 - Build | | Warm the tortillas and fill with fish, cabbage, pico, sauce, cilantro and lime.
 
 # spicy-salmon-sushi-rolls | 4 | Hard
@@ -565,7 +565,7 @@ Salt | taste | S
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
 - Chicken | 8 | Toss the cubed chicken with the turmeric, chili powder and salt and sear in 2 tbsp oil until browned. Set aside.
 - Masala | 10 | Fry the cumin seeds in the rest of the oil, then the onion chunks, garlic, ginger and coriander, then the chopped tomatoes until saucy.
-- Peppers | 6 | Add the chunked peppers, sliced chilies and chicken and stir-fry until the peppers are just tender and the chicken cooked. Add garam masala and cilantro.
+- Peppers | 6 | Add the chunked peppers, sliced chilies and chicken and stir-fry until the peppers are just tender and the chicken cooked. Add garam masala and cilantro. The chicken is done at 74°C, with no pink left.
 
 # paneer-butter-masala | 4 | Easy
 Paneer | 400 g | D
@@ -608,7 +608,7 @@ Ground nutmeg | 1/4 tsp | P
 Olive oil | 1/3 cup | S
 Salt and pepper | taste | S
 - Eggplant | 25 | Slice the eggplants into 1 cm rounds, brush with oil, season and roast at 220°C (425°F) until golden and soft.
-- Meat sauce | 30 | Brown the meat with the onion and garlic, add the tomato paste, wine, tomatoes and spices and simmer until thick.
+- Meat sauce | 30 | Brown the meat with the onion and garlic, add the tomato paste, wine, tomatoes and spices and simmer until thick. Make sure no pink is left in the meat (71°C).
 - Béchamel | 10 | Melt the butter, whisk in the flour, then the milk, and simmer until thick. Off the heat, whisk in the yolks, half the cheese and nutmeg.
 - Layer | | Lower the oven to 180°C (350°F). Layer eggplant, meat sauce, then eggplant again in a deep dish. Pour over the béchamel and sprinkle with the rest of the cheese.
 - Bake | 45 | Bake until deep golden. Rest 20 minutes so it slices cleanly.
@@ -630,7 +630,7 @@ Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Kafta | | Grate the onion and squeeze out the juice. Mix with the beef, finely chopped parsley, garlic, spices, salt and pepper. Shape into 8 long kafta on skewers.
 - Rice | 15 | Cook the rice with 2 1/4 cups water.
-- Grill | 10 | Grill or broil, turning, until browned and cooked.
+- Grill | 10 | Grill or broil, turning, until browned and cooked. Make sure no pink is left in the meat (71°C).
 - Plate | | Serve with rice, hummus, a salad of tomato and cucumber dressed with oil and lemon, and tahini thinned with lemon juice and water.
 
 # double-decker-special-sauce-burgers | 4 | Easy
@@ -647,7 +647,7 @@ White vinegar | 1 tsp | P
 Paprika | 1/2 tsp | P
 Salt and pepper | taste | S
 - Sauce | | Mix the mayo, relish, mustard, vinegar and paprika.
-- Patties | 6 | Shape 8 thin patties, season and sear in a very hot pan, 1 to 2 minutes a side. Add cheese to 4 of them.
+- Patties | 6 | Shape 8 thin patties, season and sear in a very hot pan, 1 to 2 minutes a side. Add cheese to 4 of them. Make sure no pink is left in the meat (71°C).
 - Stack | | Toast the buns. Stack: bottom bun, sauce, lettuce, onion, cheese patty, middle bun, sauce, lettuce, pickles, plain patty, top bun.
 
 # rotisserie-style-chicken-with-dipping-sauce | 4 | Medium

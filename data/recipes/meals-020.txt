@@ -77,7 +77,7 @@ Jasmine rice | 1 1/2 cup | P
 Vegetable oil | 3 tbsp | S
 Salt | taste | S
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
-- Chicken | 10 | Cube the chicken, season, toss in cornstarch, then beaten egg, and pan-fry in the oil until golden and cooked. Set aside.
+- Chicken | 10 | Cube the chicken, season, toss in cornstarch, then beaten egg, and pan-fry in the oil until golden and cooked. Set aside. The chicken is done at 74°C, with no pink left.
 - Sauce | 5 | Stir-fry the chunked peppers and onion, then add the pineapple and its juice, ketchup, vinegar, sugar, soy sauce and garlic. Simmer, thickening with a spoonful of cornstarch in water.
 - Toss | | Add the chicken and toss. Serve over rice.
 
@@ -139,7 +139,7 @@ Beef broth | 2 1/2 cup | P
 Cheddar, shredded | 200 g | D
 Sour cream | 1/2 cup | D
 Green onions | 2 | V
-- Beef | 8 | Brown the beef in a deep skillet and drain. Add the taco seasoning.
+- Beef | 8 | Brown the beef in a deep skillet and drain. Add the taco seasoning. Make sure no pink is left in the meat (71°C).
 - Simmer | 12 | Add the shells, salsa and broth. Cover and simmer, stirring now and then, until the pasta is tender.
 - Cheese | 2 | Stir in most of the cheese, top with the rest and cover until melted. Serve with sour cream and green onions.
 
@@ -187,7 +187,7 @@ Onion | 1/2 | V
 Marinara sauce | 2 cup | P
 Mozzarella, shredded | 150 g | D
 - Crust | 9 | Cook the spaghetti, drain and toss with the butter, beaten eggs and parmesan. Press into a greased deep pie dish to make a crust.
-- Sauce | 10 | Brown the beef with the onion, drain and add the marinara.
+- Sauce | 10 | Brown the beef with the onion, drain and add the marinara. Make sure no pink is left in the meat (71°C).
 - Layer | | Heat the oven to 180°C (350°F). Spread the ricotta over the spaghetti crust, then the meat sauce, then the mozzarella.
 - Bake | 25 | Bake until bubbling. Rest 10 minutes and cut into wedges.
 
@@ -274,7 +274,7 @@ Fresh cilantro | 1/4 cup | V
 Olive oil | 1 tbsp | S
 Salt | taste | S
 - Base | 6 | Cook the onion and jalapeño in the oil until soft, then the garlic and spices.
-- Simmer | 25 | Add the broth, chilies, rinsed beans and chicken and simmer until the chicken is cooked. Shred it.
+- Simmer | 25 | Add the broth, chilies, rinsed beans and chicken and simmer until the chicken is cooked. Shred it. The chicken is done at 74°C, with no pink left.
 - Creamy | 5 | Mash some beans, then stir in the cream cheese until melted. Add lime juice and season.
 - Serve | | Top with Monterey Jack and cilantro.
 
@@ -289,7 +289,7 @@ Shredded lettuce | 1 1/2 cup | V
 Tomato | 1 | V
 Sour cream | 1/2 cup | D
 Crushed tortilla chips | 1 cup | P
-- Beef | 8 | Brown the beef, drain and stir in the taco seasoning and a splash of water.
+- Beef | 8 | Brown the beef, drain and stir in the taco seasoning and a splash of water. Make sure no pink is left in the meat (71°C).
 - Base | 8 | Heat the oven to 230°C (450°F). Stretch the dough on a pan and par-bake.
 - Top | | Spread with the beans mixed with the salsa, then the beef and cheese.
 - Bake | 8 | Bake until the cheese melts. Top with lettuce, tomato, dollops of sour cream and crushed chips.
@@ -337,7 +337,7 @@ Cheddar, shredded | 75 g | D
 Salsa | 1/2 cup | P
 Olive oil | 2 tbsp | S
 Salt | taste | S
-- Turkey | 8 | Brown the turkey in 1 tbsp oil with the taco seasoning and a splash of water.
+- Turkey | 8 | Brown the turkey in 1 tbsp oil with the taco seasoning and a splash of water. Make sure no pink is left in the meat (74°C).
 - Cauliflower rice | 6 | Cook the cauliflower rice in the rest of the oil until tender. Stir in the juice of one lime, half the cilantro and salt.
 - Bowls | | Top the rice with turkey, beans, tomatoes, avocado, cheese, salsa, the rest of the cilantro and lime wedges.
 
@@ -386,7 +386,7 @@ Rice noodles | 150 g | P
 Sesame oil | 1 tsp | P
 - Meatballs | | Mix the turkey with half the green onions, 1 garlic clove, half the ginger, 1 tbsp soy sauce and the panko. Roll small meatballs.
 - Broth | 5 | Simmer the broth with the rest of the garlic, ginger and soy sauce.
-- Cook | 12 | Drop in the meatballs, sliced mushrooms and carrot and simmer until the meatballs are cooked. Add the noodles and bok choy for the last 4 minutes.
+- Cook | 12 | Drop in the meatballs, sliced mushrooms and carrot and simmer until the meatballs are cooked. Add the noodles and bok choy for the last 4 minutes. Make sure no pink is left in the meat (74°C).
 - Serve | | Finish with sesame oil and the rest of the green onions.
 
 # shrimp-and-quinoa-stir-fry | 4 | Easy
@@ -439,7 +439,7 @@ Vegetable oil | 1 tbsp | S
 Salt | taste | S
 - Rice | 15 | Cook the rice with 1 1/2 cups water, covered, on low until tender.
 - Base | 6 | Cook the onion in the oil, then the garlic, ginger and spices.
-- Simmer | 18 | Add the cubed chicken, tomatoes, coconut milk, cauliflower florets and pepper and simmer until the chicken is cooked and the vegetables are tender.
+- Simmer | 18 | Add the cubed chicken, tomatoes, coconut milk, cauliflower florets and pepper and simmer until the chicken is cooked and the vegetables are tender. The chicken is done at 74°C, with no pink left.
 - Finish | | Stir in the spinach, season and top with cilantro.
 
 # turkey-stuffed-acorn-squash | 4 | Medium
@@ -457,7 +457,7 @@ Pecans | 1/4 cup | P
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Roast squash | 35 | Heat the oven to 200°C (400°F). Halve the squash, scoop the seeds, brush with 1 tbsp oil and salt and roast cut-side down until tender.
-- Filling | 12 | Brown the turkey with the onion and celery in the rest of the oil, then add the diced apple, garlic, herbs, rice, cranberries, salt and pepper.
+- Filling | 12 | Brown the turkey with the onion and celery in the rest of the oil, then add the diced apple, garlic, herbs, rice, cranberries, salt and pepper. Make sure no pink is left in the meat (74°C).
 - Stuff | 10 | Fill the squash halves, top with chopped pecans and bake 10 minutes more.
 
 # grilled-chicken-with-strawberry-salsa | 4 | Easy
@@ -472,7 +472,7 @@ Lime | 1 | V
 Mixed greens | 150 g | V
 Olive oil | 3 tbsp | S
 Salt and pepper | taste | S
-- Marinate | 10 | Toss the chicken with 2 tbsp oil, the balsamic, garlic, salt and pepper.
+- Marinate | 10 | Toss the chicken with 2 tbsp oil, the balsamic, garlic, salt and pepper. 10 minutes works; 1 hour or more in the fridge (up to 12 hours) gives the best flavour.
 - Grill | 12 | Grill or pan-sear until 74°C. Rest and slice.
 - Salsa | | Dice the strawberries, onion and jalapeño and toss with the herbs, lime juice and salt.
 - Serve | | Serve the chicken over greens dressed with the last of the oil, topped with salsa.
@@ -504,7 +504,7 @@ Sesame oil | 1 tsp | P
 Red pepper flakes | 1/4 tsp | P
 Green onions | 3 | V
 Vegetable oil | 2 tbsp | S
-- Chicken | 6 | Slice the chicken thinly and stir-fry in 1 tbsp oil until cooked. Set aside.
+- Chicken | 6 | Slice the chicken thinly and stir-fry in 1 tbsp oil until cooked. Set aside. The chicken is done at 74°C, with no pink left.
 - Cabbage | 5 | Stir-fry the shredded cabbage, carrot, garlic and ginger in the rest of the oil over high heat until just wilted.
 - Toss | | Add the chicken, tamari, vinegar, sesame oil and pepper flakes and toss. Top with green onions.
 
@@ -523,7 +523,7 @@ Fresh basil | 1/4 cup | V
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Vegetables | 8 | Grate or finely chop the onion, carrots, zucchini and mushrooms and cook in the oil until soft and the liquid is gone.
-- Turkey | 8 | Add the turkey and brown, then the garlic and tomato paste.
+- Turkey | 8 | Add the turkey and brown, then the garlic and tomato paste. Make sure no pink is left in the meat (74°C).
 - Simmer | 20 | Add the tomatoes and seasoning and simmer until thick. Season.
 - Pasta | 10 | Cook the spaghetti, toss with the sauce and top with basil.
 
@@ -558,9 +558,9 @@ Bell peppers | 2 | V
 Onion | 1 | V
 Vegetable oil | 3/4 cup | S
 Salt | taste | S
-- Marinate | 60 | Mix the yogurt, juice of one lemon, 2 garlic cloves, tomato paste, paprika, oregano, 2 tbsp oil and salt. Toss with the cubed chicken.
+- Marinate | 60 | Mix the yogurt, juice of one lemon, 2 garlic cloves, tomato paste, paprika, oregano, 2 tbsp oil and salt. Toss with the cubed chicken. 60 minutes works; 4 hours or more in the fridge (up to a day) gives the best flavour.
 - Garlic sauce | | Blend the rest of the garlic with the juice of the second lemon and salt, then slowly drizzle in the rest of the oil until thick and fluffy.
-- Grill | 12 | Thread the chicken onto skewers with peppers and onion and grill or broil until charred.
+- Grill | 12 | Thread the chicken onto skewers with peppers and onion and grill or broil until charred. The chicken is done at 74°C, with no pink left.
 - Serve | | Serve with the garlic sauce, rice or pita and pickles.
 
 # turkey-burger-bowls | 4 | Easy
@@ -594,7 +594,7 @@ Baby bok choy | 4 | V
 Jasmine rice | 1 1/2 cup | P
 Green onions | 2 | V
 Vegetable oil | 1 tbsp | S
-- Marinate | 15 | Rub the pork with the five-spice, tamari, honey, garlic and ginger.
+- Marinate | 15 | Rub the pork with the five-spice, tamari, honey, garlic and ginger. 15 minutes works; 2 hours or more in the fridge (up to a day) gives the best flavour.
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
 - Roast | 22 | Sear the pork in the oil in an oven-safe pan, then roast at 200°C (400°F) until {pork} inside, adding the halved bok choy for the last 5 minutes.
 - Serve | 5 | Rest, slice and serve with the bok choy, rice and green onions.
@@ -612,7 +612,7 @@ Green onions | 3 | V
 Butter lettuce | 2 | V
 Sesame seeds | 1 tsp | P
 Vegetable oil | 1 tbsp | S
-- Chicken | 7 | Brown the chicken in the oil, then add the garlic, ginger and chopped water chestnuts.
+- Chicken | 7 | Brown the chicken in the oil, then add the garlic, ginger and chopped water chestnuts. Make sure no pink is left in the meat (74°C).
 - Glaze | 2 | Add the soy sauce, mirin and sugar and cook until glossy.
 - Wrap | | Spoon into lettuce cups and top with shredded carrot, green onions and sesame seeds.
 
@@ -630,7 +630,7 @@ Avocado | 1 | V
 Lime | 1 | V
 Fresh cilantro | 1/4 cup | V
 Olive oil | 1 tbsp | S
-- Brown | 8 | Brown the turkey with the onion and pepper in the oil. Add the garlic and taco seasoning.
+- Brown | 8 | Brown the turkey with the onion and pepper in the oil. Add the garlic and taco seasoning. Make sure no pink is left in the meat (74°C).
 - Simmer | 20 | Add the tomatoes, beans, corn and broth and simmer.
 - Serve | | Add lime juice and serve topped with avocado and cilantro.
 
@@ -647,7 +647,7 @@ Rice vermicelli or jasmine rice | 250 g | P
 English cucumber | 1 | V
 Fresh mint | 1/4 cup | V
 Vegetable oil | 1 tbsp | S
-- Marinate | 30 | Blend the lemongrass, garlic, shallot, fish sauce, sugar, turmeric and oil into a paste and coat the cubed chicken.
+- Marinate | 30 | Blend the lemongrass, garlic, shallot, fish sauce, sugar, turmeric and oil into a paste and coat the cubed chicken. 30 minutes works; 2 hours or more in the fridge (up to a day) gives the best flavour.
 - Skewer and grill | 12 | Thread onto skewers and grill or broil until charred and cooked through.
 - Serve | 5 | Cook the noodles or rice and serve with the skewers, sliced cucumber, mint and lime wedges.
 
@@ -684,7 +684,7 @@ Parmesan, grated | 30 g | D
 Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
 - Cauliflower | 12 | Boil the cauliflower florets until very soft, drain well and blend with the butter, parmesan, salt and pepper until smooth.
-- Filling | 15 | Brown the turkey with the vegetables in the oil. Add the tomato paste, broth, Worcestershire and thyme and simmer until thick.
+- Filling | 15 | Brown the turkey with the vegetables in the oil. Add the tomato paste, broth, Worcestershire and thyme and simmer until thick. Make sure no pink is left in the meat (74°C).
 - Assemble | | Heat the oven to 200°C (400°F). Spread the filling in a dish and top with the cauliflower mash.
 - Bake | 25 | Bake until golden at the edges.
 
@@ -729,7 +729,7 @@ Green onions | 3 | V
 Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
 - Bacon | 8 | Cook the bacon until crisp and crumble.
-- Chicken | 10 | Cube the chicken, season and brown in the oil.
+- Chicken | 10 | Cube the chicken, season and brown in the oil. The chicken is done at 74°C, with no pink left.
 - Combine | | Heat the oven to 190°C (375°F). Mix the softened cream cheese, sour cream and ranch seasoning, then fold in the chicken, broccoli florets, most of the bacon and half the cheese. Spread in a baking dish.
 - Bake | 25 | Top with the rest of the cheese and bacon and bake until bubbling. Add green onions.
 

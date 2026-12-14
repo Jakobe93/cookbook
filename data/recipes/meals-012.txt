@@ -237,7 +237,7 @@ Corn kernels, frozen | 1 cup | F
 Salsa | 1 cup | P
 Cheddar, shredded | 300 g | D
 Large flour tortillas | 10 | B
-- Fillings | 20 | Cook the rice with 3 cups water. Brown the beef, drain and add the taco seasoning, 1/2 cup water and the salsa.
+- Fillings | 20 | Cook the rice with 3 cups water. Brown the beef, drain and add the taco seasoning, 1/2 cup water and the salsa. Make sure no pink is left in the meat (71°C).
 - Cool | 15 | Let everything cool completely so the burritos don't get soggy in the freezer.
 - Roll | | Spread each tortilla with refried beans, then add rice, beef, black beans, corn and cheese. Fold in the sides and roll tightly.
 - Freeze | | Wrap each in foil and freeze for up to 3 months. Reheat from frozen at 190°C (375°F) for 30 minutes in foil, or unwrap and microwave 2 to 3 minutes.
@@ -258,8 +258,8 @@ Red onion | 1/2 | V
 Greek yogurt | 1 cup | D
 Olive oil | 3 tbsp | S
 Salt | taste | S
-- Marinate | 15 | Toss the chicken with the spices, oil, juice of one lemon, 3 garlic cloves and salt.
-- Roast | 22 | Roast at 220°C (425°F) until charred and cooked. Slice.
+- Marinate | 15 | Toss the chicken with the spices, oil, juice of one lemon, 3 garlic cloves and salt. 15 minutes works; 2 hours or more in the fridge (up to a day) gives the best flavour.
+- Roast | 22 | Roast at 220°C (425°F) until charred and cooked. Slice. The chicken is done at 74°C, with no pink left.
 - Rice | 15 | Cook the rice with 2 1/4 cups water.
 - Pack | | Mix the yogurt with the last garlic clove, lemon juice and salt. Divide rice, chicken, cucumber, tomatoes and onion among 5 containers with the sauce on the side. Keeps 4 days.
 
@@ -297,7 +297,7 @@ Brown rice | 1 1/2 cup | P
 Broccoli | 2 | V
 Sesame seeds | 1 tbsp | P
 - Rice | 40 | Cook the brown rice with 3 cups water until tender.
-- Meatballs | 18 | Mix the turkey, crumbs, egg, 2 garlic cloves and green onions. Roll 30 meatballs and bake at 200°C (400°F).
+- Meatballs | 18 | Mix the turkey, crumbs, egg, 2 garlic cloves and green onions. Roll 30 meatballs and bake at 200°C (400°F). Make sure no pink is left in the meat (74°C).
 - Glaze | 3 | Simmer the soy sauce, honey, vinegar and last garlic clove, thicken with the cornstarch mixed in a little water and toss with the meatballs.
 - Pack | 5 | Steam the broccoli. Divide among 5 containers with sesame seeds. Keeps 4 days.
 
@@ -331,7 +331,7 @@ Basmati rice | 2 cup | P
 Fresh cilantro | 1/4 cup | V
 Salt | taste | S
 - Load | | Put the chopped onion, garlic, ginger, tomato paste, tomatoes, spices, butter and salt in the slow cooker and stir. Add the chicken pieces.
-- Cook | 300 | Cook on low for 5 hours.
+- Cook | 300 | Cook on low for 5 hours, until the chicken is cooked through (74°C).
 - Finish | 10 | Stir in the cream. Cook the rice meanwhile and pack with the curry and cilantro. Keeps 4 days or freezes well.
 
 # instant-pot-chicken-burrito-bowls | 6 | Easy
@@ -346,7 +346,7 @@ Cheddar, shredded | 150 g | D
 Lime | 1 | V
 Fresh cilantro | 1/4 cup | V
 - Layer | | Put the broth, rinsed rice, beans, corn, salsa and seasoning in the pot without stirring. Lay the chicken on top.
-- Cook | 10 | Seal and cook on high pressure for 10 minutes. Release naturally for 10 minutes.
+- Cook | 10 | Seal and cook on high pressure for 10 minutes. Release naturally for 10 minutes. The chicken is done at 74°C, with no pink left.
 - Finish | | Shred the chicken, stir everything together, add lime juice and cilantro and top with cheese. Portion into containers.
 
 # steak-and-sweet-potato-prep-boxes | 4 | Easy
@@ -376,8 +376,8 @@ Carrots | 2 | V
 Edamame, shelled, frozen | 1 1/2 cup | F
 Green onions | 3 | V
 Sesame seeds | 1 tbsp | P
-- Marinate | 15 | Mix the gochujang, soy sauce, honey, vinegar, sesame oil and garlic. Toss with the chicken.
-- Bake | 25 | Bake at 220°C (425°F) until sticky and charred at the edges. Slice.
+- Marinate | 15 | Mix the gochujang, soy sauce, honey, vinegar, sesame oil and garlic. Toss with the chicken. 15 minutes works; 2 hours or more in the fridge (up to a day) gives the best flavour.
+- Bake | 25 | Bake at 220°C (425°F) until sticky and charred at the edges. Slice. The chicken is done at 74°C, with no pink left.
 - Rice | 15 | Cook the rice with 3 cups water. Boil the edamame.
 - Pack | | Divide among 5 containers with sliced cucumber, shredded carrot, green onions and sesame seeds. Keeps 4 days.
 
@@ -415,7 +415,7 @@ Milk | 1/2 cup | D
 Cheddar, shredded | 100 g | D
 Salt and pepper | taste | S
 - Mash | 20 | Boil the potatoes, mash with the butter and milk and season.
-- Filling | 15 | Brown the beef with the onion and carrots. Add the tomato paste, broth, Worcestershire and thyme, thicken with the cornstarch and stir in the peas.
+- Filling | 15 | Brown the beef with the onion and carrots. Add the tomato paste, broth, Worcestershire and thyme, thicken with the cornstarch and stir in the peas. Make sure no pink is left in the meat (71°C).
 - Assemble | | Divide the filling among 6 foil containers, top with mash and cheese.
 - Bake or freeze | 25 | Bake at 200°C (400°F) until golden, or cool, cover and freeze up to 3 months. Bake from frozen for about 50 minutes.
 
@@ -432,7 +432,7 @@ Broccoli | 2 | V
 Sesame seeds | 1 tbsp | P
 Green onions | 3 | V
 - Cook | 300 | Whisk the honey, soy sauce, ketchup, garlic and ginger in the slow cooker, add the chicken and cook on low for 5 hours.
-- Thicken | 15 | Lift out the chicken, whisk the cornstarch into a little cold water and stir into the sauce. Cook on high until thick. Shred or slice the chicken and return it.
+- Thicken | 15 | Lift out the chicken, whisk the cornstarch into a little cold water and stir into the sauce. Cook on high until thick. Shred or slice the chicken and return it. The chicken is done at 74°C, with no pink left.
 - Pack | 15 | Cook the rice and steam the broccoli. Pack with sesame seeds and green onions. Keeps 4 days.
 
 # chicken-fajita-freezer-kits | 8 | Easy
@@ -490,7 +490,7 @@ Lemon | 1 | V
 Tahini | 1/4 cup | P
 Olive oil | 4 tbsp | S
 Salt and pepper | taste | S
-- Roast | 25 | Heat the oven to 220°C (425°F). Roast the chopped vegetables with 2 tbsp oil and salt on one pan and the chicken rubbed with oil, garlic powder, oregano, salt and pepper on another.
+- Roast | 25 | Heat the oven to 220°C (425°F). Roast the chopped vegetables with 2 tbsp oil and salt on one pan and the chicken rubbed with oil, garlic powder, oregano, salt and pepper on another. The chicken is done at 74°C, with no pink left.
 - Quinoa | 15 | Rinse and simmer the quinoa in 3 cups water.
 - Sauce | | Whisk the tahini with lemon juice, water and salt.
 - Pack | | Slice the chicken and divide everything among 5 containers with the sauce on the side. Keeps 4 days.
@@ -579,7 +579,7 @@ Kale | 2 cup | V
 Red wine vinegar | 1 tbsp | P
 Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
-- Sausage | 8 | Brown the sausage, removed from its casings, in the oil. Add the onion, carrots and celery and cook until soft. Add the garlic.
+- Sausage | 8 | Brown the sausage, removed from its casings, in the oil. Add the onion, carrots and celery and cook until soft. Add the garlic. Make sure no pink is left in the sausage (71°C).
 - Simmer | 35 | Add the rinsed lentils, tomatoes, broth, thyme and bay leaf and simmer until the lentils are tender.
 - Finish | 3 | Stir in the kale and vinegar and season. Keeps 5 days, freezes well.
 
@@ -614,7 +614,7 @@ Salt and pepper | taste | S
 - Leaves | 15 | Core the cabbage and simmer it whole, peeling off leaves as they soften. Trim the thick ribs.
 - Filling | | Mix the meats, rice, grated onion, garlic, egg, spices, salt and pepper.
 - Roll | 20 | Place a scoop of filling on each leaf, fold in the sides and roll up. Pack seam-side down in two foil pans.
-- Bake or freeze | 90 | Mix the tomato sauce, tomatoes and sugar and pour over. Cover and bake one pan at 180°C (350°F) until the rice is tender. Freeze the other unbaked up to 3 months and bake from frozen for about 2 hours.
+- Bake or freeze | 90 | Mix the tomato sauce, tomatoes and sugar and pour over. Cover and bake one pan at 180°C (350°F) until the rice is tender. Freeze the other unbaked up to 3 months and bake from frozen for about 2 hours. Make sure no pink is left in the meat (71°C).
 
 # szechuan-beef | 4 | Easy
 Flank steak | 600 g | M
@@ -669,7 +669,7 @@ Sugar | 1 tsp | P
 Green onions | 3 | V
 Vegetable oil | 3 tbsp | S
 - Noodles | 4 | Cook the noodles briefly, drain, then pan-fry in 1 tbsp oil without stirring until crisp on one side.
-- Chicken | 6 | Stir-fry the sliced chicken in 1 tbsp oil until cooked.
+- Chicken | 6 | Stir-fry the sliced chicken in 1 tbsp oil until cooked. The chicken is done at 74°C, with no pink left.
 - Veg | 3 | Add the rest of the oil and the onion, celery, carrot and cabbage and stir-fry until crisp-tender.
 - Toss | 2 | Add the noodles, sprouts, sauces, sugar and green onions and toss until hot.
 
@@ -746,7 +746,7 @@ Jasmine rice | 1 1/2 cup | P
 Vegetable oil | 1 tbsp | S
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
 - Paste | 3 | Fry the curry paste in the oil with half a cup of the thick coconut cream until the oil separates.
-- Simmer | 12 | Add the sliced chicken, the rest of the coconut milk, peanut butter, fish sauce, sugar and torn lime leaves. Simmer until the chicken is cooked and the sauce is thick, adding the sliced pepper for the last 3 minutes.
+- Simmer | 12 | Add the sliced chicken, the rest of the coconut milk, peanut butter, fish sauce, sugar and torn lime leaves. Simmer until the chicken is cooked and the sauce is thick, adding the sliced pepper for the last 3 minutes. The chicken is done at 74°C, with no pink left.
 - Finish | | Stir in the basil and serve over rice.
 
 # drunken-noodles-pad-kee-mao | 4 | Easy
@@ -765,6 +765,6 @@ Cherry tomatoes | 150 g | V
 Thai basil | 1 cup | V
 Vegetable oil | 3 tbsp | S
 - Prep | | Separate the noodles. Stir the sauces and sugar together. Pound the garlic and chilies together.
-- Chicken | 5 | Fry the garlic-chili paste in the oil for 30 seconds, then the sliced chicken until cooked.
+- Chicken | 5 | Fry the garlic-chili paste in the oil for 30 seconds, then the sliced chicken until cooked. The chicken is done at 74°C, with no pink left.
 - Veg | 2 | Add the onion, pepper and tomatoes for a minute.
 - Noodles | 3 | Add the noodles and sauce and toss over high heat until coated and charred in spots. Toss in the basil until wilted.

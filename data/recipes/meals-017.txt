@@ -52,7 +52,7 @@ Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
 - Meatballs | | Mix the meats, breadcrumbs, egg, 1 garlic clove, half the parsley, salt and pepper and roll into tiny 2 cm meatballs.
 - Base | 6 | Cook the onion, carrots, celery and the rest of the garlic in the oil until soft.
-- Simmer | 12 | Add the broth and bring to a simmer. Drop in the meatballs and the pasta and simmer until both are cooked.
+- Simmer | 12 | Add the broth and bring to a simmer. Drop in the meatballs and the pasta and simmer until both are cooked. Make sure no pink is left in the meat (71°C).
 - Finish | 2 | Stir in the spinach and the rest of the parsley. Season.
 
 # mulligatawny-soup | 6 | Easy
@@ -73,7 +73,7 @@ Fresh cilantro | 1/4 cup | V
 Vegetable oil | 2 tbsp | S
 Salt | taste | S
 - Base | 8 | Cook the onion, carrots, celery and apple in the oil until soft, then the garlic, ginger and curry powder.
-- Simmer | 25 | Add the lentils, broth and whole chicken thighs and simmer until the chicken is cooked and the lentils soft. Lift out the chicken.
+- Simmer | 25 | Add the lentils, broth and whole chicken thighs and simmer until the chicken is cooked and the lentils soft. Lift out the chicken. The chicken is done at 74°C, with no pink left.
 - Blend | | Blend the soup until smooth, stir in the coconut milk and shredded chicken.
 - Serve | | Season and add lemon juice. Serve with a scoop of rice and cilantro.
 
@@ -114,7 +114,7 @@ Salt | taste | S
 - Filling | | Mix the pork, shrimp, half the green onions, half the ginger, 1 tbsp soy sauce, 1 tsp sesame oil and the white pepper until sticky.
 - Fold | 25 | Put a teaspoon of filling on each wrapper, wet the edges, fold into a triangle and bring the two corners together.
 - Broth | 5 | Simmer the broth with the rest of the ginger and soy sauce.
-- Cook | 5 | Boil the wontons in a separate pot of water until they float, about 4 minutes. Add the bok choy to the broth for the last 2 minutes.
+- Cook | 5 | Boil the wontons in a separate pot of water until they float, about 4 minutes, and the filling is cooked through (71°C). Add the bok choy to the broth for the last 2 minutes.
 - Serve | | Put the wontons in bowls, ladle over the broth and bok choy and finish with sesame oil and green onions.
 
 # roasted-red-pepper-soup | 4 | Easy
@@ -228,7 +228,7 @@ Kale | 3 cup | V
 Heavy cream | 1 cup | D
 Parmesan, grated | 40 g | D
 Salt and pepper | taste | S
-- Meats | 10 | Cook the chopped bacon until crisp, then brown the sausage, removed from its casings. Set aside some bacon for the top.
+- Meats | 10 | Cook the chopped bacon until crisp, then brown the sausage, removed from its casings. Set aside some bacon for the top. Make sure no pink is left in the sausage (71°C).
 - Base | 4 | Add the onion, garlic and pepper flakes and cook until soft.
 - Simmer | 15 | Add the thinly sliced potatoes and broth and simmer until tender.
 - Finish | 3 | Stir in the kale and cream and simmer until the kale wilts. Season and top with bacon and parmesan.
@@ -295,7 +295,7 @@ Fresh dill | 1/4 cup | V
 Salt and pepper | taste | S
 - Base | 5 | Soften the sliced leek in the butter.
 - Simmer | 15 | Add the diced potatoes and carrot, the broth, allspice and bay leaf and simmer until tender.
-- Salmon | 5 | Add the cream and the salmon in cubes and simmer gently until just cooked.
+- Salmon | 5 | Add the cream and the salmon in cubes and simmer gently until just cooked. The fish is done when it flakes easily (70°C).
 - Serve | | Season and stir in plenty of dill. Serve with rye bread.
 
 # matzo-ball-soup | 6 | Medium
@@ -335,7 +335,7 @@ Salt and pepper | taste | S
 - Base | 10 | Cook the chopped bacon, then the onion and celery in the fat and butter until soft.
 - Potatoes | 15 | Add the diced potatoes, stock and thyme and simmer until tender.
 - Thicken | 3 | Whisk the cornstarch into the milk and stir in with the cream. Simmer until thick.
-- Seafood | 5 | Add the fish in chunks, scallops and shrimp and simmer gently until just cooked. Season and add the dill.
+- Seafood | 5 | Add the fish in chunks, scallops and shrimp and simmer gently until just cooked. Season and add the dill. The fish is done when it flakes easily (70°C). The scallops are done when just opaque in the centre.
 
 # cauliflower-cheese-soup | 4 | Easy
 Cauliflower | 1 | V
@@ -554,7 +554,7 @@ Sour cream | 1/2 cup | D
 Lime | 1 | V
 Fresh cilantro | 1/4 cup | V
 - Pasta | 10 | Cook the pasta, rinse in cold water and drain.
-- Beef | 8 | Brown the beef, drain and add the taco seasoning and 1/4 cup water. Cool.
+- Beef | 8 | Brown the beef, drain and add the taco seasoning and 1/4 cup water. Cool. Make sure no pink is left in the meat (71°C).
 - Dressing | | Mix the salsa, sour cream and lime juice.
 - Toss | | Toss the pasta, beef, rinsed beans, thawed corn, tomatoes, diced pepper, green onions, cheese and cilantro with the dressing. Keeps 4 days.
 
@@ -637,7 +637,7 @@ Red onion | 1/2 | V
 Salt | 1 tsp | S
 - Topping | | Blitz the onion, pepper, tomato and garlic, then mix with the lamb, pastes, spices, half the parsley and salt into a spreadable paste.
 - Shape | | Heat the oven to its highest setting with a pan inside. Divide the dough into 4 and roll each very thin into an oval.
-- Bake | 8 | Spread a thin layer of the meat right to the edges and bake until the edges crisp and the meat is cooked.
+- Bake | 8 | Spread a thin layer of the meat right to the edges and bake until the edges crisp and the meat is cooked. Make sure no pink is left in the meat (71°C).
 - Serve | | Top with sliced red onion, parsley and a big squeeze of lemon, then roll up to eat.
 
 # mediterranean-naan-pizzas | 4 | Easy
@@ -679,7 +679,7 @@ Empanada discs or pie dough | 12 | F
 Chimichurri | 1/2 cup | P
 Vegetable oil | 1 tbsp | S
 Salt | taste | S
-- Filling | 15 | Cook the onion and pepper in the oil, add the beef and brown, then the garlic and spices. Stir in the chopped olives and one chopped hard-boiled egg. Season and cool completely.
+- Filling | 15 | Cook the onion and pepper in the oil, add the beef and brown, then the garlic and spices. Stir in the chopped olives and one chopped hard-boiled egg. Season and cool completely. Make sure no pink is left in the meat (71°C).
 - Fill | | Heat the oven to 200°C (400°F). Put 2 tbsp filling on each disc, fold over and crimp the edges with a fork or by twisting.
 - Bake | 22 | Brush with beaten egg and bake until golden.
 - Serve | | Serve with chimichurri.
@@ -713,7 +713,7 @@ Ground allspice | 1/2 tsp | P
 Vegetable oil for frying | 1.5 l | S
 Salt and pepper | taste | S
 - Dough | 60 | Mix the flour, yeast, sugar and 1 tsp salt with the milk and butter and knead until smooth. Rise until doubled.
-- Filling | 15 | Brown the beef with the onion, add the rice, broth and allspice and simmer until dry. Season well and cool.
+- Filling | 15 | Brown the beef with the onion, add the rice, broth and allspice and simmer until dry. Season well and cool. Make sure no pink is left in the meat (71°C).
 - Shape | 15 | Divide the dough into 16, flatten each into an oval, fill, fold and pinch tightly closed. Rest seam-side down for 15 minutes.
 - Fry | 15 | Fry in batches at 175°C (350°F), turning, until deep golden. Drain. Serve with mustard and ketchup.
 
@@ -735,7 +735,7 @@ Beef broth | 1/2 cup | P
 Egg | 1 | D
 Salt and pepper | taste | S
 - Pastry | 30 | Mix the flour, turmeric, curry powder and 1 tsp salt, rub in the butter and add the water to make a dough. Chill.
-- Filling | 15 | Brown the beef with the onion, green onions, minced scotch bonnet (wear gloves) and garlic. Add the thyme, allspice, breadcrumbs and broth and cook until thick. Season and cool.
+- Filling | 15 | Brown the beef with the onion, green onions, minced scotch bonnet (wear gloves) and garlic. Add the thyme, allspice, breadcrumbs and broth and cook until thick. Season and cool. Make sure no pink is left in the meat (71°C).
 - Shape | | Heat the oven to 200°C (400°F). Roll the pastry and cut 8 rounds about 15 cm (6 in). Fill, fold and crimp with a fork.
 - Bake | 25 | Brush with beaten egg and bake until golden.
 
@@ -770,4 +770,4 @@ Salt and pepper | taste | S
 - Filling | | Mix the sausage meat with the grated onion, breadcrumbs, herbs, mustard, salt and pepper.
 - Roll | | Heat the oven to 200°C (400°F). Cut each pastry sheet in half lengthwise. Lay a log of filling down each strip, brush the edge with egg, roll over and press to seal, seam down.
 - Cut | | Brush with egg, sprinkle with sesame seeds and cut into 5 cm (2 in) pieces. Cut a small slit in each.
-- Bake | 25 | Bake on a lined sheet pan until puffed and deep golden.
+- Bake | 25 | Bake on a lined sheet pan until puffed and deep golden. Make sure no pink is left in the sausage (71°C).

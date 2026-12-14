@@ -2,7 +2,7 @@
 palak-paneer | keeps 3 ; freezes ; ahead 2 @2: Blanch and blend the spinach and refrigerate ; ahead 3 @1: Cook the rice, cool it quickly and refrigerate
 lamb-vindaloo | keeps 5 ; freezes ; twice ; window 4-24h @1-2: Make the vindaloo paste and coat the lamb, then refrigerate
 crunchwrap-supreme | keeps 1 ; ahead 3 @1: Cook the taco beef and refrigerate
-carne-asada-burritos | keeps 3 ; freezes ; window 2-24h @1: Make the citrus marinade and turn the steak in it, then refrigerate
+carne-asada-burritos | keeps 3 ; freezes ; window 2-12h @1: Make the citrus marinade and turn the steak in it, then refrigerate
 double-bacon-cheeseburgers | keeps 1 ; ahead 3 @1: Cook the bacon ; ahead 1 @2: Shape the patties and refrigerate between sheets of parchment
 buffalo-chicken-pizza | keeps 2 ; window 8-24h: If the pizza dough is frozen, move it to the fridge to thaw, in an oiled bag
 gyudon-beef-rice-bowl | keeps 2 ; ahead 1: Slice the beef and onion thinly

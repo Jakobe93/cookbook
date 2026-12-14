@@ -52,7 +52,7 @@ Feta | 100 g | D
 Olive oil | 6 tbsp | S
 Salt | taste | S
 - Potatoes | 45 | Heat the oven to 220°C (425°F). Toss potato wedges with 3 tbsp oil, the juice of one lemon, the broth, 2 garlic cloves, 1 tsp oregano and salt. Roast, turning once, until golden and the liquid is absorbed.
-- Marinate | 20 | Toss the cubed chicken with 2 tbsp oil, the juice of one lemon, 2 garlic cloves, 2 tsp oregano and salt.
+- Marinate | 20 | Toss the cubed chicken with 2 tbsp oil, the juice of one lemon, 2 garlic cloves, 2 tsp oregano and salt. 20 minutes works; 2 hours or more in the fridge (up to a day) gives the best flavour.
 - Grill | 10 | Thread onto skewers and grill or broil until charred and cooked through.
 - Plate | | Mix the yogurt with grated cucumber and the last garlic clove. Serve the skewers with the potatoes, tzatziki and a Greek salad of tomato, onion, feta, oil and lemon.
 
@@ -72,7 +72,7 @@ Green onions | 4 | V
 Nori sheets | 2 | P
 Sesame oil | 1 tbsp | P
 - Jammy eggs | 7 | Boil the eggs for 6 1/2 minutes, then cool in ice water and peel. Soak in 2 tbsp soy sauce while you cook.
-- Broth | 20 | Brown the ground pork with the garlic and ginger in the sesame oil. Add the broth and simmer, then whisk in the soy milk, miso, tahini and the rest of the soy sauce. Keep below a boil so it stays creamy.
+- Broth | 20 | Brown the ground pork with the garlic and ginger in the sesame oil. Add the broth and simmer, then whisk in the soy milk, miso, tahini and the rest of the soy sauce. Keep below a boil so it stays creamy. Make sure no pink is left in the meat (71°C).
 - Pork | 5 | Sear the sliced pork in a hot pan until caramelised.
 - Noodles | 2 | Cook the noodles as the package says and divide among bowls.
 - Serve | | Ladle over the broth and top with pork, halved eggs, green onions and nori.
@@ -90,7 +90,7 @@ Carrots | 2 | V
 Blue cheese or ranch dressing | 1/2 cup | P
 Salt | 1 tsp | S
 - Dry | | Pat the wings very dry and toss with the baking powder and salt. This is what makes oven wings crisp.
-- Bake | 45 | Bake on a rack at 220°C (425°F), flipping halfway, until deep golden and crisp.
+- Bake | 45 | Bake on a rack at 220°C (425°F), flipping halfway, until deep golden and crisp. The chicken is done at 74°C, with no pink left.
 - Sauces | 3 | Buffalo: melt 2 tbsp butter into the hot sauce. Honey garlic: simmer the honey, tamari, garlic and the rest of the butter until syrupy.
 - Toss | | Toss half the wings in each sauce. Serve with celery, carrot sticks and dressing.
 
@@ -112,7 +112,7 @@ Vegetable oil | 3 tbsp | S
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
 - Marinate | 10 | Cube the chicken and toss with 1 tbsp soy sauce and 1 tbsp cornstarch.
 - Sauce | | Mix the rest of the soy sauce and cornstarch with the vinegar, sugar, hoisin and 3 tbsp water.
-- Stir-fry | 6 | Fry the chilies and peppercorns in the oil until darkened, then the chicken until cooked, then the garlic, ginger and green onion pieces.
+- Stir-fry | 6 | Fry the chilies and peppercorns in the oil until darkened, then the chicken until cooked, then the garlic, ginger and green onion pieces. The chicken is done at 74°C, with no pink left.
 - Finish | 1 | Add the sauce and peanuts and toss until glossy. Serve with rice.
 
 # chicken-katsu-curry | 4 | Medium
@@ -170,7 +170,7 @@ Fresh cilantro | 2 tbsp | V
 Salt | taste | S
 - Base | 10 | Cook the finely chopped onion in the butter until soft and golden, then the garlic, ginger and spices for a minute.
 - Chicken | 8 | Add the cubed chicken and cook until it loses its pink colour.
-- Simmer | 15 | Stir in the ground almonds, yogurt and 1/2 cup water and simmer gently until the chicken is cooked. Add the cream and season.
+- Simmer | 15 | Stir in the ground almonds, yogurt and 1/2 cup water and simmer gently until the chicken is cooked. Add the cream and season. The chicken is done at 74°C, with no pink left.
 - Serve | 15 | Cook the rice and serve with the korma and cilantro.
 
 # loaded-nachos-supreme | 4 | Easy
@@ -187,7 +187,7 @@ Black olives, sliced | 1/4 cup | P
 Sour cream | 1/2 cup | D
 Guacamole | 1 cup | V
 Salsa | 1/2 cup | P
-- Beef | 8 | Brown the beef, drain and add the taco seasoning and 1/4 cup water. Warm the beans.
+- Beef | 8 | Brown the beef, drain and add the taco seasoning and 1/4 cup water. Warm the beans. Make sure no pink is left in the meat (71°C).
 - Layer | | Heat the oven to 200°C (400°F). Spread half the chips on a sheet pan, add dollops of beans, half the beef and half the cheese. Repeat.
 - Bake | 10 | Bake until the cheese is melted and bubbling.
 - Top | | Scatter with tomatoes, jalapeños, green onions and olives. Serve with sour cream, guacamole and salsa.
@@ -210,8 +210,8 @@ Vegan mayonnaise | 1/4 cup | P
 Sriracha | 1 tbsp | P
 Vegetable oil | 1 tbsp | S
 - Pickles | 20 | Cut the carrots and daikon into matchsticks and toss with the vinegar, sugar and a pinch of salt.
-- Marinate | 15 | Mix the minced lemongrass, garlic, fish sauce and brown sugar with the pork.
-- Cook | 6 | Sear the pork in the oil in a very hot pan until caramelised.
+- Marinate | 15 | Mix the minced lemongrass, garlic, fish sauce and brown sugar with the pork. 15 minutes works; 1 hour or more in the fridge (up to a day) gives the best flavour.
+- Cook | 6 | Sear the pork in the oil in a very hot pan until caramelised. The pork is done when no pink is left (71°C).
 - Build | | Split and toast the baguettes. Spread with sriracha mayo and fill with pork, drained pickles, cucumber, cilantro and jalapeño.
 
 # spicy-crispy-chicken-sandwich | 4 | Medium
@@ -229,7 +229,7 @@ Mayonnaise | 1/3 cup | P
 Shredded lettuce | 1 cup | V
 Vegetable oil for frying | 1 l | S
 Salt | taste | S
-- Brine | 30 | Soak the chicken in the buttermilk, hot sauce and salt.
+- Brine | 30 | Soak the chicken in the buttermilk, hot sauce and salt. 30 minutes works; 2 hours or more in the fridge (up to a day) gives the best flavour.
 - Dredge | | Mix the flour with 1 tsp each cayenne and paprika, the garlic powder and salt. Drizzle in a few spoonfuls of the buttermilk to make craggy bits, then coat the chicken well.
 - Fry | 12 | Fry at 175°C (350°F) until deep golden and 80°C inside.
 - Spicy oil | | Whisk 3 tbsp of the hot frying oil with the rest of the cayenne and paprika and the brown sugar, and brush over the chicken.
@@ -338,7 +338,7 @@ Plain yogurt | 1/2 cup | D
 Lemon | 1 | V
 Vegetable oil for frying | 1 l | S
 Salt | taste | S
-- Marinate | 15 | Cut the chicken into strips and toss with the garlic, ginger, spices, half the lemon juice and salt.
+- Marinate | 15 | Cut the chicken into strips and toss with the garlic, ginger, spices, half the lemon juice and salt. 15 minutes works; 2 hours or more in the fridge (up to a day) gives the best flavour.
 - Batter | | Stir in the chickpea and rice flours with just enough water to make a thick coating batter.
 - Fry | 10 | Fry in batches at 180°C (350°F) until crisp, golden and cooked through.
 - Chutney | | Blend the mint, cilantro, chili, yogurt, the rest of the lemon juice and salt until smooth. Serve with the pakora.
@@ -461,7 +461,7 @@ Smoked paprika | 1 tsp | P
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Potatoes | 20 | Heat the oven to 220°C (425°F). Toss the diced potatoes with the oil, paprika and salt on a sheet pan and roast.
-- Sausage | 10 | Add the sliced sausages, pepper and onion and roast until browned.
+- Sausage | 10 | Add the sliced sausages, pepper and onion and roast until browned. Make sure no pink is left in the sausage (71°C).
 - Eggs | 10 | Make 8 wells, crack in the eggs, sprinkle with cheese and bake until the whites are set.
 - Serve | | Top with green onions. Leftovers keep 3 days.
 
@@ -561,7 +561,7 @@ White pepper | 1/4 tsp | P
 Fried shallots | 1/4 cup | P
 Water | 500 ml | S
 Salt | taste | S
-- Simmer | 50 | Rinse the rice and simmer with the broth, water, the chicken and a few slices of ginger, stirring now and then, until the rice breaks down into a silky porridge.
+- Simmer | 50 | Rinse the rice and simmer with the broth, water, the chicken and a few slices of ginger, stirring now and then, until the rice breaks down into a silky porridge. The chicken is done at 74°C, with no pink left.
 - Chicken | 2 | Lift out the chicken, shred it and stir it back in. Season with salt and white pepper.
 - Toppings | | Cut the rest of the ginger into fine matchsticks and slice the green onions.
 - Serve | | Top bowls with ginger, green onions, fried shallots, tamari and sesame oil.
@@ -577,7 +577,7 @@ Cheddar, shredded | 200 g | D
 Dry mustard | 1/2 tsp | P
 Butter | 1 tbsp | D
 Salt and pepper | taste | S
-- Sausage | 10 | Heat the oven to 180°C (350°F). Brown the sausage with the onion and pepper. Drain.
+- Sausage | 10 | Heat the oven to 180°C (350°F). Brown the sausage with the onion and pepper. Drain. Make sure no pink is left in the sausage (71°C).
 - Layer | | Butter a 23 x 33 cm (9 x 13 in) dish. Spread in the hash browns, then the sausage and most of the cheese.
 - Custard | | Whisk the eggs, milk, mustard, salt and pepper and pour over. Top with the rest of the cheese.
 - Bake | 50 | Bake until set in the middle and golden. Rest 10 minutes before cutting.

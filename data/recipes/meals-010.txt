@@ -11,7 +11,7 @@ Fresh basil | 2 tbsp | V
 Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
 - Hollow | | Heat the oven to 200°C (400°F). Halve the zucchini lengthwise and scoop out the middles, leaving a 1 cm wall. Chop the scooped flesh.
-- Filling | 10 | Brown the turkey with the onion, garlic and chopped zucchini in the oil. Add the seasoning and 1 cup marinara.
+- Filling | 10 | Brown the turkey with the onion, garlic and chopped zucchini in the oil. Add the seasoning and 1 cup marinara. Make sure no pink is left in the meat (74°C).
 - Bake | 20 | Set the boats in a dish over the rest of the sauce, fill them, top with the cheeses and bake until the zucchini is tender and the cheese bubbles.
 - Serve | | Scatter with basil.
 
@@ -65,7 +65,7 @@ English cucumber | 1/2 | V
 Tomatoes | 2 | V
 Olive oil | 3 tbsp | S
 Salt and pepper | taste | S
-- Marinate | 20 | Cube the pork and toss with the oil, the juice of one lemon, 3 garlic cloves, oregano, salt and pepper.
+- Marinate | 20 | Cube the pork and toss with the oil, the juice of one lemon, 3 garlic cloves, oregano, salt and pepper. 20 minutes works; 2 hours or more in the fridge (up to a day) gives the best flavour.
 - Skewer | | Thread onto skewers with chunks of red onion.
 - Grill | 10 | Grill or broil, turning, until charred and {pork} inside.
 - Serve | | Mix the yogurt with grated cucumber and the last garlic clove. Serve the skewers with tzatziki, sliced tomatoes and lemon wedges.
@@ -86,7 +86,7 @@ Fresh cilantro | 1/4 cup | V
 Lime | 1 | V
 Olive oil | 1 tbsp | S
 - Base | 6 | Cook the onion and pepper in the oil until soft, then the garlic and cumin.
-- Simmer | 20 | Add the enchilada sauce, broth and chicken and simmer until cooked. Shred the chicken.
+- Simmer | 20 | Add the enchilada sauce, broth and chicken and simmer until cooked. Shred the chicken. The chicken is done at 74°C, with no pink left.
 - Finish | 5 | Return the chicken with the rinsed beans and corn and heat through. Add lime juice.
 - Serve | | Top with cheese, a spoonful of yogurt and cilantro.
 
@@ -120,7 +120,7 @@ Fresh cilantro | 1/4 cup | V
 Roasted peanuts | 1/4 cup | P
 Vegetable oil | 1 tbsp | S
 - Sauce | | Whisk the peanut butter, tamari, lime juice, vinegar, ginger, garlic, sriracha and warm water until smooth.
-- Chicken | 8 | Slice the chicken thinly and stir-fry in the oil until cooked.
+- Chicken | 8 | Slice the chicken thinly and stir-fry in the oil until cooked. The chicken is done at 74°C, with no pink left.
 - Zoodles | 2 | Add the spiralized zucchini, sliced pepper and grated carrot and toss for a minute or two until just warm.
 - Toss | | Toss with the sauce and top with cilantro and peanuts.
 
@@ -212,7 +212,7 @@ Olive oil | 4 tbsp | S
 Salt and pepper | taste | S
 - Lentils | 22 | Simmer the lentils in plenty of water until tender but holding their shape. Drain.
 - Dress | | Whisk the mustard, vinegar, 3 tbsp oil, salt and pepper. Toss with the warm lentils and the finely diced shallot, carrot, celery and parsley.
-- Trout | 6 | Season the trout and cook skin-side down in the rest of the oil until crisp, then flip briefly.
+- Trout | 6 | Season the trout and cook skin-side down in the rest of the oil until crisp, then flip briefly. The fish is done when it flakes easily (70°C).
 - Serve | | Serve the trout over the lentils with lemon wedges.
 
 # chicken-with-creamy-garlic-mushrooms | 4 | Easy
@@ -265,7 +265,7 @@ Cheddar, shredded | 100 g | D
 Salsa, no sugar added | 1/2 cup | P
 Olive oil | 2 tbsp | S
 Salt | taste | S
-- Steak | 8 | Rub the steak with the spices and salt and sear in 1 tbsp oil over high heat to medium-rare. Rest, then slice thinly.
+- Steak | 8 | Rub the steak with the spices and salt and sear in 1 tbsp oil over high heat, 3 to 4 minutes a side, to {red}. Rest, then slice thinly.
 - Peppers | 7 | Cook the sliced peppers and onion in the rest of the oil until charred and soft. Squeeze lime over.
 - Bowls | | Build bowls on chopped romaine with the steak, peppers, avocado, cheese, salsa and sour cream.
 
@@ -285,7 +285,7 @@ Beef broth | 500 ml | P
 Avocado | 1 | V
 Green onions | 3 | V
 Salt | taste | S
-- Brown | 10 | Brown the beef with the onion, pepper and celery. Add the garlic, spices and tomato paste for a minute.
+- Brown | 10 | Brown the beef with the onion, pepper and celery. Add the garlic, spices and tomato paste for a minute. Make sure no pink is left in the meat (71°C).
 - Simmer | 35 | Add the tomatoes and broth and simmer, stirring now and then, until thick.
 - Serve | | Season and top with diced avocado and green onions.
 
@@ -318,7 +318,7 @@ Dill pickles | 3 | P
 Shredded lettuce | 1 cup | V
 Salt and pepper | taste | S
 - Bacon | 8 | Heat the oven to 180°C (350°F). Cook the bacon until crisp and crumble it.
-- Beef | 10 | Brown the beef with the onion and garlic. Drain, then stir in the tomato paste, mustard, salt and pepper and spread in a baking dish.
+- Beef | 10 | Brown the beef with the onion and garlic. Drain, then stir in the tomato paste, mustard, salt and pepper and spread in a baking dish. Make sure no pink is left in the meat (71°C).
 - Custard | | Whisk the eggs and cream with half the cheese and pour over the beef. Top with the rest of the cheese and the bacon.
 - Bake | 25 | Bake until set and golden. Top with chopped pickles and lettuce.
 
@@ -333,7 +333,7 @@ Marinara sauce, no sugar added | 2 cup | P
 Mozzarella, shredded | 150 g | D
 Fresh basil | 2 tbsp | V
 Salt and pepper | taste | S
-- Meatballs | 18 | Heat the oven to 200°C (400°F). Mix the chicken, almond flour, half the parmesan, egg, garlic, seasoning, salt and pepper. Roll into 16 balls and bake.
+- Meatballs | 18 | Heat the oven to 200°C (400°F). Mix the chicken, almond flour, half the parmesan, egg, garlic, seasoning, salt and pepper. Roll into 16 balls and bake. Make sure no pink is left in the meat (74°C).
 - Sauce | | Spread the marinara in a baking dish, add the meatballs and cover with mozzarella and the rest of the parmesan.
 - Bake | 10 | Bake until bubbling and golden. Top with basil.
 
@@ -353,7 +353,7 @@ Fresh parsley | 2 tbsp | V
 Salt and pepper | taste | S
 - Chicken | 10 | Cube the chicken, season and brown in 1 tbsp butter. Set aside.
 - Vegetables | 6 | Cook the onion, celery, mushrooms and garlic in the rest of the butter until soft.
-- Sauce | 10 | Add the broth, cream, cream cheese and thyme and simmer until thick. Return the chicken with the green beans and cook until tender.
+- Sauce | 10 | Add the broth, cream, cream cheese and thyme and simmer until thick. Return the chicken with the green beans and cook until tender. The chicken is done at 74°C, with no pink left.
 - Serve | | Season and top with parsley.
 
 # shrimp-alfredo-with-broccoli | 4 | Easy
@@ -398,7 +398,7 @@ Butter lettuce | 2 | V
 English cucumber | 1/2 | V
 Kimchi | 1/2 cup | P
 Sesame seeds | 1 tsp | P
-- Beef | 8 | Brown the beef, then add the garlic and ginger, tamari, gochugaru, vinegar and sesame oil and cook until glazed.
+- Beef | 8 | Brown the beef, then add the garlic and ginger, tamari, gochugaru, vinegar and sesame oil and cook until glazed. Make sure no pink is left in the meat (71°C).
 - Wrap | | Spoon into lettuce cups and top with cucumber matchsticks, kimchi, green onions and sesame seeds.
 
 # spinach-and-feta-stuffed-pork-tenderloin | 4 | Medium
@@ -541,9 +541,9 @@ Butter | 2 tbsp | D
 Riced cauliflower | 700 g | V
 Fresh cilantro | 1/4 cup | V
 Salt | taste | S
-- Marinate | 15 | Toss the cubed chicken with the yogurt, half the spices, 1 garlic clove and salt.
+- Marinate | 15 | Toss the cubed chicken with the yogurt, half the spices, 1 garlic clove and salt. 15 minutes works; 4 hours or more in the fridge (up to a day) gives the best flavour.
 - Char | 10 | Broil the chicken until charred at the edges.
-- Sauce | 10 | Melt the butter, add the rest of the garlic, ginger and spices, then the tomato purée and cream. Simmer until thick and add the chicken.
+- Sauce | 10 | Melt the butter, add the rest of the garlic, ginger and spices, then the tomato purée and cream. Simmer until thick and add the chicken. The chicken is done at 74°C, with no pink left.
 - Cauliflower rice | 6 | Cook the riced cauliflower in a hot dry pan until tender and season. Serve the tikka over it with cilantro.
 
 # lasagna-stuffed-peppers | 4 | Easy
@@ -558,7 +558,7 @@ Dried Italian seasoning | 1 tsp | P
 Fresh basil | 2 tbsp | V
 Salt and pepper | taste | S
 - Peppers | | Heat the oven to 190°C (375°F). Halve and seed the peppers.
-- Meat sauce | 10 | Brown the beef with the garlic, drain and add the marinara and seasoning.
+- Meat sauce | 10 | Brown the beef with the garlic, drain and add the marinara and seasoning. Make sure no pink is left in the meat (71°C).
 - Layer | | Fill each pepper with a layer of ricotta, then meat sauce, then mozzarella and parmesan.
 - Bake | 30 | Cover and bake for 20 minutes, then uncover until golden. Top with basil.
 

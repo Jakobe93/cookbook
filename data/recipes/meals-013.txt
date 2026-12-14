@@ -36,7 +36,7 @@ Onions | 2 | V
 Basmati rice | 1 1/2 cup | P
 Vegetable oil | 3 tbsp | S
 Salt | taste | S
-- Paste | 15 | Soak the chilies in hot water. Toast the whole spices, then blend with the chilies, garlic, ginger, turmeric, vinegar, sugar and salt into a paste.
+- Paste | 15 | Soak the chilies in hot water. Toast the whole spices, then blend with the chilies, garlic, ginger, turmeric, vinegar, sugar and salt into a paste. 15 minutes works; 4 hours or more in the fridge (up to a day) gives the best flavour.
 - Marinate | 60 | Coat the lamb in the paste for at least an hour.
 - Cook | 10 | Fry the sliced onions in the oil until deep golden.
 - Braise | 60 | Add the lamb and paste, fry for 5 minutes, then add 1 cup water. Cover and simmer until the lamb is tender. Cook the rice meanwhile.
@@ -52,7 +52,7 @@ Shredded lettuce | 1 1/2 cup | V
 Tomatoes | 2 | V
 Monterey Jack, shredded | 100 g | D
 Vegetable oil | 1 tbsp | S
-- Beef | 8 | Brown the beef, drain and add the taco seasoning and 1/4 cup water.
+- Beef | 8 | Brown the beef, drain and add the taco seasoning and 1/4 cup water. Make sure no pink is left in the meat (71°C).
 - Build | | In the centre of each large tortilla, layer beef, cheese sauce, a tostada (or small tortilla), sour cream, lettuce, tomato and shredded cheese.
 - Fold | | Fold the edges of the big tortilla up over the filling in pleats until it's closed.
 - Crisp | 6 | Cook seam-side down in the oil over medium until golden, then flip and crisp the other side.
@@ -73,7 +73,7 @@ Pico de gallo | 1 cup | V
 Guacamole | 1/2 cup | V
 Vegetable oil | 2 tbsp | S
 Salt | taste | S
-- Marinate | 30 | Mix the orange and lime juice, garlic, spices, half the cilantro, the oil and salt. Turn the steak in it.
+- Marinate | 30 | Mix the orange and lime juice, garlic, spices, half the cilantro, the oil and salt. Turn the steak in it. 30 minutes works; 2 hours or more in the fridge (up to 12 hours; the citrus softens it after that) gives the best flavour.
 - Rice | 15 | Cook the rice with 2 cups water and stir in the rest of the cilantro and a squeeze of lime.
 - Grill | 8 | Grill or sear the steak over high heat to medium. Rest and chop.
 - Roll | | Warm the tortillas and fill with rice, warm beans, steak, cheese, pico and guacamole. Roll tightly and toast seam-side down.
@@ -92,7 +92,7 @@ Mayonnaise | 1/4 cup | P
 Salt and pepper | taste | S
 - Bacon | 8 | Cook the bacon until crisp.
 - Patties | | Shape the beef into 8 thin patties, slightly wider than the buns, with a dimple in the middle. Season well.
-- Cook | 6 | Sear in a very hot pan or grill, 2 to 3 minutes a side, adding cheese at the end.
+- Cook | 6 | Sear in a very hot pan or grill, 2 to 3 minutes a side, adding cheese at the end. Make sure no pink is left in the meat (71°C).
 - Stack | | Toast the buns and stack two patties with bacon, onion, pickles, lettuce, tomato, ketchup and mayo.
 
 # buffalo-chicken-pizza | 4 | Easy
@@ -157,9 +157,9 @@ Lemon | 1 | V
 Shredded cabbage | 2 cup | V
 Jasmine rice | 1 1/2 cup | P
 Vegetable oil for frying | 1 l | S
-- Marinate | 20 | Cut the chicken into large bite-size pieces and toss with the soy sauce, sake, ginger and garlic.
+- Marinate | 20 | Cut the chicken into large bite-size pieces and toss with the soy sauce, sake, ginger and garlic. 20 minutes works; 1 hour or more in the fridge (up to 12 hours) gives the best flavour.
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
-- Fry | 10 | Toss the chicken in the starch and fry at 170°C (340°F) until pale golden. Rest 3 minutes, then fry again at 190°C (375°F) for a minute until very crisp.
+- Fry | 10 | Toss the chicken in the starch and fry at 170°C (340°F) until pale golden. Rest 3 minutes, then fry again at 190°C (375°F) for a minute until very crisp. The chicken is done at 74°C, with no pink left.
 - Serve | | Serve with lemon wedges, mayo, shredded cabbage and rice.
 
 # chicken-doner-kebab | 4 | Medium
@@ -177,7 +177,7 @@ Tomatoes | 2 | V
 Red onion | 1/2 | V
 Chili sauce | 1/4 cup | P
 Salt | taste | S
-- Marinate | 30 | Mix half the yogurt with 3 garlic cloves, the spices, lemon juice and salt. Coat the chicken.
+- Marinate | 30 | Mix half the yogurt with 3 garlic cloves, the spices, lemon juice and salt. Coat the chicken. 30 minutes works; 4 hours or more in the fridge (up to a day) gives the best flavour.
 - Roast | 35 | Stack the thighs tightly on a skewer or in a loaf pan and roast at 220°C (425°F) until charred and cooked through. Shave thin slices off.
 - Garlic sauce | | Mix the rest of the yogurt with the last garlic cloves, grated, and salt.
 - Build | | Warm the flatbreads and fill with chicken, cabbage, tomato, onion, garlic sauce and chili sauce.
@@ -196,7 +196,7 @@ Red onion | 1/2 | V
 Fresh cilantro | 2 tbsp | V
 Salt | taste | S
 - Sauce | 8 | Melt the butter with the garlic and ginger, add the passata and half the garam masala and simmer, then stir in the cream. Season.
-- Chicken | 8 | Toss the diced chicken with the rest of the garam masala and salt and cook until browned. Stir into half the sauce.
+- Chicken | 8 | Toss the diced chicken with the rest of the garam masala and salt and cook until browned. Stir into half the sauce. The chicken is done at 74°C, with no pink left.
 - Assemble | | Heat the oven to 250°C (475°F) with a pan inside. Stretch the dough, spread with the plain sauce, add cheese, the saucy chicken and sliced onion.
 - Bake | 12 | Bake until blistered and bubbling. Top with cilantro.
 
@@ -268,7 +268,7 @@ Ground turmeric | 1/2 tsp | P
 Olive oil | 1/3 cup | S
 Salt | taste | S
 - Sauce | | Blend the chilies, roasted pepper, garlic, juice of one lemon, paprika, oregano, vinegar, oil and salt until smooth.
-- Marinate | 30 | Rub half the sauce over the chicken.
+- Marinate | 30 | Rub half the sauce over the chicken. 30 minutes works; 4 hours or more in the fridge (up to a day) gives the best flavour.
 - Roast | 45 | Roast at 220°C (425°F), basting once, until charred and the thigh reaches 82°C.
 - Rice | 20 | Soften the onion in a little oil, add the rice and turmeric, then 2 1/4 cups water and salt. Cover and cook, adding the peas at the end. Serve with the chicken, the rest of the sauce and lemon.
 
@@ -414,7 +414,7 @@ Butter, melted | 1/3 cup | D
 Maple syrup | 1/2 cup | P
 Vegetable oil for frying | 1 l | S
 Salt | taste | S
-- Brine | 30 | Soak the chicken in 1 cup buttermilk, the hot sauce and salt.
+- Brine | 30 | Soak the chicken in 1 cup buttermilk, the hot sauce and salt. 30 minutes works; 2 hours or more in the fridge (up to a day) gives the best flavour.
 - Waffles | 20 | Mix 1 cup flour, the cornmeal, baking powder, sugar and salt. Whisk in 1 1/2 cups buttermilk, the eggs and butter. Cook in a hot waffle iron until crisp. Keep warm in the oven.
 - Fry | 12 | Dredge the chicken in the rest of the flour mixed with the paprika, garlic powder and salt and fry at 175°C (350°F) until golden and 80°C inside.
 - Serve | | Set the chicken on the waffles and drizzle with maple syrup mixed with a dash of hot sauce.
@@ -659,7 +659,7 @@ Frozen hash browns, thawed | 1 cup | F
 Green onions | 2 | V
 Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
-- Sausage | 6 | Heat the oven to 230°C (450°F). Brown the sausage, breaking it up.
+- Sausage | 6 | Heat the oven to 230°C (450°F). Brown the sausage, breaking it up. Make sure no pink is left in the sausage (71°C).
 - Base | | Stretch the dough on an oiled pan and brush with oil. Scatter with the cheeses, hash browns and sausage, leaving 4 gaps.
 - Bake | 6 | Bake until the crust starts to set.
 - Eggs | 8 | Crack an egg into each gap, season and bake until the whites set. Top with green onions.
@@ -675,7 +675,7 @@ Black pepper | 1 tsp | P
 Salt | 1 tsp | S
 - Biscuits | | Heat the oven to 220°C (425°F). Mix 2 cups flour, baking powder and salt, rub in the butter until pea-sized, then stir in the buttermilk. Pat out, fold over twice, pat to 2.5 cm (1 in) thick and cut out 8 biscuits.
 - Bake | 14 | Bake close together until tall and golden.
-- Gravy | 12 | Brown the sausage, breaking it up. Sprinkle in the rest of the flour and stir for a minute, then whisk in the milk and simmer until thick. Season with lots of pepper.
+- Gravy | 12 | Brown the sausage, breaking it up. Sprinkle in the rest of the flour and stir for a minute, then whisk in the milk and simmer until thick. Season with lots of pepper. Make sure no pink is left in the sausage (71°C).
 - Serve | | Split the biscuits and smother with gravy.
 
 # breakfast-burrito-bowls | 4 | Easy

@@ -11,7 +11,7 @@ Fresh thyme | 3 | V
 Kale | 2 cup | V
 Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
-- Brown | 8 | Brown the sausages in the oil, then slice them thickly.
+- Brown | 8 | Brown the sausages in the oil, then slice them thickly. Make sure no pink is left in the sausage (71°C).
 - Base | 8 | Cook the onion, carrots and celery in the fat until soft, then the garlic.
 - Simmer | 30 | Add the tomatoes, broth, rinsed beans, thyme and sausages and simmer until thick, mashing some beans for body.
 - Finish | 3 | Stir in the kale until wilted and season.
@@ -50,7 +50,7 @@ Sesame oil | 1 tsp | P
 Jasmine rice | 1 1/2 cup | P
 Vegetable oil | 1 tbsp | S
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
-- Turkey | 7 | Brown the turkey in the oil, breaking it up. Add the garlic and ginger.
+- Turkey | 7 | Brown the turkey in the oil, breaking it up. Add the garlic and ginger. Make sure no pink is left in the meat (74°C).
 - Veg | 5 | Add the vegetables and a splash of water, cover and cook until crisp-tender.
 - Sauce | 1 | Stir in the soy sauce, hoisin and sesame oil. Serve over rice.
 
@@ -249,7 +249,7 @@ Dried thyme | 1 tsp | P
 Bay leaf | 1 | P
 Frozen green beans | 1 cup | F
 Salt and pepper | taste | S
-- Brown | 8 | Brown the beef with the onion and drain. Add the garlic and tomato paste.
+- Brown | 8 | Brown the beef with the onion and drain. Add the garlic and tomato paste. Make sure no pink is left in the meat (71°C).
 - Simmer | 30 | Add the diced carrots, celery and potatoes, the tomatoes, broth, thyme and bay leaf and simmer until the vegetables are tender.
 - Finish | 5 | Add the green beans and cook until tender. Season.
 
@@ -264,7 +264,7 @@ Mozzarella, shredded | 300 g | D
 Parmesan, grated | 30 g | D
 Dried oregano | 1 tsp | P
 - Pasta | 8 | Cook the pasta 2 minutes short of al dente. Heat the oven to 190°C (375°F).
-- Sauce | 8 | Brown the sausage, removed from its casings, then add the pepper and mushrooms until soft. Stir in the sauce.
+- Sauce | 8 | Brown the sausage, removed from its casings, then add the pepper and mushrooms until soft. Stir in the sauce. Make sure no pink is left in the sausage (71°C).
 - Assemble | | Toss the pasta with the sauce and half the mozzarella in a baking dish. Top with the rest of the cheese, the pepperoni and oregano.
 - Bake | 20 | Bake until bubbling and the pepperoni crisps.
 
@@ -299,7 +299,7 @@ Salt and pepper | taste | S
 - Spaetzle dough | 10 | Mix 2 cups flour, 4 eggs, the milk, nutmeg and 1 tsp salt into a thick, sticky batter. Rest 10 minutes.
 - Spaetzle | 6 | Push the batter through a colander or the large holes of a grater into boiling salted water. When they float, scoop them out. Toss in 2 tbsp butter in a hot pan until golden.
 - Schnitzel | | Pound the chops very thin. Season, then coat in the rest of the flour, the 2 beaten eggs left and breadcrumbs.
-- Fry | 6 | Shallow-fry in the oil and the last of the butter, swirling, until puffed and golden, about 2 minutes a side.
+- Fry | 6 | Shallow-fry in the oil and the last of the butter, swirling, until puffed and golden, about 2 minutes a side. The pork is done when no pink is left (71°C).
 - Serve | | Serve with the spaetzle, lemon wedges and parsley.
 
 # chicken-alfredo-bake | 6 | Easy
@@ -315,7 +315,7 @@ Mozzarella, shredded | 200 g | D
 Broccoli | 1 | V
 Salt and pepper | taste | S
 - Pasta | 8 | Cook the pasta 2 minutes short of al dente, adding the broccoli florets for the last 2 minutes. Heat the oven to 190°C (375°F).
-- Chicken | 10 | Season the cubed chicken and cook in 1 tbsp butter until done.
+- Chicken | 10 | Season the cubed chicken and cook in 1 tbsp butter until done. The chicken is done at 74°C, with no pink left.
 - Sauce | 6 | Melt the rest of the butter with the garlic, stir in the flour, then whisk in the milk and cream until thick. Stir in the parmesan.
 - Bake | 20 | Combine everything in a baking dish, top with mozzarella and bake until bubbling and golden.
 
@@ -329,7 +329,7 @@ Tomato | 1 | V
 Shredded lettuce | 1 cup | V
 Sour cream | 1/2 cup | D
 Vegetable oil | 1 tbsp | S
-- Beef | 8 | Brown the beef, drain and stir in the taco seasoning and 1/4 cup water. Heat the oven to 200°C (400°F).
+- Beef | 8 | Brown the beef, drain and stir in the taco seasoning and 1/4 cup water. Heat the oven to 200°C (400°F). Make sure no pink is left in the meat (71°C).
 - Cups | 5 | Brush the tortillas with oil and press into a 12-cup muffin tin. Bake until just crisp.
 - Fill | 8 | Fill each cup with beans, beef and cheese and bake until melted.
 - Top | | Top with lettuce, tomato and sour cream.
@@ -348,7 +348,7 @@ Soy sauce | 1 tbsp | P
 Cornstarch | 1 tbsp | P
 Long-grain rice | 1 1/2 cup | P
 Salt and pepper | taste | S
-- Meatballs | 18 | Heat the oven to 200°C (400°F). Mix the beef, breadcrumbs, egg, grated onion, salt and pepper, roll into 24 balls and bake until cooked.
+- Meatballs | 18 | Heat the oven to 200°C (400°F). Mix the beef, breadcrumbs, egg, grated onion, salt and pepper, roll into 24 balls and bake until cooked. Make sure no pink is left in the meat (71°C).
 - Rice | 15 | Cook the rice with 2 1/2 cups water, covered, until tender.
 - Sauce | 5 | Simmer the pineapple juice, ketchup, sugar, vinegar and soy sauce. Thicken with the cornstarch mixed in a little water, then add the pineapple and chunked pepper.
 - Toss | 3 | Add the meatballs and simmer until glazed. Serve over rice.
@@ -394,7 +394,7 @@ Worcestershire sauce, gluten-free | 1 tbsp | P
 Cheddar, shredded | 200 g | D
 Frozen tater tots, gluten-free | 900 g | F
 Salt and pepper | taste | S
-- Beef | 10 | Heat the oven to 200°C (400°F). Brown the beef with the onion and garlic and drain.
+- Beef | 10 | Heat the oven to 200°C (400°F). Brown the beef with the onion and garlic and drain. Make sure no pink is left in the meat (71°C).
 - Gravy | 5 | Add the butter, then the broth and milk whisked with the cornstarch, and the Worcestershire. Simmer until thick. Stir in the vegetables and season.
 - Layer | | Spread in a 23 x 33 cm (9 x 13 in) dish, top with most of the cheese and line the tots up on top in rows.
 - Bake | 30 | Bake until the tots are crisp. Sprinkle with the rest of the cheese for the last 5 minutes.
@@ -413,7 +413,7 @@ Cornstarch | 1 tsp | P
 Jasmine rice | 1 1/2 cup | P
 Broccoli | 1 | V
 Sesame seeds | 1 tsp | P
-- Meatballs | 18 | Heat the oven to 200°C (400°F). Mix the chicken, panko, egg, half the green onions, garlic and ginger. With wet hands, roll 20 meatballs and bake.
+- Meatballs | 18 | Heat the oven to 200°C (400°F). Mix the chicken, panko, egg, half the green onions, garlic and ginger. With wet hands, roll 20 meatballs and bake. Make sure no pink is left in the meat (74°C).
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender. Steam the broccoli.
 - Teriyaki | 3 | Simmer the soy sauce, mirin and sugar, then thicken with the cornstarch mixed in a little water.
 - Toss | | Toss the meatballs in the sauce, top with sesame seeds and the rest of the green onions and serve with rice and broccoli.
@@ -452,7 +452,7 @@ Parmesan, grated | 60 g | D
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Soffritto | 8 | Cook the finely chopped onion, carrot and celery in the oil until soft.
-- Meat | 10 | Add the meats and cook until browned, then the garlic and tomato paste. Add the milk and simmer until it disappears (this makes it tender).
+- Meat | 10 | Add the meats and cook until browned, then the garlic and tomato paste. Add the milk and simmer until it disappears (this makes it tender). Make sure no pink is left in the meat (71°C).
 - Simmer | 40 | Add the tomatoes, broth and bay leaf and simmer gently, stirring now and then, until rich and thick.
 - Pasta | 10 | Cook the spaghetti, toss with the sauce and a splash of pasta water and top with parmesan.
 
@@ -469,7 +469,7 @@ Egg | 1 | D
 Fresh parsley | 2 tbsp | V
 Salt and pepper | taste | S
 - Shells | 9 | Cook the shells until just tender and rinse in cold water. Heat the oven to 190°C (375°F).
-- Meat sauce | 10 | Brown the beef with the onion and garlic, drain and add the marinara.
+- Meat sauce | 10 | Brown the beef with the onion and garlic, drain and add the marinara. Make sure no pink is left in the meat (71°C).
 - Fill | | Mix the ricotta, egg, half the mozzarella, the parmesan, parsley, salt and pepper and fill the shells.
 - Bake | 30 | Spread half the meat sauce in a dish, add the shells, cover with the rest of the sauce and mozzarella and bake covered for 20 minutes, then uncovered until bubbling.
 
@@ -502,7 +502,7 @@ Salt and pepper | taste | S
 - Base | 5 | Heat the oven to 190°C (375°F). Cook the onion and garlic in the butter until soft.
 - Sauce | 3 | Whisk the broth, milk and cornstarch, add to the pan and bring to a simmer. Stir in half the cheese.
 - Assemble | | Spread the rice in a 23 x 33 cm (9 x 13 in) dish, lay the cubed chicken and broccoli florets on top, season and pour the sauce over.
-- Bake | 45 | Cover tightly and bake until the rice is tender. Uncover, add the rest of the cheese and bake until melted.
+- Bake | 45 | Cover tightly and bake until the rice is tender. Uncover, add the rest of the cheese and bake until melted. The chicken is done at 74°C, with no pink left.
 
 # crispy-cod-burgers-with-tartar-sauce | 4 | Easy
 Cod fillets | 4 | M
@@ -534,7 +534,7 @@ Small flour or corn tortillas | 10 | B
 Cheddar, shredded | 250 g | D
 Sour cream | 1/2 cup | D
 Green onions | 3 | V
-- Filling | 10 | Heat the oven to 190°C (375°F). Brown the beef with the onion, drain and stir in the taco seasoning, rinsed beans, corn and a third of the sauce.
+- Filling | 10 | Heat the oven to 190°C (375°F). Brown the beef with the onion, drain and stir in the taco seasoning, rinsed beans, corn and a third of the sauce. Make sure no pink is left in the meat (71°C).
 - Layer | | Spread a little sauce in a dish, then layer tortillas, filling, sauce and cheese, twice.
 - Bake | 25 | Cover and bake for 15 minutes, then uncover and bake until bubbling.
 - Serve | | Top with sour cream and green onions.
@@ -585,7 +585,7 @@ Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
 - Base | 6 | Cook the onion, carrots and celery in the oil until soft. Add the garlic.
 - Chicken | 20 | Add the broth and chicken and simmer until cooked. Shred the chicken.
-- Orzo | 8 | Add the orzo and simmer until tender. Return the chicken.
+- Orzo | 8 | Add the orzo and simmer until tender. Return the chicken. The chicken is done at 74°C, with no pink left.
 - Avgolemono | 2 | Whisk the eggs with the lemon juice, then slowly whisk in two ladles of hot broth. Stir back into the pot off the heat so it turns silky. Season and add dill.
 
 # grilled-tilapia-with-mango-salsa | 4 | Easy
@@ -620,7 +620,7 @@ Monterey Jack, shredded | 100 g | D
 Fresh cilantro | 2 tbsp | V
 Olive oil | 1 tbsp | S
 Salt | taste | S
-- Turkey | 8 | Brown the turkey with the onion in the oil. Add the garlic and spices.
+- Turkey | 8 | Brown the turkey with the onion in the oil. Add the garlic and spices. Make sure no pink is left in the meat (74°C).
 - Vegetables | 8 | Add the diced zucchini, pepper and tomatoes and simmer until the zucchini is tender.
 - Melt | 2 | Top with cheese, cover until melted and scatter with cilantro.
 
@@ -654,7 +654,7 @@ English cucumber | 1 | V
 Cherry tomatoes | 250 g | V
 Lemon | 1 | V
 Salt and pepper | taste | S
-- Meatballs | 18 | Heat the oven to 200°C (400°F). Mix the turkey, half the feta, spinach, 2 garlic cloves, oregano, crumbs, egg, salt and pepper. Roll 20 meatballs and bake.
+- Meatballs | 18 | Heat the oven to 200°C (400°F). Mix the turkey, half the feta, spinach, 2 garlic cloves, oregano, crumbs, egg, salt and pepper. Roll 20 meatballs and bake. Make sure no pink is left in the meat (74°C).
 - Orzo | 9 | Cook the orzo and toss with lemon juice.
 - Tzatziki | | Mix the yogurt with grated cucumber, the last garlic clove and salt.
 - Bowls | | Serve meatballs over orzo with tomatoes, the rest of the cucumber, feta and tzatziki.
@@ -675,7 +675,7 @@ Fresh basil and cilantro | 1 cup | V
 Limes | 2 | V
 Jalapeño | 1 | V
 - Char | 6 | Halve the onion and ginger and char in a dry pan. Toast the spices.
-- Broth | 25 | Simmer the broth with the onion, ginger, spices, fish sauce, sugar and chicken until the chicken is cooked. Lift out the chicken and shred it. Strain the broth.
+- Broth | 25 | Simmer the broth with the onion, ginger, spices, fish sauce, sugar and chicken until the chicken is cooked. Lift out the chicken and shred it. Strain the broth. The chicken is done at 74°C, with no pink left.
 - Noodles | 5 | Cook the noodles and divide among bowls.
 - Serve | | Top with chicken, ladle over the hot broth and serve with sprouts, herbs, lime and sliced jalapeño.
 
@@ -691,7 +691,7 @@ Snap peas | 300 g | V
 Jasmine rice | 1 1/2 cup | P
 Green onions | 2 | V
 Vegetable oil | 1 tbsp | S
-- Marinate | 10 | Mix the soy sauce, ginger, garlic, vinegar and honey and turn the tuna in half of it.
+- Marinate | 10 | Mix the soy sauce, ginger, garlic, vinegar and honey and turn the tuna in half of it. 10 minutes works; up to 1 hour in the fridge, no longer, or the vinegar starts to firm the fish.
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
 - Sear | 3 | Sear the tuna in the oil in a smoking-hot pan, 1 to 2 minutes a side, leaving the middle pink.
 - Serve | 3 | Stir-fry the snap peas quickly. Slice the tuna, drizzle with the rest of the marinade and sprinkle with sesame seeds and green onions.
@@ -764,7 +764,7 @@ Fresh mint | 2 tbsp | V
 Fresh parsley | 2 tbsp | V
 Olive oil | 2 tbsp | S
 Salt | taste | S
-- Marinate | 20 | Mix 1/2 cup yogurt with half the lemon juice, 2 garlic cloves, the spices, oil and salt. Toss with the cubed chicken.
+- Marinate | 20 | Mix 1/2 cup yogurt with half the lemon juice, 2 garlic cloves, the spices, oil and salt. Toss with the cubed chicken. 20 minutes works; 2 hours or more in the fridge (up to a day) gives the best flavour.
 - Skewer | | Thread the chicken onto skewers with chunks of onion and pepper.
 - Grill | 12 | Grill or broil, turning, until charred and cooked through.
 - Herb yogurt | | Mix the rest of the yogurt with the herbs, the last garlic clove, the rest of the lemon juice and salt. Serve with the kebabs.

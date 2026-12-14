@@ -593,7 +593,7 @@ Lemon | 1 | V
 Asparagus | 450 g | V
 Olive oil | 4 tbsp | S
 Salt and pepper | taste | S
-- Marinate | 15 | Rub the chops with 2 tbsp oil, 2 grated garlic cloves, chopped rosemary, salt and pepper.
+- Marinate | 15 | Rub the chops with 2 tbsp oil, 2 grated garlic cloves, chopped rosemary, salt and pepper. 15 minutes works; 1 hour or more in the fridge (up to a day) gives the best flavour.
 - Gremolata | | Finely chop the mint, parsley and last garlic clove and mix with the lemon zest, a squeeze of juice and 1 tbsp oil.
 - Sear | 6 | Sear the chops in a very hot pan or on the grill, 2 to 3 minutes a side, to {red}.
 - Asparagus | 5 | Cook the asparagus in the last of the oil until bright and tender. Serve with the chops and gremolata.

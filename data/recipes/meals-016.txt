@@ -44,7 +44,7 @@ Lemon | 1 | V
 Mango chutney | 1/4 cup | P
 Romaine lettuce | 1/2 | V
 Salt | taste | S
-- Marinate | 15 | Toss the chicken with 1/4 cup yogurt, the tikka paste, lemon juice and salt.
+- Marinate | 15 | Toss the chicken with 1/4 cup yogurt, the tikka paste, lemon juice and salt. 15 minutes works; 2 hours or more in the fridge (up to a day) gives the best flavour.
 - Cook | 12 | Grill or broil until charred and cooked through. Slice.
 - Raita | | Mix the rest of the yogurt with grated cucumber, mint and salt.
 - Wrap | | Warm the naan and fill with lettuce, chicken, sliced onion, raita, chutney and cilantro.
@@ -156,7 +156,7 @@ Lemon | 1 | V
 Vegetable oil for frying | 1 l | S
 Salt | taste | S
 - Batter | | Whisk 3/4 cup flour, the baking powder and salt with the cold sparkling water until just smooth.
-- Fry | 6 | Cut the fish into bun-size pieces, dust with the rest of the flour, dip in batter and fry at 180°C (350°F) until golden and crisp.
+- Fry | 6 | Cut the fish into bun-size pieces, dust with the rest of the flour, dip in batter and fry at 180°C (350°F) until golden and crisp. The fish is done when it flakes easily (70°C).
 - Build | | Toast the buns and fill with the fish, a slice of cheese, lettuce, tartar sauce and a squeeze of lemon.
 
 # shrimp-po-boys | 4 | Medium
@@ -175,7 +175,7 @@ Lemon | 1/2 | V
 Vegetable oil for frying | 1 l | S
 - Remoulade | | Mix the mayonnaise, hot sauce, a little Cajun seasoning and lemon juice.
 - Coat | | Toss the shrimp in the buttermilk, then in the cornmeal and flour mixed with the rest of the Cajun seasoning.
-- Fry | 4 | Fry at 180°C (350°F) in batches until golden and crisp.
+- Fry | 4 | Fry at 180°C (350°F) in batches until golden and crisp. The shrimp are done when pink and opaque.
 - Build | | Split and toast the bread, spread with remoulade and pile with lettuce, tomato, pickles and shrimp.
 
 # crab-salad-rolls | 4 | Easy
@@ -293,7 +293,7 @@ Provolone slices | 4 | D
 Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
 - Onions | 25 | Cook the sliced onions in the butter over medium-low, stirring often, until deep golden. Add the sugar and balsamic for the last few minutes.
-- Steak | 8 | Season and sear the steak in the oil to medium-rare. Rest, then slice thinly.
+- Steak | 8 | Season and sear the steak in the oil over high heat, 3 to 4 minutes a side, to {red}. Rest, then slice thinly.
 - Build | 2 | Toast the rolls and spread with horseradish mayo. Layer steak, provolone (melt it under the broiler if you like), onions and arugula.
 
 # peanut-butter-banana-wraps | 2 | Easy
@@ -460,7 +460,7 @@ Tortilla chips, gluten-free | 2 cup | P
 Salsa | 1/2 cup | P
 Sour cream | 1/2 cup | D
 Lime | 1 | V
-- Beef | 8 | Brown the beef, drain, add the taco seasoning and 1/4 cup water and simmer until saucy.
+- Beef | 8 | Brown the beef, drain, add the taco seasoning and 1/4 cup water and simmer until saucy. Make sure no pink is left in the meat (71°C).
 - Dressing | | Mix the salsa, sour cream and lime juice.
 - Assemble | | Toss the chopped romaine with the beans, thawed corn, tomatoes and avocado. Top with the beef, cheese and crushed chips and drizzle with the dressing.
 
@@ -494,7 +494,7 @@ Fresh mint | 1/2 cup | V
 Fresh cilantro | 1/2 cup | V
 Roasted peanuts | 1/4 cup | P
 Vegetable oil | 1 tbsp | S
-- Steak | 8 | Season the steak with a little fish sauce and sear in the oil over high heat to medium-rare. Rest, then slice thinly.
+- Steak | 8 | Season the steak with a little fish sauce and sear in the oil over high heat, 3 to 4 minutes a side, to {red}. Rest, then slice thinly.
 - Dressing | | Stir the rest of the fish sauce, lime juice, sugar, minced chilies and garlic until the sugar dissolves.
 - Toss | | Toss the greens, sliced cucumber, tomatoes, onion and herbs with the steak and dressing. Top with peanuts.
 

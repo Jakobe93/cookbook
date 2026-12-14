@@ -196,7 +196,7 @@ Soy sauce | 3 tbsp | P
 Oyster sauce | 1 tbsp | P
 Sesame oil | 1 tsp | P
 Vegetable oil | 3 tbsp | S
-- Chicken | 7 | Dice the chicken and stir-fry in 1 tbsp oil over high heat until browned and cooked. Set aside.
+- Chicken | 7 | Dice the chicken and stir-fry in 1 tbsp oil over high heat until browned and cooked. Set aside. The chicken is done at 74°C, with no pink left.
 - Eggs | 1 | Scramble the eggs in a little oil and set aside.
 - Rice | 6 | Fry the onion, garlic and vegetables in the rest of the oil, then add the rice and fry until hot and slightly crisp.
 - Finish | 1 | Return the chicken and egg with the sauces and toss. Top with green onions.
@@ -265,7 +265,7 @@ Dried dill | 1 tsp | P
 Brown sugar | 1 tbsp | P
 Water | 250 ml | S
 Salt and pepper | taste | S
-- Brown | 8 | Heat the oven to 180°C (350°F). Brown the beef with the onion and garlic and drain.
+- Brown | 8 | Heat the oven to 180°C (350°F). Brown the beef with the onion and garlic and drain. Make sure no pink is left in the meat (71°C).
 - Mix | | Stir in the rice, paprika, dill, salt and pepper. Mix the tomato sauce, diced tomatoes, sugar and water (the raw rice needs it).
 - Layer | | Layer half the chopped cabbage, half the beef and half the sauce in a large baking dish, then repeat.
 - Bake | 60 | Cover tightly and bake until the rice and cabbage are tender; if the rice is still firm, give it 10 to 15 minutes more. Rest for 10 minutes before serving.
@@ -360,7 +360,7 @@ Dried thyme | 1 tsp | P
 Frozen puff pastry sheet | 1 | F
 Egg | 1 | D
 Salt and pepper | taste | S
-- Poach | 15 | Simmer the chicken in the broth until cooked. Shred it and keep the broth. Heat the oven to 200°C (400°F).
+- Poach | 15 | Simmer the chicken in the broth until cooked. Shred it and keep the broth. Heat the oven to 200°C (400°F). The chicken is done at 74°C, with no pink left.
 - Filling | 8 | Cook the diced onion, carrots and celery in the butter until soft. Stir in the flour, then whisk in the broth and milk until thick.
 - Combine | | Stir in the chicken, peas, thyme, salt and pepper and pour into a baking dish.
 - Bake | 30 | Lay the pastry over, brush with beaten egg and cut a few slits. Bake until puffed and deep golden.
@@ -397,7 +397,7 @@ Milk | 1/2 cup | D
 Cheddar, shredded | 100 g | D
 Salt and pepper | taste | S
 - Potatoes | 20 | Boil the peeled potatoes in salted water until tender. Mash with the butter and milk and season.
-- Filling | 15 | Brown the meat with the onion and carrots. Stir in the tomato paste, broth, Worcestershire and thyme, thicken with the cornstarch mixed in a little water, then add the peas.
+- Filling | 15 | Brown the meat with the onion and carrots. Stir in the tomato paste, broth, Worcestershire and thyme, thicken with the cornstarch mixed in a little water, then add the peas. Make sure no pink is left in the meat (71°C).
 - Assemble | | Heat the oven to 200°C (400°F). Spread the filling in a baking dish, top with the mash and sprinkle with cheese.
 - Bake | 25 | Bake until golden and bubbling at the edges.
 
@@ -413,7 +413,7 @@ Garlic | 2 cloves | V
 Dried Italian seasoning | 1 tsp | P
 Salt | taste | S
 - Pasta | 8 | Cook the pasta for 2 minutes less than the package says. Drain. Heat the oven to 190°C (375°F).
-- Sauce | 10 | Brown the beef with the garlic, drain and add the marinara and seasoning.
+- Sauce | 10 | Brown the beef with the garlic, drain and add the marinara and seasoning. Make sure no pink is left in the meat (71°C).
 - Layer | | Mix the ricotta, egg and half the parmesan. Toss the pasta with the meat sauce, layer with the ricotta and half the mozzarella in a baking dish, and top with the rest of the cheese.
 - Bake | 25 | Bake until bubbling and browned on top.
 
@@ -459,7 +459,7 @@ Coleslaw mix | 3 cup | V
 Mayonnaise | 1/4 cup | P
 Dill pickle slices | 1/2 cup | P
 Salt | taste | S
-- Simmer | 25 | Season the chicken with paprika and salt and simmer in a covered pan over medium-low with half the BBQ sauce and 1/2 cup water until it shreds easily with a fork, about 25 minutes.
+- Simmer | 25 | Season the chicken with paprika and salt and simmer in a covered pan over medium-low with half the BBQ sauce and 1/2 cup water until it shreds easily with a fork, about 25 minutes. The chicken is done at 74°C, with no pink left.
 - Shred | 3 | Shred the chicken with two forks and stir in the rest of the sauce and the vinegar.
 - Slaw | | Toss the coleslaw mix with the mayonnaise and a pinch of salt.
 - Build | | Pile the chicken onto toasted buns with slaw and pickles.

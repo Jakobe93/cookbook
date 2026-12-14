@@ -595,7 +595,7 @@ Chicken broth | 3 cup | P
 Green onions | 3 | V
 Vegetable oil | 1 tbsp | S
 Salt | taste | S
-- Brown | 8 | Brown the pork and livers in the oil until crusty.
+- Brown | 8 | Brown the pork and livers in the oil until crusty. Make sure no pink is left in the meat (71°C).
 - Vegetables | 6 | Add the onion, pepper and celery and cook until soft, then the garlic and Cajun seasoning.
 - Cook | 20 | Stir in the rice and broth, boil, cover and simmer until tender.
 - Finish | 5 | Rest covered, fluff and fold in the green onions.

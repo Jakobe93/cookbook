@@ -25,7 +25,7 @@ Green bell pepper | 1/2 | V
 Mushrooms | 100 g | V
 Dried oregano | 1 tsp | P
 - Cauliflower | 6 | Heat the oven to 200°C (400°F). Steam the cauliflower until just tender and drain well.
-- Sausage | 8 | Brown the sausage with the pepper and mushrooms and drain.
+- Sausage | 8 | Brown the sausage with the pepper and mushrooms and drain. Make sure no pink is left in the sausage (71°C).
 - Layer | | Mix the cauliflower with the cream cheese and half the sauce and spread in a baking dish. Top with the sausage, the rest of the sauce, the cheeses, pepperoni and oregano.
 - Bake | 20 | Bake until bubbling and the pepperoni crisps.
 
@@ -42,8 +42,8 @@ Red pepper flakes | 1/2 tsp | P
 Olive oil | 2/3 cup | S
 Salt and pepper | taste | S
 - Chimichurri | | Chop the herbs and garlic and mix with the vinegar, pepper flakes, most of the oil and salt.
-- Marinate | 20 | Cube the steak and toss with 3 tbsp of the chimichurri. Cut the vegetables into chunks and toss with the rest of the oil, salt and pepper.
-- Grill | 10 | Thread onto skewers and grill over high heat, turning, until the beef is medium-rare and the vegetables charred.
+- Marinate | 20 | Cube the steak and toss with 3 tbsp of the chimichurri. Cut the vegetables into chunks and toss with the rest of the oil, salt and pepper. 20 minutes works; 2 hours or more in the fridge (up to a day) gives the best flavour.
+- Grill | 10 | Thread onto skewers and grill over high heat, turning, until the vegetables are charred and the beef reaches {redfinal}.
 - Serve | | Spoon the rest of the chimichurri over.
 
 # garlic-butter-pork-chops-with-green-beans | 4 | Easy
@@ -118,7 +118,7 @@ Pepperoni slices | 60 g | M
 Green bell pepper | 1/2 | V
 Mushrooms | 75 g | V
 Salt and pepper | taste | S
-- Crust | 15 | Heat the oven to 220°C (425°F). Mix the beef, egg, parmesan, garlic powder, seasoning, salt and pepper and press into a thin round on a lined pan. Bake until cooked, then pour off the fat.
+- Crust | 15 | Heat the oven to 220°C (425°F). Mix the beef, egg, parmesan, garlic powder, seasoning, salt and pepper and press into a thin round on a lined pan. Bake until cooked, then pour off the fat. Make sure no pink is left in the meat (71°C).
 - Top | | Spread with sauce and top with cheese, pepperoni and vegetables.
 - Bake | 10 | Bake until bubbling. Slice into wedges.
 
@@ -135,7 +135,7 @@ Green onions | 2 | V
 Sesame seeds | 1 tsp | P
 Vegetable oil | 1 tbsp | S
 - Noodles | 6 | Rinse the shirataki well under running water, then dry-fry them in a hot pan for a few minutes to remove moisture and odour.
-- Chicken | 6 | Stir-fry the sliced chicken in the oil until cooked.
+- Chicken | 6 | Stir-fry the sliced chicken in the oil until cooked. The chicken is done at 74°C, with no pink left.
 - Vegetables | 3 | Add the broccoli, pepper, garlic and ginger and stir-fry until crisp-tender.
 - Toss | | Add the noodles, tamari and sesame oil and toss. Top with green onions and sesame seeds.
 
@@ -178,7 +178,7 @@ Avocado oil | 2 tbsp | S
 Salt | taste | S
 - Brown | 10 | Brown the sliced sausage and cubed chicken in the oil. Set aside.
 - Trinity | 8 | Cook the onion, pepper and celery until soft and well browned (this replaces the roux's flavour). Add the garlic and Cajun seasoning.
-- Simmer | 30 | Add the tomatoes, broth, bay leaves, sliced okra, sausage and chicken and simmer. Sprinkle in the xanthan gum while stirring if you want it thicker.
+- Simmer | 30 | Add the tomatoes, broth, bay leaves, sliced okra, sausage and chicken and simmer. Sprinkle in the xanthan gum while stirring if you want it thicker. The chicken is done at 74°C, with no pink left.
 - Shrimp | 4 | Add the shrimp and cook until pink. Season and top with green onions. Serve over cauliflower rice.
 
 # cabbage-rolls-with-cauliflower-rice | 6 | Medium
@@ -211,7 +211,7 @@ Lemon | 1/2 | V
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Blue cheese butter | | Mash the butter with the blue cheese, chives and grated garlic.
-- Sear | 6 | Season the steak well and sear in 1 tbsp oil over very high heat, 2 to 3 minutes a side for medium-rare. Rest.
+- Sear | 6 | Season the steak well and sear in 1 tbsp oil over very high heat, 2 to 3 minutes a side, to {red}. Rest.
 - Serve | | Slice thinly against the grain, top with blue cheese butter and serve with arugula and tomatoes dressed with lemon and the rest of the oil.
 
 # keto-chicken-marsala | 4 | Easy
@@ -226,7 +226,7 @@ Butter | 2 tbsp | D
 Fresh parsley | 2 tbsp | V
 Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
-- Cutlets | 6 | Halve the breasts horizontally and pound thin. Season and sear in the oil until golden and cooked. Set aside.
+- Cutlets | 6 | Halve the breasts horizontally and pound thin. Season and sear in the oil until golden and cooked through (74°C). Set aside.
 - Mushrooms | 6 | Brown the mushrooms in the butter, then add the shallot and garlic.
 - Sauce | 6 | Add the Marsala and reduce, then the broth and cream and simmer until thick.
 - Finish | | Return the chicken and top with parsley. (A splash of Marsala adds a little sugar; skip it for strict keto.)
@@ -256,7 +256,7 @@ Ground cumin | 1/2 tsp | P
 Fresh parsley | 2 tbsp | V
 Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
-- Beef | 8 | Brown the beef with the onion in the oil. Add the garlic and spices.
+- Beef | 8 | Brown the beef with the onion in the oil. Add the garlic and spices. Make sure no pink is left in the meat (71°C).
 - Zucchini | 8 | Add the diced zucchini and tomatoes and cook until the zucchini is tender. Season and add parsley.
 
 # caprese-stuffed-chicken | 4 | Easy
@@ -283,7 +283,7 @@ Fresh parsley | 2 tbsp | V
 Green beans | 400 g | V
 Salt and pepper | taste | S
 - Beans | 5 | Steam the green beans until crisp-tender.
-- Trout | 6 | Season the trout, dust with almond flour and fry in 2 tbsp butter until golden, about 2 to 3 minutes a side.
+- Trout | 6 | Season the trout, dust with almond flour and fry in 2 tbsp butter until golden, about 2 to 3 minutes a side. The fish is done when it flakes easily (70°C).
 - Almonds | 2 | Melt the rest of the butter, add the almonds and cook until golden and nutty. Add the lemon juice and parsley.
 - Serve | | Spoon the almond butter over the trout and beans.
 
@@ -726,7 +726,7 @@ Jasmine rice | 1 1/2 cup | P
 Vegetable oil | 1 tbsp | S
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
 - Paste | 2 | Fry the curry paste in the oil with a few spoonfuls of coconut cream.
-- Simmer | 20 | Add the chicken, the rest of the coconut milk, 1/2 cup water, cubed potatoes, onion and carrot, fish sauce and sugar. Simmer until the potatoes are tender.
+- Simmer | 20 | Add the chicken, the rest of the coconut milk, 1/2 cup water, cubed potatoes, onion and carrot, fish sauce and sugar. Simmer until the potatoes are tender. The chicken is done at 74°C, with no pink left.
 - Finish | | Add lime juice and cilantro. Serve with rice.
 
 # korean-bbq-short-ribs-galbi | 4 | Medium
@@ -761,7 +761,7 @@ Fresh rosemary | 2 | V
 Dry white wine | 1/2 cup | P
 Olive oil | 1/3 cup | S
 Salt and pepper | taste | S
-- Marinate | 60 | Cut slits in the lamb and push in slivers of garlic. Rub with oil, the juice of one lemon, oregano, salt and pepper.
+- Marinate | 60 | Cut slits in the lamb and push in slivers of garlic. Rub with oil, the juice of one lemon, oregano, salt and pepper. 60 minutes works; 4 hours or more in the fridge (up to a day) gives the best flavour.
 - Pack | | Heat the oven to 160°C (325°F). Put the potato wedges, onion, pepper and tomato in a roasting pan with the rest of the garlic, rosemary, the second lemon's juice and the wine. Set the lamb on top.
 - Slow roast | 180 | Seal tightly with two layers of parchment and foil and roast until the lamb falls off the bone.
 - Brown | 20 | Uncover, raise the oven to 200°C (400°F) and roast until browned.
@@ -801,5 +801,5 @@ Fresh parsley | 2 tbsp | V
 Salt and pepper | taste | S
 - Sear | 10 | Season the chicken and cook gently in the butter until lightly golden, not brown. Set aside.
 - Vegetables | 6 | Cook the onion, mushrooms, carrots and garlic until soft.
-- Braise | 30 | Add the wine, broth and thyme, return the chicken, cover and simmer until tender.
+- Braise | 30 | Add the wine, broth and thyme, return the chicken, cover and simmer until tender. The chicken is done at 74°C, with no pink left.
 - Finish | 3 | Whisk the cornstarch, cream and egg yolk, stir into the sauce off the boil and heat gently until thick and silky. Add lemon juice, season and top with parsley.

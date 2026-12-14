@@ -145,7 +145,7 @@ Frozen deep-dish pie crusts (or a double crust) | 2 | F
 Egg | 1 | D
 Salt and pepper | taste | S
 - Potato | 15 | Boil the peeled potato until tender, then mash.
-- Filling | 25 | Cook the meats with the onion and garlic, breaking them up. Add the spices, savory, broth, salt and pepper and simmer until most of the liquid is gone. Stir in the mashed potato and cool.
+- Filling | 25 | Cook the meats with the onion and garlic, breaking them up. Add the spices, savory, broth, salt and pepper and simmer until most of the liquid is gone. Stir in the mashed potato and cool. Make sure no pink is left in the meat (71°C).
 - Assemble | | Heat the oven to 200°C (400°F). Fill one crust, top with the second, crimp the edges and cut steam vents. Brush with beaten egg.
 - Bake | 40 | Bake until deep golden. Rest 15 minutes. Serve with ketchup or fruit chutney.
 
@@ -212,7 +212,7 @@ Roasted peanuts | 1/4 cup | P
 Vegetable oil | 1 tbsp | S
 - Noodles | 6 | Cook the noodles and drain.
 - Sauce | | Whisk the peanut butter, soy sauce, coconut milk, lime juice, sugar and curry powder.
-- Chicken | 8 | Stir-fry the sliced chicken in the oil until cooked, then add the pepper and snow peas for 2 minutes.
+- Chicken | 8 | Stir-fry the sliced chicken in the oil until cooked, then add the pepper and snow peas for 2 minutes. The chicken is done at 74°C, with no pink left.
 - Toss | 2 | Add the noodles and sauce and toss until coated. Top with green onions and peanuts.
 
 # gnocchi-sausage-skillet | 4 | Easy
@@ -226,7 +226,7 @@ Chicken broth | 1/2 cup | P
 Parmesan, grated | 40 g | D
 Mozzarella, shredded | 100 g | D
 Olive oil | 1 tbsp | S
-- Sausage | 6 | Brown the sausage, removed from its casings, in the oil. Add the onion and garlic.
+- Sausage | 6 | Brown the sausage, removed from its casings, in the oil. Add the onion and garlic. Make sure no pink is left in the sausage (71°C).
 - Gnocchi | 6 | Add the gnocchi straight from the pack, the tomatoes and broth. Cover and simmer until the gnocchi are tender.
 - Finish | 3 | Stir in the spinach and parmesan, top with mozzarella, cover until melted.
 
@@ -262,7 +262,7 @@ Baby bok choy | 3 | V
 Vegetable oil | 1/4 cup | S
 Salt | 1/2 tsp | S
 - Ginger-scallion oil | 2 | Finely chop the green onions and grate 2 tbsp ginger into a heatproof bowl with the salt. Heat the oil until shimmering and pour over. It will sizzle.
-- Pork | 7 | Brown the pork in a pan with a spoonful of the oil, then add the soy sauce, oyster sauce, vinegar and sugar.
+- Pork | 7 | Brown the pork in a pan with a spoonful of the oil, then add the soy sauce, oyster sauce, vinegar and sugar. Make sure no pink is left in the meat (71°C).
 - Noodles | 4 | Cook the noodles, adding the halved bok choy for the last 2 minutes. Drain.
 - Toss | | Toss the noodles with the pork and most of the ginger-scallion oil and spoon the rest on top.
 
@@ -350,7 +350,7 @@ Snow peas | 150 g | V
 Green onions | 3 | V
 Vegetable oil | 2 tbsp | S
 - Noodles | 5 | Cook the noodles, drain and toss with a little sesame oil.
-- Chicken | 6 | Stir-fry the sliced chicken in the oil until cooked.
+- Chicken | 6 | Stir-fry the sliced chicken in the oil until cooked. The chicken is done at 74°C, with no pink left.
 - Veg | 3 | Add the garlic, carrot, cabbage and snow peas and stir-fry until crisp-tender.
 - Toss | 2 | Add the noodles, soy sauce, oyster sauce, the rest of the sesame oil and sugar and toss until coated. Add the green onions.
 
@@ -378,7 +378,7 @@ Parmesan, grated | 50 g | D
 Olive oil | 2 tbsp | S
 Salt | taste | S
 - Pasta | 12 | Cook the orecchiette in salted water. Save a cup of the water.
-- Sausage | 7 | Brown the sausage, removed from its casings, in the oil, breaking it into small pieces.
+- Sausage | 7 | Brown the sausage, removed from its casings, in the oil, breaking it into small pieces. Make sure no pink is left in the sausage (71°C).
 - Kale | 4 | Add the garlic, pepper flakes and chopped kale with the broth and cook until wilted and tender.
 - Toss | | Toss in the pasta with a splash of pasta water, the lemon juice and parmesan until glossy.
 
@@ -504,7 +504,7 @@ Sugar | 1 tsp | P
 Vegetable oil | 2 tbsp | S
 - Sauce | | Stir the Worcestershire, soy sauce, ketchup, oyster sauce and sugar together.
 - Noodles | 3 | Loosen the noodles in boiling water and drain.
-- Stir-fry | 8 | Stir-fry the sliced chicken in the oil until cooked, then the onion, carrot and cabbage until just tender.
+- Stir-fry | 8 | Stir-fry the sliced chicken in the oil until cooked, then the onion, carrot and cabbage until just tender. The chicken is done at 74°C, with no pink left.
 - Toss | 2 | Add the noodles and sauce and toss until coated and slightly charred. Top with green onions.
 
 # sausage-tortellini-soup | 6 | Easy
@@ -520,7 +520,7 @@ Heavy cream | 1/2 cup | D
 Parmesan, grated | 40 g | D
 Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
-- Brown | 8 | Brown the sausage, removed from its casings, in the oil with the onion. Add the garlic.
+- Brown | 8 | Brown the sausage, removed from its casings, in the oil with the onion. Add the garlic. Make sure no pink is left in the sausage (71°C).
 - Simmer | 10 | Add the tomatoes, broth and seasoning and simmer.
 - Tortellini | 5 | Add the tortellini and cook until tender. Stir in the spinach and cream. Season and top with parmesan.
 
@@ -539,7 +539,7 @@ Green onions | 3 | V
 Jasmine rice | 1 1/2 cup | P
 Vegetable oil | 3 tbsp | S
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
-- Marinate | 10 | Toss the lamb with the soy sauce, cornstarch and ground cumin.
+- Marinate | 10 | Toss the lamb with the soy sauce, cornstarch and ground cumin. 10 minutes works; 1 hour or more in the fridge (up to 12 hours) gives the best flavour.
 - Sear | 4 | Sear the lamb in 2 tbsp oil over very high heat in batches until browned. Set aside.
 - Spice | 3 | Fry the cumin seeds, pepper flakes and Sichuan pepper in the rest of the oil for 20 seconds, add the sliced onion and garlic until just soft, then the lamb.
 - Finish | | Toss with the cilantro and green onions and serve with rice.
@@ -581,7 +581,7 @@ Fresh cilantro | 1/4 cup | V
 Vegetable oil | 3 tbsp | S
 Salt | taste | S
 - Base | 6 | Cook the onion and jalapeño in 1 tbsp oil until soft, then the garlic and spices.
-- Simmer | 20 | Add the tomatoes, broth and whole chicken breasts and simmer until the chicken is cooked. Shred it and return it with the beans and corn.
+- Simmer | 20 | Add the tomatoes, broth and whole chicken breasts and simmer until the chicken is cooked. Shred it and return it with the beans and corn. The chicken is done at 74°C, with no pink left.
 - Tortilla strips | 8 | Cut the tortillas into strips, toss with the rest of the oil and salt and bake at 200°C (400°F) until crisp.
 - Serve | | Add lime juice and season. Top bowls with tortilla strips, avocado and cilantro.
 
@@ -632,7 +632,7 @@ Yellow mustard | 1 tbsp | P
 Old cheddar, shredded | 200 g | D
 Dill pickles, chopped | 1/4 cup | P
 Salt and pepper | taste | S
-- Brown | 8 | Brown the beef with the onion in a deep skillet and drain. Add the garlic.
+- Brown | 8 | Brown the beef with the onion in a deep skillet and drain. Add the garlic. Make sure no pink is left in the meat (71°C).
 - Simmer | 12 | Add the macaroni, tomato sauce, broth, ketchup and mustard. Cover and simmer, stirring now and then, until the pasta is tender.
 - Cheese | 2 | Stir in most of the cheese, top with the rest and cover until melted. Scatter with pickles.
 
@@ -669,7 +669,7 @@ Beef broth | 500 ml | P
 Elbow macaroni | 250 g | P
 Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
-- Brown | 8 | Brown the beef with the onion and pepper in the oil. Add the garlic, paprika, caraway and tomato paste.
+- Brown | 8 | Brown the beef with the onion and pepper in the oil. Add the garlic, paprika, caraway and tomato paste. Make sure no pink is left in the meat (71°C).
 - Simmer | 15 | Add the tomatoes and broth and simmer.
 - Pasta | 12 | Stir in the macaroni and simmer, stirring often, until tender. Add water if it gets too thick. Season.
 

@@ -366,7 +366,7 @@ Sour cream | 1 cup | D
 Pickled jalapeños | 1/2 cup | P
 Black olives, sliced | 1/2 cup | P
 Green onions | 4 | V
-- Meat | 10 | Brown the beef, drain and add the taco seasoning and 1/3 cup water. Keep warm.
+- Meat | 10 | Brown the beef, drain and add the taco seasoning and 1/3 cup water. Keep warm. Make sure no pink is left in the meat (74°C).
 - Warm | 5 | Warm the queso and beans.
 - Set out | | Set out the chips with bowls of everything so guests build their own plates.
 
@@ -515,7 +515,7 @@ Carrot sticks | 2 cup | V
 Blue cheese dressing | 1 cup | P
 Salt | 1 tsp | S
 - Dry | | Pat the wings very dry and toss with the baking powder and salt.
-- Bake | 45 | Bake on racks at 220°C (425°F), flipping halfway, until crisp and golden.
+- Bake | 45 | Bake on racks at 220°C (425°F), flipping halfway, until crisp and golden. The chicken is done at 74°C, with no pink left.
 - Sauce | 2 | Melt the butter into the hot sauce and toss the wings in it.
 - Serve | | Pile on a platter with celery, carrots and dressing.
 
