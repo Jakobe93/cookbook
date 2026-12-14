@@ -51,3 +51,59 @@ src Downshiftology | https://downshiftology.com/recipes/parmesan-crisps/
 src Diet Doctor | https://dietdoctor.com/?p=645577
 fix Crisps bake 3-5 minutes, watched closely, not 6 (Downshiftology: 400°F, 3-5 minutes)
 ok  Mayo-based Caesar dressing with lemon, garlic, anchovy, Dijon and parmesan matches Diet Doctor
+
+# unstuffed-cabbage-roll-skillet
+src Belly Full | https://bellyfull.net/unstuffed-cabbage-rolls/
+src The Whole Cook | https://thewholecook.com/unstuffed-cabbage-skillet/
+fix Beef browned until no pink is left
+ok  500 g beef, half a cabbage, a 796 ml can of tomatoes and paprika, covered until the cabbage is tender (15 minutes; The Whole Cook: about 15 in all), matches both
+
+# lamb-kofta-with-tzatziki
+src RecipeTin Eats | https://recipetineats.com/turkish-lamb-kebab-koftas/
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/lamb-kofta/
+fix Cooked to 71°C, Health Canada's temperature for ground lamb, in 8-10 minutes (both: about 8 minutes, turning)
+ok  600 g lamb with grated, squeezed onion, garlic, cumin, coriander, cinnamon and parsley, with a yogurt-cucumber sauce, matches both
+
+# jalapeno-popper-chicken
+src Add a Pinch | https://addapinch.com/jalapeno-popper-chicken-recipe/
+src Food Faith Fitness | https://www.foodfaithfitness.com/jalapeno-popper-chicken/
+fix Bake 25 -> 25-35 minutes, to 74°C (Food Faith Fitness bakes 35-40 minutes at 350°F; whole breasts need longer than 25 under the topping)
+ok  Cream cheese, cheddar, diced jalapeño and bacon spread over seasoned breasts, matches both
+
+# cauliflower-crust-margherita-pizza
+src Ambitious Kitchen | https://www.ambitiouskitchen.com/how-to-make-cauliflower-pizza-crust/
+src Spend With Pennies | https://www.spendwithpennies.com/cauliflower-pizza-crust/
+ok  Riced cauliflower microwaved, cooled and squeezed very dry, bound with egg, mozzarella and parmesan, crust baked about 20 minutes at 220°C (425°F) then topped and baked 5-10 more, matches both
+
+# tuscan-salmon
+src Natasha's Kitchen | https://natashaskitchen.com/tuscan-salmon-recipe/
+src Salt & Lavender | https://www.saltandlavender.com/creamy-tuscan-salmon/
+fix Added sear times and 70°C when it goes back into the sauce (Salt & Lavender finishes the salmon in the sauce, as ours does)
+ok  1 cup cream, 1/3 cup sun-dried tomatoes, garlic, parmesan and spinach match Natasha's Kitchen exactly
+
+# bunless-mushroom-swiss-burgers
+src The Endless Meal | https://www.theendlessmeal.com/mushroom-swiss-burger/
+src RecipeTin Eats | https://www.recipetineats.com/wprm_print/swiss-mushroom-burgers
+ok  Mushrooms and onion cooked in butter until golden (The Endless Meal: about 10 minutes), 700 g beef in 4 patties cooked to 71°C with Swiss melted on top, matches The Endless Meal (1 1/2 lb beef, 8 oz cremini)
+
+# crispy-tofu-pad-thai
+src Smitten Kitchen | https://smittenkitchen.com/2018/04/crispy-tofu-pad-thai/
+src Minimalist Baker | https://minimalistbaker.com/wprm_print/easy-tofu-pad-thai
+ok  Rice noodles soaked in hot water about 10 minutes until pliable but firm, pressed tofu crisped and set aside, tamarind, sugar and soy-style sauce tossed through the noodles in a hot pan, matches Smitten Kitchen (5 oz noodles, 2 tbsp tamarind for 2; ours doubles it)
+
+# chickpea-shawarma-wraps
+src Minimalist Baker | https://minimalistbaker.com/chickpea-shawarma-sandwich/
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/chickpea-shawarma/
+fix Roast 20 -> 25-30 minutes, patted dry first and shaken halfway (Minimalist Baker: 400°F 25 minutes; Feel Good Foodie: 425°F 30-35)
+ok  Cumin, paprika, coriander and garlic on the chickpeas, tahini-lemon sauce, pita with lettuce, tomato, onion and pickles, matches both
+
+# black-bean-burgers
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/best-black-bean-burgers/
+src Cleveland Clinic | https://health.clevelandclinic.org/recipe-black-bean-oatmeal-burgers
+ok  Beans dried briefly in the oven first (Sally's: 325°F about 15 minutes), oats as the binder with a sauce for moisture, shaped and chilled, cooked until crisp on both sides, as both do; flax stands in for Sally's eggs to keep it vegan
+
+# mushroom-and-lentil-bolognese
+src Skinnytaste | https://www.skinnytaste.com/lentil-bolognese/
+src Veggie Inspired | https://www.veggieinspired.com/lentil-mushroom-healthy-bolognese/
+fix Simmer 25 -> 30-40 minutes, covered, with water added if it thickens before the lentils are tender (Skinnytaste: dry brown lentils take 35-40 minutes)
+ok  Finely chopped mushrooms cooked until browned, soffritto, tomato paste, a 796 ml can of crushed tomatoes, matches Veggie Inspired

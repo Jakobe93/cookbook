@@ -145,7 +145,7 @@ Dried dill | 1 tsp | P
 Apple cider vinegar | 1 tsp | P
 Sour cream | 1/3 cup | D
 Salt and pepper | taste | S
-- Brown | 8 | Brown the beef with the onion and drain. Add the garlic, paprika and tomato paste.
+- Brown | 8 | Brown the beef with the onion until no pink is left and drain. Add the garlic, paprika and tomato paste.
 - Cabbage | 15 | Add the chopped cabbage, tomatoes, dill and vinegar, cover and simmer until the cabbage is tender.
 - Serve | | Season and serve with a spoonful of sour cream.
 
@@ -165,7 +165,7 @@ Cherry tomatoes | 250 g | V
 Salt and pepper | taste | S
 - Kofta | | Grate the onion and squeeze out the juice. Mix with the lamb, 2 garlic cloves, spices, parsley, half the mint, salt and pepper. Shape into 12 long kofta on skewers.
 - Tzatziki | | Grate half the cucumber, squeeze dry and mix with the yogurt, the last garlic clove, the rest of the mint, lemon juice and salt.
-- Grill | 10 | Grill or broil, turning, until browned and cooked through.
+- Grill | 10 | Grill or broil, turning, until browned and 71°C inside, 8 to 10 minutes.
 - Serve | | Serve with tzatziki, the rest of the cucumber and the tomatoes.
 
 # jalapeno-popper-chicken | 4 | Easy
@@ -181,7 +181,7 @@ Salt and pepper | taste | S
 - Bacon | 8 | Heat the oven to 200°C (400°F). Cook the bacon until crisp and crumble it.
 - Filling | | Mix the cream cheese, half the cheddar, the finely diced jalapeños and half the bacon.
 - Assemble | | Season the chicken with the spices, salt and pepper and lay in an oiled baking dish. Spread the filling over each breast and top with the rest of the cheddar.
-- Bake | 25 | Bake until the chicken reaches 74°C and the top is golden. Sprinkle with the rest of the bacon.
+- Bake | 30 | Bake until the chicken reaches 74°C and the top is golden, 25 to 35 minutes depending on thickness. Sprinkle with the rest of the bacon.
 
 # cauliflower-crust-margherita-pizza | 2 | Medium
 Riced cauliflower | 500 g | V
@@ -210,9 +210,9 @@ Baby spinach | 100 g | V
 Dried Italian seasoning | 1 tsp | P
 Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
-- Sear | 8 | Season the salmon and sear in the oil until golden, then flip and cook until almost done. Set aside.
+- Sear | 8 | Season the salmon and sear in the oil until golden, 3 to 4 minutes, then flip and cook 2 to 3 minutes until almost done. Set aside.
 - Sauce | 5 | Melt the butter, cook the garlic and sun-dried tomatoes, then add the cream, parmesan and seasoning and simmer until thick.
-- Finish | 3 | Stir in the spinach until wilted, return the salmon and spoon the sauce over.
+- Finish | 3 | Stir in the spinach until wilted, return the salmon and spoon the sauce over until it flakes and reaches 70°C.
 
 # bunless-mushroom-swiss-burgers | 4 | Easy
 Lean ground beef | 700 g | M
@@ -265,7 +265,7 @@ Red onion | 1/4 | V
 Pickled turnips or dill pickles | 1/2 cup | P
 Olive oil | 2 tbsp | S
 Salt | taste | S
-- Roast | 20 | Heat the oven to 220°C (425°F). Toss the drained chickpeas with the oil, spices and salt and roast until crisp.
+- Roast | 25 | Heat the oven to 220°C (425°F). Pat the drained chickpeas dry, toss with the oil, spices and salt and roast, shaking the pan halfway, until crisp, 25 to 30 minutes.
 - Sauce | | Whisk the tahini with lemon juice, salt and enough water to drizzle.
 - Wrap | | Warm the flatbreads and fill with lettuce, tomato, onion, pickles, chickpeas and tahini sauce. Roll up tightly.
 
@@ -305,7 +305,7 @@ Spaghetti | 400 g | P
 Olive oil | 3 tbsp | S
 Salt and pepper | taste | S
 - Base | 10 | Cook the finely chopped onion, carrot and celery in the oil until soft. Add the finely chopped mushrooms and cook until their liquid is gone and they brown.
-- Simmer | 25 | Add the garlic and tomato paste, then the rinsed lentils, tomatoes, broth and oregano. Simmer until the lentils are tender and the sauce is thick.
+- Simmer | 35 | Add the garlic and tomato paste, then the rinsed lentils, tomatoes, broth and oregano. Cover and simmer, stirring now and then, until the lentils are tender and the sauce is thick, 30 to 40 minutes. Add a splash of water if it gets too thick before they're done.
 - Pasta | 10 | Cook the spaghetti in salted water, drain and toss with the sauce.
 
 # vegetable-coconut-curry | 4 | Easy
