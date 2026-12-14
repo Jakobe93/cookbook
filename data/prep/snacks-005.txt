@@ -1,0 +1,41 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+pistachio-date-balls | keeps 14 ; freezes 3
+homemade-taro-chips | keeps 3
+beet-chips | keeps 3
+garlic-parmesan-pretzels | keeps 14
+ranch-oyster-crackers | keeps 14
+sweet-and-spicy-pecans | keeps 14
+rosemary-roasted-cashews | keeps 14
+baked-wonton-chips | keeps 5 ; thaw: wonton wrappers
+crispy-roasted-lentils | keeps 3 ; ahead 3 @1: Cook and drain the lentils and refrigerate
+maple-granola-clusters | keeps 21
+honey-roasted-peanuts | keeps 14
+homemade-corn-nuts | keeps 14 ; window 8-24h @1: Soak the dried corn in plenty of water
+senbei-japanese-rice-crackers | keeps 7 ; ahead 2: Cook the short-grain rice
+peanut-butter-apple-sandwiches | keeps 0
+ham-and-cheese-pinwheels | keeps 2 ; window 1-24h @1-3: Roll the pinwheels, wrap and chill; slice before serving
+mini-corn-muffins | keeps 3 ; freezes 3
+homemade-veggie-tots | keeps 3 ; freezes 3 ; ahead 1 @1-3: Mix and shape the tots and refrigerate on the tray (or freeze)
+pizza-muffins | keeps 3 ; freezes 3
+frozen-banana-bites | keeps 30 ; window 1-720h @1-3: Dip the banana bites and freeze
+homemade-bear-shaped-graham-crackers | keeps 14 ; ahead 3 @1-2: Make the dough and refrigerate
+cinnamon-apple-rings | keeps 0
+chocolate-pretzel-rod-dippers | keeps 14
+bunny-bait-snack-mix | keeps 7
+mozzarella-stick-mummies | keeps 1 ; ahead 1 @1: Wrap the cheese sticks and refrigerate on the tray
+grazing-board | keeps 0 ; ahead 1: Wash the fruit, cut the vegetables and portion the dips
+homemade-maki-platter | keeps 0 ; ahead 1: Cut the cucumber and carrot into strips and mix the crab
+mediterranean-mezze-board | keeps 0
+bagel-and-lox-board | keeps 0 ; ahead 3: Hard-boil and peel the eggs
+loaded-hummus-platter | keeps 1
+tea-sandwich-platter | keeps 1 ; ahead 2 @1: Make the egg salad ; window 0-4h @2-3: Make and trim the sandwiches, cover with a damp towel and refrigerate
+relish-tray | keeps 3 ; window 1-24h @1-2: Arrange the tray, cover and chill
+italian-antipasto-platter | keeps 1 ; window 0-6h @1: Arrange the platter, cover and refrigerate (bring out 20 minutes before serving)
+halloween-mummy-dogs | keeps 2 ; ahead 1 @1: Wrap the hot dogs and refrigerate on the tray
+game-day-snack-stadium | keeps 0 ; ahead 1: Make the dips and cut the vegetables ; window 8-24h: Dry the wings, salt them and leave uncovered on a rack in the fridge
+crostini-bar | keeps 0 ; ahead 2 @1: Toast the crostini and keep them in a tin
+poutine-bar | keeps 1 ; ahead 3 @2: Make the gravy and refrigerate
+chocolate-chip-cookies | keeps 7 ; freezes 3 ; ahead 3 @1-2: Make the dough and refrigerate (the cookies bake up thicker and taste even better)
+oatmeal-raisin-cookies | keeps 7 ; freezes 3 ; ahead 3 @1-2: Make the dough and refrigerate
+peanut-butter-cookies | keeps 7 ; freezes 3 ; ahead 3 @1-2: Make the dough and refrigerate
+keto-peanut-butter-cookies | keeps 7 ; freezes 3

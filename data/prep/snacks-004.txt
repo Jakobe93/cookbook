@@ -1,0 +1,56 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+jalapeno-popper-dip | keeps 4 ; ahead 2 @1-2: Cook the bacon, mix the dip in the baking dish, cover and refrigerate; bake 10 minutes longer
+peanut-satay-dip-with-veggies | keeps 5 ; ahead 4 @1: Whisk the satay dip ; ahead 2: Cut the vegetables into sticks and keep them in water in the fridge
+ranch-dip-with-veggies | keeps 5 ; window 1-96h @1-2: Make the ranch dip and chill
+roasted-garlic-white-bean-hummus | keeps 5 ; ahead 5 @1: Roast the garlic and refrigerate
+mini-crab-cakes | keeps 2 ; freezes 2 ; ahead 1 @1-2: Mix, shape and coat the crab cakes and refrigerate ; ahead 3 @4: Make the caper sauce
+bacon-wrapped-scallops | keeps 1 ; ahead 1 @1-2: Par-cook the bacon and wrap the scallops, then refrigerate
+pork-potstickers | keeps 2 ; freezes 3 ; thaw: dumpling wrappers ; ahead 1 @1-3: Make the filling and fold the potstickers, then refrigerate on a floured tray (or freeze)
+vegetable-gyoza | keeps 2 ; freezes 3 ; thaw: wrappers ; ahead 1 @1-2: Make the filling and fold the gyoza, then refrigerate on a floured tray (or freeze)
+shrimp-tempura-bites | keeps 0
+fried-calamari | keeps 0
+homemade-pizza-rolls | keeps 2 ; freezes 3 ; thaw: wonton wrappers ; ahead 1 @1-2: Make and roll the pizza rolls and refrigerate (or freeze and fry from frozen)
+chicken-wonton-cups | keeps 2 ; thaw: wonton wrappers ; ahead 3 @1: Bake the wonton cups and keep them in a tin ; ahead 2 @2: Make the filling
+mini-shepherd-s-pie-bites | keeps 3 ; freezes 2 ; ahead 2 @1: Make the meat filling and refrigerate
+tostones-with-garlic-mojo | keeps 1 ; ahead 1 @1-2: Fry and smash the plantains and refrigerate; do the second fry before serving
+elote-cups | keeps 2
+cheese-empanaditas | keeps 3 ; freezes 3 ; thaw: empanada discs ; ahead 1 @1-2: Fill and crimp the empanaditas and refrigerate (or freeze unbaked)
+falafel-bites-with-tahini | keeps 2 ; freezes 3 ; window 12-24h: Soak the dried chickpeas in plenty of cold water (don't cook them) ; ahead 3 @4: Make the tahini sauce
+halloumi-fries | keeps 0
+popcorn-chicken | keeps 2 ; window 1-24h @1: Cut the chicken and soak it in the salted buttermilk, refrigerated
+scallion-pancake-wedges | keeps 2 ; freezes 2 ; ahead 1 @1: Make the dough and refrigerate
+takoyaki | keeps 1 ; window 1-24h @1: Whisk the batter and refrigerate
+mini-tourtiere-bites | keeps 3 ; freezes 3 ; ahead 2 @1: Make the filling and refrigerate
+vegetable-tempura | keeps 0 ; ahead 1 @1: Cut the vegetables (sweet potato in cold water)
+dolmas-stuffed-grape-leaves | keeps 5 ; ahead 2 @1-4: Make the dolmas and refrigerate; bring to room temperature to serve
+potato-croquettes | keeps 2 ; freezes 2 ; ahead 1 @1-3: Make, shape and coat the croquettes and refrigerate (or freeze)
+ham-and-cheese-croquetas | keeps 3 ; freezes 3 ; window 8-48h @1-2: Make the béchamel, spread it in a dish and chill
+sweet-and-sour-chicken-bites | keeps 2 ; ahead 3 @3: Make the sweet and sour sauce
+rosemary-parmesan-crackers | keeps 14 ; ahead 3 @1: Make the dough and refrigerate
+savoury-zucchini-muffins | keeps 3 ; freezes 3
+cranberry-orange-scones | keeps 2 ; freezes 3
+double-chocolate-muffins | keeps 4 ; freezes 3
+cranberry-nut-bread | keeps 5 ; freezes 3
+irish-soda-bread | keeps 2 ; freezes 3
+soft-pretzel-buns | keeps 2 ; freezes 3 ; window 8-24h @1-2: Make the dough and let it rise slowly in the fridge
+ham-and-cheese-scones | keeps 2 ; freezes 3
+spinach-feta-muffins | keeps 3 ; freezes 3
+coffee-cake-muffins | keeps 3 ; freezes 3 ; ahead 7 @1: Make the streusel and keep it in the fridge
+carrot-cake-muffins | keeps 4 ; freezes 3
+lemon-blueberry-muffins | keeps 3 ; freezes 3
+chocolate-zucchini-bread | keeps 4 ; freezes 3
+maple-oat-scones | keeps 2 ; freezes 3
+hummus-cucumber-cups | keeps 0
+chocolate-protein-bites | keeps 7 ; freezes 3
+fruit-and-nut-clusters | keeps 14
+cucumber-tomato-feta-cups | keeps 0 ; ahead 1 @2: Make the Greek salad filling
+baked-zucchini-chips | keeps 3
+pear-and-cheddar-slices | keeps 0
+celery-with-cream-cheese-and-everything-spice | keeps 1
+bell-pepper-hummus-nachos | keeps 0
+tuna-cucumber-boats | keeps 0 ; ahead 2 @2: Make the tuna filling
+oat-and-date-bites | keeps 7 ; freezes 3
+sweet-potato-toast-bites | keeps 2 ; ahead 3 @1: Roast the sweet potato rounds and refrigerate
+watermelon-feta-mint-skewers | keeps 1 ; window 0-6h @1-2: Cut and skewer the watermelon and feta, then refrigerate
+mango-chili-lime-cups | keeps 1
+jicama-sticks-with-tajin | keeps 3 ; ahead 3: Peel and cut the jicama into sticks
