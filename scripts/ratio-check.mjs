@@ -1,0 +1,65 @@
+// Flags amounts and settings that are outside what tested recipes use, so they can be checked against a
+// published recipe: rice-to-water, pasta per serving, leavening per cup of flour, salt per serving, oven
+// temperatures, and baking-soda/powder with no flour. Run after the build:  node scripts/ratio-check.mjs
+import { readFileSync } from 'node:fs';
+
+const recipes = JSON.parse(readFileSync(new URL('../src/data/recipes.json', import.meta.url)));
+const out = [];
+const flag = (id, kind, msg) => out.push({ id, kind, msg });
+
+const toCups = (a, u) => ({ cup: a, ml: a / 250, l: a * 4, tbsp: a / 16, tsp: a / 48, g: a / 200 }[u]);
+const toTsp = (a, u) => ({ tsp: a, tbsp: a * 3, g: a / 5, pinch: a / 16 }[u]);
+
+for (const [id, r] of Object.entries(recipes)) {
+  const ing = (re) => r.ingredients.filter((i) => re.test(i.name));
+  const text = r.steps.map((s) => s.text).join(' ');
+
+  // Rice cooked by absorption: "Cook the rice with 2 1/4 cups water".
+  for (const s of r.steps) {
+    const m = s.text.match(/cook the (\w+ )?rice with ([\d /]+) cups? (water|broth)/i);
+    if (!m) continue;
+    const water = m[2].trim().split(' ').reduce((t, x) => t + (x.includes('/') ? +x.split('/')[0] / +x.split('/')[1] : +x), 0);
+    const rice = ing(/\brice\b/i).find((i) => !/vinegar|noodle|paper|flour|wine|cake/i.test(i.name));
+    if (!rice) continue;
+    const cups = toCups(rice.amount, rice.unit);
+    if (!cups) continue;
+    const ratio = water / cups;
+    const kind = /brown|wild/i.test(rice.name) ? [2, 2.6] : /jasmine/i.test(rice.name) ? [1.2, 1.6] : /basmati/i.test(rice.name) ? [1.4, 1.8] : /sushi|short|arborio/i.test(rice.name) ? [1, 1.4] : [1.5, 2.1];
+    if (ratio < kind[0] || ratio > kind[1]) flag(id, 'rice', `${rice.name}: ${cups} cup to ${water} cups liquid (${ratio.toFixed(2)}:1, expected ${kind.join('-')})`);
+  }
+
+  // Dry pasta per serving.
+  const pasta = ing(/spaghetti|linguine|penne|rigatoni|fusilli|macaroni|pappardelle|fettuccine|orzo|ziti|rotini|farfalle|shells|tagliatelle|bucatini/i).filter((i) => i.unit === 'g' && !/fresh|cooked/i.test(i.name));
+  for (const p of pasta) {
+    const per = p.amount / r.serves;
+    if (per < 60 || per > 140) flag(id, 'pasta', `${p.name}: ${p.amount} g for ${r.serves} (${Math.round(per)} g each)`);
+  }
+
+  // Leavening per cup of flour.
+  const flour = ing(/flour/i).filter((i) => !/almond|coconut|corn|rice|tapioca|chickpea/i.test(i.name)).reduce((t, i) => t + (toCups(i.amount, i.unit) ?? 0), 0);
+  const bp = ing(/baking powder/i).reduce((t, i) => t + (toTsp(i.amount, i.unit) ?? 0), 0);
+  const bs = ing(/baking soda/i).reduce((t, i) => t + (toTsp(i.amount, i.unit) ?? 0), 0);
+  if (flour >= 0.5) {
+    if (bp / flour > 2.5) flag(id, 'leavening', `${bp} tsp baking powder for ${flour.toFixed(2)} cups flour`);
+    if (bs / flour > 1) flag(id, 'leavening', `${bs} tsp baking soda for ${flour.toFixed(2)} cups flour`);
+  }
+
+  // Salt per serving (measured salt only).
+  const salt = ing(/^(kosher |sea |fine )?salt$/i).reduce((t, i) => t + (toTsp(i.amount, i.unit) ?? 0), 0);
+  if (salt / r.serves > 1) flag(id, 'salt', `${salt} tsp salt for ${r.serves} servings`);
+
+  // Oven temperatures outside the usual range.
+  for (const m of text.matchAll(/(\d{2,3})°C \((\d{3})°F\)/g)) {
+    const c = +m[1], f = +m[2];
+    if (Math.abs(c * 9 / 5 + 32 - f) > 15) flag(id, 'oven', `${c}°C does not match ${f}°F`);
+    if (/oven|bake|roast/i.test(text) && (c < 90 || c > 260)) flag(id, 'oven', `${c}°C`);
+  }
+}
+
+const by = {};
+for (const o of out) (by[o.kind] ??= []).push(o);
+for (const [k, v] of Object.entries(by)) {
+  console.log(`\n${k}: ${v.length}`);
+  for (const o of process.argv.includes('--all') ? v : v.slice(0, 20)) console.log(`  ${o.id}: ${o.msg}`);
+}
+console.log(`\n${out.length} flag(s)`);

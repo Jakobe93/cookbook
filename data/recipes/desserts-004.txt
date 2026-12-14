@@ -955,7 +955,8 @@ Eggs | 3 | D
 Sugar | 1 cup | P
 Pumpkin purée | 2/3 cup | P
 All-purpose flour | 3/4 cup | P
-Baking soda | 1 tsp | P
+Baking soda | 1/2 tsp | P
+Baking powder | 1/2 tsp | P
 Pumpkin pie spice | 2 tsp | P
 Icing sugar (rolling) | 1/4 cup | P
 Cream cheese, softened | 225 g | D
@@ -963,8 +964,8 @@ Butter, softened | 1/4 cup | D
 Icing sugar | 1 cup | P
 Vanilla extract | 1 tsp | P
 Salt | 1/4 tsp | S
-- Batter | | Heat the oven to 190°C (375°F) and line a 25 x 38 cm pan. Beat the eggs and sugar until thick, then the pumpkin. Fold in the flour, baking soda, spice and salt.
-- Bake | 14 | Spread evenly and bake until springy.
+- Batter | | Heat the oven to 190°C (375°F) and line a 25 x 38 cm pan. Beat the eggs and sugar until thick, then the pumpkin. Fold in the flour, baking soda, baking powder, spice and salt.
+- Bake | 14 | Spread evenly and bake until the top springs back when touched, 13 to 15 minutes.
 - Roll | 45 | Turn out onto a towel dusted with icing sugar, peel off the paper and roll up in the towel while hot. Cool.
 - Fill | | Beat the cream cheese, butter, icing sugar and vanilla. Unroll, spread and roll up again.
 - Chill | 60 | Wrap and chill, then slice and dust with icing sugar.

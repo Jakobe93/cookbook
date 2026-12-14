@@ -1,0 +1,7 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+
+# classic-chocolate-layer-cake
+src Barefoot Contessa (Beatty's Chocolate Cake) | https://barefootcontessa.com/recipes/beattys-chocolate-cake
+src Inspired Taste | https://inspiredtaste.net/5813/chocolate-cake
+ok  1 3/4 cups flour, 2 cups sugar, 3/4 cup cocoa, 2 tsp baking soda, 1 tsp baking powder, buttermilk, 1/2 cup oil, 2 eggs and 1 cup hot coffee match Beatty's exactly; the high baking soda is right for this much cocoa and buttermilk (Inspired Taste uses the same 2 tsp)
+ok  175°C in two 23 cm pans about 32 minutes sits between Beatty's (8 in pans, 35-40) and Inspired Taste (9 in, 26-30)

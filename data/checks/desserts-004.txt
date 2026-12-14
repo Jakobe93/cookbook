@@ -1,0 +1,8 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+
+# pumpkin-roll
+src Libby's | https://www.verybestbaking.com/libbys/recipes/libby-s-pumpkin-roll/
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/pumpkin-roll/comment-page-1/
+fix Baking soda cut from 1 tsp to 1/2 tsp and 1/2 tsp baking powder added (Libby's: 1/2 tsp of each; Sally's: 1/2 tsp soda, 1 tsp powder); 1 tsp soda for 3/4 cup flour tastes soapy
+fix Bake given as 13 to 15 minutes until the top springs back (Libby's)
+ok  3/4 cup flour, 3 eggs, 1 cup sugar and 2/3 cup pumpkin at 190°C in a 25 x 38 cm pan match Libby's
