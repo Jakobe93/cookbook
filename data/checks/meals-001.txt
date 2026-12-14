@@ -159,3 +159,41 @@ src RecipeTin Eats | https://www.recipetineats.com/oven-baked-chicken-and-rice/
 src Downshiftology | https://downshiftology.com/recipes/one-pan-chicken-and-rice
 fix Finished in a 180°C oven, covered 35 minutes then uncovered 10, instead of 25 minutes on the stove: bone-in thighs need 45-50 minutes to reach 74°C at the bone, and both bake at 350°F (30-35 min covered, 10-20 uncovered)
 ok  1 1/2 cups rice to 3 cups broth (1:2) matches Downshiftology; thighs browned skin-side down first, as both do
+
+# black-bean-and-sweet-potato-chili
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/vegetarian-sweet-potato-chili/
+src Taste of Home | https://www.tasteofhome.com/recipes/sweet-potato-black-bean-chili/print/
+fix Simmer 25 -> 30 minutes, covered, with the sweet potato cut in 1 cm cubes (both: 1/2-inch cubes, 30-35 minutes covered)
+ok  2 sweet potatoes, 2 cans black beans, a 796 ml can of tomatoes, 2 cups broth, 2 tbsp chili powder, 2 tsp cumin match Feel Good Foodie almost exactly
+
+# sausage-and-peppers-pasta
+src Sip and Feast | https://sipandfeast.com/sausage-peppers-rigatoni
+src Recipe Runner | https://reciperunner.com/sausage-and-peppers-pasta/
+fix Sausage browned until no pink is left (raw pork sausage)
+ok  450 g sausage to 400 g rigatoni with a 796 ml can of tomatoes is in line (Sip and Feast: 1 1/2 lb to 1 lb; Recipe Runner: 3/4 lb to 8 oz)
+
+# egg-fried-rice-with-veggies
+src Budget Bytes | https://www.budgetbytes.com/fried-rice/
+src Egg Farmers of Canada | https://eggs.ca/recipes/easy-egg-fried-rice/
+ok  4 cups cold rice, 4 eggs, 1 1/2 cups vegetables and 3 tbsp soy sauce match (Egg Farmers: 4 cups rice, 4 eggs, 2 tbsp soy; Budget Bytes: 3 cups rice, 3 tbsp soy)
+
+# lentil-sloppy-joes
+src Spend With Pennies | https://www.spendwithpennies.com/lentil-sloppy-joes/
+src The Forked Spoon | https://theforkedspoon.com/lentil-sloppy-joes/
+ok  Lentils simmered with tomato sauce, ketchup, mustard, a little sweetener and chili powder until thick, as both do; two cans of lentils for 4 buns is generous (Spend With Pennies: 1 cup dry, about 2 1/2 cups cooked, for 8)
+
+# baked-potato-bar
+src Natasha's Kitchen | https://natashaskitchen.com/baked-potato-recipe/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/baked-potatoes.html
+ok  Pricked, oiled and salted, unwrapped, at 220°C (425°F) for about an hour until a knife slides in, matches Natasha's Kitchen (425°F, 45-60 minutes); Once Upon a Chef uses 400°F for 60-70
+
+# beef-and-bean-burritos
+src RecipeTin Eats | https://www.recipetineats.com:443/beef-burritos/
+src Spicy Southern Kitchen | https://spicysouthernkitchen.com/beef-and-bean-burritos/
+fix Beef browned until no pink is left before draining
+ok  450 g beef with 2 tbsp taco seasoning, a can of refried beans, rice and 150 g cheese for 6 large tortillas matches Spicy Southern Kitchen (1 lb, a packet, 16 oz beans, 1 1/2 cups cheese, 6 tortillas); toasted seam-side down, as both brown them
+
+# chickpea-curry
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/chickpea-curry/
+src Love and Lemons | https://loveandlemons.com/chickpea-curry
+ok  2 cans chickpeas, a can of coconut milk, ginger, garlic and 2 tbsp curry powder match Chili Pepper Madness (2 tbsp curry powder + garam masala); tomatoes and spinach as Love and Lemons; simmered until thick (10-25 minutes across both)
