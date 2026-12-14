@@ -66,7 +66,14 @@ jobs:
             BT=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
             "$BT/apksigner" sign --ks signing/release.p12 --ks-type PKCS12 --ks-key-alias mise \
               --ks-pass env:PASS --key-pass env:PASS "$APK"
-            "$BT/apksigner" verify --print-certs "$APK" | grep -E "Signer #1 certificate (DN|SHA-256)"
+            # Fail the build unless the APK now carries Mise's own certificate.
+            WANT=$(sed -E 's/.*SHA-?256:\s*//; s/://g' signing/fingerprint.txt | tr -d '[:space:]' | tr 'A-F' 'a-f')
+            CERTS=$("$BT/apksigner" verify --print-certs "$APK")
+            echo "$CERTS" | grep -iE "certificate (DN|SHA-256)" || true
+            if ! echo "$CERTS" | tr 'A-F' 'a-f' | grep -q "$WANT"; then
+              echo "::error::The APK isn't signed with the key in signing/fingerprint.txt."
+              exit 1
+            fi
           else
             echo "::warning::Signed with the shared debug key (testing only). See signing/README.md."
           fi
