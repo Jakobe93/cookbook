@@ -1,0 +1,46 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+cacio-e-pepe | keeps 0 ; ahead 3: Grate the cheeses and crush the peppercorns
+short-rib-ragu-pappardelle | keeps 4 ; freezes ; twice ; ahead 3 @1-4: Make the short rib ragù and refrigerate
+peking-style-duck-pancakes | keeps 3 ; window 12-24h @1: Prick the duck skin, rub with the five-spice and salt and leave uncovered in the fridge ; ahead 2 @2: Roast the duck legs and refrigerate; crisp and glaze them on the night
+spaghetti-alle-vongole | keeps 0
+butter-poached-lobster-tails | keeps 1 ; ahead 1 @1: Take the lobster meat out of the shells and refrigerate
+porchetta-style-pork-roast | keeps 4 ; freezes ; window 12-48h @1-2: Rub the meat with the herb paste, roll and tie it, then refrigerate uncovered (the skin dries and crackles better)
+salmon-en-papillote | keeps 1 ; ahead 1 @1-2: Make the parcels and refrigerate them on the sheet pan
+bistecca-with-arugula-and-parmesan | keeps 2 ; window 8-24h: Salt the steak and leave it uncovered on a rack in the fridge
+gnocchi-alla-sorrentina | keeps 2 ; ahead 3 @1: Make the tomato sauce and refrigerate
+shrimp-etouffee | keeps 2 ; freezes ; ahead 3 @1-3: Make the étouffée sauce and refrigerate; add the shrimp on the night
+pork-belly-bao-buns | keeps 3 ; freezes ; ahead 2 @1: Braise the pork belly and refrigerate in its liquid; glaze on the night
+lobster-ravioli-in-tomato-cream | keeps 1 ; ahead 2 @1: Make the tomato cream sauce and refrigerate
+venison-medallions-with-blueberry-sauce | keeps 2 ; ahead 2 @2: Make the blueberry sauce and refrigerate
+mushroom-wellington | keeps 3 ; ahead 2 @1-2: Roast the portobellos and make the duxelles, then refrigerate ; ahead 1 @3: Wrap the wellington and refrigerate
+beef-burrito-freezer-pack | keeps 4 ; freezes 3
+chicken-shawarma-prep-bowls | keeps 4 ; window 2-24h @1: Toss the chicken with the spices, oil, lemon and garlic and refrigerate
+slow-cooker-beef-stew | keeps 4 ; freezes ; twice ; ahead 2: Chunk the potatoes (in cold water), carrots, celery and onion
+turkey-meatballs-with-rice-and-broccoli | keeps 4 ; freezes
+freezer-chicken-enchiladas | keeps 4 ; freezes 3
+slow-cooker-butter-chicken | keeps 4 ; freezes ; twice
+instant-pot-chicken-burrito-bowls | keeps 4 ; freezes
+steak-and-sweet-potato-prep-boxes | keeps 3
+gochujang-chicken-prep-bowls | keeps 4 ; window 2-24h @1: Toss the chicken in the gochujang marinade and refrigerate
+mediterranean-chickpea-salad-jars | keeps 5
+individual-freezer-shepherd-s-pies | keeps 4 ; freezes 3
+slow-cooker-honey-garlic-chicken | keeps 4 ; freezes
+chicken-fajita-freezer-kits | keeps 3 ; freezes 3
+slow-cooker-salsa-verde-pork | keeps 4 ; freezes 3 ; twice
+freezer-breakfast-sandwiches | keeps 3 ; freezes 2
+chicken-and-veggie-quinoa-prep-bowls | keeps 4
+baked-falafel-prep-boxes | keeps 4 ; freezes ; window 12-24h: Soak the dried chickpeas in plenty of cold water (don't cook them)
+mini-freezer-chicken-pot-pies | keeps 3 ; freezes 3
+slow-cooker-italian-beef-sandwiches | keeps 4 ; freezes ; twice
+protein-snack-boxes | keeps 4
+sausage-and-lentil-soup | keeps 5 ; freezes ; twice
+lemon-pepper-salmon-prep-boxes | keeps 3
+freezer-cabbage-rolls | keeps 4 ; freezes 3
+szechuan-beef | keeps 2 ; ahead 1: Slice the beef and cut the celery and carrot into matchsticks
+honey-garlic-ribs | keeps 4 ; freezes ; ahead 2 @1: Bake the ribs until tender, cool and refrigerate; glaze and roast on the night ; ahead 5 @2: Make the honey garlic sauce
+chicken-chow-mein | keeps 2 ; ahead 2: Slice the chicken, cabbage, carrot, celery and onion
+canadian-chinese-lemon-chicken | keeps 2 ; ahead 3 @4: Make the lemon sauce and refrigerate
+calgary-style-ginger-beef | keeps 2 ; ahead 1: Cut the beef into strips and the ginger, carrot and pepper into matchsticks
+chicken-balls-with-sweet-and-sour-sauce | keeps 2 ; freezes ; ahead 4 @4: Make the sweet and sour sauce
+panang-curry-chicken | keeps 3 ; freezes ; ahead 2: Slice the chicken and pepper
+drunken-noodles-pad-kee-mao | keeps 2 ; ahead 2: Stir the sauce together and slice the chicken, onion and pepper

@@ -1,0 +1,46 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+breakfast-enchiladas | keeps 3 ; freezes ; window 8-24h @1-2: Make the filling and roll the enchiladas in the dish, then cover and refrigerate overnight; bake 10 minutes longer
+green-shakshuka | keeps 1 ; ahead 2: Slice the leek, grate the zucchini and strip the kale
+ful-medames-fava-beans | keeps 4 ; ahead 1: Dice the tomato and onion and chop the parsley
+japanese-breakfast-set | keeps 1 ; window 8-24h: Salt the salmon and refrigerate (it seasons the fish and firms it up)
+tamagoyaki-on-rice | keeps 2
+korean-egg-bread-gyeran-ppang | keeps 2
+jianbing-chinese-breakfast-crepe | keeps 0 ; window 1-24h @1: Whisk the batter and refrigerate
+masala-omelette | keeps 0 ; ahead 1: Finely chop the onion, tomato, chili and cilantro
+poha-flattened-rice-with-peas | keeps 1 ; ahead 1: Dice the onion and potato (potato in cold water)
+upma | keeps 1 ; ahead 7 @1: Toast the semolina and keep it in a jar
+aloo-paratha-with-yogurt | keeps 2 ; freezes 2 ; ahead 1 @1-2: Make the dough and the potato filling and refrigerate both
+rava-dosa-with-coconut-chutney | keeps 0 ; ahead 2 @2: Make the coconut chutney
+besan-chilla-chickpea-flour-omelette | keeps 1 ; window 1-24h @1: Whisk the batter with the vegetables and refrigerate
+full-english-breakfast | keeps 0
+irish-boxty-with-eggs | keeps 2 ; ahead 2: Boil and mash the potatoes for the batter
+croissant-breakfast-sandwiches | keeps 0
+bagel-breakfast-sandwiches | keeps 0 ; ahead 3 @1: Cook the bacon
+bacon-and-egg-breakfast-grilled-cheese | keeps 0 ; ahead 3 @1: Cook the bacon
+english-muffin-breakfast-pizzas | keeps 1 ; freezes 1
+breakfast-sliders | keeps 2 ; ahead 1 @1-2: Bake the egg and build the sliders, then cover and refrigerate
+peanut-butter-banana-baked-oats | keeps 5 ; freezes
+savoury-oatmeal-with-fried-egg | keeps 0
+quinoa-breakfast-bowls-with-berries | keeps 4 ; ahead 4 @1-2: Cook the quinoa porridge and refrigerate; loosen with milk to reheat
+maple-pecan-granola-with-yogurt | keeps 21 ; ahead 7 @1-2: Bake the granola and keep it in a jar
+berry-smoothie-packs | keeps 0 ; freezes 3
+green-protein-smoothie | keeps 0
+acai-bowls | keeps 0
+peanut-butter-banana-toast | keeps 0
+cottage-cheese-toast-with-tomato | keeps 0
+ricotta-toast-with-honey-and-figs | keeps 0
+mushroom-toast-with-poached-egg | keeps 0 ; ahead 2 @1: Cook the mushrooms and refrigerate
+potato-and-egg-breakfast-tacos | keeps 1 ; ahead 2: Dice the potatoes (in cold water) and the onion
+steak-and-eggs | keeps 1
+keto-breakfast-casserole | keeps 4 ; freezes ; window 8-24h @1-3: Assemble the casserole, cover and refrigerate overnight; bake 10 minutes longer
+smoked-salmon-scrambled-eggs | keeps 0
+avocado-baked-eggs | keeps 0 ; ahead 3: Cook the bacon
+chaffle-breakfast-sandwiches | keeps 2 ; freezes 1
+cauliflower-hash-breakfast-bowls | keeps 1 ; ahead 2: Cut the cauliflower into small florets and dice the onion and pepper
+tofu-shakshuka | keeps 3 ; ahead 3 @1-2: Make the tomato sauce and refrigerate
+vegan-breakfast-hash | keeps 3 ; ahead 2: Dice the potatoes and sweet potato (in cold water), pepper and onion
+vegan-french-toast | keeps 1 ; ahead 2 @1: Whisk the batter and refrigerate
+chickpea-scramble-wraps | keeps 2
+coconut-yogurt-bowls-with-mango | keeps 0
+banana-oat-pancakes | keeps 2 ; freezes 1
+hash-brown-egg-nests | keeps 3 ; ahead 2 @1: Bake the hash brown nests, cool and refrigerate

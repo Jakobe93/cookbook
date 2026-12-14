@@ -1,0 +1,46 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+palak-paneer | keeps 3 ; freezes ; ahead 2 @2: Blanch and blend the spinach and refrigerate ; ahead 3 @1: Cook the rice, cool it quickly and refrigerate
+lamb-vindaloo | keeps 5 ; freezes ; twice ; window 4-24h @1-2: Make the vindaloo paste and coat the lamb, then refrigerate
+crunchwrap-supreme | keeps 1 ; ahead 3 @1: Cook the taco beef and refrigerate
+carne-asada-burritos | keeps 3 ; freezes ; window 2-24h @1: Make the citrus marinade and turn the steak in it, then refrigerate
+double-bacon-cheeseburgers | keeps 1 ; ahead 3 @1: Cook the bacon ; ahead 1 @2: Shape the patties and refrigerate between sheets of parchment
+buffalo-chicken-pizza | keeps 2 ; window 8-24h: If the pizza dough is frozen, move it to the fridge to thaw, in an oiled bag
+gyudon-beef-rice-bowl | keeps 2 ; ahead 1: Slice the beef and onion thinly
+california-roll-bowls | keeps 1 ; ahead 1 @2: Mix the crab with the mayo and sriracha
+chicken-karaage | keeps 2 ; window 1-12h @1: Cut the chicken and toss it with the soy sauce, sake, ginger and garlic, then refrigerate
+chicken-doner-kebab | keeps 3 ; window 4-24h @1: Coat the chicken in the spiced yogurt and refrigerate ; ahead 3 @3: Make the garlic sauce
+butter-chicken-pizza | keeps 2 ; ahead 2 @1-2: Make the butter chicken and the plain sauce and refrigerate ; window 8-24h: If the pizza dough is frozen, move it to the fridge to thaw, in an oiled bag
+crispy-fried-chicken-bucket | keeps 3 ; window 4-24h @1: Soak the chicken in the buttermilk, hot sauce and salt and refrigerate
+egg-foo-young | keeps 2 ; ahead 3 @2: Make the gravy and refrigerate
+montreal-smoked-meat-sandwiches | keeps 2 ; ahead 2 @1: Make the vinegar slaw
+peri-peri-chicken-with-rice | keeps 3 ; ahead 5 @1: Blend the peri-peri sauce ; window 4-24h @2: Rub half the sauce over the chicken and refrigerate
+lemon-ricotta-pancakes | keeps 2 ; freezes 1
+blueberry-buckwheat-pancakes | keeps 2 ; freezes 1 ; ahead 3: Whisk the dry ingredients together in a covered bowl
+pumpkin-spice-pancakes | keeps 2 ; freezes 1 ; ahead 3: Whisk the dry ingredients together in a covered bowl
+chocolate-chip-pancakes | keeps 2 ; freezes 1 ; ahead 3: Whisk the dry ingredients together in a covered bowl
+dutch-baby-pancake | keeps 0 ; window 1-24h @2: Blend the batter and refrigerate; let it warm up while the pan heats
+japanese-souffle-pancakes | keeps 0
+vegan-banana-pancakes | keeps 2 ; freezes 1
+cream-cheese-keto-pancakes | keeps 2
+fried-chicken-and-cornmeal-waffles | keeps 2 ; window 2-24h @1: Soak the chicken in the buttermilk, hot sauce and salt and refrigerate
+chocolate-waffles-with-strawberries | keeps 2 ; freezes 2
+cheddar-chive-waffles | keeps 2 ; freezes 2
+cream-cheese-stuffed-french-toast | keeps 1 ; ahead 3 @1: Mix the sweetened cream cheese
+brioche-french-toast-with-maple-syrup | keeps 1
+croque-madame | keeps 1 ; ahead 2 @1: Make the béchamel and refrigerate
+classic-bacon-and-eggs-with-toast | keeps 0
+lumberjack-breakfast | keeps 1 ; ahead 2: Dice the potatoes (in cold water) and onion
+eggs-in-purgatory | keeps 1 ; ahead 3 @1: Make the tomato sauce and refrigerate
+turkish-eggs-c-lb-r | keeps 0
+spinach-and-feta-omelette | keeps 0
+cheesy-scrambled-eggs-on-sourdough | keeps 0
+egg-white-veggie-scramble | keeps 1 ; ahead 2: Dice the pepper and mushrooms
+mushroom-and-gruyere-omelette | keeps 0 ; ahead 2 @1: Cook the mushrooms and refrigerate
+spanish-tortilla | keeps 3
+quiche-lorraine | keeps 4 ; freezes ; ahead 2 @1-4: Bake the quiche and refrigerate; serve cold or warm slices at 160°C (325°F)
+broccoli-cheddar-quiche | keeps 4 ; freezes ; ahead 2 @1-4: Bake the quiche and refrigerate; serve cold or warm slices at 160°C (325°F)
+breakfast-pizza | keeps 2 ; ahead 2 @1: Brown the sausage and refrigerate ; window 8-24h: If the pizza dough is frozen, move it to the fridge to thaw, in an oiled bag
+biscuits-and-sausage-gravy | keeps 2 ; ahead 1 @1: Cut the biscuits and refrigerate them on the tray, unbaked
+breakfast-burrito-bowls | keeps 3 ; ahead 2: Dice the potatoes (in cold water), pepper and onion
+chilaquiles-rojos | keeps 0 ; ahead 3 @2: Make the salsa roja and refrigerate ; ahead 2 @1: Bake the tortilla chips and keep them in a tin
+migas | keeps 0

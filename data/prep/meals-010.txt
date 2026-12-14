@@ -1,0 +1,46 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+stuffed-zucchini-boats | keeps 3 ; ahead 1 @1-2: Hollow the zucchini and make the filling, then refrigerate both
+hot-and-sour-soup-with-tofu | keeps 3 ; ahead 2: Slice the mushrooms and cut the tofu into strips
+asian-chopped-chicken-salad | keeps 2 ; ahead 5 @2: Whisk the dressing ; ahead 2 @1: Cook the edamame and toast the almonds ; ahead 1 @3: Chop the cabbages, carrots and green onions
+pork-souvlaki-skewers | keeps 3 ; window 2-24h @1: Cube the pork and toss with the oil, lemon, garlic, oregano, salt and pepper, then refrigerate
+chicken-enchilada-soup | keeps 4 ; freezes ; twice ; ahead 2: Chop the onion and pepper
+baked-salmon-with-dill-yogurt | keeps 2 ; ahead 2 @2: Make the dill yogurt ; ahead 2: Trim the asparagus
+thai-peanut-chicken-zoodles | keeps 2 ; ahead 4 @1: Whisk the peanut sauce ; ahead 1: Spiralize the zucchini and slice the chicken and pepper
+spicy-shrimp-lettuce-tacos | keeps 1 ; ahead 2 @2: Make the lime crema
+chicken-florentine-skillet | keeps 3 ; ahead 1: Pound the chicken to an even thickness
+tandoori-chicken-with-kachumber-salad | keeps 3 ; window 4-24h @1: Slash the chicken, coat it in the tandoori marinade and refrigerate
+moroccan-chicken-with-cauliflower-couscous | keeps 3 ; window 1-24h @1: Rub the chicken with the spices, oil, lemon zest and salt and refrigerate
+trout-with-warm-lentil-salad | keeps 2 ; ahead 3 @1: Cook the lentils and refrigerate; warm them before dressing ; ahead 4: Whisk the dressing
+chicken-with-creamy-garlic-mushrooms | keeps 3 ; ahead 2: Slice the mushrooms
+carnitas-lettuce-wraps | keeps 4 ; freezes ; ahead 3 @1: Braise the pork and refrigerate in its liquid; shred and crisp on the night
+steak-fajita-bowls-no-rice | keeps 2 ; window 1-24h: Rub the steak with the spices and salt and refrigerate ; ahead 2: Slice the peppers and onion
+no-bean-keto-chili | keeps 5 ; freezes ; twice ; ahead 3: Chop the onion, pepper and celery
+lemon-butter-cod-with-spinach | keeps 1
+bacon-cheeseburger-casserole | keeps 3 ; ahead 1 @1-2: Cook the bacon and the beef and refrigerate
+chicken-parmesan-meatballs | keeps 3 ; freezes ; ahead 2 @1: Bake the meatballs, cool and refrigerate
+chicken-pot-pie-bowls-no-crust | keeps 3 ; freezes ; ahead 2: Chop the onion, celery and mushrooms
+shrimp-alfredo-with-broccoli | keeps 2
+pesto-salmon | keeps 2 ; ahead 2: Trim the green beans
+korean-beef-lettuce-wraps | keeps 3 ; ahead 2: Wash the lettuce and cut the cucumber into matchsticks
+spinach-and-feta-stuffed-pork-tenderloin | keeps 3 ; ahead 1 @1-3: Stuff, roll and tie the tenderloin, then refrigerate
+crumbless-eggplant-parmesan | keeps 4 ; freezes ; ahead 2 @1: Roast the eggplant slices and refrigerate
+pork-rind-crusted-fried-chicken | keeps 3 ; ahead 1 @1-2: Coat the chicken and refrigerate on the rack
+greek-lamb-burgers-with-feta | keeps 2 ; freezes ; ahead 1 @1: Mix and shape the patties and refrigerate ; ahead 2 @3: Make the tzatziki
+creamy-cajun-chicken | keeps 3 ; ahead 2: Slice the pepper and onion
+spinach-artichoke-stuffed-chicken | keeps 3 ; thaw: frozen spinach ; ahead 1 @1-2: Make the filling and stuff the chicken, then refrigerate
+keto-beef-and-broccoli | keeps 3 ; ahead 1: Slice the steak and cut the broccoli
+mussels-in-garlic-cream | keeps 0
+chicken-tikka-cauliflower-bowls | keeps 3 ; freezes ; window 4-24h @1: Toss the cubed chicken with the yogurt, spices, garlic and salt and refrigerate
+lasagna-stuffed-peppers | keeps 3 ; freezes ; ahead 1 @1-3: Fill the peppers, cover and refrigerate; bake 10 minutes longer
+pork-chile-verde | keeps 5 ; freezes ; twice ; ahead 3 @1-2: Char and blend the salsa verde and refrigerate
+halloumi-and-veggie-skewers | keeps 1 ; window 1-12h @1-2: Cut, marinate and skewer the halloumi and vegetables, then refrigerate
+butter-chickpeas | keeps 5 ; freezes ; twice ; ahead 3 @1: Cook the rice, cool it quickly and refrigerate
+tofu-pho | keeps 3 ; ahead 3 @1-2: Make and strain the broth and refrigerate
+lentil-tacos | keeps 4 ; freezes ; ahead 3 @1-2: Cook the lentil filling and refrigerate
+vegan-lasagna-with-cashew-ricotta | keeps 4 ; freezes ; twice ; ahead 3 @1: Make the cashew ricotta ; ahead 1 @1-4: Assemble the lasagna, cover and refrigerate; bake 15 minutes longer
+tofu-tikka-masala | keeps 4 ; freezes ; ahead 3 @3: Make the masala sauce and refrigerate ; ahead 2: Press the tofu
+black-bean-stuffed-sweet-potatoes | keeps 3 ; ahead 3 @1: Bake the sweet potatoes and refrigerate; reheat and split on the night
+kung-pao-tofu | keeps 2 ; ahead 2: Press the tofu and dice the pepper and celery
+chickpea-noodle-soup | keeps 3 ; freezes ; ahead 3: Chop the onion, carrots and celery
+mushroom-bourguignon | keeps 4 ; freezes ; twice ; ahead 2 @1-3: Make the bourguignon and refrigerate
+sofritas-burrito-bowls | keeps 4 ; ahead 3 @2: Make the sofritas and refrigerate ; ahead 3 @1: Cook the lime rice and refrigerate

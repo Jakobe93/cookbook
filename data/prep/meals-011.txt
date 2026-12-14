@@ -1,0 +1,46 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+thai-green-curry-with-vegetables | keeps 3 ; ahead 2: Cube the tofu and eggplant, trim the beans and slice the pepper ; ahead 3 @1: Cook the rice, cool it quickly and refrigerate
+spaghetti-with-lentil-meatballs | keeps 4 ; freezes ; ahead 2 @1-2: Make and bake the lentil meatballs, cool and refrigerate
+butternut-squash-mac-and-cheese | keeps 3 ; freezes ; ahead 3 @1-2: Make the squash sauce and refrigerate
+misir-wat-spiced-red-lentils | keeps 5 ; freezes ; twice ; ahead 3 @1: Cook the onions down and refrigerate
+tempeh-tacos-with-pineapple-salsa | keeps 2 ; ahead 1 @1: Make the pineapple salsa
+vegan-jambalaya | keeps 4 ; freezes ; twice ; ahead 2: Chop the onion, pepper and celery
+aloo-gobi | keeps 4 ; ahead 2: Cube the potatoes (in cold water) and cut the cauliflower
+miso-ramen-with-tofu | keeps 2 ; ahead 3: Mix the miso and tahini ; ahead 2: Slice the tofu and mushrooms
+white-bean-and-kale-stew | keeps 5 ; freezes ; twice ; ahead 3: Chop the onion and carrots and strip the kale
+quinoa-and-lentil-stuffed-peppers | keeps 4 ; freezes ; ahead 1 @1-2: Cook the quinoa, make the filling and stuff the peppers, then refrigerate
+tofu-vegetable-fried-rice | keeps 2 ; ahead 3: Cook the rice, spread it out to cool and refrigerate (day-old rice fries best)
+saag-tofu | keeps 3 ; freezes ; ahead 2 @3: Wilt and blend the spinach and refrigerate
+cauliflower-steaks-with-chimichurri | keeps 2 ; ahead 2 @3: Make the chimichurri
+arroz-con-pollo | keeps 3 ; freezes ; window 1-24h: Season the chicken with the cumin, oregano, salt and pepper and refrigerate
+lemon-rosemary-roast-chicken | keeps 3 ; window 8-24h: Pat the chicken dry, salt it and leave it uncovered in the fridge (crisper skin) ; ahead 2: Cut the carrots and onion and halve the potatoes (in cold water)
+pork-pozole | keeps 5 ; freezes ; twice ; ahead 3 @1-3: Make the pozole and refrigerate ; ahead 1: Shred the cabbage and slice the radishes
+chicken-satay-with-peanut-sauce | keeps 3 ; window 2-24h @1: Slice the chicken and toss it with the satay marinade, then refrigerate ; ahead 3 @3: Make the peanut sauce
+salmon-nicoise-salad | keeps 1 ; ahead 2 @1: Boil the potatoes, eggs and beans, cool and refrigerate ; ahead 4 @3: Whisk the dressing
+moroccan-lamb-tagine | keeps 5 ; freezes ; twice ; ahead 3 @1-3: Make the tagine and refrigerate
+garlic-shrimp-with-saffron-rice | keeps 2
+beef-rendang | keeps 5 ; freezes ; twice ; ahead 3 @1: Blend the spice paste and refrigerate ; ahead 2 @1-4: Make the rendang and refrigerate; it's even better the next day
+chicken-cacciatore-over-polenta | keeps 4 ; freezes ; twice ; ahead 2 @1-3: Make the cacciatore and refrigerate
+vietnamese-caramel-pork | keeps 4 ; freezes ; twice
+grilled-pork-chops-with-peach-salsa | keeps 2 ; window 1-24h @2: Rub the chops with the oil, paprika, sugar, garlic powder, salt and pepper and refrigerate
+tom-kha-gai | keeps 2 ; ahead 2: Cut the lemongrass and galangal and slice the chicken and mushrooms
+chicken-tamale-pie | keeps 4 ; freezes ; ahead 1 @1: Make the filling and refrigerate in the baking dish
+persian-saffron-chicken-with-rice | keeps 3 ; ahead 2 @2: Braise the saffron chicken and refrigerate
+ropa-vieja | keeps 5 ; freezes ; twice ; ahead 3 @1-3: Make the ropa vieja and refrigerate
+goan-fish-curry | keeps 2 ; ahead 2 @2-3: Make the curry sauce and refrigerate; bring it to a simmer before adding the fish
+pineapple-fried-rice | keeps 2 ; ahead 3: Cook the rice, spread it out to cool and refrigerate (day-old rice fries best)
+chicken-mole | keeps 5 ; freezes ; twice ; ahead 3 @2-4: Make the mole sauce and refrigerate (it keeps a week)
+feijoada-black-bean-and-pork-stew | keeps 5 ; freezes ; twice ; window 8-24h: Soak the black beans in plenty of cold water
+hainanese-chicken-rice | keeps 3 ; ahead 2 @3: Make the ginger-scallion and chili sauces
+bibimbap | keeps 2 ; window 1-24h @2: Marinate the beef in the tamari, sugar, sesame oil and garlic and refrigerate ; ahead 2 @3: Blanch and season the spinach and sprouts and cut the other vegetables
+ceviche-tostadas | keeps 0 ; ahead 1: Dice the tomatoes, cucumber and jalapeño
+chicken-tagine-with-olives-and-lemon | keeps 4 ; freezes ; twice ; ahead 2 @1-3: Make the tagine and refrigerate
+beef-bourguignon | keeps 5 ; freezes ; twice ; ahead 2 @1-4: Make the bourguignon and refrigerate; it's even better the next day
+chicken-kyiv | keeps 2 ; freezes ; ahead 2 @1: Make and freeze the garlic butter logs ; ahead 1 @2-3: Wrap and coat the chicken and refrigerate
+lake-superior-whitefish-with-lemon-caper-butter | keeps 1 ; ahead 2: Trim the green beans
+herb-crusted-rack-of-lamb | keeps 2 ; ahead 2: Mix the herb crumb ; ahead 1: Halve the potatoes (in cold water)
+lobster-rolls | keeps 1 ; ahead 1 @1: Make the lobster salad and refrigerate
+bouillabaisse | keeps 1 ; ahead 2 @1-2: Make the soup base and refrigerate; add the seafood on the night ; ahead 3 @4: Make the rouille
+duck-confit-with-lentils | keeps 7 ; freezes ; window 12-24h @1: Rub the duck legs with the salt, garlic and thyme and refrigerate ; ahead 5 @2: Confit the duck and keep it covered in its fat in the fridge
+filet-mignon-with-red-wine-jus | keeps 2 ; window 8-24h: Salt the steaks and leave them uncovered on a rack in the fridge
+chicken-supreme-with-mushroom-cream | keeps 3 ; ahead 2: Slice the mushrooms and chop the shallot
