@@ -210,3 +210,42 @@ src Cooking Classy | https://www.cookingclassy.com/chicken-marsala/
 src Tasting Table | https://tastingtable.com/878238/creamy-chicken-marsala-recipe
 fix Chicken simmered in the sauce to 74°C (Cooking Classy cooks it to 165°F)
 ok  Breasts halved, pounded and floured, seared in oil and butter, mushrooms browned, Marsala and broth reduced, cream stirred in, matches Cooking Classy
+
+# miso-black-cod
+src Saveur (Nobu) | https://www.saveur.com/article/recipes/broiled-miso-marinated-black-cod/
+src Just One Cookbook | https://www.justonecookbook.com/wprm_print/miso-cod-black-cod-with-miso
+fix Marinade raised from 20 minutes to overnight (at least 12 hours), up to 2 days (Saveur: 2-3 days; Just One Cookbook: 2-3 days, or overnight with regular white miso)
+fix Broiled about 20 cm below the element, 8 to 12 minutes, to 70°C, tented if it darkens (Saveur: 8 in below, about 10 plus 3 minutes; Just One Cookbook: 8-10 minutes at 8 in)
+ok  White miso, mirin, sake and sugar warmed together and cooled, excess wiped off before cooking, matches both
+
+# lamb-chops-with-mint-gremolata
+src Williams Sonoma | https://www.williams-sonoma.com/m/recipe/lamb-chops-lemon-mint-gremolata.amp.html
+src Grits and Pinecones | https://www.gritsandpinecones.com/cast-iron-lamb-chops/
+fix Chops now cook to your chosen doneness with a temperature (Grits and Pinecones pulls at 60°C for 63°C)
+ok  Rib chops rubbed with oil, garlic and rosemary and seared in a very hot pan 2 to 3 minutes a side, matches both (Williams Sonoma about 2 minutes a side; Grits and Pinecones 3-4)
+ok  Gremolata of mint, parsley, garlic, lemon zest and a little juice and oil matches both
+
+# seafood-linguine-fra-diavolo
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/14417-seafood-fra-diavolo
+src Bowl of Delicious | https://www.bowlofdelicious.com/wprm_print/seafood-linguine-fra-diavolo
+fix Shrimp and calamari cooked until the shrimp are pink and opaque, about 3 minutes (America's Test Kitchen: about 3 minutes until opaque)
+ok  Garlic and pepper flakes in oil, white wine, tomatoes; mussels covered until open and closed ones thrown out, matches America's Test Kitchen (3-4 minutes)
+ok  Linguine cooked just shy of al dente and finished in the sauce with pasta water matches both
+
+# coq-au-vin
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/coq-au-vin.html
+src RecipeTin Eats | https://recipetineats.com/wprm_print/coq-au-vin
+fix Simmer given as about 1 hour, gently, to 74°C at the bone (Once Upon a Chef: about 30 plus 10 minutes after a 15-minute wine reduction; RecipeTin: 45 minutes in the oven)
+ok  Bacon rendered, bone-in chicken browned in the fat, tomato paste, red wine and broth, mushrooms browned separately and added at the end, matches both
+
+# beef-wellington-bites
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/bite-size-beef-wellingtons-4603216
+src Tasting Table | https://www.tastingtable.com/2055656/mini-beef-wellington-bites-recipe/?mode=print
+fix Bake time given as 18 to 20 minutes (Tasting Table: about 20 minutes at 200°C; Food Network: 25-30 minutes for larger parcels)
+ok  2.5 cm tenderloin cubes seared fast, cooled and brushed with Dijon, dry duxelles, wrapped in puff pastry and baked at 200°C, matches both
+
+# mushroom-truffle-risotto
+src Food Network (Tyler Florence) | https://www.foodnetwork.com/recipes/tyler-florence/mushroom-risotto-recipe-1938065
+src Sur La Table | https://www.surlatable.com/wild-mushroom-risotto-with-truffle-oil/REC-344007.html
+ok  Porcini soaked and their liquid added to the broth, fresh mushrooms browned, matches Tyler Florence
+ok  Shallots softened, rice toasted, wine, hot broth a ladle at a time about 22 minutes, finished off the heat with butter, parmesan and truffle oil, matches Sur La Table (16-20 minutes)

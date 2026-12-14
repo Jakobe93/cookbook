@@ -579,8 +579,8 @@ Jasmine rice | 1 1/2 cup | P
 Green onions | 2 | V
 Vegetable oil | 1 tbsp | S
 - Marinade | 2 | Warm the mirin and sake, then whisk in the miso and sugar until smooth. Cool.
-- Marinate | 20 | Coat the fish in the marinade. Overnight is traditional if you have time.
-- Broil | 10 | Wipe off the excess marinade and broil on a lined pan until caramelised in spots and the fish flakes.
+- Marinate | | Coat the fish in the marinade, cover and refrigerate overnight (at least 12 hours), or up to 2 days.
+- Broil | 10 | Wipe off the excess marinade and broil on a lined pan about 20 cm below the element until caramelised in spots and the fish flakes (70°C), 8 to 12 minutes. Tent with foil if it darkens too fast.
 - Serve | 4 | Stir-fry the halved bok choy in the oil. Serve with rice and sliced green onions.
 
 # lamb-chops-with-mint-gremolata | 4 | Easy
@@ -595,7 +595,7 @@ Olive oil | 4 tbsp | S
 Salt and pepper | taste | S
 - Marinate | 15 | Rub the chops with 2 tbsp oil, 2 grated garlic cloves, chopped rosemary, salt and pepper.
 - Gremolata | | Finely chop the mint, parsley and last garlic clove and mix with the lemon zest, a squeeze of juice and 1 tbsp oil.
-- Sear | 6 | Sear the chops in a very hot pan or on the grill, 2 to 3 minutes a side for medium-rare. Rest.
+- Sear | 6 | Sear the chops in a very hot pan or on the grill, 2 to 3 minutes a side, to {red}.
 - Asparagus | 5 | Cook the asparagus in the last of the oil until bright and tender. Serve with the chops and gremolata.
 
 # seafood-linguine-fra-diavolo | 4 | Medium
@@ -612,7 +612,7 @@ Olive oil | 3 tbsp | S
 Salt | taste | S
 - Sauce | 15 | Cook the garlic and pepper flakes in the oil until fragrant, add the wine, then the tomatoes and simmer until thick.
 - Pasta | 10 | Cook the linguine in salted water until just shy of al dente.
-- Seafood | 5 | Add the mussels to the sauce, cover until they start to open, then add the shrimp and calamari and cook until just done. Throw out any mussels that stay closed.
+- Seafood | 5 | Add the mussels to the sauce, cover until they start to open, then add the shrimp and calamari and cook until the shrimp are pink and opaque, about 3 minutes. Throw out any mussels that stay closed.
 - Toss | 1 | Toss the pasta into the sauce with a splash of pasta water. Top with parsley.
 
 # coq-au-vin | 4 | Medium
@@ -633,7 +633,7 @@ Fresh parsley | 2 tbsp | V
 Salt and pepper | taste | S
 - Bacon | 8 | Cook the chopped bacon in a Dutch oven until crisp. Set aside, leaving the fat.
 - Brown | 12 | Season and brown the chicken well in the fat. Set aside.
-- Braise | 60 | Cook the carrots, onions and garlic briefly, add the tomato paste, wine, broth and herbs. Return the chicken and bacon, cover and simmer until very tender.
+- Braise | 60 | Cook the carrots, onions and garlic briefly, add the tomato paste, wine, broth and herbs. Return the chicken and bacon, cover and simmer gently until tender and cooked through (74°C at the bone), about 1 hour.
 - Mushrooms | 8 | Brown the mushrooms in the butter and add them. Thicken the sauce with the cornstarch mixed in a little water, season and scatter with parsley.
 
 # beef-wellington-bites | 6 | Medium
@@ -651,7 +651,7 @@ Salt and pepper | taste | S
 - Sear | 4 | Cut the beef into 2.5 cm (1 in) cubes, season and sear in very hot oil for 30 seconds a side. Cool, then brush with mustard.
 - Duxelles | 10 | Finely chop the mushrooms, shallot and garlic and cook with the thyme until completely dry. Cool.
 - Wrap | | Cut the pastry into squares. Top each with a piece of prosciutto, a spoonful of duxelles and a cube of beef. Fold up and pinch closed, seam down.
-- Bake | 18 | Brush with beaten egg and bake at 200°C (400°F) until puffed and deep golden.
+- Bake | 18 | Brush with beaten egg and bake at 200°C (400°F) until puffed and deep golden, 18 to 20 minutes.
 
 # mushroom-truffle-risotto | 4 | Medium
 Arborio rice | 1 1/2 cup | P
