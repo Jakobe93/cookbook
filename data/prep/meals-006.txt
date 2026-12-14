@@ -1,6 +1,6 @@
 // Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
 gnocchi-with-brown-butter-and-sage | keeps 1 ; ahead 5: Toast and chop the nuts
-korean-fried-chicken-sandwiches | keeps 1 ; window 2-24h @1: Soak the chicken in the salted buttermilk and refrigerate ; ahead 4 @3: Make the gochujang glaze ; ahead 1 @4: Toss the slaw
+korean-fried-chicken-sandwiches | keeps 1 ; window 4-24h @1: Soak the chicken in the salted buttermilk and refrigerate ; ahead 4 @3: Make the gochujang glaze ; ahead 1 @4: Toss the slaw
 halibut-with-beurre-blanc | keeps 1 ; ahead 2: Trim the green beans and mince the shallot
 wild-mushroom-pappardelle | keeps 2 ; ahead 2: Tear the mushrooms and chop the shallots, garlic and parsley
 chicken-saltimbocca | keeps 2 ; ahead 1 @1: Pound the chicken and wrap it with the sage and prosciutto, then refrigerate

@@ -28,7 +28,7 @@ Rice vinegar | 1 tbsp | P
 Pickle slices | 1/2 cup | P
 Vegetable oil for frying | 1 l | S
 Salt | taste | S
-- Brine | 30 | Soak the chicken in the buttermilk with a big pinch of salt.
+- Brine | | Soak the chicken in the buttermilk with a big pinch of salt in the fridge, at least 4 hours or overnight.
 - Fry | 12 | Heat the oil to 175°C (350°F). Dredge the chicken in the flour mixed with cornstarch and salt and fry until deep golden and 80°C inside.
 - Glaze | 2 | Simmer the gochujang, honey, soy sauce and garlic until glossy, then toss with the hot chicken.
 - Slaw | | Toss the coleslaw mix with the mayonnaise and vinegar.
@@ -49,7 +49,7 @@ Salt and pepper | taste | S
 - Sides | 15 | Boil the potatoes until tender, adding the green beans for the last 4 minutes. Drain and season.
 - Reduction | 8 | Simmer the minced shallot, wine and vinegar until only 2 tbsp of liquid is left.
 - Beurre blanc | 3 | Over very low heat, whisk in the cold butter a few cubes at a time until thick and pale. Do not let it boil. Season and add lemon juice.
-- Fish | 8 | Season the halibut and sear in the oil until golden, then flip and cook until just opaque. Serve with the sauce and chives.
+- Fish | 8 | Season the halibut and sear in the oil over medium-high until golden, 4 to 5 minutes, then flip and cook until just opaque and it flakes (70°C), 1 to 3 minutes more. Serve with the sauce and chives.
 
 # wild-mushroom-pappardelle | 4 | Easy
 Pappardelle | 400 g | P

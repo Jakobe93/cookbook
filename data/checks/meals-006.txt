@@ -1,0 +1,19 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+
+# gnocchi-with-brown-butter-and-sage
+src Kitchen Sanctuary | https://www.kitchensanctuary.com/gnocchi-brown-butter-sage/
+src Spend With Pennies | https://spendwithpennies.com/brown-butter-sage-gnocchi
+ok  Gnocchi boiled until they float, butter browned with sage until nutty (2-3 minutes), garlic, lemon and parmesan, matches both
+
+# korean-fried-chicken-sandwiches
+src The East Coast Kitchen | https://theeastcoastkitchen.com/korean-fried-chicken-sandwich/
+src Food Network (Jeff Mauro) | https://www.foodnetwork.com/recipes/jeff-mauro/fried-chicken-sandwich-with-gochujang-glaze-10083802
+fix Buttermilk brine raised from 30 minutes to at least 4 hours in the fridge (both: 4 hours to overnight)
+ok  Fried at 175°C until deep golden; 80°C for thighs is above Health Canada's 74°C (Jeff Mauro: 350°F, 8-10 minutes)
+ok  Gochujang, honey, soy and garlic glaze tossed with the hot chicken matches both
+
+# halibut-with-beurre-blanc
+src Food My Muse | https://foodmymuse.com/wprm_print/halibut-beurre-blanc
+src Food Network (David Rosengarten) | https://www.foodnetwork.com/recipes/mustard-crusted-halibut-with-beurre-blanc-recipe-1921630.amp
+fix Halibut seared 4 to 5 minutes, then 1 to 3 on the second side, to 70°C (Food My Muse: 4-5 then 1-2 minutes)
+ok  Shallot, wine and vinegar reduced to a couple of tablespoons, cold butter whisked in a few cubes at a time off the boil, matches both
