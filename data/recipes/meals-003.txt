@@ -154,8 +154,8 @@ Feta, crumbled | 75 g | D
 Olive oil | 3 tbsp | S
 Salt and pepper | taste | S
 - Toss | | Heat the oven to 220°C (425°F). Toss the chicken and chunked vegetables with the oil, garlic, oregano, lemon zest, salt and pepper.
-- Roast | 25 | Spread on a sheet pan and roast until the chicken is cooked and the vegetables are charred.
-- Finish | 5 | Add the olives and tomatoes for the last 5 minutes. Squeeze lemon over and scatter with feta.
+- Roast | 30 | Spread on a sheet pan and roast until the chicken is nearly cooked and the vegetables are charred at the edges.
+- Finish | 5 | Add the olives and tomatoes and roast 5 minutes more, until the chicken reaches 74°C. Squeeze lemon over and scatter with feta.
 
 # cilantro-lime-shrimp-with-cauliflower-rice | 4 | Easy
 Shrimp, peeled | 600 g | M
@@ -179,7 +179,7 @@ Lime | 2 | V
 Fish sauce | 2 tbsp | P
 Sugar | 1 tsp | P
 Red pepper flakes | 1/2 tsp | P
-Uncooked jasmine rice | 2 tbsp | P
+Uncooked jasmine rice | 3 tbsp | P
 Fresh mint | 1/2 cup | V
 Fresh cilantro | 1/2 cup | V
 Butter lettuce | 1 | V
@@ -202,9 +202,9 @@ Smoked paprika | 1 tsp | P
 Fresh dill | 2 tbsp | V
 Olive oil | 3 tbsp | S
 Salt and pepper | taste | S
-- Potatoes | 15 | Heat the oven to 220°C (425°F). Roast the halved potatoes with 1 tbsp oil and salt.
+- Potatoes | 20 | Heat the oven to 220°C (425°F). Roast the halved potatoes with 1 tbsp oil and salt.
 - Vegetables | | Add the chunked zucchini, pepper and tomatoes with another tablespoon of oil.
-- Fish | 12 | Nestle in the cod, brush with the remaining oil mixed with the garlic and paprika, top with lemon slices and roast until it flakes.
+- Fish | 12 | Nestle in the cod, brush with the remaining oil mixed with the garlic and paprika, top with lemon slices and roast until it flakes and reaches 70°C, 12 to 15 minutes.
 - Serve | | Scatter with dill and squeeze over more lemon.
 
 # chicken-souvlaki-bowls | 4 | Easy
@@ -220,10 +220,10 @@ Red onion | 1/4 | V
 Feta, crumbled | 75 g | D
 Olive oil | 3 tbsp | S
 Salt | taste | S
-- Marinate | 15 | Cube the chicken and toss with 2 tbsp oil, lemon juice, oregano, 2 garlic cloves and salt.
+- Marinate | 15 | Cube the chicken and toss with 2 tbsp oil, lemon juice, oregano, 2 garlic cloves and salt. Fifteen minutes works; 2 hours or more in the fridge (up to a day) gives the best flavour.
 - Rice | 15 | Cook the rice with 1 1/2 cups water, covered, on low until tender.
 - Tzatziki | | Grate half the cucumber, squeeze dry and mix with the yogurt, the last garlic clove and salt.
-- Cook | 10 | Thread onto skewers or cook in a hot pan until charred and cooked through. Serve over rice with tomatoes, the rest of the cucumber, onion, feta and tzatziki.
+- Cook | 10 | Thread onto skewers or cook in a hot pan over high heat, about 3 minutes a side, until charred and 74°C inside. Serve over rice with tomatoes, the rest of the cucumber, onion, feta and tzatziki.
 
 # turkey-chili | 6 | Easy
 Ground turkey | 700 g | M
@@ -240,7 +240,7 @@ Chicken broth | 250 ml | P
 Olive oil | 1 tbsp | S
 Salt | taste | S
 - Brown | 8 | Cook the turkey, onion and pepper in the oil until the turkey is no longer pink. Add the garlic and spices for a minute.
-- Simmer | 25 | Add the tomatoes, rinsed beans and broth and simmer until thick. Season.
+- Simmer | 30 | Add the tomatoes, rinsed beans and broth and simmer, stirring now and then, until thick, 30 minutes or longer. Season.
 
 # steak-salad-with-balsamic | 4 | Easy
 Sirloin steak | 500 g | M
@@ -253,7 +253,7 @@ Balsamic vinegar | 2 tbsp | P
 Dijon mustard | 1 tsp | P
 Olive oil | 5 tbsp | S
 Salt and pepper | taste | S
-- Steak | 8 | Season the steak well and sear in 1 tbsp oil over high heat to medium-rare, about 4 minutes a side.
+- Steak | 8 | Season the steak well and sear in 1 tbsp oil over high heat, about 4 minutes a side, to 60°C; it climbs to about 63°C, medium-rare, as it rests.
 - Rest | 5 | Rest the steak, then slice thinly against the grain.
 - Dressing | | Whisk the vinegar, mustard and the rest of the oil with salt and pepper.
 - Salad | | Toss the greens, tomatoes and sliced onion with the dressing and top with the steak, cheese and walnuts.
@@ -286,9 +286,9 @@ Fresh thyme | 4 | V
 Butternut squash, cubed | 400 g | V
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
-- Heat the oven | | Heat the oven to 220°C (425°F).
-- Sear | 6 | Season the pork and sear in 1 tbsp oil in an oven-safe pan until browned all over.
-- Roast | 18 | Brush with the mustard and maple syrup. Surround with the apple and onion wedges, squash and thyme tossed in the rest of the oil, and roast until the pork reaches 71°C.
+- Squash | 15 | Heat the oven to 220°C (425°F). Toss the squash with half the remaining oil, salt and pepper and roast on a sheet pan for 15 minutes so it gets a head start.
+- Sear | 6 | Meanwhile season the pork and sear in 1 tbsp oil in a skillet until browned all over.
+- Roast | 20 | Brush the pork with the mustard and maple syrup. Toss the apple and onion wedges and thyme with the last of the oil, add them to the squash, set the pork on top and roast until the pork reaches 71°C, 18 to 22 minutes.
 - Rest | 5 | Rest the pork, then slice and serve with the roasted fruit and vegetables.
 
 # chicken-tikka-skewers-with-cucumber-salad | 4 | Easy
