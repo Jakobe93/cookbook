@@ -157,3 +157,75 @@ src Le Creme de la Crumb | https://www.lecremedelacrumb.com/?p=33102
 src Food Faith Fitness | https://www.foodfaithfitness.com/pork-lettuce-wraps/
 fix Pork browned until no pink is left
 ok  500 g pork with garlic, ginger and water chestnuts, then 1/4 cup hoisin, soy and rice vinegar until glossy, matches Food Faith Fitness exactly (1 lb pork, 1/4 cup hoisin, 2 tbsp soy, 1 tbsp vinegar)
+
+# lemon-dill-trout-with-asparagus
+src HelloFresh | https://hellofresh.com/recipes/sheet-pan-lemon-dill-trout-asparagus-66cc9a62bced2ef414e81803
+src Global News (Canadian Living) | https://globalnews.ca/news/1942806/recipe-baked-steelhead-trout-with-asparagus-potatoes-and-herbs
+fix Added 8-10 minutes and 70°C for the trout
+ok  Asparagus and trout roasted on one pan at 220°C (425°F) with lemon, dill and butter, matches HelloFresh (10-12 minutes together at 425°F)
+
+# harissa-chickpea-and-veggie-bowls
+src Two Peas & Their Pod | https://www.twopeasandtheirpod.com/roasted-cauliflower-sweet-potato-chickpea-bowl/
+src The First Mess | https://thefirstmess.com/2018/03/07/harissa-chickpea-bowl-vegan-recipe/
+ok  Chickpeas, sweet potato and cauliflower roasted with spice about 25 minutes match Two Peas & Their Pod (400°F, 25-30); lemony tahini sauce as The First Mess
+
+# garlic-butter-steak-bites
+src Spend With Pennies | https://www.spendwithpennies.com/garlic-butter-steak-bites/
+src Salt & Lavender | https://www.saltandlavender.com/garlic-butter-steak-bites/
+fix Added about 2 minutes a side and Health Canada's 63°C for medium-rare
+ok  700 g sirloin in 2.5 cm cubes, seared hot in batches, then butter and garlic on lower heat, matches both (1 1/2 lb, 2-3 minutes a side, two batches)
+
+# chicken-alfredo-with-zucchini-noodles
+src Wendy Polisi | https://wendypolisi.com/chicken-zucchini-noodle-alfredo/
+src Healthy Fitness Meals | https://healthyfitnessmeals.com/chicken-alfredo-zoodles/
+ok  Butter, garlic, cream reduced, parmesan whisked in, zoodles warmed in the sauce only a minute or two so they don't weep, matches Wendy Polisi; chicken to 74°C
+
+# bacon-wrapped-chicken-thighs
+src Pinch and Swirl | https://pinchandswirl.com/bacon-wrapped-chicken-thighs/
+src Government of Canada (Northern recipes) | https://www.canada.ca/en/public-health/services/northern-recipes/bacon-wrapped-chicken-thighs.html
+ok  8 thighs each wrapped in a slice of bacon, on a rack at 200°C (400°F) for about 35 minutes until the bacon crisps, matches Pinch and Swirl (400°F, 25-35 minutes, rack, 165°F)
+
+# salmon-with-creamy-spinach
+src Le Creme de la Crumb | https://www.lecremedelacrumb.com/salmon-florentine/
+src Averie Cooks | https://www.averiecooks.com/salmon-florentine/
+fix Added sear times and 70°C (both sear about 4-5 minutes, then 3-7 on the second side)
+ok  Cream cheese, cream, garlic and parmesan sauce with spinach wilted in matches Le Creme de la Crumb (4 oz cream cheese, 3/4 cup cream)
+
+# cheeseburger-lettuce-wraps
+src McCormick | https://www.mccormick.com/blogs/recipes/lettuce-wrap-burgers
+src How Sweet Eats | https://www.howsweeteats.com/2025/05/lettuce-wrap-burgers/
+ok  Patties cooked hot to 71°C with cheese melted on for the last minute, a mayo-ketchup-mustard-pickle sauce and iceberg wraps match McCormick (160°F, 4-5 minutes then 1-2 with cheese)
+
+# cauliflower-mac-and-cheese-with-sausage
+src That Low Carb Life | https://thatlowcarblife.com/wprm_print/baked-cauliflower-mac-and-cheese-with-smoked-sausage
+src A Family Feast | https://www.afamilyfeast.com/keto-mac-and-cheese-with-sausage/
+ok  Cauliflower boiled until just tender, smoked sausage, cream and cream cheese with cheddar, baked about 15 minutes until bubbling, matches That Low Carb Life almost exactly (16 oz cauliflower, 14 oz sausage, 1/4 cup cream, 2 oz cream cheese, 350°F 15 minutes)
+
+# pork-chops-with-mushroom-cream-sauce
+src Natasha's Kitchen | https://natashaskitchen.com/pork-chops-in-creamy-mushroom-sauce/
+src Averie Cooks | https://averiecooks.com/creamy-mushroom-pork-chops
+ok  Chops seared and set aside, mushrooms browned, shallot and garlic, broth to deglaze, then cream and Dijon, matches Natasha's Kitchen (8 oz mushrooms); pork to 71°C (Health Canada) where both use 145°F
+
+# chicken-cordon-bleu-bake
+src Mel's Kitchen Cafe | https://www.melskitchencafe.com/chicken-cordon-bleu-bake/
+src Food Network (Ree Drummond) | https://www.foodnetwork.com/recipes/ree-drummond/chicken-cordon-bleu-casserole-3262775
+fix Breasts pounded to an even 2 cm and baked 30-35 minutes to 74°C: Mel's Kitchen Cafe slices raw chicken thin so it cooks through in the sauce, and readers there reported undercooked chicken when it was thicker
+ok  Ham and Swiss with a creamy Dijon sauce, matches both
+
+# buffalo-chicken-stuffed-peppers
+src Well Plated | https://www.wellplated.com/buffalo-chicken-stuffed-peppers/
+src Budget Bytes | https://www.budgetbytes.com/buffalo-chicken-stuffed-peppers/
+fix Bake 25 -> 30-35 minutes with a splash of water in the dish so the raw peppers go tender (Well Plated: 375°F, 30-35 minutes, water in the pan)
+ok  Shredded chicken with hot sauce and cream cheese, mozzarella and blue cheese, matches both
+
+# zucchini-lasagna
+src Downshiftology | https://downshiftology.com/recipes/zucchini-lasagna
+src Natasha's Kitchen | https://natashaskitchen.com/zucchini-lasagna-recipe/
+fix Covered 30 minutes, then uncovered 10-15, and rested 15 minutes instead of 10 (Natasha's Kitchen: 40-45 covered then broiled, rest 15 minutes)
+fix Beef browned until no pink is left
+ok  Salted, blotted zucchini planks with ricotta-egg-parmesan, meat sauce and mozzarella, matches Downshiftology (salt 15 minutes and blot)
+
+# garlic-shrimp-scampi-with-zoodles
+src Well Plated | https://wellplated.com/healthy-shrimp-scampi
+src Damn Delicious | https://damndelicious.net/2015/01/24/zucchini-shrimp-scampi/
+ok  Shrimp cooked in butter until pink, set aside; garlic, chili flakes, 1/4 cup broth and lemon, zoodles warmed only 1-2 minutes, matches both (1 lb shrimp, 1 1/2 lb zucchini)

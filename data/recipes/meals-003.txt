@@ -470,7 +470,7 @@ Butter | 2 tbsp | D
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Asparagus | 10 | Heat the oven to 220°C (425°F). Toss the trimmed asparagus with 1 tbsp oil and salt on a sheet pan and roast for 5 minutes.
-- Trout | 8 | Add the trout skin-side down, brush with the rest of the oil, season and top with lemon slices. Roast until it flakes.
+- Trout | 8 | Add the trout skin-side down, brush with the rest of the oil, season and top with lemon slices. Roast until it flakes and reaches 70°C, 8 to 10 minutes.
 - Lemon butter | 1 | Melt the butter with the garlic, dill and a squeeze of lemon and spoon over the fish.
 
 # harissa-chickpea-and-veggie-bowls | 4 | Easy
@@ -501,7 +501,7 @@ Green beans | 400 g | V
 Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
 - Beans | 5 | Steam or sauté the green beans until crisp-tender. Season and set aside.
-- Sear | 5 | Cut the steak into 2.5 cm (1 in) cubes, season well and sear in the oil over very high heat in batches until browned outside and pink inside.
+- Sear | 5 | Cut the steak into 2.5 cm (1 in) cubes, season well and sear in the oil over very high heat in batches, about 2 minutes a side, until browned outside and still pink in the centre (63°C for medium-rare).
 - Garlic butter | 1 | Lower the heat, add the butter, garlic and pepper flakes and toss the steak until coated. Finish with parsley.
 
 # chicken-alfredo-with-zucchini-noodles | 4 | Easy
@@ -543,7 +543,7 @@ Parmesan, grated | 30 g | D
 Lemon | 1 | V
 Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
-- Sear | 8 | Season the salmon and sear in the oil, skin-side down, until crisp, then flip and cook until just done. Set aside.
+- Sear | 8 | Season the salmon and sear in the oil, skin-side down, until crisp, about 5 minutes, then flip and cook until it flakes and reaches 70°C, 3 to 4 minutes more. Set aside.
 - Sauce | 3 | Melt the butter with the garlic, then stir in the cream cheese, cream and parmesan until smooth.
 - Spinach | 2 | Add the spinach and stir until wilted. Season and add a squeeze of lemon.
 - Serve | | Spoon the creamy spinach onto plates and top with the salmon.
@@ -605,10 +605,10 @@ Dijon mustard | 1 tbsp | P
 Parmesan, grated | 30 g | D
 Garlic powder | 1/2 tsp | P
 Salt and pepper | taste | S
-- Prep | | Heat the oven to 190°C (375°F). Season the chicken and lay in a baking dish.
+- Prep | | Heat the oven to 190°C (375°F). Pound the chicken to an even 2 cm thickness, season and lay in a baking dish.
 - Layer | | Top each breast with 2 slices of ham and a slice of Swiss.
 - Sauce | 3 | Warm the cream, cream cheese, mustard and garlic powder until smooth and pour around the chicken. Sprinkle with parmesan.
-- Bake | 30 | Bake until bubbling and the chicken reaches 74°C.
+- Bake | 32 | Bake until bubbling and the chicken reaches 74°C, 30 to 35 minutes.
 
 # buffalo-chicken-stuffed-peppers | 4 | Easy
 Bell peppers | 4 | V
@@ -621,7 +621,7 @@ Green onions | 2 | V
 Blue cheese, crumbled | 40 g | D
 - Peppers | | Heat the oven to 190°C (375°F). Halve and seed the peppers.
 - Filling | | Mix the chicken with the hot sauce, softened cream cheese, ranch and half the mozzarella.
-- Bake | 25 | Fill the peppers, top with the rest of the mozzarella and bake until the peppers are tender and the cheese bubbles.
+- Bake | 30 | Fill the peppers, set them in a baking dish with a splash of water, top with the rest of the mozzarella and bake until the peppers are tender and the cheese bubbles, 30 to 35 minutes.
 - Serve | | Top with green onions and blue cheese.
 
 # zucchini-lasagna | 6 | Medium
@@ -636,9 +636,9 @@ Garlic | 2 cloves | V
 Dried Italian seasoning | 1 tsp | P
 Salt | taste | S
 - Zucchini | 15 | Slice the zucchini lengthwise into thin planks, salt them and let sit on paper towels, then pat dry. Heat the oven to 190°C (375°F).
-- Meat sauce | 10 | Brown the beef with the garlic, drain, then add the marinara and seasoning.
+- Meat sauce | 10 | Brown the beef with the garlic until no pink is left, drain, then add the marinara and seasoning.
 - Layer | | Mix the ricotta, egg and parmesan. Layer zucchini, ricotta, meat sauce and mozzarella in a baking dish three times.
-- Bake | 40 | Bake until bubbling and golden, then rest 10 minutes so it slices cleanly.
+- Bake | 45 | Cover with foil and bake 30 minutes, then uncover and bake 10 to 15 minutes more until bubbling and golden. Rest 15 minutes so it slices cleanly.
 
 # garlic-shrimp-scampi-with-zoodles | 4 | Easy
 Large shrimp, peeled | 600 g | M
