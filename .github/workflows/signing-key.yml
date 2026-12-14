@@ -1,0 +1,44 @@
+# One-time: creates Mise's private release key, locked with the SIGNING_PASSWORD secret.
+# The key never leaves GitHub's runner unlocked. Only the password-protected file
+# (signing/release.p12) is committed; without the password it's useless.
+# Run it from the Actions tab after adding the secret. It refuses to replace an existing key.
+name: Create signing key
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  key:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Create the key
+        env:
+          PASS: ${{ secrets.SIGNING_PASSWORD }}
+        run: |
+          if [ ${#PASS} -lt 24 ]; then
+            echo "::error::Add a repository secret named SIGNING_PASSWORD (24+ random characters) first."
+            exit 1
+          fi
+          if [ -f signing/release.p12 ]; then
+            echo "::error::A key already exists. Replacing it would break updates for everyone who has the app."
+            exit 1
+          fi
+          keytool -genkeypair -storetype PKCS12 -keystore signing/release.p12 -alias mise \
+            -keyalg RSA -keysize 4096 -validity 10000 \
+            -storepass:env PASS -keypass:env PASS \
+            -dname "CN=Mise, O=Jakobe93, C=CA"
+          # The certificate fingerprint is public information: Google asks for it when registering the app.
+          keytool -list -v -keystore signing/release.p12 -storepass:env PASS -alias mise | grep -E "SHA-?256:" | head -1 | tee signing/fingerprint.txt
+
+      - name: Commit the locked key
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add signing/release.p12 signing/fingerprint.txt
+          git commit -m "Signing: add the password-protected release key"
+          git push

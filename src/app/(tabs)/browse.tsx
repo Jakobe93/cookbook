@@ -35,7 +35,9 @@ export default function Browse() {
     if (params.saved === '1') setSavedOnly(true);
   }, [params.kind, params.quick, params.saved]);
 
-  const groups = useMemo(() => [...new Set(library.filter((d) => d.kind === kind).map((d) => d.group))], [kind]);
+  // state.custom: imported recipes add a "My Recipes" group.
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const groups = useMemo(() => [...new Set(library.filter((d) => d.kind === kind).map((d) => d.group))], [kind, state.custom]);
 
   const results = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -51,7 +53,8 @@ export default function Browse() {
     });
     const by = { az: (a: typeof list[0], b: typeof list[0]) => a.name.localeCompare(b.name), quick: (a: typeof list[0], b: typeof list[0]) => a.minutes - b.minutes, cheap: (a: typeof list[0], b: typeof list[0]) => a.cost - b.cost }[sort];
     return list.sort(by);
-  }, [kind, group, mealType, quick, diets, mine, query, sort, state.prefs, savedOnly, state.saved]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [kind, group, mealType, quick, diets, mine, query, sort, state.prefs, savedOnly, state.saved, state.custom]);
 
   const toggleDiet = (t: string) => setDiets((d) => (d.includes(t) ? d.filter((x) => x !== t) : [...d, t]));
 

@@ -179,6 +179,12 @@ export default function Settings() {
               ) : null}
             </>
           ) : null}
+          {ps.slots.includes('dinner') ? (
+            <>
+              <Divider />
+              <ToggleRow icon="layers" title="Add a side to dinners" detail="Picks a side that goes with each dinner, like roasted veg or rice" value={ps.dinnerSides} onChange={(dinnerSides) => setPlan({ dinnerSides })} />
+            </>
+          ) : null}
           <Divider />
           <ToggleRow icon="bell" title="Grocery day reminder" detail={`The night before: plan your week. ${WEEKDAYS[ps.groceryDay]} at ${ps.reminderHour} a.m.: your list is ready.`} value={ps.reminder} onChange={toggleReminder} />
         </Section>

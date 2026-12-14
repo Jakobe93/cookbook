@@ -50,12 +50,26 @@ jobs:
       - name: Generate the Android project
         run: npx expo prebuild --platform android --no-install --clean
 
-      # Release builds are signed with the template's debug key for now: stable, so updates
-      # install over each other, but fine for testing only. Swap in a private key before sharing.
       # arm64 only: every current Android phone, and half the build time.
       - name: Build APK
         working-directory: android
         run: ./gradlew assembleRelease --no-daemon -PreactNativeArchitectures=arm64-v8a
+
+      # Gradle signs with the shared debug key; once the private key is set up (signing/README.md),
+      # re-sign with it. apksigner replaces the old signature.
+      - name: Sign with the private key
+        env:
+          PASS: ${{ secrets.SIGNING_PASSWORD }}
+        run: |
+          APK=android/app/build/outputs/apk/release/app-release.apk
+          if [ -n "$PASS" ] && [ -f signing/release.p12 ]; then
+            BT=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+            "$BT/apksigner" sign --ks signing/release.p12 --ks-type PKCS12 --ks-key-alias mise \
+              --ks-pass env:PASS --key-pass env:PASS "$APK"
+            "$BT/apksigner" verify --print-certs "$APK" | grep -E "Signer #1 certificate (DN|SHA-256)"
+          else
+            echo "::warning::Signed with the shared debug key (testing only). See signing/README.md."
+          fi
 
       - name: Name the APK
         id: apk

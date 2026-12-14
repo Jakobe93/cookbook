@@ -1,8 +1,9 @@
 import Feather from '@expo/vector-icons/Feather';
 import { router, useLocalSearchParams } from 'expo-router';
 import { useMemo, useState } from 'react';
-import { Linking, Pressable, ScrollView, Share, Text, View } from 'react-native';
+import { Alert, Linking, Pressable, ScrollView, Share, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import AddToPlan from '@/components/AddToPlan';
 import DishArt from '@/components/DishArt';
 import { photos } from '@/data/photos';
 import { DishTile } from '@/components/DishCard';
@@ -22,7 +23,7 @@ function Stat({ label, value, color }: { label: string; value: string; color?: s
   );
 }
 
-function RoundButton({ icon, label, onPress, color }: { icon: 'chevron-left' | 'bookmark' | 'share-2'; label: string; onPress: () => void; color?: string }) {
+function RoundButton({ icon, label, onPress, color }: { icon: 'chevron-left' | 'bookmark' | 'share-2' | 'calendar'; label: string; onPress: () => void; color?: string }) {
   return (
     <Pressable onPress={onPress} accessibilityRole="button" accessibilityLabel={label} hitSlop={6}
       style={{ width: 44, height: 44, borderRadius: 22, backgroundColor: 'rgba(10,10,12,0.72)', alignItems: 'center', justifyContent: 'center' }}>
@@ -41,6 +42,8 @@ export default function RecipeScreen() {
   const [tab, setTab] = useState<'ing' | 'steps'>('ing');
   const [serves, setServes] = useState(full?.serves ?? state.prefs.household);
   const [have, setHave] = useState<string[]>(() => full?.ingredients.filter((i) => i.staple).map((i) => i.key) ?? []);
+  const [planOpen, setPlanOpen] = useState(false);
+  const [planned, setPlanned] = useState('');
 
   const similar = useMemo(
     () => (dish ? dailyShuffle(library.filter((d) => d.kind === dish.kind && d.group === dish.group && d.id !== dish.id), 11).slice(0, 8) : []),
@@ -76,6 +79,7 @@ export default function RecipeScreen() {
 
   return (
     <View style={{ flex: 1, backgroundColor: c.bg }}>
+      {full ? <AddToPlan dish={dish} visible={planOpen} onClose={() => setPlanOpen(false)} onAdded={setPlanned} /> : null}
       <ScrollView contentContainerStyle={{ paddingBottom: 120 }}>
         <View style={{ height: 300, borderBottomLeftRadius: 24, borderBottomRightRadius: 24, overflow: 'hidden' }}>
           <DishArt dish={dish} size="hero" />
@@ -83,7 +87,8 @@ export default function RecipeScreen() {
           <View style={{ position: 'absolute', top: insets.top + 8, left: 16, right: 16, flexDirection: 'row', justifyContent: 'space-between' }}>
             <RoundButton icon="chevron-left" label="Back" onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))} />
             <View style={{ flexDirection: 'row', gap: 8 }}>
-              <RoundButton icon="share-2" label="Share" onPress={() => Share.share({ message: `${dish.name} (${minutesLabel(dish.minutes)}, about ${money(dish.cost)} a serving), from Mise` }).catch(() => {})} />
+              {full ? <RoundButton icon="calendar" label="Add to plan" onPress={() => setPlanOpen(true)} /> : null}
+              <RoundButton icon="share-2" label="Share" onPress={() => Share.share({ message: dish.source ? `${dish.name}: ${dish.source}` : `${dish.name} (${minutesLabel(dish.minutes)}, about ${money(dish.cost)} a serving), from Mise` }).catch(() => {})} />
               <RoundButton icon="bookmark" label={saved ? 'Remove from saved' : 'Save recipe'} onPress={toggleSave} color={saved ? c.accent : '#FFFFFF'} />
             </View>
           </View>
@@ -92,6 +97,43 @@ export default function RecipeScreen() {
             <Text style={{ fontFamily: F.display, fontSize: 40, lineHeight: 38, color: '#FFFFFF', textTransform: 'uppercase' }}>{dish.name}</Text>
           </View>
         </View>
+
+        {dish.source ? (
+          <View style={{ flexDirection: 'row', justifyContent: 'space-between', paddingHorizontal: 20, paddingTop: 8 }}>
+            <Pressable onPress={() => Linking.openURL(dish.source!).catch(() => {})} accessibilityRole="link" hitSlop={8} style={{ flex: 1 }}>
+              <Text numberOfLines={1} style={{ fontFamily: F.body, fontSize: 12, color: c.link }}>Recipe from {dish.source.replace(/^https?:\/\/(www\.)?/, '').split('/')[0]} · open original</Text>
+            </Pressable>
+            <Pressable
+              onPress={() =>
+                Alert.alert('Delete this recipe?', `${dish.name} will be removed from your recipes and plans.`, [
+                  { text: 'Cancel', style: 'cancel' },
+                  {
+                    text: 'Delete',
+                    style: 'destructive',
+                    onPress: () => {
+                      router.back();
+                      update((s) => ({
+                        custom: s.custom.filter((x) => x.dish.id !== dish.id),
+                        saved: s.saved.filter((x) => x !== dish.id),
+                        plans: s.plans.map((p) => ({
+                          ...p,
+                          days: p.days.map((d) => ({
+                            ...d,
+                            meals: Object.fromEntries(Object.entries(d.meals).filter(([, v]) => v !== dish.id)),
+                            locked: d.locked.filter((l) => d.meals[l] !== dish.id),
+                          })),
+                        })),
+                      }));
+                    },
+                  },
+                ])
+              }
+              accessibilityRole="button"
+              hitSlop={8}>
+              <Text style={{ fontFamily: F.body, fontSize: 12, color: c.danger }}>Delete</Text>
+            </Pressable>
+          </View>
+        ) : null}
 
         {photos[dish.id] ? (
           <View style={{ flexDirection: 'row', justifyContent: 'space-between', paddingHorizontal: 20, paddingTop: 8 }}>
@@ -112,9 +154,18 @@ export default function RecipeScreen() {
         ) : null}
 
         <View style={{ padding: 20, gap: 16 }}>
+          {planned ? (
+            <Pressable onPress={() => router.push('/plan')} accessibilityRole="button">
+              <Card style={{ padding: 12, flexDirection: 'row', alignItems: 'center', gap: 10, borderColor: c.accent }}>
+                <Feather name="check-circle" size={18} color={c.link} />
+                <Text style={{ flex: 1, fontFamily: F.bodyMedium, fontSize: 14, color: c.text }}>{planned}</Text>
+                <Text style={{ fontFamily: F.display, fontSize: 14, letterSpacing: 1, color: c.link }}>VIEW PLAN</Text>
+              </Card>
+            </Pressable>
+          ) : null}
           <Card style={{ flexDirection: 'row' }}>
             <Stat label="Time" value={minutesLabel(dish.minutes).toUpperCase()} />
-            <Stat label="Per serving (est.)" value={`~${money(dish.cost)}`} color={c.money} />
+            {dish.cost ? <Stat label="Per serving (est.)" value={`~${money(dish.cost)}`} color={c.money} /> : <Stat label="Serves" value={String(full?.serves ?? '')} />}
             <Stat label={full ? 'Level' : 'Protein'} value={(full?.level ?? (dish.protein === 'None' || !dish.protein ? 'Veg' : dish.protein)).toUpperCase()} />
           </Card>
 

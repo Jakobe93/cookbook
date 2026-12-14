@@ -51,6 +51,9 @@ type Props = { dish: Dish; size?: 'thumb' | 'card' | 'hero' };
 
 export default function DishArt({ dish, size = 'card' }: Props) {
   const photo = photos[dish.id];
+  if (dish.image) {
+    return <Image source={{ uri: dish.image }} resizeMode="cover" fadeDuration={150} accessibilityIgnoresInvertColors style={{ width: '100%', height: '100%', backgroundColor: '#1E1C1A' }} />;
+  }
   if (photo) {
     return <Image source={photo.src} resizeMode="cover" fadeDuration={150} accessibilityIgnoresInvertColors style={{ width: '100%', height: '100%', backgroundColor: '#1E1C1A' }} />;
   }

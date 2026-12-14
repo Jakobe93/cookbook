@@ -1,7 +1,8 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { createContext, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { useColorScheme } from 'react-native';
-import { defaultPrefs, type Prefs } from './library';
+import { defaultPrefs, setCustomDishes, type Dish, type Prefs } from './library';
+import { setCustomRecipes, type FullRecipe } from './recipes';
 import { palettes, type Palette } from './theme';
 
 // Everything the app remembers lives on the phone only (AsyncStorage).
@@ -23,6 +24,8 @@ export type PlanSettings = {
   lunchDays: 'weekdays' | 'all';
   /** Cook one extra serving at dinner and pack it for the next day's lunch. */
   leftoverLunch: boolean;
+  /** Pair each planned dinner with a side dish. */
+  dinnerSides: boolean;
   reminder: boolean;
   reminderHour: number;
 };
@@ -32,7 +35,11 @@ export type PlanDay = {
   locked: Slot[];
   /** Slots deliberately left empty (eating out, leftovers night). */
   skipped: Slot[];
+  /** Side dish served with dinner. */
+  side?: string;
 };
+/** A recipe the user imported from a link. Works everywhere a built-in dish does. */
+export type CustomRecipe = { dish: Dish; recipe: FullRecipe; addedAt: number };
 export type WeekPlan = { start: string; days: PlanDay[]; seed: number };
 export type ThemeChoice = 'system' | 'dark' | 'light';
 export type Units = 'metric' | 'imperial';
@@ -52,11 +59,13 @@ export type AppState = {
   postal: string;
   hiddenStores: string[];
   planSettings: PlanSettings;
-  plan: WeekPlan | null;
+  /** This week's plan and, once started, next week's. Older weeks are dropped. */
+  plans: WeekPlan[];
+  custom: CustomRecipe[];
 };
 
 export const defaultPlanSettings: PlanSettings = {
-  groceryDay: 0, slots: ['lunch', 'dinner'], lunchDays: 'weekdays', leftoverLunch: false, reminder: false, reminderHour: 9,
+  groceryDay: 0, slots: ['lunch', 'dinner'], lunchDays: 'weekdays', leftoverLunch: false, dinnerSides: true, reminder: false, reminderHour: 9,
 };
 
 const initial: AppState = {
@@ -73,7 +82,8 @@ const initial: AppState = {
   postal: 'P7C',
   hiddenStores: [],
   planSettings: defaultPlanSettings,
-  plan: null,
+  plans: [],
+  custom: [],
 };
 
 const KEY = 'mise.state.v1';
@@ -96,8 +106,10 @@ export function AppProvider({ children }: { children: ReactNode }) {
     AsyncStorage.getItem(KEY)
       .then((json) => {
         if (!json) return;
-        const saved = JSON.parse(json) as Partial<AppState>;
-        setState({ ...initial, ...saved, prefs: { ...defaultPrefs, ...saved.prefs }, planSettings: { ...defaultPlanSettings, ...saved.planSettings } });
+        const saved = JSON.parse(json) as Partial<AppState> & { plan?: WeekPlan | null };
+        const { plan, ...rest } = saved;
+        const plans = rest.plans ?? (plan ? [plan] : []); // builds before b22 kept a single plan
+        setState({ ...initial, ...rest, plans, prefs: { ...defaultPrefs, ...rest.prefs }, planSettings: { ...defaultPlanSettings, ...rest.planSettings } });
       })
       .catch(() => {})
       .finally(() => {
@@ -113,6 +125,12 @@ export function AppProvider({ children }: { children: ReactNode }) {
     }, 250);
     return () => clearTimeout(t);
   }, [state]);
+
+  // Imported recipes join the library before anything renders that might look them up.
+  useMemo(() => {
+    setCustomDishes(state.custom.map((x) => x.dish));
+    setCustomRecipes(Object.fromEntries(state.custom.map((x) => [x.dish.id, x.recipe])));
+  }, [state.custom]);
 
   const value = useMemo<Ctx>(
     () => ({

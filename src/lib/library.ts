@@ -16,11 +16,28 @@ export type Dish = {
   cost: number;
   tags: string[];
   pairs: string[];
+  /** Imported recipes only: photo URL and the page it came from. */
+  image?: string;
+  source?: string;
 };
 
-export const library = raw as Dish[];
+const builtIn = raw as Dish[];
+/** Built-in dishes plus the user's imported ones (see setCustomDishes). */
+export const library: Dish[] = [...builtIn];
 const byId = new Map(library.map((d) => [d.id, d]));
 export const getDish = (id: string) => byId.get(id);
+
+/** Called by the app state whenever imported recipes change. */
+export function setCustomDishes(custom: Dish[]) {
+  library.length = 0;
+  library.push(...builtIn, ...custom);
+  byId.clear();
+  for (const d of library) byId.set(d.id, d);
+}
+
+export const MY_RECIPES = 'My Recipes';
+/** "~$4.20" for built-in dishes; imported recipes have no estimate. */
+export const costLabel = (d: Dish) => (d.cost > 0 ? `~$${d.cost.toFixed(2)}` : '');
 
 export const KINDS: { id: Kind; label: string }[] = [
   { id: 'meal', label: 'Meals' },

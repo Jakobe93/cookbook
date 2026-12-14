@@ -8,7 +8,14 @@ export type Ingredient = { key: string; name: string; amount: number; unit: stri
 export type Step = { title: string; text: string; timerMin?: number };
 export type FullRecipe = { serves: number; level: string; ingredients: Ingredient[]; steps: Step[] };
 
-export const recipes = data as unknown as Record<string, FullRecipe>;
+export const recipes = { ...(data as unknown as Record<string, FullRecipe>) };
+const builtInIds = new Set(Object.keys(recipes));
+
+/** Called by the app state whenever imported recipes change. */
+export function setCustomRecipes(custom: Record<string, FullRecipe>) {
+  for (const id of Object.keys(recipes)) if (!builtInIds.has(id)) delete recipes[id];
+  Object.assign(recipes, custom);
+}
 
 const FRAC: Record<string, string> = { '0.25': '¼', '0.5': '½', '0.75': '¾' };
 

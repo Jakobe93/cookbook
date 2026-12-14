@@ -75,6 +75,7 @@ function Shell({ fontsReady }: { fontsReady: boolean }) {
         <Stack.Screen name="onboarding" options={{ animation: 'fade', gestureEnabled: false }} />
         <Stack.Screen name="recipe/[id]" />
         <Stack.Screen name="prices" />
+        <Stack.Screen name="import" />
       </Stack>
     </>
   );

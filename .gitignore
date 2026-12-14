@@ -43,3 +43,6 @@ yarn-error.*
 
 # signing keys never go in git
 *.keystore
+
+# The release key is committed on purpose: it is locked with the SIGNING_PASSWORD secret. See signing/README.md.
+!signing/release.p12

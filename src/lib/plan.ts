@@ -26,6 +26,23 @@ export function weekStart(groceryDay: number, now = new Date()) {
   return iso(d);
 }
 
+/** The week after the one starting on `start`. */
+export function nextWeek(start: string) {
+  const s = parseDay(start);
+  return iso(new Date(s.getFullYear(), s.getMonth(), s.getDate() + 7));
+}
+
+export function emptyWeek(start: string): WeekPlan {
+  return { start, days: weekDates(start).map((date) => ({ date, meals: {}, locked: [], skipped: [] })), seed: Date.now() };
+}
+
+/** Saves a week's plan and drops weeks that are over. */
+export function putPlan(plans: WeekPlan[], plan: WeekPlan, currentStart: string): WeekPlan[] {
+  return [...plans.filter((p) => p.start !== plan.start && p.start >= currentStart), plan].sort((a, b) => a.start.localeCompare(b.start));
+}
+
+export const planFor = (plans: WeekPlan[], start: string) => plans.find((p) => p.start === start) ?? null;
+
 export function weekDates(start: string) {
   const s = parseDay(start);
   return Array.from({ length: 7 }, (_, i) => iso(new Date(s.getFullYear(), s.getMonth(), s.getDate() + i)));
@@ -41,9 +58,10 @@ const isWeekend = (date: string) => [0, 6].includes(parseDay(date).getDay());
 
 /** Which slots a given day plans, from the settings. Snacks are made in batches that last
  *  a few days, so they're planned on grocery day and mid-week only. */
-export function slotsFor(date: string, s: PlanSettings): Slot[] {
+export function slotsFor(date: string, s: PlanSettings, day?: PlanDay): Slot[] {
   const offset = (parseDay(date).getDay() - s.groceryDay + 7) % 7;
   return SLOTS.map((x) => x.id).filter((slot) => {
+    if (day?.meals[slot]) return true; // something you added by hand always shows
     if (!s.slots.includes(slot)) return false;
     if (slot === 'lunch' && s.lunchDays === 'weekdays' && isWeekend(date)) return false;
     if (slot === 'snack' && offset !== 0 && offset !== 3) return false;
@@ -55,7 +73,7 @@ export function slotsFor(date: string, s: PlanSettings): Slot[] {
 export function lunchIsLeftovers(plan: WeekPlan, i: number, s: PlanSettings) {
   if (!s.leftoverLunch || i === 0) return false;
   const day = plan.days[i];
-  return slotsFor(day.date, s).includes('lunch') && !!plan.days[i - 1].meals.dinner;
+  return !day.meals.lunch && slotsFor(day.date, s, day).includes('lunch') && !day.skipped.includes('lunch') && !!plan.days[i - 1].meals.dinner;
 }
 
 // Seeded random so "plan my week" is repeatable until you shuffle.
@@ -120,6 +138,18 @@ function choose(slot: Slot, date: string, prefs: Prefs, ctx: Ctx, prev?: Dish) {
   return best;
 }
 
+/** A side that goes with the dinner: one of its pairings, not already used this week. */
+function chooseSide(dinner: Dish, prefs: Prefs, ctx: Ctx, avoid?: string) {
+  const options = dinner.pairs
+    .map((id) => library.find((d) => d.id === id))
+    .filter((d): d is Dish => !!d && d.kind === 'side' && !!recipes[d.id] && fitsDiet(d, prefs.diets) && d.id !== avoid);
+  const fresh = options.filter((d) => !ctx.used.has(d.id));
+  const pool = fresh.length ? fresh : options;
+  const pick = pool[Math.floor(ctx.rand() * pool.length)];
+  if (pick) ctx.used.add(pick.id);
+  return pick;
+}
+
 function makeCtx(seed: number, saved: string[]): Ctx {
   return { used: new Set(), fresh: new Map(), cuisines: new Map(), saved: new Set(saved), rand: rng(seed) };
 }
@@ -140,16 +170,21 @@ export function fillWeek(base: WeekPlan | null, start: string, s: PlanSettings, 
   for (const date of dates) {
     const was = old?.days.find((d) => d.date === date);
     const day: PlanDay = { date, meals: {}, locked: was?.locked ?? [], skipped: was?.skipped ?? [] };
-    for (const slot of slotsFor(date, s)) {
+    const kept: PlanDay | undefined = was && { ...was, meals: Object.fromEntries(was.locked.map((l) => [l, was.meals[l]])) as PlanDay['meals'] };
+    for (const slot of slotsFor(date, s, kept)) {
       if (day.skipped.includes(slot)) continue;
+      // With leftover lunches on, lunch after a planned dinner is packed from it, not cooked.
+      if (slot === 'lunch' && s.leftoverLunch && days.length && days[days.length - 1].meals.dinner && !day.locked.includes('lunch')) continue;
       if (day.locked.includes(slot) && was?.meals[slot]) {
         day.meals[slot] = was.meals[slot];
+        if (slot === 'dinner' && was.side) day.side = was.side;
         continue;
       }
       const pick = choose(slot, date, prefs, ctx, slot === 'dinner' ? prevDinner : undefined);
       if (pick) {
         day.meals[slot] = pick.id;
         remember(pick, ctx);
+        if (slot === 'dinner' && s.dinnerSides) day.side = chooseSide(pick, prefs, ctx)?.id;
       }
     }
     prevDinner = day.meals.dinner ? library.find((d) => d.id === day.meals.dinner) : undefined;
@@ -159,7 +194,7 @@ export function fillWeek(base: WeekPlan | null, start: string, s: PlanSettings, 
 }
 
 /** Swaps one slot for the next best dish that isn't already in the week. */
-export function swapSlot(plan: WeekPlan, dayIndex: number, slot: Slot, prefs: Prefs, saved: string[]): WeekPlan {
+export function swapSlot(plan: WeekPlan, dayIndex: number, slot: Slot, prefs: Prefs, saved: string[], withSide = true): WeekPlan {
   const ctx = makeCtx(Date.now(), saved);
   plan.days.forEach((d) => Object.values(d.meals).forEach((id) => {
     const dish = id ? library.find((x) => x.id === id) : undefined;
@@ -169,13 +204,29 @@ export function swapSlot(plan: WeekPlan, dayIndex: number, slot: Slot, prefs: Pr
   const prev = dayIndex && slot === 'dinner' ? library.find((d) => d.id === plan.days[dayIndex - 1].meals.dinner) : undefined;
   const pick = choose(slot, day.date, prefs, ctx, prev);
   if (!pick) return plan;
+  const side = slot === 'dinner' && withSide ? chooseSide(pick, prefs, ctx)?.id : undefined;
   const days = plan.days.map((d, i) =>
-    i === dayIndex ? { ...d, meals: { ...d.meals, [slot]: pick.id }, skipped: d.skipped.filter((x) => x !== slot) } : d,
+    i === dayIndex
+      ? { ...d, meals: { ...d.meals, [slot]: pick.id }, skipped: d.skipped.filter((x) => x !== slot), ...(slot === 'dinner' ? { side } : {}) }
+      : d,
   );
   return { ...plan, days };
 }
 
-export function setSlot(plan: WeekPlan, dayIndex: number, slot: Slot, patch: { dish?: string | null; locked?: boolean; skipped?: boolean }): WeekPlan {
+/** Another side for the day's dinner, or none if `remove`. */
+export function swapSide(plan: WeekPlan, dayIndex: number, prefs: Prefs, remove = false): WeekPlan {
+  const day = plan.days[dayIndex];
+  const dinner = day.meals.dinner ? library.find((d) => d.id === day.meals.dinner) : undefined;
+  let side: string | undefined;
+  if (!remove && dinner) {
+    const ctx = makeCtx(Date.now(), []);
+    plan.days.forEach((d) => d.side && ctx.used.add(d.side));
+    side = chooseSide(dinner, prefs, ctx, day.side)?.id ?? day.side;
+  }
+  return { ...plan, days: plan.days.map((d, i) => (i === dayIndex ? { ...d, side } : d)) };
+}
+
+export function setSlot(plan: WeekPlan, dayIndex: number, slot: Slot, patch: { dish?: string | null; locked?: boolean; skipped?: boolean; side?: string }): WeekPlan {
   const days = plan.days.map((d, i) => {
     if (i !== dayIndex) return d;
     const meals = { ...d.meals };
@@ -184,16 +235,20 @@ export function setSlot(plan: WeekPlan, dayIndex: number, slot: Slot, patch: { d
     const toggle = (list: Slot[], on?: boolean) => (on === undefined ? list : on ? [...new Set([...list, slot])] : list.filter((x) => x !== slot));
     const skipped = toggle(d.skipped, patch.skipped);
     if (patch.skipped) delete meals[slot];
-    return { ...d, meals, locked: toggle(d.locked, patch.locked), skipped };
+    let side = d.side;
+    if (patch.side) side = patch.side;
+    else if (slot === 'dinner' && (patch.skipped || patch.dish !== undefined)) side = undefined;
+    return { ...d, meals, locked: toggle(d.locked, patch.locked), skipped: patch.dish ? skipped.filter((x) => x !== slot) : skipped, side };
   });
   return { ...plan, days };
 }
 
 /** Every planned dish with how many servings to cook. */
 export function plannedCooking(plan: WeekPlan, s: PlanSettings, household: number) {
-  const out: { dish: string; servings: number; date: string; slot: Slot }[] = [];
+  const out: { dish: string; servings: number; date: string; slot: Slot | 'side' }[] = [];
   plan.days.forEach((day, i) => {
-    for (const slot of slotsFor(day.date, s)) {
+    if (day.side && day.meals.dinner) out.push({ dish: day.side, servings: household, date: day.date, slot: 'side' });
+    for (const slot of slotsFor(day.date, s, day)) {
       const id = day.meals[slot];
       if (!id) continue;
       if (slot === 'lunch' && lunchIsLeftovers(plan, i, s)) continue; // packed from last night

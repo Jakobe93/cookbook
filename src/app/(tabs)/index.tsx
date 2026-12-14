@@ -1,11 +1,11 @@
 import Feather from '@expo/vector-icons/Feather';
 import { router } from 'expo-router';
 import { useMemo } from 'react';
-import { Alert, Pressable, ScrollView, Text, View } from 'react-native';
+import { Pressable, ScrollView, Text, View } from 'react-native';
 import { DishTile, HeroCard } from '@/components/DishCard';
 import { Body, Card, IconButton, Label, Screen, Title } from '@/components/ui';
 import { dailyShuffle, fitsPrefs, getDish, library, mealSlot, type Dish } from '@/lib/library';
-import { today, weekStart } from '@/lib/plan';
+import { planFor, today, weekStart } from '@/lib/plan';
 import { useApp, useTheme } from '@/lib/store';
 import { F } from '@/lib/theme';
 import { useUpdates } from '@/lib/useUpdates';
@@ -64,7 +64,7 @@ export default function Home() {
   }, [p, slot, month]);
 
   const start = weekStart(state.planSettings.groceryDay);
-  const plan = state.plan && state.plan.start === start ? state.plan : null;
+  const plan = planFor(state.plans, start);
   const todayPlan = plan?.days.find((d) => d.date === today());
   const tonight = todayPlan?.meals.dinner ? getDish(todayPlan.meals.dinner) : undefined;
   const heading = slot === 'Breakfast' ? "What's for breakfast?" : slot === 'Lunch' ? "What's for lunch?" : "What's for dinner?";
@@ -92,22 +92,18 @@ export default function Home() {
           </Pressable>
         ) : null}
 
-        <Pressable
-          accessibilityRole="button"
-          onPress={() => Alert.alert('Link import is on the way', 'Pasting a YouTube, TikTok, Pinterest or blog link to make a clean recipe comes in a later update. It needs the app server, which is the next big piece.')}
-          style={{ marginHorizontal: 20 }}
-        >
+        <Pressable accessibilityRole="button" onPress={() => router.push('/import')} style={{ marginHorizontal: 20 }}>
           <Card style={{ padding: 12, gap: 8 }}>
             <View style={{ flexDirection: 'row', gap: 8, alignItems: 'center' }}>
               <View style={{ flex: 1, minHeight: 46, borderRadius: 10, backgroundColor: c.field, flexDirection: 'row', alignItems: 'center', gap: 10, paddingHorizontal: 12 }}>
                 <Feather name="link" size={18} color={c.muted} />
                 <Text style={{ fontFamily: F.body, fontSize: 15, color: c.muted }}>Paste a recipe link</Text>
               </View>
-              <View style={{ minHeight: 46, borderRadius: 10, paddingHorizontal: 14, justifyContent: 'center', backgroundColor: c.accentSoft }}>
-                <Text style={{ fontFamily: F.display, fontSize: 15, letterSpacing: 1, color: c.link }}>SOON</Text>
+              <View style={{ width: 46, minHeight: 46, borderRadius: 10, alignItems: 'center', justifyContent: 'center', backgroundColor: c.accent }}>
+                <Feather name="arrow-right" size={20} color={c.onAccent} />
               </View>
             </View>
-            <Text style={{ fontFamily: F.body, fontSize: 12, color: c.muted }}>Works with YouTube, TikTok, Instagram, Pinterest and recipe blogs</Text>
+            <Text style={{ fontFamily: F.body, fontSize: 12, color: c.muted }}>Save a clean copy from most recipe blogs, then plan and shop it like the rest</Text>
           </Card>
         </Pressable>
 

@@ -1,12 +1,13 @@
 import Feather from '@expo/vector-icons/Feather';
 import { router } from 'expo-router';
-import { useMemo } from 'react';
+import { useMemo, useState } from 'react';
 import { Pressable, ScrollView, Text, View } from 'react-native';
 import DishArt from '@/components/DishArt';
-import { Body, Button, Card, Label, Screen, Title, type IconName } from '@/components/ui';
+import { Body, Button, Card, Label, Screen, Segmented, Title, type IconName } from '@/components/ui';
 import { getDish, minutesLabel } from '@/lib/library';
 import {
-  SLOTS, WEEKDAYS, dayLabel, fillWeek, lunchIsLeftovers, parseDay, plannedCooking, setSlot, slotsFor, swapSlot, today, weekListItems, weekStart,
+  SLOTS, WEEKDAYS, dayLabel, emptyWeek, fillWeek, lunchIsLeftovers, nextWeek, parseDay, planFor, plannedCooking, putPlan, setSlot, slotsFor,
+  swapSide, swapSlot, today, weekListItems, weekStart,
 } from '@/lib/plan';
 import { useApp, useTheme, type Slot, type WeekPlan } from '@/lib/store';
 import { F } from '@/lib/theme';
@@ -23,15 +24,41 @@ function Tool({ icon, label, onPress, on }: { icon: IconName; label: string; onP
   );
 }
 
+function SideRow({ side, onSwap, onRemove }: { side?: string; onSwap: () => void; onRemove: () => void }) {
+  const c = useTheme();
+  const dish = side ? getDish(side) : undefined;
+  return (
+    <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, paddingLeft: 78, paddingRight: 6, paddingBottom: 8, marginTop: -2 }}>
+      <Pressable onPress={dish ? () => router.push({ pathname: '/recipe/[id]', params: { id: dish.id } }) : onSwap} accessibilityRole="button" style={{ flex: 1, flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+        <Feather name={dish ? 'corner-down-right' : 'plus'} size={14} color={c.muted} />
+        <Text numberOfLines={1} style={{ flex: 1, fontFamily: F.body, fontSize: 13, color: dish ? c.body : c.link }}>
+          {dish ? `With ${dish.name}` : 'Add a side'}
+        </Text>
+      </Pressable>
+      {dish ? (
+        <>
+          <Tool icon="refresh-cw" label="Another side" onPress={onSwap} />
+          <Tool icon="x" label="No side" onPress={onRemove} />
+        </>
+      ) : null}
+    </View>
+  );
+}
+
 export default function PlanScreen() {
   const c = useTheme();
   const { state, update } = useApp();
   const s = state.planSettings;
-  const start = weekStart(s.groceryDay);
-  const plan = state.plan && state.plan.start === start ? state.plan : null;
-  const setPlan = (next: WeekPlan) => update({ plan: next });
+  const current = weekStart(s.groceryDay);
+  const upcoming = nextWeek(current);
+  // From the day before grocery day, open on next week: that's the one being planned.
+  const lastDay = weekStart(s.groceryDay, new Date(Date.now() + 86400000)) !== current;
+  const [which, setWhich] = useState<'this' | 'next'>(lastDay ? 'next' : 'this');
+  const start = which === 'this' ? current : upcoming;
+  const plan = planFor(state.plans, start);
+  const setPlan = (next: WeekPlan) => update((st) => ({ plans: putPlan(st.plans, next, current) }));
 
-  const make = () => setPlan(fillWeek(plan, start, s, state.prefs, state.saved));
+  const make = () => setPlan(fillWeek(plan ?? emptyWeek(start), start, s, state.prefs, state.saved));
   const cooking = useMemo(() => (plan ? plannedCooking(plan, s, state.prefs.household) : []), [plan, s, state.prefs.household]);
   const inList = plan ? state.list.some((i) => i.week === plan.start) : false;
 
@@ -50,8 +77,9 @@ export default function PlanScreen() {
       <ScrollView contentContainerStyle={{ padding: 20, paddingBottom: plan ? 120 : 40, gap: 16 }}>
         <View style={{ gap: 2 }}>
           <Label>{eyebrow}</Label>
-          <Title>This week</Title>
+          <Title>{which === 'this' ? 'This week' : 'Next week'}</Title>
         </View>
+        <Segmented<'this' | 'next'> options={[{ id: 'this', label: 'This week' }, { id: 'next', label: 'Next week' }]} value={which} onChange={setWhich} />
 
         {!plan ? (
           <Card style={{ padding: 18, gap: 12 }}>
@@ -75,7 +103,7 @@ export default function PlanScreen() {
             </Body>
 
             {plan.days.map((day, i) => {
-              const slots = slotsFor(day.date, s);
+              const slots = slotsFor(day.date, s, day);
               const isToday = day.date === today();
               const past = day.date < today();
               return (
@@ -104,7 +132,8 @@ export default function PlanScreen() {
                     const locked = day.locked.includes(slot);
                     const skipped = day.skipped.includes(slot);
                     return (
-                      <View key={slot} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, paddingLeft: 14, paddingRight: 6, paddingVertical: 8, borderTopWidth: 1, borderTopColor: c.line }}>
+                      <View key={slot}>
+                      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12, paddingLeft: 14, paddingRight: 6, paddingVertical: 8, borderTopWidth: 1, borderTopColor: c.line }}>
                         <Pressable
                           onPress={dish ? () => router.push({ pathname: '/recipe/[id]', params: { id: dish.id } }) : () => setPlan(swapSlot(plan, i, slot, state.prefs, state.saved))}
                           accessibilityRole="button"
@@ -126,6 +155,8 @@ export default function PlanScreen() {
                             <Tool icon="x" label="Skip this meal" onPress={() => setPlan(setSlot(plan, i, slot, { skipped: true, locked: false }))} />
                           </>
                         ) : null}
+                      </View>
+                      {slot === 'dinner' && dish ? <SideRow side={day.side} onSwap={() => setPlan(swapSide(plan, i, state.prefs))} onRemove={() => setPlan(swapSide(plan, i, state.prefs, true))} /> : null}
                       </View>
                     );
                   })}
