@@ -102,6 +102,9 @@ Rules, adapted from the nxt-md guides, for everything we add:
 - **Safety sweep** (`node scripts/safety-check.mjs`, after the recipe build): flags raw meat, poultry, fish or
   shellfish with no way to tell it's done, whole birds under 82°C, ground meat with no "no pink", steak doneness
   written as words instead of a token, and marinades with no fridge time. It should report 0 issues.
+- **Subcategories** (`src/lib/subcategories.ts`): Browse chips worked out from each dish's name and meal type, so
+  imported recipes get them too. Meals get a dish type (pasta, curries, bowls…) and a protein; desserts a flavour;
+  snacks a style.
 - **Doneness** (`src/lib/doneness.ts`, on the recipe page and in Settings): Health Canada's safe internal temperatures
   (the default) or chef doneness, plus a level for beef and lamb. Recipe steps write `{red}`, `{red:N}`, `{redfinal}`,
   `{pork}`, `{duck}`, `{venison}` or `{fish}` (salmon and trout) where the temperature goes. In chef mode, a step whose
