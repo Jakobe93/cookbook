@@ -188,7 +188,7 @@ src Once Upon a Chef | https://www.onceuponachef.com/recipes/baked-potatoes.html
 ok  Pricked, oiled and salted, unwrapped, at 220°C (425°F) for about an hour until a knife slides in, matches Natasha's Kitchen (425°F, 45-60 minutes); Once Upon a Chef uses 400°F for 60-70
 
 # beef-and-bean-burritos
-src RecipeTin Eats | https://www.recipetineats.com:443/beef-burritos/
+src RecipeTin Eats | https://www.recipetineats.com/beef-burritos/
 src Spicy Southern Kitchen | https://spicysouthernkitchen.com/beef-and-bean-burritos/
 fix Beef browned until no pink is left before draining
 ok  450 g beef with 2 tbsp taco seasoning, a can of refried beans, rice and 150 g cheese for 6 large tortillas matches Spicy Southern Kitchen (1 lb, a packet, 16 oz beans, 1 1/2 cups cheese, 6 tortillas); toasted seam-side down, as both brown them
