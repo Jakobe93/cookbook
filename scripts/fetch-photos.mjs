@@ -3,6 +3,8 @@
 //
 //   PIXABAY_KEY=... node scripts/fetch-photos.mjs      find photos for dishes that have none yet
 //   REDO=id1,id2 ...                                    pick again for these dishes ("all" for every dish)
+//   LOOSE=1 ...                                         second pass for dishes with no photo: the main word alone is
+//                                                       enough if it's the photo's first tag (spot-check these)
 //   node scripts/fetch-photos.mjs --generate            only rewrite src/data/photos.ts from data/photos.json
 //
 // data/photos.json is the cache: one entry per dish, so later runs only search for new dishes.
@@ -132,6 +134,7 @@ async function search(q, foodOnly) {
 }
 
 const redo = (process.env.REDO || '').split(',').map((s) => s.trim()).filter(Boolean);
+const LOOSE = process.env.LOOSE === '1';
 const used = new Set(redo.includes('all') ? [] : Object.values(cache).map((p) => p?.pid).filter(Boolean));
 
 // Words that name a serving format rather than the food, so they can't be the main word.
@@ -158,7 +161,8 @@ function pick(d, hits) {
     const tags = new Set(tagList);
     if (!tags.has(head)) continue;
     const matched = want.filter((w) => tags.has(w)).length;
-    if (matched < need) continue;
+    // Loose pass: a single-word match is OK when it's the dish's main word and the photo's first tag.
+    if (matched < need && !(LOOSE && tagList[0] === head)) continue;
     const score = matched * 10 + (tagList[0] === head ? 2 : 0) + Math.log10((h.likes || 0) + (h.downloads || 0) / 50 + 1) - (used.has(h.id) ? 15 : 0);
     if (!best || score > best.score) best = { h, matched, score, tags: h.tags };
   }
@@ -189,6 +193,7 @@ async function save(d, h) {
 }
 
 const todo = dishes.filter((d) => {
+  if (LOOSE) return cache[d.id]?.none === true && overrides[d.id] !== null;
   if (redo.includes('all') || redo.includes(d.id)) return true;
   if (d.id in overrides && overrides[d.id] === null) return false;
   if (d.id in overrides && cache[d.id]?.q !== overrides[d.id]) return true;
@@ -214,7 +219,7 @@ for (const [i, d] of todo.entries()) {
     } else {
       await save(d, best.h);
       used.add(best.h.id);
-      cache[d.id] = { pid: best.h.id, by: best.h.user, link: best.h.pageURL, q: overrides[d.id] ?? best.q, tags: best.tags };
+      cache[d.id] = { pid: best.h.id, by: best.h.user, link: best.h.pageURL, q: overrides[d.id] ?? best.q, tags: best.tags, ...(LOOSE ? { loose: true } : {}) };
       found++;
     }
   } catch (e) {

@@ -10,6 +10,10 @@ on:
         description: 'Dish ids to pick again, comma separated ("all" for every dish). Leave blank for new dishes only.'
         required: false
         default: ''
+      loose:
+        description: 'Second pass for dishes with no photo (looser matching)'
+        type: boolean
+        default: false
 
 concurrency:
   group: photos
@@ -38,6 +42,7 @@ jobs:
         env:
           PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
           REDO: ${{ inputs.redo }}
+          LOOSE: ${{ inputs.loose && '1' || '' }}
         run: node scripts/fetch-photos.mjs
 
       # Runs even if the search stopped early, so finished photos aren't lost.
@@ -56,7 +61,7 @@ jobs:
 
       # A push made by this workflow doesn't start other workflows, so start the app build directly.
       - name: Build the app
-        if: always() && steps.commit.outputs.changed == 'true'
+        if: always() && steps.commit.outputs.changed == 'true' && !inputs.loose
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run android.yml --ref main
