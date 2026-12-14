@@ -452,7 +452,7 @@ Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Salsa | | Dice the peaches, onion and jalapeño and toss with the herbs, lime juice and salt.
 - Season | | Rub the chops with oil, paprika, sugar, garlic powder, salt and pepper.
-- Grill | 12 | Grill the chops over medium-high heat until 63°C inside, and the corn, turning, until charred.
+- Grill | 12 | Grill the chops over medium-high heat until 71°C inside, and the corn, turning, until charred.
 - Serve | 5 | Rest the chops and top with peach salsa.
 
 # tom-kha-gai | 4 | Easy
@@ -834,7 +834,7 @@ Asparagus | 250 g | V
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Season | 20 | Season the steaks well and let them sit at room temperature.
-- Sear | 10 | Sear in 1 tbsp oil in a very hot oven-safe pan, 3 minutes a side, then baste with 1 tbsp butter and thyme. Finish in a 200°C (400°F) oven to 52°C for medium-rare. Rest.
+- Sear | 10 | Sear in 1 tbsp oil in a very hot oven-safe pan, 3 minutes a side, then baste with 1 tbsp butter and thyme. Finish in a 200°C (400°F) oven to 60°C, then rest 5 minutes; it climbs to about 63°C, medium-rare.
 - Jus | 6 | Soften the shallot and garlic in the pan, add the wine and reduce by half, then the broth. Reduce again and swirl in 1 tbsp butter.
 - Asparagus | 4 | Cook the asparagus in the rest of the oil and butter. Serve with the steaks and jus.
 

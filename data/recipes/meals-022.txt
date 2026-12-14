@@ -404,7 +404,7 @@ Fresh thyme | 3 | V
 Butter | 1 tbsp | D
 Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
-- Medallions | 8 | Slice the pork into 2.5 cm medallions, flatten slightly, season and sear in the oil until golden and 63°C inside. Set aside.
+- Medallions | 8 | Slice the pork into 2.5 cm medallions, flatten slightly, season and sear in the oil until golden and 71°C inside. Set aside.
 - Apples | 4 | Cook the sliced apple and shallot in the butter with the thyme until softened.
 - Sauce | 6 | Add the cider and broth and reduce by half, then the cream and mustard. Simmer until it coats a spoon.
 - Finish | | Return the pork and spoon over the sauce.
@@ -596,7 +596,7 @@ Cornstarch | 1 tsp | P
 Butter | 1 tbsp | D
 Fresh thyme | 2 | V
 Salt and pepper | taste | S
-- Duck | 18 | Score the skin and season. Start skin-side down in a cold pan over medium-low and render until crisp, then flip and cook to 57°C. Rest.
+- Duck | 18 | Score the skin and season. Start skin-side down in a cold pan over medium-low and render until crisp, then flip and cook to 74°C, the safe temperature for poultry. Rest.
 - Gastrique | 4 | Melt the sugar until amber, then carefully add the vinegar and stir until smooth.
 - Sauce | 8 | Add the juice of 2 oranges, the zest of one, the broth and liqueur and simmer. Thicken with the cornstarch mixed in a little water and swirl in the butter.
 - Serve | | Slice the duck and serve with the sauce and segments of the last orange.

@@ -288,7 +288,7 @@ Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Heat the oven | | Heat the oven to 220°C (425°F).
 - Sear | 6 | Season the pork and sear in 1 tbsp oil in an oven-safe pan until browned all over.
-- Roast | 18 | Brush with the mustard and maple syrup. Surround with the apple and onion wedges, squash and thyme tossed in the rest of the oil, and roast until the pork reaches 63°C.
+- Roast | 18 | Brush with the mustard and maple syrup. Surround with the apple and onion wedges, squash and thyme tossed in the rest of the oil, and roast until the pork reaches 71°C.
 - Rest | 5 | Rest the pork, then slice and serve with the roasted fruit and vegetables.
 
 # chicken-tikka-skewers-with-cucumber-salad | 4 | Easy
@@ -590,7 +590,7 @@ Fresh thyme | 3 | V
 Butter | 1 tbsp | D
 Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
-- Sear | 10 | Season the chops and sear in the oil until golden and 63°C inside. Rest on a plate.
+- Sear | 10 | Season the chops and sear in the oil until golden and 71°C inside. Rest on a plate.
 - Mushrooms | 6 | Add the butter and sliced mushrooms and cook until browned, then the shallot, garlic and thyme.
 - Sauce | 5 | Add the broth and scrape up the bits, then the cream and mustard. Simmer until thick.
 - Serve | | Return the chops and any juices and spoon the sauce over.
