@@ -1,0 +1,2 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+butter-chicken | keeps 3 ; freezes ; twice ; window 0.5-24h @1: Cut the chicken and marinate it in the fridge

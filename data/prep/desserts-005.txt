@@ -1,0 +1,53 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+butterscotch-pudding | keeps 3 ; window 3-48h @1-3: Make the pudding and chill
+vanilla-bean-custard | keeps 3 ; window 3-48h @1-3: Make the custard and chill (or serve warm on the day)
+coconut-panna-cotta | keeps 4 ; window 4-72h @1-2: Make the panna cotta and chill until set
+chocolate-pots-de-creme | keeps 3 ; window 5-72h @1-4: Bake the pots de crème and chill
+tapioca-pudding | keeps 3 ; window 2-48h @1-3: Make the pudding and chill (or serve warm on the day)
+kheer-cardamom-rice-pudding | keeps 3 ; window 2-48h @1-2: Make the kheer and chill (or serve warm on the day)
+lemon-curd-mousse | keeps 2 ; ahead 3 @1-2: Make the lemon curd and refrigerate
+steamed-christmas-pudding | keeps 30 ; freezes 12 ; window 12-24h @1: Soak the dried fruit overnight ; ahead 7 @2-3: Steam the pudding ahead and keep it wrapped; resteam to serve
+mint-chocolate-chip-ice-cream | keeps 14 ; freezes 2 ; window 4-48h @1-3: Make the custard and chill before churning
+maple-walnut-ice-cream | keeps 14 ; freezes 2 ; window 4-48h @1-3: Make the custard and chill before churning
+strawberry-frozen-yogurt | keeps 14 ; freezes 1
+mango-sorbet | keeps 14 ; freezes 1 ; window 2-72h @1-3: Make the sorbet and freeze until scoopable
+chocolate-gelato | keeps 14 ; freezes 2 ; window 4-48h @1-3: Make the base and chill before churning
+neapolitan-ice-cream-bars | keeps 30 ; freezes 1 ; window 8-168h @1-3: Make the bars and freeze until solid
+frozen-key-lime-bars | keeps 30 ; freezes 1 ; window 6-168h @1-3: Make the bars and freeze until firm
+kulfi | keeps 30 ; freezes 1 ; window 8-168h @1-3: Make the kulfi and freeze overnight
+blueberry-frozen-yogurt-bites | keeps 30 ; freezes 1 ; window 1-168h @1-2: Make the bites and freeze
+root-beer-float-popsicles | keeps 30 ; freezes 1 ; window 7-168h @1-3: Make the popsicles and freeze until solid
+vegan-chocolate-fudge-pops | keeps 30 ; freezes 1 ; window 6-168h @1-2: Make the pops and freeze until solid
+pear-crisp | keeps 3 ; freezes 3 ; ahead 2 @2: Make the crumble topping and refrigerate
+mixed-berry-crisp | keeps 3 ; freezes 3 ; ahead 2 @2: Make the crumble topping and refrigerate
+maple-walnut-baked-pears | keeps 3
+strawberries-romanoff | keeps 1 ; window 0.5-4h @1: Macerate the strawberries and chill
+watermelon-fruit-pizza | keeps 1
+caramelized-banana-splits | keeps 1
+rhubarb-fool | keeps 2 ; ahead 3 @1: Make the rhubarb compote and refrigerate
+spiced-apple-galette | keeps 2 ; freezes 3 ; ahead 3 @1: Make the pastry and refrigerate
+sucre-a-la-creme | keeps 14 ; freezes 3
+chocolate-fudge | keeps 14 ; freezes 3 ; window 2-168h @1-3: Make the fudge and chill until firm
+homemade-marshmallows | keeps 14 ; window 4-72h @1-4: Make the marshmallows and let them set
+chocolate-truffles | keeps 14 ; freezes 3 ; window 2-72h @1-2: Make the ganache and chill until firm
+sponge-toffee-honeycomb | keeps 14
+homemade-peanut-butter-cups | keeps 14 ; freezes 3
+maple-cream-candies | keeps 14
+chocolate-covered-cherries | keeps 14 ; window 24-168h @1-4: Make the cherries ahead; the centres need 1 to 2 days to turn liquid
+candied-pecans | keeps 14 ; freezes 3
+saltine-cracker-toffee | keeps 7 ; freezes 3
+brigadeiros | keeps 5 ; window 1-72h @1-2: Cook the mixture and let it cool
+palmiers | keeps 5 ; freezes 3 ; ahead 2 @1-2: Shape and slice the palmiers and refrigerate (or freeze)
+cinnamon-sugar-doughnut-holes | keeps 1
+maple-bacon-doughnuts | keeps 1 ; ahead 1 @1: Make the dough and let it rise slowly in the fridge overnight
+kouign-amann | keeps 2 ; freezes 1 ; ahead 1 @1-3: Make and laminate the dough and refrigerate overnight
+pain-au-chocolat | keeps 2 ; freezes 2 ; ahead 1 @1-2: Shape the pastries and refrigerate overnight
+profiteroles | keeps 2 ; freezes 3 ; ahead 2 @1-2: Bake the puffs and keep them airtight (re-crisp in the oven)
+mille-feuille | keeps 1 ; ahead 2 @1: Make the pastry cream and refrigerate
+bomboloni | keeps 1 ; ahead 1 @1: Make the dough and let it rise slowly in the fridge overnight
+apple-strudel | keeps 3 ; freezes 3
+chocolate-babka | keeps 4 ; freezes 3 ; window 12-24h @1-2: Make the dough and chill it overnight
+malasadas | keeps 1
+sufganiyot-jelly-doughnuts | keeps 1 ; ahead 1 @1: Make the dough and let it rise slowly in the fridge overnight
+pumpkin-cheesecake | keeps 5 ; freezes 2 ; window 9-72h @1-4: Bake the cheesecake and chill overnight
+raspberry-white-chocolate-blondies | keeps 4 ; freezes 3

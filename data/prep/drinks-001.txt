@@ -1,0 +1,32 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+homemade-eggnog | keeps 2 ; window 4-48h @1-2: Make the eggnog and chill until very cold
+hot-chocolate-bar | keeps 3
+spiced-apple-cider | keeps 5 ; freezes 3
+masala-chai | keeps 2
+london-fog-latte | keeps 1
+golden-milk-turmeric-latte | keeps 2
+mexican-hot-chocolate | keeps 2
+pumpkin-spice-latte | keeps 1
+peppermint-mocha | keeps 1
+berry-banana-smoothie | keeps 1
+mango-lassi | keeps 1
+peanut-butter-chocolate-protein-shake | keeps 1
+tropical-green-smoothie | keeps 1
+classic-vanilla-milkshake | keeps 1
+strawberry-milkshake | keeps 1
+wild-blueberry-smoothie | keeps 1
+cold-brew-coffee-shake | keeps 1
+fresh-lemonade | keeps 5 ; ahead 3 @1: Make the sugar syrup and refrigerate
+strawberry-basil-lemonade | keeps 3 ; ahead 3 @1: Make the basil syrup and refrigerate
+southern-sweet-tea | keeps 4 ; window 2-48h @1-3: Make the tea and chill
+peach-iced-tea | keeps 4 ; window 1-48h @1-3: Make the tea and chill
+thai-iced-tea | keeps 4 ; window 1-72h @1-2: Brew and sweeten the tea and chill
+agua-fresca-watermelon | keeps 2
+horchata | keeps 4 ; window 8-24h @1: Soak the rice and cinnamon overnight
+virgin-mojito | keeps 1
+cranberry-spritzer | keeps 1
+sparkling-pomegranate-punch | keeps 1 ; window 1-24h @1: Mix the juice base and chill
+virgin-caesar | keeps 1
+shirley-temple | keeps 1
+cucumber-mint-cooler | keeps 1
+sparkling-apple-cider-punch | keeps 1 ; window 1-24h @1: Mix the cider base and chill
