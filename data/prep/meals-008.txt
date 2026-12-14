@@ -1,0 +1,46 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+buffalo-chicken-wraps | keeps 1 ; ahead 3 @1: Toss the chicken with the buffalo sauce and refrigerate ; ahead 2: Shred the lettuce, slice the celery and grate the carrot
+egg-salad-sandwiches | keeps 1 ; ahead 3 @1-2: Boil the eggs and make the egg salad, then refrigerate
+vietnamese-fresh-spring-rolls | keeps 0 ; ahead 3 @2: Whisk the peanut sauce ; ahead 1: Cook the vermicelli, rinse and refrigerate, and cut the vegetables into matchsticks
+french-onion-soup | keeps 4 ; freezes ; ahead 3 @1-2: Make the soup and refrigerate; reheat before topping and broiling
+kale-caesar-with-crispy-chickpeas | keeps 1 ; ahead 4 @2: Blend the cashew dressing ; ahead 3 @1: Roast the chickpeas (re-crisp in the oven)
+cold-sesame-noodles | keeps 3 ; ahead 5 @2: Whisk the sesame sauce
+roast-turkey-with-herb-butter | keeps 4 ; freezes ; ahead 2 @2: Make the herb butter ; window 12-48h: Pat the turkey dry and leave it uncovered in the fridge (crisper skin)
+honey-glazed-ham | keeps 5 ; freezes ; ahead 5 @3: Make the glaze and refrigerate
+tourtiere | keeps 4 ; freezes ; ahead 2 @1-3: Make the filling and assemble the pie, then cover and refrigerate; bake 10 minutes longer ; thaw: pie crusts
+prime-rib-roast | keeps 4 ; window 12-48h @1: Salt the roast all over and leave it uncovered in the fridge
+lemon-garlic-shrimp-orzo | keeps 2
+mongolian-beef | keeps 3 ; ahead 1 @2: Slice the steak and refrigerate ; ahead 3 @1: Cook the rice, cool it quickly and refrigerate
+chicken-satay-noodles | keeps 3 ; ahead 4 @2: Whisk the satay sauce ; ahead 1: Slice the chicken and pepper
+gnocchi-sausage-skillet | keeps 2
+fish-tacos-with-lime-crema | keeps 1 ; ahead 2 @1: Make the lime crema ; ahead 1: Shred the cabbage
+ginger-scallion-pork-noodles | keeps 2 ; ahead 5 @1: Make the ginger-scallion oil and refrigerate
+pesto-chicken-and-veggie-skillet | keeps 3 ; ahead 2: Cube the chicken and slice the zucchini and pepper
+black-pepper-tofu | keeps 3 ; ahead 2: Press the tofu and slice the shallots, garlic and ginger
+chili-lime-shrimp-tacos | keeps 1 ; ahead 1 @1: Make the mango salsa
+beef-stroganoff | keeps 3 ; ahead 1: Slice the steak, mushrooms and onion
+chicken-lo-mein | keeps 3 ; ahead 2: Slice the chicken, carrot and cabbage
+spinach-ricotta-ravioli-with-brown-butter | keeps 1 ; ahead 5: Toast the pine nuts
+sausage-and-kale-orecchiette | keeps 3 ; ahead 2: Wash and chop the kale
+moo-shu-pork | keeps 2 ; ahead 1: Slice the pork and mushrooms
+turkey-pesto-burgers | keeps 2 ; freezes ; ahead 1 @1: Mix and shape the patties and refrigerate
+za-atar-chicken-with-couscous | keeps 3 ; window 1-24h @1: Rub the chicken with the oil, za'atar, garlic, lemon zest and salt and refrigerate
+penne-alla-vodka | keeps 3 ; ahead 3 @2-3: Make the vodka sauce and refrigerate
+salmon-burgers-with-dill-sauce | keeps 2 ; ahead 1 @1: Make and shape the salmon patties and refrigerate ; ahead 2 @3: Make the dill sauce
+japchae-glass-noodle-stir-fry | keeps 3 ; ahead 1 @2: Mix the sauce and marinate the beef in some of it ; ahead 2: Slice all the vegetables
+chicken-yakisoba | keeps 3 ; ahead 4 @1: Stir the yakisoba sauce together ; ahead 2: Slice the cabbage, carrot and onion
+sausage-tortellini-soup | keeps 3 ; ahead 3 @1-2: Make the soup base without the tortellini and refrigerate
+cumin-lamb-stir-fry | keeps 2 ; window 1-12h @2: Toss the sliced lamb with the soy sauce, cornstarch and cumin and refrigerate
+coconut-shrimp-curry | keeps 2 ; ahead 2 @2-3: Make the curry sauce and refrigerate; add the shrimp on the night
+chicken-tortilla-soup | keeps 4 ; freezes ; twice ; ahead 3 @3: Bake the tortilla strips and keep them in a tin
+bean-and-rice-burrito-bowls | keeps 4 ; ahead 3 @1: Cook the lime rice, cool and refrigerate
+potato-leek-soup | keeps 4 ; freezes ; twice ; ahead 2: Slice and wash the leeks and dice the potatoes (in cold water)
+cheeseburger-pasta-skillet | keeps 3
+coconut-lentil-curry | keeps 5 ; freezes ; twice ; ahead 3 @1: Cook the rice, cool it quickly and refrigerate
+beef-goulash | keeps 4 ; freezes ; twice
+baked-chicken-thighs-with-potatoes | keeps 3 ; window 1-24h: Rub the chicken with oil, oregano, paprika, salt and pepper and refrigerate ; ahead 2: Cut the potatoes into wedges (in cold water) and the onion
+egg-drop-noodle-soup | keeps 1
+mujadara-lentils-and-rice | keeps 4 ; ahead 3 @1: Cook the lentils and refrigerate ; ahead 3: Fry the onions until crisp and keep them in a jar
+haluski-cabbage-and-noodles | keeps 3 ; ahead 2: Slice the onions and cabbage
+tuna-noodle-casserole | keeps 3 ; freezes ; ahead 1 @1-3: Assemble the casserole without the topping, cover and refrigerate; add the topping and bake 10 minutes longer
+omurice-omelette-rice | keeps 1 ; ahead 3: Cook the rice and refrigerate (day-old rice is best)

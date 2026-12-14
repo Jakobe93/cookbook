@@ -1,0 +1,43 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+gnocchi-with-brown-butter-and-sage | keeps 1 ; ahead 5: Toast and chop the nuts
+korean-fried-chicken-sandwiches | keeps 1 ; window 2-24h @1: Soak the chicken in the salted buttermilk and refrigerate ; ahead 4 @3: Make the gochujang glaze ; ahead 1 @4: Toss the slaw
+halibut-with-beurre-blanc | keeps 1 ; ahead 2: Trim the green beans and mince the shallot
+wild-mushroom-pappardelle | keeps 2 ; ahead 2: Tear the mushrooms and chop the shallots, garlic and parsley
+chicken-saltimbocca | keeps 2 ; ahead 1 @1: Pound the chicken and wrap it with the sage and prosciutto, then refrigerate
+smash-burgers-with-special-sauce | keeps 1 ; ahead 5 @1: Mix the special sauce ; ahead 1: Roll the beef into loose balls and refrigerate, and slice the onion
+pork-tonkatsu-with-curry-sauce | keeps 2 ; freezes ; ahead 3 @1: Make the curry sauce and refrigerate ; ahead 1 @3: Bread the pork and refrigerate it on a rack
+grilled-swordfish-with-salsa-verde | keeps 2 ; ahead 2 @2: Make the salsa verde (add the vinegar just before serving to keep it green) ; ahead 2 @1: Boil the potatoes, cool and refrigerate
+honey-sesame-chicken-prep-bowls | keeps 4
+turkey-taco-rice-prep-boxes | keeps 4 ; freezes
+greek-chicken-grain-bowls | keeps 4 ; window 2-24h @1: Toss the chicken with the oil, lemon, oregano, garlic and salt and refrigerate ; ahead 4 @2: Cook the farro and dress it
+beef-and-broccoli-freezer-packs | keeps 3 ; freezes 3
+slow-cooker-salsa-chicken | keeps 4 ; freezes ; twice
+breakfast-egg-muffins | keeps 4 ; freezes 2
+overnight-oats-5-flavours | keeps 4 ; window 8-96h @1-3: Mix the jars and refrigerate overnight
+freezer-breakfast-burritos | keeps 4 ; freezes 3
+big-batch-beef-chili | keeps 4 ; freezes ; twice ; ahead 3: Chop the onions, peppers and garlic
+instant-pot-chicken-tikka | keeps 4 ; freezes ; twice
+sheet-pan-sausage-and-veggies | keeps 4 ; ahead 2: Halve the potatoes (in cold water) and chop the vegetables
+teriyaki-chicken-and-rice-prep | keeps 4 ; ahead 5 @3: Make the teriyaki sauce
+pesto-chicken-pasta-salad-jars | keeps 4
+hearty-vegetable-barley-soup | keeps 5 ; freezes ; twice ; ahead 3: Chop the onion, carrots, celery and mushrooms
+pulled-pork-3-ways | keeps 4 ; freezes ; twice ; window 2-24h @1: Rub the pork with the spice mix and refrigerate
+cajun-chicken-and-sweet-potato-boxes | keeps 4 ; ahead 2: Cube the sweet potatoes (in cold water) and trim the green beans
+lasagna-soup | keeps 4 ; freezes ; twice ; ahead 3 @1-2: Make the soup base without the noodles and refrigerate; add the noodles when you reheat it
+salmon-rice-ball-bento-boxes | keeps 2 ; ahead 2 @2: Bake and flake the salmon and mix with the mayonnaise ; ahead 3: Boil the eggs
+freezer-meatballs-batch-of-60 | keeps 3 ; freezes 3
+chickpea-salad-sandwiches | keeps 4 ; ahead 4 @1-2: Make the chickpea filling and refrigerate
+baked-oatmeal-squares | keeps 5 ; freezes
+mason-jar-thai-peanut-salads | keeps 4 ; ahead 5 @1: Whisk the peanut dressing
+shredded-beef-barbacoa | keeps 4 ; freezes ; twice ; window 2-24h @1: Blend the sauce and coat the beef chunks, then refrigerate
+chicken-sausage-and-quinoa-bowls | keeps 4 ; ahead 3 @1: Cook the quinoa
+stuffed-shells-freezer-pan | keeps 4 ; freezes 3 ; thaw: frozen spinach
+pork-dumplings-freeze-50 | keeps 2 ; freezes 3 ; ahead 1 @1-2: Salt and squeeze the cabbage and mix the filling, then refrigerate
+general-tso-s-chicken | keeps 2 ; ahead 3: Whisk the sauce (soy, vinegar, hoisin, sugar) and cube the chicken the night before
+orange-chicken | keeps 2 ; ahead 3 @3: Make the orange sauce and refrigerate ; ahead 3 @1: Cook the rice, cool it quickly and refrigerate
+shrimp-pad-thai | keeps 2 ; ahead 5 @2: Stir the pad thai sauce together and refrigerate
+chicken-shawarma-wraps-with-garlic-sauce | keeps 3 ; window 2-24h @1: Toss the chicken with the spices, oil, lemon and garlic and refrigerate ; ahead 3 @2: Make the garlic sauce
+homemade-pepperoni-pizza | keeps 3 ; freezes ; window 12-72h @1-2: Make the dough and let it rise slowly in the fridge instead of the warm spot (take it out an hour before shaping)
+crispy-fish-and-chips | keeps 1 ; ahead 1: Cut the potatoes into chips and keep them in cold water in the fridge
+chicken-pad-see-ew | keeps 2 ; ahead 1 @1: Slice the chicken and stir the sauce together
+sweet-and-sour-pork | keeps 2 ; ahead 3: Mix the sweet and sour sauce and cut the peppers and onion

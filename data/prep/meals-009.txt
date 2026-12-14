@@ -1,0 +1,46 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+sausage-and-white-bean-stew | keeps 4 ; freezes ; twice ; ahead 3: Chop the onion, carrots and celery
+red-beans-and-rice | keeps 5 ; freezes ; twice ; ahead 3 @1-2: Make the red beans and refrigerate
+ground-turkey-stir-fry | keeps 3 ; ahead 2: Cut the broccoli, pepper and carrot ; ahead 3 @1: Cook the rice, cool it quickly and refrigerate
+pasta-puttanesca | keeps 3 ; ahead 4 @1: Make the puttanesca sauce and refrigerate
+chicken-and-dumplings | keeps 3 ; freezes ; ahead 2 @1: Make the stew base and refrigerate; bring it back to a simmer before adding the dumplings
+bubble-and-squeak-with-fried-eggs | keeps 2 ; ahead 2 @1-2: Mash the potatoes, cook the greens and mix, then refrigerate (it crisps better cold)
+garlic-butter-noodles-with-peas | keeps 2
+spanish-rice-with-chorizo | keeps 3 ; freezes ; ahead 2: Slice the chorizo and chop the onion and pepper
+cuban-black-bean-soup | keeps 5 ; freezes ; twice ; ahead 3: Chop the onion and pepper
+pork-and-cabbage-stir-fry | keeps 2 ; ahead 1: Slice the pork, shred the cabbage and grate the carrot
+kitchen-sink-frittata | keeps 3 ; ahead 2: Cook and dice the potatoes and chop the onion and pepper
+baked-chicken-taquitos | keeps 3 ; freezes ; ahead 1 @1-2: Make the filling and roll the taquitos, then refrigerate on the tray
+sticky-honey-garlic-meatballs | keeps 3 ; freezes ; ahead 1: Mix and roll the meatballs and refrigerate ; ahead 3 @2: Cook the rice, cool it quickly and refrigerate
+mini-meatloaf-muffins | keeps 4 ; freezes ; ahead 1 @1-2: Mix the meatloaf and fill the muffin cups, then cover and refrigerate
+hamburger-soup | keeps 4 ; freezes ; twice ; ahead 2: Dice the carrots, celery and potatoes (potatoes in cold water)
+pizza-pasta-bake | keeps 3 ; freezes ; ahead 1 @1-3: Assemble the bake, cover and refrigerate; bake 10 minutes longer
+corn-dog-muffins | keeps 3 ; freezes
+pork-schnitzel-with-spaetzle | keeps 2 ; ahead 1 @3: Pound and bread the pork and refrigerate on a rack ; ahead 2 @1-2: Make the spaetzle, toss with butter and refrigerate; brown them in a pan to reheat
+chicken-alfredo-bake | keeps 3 ; freezes ; ahead 1 @1-3: Assemble the bake, cover and refrigerate; bake 10 minutes longer
+crunchy-taco-cups | keeps 2 ; ahead 3 @1: Cook the taco beef and refrigerate
+sweet-and-sour-meatballs | keeps 3 ; freezes ; ahead 2 @1: Bake the meatballs, cool and refrigerate
+ranch-chicken-sheet-pan | keeps 3 ; ahead 3: Cook the bacon ; ahead 2: Halve the potatoes (in cold water), cut the carrots and broccoli
+pepperoni-calzones | keeps 3 ; freezes ; window 8-24h: If the pizza dough is frozen, move it to the fridge to thaw, in an oiled bag
+tater-tot-casserole | keeps 3 ; freezes ; ahead 1 @1-2: Make the beef and gravy filling and refrigerate in the dish; add the tots and bake 10 minutes longer
+teriyaki-chicken-meatballs | keeps 3 ; freezes ; ahead 1: Mix and roll the meatballs and refrigerate ; ahead 5 @3: Make the teriyaki sauce
+baked-chicken-nuggets-with-honey-mustard | keeps 2 ; freezes ; ahead 1 @1: Cut and coat the nuggets and refrigerate on a rack ; ahead 4 @3: Mix the honey mustard
+spaghetti-bolognese | keeps 4 ; freezes ; twice ; ahead 3 @1-3: Make the bolognese and refrigerate
+stuffed-shells-with-meat-sauce | keeps 4 ; freezes ; twice ; ahead 1 @1-3: Fill the shells and assemble the dish, then cover and refrigerate; bake 15 minutes longer
+bbq-chicken-pizza | keeps 2 ; window 8-24h: If the pizza dough is frozen, move it to the fridge to thaw, in an oiled bag
+chicken-and-broccoli-rice-bake | keeps 3 ; freezes ; ahead 2: Cube the chicken, cut the broccoli and chop the onion
+crispy-cod-burgers-with-tartar-sauce | keeps 1 ; ahead 3 @1: Make the tartar sauce
+beef-enchilada-casserole | keeps 4 ; freezes ; twice ; ahead 1 @1-2: Assemble the casserole, cover and refrigerate; bake 10 minutes longer
+ham-and-cheese-sliders | keeps 2 ; ahead 1 @1-2: Build the sliders, brush with the butter and refrigerate in the dish
+cheesy-potato-and-ham-soup | keeps 3 ; ahead 2: Dice the potatoes (in cold water), onion and celery
+lemon-chicken-orzo-soup | keeps 3 ; ahead 3: Chop the onion, carrots and celery
+grilled-tilapia-with-mango-salsa | keeps 1 ; ahead 1 @2: Make the mango salsa
+turkey-zucchini-skillet | keeps 3 ; freezes ; ahead 2: Dice the zucchini, onion and pepper
+shrimp-and-broccoli-stir-fry | keeps 2 ; ahead 2: Cut the broccoli and mix the sauce ; ahead 3 @1: Cook the rice, cool it quickly and refrigerate
+greek-turkey-meatball-bowls | keeps 3 ; freezes ; ahead 2 @1: Bake the meatballs, cool and refrigerate ; ahead 2 @3: Make the tzatziki
+chicken-pho | keeps 3 ; ahead 3 @1-2: Make the broth with the chicken, shred the chicken and refrigerate both
+soy-ginger-tuna-steaks | keeps 1 ; window 0.5-4h @1: Turn the tuna in half the marinade and refrigerate
+southwest-chicken-quinoa-salad | keeps 3 ; ahead 3 @1: Cook the quinoa and cool ; ahead 3 @3: Whisk the dressing
+lentil-and-spinach-stew | keeps 5 ; freezes ; twice ; ahead 3: Chop the onion, carrots and celery
+parmesan-crusted-haddock | keeps 1 ; ahead 3 @1: Mix the parmesan crumb ; ahead 2: Trim the green beans
+chicken-kebabs-with-herb-yogurt | keeps 3 ; window 2-24h @1: Toss the chicken with the spiced yogurt marinade and refrigerate ; ahead 2 @4: Make the herb yogurt

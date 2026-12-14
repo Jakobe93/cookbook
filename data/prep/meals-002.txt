@@ -1,0 +1,41 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+pasta-e-fagioli | keeps 3 ; freezes ; ahead 3: Dice the onion, carrot and celery
+ground-turkey-sweet-potato-hash | keeps 3 ; ahead 2: Dice the sweet potatoes (cover with cold water in the fridge), onion and pepper
+shakshuka-with-crusty-bread | keeps 1 ; ahead 3 @1-2: Make the tomato sauce and refrigerate; warm it in the pan before adding the eggs
+chicken-drumsticks-with-roasted-carrots | keeps 3 ; window 1-24h: Toss the drumsticks with the oil and spices and refrigerate ; ahead 3: Cut the carrots into sticks and the onion into wedges
+cheesy-broccoli-rice-casserole | keeps 4 ; freezes ; ahead 1 @1-3: Assemble the casserole without the panko, cover and refrigerate; add the panko and bake 10 minutes longer
+ramen-noodle-stir-fry | keeps 2 ; ahead 2: Grate the carrot and slice the green onions
+split-pea-soup-with-ham | keeps 5 ; freezes ; twice ; ahead 3: Chop the onion, carrots and celery
+bean-and-cheese-enchiladas | keeps 4 ; freezes ; ahead 1 @1-2: Fill and roll the enchiladas in the dish, cover and refrigerate; bake 10 minutes longer
+kielbasa-cabbage-skillet | keeps 3 ; ahead 3: Slice the cabbage and onion
+pierogi-with-onions-and-sour-cream | keeps 2 ; ahead 3 @1: Cook the bacon and onions and refrigerate
+spaghetti-aglio-e-olio | keeps 1
+dal-tadka-with-rice | keeps 4 ; freezes ; twice ; ahead 3 @1: Cook the lentils and refrigerate ; ahead 3: Cook the rice, cool it quickly and refrigerate
+chicken-thigh-fried-rice | keeps 2 ; ahead 3: Cook the rice, spread it out to cool and refrigerate (day-old rice fries best) ; ahead 1: Dice the chicken, onion and garlic
+corn-and-potato-chowder | keeps 3 ; ahead 2: Dice the potatoes (cover with cold water in the fridge), onion and celery
+breakfast-for-dinner-hash | keeps 2 ; ahead 2: Dice the potatoes (cover with cold water in the fridge), onion and pepper
+minestrone | keeps 4 ; freezes ; twice ; ahead 3: Chop the onion, carrots, celery and zucchini
+cabbage-roll-casserole | keeps 4 ; freezes ; twice ; ahead 1 @1-3: Assemble the casserole, cover and refrigerate; bake 15 minutes longer
+classic-spaghetti-and-meatballs | keeps 3 ; freezes ; twice ; ahead 1 @1: Mix and roll the meatballs, cover and refrigerate
+crispy-chicken-tenders-with-fries | keeps 2 ; freezes ; ahead 1 @2: Bread the chicken tenders and refrigerate them on a rack
+homemade-mac-and-cheese-with-ham | keeps 3
+sheet-pan-pizza | keeps 3 ; window 8-24h: If the pizza dough is frozen, move it to the fridge to thaw, in an oiled bag ; ahead 2: Slice the pepper and mushrooms
+cheeseburger-sliders | keeps 2
+chicken-pot-pie | keeps 3 ; freezes ; ahead 2 @1-3: Make the filling and refrigerate it in the baking dish
+taco-night | keeps 3 ; freezes ; ahead 2: Shred the lettuce, dice the tomatoes and grate the cheese
+shepherd-s-pie | keeps 4 ; freezes ; twice ; ahead 1 @1-3: Assemble the pie, cover and refrigerate; bake 15 minutes longer
+baked-ziti | keeps 4 ; freezes ; twice ; ahead 1 @1-3: Assemble the ziti, cover and refrigerate; bake 15 minutes longer
+sloppy-joes | keeps 4 ; freezes ; ahead 3 @1-2: Make the filling and refrigerate
+chicken-noodle-soup | keeps 4 ; freezes ; twice ; ahead 3: Chop the onion, carrots and celery
+bbq-pulled-chicken-sandwiches | keeps 4 ; freezes ; ahead 3 @1-2: Cook and shred the chicken in its sauce and refrigerate ; ahead 1 @3: Toss the slaw
+meatloaf-with-mashed-potatoes | keeps 4 ; freezes ; twice ; ahead 1 @1: Mix and shape the meatloaf, cover and refrigerate
+fish-sticks-with-coleslaw | keeps 1 ; ahead 1 @1: Make the coleslaw
+chicken-parmesan | keeps 3 ; freezes ; ahead 1 @1: Bread the cutlets and refrigerate them on a rack
+hawaiian-chicken-skewers | keeps 3 ; window 2-24h @1: Make the marinade and toss it with the cubed chicken, then refrigerate ; ahead 2: Cut the pineapple, pepper and onion for the skewers
+turkey-burgers-with-sweet-potato-fries | keeps 2 ; freezes ; ahead 1 @2: Mix and shape the patties, cover and refrigerate ; ahead 2: Cut the sweet potatoes into wedges (cover with cold water in the fridge)
+lasagna-roll-ups | keeps 4 ; freezes ; twice ; thaw: frozen spinach ; ahead 1 @1-3: Roll and sauce the lasagna, cover and refrigerate; bake 10 minutes longer covered
+finnish-pancakes-with-berries | keeps 2 ; window 1-24h @1: Whisk the batter and refrigerate; let it sit out while the oven heats
+chili-cheese-dogs | keeps 3 ; freezes ; ahead 3 @1: Make the chili and refrigerate
+french-toast-bake | keeps 3 ; window 8-24h @1: Cube the bread into the buttered dish, pour over the custard, cover and refrigerate overnight
+honey-mustard-chicken-drumsticks | keeps 3 ; window 1-24h: Toss the chicken with half the honey-mustard sauce and refrigerate ; ahead 3: Trim the beans and halve the potatoes (cover the potatoes with cold water)
+mini-meatball-subs | keeps 3 ; freezes ; ahead 2 @1: Bake the meatballs, cool and refrigerate

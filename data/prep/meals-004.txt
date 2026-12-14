@@ -1,0 +1,43 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+philly-cheesesteak-skillet | keeps 2 ; ahead 1 @1: Slice the steak paper thin (easiest half-frozen) and refrigerate ; ahead 2: Slice the peppers, onion and mushrooms
+crustless-spinach-quiche | keeps 4 ; freezes ; thaw: frozen spinach ; ahead 2 @1-4: Bake the quiche and refrigerate; serve cold or warm slices at 160°C (325°F)
+chicken-thighs-with-toum-and-roasted-cauliflower | keeps 3 ; ahead 5 @2: Make the toum and refrigerate
+pizza-chicken | keeps 3 ; ahead 1: Pound the chicken thin and season it, then refrigerate
+taco-stuffed-avocados | keeps 1 ; ahead 3 @1: Cook the taco beef and refrigerate
+thai-coconut-curry-chicken-over-greens | keeps 3 ; freezes ; ahead 2: Slice the chicken, pepper and zucchini
+ribeye-with-herb-butter-and-broccolini | keeps 2 ; ahead 5 @1: Make the herb butter and refrigerate ; window 8-24h: Salt the steaks and leave them uncovered on a rack in the fridge (they sear better)
+mozzarella-stuffed-meatballs-in-marinara | keeps 3 ; freezes ; ahead 1 @1-2: Mix and stuff the meatballs, then cover and refrigerate
+chicken-caesar-salad-with-parmesan-crisps | keeps 1 ; ahead 3 @1: Bake the parmesan crisps and keep them in an airtight tin ; ahead 4 @3: Make the dressing
+unstuffed-cabbage-roll-skillet | keeps 4 ; freezes ; ahead 3: Chop the cabbage and onion
+lamb-kofta-with-tzatziki | keeps 3 ; freezes ; ahead 1 @1: Mix and shape the kofta and refrigerate ; ahead 2 @2: Make the tzatziki
+jalapeno-popper-chicken | keeps 3 ; ahead 2 @1-2: Cook the bacon and make the cream cheese filling
+cauliflower-crust-margherita-pizza | keeps 1 ; ahead 1 @1: Cook and squeeze the cauliflower dry and refrigerate
+tuscan-salmon | keeps 2
+bunless-mushroom-swiss-burgers | keeps 2 ; ahead 2 @1: Cook the mushrooms and onion and refrigerate
+crispy-tofu-pad-thai | keeps 2 ; ahead 5 @2: Stir the pad thai sauce together and refrigerate ; ahead 2: Press the tofu
+chickpea-shawarma-wraps | keeps 2 ; ahead 3 @1: Roast the chickpeas (re-crisp in the oven) ; ahead 5 @2: Make the tahini sauce
+black-bean-burgers | keeps 3 ; freezes ; ahead 2 @1-2: Make and shape the patties, then refrigerate ; ahead 3: Cook the brown rice
+mushroom-and-lentil-bolognese | keeps 4 ; freezes ; twice ; ahead 3 @1-2: Make the sauce and refrigerate
+vegetable-coconut-curry | keeps 4 ; freezes ; twice ; ahead 2: Cube the sweet potato and cut the cauliflower and pepper ; ahead 3 @1: Cook the rice, cool it quickly and refrigerate
+cauliflower-tacos-with-chipotle-crema | keeps 2 ; ahead 4 @2: Blend the chipotle crema ; ahead 2: Cut the cauliflower and shred the cabbage
+sesame-tofu-rice-bowls | keeps 3 ; ahead 2: Press the tofu, cut the broccoli and shred the carrots ; ahead 3 @1: Cook the rice, cool it quickly and refrigerate
+falafel-bowls-with-tahini | keeps 2 ; freezes ; ahead 2 @1: Make the falafel mix, shape and refrigerate ; ahead 3 @2: Cook the quinoa
+sweet-potato-and-black-bean-enchiladas | keeps 4 ; freezes ; ahead 1 @1-2: Make the filling and roll the enchiladas in the dish, then cover and refrigerate
+mapo-tofu | keeps 3 ; ahead 3 @1: Cook the rice, cool it quickly and refrigerate ; ahead 2: Chop the mushrooms, garlic and ginger
+vegan-chili-mac | keeps 4 ; freezes ; ahead 2: Chop the onion and pepper
+teriyaki-tempeh-stir-fry | keeps 3 ; ahead 2 @2: Steam the tempeh, pat dry and refrigerate ; ahead 4: Whisk the teriyaki sauce
+chana-masala | keeps 5 ; freezes ; twice ; ahead 3 @2-3: Make the chana masala and refrigerate ; ahead 3 @1: Cook the rice, cool it quickly and refrigerate
+portobello-steak-frites | keeps 2 ; ahead 2: Cut the potatoes into fries and keep them in cold water in the fridge
+red-lentil-soup | keeps 5 ; freezes ; twice ; ahead 3: Chop the onion and carrots
+bbq-jackfruit-sandwiches | keeps 4 ; freezes ; ahead 3 @1-2: Shred and cook the jackfruit and refrigerate
+peanut-tofu-satay-bowls | keeps 3 ; ahead 4 @3: Make the peanut sauce ; ahead 2: Press the tofu and slice the vegetables
+vegetable-paella | keeps 2 ; ahead 2: Chop the onion, pepper and tomatoes and trim the beans
+gochujang-glazed-cauliflower | keeps 2 ; ahead 4: Make the gochujang glaze ; ahead 3 @1: Cook the rice, cool it quickly and refrigerate
+roasted-veggie-quinoa-buddha-bowl | keeps 4 ; ahead 3 @2: Cook the quinoa ; ahead 5: Whisk the tahini dressing ; ahead 2: Cube the sweet potato and cut the broccoli
+lentil-shepherd-s-pie | keeps 4 ; freezes ; twice ; ahead 1 @1-3: Assemble the pie, cover and refrigerate; bake 15 minutes longer
+tofu-scramble-breakfast-burritos | keeps 3 ; freezes ; ahead 2: Dice the pepper and onion
+creamy-cashew-tomato-pasta | keeps 3 ; ahead 3 @1-3: Make the cashew tomato sauce and refrigerate ; window 2-12h @1: Soak the cashews in cold water in the fridge (instead of the boiling-water soak)
+thai-red-curry-noodle-soup | keeps 2 ; ahead 2: Cube the tofu and slice the pepper, mushrooms and bok choy
+moroccan-chickpea-tagine | keeps 5 ; freezes ; twice ; ahead 3 @1-2: Make the tagine and refrigerate ; ahead 3 @3: Cook the quinoa
+edamame-soba-noodle-salad | keeps 3 ; ahead 4 @2: Whisk the dressing ; ahead 2: Julienne the pepper, carrots and cucumber
+chicken-and-chorizo-paella | keeps 2 ; ahead 2: Chop the onion, pepper and garlic and grate the tomatoes

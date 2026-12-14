@@ -1,0 +1,41 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+cheesy-chicken-enchilada-bake | keeps 4 ; freezes ; twice ; ahead 1 @1-2: Assemble the bake, cover and refrigerate; bake 10 minutes longer
+grilled-cheese-and-tomato-soup | keeps 1 ; ahead 3 @1-2: Make the soup and refrigerate; reheat gently
+beef-stew-with-biscuits | keeps 4 ; freezes ; twice ; ahead 2 @1-4: Make the stew and refrigerate; reheat it slowly while the biscuits bake
+lemon-herb-chicken-with-quinoa | keeps 3 ; window 1-12h @1: Toss the chicken with the oil, lemon, garlic, oregano, salt and pepper and refrigerate ; ahead 3 @2: Cook the quinoa, cool and refrigerate
+shrimp-poke-bowls | keeps 1 ; ahead 2 @1: Cook and season the rice and refrigerate; bring it back to room temperature or warm it briefly
+turkey-meatballs-with-zucchini-noodles | keeps 3 ; freezes ; ahead 2 @1: Bake the meatballs, cool and refrigerate
+miso-glazed-salmon-with-bok-choy | keeps 2 ; ahead 5 @1: Whisk the miso glaze and refrigerate
+chicken-burrito-bowls | keeps 3 ; window 1-24h: Season the chicken with the spices, salt and oil and refrigerate ; ahead 3 @1: Cook the cilantro-lime rice, cool and refrigerate
+mediterranean-chicken-sheet-pan | keeps 3 ; window 1-24h @1: Toss the chicken and chopped vegetables with the oil, garlic, oregano and lemon zest and refrigerate
+cilantro-lime-shrimp-with-cauliflower-rice | keeps 2
+thai-larb-chicken-salad | keeps 2 ; ahead 7 @1: Toast and grind the rice powder and keep it in a jar
+baked-cod-with-roasted-vegetables | keeps 2 ; ahead 2: Halve the potatoes (cover with cold water) and chop the zucchini and pepper
+chicken-souvlaki-bowls | keeps 3 ; window 1-24h @1: Cube the chicken and toss with the oil, lemon, oregano, garlic and salt, then refrigerate ; ahead 2 @3: Make the tzatziki
+turkey-chili | keeps 5 ; freezes ; twice ; ahead 3: Chop the onion, pepper and garlic
+steak-salad-with-balsamic | keeps 1 ; ahead 5 @3: Whisk the balsamic dressing
+tofu-veggie-stir-fry | keeps 3 ; ahead 2: Press the tofu and cut the vegetables ; ahead 3 @1: Cook the rice, cool it quickly and refrigerate
+pork-tenderloin-with-roasted-apples | keeps 3 ; ahead 2: Peel and cube the squash
+chicken-tikka-skewers-with-cucumber-salad | keeps 3 ; window 4-24h @1: Coat the cubed chicken in the spiced yogurt marinade and refrigerate
+egg-roll-in-a-bowl | keeps 3 ; ahead 3: Whisk the soy sauce, vinegar, sesame oil and sriracha
+sweet-chili-salmon-bowls | keeps 2 ; ahead 3 @1: Cook the rice, cool it quickly and refrigerate ; ahead 1: Slice the cucumber and shred the carrot
+cauliflower-fried-rice-with-chicken | keeps 2 ; ahead 1: Dice the chicken and slice the green onions
+grilled-chicken-cobb-salad | keeps 1 ; ahead 3 @1: Boil, cool and peel the eggs ; ahead 3: Cook the bacon ; ahead 5 @3: Whisk the dressing
+shrimp-and-veggie-skewers | keeps 2 ; window 0.5-4h @1: Toss the shrimp and vegetables with the marinade and refrigerate (not longer, or the lemon turns the shrimp mushy)
+turkey-and-black-bean-stuffed-peppers | keeps 3 ; freezes ; ahead 1 @1-2: Make the filling and stuff the peppers, then cover and refrigerate; bake 10 minutes longer
+spaghetti-squash-bolognese | keeps 4 ; freezes ; ahead 3 @2: Make the bolognese and refrigerate
+chicken-shawarma-salad | keeps 3 ; window 2-24h @1: Toss the chicken with the oil, spices, lemon and garlic and refrigerate ; ahead 3 @3: Whisk the tahini yogurt sauce
+hoisin-pork-lettuce-cups | keeps 2 ; ahead 2: Wash and separate the lettuce and shred the carrot
+lemon-dill-trout-with-asparagus | keeps 2 ; ahead 2: Trim the asparagus
+harissa-chickpea-and-veggie-bowls | keeps 4 ; ahead 3 @2: Cook the quinoa, cool and refrigerate ; ahead 5 @3: Whisk the tahini sauce ; ahead 2: Cut the sweet potato, onion and cauliflower
+garlic-butter-steak-bites | keeps 2 ; ahead 2: Trim the green beans and cube the steak
+chicken-alfredo-with-zucchini-noodles | keeps 2 ; ahead 1: Spiralize the zucchini and keep it on paper towels in the fridge
+bacon-wrapped-chicken-thighs | keeps 3 ; ahead 1 @1-2: Season and wrap the chicken, then refrigerate on the rack
+salmon-with-creamy-spinach | keeps 2
+cheeseburger-lettuce-wraps | keeps 2 ; ahead 3 @2: Mix the burger sauce ; ahead 1: Shape the patties and wash the lettuce
+cauliflower-mac-and-cheese-with-sausage | keeps 3 ; ahead 1 @1-3: Assemble everything in the baking dish, cover and refrigerate; bake 10 minutes longer
+pork-chops-with-mushroom-cream-sauce | keeps 3 ; ahead 2: Slice the mushrooms and mince the shallot and garlic
+chicken-cordon-bleu-bake | keeps 3 ; ahead 1 @1-2: Lay the chicken in the dish with the ham and Swiss, cover and refrigerate
+buffalo-chicken-stuffed-peppers | keeps 3 ; ahead 1 @1-2: Make the filling and stuff the peppers, then cover and refrigerate
+zucchini-lasagna | keeps 4 ; freezes ; twice ; ahead 1 @1-3: Assemble the lasagna, cover and refrigerate; bake 15 minutes longer
+garlic-shrimp-scampi-with-zoodles | keeps 1 ; ahead 1: Spiralize the zucchini and keep it on paper towels in the fridge

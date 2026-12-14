@@ -86,7 +86,7 @@ export function thawNeeds(dishId: string, scale = 1): ThawNeed[] {
     const lower = i.name.toLowerCase();
     if (tags?.nothaw?.some((n) => lower.includes(n))) continue;
     const forced = tags?.thaw?.some((n) => lower.includes(n));
-    const frozen = i.aisle === 'Frozen' ? BOUGHT_FROZEN.find((b) => b.re.test(i.name)) : undefined;
+    const frozen = i.aisle === 'Frozen' ? BOUGHT_FROZEN.find((b) => b.re.test(i.name)) ?? (forced ? { hours: 10, quick: 'Short on time? Use the microwave on defrost.' } : undefined) : undefined;
     if (frozen) {
       out.push({ name: i.name, grams: 0, life: 'frozen', fridgeHours: frozen.hours, holdHours: 48, quick: frozen.quick ?? 'This one really needs the fridge, so plan for tomorrow if you missed it.' });
       continue;

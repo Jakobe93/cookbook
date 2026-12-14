@@ -1,0 +1,46 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+donair-with-sweet-sauce | keeps 4 ; freezes ; ahead 3 @1-2: Bake the donair loaf, cool and refrigerate; it slices thinner cold ; ahead 4 @3: Make the sweet sauce
+poutine-with-homemade-gravy | keeps 1 ; ahead 3 @2: Make the gravy and refrigerate ; ahead 1: Cut the fries and keep them in cold water in the fridge
+chicken-souvlaki-plate-with-lemon-potatoes | keeps 3 ; window 2-24h @2: Toss the cubed chicken with the oil, lemon, garlic, oregano and salt and refrigerate ; ahead 2: Make the tzatziki
+tonkotsu-style-pork-ramen | keeps 2 ; ahead 3 @1: Boil, peel and soy-marinate the eggs ; ahead 3: Make the broth and refrigerate
+honey-garlic-and-buffalo-wings | keeps 3 ; window 8-24h @1: Dry the wings, toss with the baking powder and salt and leave uncovered on a rack in the fridge (crispier)
+kung-pao-chicken | keeps 2 ; ahead 1 @2-3: Cube and marinate the chicken and mix the sauce, then refrigerate
+chicken-katsu-curry | keeps 2 ; freezes ; ahead 3 @1: Make the curry sauce and refrigerate ; ahead 1: Bread the chicken and refrigerate on a rack
+lamb-gyros | keeps 3 ; freezes ; ahead 2 @1-2: Make and bake the gyro meat, then cool and refrigerate; it slices thinner cold ; ahead 2 @3: Make the tzatziki
+chicken-korma | keeps 4 ; freezes ; twice ; ahead 2: Chop the onion and cube the chicken
+loaded-nachos-supreme | keeps 1 ; ahead 3 @1: Cook the taco beef and refrigerate ; ahead 1: Dice the tomatoes and slice the green onions
+banh-mi-sandwiches | keeps 2 ; ahead 5 @1: Make the pickled carrot and daikon ; window 1-24h @2: Mix the lemongrass marinade with the pork and refrigerate
+spicy-crispy-chicken-sandwich | keeps 1 ; window 2-24h @1: Soak the chicken in the buttermilk, hot sauce and salt and refrigerate
+singapore-noodles | keeps 2 ; ahead 2: Slice the pepper, onion and pork
+panzerotti | keeps 2 ; freezes ; window 8-24h: If the pizza dough is frozen, move it to the fridge to thaw, in an oiled bag
+salmon-sushi-bake | keeps 2 ; ahead 1 @2: Bake the salmon and mix the topping, then refrigerate
+massaman-beef-curry | keeps 4 ; freezes ; twice ; ahead 2 @1-3: Make the curry and refrigerate; it's even better the next day
+philly-cheesesteak-subs | keeps 1 ; ahead 1 @1: Slice the steak paper thin (easiest half-frozen) and refrigerate ; ahead 2 @2: Cook the onions, pepper and mushrooms
+chicken-pakora-with-mint-chutney | keeps 2 ; window 2-24h @1: Toss the chicken strips with the garlic, ginger, spices, lemon and salt and refrigerate ; ahead 2 @4: Blend the mint chutney
+fluffy-buttermilk-pancakes | keeps 2 ; freezes 2 ; ahead 3: Whisk the dry ingredients together in a covered bowl
+eggs-benedict | keeps 0
+avocado-toast-with-jammy-eggs | keeps 0 ; ahead 3 @1: Boil, cool and peel the eggs
+greek-yogurt-parfaits | keeps 1
+western-omelette | keeps 1 ; ahead 2: Dice the pepper, onion and ham
+peameal-bacon-breakfast-sandwiches | keeps 1 ; freezes 1
+steel-cut-oats-with-maple-and-apples | keeps 5 ; freezes ; ahead 4 @1-2: Cook the oats and refrigerate; reheat with a splash of milk
+chia-pudding | keeps 4 ; window 8-72h @1-3: Mix the chia pudding and refrigerate overnight
+sheet-pan-breakfast-bake | keeps 3 ; ahead 2: Dice the potatoes (in cold water), pepper and onion
+belgian-waffles-with-berries | keeps 2 ; freezes 2
+smoothie-bowls | keeps 0
+breakfast-quesadillas | keeps 2 ; freezes 1
+bacon-and-egg-cups | keeps 4
+crepes-with-strawberries-and-chocolate | keeps 2 ; window 1-24h @1: Blend the crepe batter and refrigerate; whisk before using
+smoked-salmon-bagels | keeps 0 ; ahead 3 @2: Mix the dill cream cheese
+congee-with-ginger-and-scallions | keeps 4 ; freezes ; twice
+hash-brown-breakfast-casserole | keeps 4 ; freezes ; thaw: hash browns ; window 8-24h @1-3: Assemble the casserole, cover and refrigerate overnight; bake 10 minutes longer
+protein-pancakes | keeps 2 ; freezes 1 ; window 1-24h @1: Blend the batter and refrigerate
+menemen-turkish-scrambled-eggs | keeps 0
+chicken-salad-croissants | keeps 3 ; ahead 3 @1: Make the chicken salad and refrigerate
+italian-sub | keeps 1 ; window 1-12h @1-3: Build the subs, wrap tightly and refrigerate (keep the tomato for the last minute)
+tomato-bisque | keeps 4 ; freezes ; twice
+turkey-club-sandwiches | keeps 1 ; ahead 3 @1: Cook the bacon
+broccoli-cheddar-soup | keeps 4 ; ahead 2: Chop the broccoli, onion and carrot
+quinoa-tabbouleh | keeps 3 ; ahead 3 @1: Cook the quinoa and spread out to cool
+caprese-paninis | keeps 0
+tuna-onigiri | keeps 1 ; ahead 2 @2: Mix the tuna filling
