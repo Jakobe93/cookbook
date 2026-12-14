@@ -221,6 +221,15 @@ export default function Settings() {
             </>
           ) : null}
           <Divider />
+          <ToggleRow icon="tag" title="Plan around this week's sales" detail="Leans toward meals whose ingredients are in a grocery flyer near your postal code" value={ps.useSales} onChange={(useSales) => setPlan({ useSales })} />
+          <Divider />
+          <Row icon="dollar-sign" title="Weekly grocery budget" detail="The plan steers toward cheaper meals to stay under it" />
+          <Inline>
+            <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+              {[null, 75, 100, 125, 150, 200, 250].map((b) => <Chip key={String(b)} label={b ? `$${b}` : 'None'} on={ps.budget === b} onPress={() => setPlan({ budget: b })} />)}
+            </View>
+          </Inline>
+          <Divider />
           <ToggleRow icon="bell" title="Grocery day reminder" detail={`The night before: plan your week. ${WEEKDAYS[ps.groceryDay]} at ${ps.reminderHour} a.m.: your list is ready.`} value={ps.reminder} onChange={toggleReminder} />
         </Section>
 

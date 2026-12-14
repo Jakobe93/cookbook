@@ -165,55 +165,168 @@ export const hostOf = (url: string) => url.match(/^https?:\/\/([^/?#:]+)/i)?.[1]
 
 const slug = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 50);
 
+type Parts = {
+  name: string; lines: string[]; how: Step[]; url: string; minutes: number; serves: number;
+  cuisine?: string; image?: string; description?: string; keywords?: string;
+};
+
+/** Ingredient lines may carry section headers ("For the sauce:"), which become groups. */
+function build(p: Parts): Imported {
+  let group: string | undefined;
+  const ingredients: Ingredient[] = [];
+  p.lines.slice(0, 60).forEach((line, i) => {
+    const head = line.match(/^(?:for (?:the )?)?([A-Za-z][A-Za-z &'-]{1,28}):$/i);
+    if (head) {
+      group = head[1].replace(/^\w/, (c) => c.toUpperCase());
+      return;
+    }
+    const q = parseIngredient(line);
+    const key = `${slug(q.name) || 'item'}-${i}`;
+    const staple = STAPLE.test(q.name) && !/butter|garlic|sesame|chili|truffle/i.test(q.name);
+    ingredients.push({
+      key, name: q.name.slice(0, 80), amount: q.amount, unit: q.unit, aisle: staple ? 'Pantry' : aisleOf(q.name),
+      ...(staple ? { staple: true } : {}), ...(group ? { group } : {}),
+    });
+  });
+  // Ingredients listed before the first header are the main part of the dish.
+  if (ingredients.some((i) => i.group)) ingredients.forEach((i) => { if (!i.group) i.group = 'Main'; });
+  const text = `${p.keywords ?? ''} ${p.name}`.toLowerCase();
+  const mealTypes = [/breakfast|brunch/.test(text) && 'Breakfast', /lunch|salad|sandwich|soup/.test(text) && 'Lunch', 'Dinner'].filter(Boolean) as string[];
+  const host = hostOf(p.url)?.replace(/^www\./, '') ?? '';
+  const total = Math.min(p.minutes || 30, 1440);
+  const dish: Dish = {
+    id: `my-${slug(p.name)}-${Date.now().toString(36)}`,
+    name: p.name,
+    kind: 'meal',
+    group: 'My Recipes',
+    mealTypes,
+    occasions: [],
+    cuisine: p.cuisine || host || 'My recipe',
+    protein: '',
+    minutes: total,
+    cost: 0,
+    tags: [],
+    pairs: [],
+    image: p.image,
+    source: p.url || undefined,
+  };
+  const about = decode(p.description ?? '').replace(/\s+/g, ' ').trim();
+  const description = about.length > 400 ? `${about.slice(0, 397).replace(/\s+\S*$/, '')}…` : about;
+  return { dish, recipe: { serves: p.serves, level: total > 75 ? 'Medium' : 'Easy', ingredients, steps: p.how, ...(description ? { description } : {}) } };
+}
+
 /** Null if the page has no recipe data. */
 export function parseRecipePage(html: string, url: string): Imported | null {
   const r = jsonLd(html).find(isRecipe);
   if (!r) return null;
   const name = decode(String(r.name ?? '')).slice(0, 90);
-  const lines: string[] = [].concat(r.recipeIngredient ?? r.ingredients ?? []).map(String).filter(Boolean).slice(0, 60);
+  const lines: string[] = [].concat(r.recipeIngredient ?? r.ingredients ?? []).map(String).filter(Boolean);
   const how = steps(r.recipeInstructions);
   if (!name || lines.length < 2 || !how.length) return null;
-
-  const ingredients: Ingredient[] = lines.map((line, i) => {
-    const p = parseIngredient(line);
-    const key = `${slug(p.name) || 'item'}-${i}`;
-    const staple = STAPLE.test(p.name) && !/butter|garlic|sesame|chili|truffle/i.test(p.name);
-    return { key, name: p.name.slice(0, 80), amount: p.amount, unit: p.unit, aisle: staple ? 'Pantry' : aisleOf(p.name), ...(staple ? { staple: true } : {}) };
-  });
-  const total = minutes(r.totalTime) || minutes(r.prepTime) + minutes(r.cookTime) || 30;
-  const text = `${[].concat(r.recipeCategory ?? []).join(' ')} ${[].concat(r.keywords ?? []).join(' ')} ${name}`.toLowerCase();
-  const mealTypes = [/breakfast|brunch/.test(text) && 'Breakfast', /lunch|salad|sandwich|soup/.test(text) && 'Lunch', 'Dinner'].filter(Boolean) as string[];
-  const host = hostOf(url)?.replace(/^www\./, '') ?? '';
-  const dish: Dish = {
-    id: `my-${slug(name)}-${Date.now().toString(36)}`,
-    name,
-    kind: 'meal',
-    group: 'My Recipes',
-    mealTypes,
-    occasions: [],
-    cuisine: decode([].concat(r.recipeCuisine ?? []).join(', ')).slice(0, 30) || host,
-    protein: '',
-    minutes: Math.min(total, 1440),
-    cost: 0,
-    tags: [],
-    pairs: [],
+  return build({
+    name, lines, how, url,
+    minutes: minutes(r.totalTime) || minutes(r.prepTime) + minutes(r.cookTime),
+    serves: servings(r.recipeYield),
+    cuisine: decode([].concat(r.recipeCuisine ?? []).join(', ')).slice(0, 30),
     image: image(r.image),
-    source: url,
-  };
-  const about = decode(String(r.description ?? '')).replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
-  const description = about.length > 400 ? `${about.slice(0, 397).replace(/\s+\S*$/, '')}…` : about;
-  return { dish, recipe: { serves: servings(r.recipeYield), level: total > 75 ? 'Medium' : 'Easy', ingredients, steps: how, ...(description ? { description } : {}) } };
+    description: String(r.description ?? ''),
+    keywords: `${[].concat(r.recipeCategory ?? []).join(' ')} ${[].concat(r.keywords ?? []).join(' ')}`,
+  });
 }
 
-const VIDEO = /(^|\.)(youtube\.com|youtu\.be|tiktok\.com|instagram\.com|facebook\.com|fb\.watch|pinterest\.[a-z.]+|pin\.it)$/i;
+// Recipes written out as plain text: a video's description, a TikTok or Instagram caption, a note.
+const ING_HEAD = /^[^a-z0-9]*(ingredients?|what you(?:'|’)?ll need|you(?:'|’)?ll need|shopping list)\b[^a-z]*$/i;
+const STEP_HEAD = /^[^a-z0-9]*(instructions?|directions?|method|steps|how to make(?: it)?|preparation|recipe steps)\b[^a-z]*$/i;
+const STOP = /^[^a-z0-9]*(notes?|tips?|nutrition|equipment|follow|subscribe|music|chapters?|timestamps?|links?|social|instagram|tiktok|shop|merch|business|#)\b/i;
+const BULLET = /^\s*(?:[-•*▢◦●–▪︎✔✓☐]|\d+[.)]\s|step\s*\d+[:.)]?)\s*/i;
+const QTY = /^\s*(?:\d|[¼½¾⅓⅔⅛]|a\s+(?:pinch|handful|dash|few)|pinch|handful|dash)/i;
 
-/** Pinterest pins and videos don't carry the recipe themselves. */
+function cleanLine(l: string) {
+  return l.replace(BULLET, '').replace(/\s+/g, ' ').trim();
+}
+
+/** "Flour - 2 cups" -> "2 cups Flour", so the amount parser reads it. */
+function amountFirst(l: string) {
+  const m = l.match(/^([A-Za-z][^:–-]{1,40}?)\s*[:–-]\s*((?:\d|[¼½¾⅓⅔⅛]).*)$/);
+  return m ? `${m[2]} ${m[1]}` : l;
+}
+
+/** Null unless the text has at least three ingredients and something to do with them. */
+export function parseRecipeText(text: string, opts: { url?: string; title?: string; image?: string; fallbackStep?: string } = {}): Imported | null {
+  const raw = text.replace(/\r/g, '').split('\n').map((l) => l.trim());
+  const lines = raw.filter((l) => l && !/^https?:\/\//i.test(l));
+  const iStart = lines.findIndex((l) => ING_HEAD.test(l));
+  const sStart = lines.findIndex((l) => STEP_HEAD.test(l));
+  let ing: string[] = [];
+  let how: string[] = [];
+  if (iStart >= 0) {
+    const end = [sStart > iStart ? sStart : -1, lines.findIndex((l, k) => k > iStart && STOP.test(l))].filter((x) => x > iStart);
+    ing = lines.slice(iStart + 1, end.length ? Math.min(...end) : undefined).map(cleanLine).filter(Boolean);
+  } else {
+    ing = lines.filter((l) => (BULLET.test(l) || QTY.test(l)) && !/^\d+[.)]\s+\S+(\s+\S+){6,}/.test(l)).map(cleanLine);
+  }
+  if (sStart >= 0) {
+    const after = lines.slice(sStart + 1);
+    const stop = after.findIndex((l) => STOP.test(l) || ING_HEAD.test(l));
+    how = (stop >= 0 ? after.slice(0, stop) : after).filter((l) => !/https?:\/\//i.test(l)).map(cleanLine).filter((l) => l.length > 3);
+  } else {
+    how = lines.filter((l) => /^(?:\d+[.)]|step\s*\d+)/i.test(l) && l.split(/\s+/).length > 5).map(cleanLine);
+  }
+  ing = ing.filter((l) => l.length <= 90 && !STEP_HEAD.test(l)).map(amountFirst);
+  const real = ing.filter((l) => !/:$/.test(l));
+  if (real.length < 3) return null;
+  if (!how.length && !opts.fallbackStep) return null;
+  const firstText = lines.find((l) => !ING_HEAD.test(l) && !BULLET.test(l) && !QTY.test(l) && l.length <= 80);
+  const name = (opts.title || firstText || 'My recipe').replace(/\s*[|#].*$/, '').replace(/\s+/g, ' ').trim().slice(0, 90) || 'My recipe';
+  const stepList: Step[] = (how.length ? how : [opts.fallbackStep!]).slice(0, 30).map((t, i) => {
+    const m = t.match(/(\d+)\s*(?:-|–|to)?\s*(?:\d+\s*)?(minutes?|mins?|hours?|hrs?)\b/i);
+    const n = m ? Number(m[1]) * (/^h/i.test(m[2]) ? 60 : 1) : 0;
+    return { title: `Step ${i + 1}`, text: t, ...(n >= 1 && n <= 720 ? { timerMin: n } : {}) };
+  });
+  const serves = text.match(/(?:serves|servings?|makes|yield)\s*:?\s*(\d+)/i);
+  const mins = text.match(/(?:total|ready in|takes)[^\d\n]{0,12}(\d+)\s*(min|hour|hr)/i);
+  return build({
+    name, lines: ing, how: stepList, url: opts.url ?? '', image: opts.image,
+    minutes: mins ? Number(mins[1]) * (/^h/i.test(mins[2]) ? 60 : 1) : 30,
+    serves: serves ? Math.min(48, Math.max(1, Number(serves[1]))) : 4,
+  });
+}
+
+/** A YouTube watch page's title, description and thumbnail. */
+export function youtubeInfo(html: string) {
+  const d = html.match(/"shortDescription":"((?:\\.|[^"\\])*)"/);
+  const t = html.match(/<meta\s+(?:property|name)="og:title"\s+content="([^"]*)"/i) ?? html.match(/"title":"((?:\\.|[^"\\])*)"/);
+  const img = html.match(/<meta\s+(?:property|name)="og:image"\s+content="([^"]*)"/i);
+  const unjson = (x?: string) => {
+    if (!x) return '';
+    try {
+      return JSON.parse(`"${x}"`) as string;
+    } catch {
+      return x;
+    }
+  };
+  return { title: decode(unjson(t?.[1])), description: unjson(d?.[1]), image: img?.[1] && /^https:/.test(img[1]) ? img[1] : undefined };
+}
+
+/** Links in a video description that might be the written recipe (not social or shop links). */
+export function recipeLinks(text: string): string[] {
+  const urls = text.match(/https?:\/\/[^\s)>\]]+/gi) ?? [];
+  const skip = /(youtube\.com|youtu\.be|instagram|tiktok|facebook|fb\.|twitter|x\.com|threads|pinterest|patreon|amazon|amzn|bit\.ly\/?$|linktr\.ee|spotify|apple\.com|discord|twitch|snapchat|ko-fi|paypal|shopify|etsy|gofundme)/i;
+  return [...new Set(urls.map((u) => u.replace(/[.,!]+$/, '')).filter((u) => !skip.test(u)))].slice(0, 4);
+}
+
+const NO_TEXT = /(^|\.)(instagram\.com|facebook\.com|fb\.watch|pinterest\.[a-z.]+|pin\.it)$/i;
+
+export const isYouTube = (host: string) => /(^|\.)(youtube\.com|youtu\.be)$/i.test(host);
+export const isTikTok = (host: string) => /(^|\.)tiktok\.com$/i.test(host);
+
+/** Links Mise can't read from: they need the user to copy the text or tap through. */
 export function unsupportedReason(url: string): string | null {
   const host = hostOf(url);
   if (!host) return 'That doesn\'t look like a web link.';
-  if (VIDEO.test(host)) {
+  if (NO_TEXT.test(host)) {
     if (/pinterest|pin\.it/i.test(host)) return 'Pinterest links point to another site. Open the pin, tap through to the recipe site, and paste that link instead.';
-    return 'Video links (YouTube, TikTok, Instagram, Facebook) need the recipe written out, which isn\'t supported yet. If the video links to a blog post, paste that link instead.';
+    return 'Instagram and Facebook don\'t let apps read posts. Copy the caption, then use "Paste text" above.';
   }
   return null;
 }

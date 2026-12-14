@@ -1,8 +1,10 @@
 // The weekly meal plan: which week it is, filling it from the library, and turning
 // it into one merged grocery list.
 import { fitsDiet, fitsPrefs, library, proteinGroup, type Dish, type Prefs } from './library';
+import { searchTerm } from './flyerMatch';
 import { baseName } from './pantry';
 import { formatAmount, recipes, type Ingredient } from './recipes';
+import { saleTermFor } from './sales';
 import type { ListItem, PlanDay, PlanSettings, Slot, WeekPlan } from './store';
 
 export const SLOTS: { id: Slot; label: string }[] = [
@@ -100,11 +102,22 @@ const perishable = (i: Ingredient) => !i.staple && (i.aisle === 'Produce' || i.a
 type Ctx = {
   used: Set<string>; fresh: Map<string, number>; cuisines: Map<string, number>; rand: () => number;
   saved: Set<string>; liked: Set<string>; disliked: Set<string>; recent: Set<string>;
+  sales: Record<string, string>; useUp: Set<string>; perServing: number | null;
+  /** How many planned meals already use each sale item. */
+  saleUsed: Map<string, number>;
 };
 
 /** What the planner knows about your taste: saved and loved dishes come up more, "not for us"
  *  dishes never do, and anything cooked in the last two weeks takes a back seat. */
-export type Taste = { saved: string[]; liked?: string[]; disliked?: string[]; recent?: string[] };
+export type Taste = {
+  saved: string[]; liked?: string[]; disliked?: string[]; recent?: string[];
+  /** This week's flyer sales near the user (sales.ts): term -> store. */
+  sales?: Record<string, string>;
+  /** Leftover ingredients to use up (pantry.ts baseName form). */
+  useUp?: string[];
+  /** Weekly grocery budget and how many servings it has to cover. */
+  budget?: { amount: number; servings: number } | null;
+};
 
 export function tasteOf(st: { saved: string[]; ratings?: Record<string, 1 | -1>; cooked?: { id: string; at: number }[] }, now = Date.now()): Taste {
   const r = Object.entries(st.ratings ?? {});
@@ -126,6 +139,15 @@ function score(d: Dish, ctx: Ctx, slot: Slot, prev?: Dish) {
     if (proteinGroup(d.protein) === proteinGroup(prev.protein)) s -= 6;
     if (d.cuisine === prev.cuisine) s -= 4;
   }
+  const fit = fitOf(d, ctx);
+  s += Math.min(fit.leftovers.length, 2) * 3;
+  // A sale item earns credit for its first two meals of the week, so one deal doesn't take over the plan.
+  const fresh = (x: { name: string }) => (ctx.saleUsed.get(x.name) ?? 0) < 2;
+  s += Math.min(fit.saleProtein.filter(fresh).length * 3 + fit.saleOther.filter(fresh).length, 4);
+  if (ctx.perServing && d.cost) {
+    const cost = estCost(d, ctx);
+    if (cost > ctx.perServing) s -= (cost - ctx.perServing) * 2.5;
+  }
   // Spread cuisines across the week.
   if (slot !== 'snack') s -= (ctx.cuisines.get(d.cuisine) ?? 0) * 2.5;
   // A little credit for reusing fresh things already bought (but not so much it picks one cuisine all week).
@@ -138,8 +160,40 @@ function score(d: Dish, ctx: Ctx, slot: Slot, prev?: Dish) {
   return s;
 }
 
+/** What in this dish uses leftovers or this week's sales. */
+function fitOf(d: Dish, ctx: Pick<Ctx, 'sales' | 'useUp'>) {
+  const leftovers: string[] = [];
+  const saleProtein: { name: string; store: string }[] = [];
+  const saleOther: { name: string; store: string }[] = [];
+  for (const i of recipes[d.id]?.ingredients ?? []) {
+    if (i.staple) continue;
+    const b = baseName(i.name);
+    if (ctx.useUp.has(b) && !leftovers.includes(b)) leftovers.push(b);
+    const term = saleTermFor(searchTerm(i.name), ctx.sales);
+    if (term) (i.aisle === 'Meat' || term === 'tofu' ? saleProtein : saleOther).push({ name: term, store: ctx.sales[term] });
+  }
+  return { leftovers, saleProtein, saleOther };
+}
+
+/** Per-serving cost estimate, a little lower when the main protein is on sale. */
+function estCost(d: Dish, ctx: Pick<Ctx, 'sales' | 'useUp'>) {
+  return d.cost * (fitOf(d, ctx).saleProtein.length ? 0.8 : 1);
+}
+
+/** One line on why a dish made the plan, if there's a reason worth showing. */
+function whyOf(d: Dish, ctx: Pick<Ctx, 'sales' | 'useUp'>): string | undefined {
+  const f = fitOf(d, ctx);
+  if (f.leftovers.length) return `Uses up your ${f.leftovers.slice(0, 2).join(' and ')}`;
+  const sale = f.saleProtein[0] ?? f.saleOther[0];
+  return sale ? `${sale.name[0].toUpperCase()}${sale.name.slice(1)} on sale at ${sale.store}` : undefined;
+}
+
 function remember(d: Dish, ctx: Ctx) {
   ctx.used.add(d.id);
+  // Leftovers are used once; sale items count toward their two meals.
+  const fit = fitOf(d, ctx);
+  fit.leftovers.forEach((b) => ctx.useUp.delete(b));
+  [...fit.saleProtein, ...fit.saleOther].forEach((x) => ctx.saleUsed.set(x.name, (ctx.saleUsed.get(x.name) ?? 0) + 1));
   if (d.kind === 'meal') ctx.cuisines.set(d.cuisine, (ctx.cuisines.get(d.cuisine) ?? 0) + 1);
   for (const i of recipes[d.id]?.ingredients ?? []) if (perishable(i)) ctx.fresh.set(i.key, (ctx.fresh.get(i.key) ?? 0) + 1);
 }
@@ -174,6 +228,7 @@ function makeCtx(seed: number, taste: Taste): Ctx {
   return {
     used: new Set(), fresh: new Map(), cuisines: new Map(), rand: rng(seed),
     saved: new Set(taste.saved), liked: new Set(taste.liked), disliked: new Set(taste.disliked), recent: new Set(taste.recent),
+    sales: taste.sales ?? {}, useUp: new Set(taste.useUp), saleUsed: new Map(), perServing: taste.budget && taste.budget.servings ? taste.budget.amount / taste.budget.servings : null,
   };
 }
 
@@ -200,12 +255,15 @@ export function fillWeek(base: WeekPlan | null, start: string, s: PlanSettings, 
       if (slot === 'lunch' && s.leftoverLunch && days.length && days[days.length - 1].meals.dinner && !day.locked.includes('lunch')) continue;
       if (day.locked.includes(slot) && was?.meals[slot]) {
         day.meals[slot] = was.meals[slot];
+        if (was.why?.[slot]) day.why = { ...day.why, [slot]: was.why[slot] };
         if (slot === 'dinner' && was.side) day.side = was.side;
         continue;
       }
       const pick = choose(slot, date, prefs, ctx, slot === 'dinner' ? prevDinner : undefined);
       if (pick) {
         day.meals[slot] = pick.id;
+        const why = whyOf(pick, ctx);
+        if (why) day.why = { ...day.why, [slot]: why };
         remember(pick, ctx);
         if (slot === 'dinner' && s.dinnerSides) day.side = chooseSide(pick, prefs, ctx)?.id;
       }
@@ -230,7 +288,7 @@ export function swapSlot(plan: WeekPlan, dayIndex: number, slot: Slot, prefs: Pr
   const side = slot === 'dinner' && withSide ? chooseSide(pick, prefs, ctx)?.id : undefined;
   const days = plan.days.map((d, i) =>
     i === dayIndex
-      ? { ...d, meals: { ...d.meals, [slot]: pick.id }, skipped: d.skipped.filter((x) => x !== slot), ...(slot === 'dinner' ? { side } : {}) }
+      ? { ...d, meals: { ...d.meals, [slot]: pick.id }, why: { ...d.why, [slot]: whyOf(pick, ctx) }, skipped: d.skipped.filter((x) => x !== slot), ...(slot === 'dinner' ? { side } : {}) }
       : d,
   );
   return { ...plan, days };
@@ -261,7 +319,8 @@ export function setSlot(plan: WeekPlan, dayIndex: number, slot: Slot, patch: { d
     let side = d.side;
     if (patch.side) side = patch.side;
     else if (slot === 'dinner' && (patch.skipped || patch.dish !== undefined)) side = undefined;
-    return { ...d, meals, locked: toggle(d.locked, patch.locked), skipped: patch.dish ? skipped.filter((x) => x !== slot) : skipped, side };
+    const why = patch.dish !== undefined || patch.skipped ? { ...d.why, [slot]: undefined } : d.why;
+    return { ...d, meals, why, locked: toggle(d.locked, patch.locked), skipped: patch.dish ? skipped.filter((x) => x !== slot) : skipped, side };
   });
   return { ...plan, days };
 }
@@ -282,6 +341,33 @@ export function plannedCooking(plan: WeekPlan, s: PlanSettings, household: numbe
     }
   });
   return out;
+}
+
+/** Rough cost of the week's cooking from per-serving estimates (sales taken into account). Null if
+ *  too many dishes have no estimate (imported recipes). */
+export function weekCost(plan: WeekPlan, s: PlanSettings, household: number, sales: Record<string, string> = {}) {
+  let total = 0;
+  let known = 0;
+  const all = plannedCooking(plan, s, household);
+  for (const c of all) {
+    const d = library.find((x) => x.id === c.dish);
+    if (!d?.cost) continue;
+    total += estCost(d, { sales, useUp: new Set() }) * c.servings;
+    known++;
+  }
+  return all.length && known / all.length >= 0.7 ? Math.round(total * (all.length / known)) : null;
+}
+
+/** How many servings the planner will cook this week, for splitting a budget across them. */
+export function plannedServings(start: string, s: PlanSettings, household: number) {
+  let n = 0;
+  weekDates(start).forEach((date, i) => {
+    for (const slot of slotsFor(date, s)) {
+      if (slot === 'lunch' && s.leftoverLunch && i > 0) continue;
+      n += slot === 'snack' ? 1 : household;
+    }
+  });
+  return Math.max(1, n);
 }
 
 /** Merges the week's recipes into grocery list items, one line per ingredient and unit.

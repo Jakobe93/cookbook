@@ -92,12 +92,15 @@ export type RawOnline = { name?: string; current_price?: number | null; original
 
 const money = (n: number) => `$${n % 1 ? n.toFixed(2) : n.toFixed(0)}`;
 
+// Flyers near a postal code include restaurants, pharmacies, dollar and pet stores. Mise sticks to groceries.
+export const NOT_GROCER = /pizza|subway|harvey'?s|mcdonald|tim horton|a&w|wendy|kfc|burger|starbucks|swiss chalet|boston pizza|dairy queen|popeyes|shoppers drug|rexall|pharmaprix|jean coutu|london drugs|guardian|uniprix|familiprix|dollarama|dollar tree|pet valu|petsmart|global pet|canadian tire|home depot|lowe'?s|rona|staples|best buy|the brick|leon'?s|sport chek|winners|marshalls|michaels/i;
+
 export function toDeals(term: string, flyer: RawFlyer[], online: RawOnline[]): Deal[] {
   const want = tokens(term);
   if (!want.length) return [];
   const deals: Deal[] = [];
   for (const f of flyer) {
-    if (!f.name || !f.merchant_name || typeof f.current_price !== 'number') continue;
+    if (!f.name || !f.merchant_name || typeof f.current_price !== 'number' || NOT_GROCER.test(f.merchant_name)) continue;
     if (f._L2 && !/food|beverage/i.test(f._L2)) continue;
     if (NOT_FOOD.test(f.name) || !hasAll(f.name, want) || changesProduct(f.name, want)) continue;
     const pre = f.pre_price_text && !/^sale$/i.test(f.pre_price_text) ? `${f.pre_price_text} ` : '';

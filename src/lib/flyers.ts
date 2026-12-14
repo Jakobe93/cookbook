@@ -10,7 +10,7 @@ import { toDeals, type Deal, type RawFlyer, type RawOnline } from './flyerMatch'
 export { postalArea, searchTerm, type Deal } from './flyerMatch';
 
 const ENDPOINT = 'https://backflipp.wishabi.com/flipp/items/search';
-const CACHE_KEY = 'mise.flyers.v1';
+const CACHE_KEY = 'mise.flyers.v2';
 const FRESH_MS = 12 * 60 * 60 * 1000;
 
 type Cache = Record<string, { at: number; deals: Deal[] }>;

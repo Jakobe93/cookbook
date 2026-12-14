@@ -6,6 +6,7 @@ import { Body, Button, Card, Chip, IconButton, Label, Screen } from '@/component
 import { findPrices, postalArea, searchTerm, untilLabel, type Deal, type PriceResult } from '@/lib/flyers';
 import { getDish } from '@/lib/library';
 import { recipes } from '@/lib/recipes';
+import { storeSplit } from '@/lib/storeSplit';
 import { useApp, useTheme } from '@/lib/store';
 import { F } from '@/lib/theme';
 
@@ -65,6 +66,7 @@ export default function Prices() {
   }, [results, wants]);
   const topStore = storeCounts.find(([s]) => !hidden.has(s));
 
+  const split = useMemo(() => (results ? storeSplit(wants.map(dealsFor)) : null), [results, wants, state.hiddenStores]); // eslint-disable-line react-hooks/exhaustive-deps
   const found = wants.filter((w) => dealsFor(w).length);
   const missing = wants.filter((w) => results && !dealsFor(w).length);
   const failed = results ? Object.values(results).filter((r) => r.failed).length : 0;
@@ -131,6 +133,30 @@ export default function Prices() {
           </Card>
         ) : (
           <>
+            {split?.one ? (
+              <Card style={{ padding: 16, gap: 12 }}>
+                <Label style={{ fontSize: 12 }}>Where to shop</Label>
+                <View style={{ gap: 2 }}>
+                  <Text style={{ fontFamily: F.display, fontSize: 28, lineHeight: 30, color: c.text }}>{split.one.stores[0].toUpperCase()}</Text>
+                  <Body style={{ fontSize: 14, color: c.muted }}>
+                    {`All in one stop: about $${split.one.total.toFixed(2)}, with ${split.one.onSale} ${split.one.onSale === 1 ? 'item' : 'items'} on sale.`}
+                    {split.everyday > split.one.total ? ` That's $${(split.everyday - split.one.total).toFixed(2)} under everyday prices.` : ''}
+                  </Body>
+                </View>
+                {split.two ? (
+                  <View style={{ gap: 2, paddingTop: 10, borderTopWidth: 1, borderTopColor: c.line }}>
+                    <Text style={{ fontFamily: F.display, fontSize: 20, color: c.money }}>{`SPLIT IT: ${split.two.stores.join(' + ').toUpperCase()}`}</Text>
+                    <Body style={{ fontSize: 14, color: c.muted }}>
+                      {`About $${split.two.total.toFixed(2)}, saving $${(split.one.total - split.two.total).toFixed(2)} more if you make two stops.`}
+                    </Body>
+                  </View>
+                ) : null}
+                <Text style={{ fontFamily: F.body, fontSize: 12, lineHeight: 17, color: c.muted }}>
+                  {`Based on the ${split.priced} of ${split.items} items with a price. Items not on sale are counted at Walmart.ca's everyday price, and package sizes vary, so totals are a guide.`}
+                </Text>
+              </Card>
+            ) : null}
+
             <Card style={{ padding: 16, gap: 10 }}>
               <Label style={{ fontSize: 12 }}>Most of your list on sale</Label>
               <Text style={{ fontFamily: F.display, fontSize: 30, lineHeight: 32, color: c.text }}>{topStore ? topStore[0].toUpperCase() : 'NO FLYER DEALS'}</Text>

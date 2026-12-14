@@ -28,6 +28,10 @@ export type PlanSettings = {
   dinnerSides: boolean;
   reminder: boolean;
   reminderHour: number;
+  /** Weekly grocery budget in dollars; null for none. */
+  budget: number | null;
+  /** Lean the plan toward this week's flyer sales near the postal code. */
+  useSales: boolean;
 };
 export type PlanDay = {
   date: string; // YYYY-MM-DD
@@ -37,6 +41,8 @@ export type PlanDay = {
   skipped: Slot[];
   /** Side dish served with dinner. */
   side?: string;
+  /** Why the planner picked a meal: "Chicken thighs on sale at Metro". */
+  why?: Partial<Record<Slot, string>>;
 };
 /** A recipe the user imported from a link. Works everywhere a built-in dish does. */
 export type CustomRecipe = { dish: Dish; recipe: FullRecipe; addedAt: number };
@@ -72,10 +78,12 @@ export type AppState = {
   /** Newest first. */
   cooked: { id: string; at: number }[];
   timers: CookTimer[];
+  /** Fresh things left over from last week's shop, to use up first. Gone after `until`. */
+  leftovers: { name: string; until: number }[];
 };
 
 export const defaultPlanSettings: PlanSettings = {
-  groceryDay: 0, slots: ['lunch', 'dinner'], lunchDays: 'weekdays', leftoverLunch: false, dinnerSides: true, reminder: false, reminderHour: 9,
+  groceryDay: 0, slots: ['lunch', 'dinner'], lunchDays: 'weekdays', leftoverLunch: false, dinnerSides: true, reminder: false, reminderHour: 9, budget: null, useSales: true,
 };
 
 const initial: AppState = {
@@ -99,6 +107,7 @@ const initial: AppState = {
   notes: {},
   cooked: [],
   timers: [],
+  leftovers: [],
 };
 
 const KEY = 'mise.state.v1';

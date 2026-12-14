@@ -1,13 +1,16 @@
 import Feather from '@expo/vector-icons/Feather';
 import { router } from 'expo-router';
-import { useMemo, useState } from 'react';
-import { Pressable, ScrollView, Text, View } from 'react-native';
+import { useEffect, useMemo, useState } from 'react';
+import { ActivityIndicator, Pressable, ScrollView, Text, View } from 'react-native';
 import DishArt from '@/components/DishArt';
-import { Body, Button, Card, Label, Screen, Segmented, Title, type IconName } from '@/components/ui';
+import { Body, Button, Card, Chip, Label, Screen, Segmented, Title, type IconName } from '@/components/ui';
+import { findPrices, postalArea } from '@/lib/flyers';
+import { baseName } from '@/lib/pantry';
+import { SALE_TERMS, salesFrom } from '@/lib/sales';
 import { getDish, minutesLabel } from '@/lib/library';
 import {
   SLOTS, WEEKDAYS, dayLabel, emptyWeek, fillWeek, lunchIsLeftovers, nextWeek, parseDay, planFor, plannedCooking, putPlan, setSlot, slotsFor,
-  swapSide, swapSlot, tasteOf, today, weekListItems, weekStart,
+  plannedServings, swapSide, swapSlot, tasteOf, today, weekCost, weekListItems, weekStart,
 } from '@/lib/plan';
 import { useApp, useTheme, type Slot, type WeekPlan } from '@/lib/store';
 import { F } from '@/lib/theme';
@@ -58,8 +61,60 @@ export default function PlanScreen() {
   const plan = planFor(state.plans, start);
   const setPlan = (next: WeekPlan) => update((st) => ({ plans: putPlan(st.plans, next, current) }));
 
-  const taste = useMemo(() => tasteOf(state), [state.saved, state.ratings, state.cooked]); // eslint-disable-line react-hooks/exhaustive-deps
-  const make = () => setPlan(fillWeek(plan ?? emptyWeek(start), start, s, state.prefs, taste));
+  // This week's flyer sales near the postal code, for planning around them (cached 12 hours).
+  const area = postalArea(state.postal);
+  const [sales, setSales] = useState<Record<string, string> | null>(null);
+  const [loadingSales, setLoadingSales] = useState(false);
+  const loadSales = async () => {
+    if (!s.useSales || !area) return {};
+    if (sales) return sales;
+    setLoadingSales(true);
+    try {
+      const found = salesFrom(await findPrices(area, SALE_TERMS), state.hiddenStores);
+      setSales(found);
+      return found;
+    } catch {
+      return {};
+    } finally {
+      setLoadingSales(false);
+    }
+  };
+  useEffect(() => {
+    setSales(null); // eslint-disable-line react-hooks/set-state-in-effect -- stores or area changed: look again next time
+  }, [area, s.useSales, state.hiddenStores]);
+
+  const now = Date.now();
+  const leftovers = state.leftovers.filter((l) => l.until > now);
+  const servings = plannedServings(start, s, state.prefs.household);
+  const tasteNow = (found: Record<string, string>) => ({
+    ...tasteOf(state),
+    sales: found,
+    useUp: leftovers.map((l) => l.name),
+    budget: s.budget ? { amount: s.budget, servings } : null,
+  });
+  const taste = tasteNow(sales ?? {});
+  const make = async () => setPlan(fillWeek(plan ?? emptyWeek(start), start, s, state.prefs, tasteNow(await loadSales())));
+  const cost = plan ? weekCost(plan, s, state.prefs.household, sales ?? {}) : null;
+  const reasons = plan ? plan.days.flatMap((d) => Object.values(d.why ?? {}).filter(Boolean)) : [];
+
+  // Fresh things bought for an earlier week and ticked off: offered as leftovers to use up.
+  const offer = [...new Set(state.list
+    .filter((i) => i.done && i.week && i.week < start && ['Produce', 'Dairy', 'Meat', 'Bakery'].includes(i.aisle ?? ''))
+    .map((i) => baseName(i.name ?? i.text.split(' · ')[0])))].slice(0, 16);
+  const toggleLeftover = (name: string) => update((st) => {
+    const live = st.leftovers.filter((l) => l.until > Date.now());
+    return { leftovers: live.some((l) => l.name === name) ? live.filter((l) => l.name !== name) : [...live, { name, until: Date.now() + 7 * 864e5 }] };
+  });
+  const chips = [...new Set([...leftovers.map((l) => l.name), ...offer])];
+  const leftoverCard = chips.length ? (
+    <Card style={{ padding: 14, gap: 10 }}>
+      <Label style={{ fontSize: 12 }}>Use up what&apos;s left</Label>
+      <Body style={{ fontSize: 14, color: c.muted }}>Tap what you still have from last week. The plan uses it first.</Body>
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+        {chips.map((n) => <Chip key={n} label={n.charAt(0).toUpperCase() + n.slice(1)} on={leftovers.some((l) => l.name === n)} onPress={() => toggleLeftover(n)} />)}
+      </View>
+    </Card>
+  ) : null;
   const cooking = useMemo(() => (plan ? plannedCooking(plan, s, state.prefs.household) : []), [plan, s, state.prefs.household]);
   const inList = plan ? state.list.some((i) => i.week === plan.start) : false;
 
@@ -82,21 +137,41 @@ export default function PlanScreen() {
         </View>
         <Segmented<'this' | 'next'> options={[{ id: 'this', label: 'This week' }, { id: 'next', label: 'Next week' }]} value={which} onChange={setWhich} />
 
+        {leftoverCard}
+
         {!plan ? (
           <Card style={{ padding: 18, gap: 12 }}>
             <Text style={{ fontFamily: F.display, fontSize: 22, color: c.text }}>PLAN 7 DAYS IN ONE TAP</Text>
             <Body style={{ color: c.muted }}>
               Mise picks {s.slots.map((x) => SLOT_LABEL[x].toLowerCase()).join(', ') || 'meals'} from your preferences, mixes up proteins, and favours recipes that share fresh ingredients so less goes to waste. Swap or lock anything after.
             </Body>
-            <Button label="Plan my week" icon="calendar" onPress={make} disabled={!s.slots.length} />
+            {s.useSales && area ? <Body style={{ fontSize: 14, color: c.muted }}>{`It also leans on what's on sale near ${area} this week${s.budget ? ` and keeps to your $${s.budget} budget` : ''}.`}</Body> : null}
+            <Button label={loadingSales ? 'Checking this week\'s sales…' : 'Plan my week'} icon="calendar" onPress={make} disabled={!s.slots.length || loadingSales} />
+            {loadingSales ? <ActivityIndicator color={c.link} /> : null}
             <Pressable onPress={() => router.push('/settings')} accessibilityRole="link" hitSlop={6}>
               <Text style={{ fontFamily: F.body, fontSize: 13, color: c.link }}>Change grocery day or which meals get planned</Text>
             </Pressable>
           </Card>
         ) : (
           <>
+            {cost !== null || reasons.length ? (
+              <Card style={{ padding: 14, gap: 4 }}>
+                {cost !== null ? (
+                  <Text style={{ fontFamily: F.display, fontSize: 24, color: s.budget && cost > s.budget ? c.danger : c.money }}>
+                    {`ABOUT $${cost} THIS WEEK${s.budget ? ` · BUDGET $${s.budget}` : ''}`}
+                  </Text>
+                ) : null}
+                <Body style={{ fontSize: 13, color: c.muted }}>
+                  {[
+                    reasons.length ? `${reasons.length} ${reasons.length === 1 ? 'meal uses' : 'meals use'} this week's sales or your leftovers.` : '',
+                    s.budget && cost !== null && cost > s.budget ? 'Over budget: shuffle, or swap a pricier meal.' : '',
+                    'Costs are estimates.',
+                  ].filter(Boolean).join(' ')}
+                </Body>
+              </Card>
+            ) : null}
             <View style={{ flexDirection: 'row', gap: 10 }}>
-              <Button label="Shuffle" icon="shuffle" kind="secondary" onPress={make} style={{ flex: 1 }} />
+              <Button label={loadingSales ? 'Checking sales…' : 'Shuffle'} icon="shuffle" kind="secondary" onPress={make} disabled={loadingSales} style={{ flex: 1 }} />
               <Button label="Settings" icon="sliders" kind="secondary" onPress={() => router.push('/settings')} style={{ flex: 1 }} />
             </View>
             <Body style={{ fontSize: 13, color: c.muted }}>
@@ -147,6 +222,9 @@ export default function PlanScreen() {
                             <Text numberOfLines={2} style={{ fontFamily: F.bodyMedium, fontSize: 15, color: dish ? c.text : c.muted }}>
                               {dish ? dish.name : skipped ? 'Eating out or leftovers. Tap to plan.' : 'Nothing matches your filters. Tap to try again.'}
                             </Text>
+                            {dish && day.why?.[slot] ? (
+                              <Text numberOfLines={1} style={{ fontFamily: F.body, fontSize: 12, color: c.money }}>{day.why[slot]}</Text>
+                            ) : null}
                           </View>
                         </Pressable>
                         {dish ? (
