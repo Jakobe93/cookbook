@@ -6,10 +6,12 @@ import { DMSans_600SemiBold } from '@expo-google-fonts/dm-sans/600SemiBold';
 import { useFonts } from 'expo-font';
 import * as Notifications from 'expo-notifications';
 import { router, Stack } from 'expo-router';
+import { ShareIntentProvider, useShareIntentContext } from 'expo-share-intent';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
 import * as SystemUI from 'expo-system-ui';
 import { useEffect } from 'react';
+import { Alert } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { AppProvider, useApp, useTheme } from '@/lib/store';
 import { scheduleGroceryReminder } from '@/lib/reminders';
@@ -26,13 +28,15 @@ export default function RootLayout() {
     DMSans_600SemiBold,
   });
   return (
-    <SafeAreaProvider>
-      <AppProvider>
-        <UpdateProvider>
-          <Shell fontsReady={fontsLoaded || !!fontError} />
-        </UpdateProvider>
-      </AppProvider>
-    </SafeAreaProvider>
+    <ShareIntentProvider>
+      <SafeAreaProvider>
+        <AppProvider>
+          <UpdateProvider>
+            <Shell fontsReady={fontsLoaded || !!fontError} />
+          </UpdateProvider>
+        </AppProvider>
+      </SafeAreaProvider>
+    </ShareIntentProvider>
   );
 }
 
@@ -61,9 +65,20 @@ function Shell({ fontsReady }: { fontsReady: boolean }) {
     const sub = Notifications.addNotificationResponseReceivedListener((r) => {
       const open = r.notification.request.content.data?.open;
       if (open === '/plan' || open === '/list') router.push(open);
+      else if (typeof open === 'string' && /^\/cook\/[\w-]+$/.test(open)) router.push({ pathname: '/cook/[id]', params: { id: open.slice(6) } });
     });
     return () => sub.remove();
   }, []);
+
+  // A link shared to Mise from Chrome (or any app) opens the importer with it.
+  const { hasShareIntent, shareIntent, resetShareIntent } = useShareIntentContext();
+  useEffect(() => {
+    if (!ready || !fontsReady || !hasShareIntent) return;
+    const url = shareIntent.webUrl ?? shareIntent.text?.match(/https?:\/\/\S+/)?.[0];
+    resetShareIntent();
+    if (url) router.push({ pathname: '/import', params: { url, auto: '1' } });
+    else Alert.alert('No link found', 'Share a recipe page link to Mise (in Chrome: ⋮ → Share → Mise).');
+  }, [ready, fontsReady, hasShareIntent, shareIntent, resetShareIntent]);
 
   if (!ready || !fontsReady) return null;
 
@@ -76,6 +91,9 @@ function Shell({ fontsReady }: { fontsReady: boolean }) {
         <Stack.Screen name="recipe/[id]" />
         <Stack.Screen name="prices" />
         <Stack.Screen name="import" />
+        <Stack.Screen name="cook/[id]" options={{ animation: 'fade' }} />
+        <Stack.Screen name="pantry" />
+        <Stack.Screen name="history" />
       </Stack>
     </>
   );

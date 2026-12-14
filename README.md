@@ -31,6 +31,7 @@ token in the app. If the repo is ever made private:
 npm install
 npm run typecheck
 npm run data      # rebuild src/data/library.json from data/seed/*.csv
+npm run recipes   # rebuild src/data/recipes.json and nutrition.json (and check them)
 npm run icons     # re-render the icons from assets/brand/mark.svg (needs Playwright)
 npm run android   # local build to a connected phone (needs Android Studio)
 ```
@@ -38,7 +39,11 @@ npm run android   # local build to a connected phone (needs Android Studio)
 | Where | What |
 |---|---|
 | `data/seed/*.csv` | The dish library (exported from the Meal-Kit Recipe Library sheet) |
-| `src/lib/recipes.ts` | Full recipes (ingredients and steps); only a sample so far |
+| `data/recipes/*.txt` | Every recipe: ingredients and steps (format at the top of `scripts/build-recipes.mjs`) |
+| `data/sections.txt` | Ingredient sections ("Sauce", "Dough") for recipes with parts |
+| `data/descriptions/*.txt` | The one- or two-sentence description of each dish |
+| `data/nutrition-rules.txt`, `data/cnf/` | Ingredient → Canadian Nutrient File food, for per-serving nutrition estimates |
+| `src/lib/recipes.ts` | Loads the built recipes |
 | `src/lib/store.tsx` | Everything the app saves on the phone |
 | `src/lib/updates.ts` | The update check |
 | `src/app/` | Screens (expo-router: one file per route) |
@@ -77,3 +82,17 @@ Rules, adapted from the nxt-md guides, for everything we add:
   two nights running, spreads cuisines, and reuses fresh ingredients. "Add week to list" merges every recipe into one
   list scaled to the household; re-adding replaces the week's items instead of doubling them.
 - **Reminders** (`src/lib/reminders.ts`): optional weekly notifications, scheduled on the phone.
+- **Taste** (`tasteOf` in `src/lib/plan.ts`): "Loved it" dishes come up more, "Not for us" dishes never do, and
+  anything marked cooked in the last two weeks takes a back seat.
+- **Pantry** (`src/lib/pantry.ts`): ingredients always at home are left off weekly lists and pre-ticked on recipes;
+  "What can I make?" ranks recipes by how few ingredients are missing.
+
+## Cooking and sharing
+
+- **Cook mode** (`src/app/cook/[id].tsx`): one step at a time, screen kept awake, step timers that ring through a
+  local notification (`src/lib/timers.ts`) even with the phone locked. Exact timing on Android 12+ needs "Alarms and
+  reminders", which cook mode offers to turn on.
+- **Share to Mise**: Chrome's Share → Mise opens the importer with the link (expo-share-intent, Android only).
+- **Backup** (`src/lib/backup.ts`, Settings → Your data): everything as one JSON file the user saves wherever they like;
+  restoring replaces what's on the phone. Use it before the signing-key switch, which needs a reinstall.
+- **Grocery list** shares as plain text grouped by aisle (`src/lib/shareList.ts`).

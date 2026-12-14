@@ -1,0 +1,199 @@
+hidden-veggie-muffins | Soft oat muffins with grated vegetables tucked inside. A lunchbox snack kids won't suspect.
+mini-pancake-skewers | Little pancakes threaded on skewers with fruit, served with maple syrup for dipping. Fun for kids and brunch.
+frozen-grapes | Grapes tossed with lime and sugar and frozen. A refreshing, sorbet-like summer snack.
+cheesy-quesadilla-triangles | Crisp tortilla triangles with melted cheese and black beans. A quick kid-friendly snack.
+strawberry-yogurt-bites | Little frozen drops of Greek yogurt blended with strawberries and honey.
+mini-muffin-tin-omelettes | Bite-size omelettes with cheese, spinach and ham baked in a mini muffin tin.
+cheese-and-charcuterie-board | A spread of aged cheddar, brie and blue cheese with cured meats, crackers, fruit and nuts.
+baked-brie-with-cranberry | Brie wrapped in puff pastry with cranberry sauce and pecans and baked until gooey. A holiday favourite.
+crudite-platter-with-dip | A colourful platter of fresh raw vegetables with a creamy dip.
+shrimp-cocktail-platter | Chilled poached shrimp with a zesty horseradish cocktail sauce and lemon.
+antipasto-skewers | Tortellini, salami, artichokes, olives and tomatoes on skewers. Easy Italian party food.
+build-your-own-nacho-bar | Tortilla chips with seasoned meat, queso, beans and toppings so everyone builds their own plate.
+fruit-platter-with-yogurt-dip | Fresh pineapple, melon, berries and grapes with a sweet yogurt dip.
+bruschetta-bar | Toasted garlic baguette slices with tomato-basil, ricotta and other toppings to mix and match.
+smoked-salmon-platter | Smoked salmon with cream cheese, red onion, capers and cucumber. An elegant no-cook platter.
+holiday-cheese-ball | A tangy cheddar and cream cheese ball rolled in nuts or herbs. Serve with crackers.
+tortilla-pinwheel-platter | Tortillas spread with ranch cream cheese and rolled with deli meats, sliced into pinwheels.
+crescent-veggie-pizza | A flaky crescent crust spread with ranch cream cheese and topped with crunchy raw vegetables. A potluck classic.
+brie-bites-in-phyllo | Mini phyllo cups filled with brie, jam and nuts and baked. Easy, elegant appetisers.
+prosciutto-wrapped-melon | Sweet cantaloupe wrapped in salty prosciutto with mint and balsamic. A classic Italian starter.
+christmas-tree-veggie-platter | Broccoli and vegetables arranged in the shape of a Christmas tree. Festive and healthy.
+sausage-cheese-balls | Bite-size balls of sausage, cheddar and biscuit mix baked until golden. A Southern party snack.
+hot-wing-platter | Crispy oven-baked wings in buffalo sauce with celery sticks and blue cheese dip.
+latke-bites-with-applesauce | Small, crispy potato pancakes served with applesauce and sour cream. A Hanukkah favourite.
+smoked-trout-pate-on-crackers | Smoked trout whipped with cream cheese, horseradish and lemon. Spread on crackers.
+mini-caprese-toasts | Baguette toasts topped with mozzarella, tomato, basil and balsamic glaze.
+caramelized-onion-and-bacon-dip | A creamy dip of sweet caramelised onions and crispy bacon.
+beet-hummus | Bright pink hummus blended with roasted beets. Earthy and beautiful.
+cowboy-caviar | Black beans, black-eyed peas, corn and vegetables in a zesty dressing. Serve with chips.
+spicy-feta-dip-tirokafteri | Feta blended with yogurt, lemon and hot peppers. A spicy Greek dip.
+artichoke-pesto-dip | A creamy dip of artichokes, basil pesto, cream cheese and Parmesan.
+labneh-with-za-atar | Thick, tangy strained yogurt drizzled with olive oil and za'atar. Serve with pita and vegetables.
+pumpkin-hummus | Creamy hummus with pumpkin purée and warm spices. A fall twist.
+black-olive-tapenade | A salty, savoury spread of olives, capers, anchovies and garlic. Provençal and punchy.
+hot-corn-dip | Sweet corn, jalapeño and cream cheese baked until bubbly. A Southern party dip.
+jalapeno-popper-dip | All the flavour of jalapeño poppers in a hot, cheesy dip with bacon.
+peanut-satay-dip-with-veggies | A creamy peanut and coconut satay dip served with crunchy vegetables.
+ranch-dip-with-veggies | Homemade ranch dip with fresh dill, chives and parsley, served with vegetables.
+roasted-garlic-white-bean-hummus | Mellow roasted garlic blended with white beans, tahini and rosemary.
+mini-crab-cakes | Bite-size crab cakes seared golden. Elegant party food.
+bacon-wrapped-scallops | Sweet scallops wrapped in bacon and glazed with maple. A classic appetiser.
+pork-potstickers | Pork and cabbage dumplings pan-fried until crispy on the bottom and steamed on top.
+vegetable-gyoza | Japanese dumplings filled with shiitake, cabbage and tofu, pan-fried until crisp.
+shrimp-tempura-bites | Shrimp in a light, crispy tempura batter. Serve with dipping sauce.
+fried-calamari | Tender squid rings in a light, crisp coating. Serve with lemon and marinara.
+homemade-pizza-rolls | Wonton wrappers filled with sauce and mozzarella and baked crisp. Better than frozen.
+chicken-wonton-cups | Crispy baked wonton cups filled with creamy sweet chili chicken.
+mini-shepherd-s-pie-bites | Little pastry cups filled with shepherd's pie and topped with mashed potato.
+tostones-with-garlic-mojo | Twice-fried smashed green plantains with a zesty garlic-citrus mojo. A Caribbean favourite.
+elote-cups | Charred corn tossed with mayo, crema, cotija, chili and lime. Mexican street corn in a cup.
+cheese-empanaditas | Small pastry turnovers filled with melty cheese and green onion.
+falafel-bites-with-tahini | Bite-size herby falafel with tahini sauce for dipping.
+halloumi-fries | Sticks of halloumi coated and fried crisp, drizzled with honey and pomegranate seeds.
+popcorn-chicken | Bite-size buttermilk chicken pieces fried until crunchy.
+scallion-pancake-wedges | Flaky, chewy pan-fried flatbreads with green onions, served with a soy dipping sauce.
+takoyaki | Japanese batter balls filled with octopus, topped with sauce, mayo and bonito flakes.
+mini-tourtiere-bites | Little spiced pork and beef pies in pastry cups. A bite-size Québécois classic.
+vegetable-tempura | Sweet potato, zucchini, broccoli and mushrooms in a light, crispy tempura batter.
+dolmas-stuffed-grape-leaves | Grape leaves rolled around herby rice with dill, mint and lemon.
+potato-croquettes | Creamy mashed potato with Parmesan and chives, breaded and fried until golden.
+ham-and-cheese-croquetas | Creamy béchamel with ham and cheese, breaded and fried. A Spanish tapas classic.
+sweet-and-sour-chicken-bites | Crispy chicken bites in a tangy sweet and sour sauce.
+rosemary-parmesan-crackers | Crisp, buttery homemade crackers with Parmesan and rosemary.
+savoury-zucchini-muffins | Cheesy zucchini and green onion muffins. A great savoury snack.
+cranberry-orange-scones | Tender scones studded with cranberries and orange zest.
+double-chocolate-muffins | Rich cocoa muffins loaded with chocolate chips. Bakery-style.
+cranberry-nut-bread | A tart cranberry and orange loaf with crunchy nuts. A holiday favourite.
+irish-soda-bread | A rustic, crusty bread leavened with baking soda and buttermilk. No yeast needed.
+soft-pretzel-buns | Chewy, deep-brown pretzel rolls. Great for burgers and sandwiches.
+ham-and-cheese-scones | Savoury scones with diced ham and sharp cheddar.
+spinach-feta-muffins | Savoury muffins with spinach, feta and green onion.
+coffee-cake-muffins | Tender sour cream muffins topped with a cinnamon streusel.
+carrot-cake-muffins | Spiced carrot muffins with all the flavour of carrot cake.
+lemon-blueberry-muffins | Bright lemon muffins bursting with blueberries.
+chocolate-zucchini-bread | A moist chocolate loaf with hidden zucchini.
+maple-oat-scones | Hearty oat scones with a maple glaze. A Canadian café favourite.
+hummus-cucumber-cups | Cucumber cups filled with hummus and topped with tomato, olives and paprika.
+chocolate-protein-bites | No-bake oat balls with chocolate protein powder and peanut butter.
+fruit-and-nut-clusters | Dark chocolate clusters of almonds, cranberries and pumpkin seeds.
+cucumber-tomato-feta-cups | Cucumber cups filled with tomatoes, feta, red onion and olives. A Greek salad bite.
+baked-zucchini-chips | Thin zucchini slices baked until crisp with smoked paprika.
+pear-and-cheddar-slices | Pear slices with aged cheddar, honey and walnuts. A simple, elegant snack.
+celery-with-cream-cheese-and-everything-spice | Celery sticks filled with cream cheese and sprinkled with everything bagel seasoning.
+bell-pepper-hummus-nachos | Bell pepper 'chips' topped with hummus, tomatoes, cucumber, olives and onion.
+tuna-cucumber-boats | Cucumber halves filled with creamy tuna salad. Low-carb and protein-rich.
+oat-and-date-bites | No-bake balls of dates, oats, almond butter and coconut.
+sweet-potato-toast-bites | Sweet potato rounds topped with ricotta, honey, pecans and cinnamon.
+watermelon-feta-mint-skewers | Watermelon, feta and mint on skewers with lime and balsamic. Refreshing and summery.
+mango-chili-lime-cups | Mango, cucumber and jicama with lime and chili-lime seasoning. A Mexican street snack.
+jicama-sticks-with-tajin | Crunchy jicama sticks with lime and chili-lime seasoning.
+pistachio-date-balls | Dates and pistachios with cardamom and orange, rolled in coconut.
+homemade-taro-chips | Thin taro slices fried into crisp, nutty chips.
+beet-chips | Thin beet slices baked until crisp with thyme. Colourful and earthy.
+garlic-parmesan-pretzels | Pretzels tossed in garlic butter and Parmesan and baked.
+ranch-oyster-crackers | Oyster crackers tossed with ranch seasoning and dill. A snackable party favourite.
+sweet-and-spicy-pecans | Pecans candied with brown sugar, cinnamon and smoked paprika.
+rosemary-roasted-cashews | Cashews roasted with rosemary and maple. A simple, elegant snack.
+baked-wonton-chips | Wonton wrappers baked into crisp chips with sesame seeds.
+crispy-roasted-lentils | Lentils roasted until crunchy with cumin and garam masala.
+maple-granola-clusters | Big crunchy clusters of oats, nuts and seeds bound with maple.
+honey-roasted-peanuts | Peanuts coated in a sweet honey glaze and roasted.
+homemade-corn-nuts | Crunchy toasted corn kernels with chili and lime.
+senbei-japanese-rice-crackers | Crisp rice crackers glazed with sweet soy. A Japanese snack.
+peanut-butter-apple-sandwiches | Apple rounds sandwiched with peanut butter, granola and chocolate chips.
+ham-and-cheese-pinwheels | Tortillas spread with cream cheese, rolled with ham, cheese and spinach and sliced.
+mini-corn-muffins | Little sweet cornbread muffins. Great with chili.
+homemade-veggie-tots | Tater tot-style bites made with broccoli, carrot, potato and cheddar.
+pizza-muffins | Savoury muffins with pizza flavours. A fun lunchbox snack.
+frozen-banana-bites | Banana slices sandwiched with peanut butter and dipped in chocolate, then frozen.
+homemade-bear-shaped-graham-crackers | Lightly sweet cinnamon graham crackers cut into bear shapes.
+cinnamon-apple-rings | Apple rings in a light batter, fried and tossed in cinnamon sugar.
+chocolate-pretzel-rod-dippers | Pretzel rods dipped in chocolate and decorated with sprinkles.
+bunny-bait-snack-mix | Popcorn, pretzels and cereal coated in white chocolate with pastel candies. An Easter snack mix.
+mozzarella-stick-mummies | Cheese sticks wrapped in strips of dough like mummies and baked. A Halloween treat.
+grazing-board | A big, abundant board of cheeses, cured meats, fruit, nuts and crackers to graze on.
+homemade-maki-platter | A platter of homemade sushi rolls with salmon or tuna and vegetables.
+mediterranean-mezze-board | A board of hummus, tzatziki, dips, feta, olives, vegetables and pita.
+bagel-and-lox-board | Mini bagels with smoked salmon, cream cheese, eggs and toppings to build your own.
+loaded-hummus-platter | Creamy hummus topped with spiced chickpeas, tomatoes and herbs. Serve with pita.
+tea-sandwich-platter | Dainty crustless sandwiches like cucumber cream cheese and egg salad. Perfect for afternoon tea.
+relish-tray | A classic Canadian holiday tray of pickles, gherkins, pickled beets and olives.
+italian-antipasto-platter | Italian cured meats, cheeses, marinated vegetables and olives arranged for sharing.
+halloween-mummy-dogs | Hot dogs wrapped in dough strips like mummies and baked. Fun for Halloween.
+game-day-snack-stadium | A stadium-shaped spread of wings, dips and chips. A showstopper for game day.
+crostini-bar | Toasted baguette slices with goat cheese, fig jam, ricotta and toppings to mix and match.
+poutine-bar | Crispy fries, cheese curds and hot gravy with toppings so everyone builds their own poutine.
+chocolate-chip-cookies | Chewy, buttery cookies with crisp edges and pools of melted chocolate. The classic.
+oatmeal-raisin-cookies | Soft, chewy oat cookies with plump raisins and cinnamon.
+peanut-butter-cookies | Soft peanut butter cookies with the classic fork-pressed criss-cross.
+keto-peanut-butter-cookies | Simple low-carb cookies made with peanut butter, egg and sweetener.
+double-chocolate-cookies | Rich, fudgy cocoa cookies loaded with chocolate chips.
+snickerdoodles | Soft, chewy cookies rolled in cinnamon sugar with a slight tang from cream of tartar.
+sugar-cookies-with-icing | Cut-out sugar cookies decorated with icing. Great for holidays.
+gingerbread-cookies | Spiced molasses cookies cut into shapes and decorated. A Christmas tradition.
+shortbread-cookies | Buttery, crumbly Scottish shortbread that melts in your mouth.
+molasses-crinkle-cookies | Soft, chewy spiced molasses cookies with crackly sugar tops.
+thumbprint-jam-cookies | Buttery cookies with a jam-filled thumbprint centre.
+macadamia-white-chocolate-cookies | Chewy cookies with buttery macadamia nuts and white chocolate.
+monster-cookies | Chewy peanut butter oat cookies loaded with chocolate chips and candies.
+vegan-chocolate-chip-cookies | Chewy chocolate chip cookies made without eggs or dairy.
+flourless-peanut-butter-cookies | Peanut butter cookies made without flour. Naturally gluten-free.
+almond-crescent-cookies | Tender almond butter cookies shaped into crescents and dusted in icing sugar. An Austrian Christmas cookie.
+biscotti | Twice-baked Italian cookies, crisp and perfect for dunking in coffee.
+french-macarons | Delicate almond meringue cookies with smooth tops and ruffled feet, sandwiched with filling. A baking challenge.
+no-bake-chocolate-oat-cookies | Chocolate, peanut butter and oat cookies set on the counter, no oven needed.
+coconut-macaroons | Chewy coconut mounds dipped in chocolate. Naturally gluten-free.
+butter-tarts | Flaky pastry shells filled with a gooey brown sugar and butter filling. Canada's iconic tart.
+pumpkin-pie | A silky spiced pumpkin custard in a flaky crust. A Thanksgiving essential.
+classic-apple-pie | Cinnamon-spiced apples in a flaky double crust. A timeless classic.
+wild-blueberry-pie | A double-crust pie bursting with tiny, sweet wild blueberries. A northern Ontario summer treat.
+sugar-pie-tarte-au-sucre | A rich, sweet Québécois pie with a creamy brown sugar filling.
+pecan-pie | A gooey brown sugar filling loaded with toasted pecans in a flaky crust.
+lemon-meringue-pie | Tangy lemon curd in a flaky crust under a cloud of toasted meringue.
+key-lime-pie | A tart, creamy lime filling in a graham crust with whipped cream.
+strawberry-rhubarb-pie | Sweet strawberries and tart rhubarb in a flaky double crust. A spring favourite.
+chocolate-cream-pie | Silky chocolate pudding in a chocolate cookie crust topped with whipped cream.
+banana-cream-pie | Vanilla custard and sliced bananas in a graham crust, topped with whipped cream.
+cherry-pie | Tart cherries in a flaky lattice crust. A summer classic.
+saskatoon-berry-pie | Sweet, nutty saskatoon berries in a flaky crust. A Prairie favourite.
+french-apple-tart | Thin apple slices fanned over puff pastry and baked until caramelised.
+fresh-fruit-tart | A buttery tart shell filled with vanilla pastry cream and topped with fresh fruit.
+portuguese-custard-tarts-pasteis-de-nata | Flaky pastry cups filled with creamy custard, baked until blistered on top.
+mincemeat-tarts | Little pastry tarts filled with spiced fruit mincemeat. A British Christmas tradition.
+nanaimo-bars | A no-bake Canadian classic: a chocolate-coconut crumb base, custard buttercream middle and chocolate top.
+fudgy-brownies | Dense, fudgy chocolate brownies with crackly tops.
+lemon-bars | A buttery shortbread crust topped with a tangy lemon curd, dusted with icing sugar.
+rice-krispie-squares | Crispy rice cereal bound with melted marshmallows and butter. A no-bake classic.
+blondies | Chewy brown sugar bars with vanilla and caramel notes. Brownies' golden cousin.
+date-squares-matrimonial-cake | A sweet date filling between layers of buttery oat crumble. A Canadian classic.
+magic-cookie-bars | A graham base layered with chocolate, butterscotch, coconut and nuts, bound with condensed milk.
+peanut-butter-marshmallow-squares | Butterscotch and peanut butter squares studded with coloured marshmallows. A Canadian church bake-sale classic.
+millionaire-s-shortbread | Shortbread topped with thick caramel and chocolate. Rich and indulgent.
+raspberry-oat-crumble-bars | Raspberry jam between a buttery oat crumble base and topping.
+pumpkin-cheesecake-bars | Creamy pumpkin cheesecake on a graham crust, cut into bars.
+cheesecake-brownies | Fudgy brownies swirled with creamy cheesecake.
+puffed-wheat-squares | Puffed wheat bound in a chewy chocolate syrup. A Prairie childhood favourite.
+vegan-peanut-butter-chocolate-bars | No-bake peanut butter oat bars topped with chocolate. Vegan and gluten-free.
+butterscotch-confetti-squares | Butterscotch and peanut butter squares with colourful marshmallows, gluten-free.
+classic-chocolate-layer-cake | A moist, tender chocolate layer cake with rich chocolate frosting.
+carrot-cake-with-cream-cheese-frosting | A moist, spiced carrot cake with tangy cream cheese frosting.
+new-york-cheesecake | A tall, dense and creamy cheesecake on a graham crust.
+flourless-chocolate-cake | A rich, dense chocolate cake made without flour. Naturally gluten-free.
+5-minute-mug-cake | A single-serving chocolate cake made in a mug in the microwave.
+vanilla-birthday-cupcakes | Fluffy vanilla cupcakes with buttercream. Perfect for birthdays.
+red-velvet-cupcakes | Tender red velvet cupcakes with cream cheese frosting.
+lemon-drizzle-cake | A tender lemon loaf soaked in a tangy lemon syrup. A British teatime favourite.
+pineapple-upside-down-cake | Caramelised pineapple rings and cherries baked under a buttery cake and flipped.
+black-forest-cake | Chocolate sponge layered with cherries and whipped cream. A German classic.
+tres-leches-cake | A light sponge soaked in three kinds of milk and topped with whipped cream. A Latin American favourite.
+angel-food-cake-with-berries | A light, airy cake made with whipped egg whites, served with berries and cream.
+boston-cream-pie | Sponge cake layers filled with vanilla custard and topped with chocolate glaze.
+coffee-cake-with-streusel | A tender cinnamon cake with a thick, crumbly streusel topping.
+gingerbread-cake | A moist, dark, spiced molasses cake. Great with whipped cream or lemon sauce.
+buche-de-noel-yule-log | A rolled chocolate sponge filled with cream and decorated like a log. A French Christmas dessert.
+vegan-chocolate-cake | A moist chocolate cake made without eggs or dairy.
+japanese-cotton-cheesecake | A light, jiggly, soufflé-like cheesecake. Fluffy and not too sweet.
+strawberry-shortcake | Tender biscuits split and filled with sweet strawberries and whipped cream.
+banana-cake-with-brown-butter-frosting | A moist banana cake topped with nutty brown butter frosting.
+lava-cakes | Individual chocolate cakes with a molten, gooey centre. Date-night dessert.

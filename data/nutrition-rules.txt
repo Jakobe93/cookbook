@@ -1,0 +1,377 @@
+// Maps recipe ingredients to foods in Health Canada's Canadian Nutrient File (data/cnf/).
+// Built into src/data/nutrition.json by `npm run recipes`.
+//
+//   pattern | CNF food id | options
+//
+// pattern: a regular expression tested against the ingredient's base name (src/lib/pantry.ts
+//   baseName: lower case, no prep notes, singular). The first rule that matches wins.
+// id 0: no calories worth counting (water, ice).
+// options: each=<grams> for counted items when CNF has no fitting measure;
+//   ml=<grams> for grams per ml when CNF has no volume measure;
+//   use=<fraction> for things mostly left behind (frying oil, marinade, broth for poaching).
+//   can=<grams per ml> for "(540 ml can)" items; canid=<id> to use another CNF food for canned (cooked lentils).
+
+// Names that would otherwise match the wrong rule
+spaghetti squash | 2451 | each=1000
+^wonton wrapper | 4001 | each=9
+rice cake$|rice cracker | 4112 | each=9 ml=0.12
+grape lea | 2395 | each=3
+mini bagel | 3671 | each=26
+cocktail sausage | 1185 | each=12
+almonds or manchego | 2534 | each=1.2
+cookies or granola bite|granola bite | 1222 | each=15
+cornish hen | 560 | each=450 use=0.65
+fresh egg noodle|fresh noodle|fresh pasta|fresh ramen | 4512 | use=0.75
+miso | 3319
+peanut butter cup | 4373 | each=10
+string cheese | 111 | each=28
+ham hock|ham bone | 1148 | each=400 use=0.5
+lamb shank | 3432 | each=350 use=0.7
+
+// Not food, or nothing worth counting
+freezer bag|container|lollipop stick|popsicle|pouche?s?$|skewer|toothpick|parchment|liner|cedar plank|cheesecloth|\bcaper | 0
+// Water and ice
+^(boiling |cold |warm |hot |ice |sparkling )?water$|^ice( cube)?$|^ice and|crushed ice|packed snow | 0
+// Broths and drinks
+vinegar | 0
+clamato|tomato juice|vegetable cocktail juice|v8 | 2460 | ml=1
+chicken broth|chicken stock|bone broth|chicken or vegetable broth|chicken or turkey broth | 501763
+beef broth|beef stock | 927
+vegetable broth|vegetable stock|mushroom broth|dashi|seafood stock|fish stock|fish or|clam juice|broth|stock | 502650
+dry white wine|white wine|sake|mirin|shaoxing|marsala|sherry|vermouth | 2852
+red wine|dry red wine|^port$|port wine | 2850
+coconut water | 0
+apple cider$|apple juice|orange juice|cranberry juice|pomegranate juice|pineapple juice|fruit juice|grape juice | 1616 | ml=1
+ginger ale|lemon-lime soda|\bcola\b|root beer|tonic|grenadine | 4318 | ml=0.1
+club soda|soda water|seltzer | 0
+coffee|espresso|tea bag|^tea$|black tea|green tea | 0
+
+// Fats and oils
+oil for frying|for deep frying | 451 | use=0.04
+^(extra-virgin )?olive oil|^light olive oil | 422
+vegetable oil|canola oil|neutral oil|avocado oil|grapeseed oil|sunflower oil|peanut oil|^oil$ | 451
+coconut oil | 420
+sesame oil | 451
+^ghee | 17
+^(cold |unsalted |salted |vegan )?butter$|^butter \(|^unsalted butter|^butter or | 118
+shortening | 446
+^lard | 464
+// Eggs and dairy
+^egg yolk | 127 | each=17
+^egg white | 126 | each=33
+^(whole )?egg$|^eggs? \(|^(free-range )?egg$ | 125 | each=50
+hard-boiled egg|boiled egg|jammy egg | 130 | each=50
+buttermilk | 5487
+^whole milk|^homogenized milk | 113
+evaporated milk | 140 | can=1.05
+sweetened condensed milk|condensed milk | 68 | can=1.3
+almond (beverage|milk)|almond or oat milk|plant milk|oat or almond milk|oat milk|almond milk | 502442
+soy milk|soy beverage | 5241
+coconut milk|coconut cream | 2565 | can=1
+^milk$|^milk or |^2% milk|^skim milk|^1% milk|^warm milk|^cold milk | 61
+whipping cream|heavy cream|^cream$|double cream|35% cream | 138
+half-and-half|table cream|cooking cream|18% cream|light cream | 136
+sour cream|crème fraîche|creme fraiche|mexican crema | 139
+greek yogurt|labneh|skyr | 502776
+yogurt|yogourt | 502163
+cream cheese | 28
+cottage cheese|farmer's cheese|dry-curd | 25
+ricotta | 43
+mascarpone | 28
+bocconcini | 110 | each=15
+fresh mozzarella|burrata | 110 | each=200
+mozzarella|string cheese|pizza cheese | 111
+parmesan|pecorino|grana padano|asiago | 40
+cheddar|colby|cheese curd|brick cheese | 119
+monterey jack|pepper jack|jack cheese|queso fresco|queso blanco|oaxaca | 34
+^feta|cotija | 108
+goat cheese|chèvre|chevre | 98
+gruyère|gruyere|comté|emmental | 32
+swiss cheese|^swiss | 47
+provolone|manchego|fontina|havarti|gouda|halloumi|paneer | 42
+^brie|camembert | 20
+blue cheese|gorgonzola | 18
+american cheese|processed cheese|cheese sauce|nacho cheese|velveeta | 51
+ice cream|gelato | 4163
+whipped cream|whipped topping|cool whip | 54
+// Grains, flour and bread
+all-purpose flour|^flour$|plain flour|^white flour | 4484
+bread flour|pizza flour|00 flour|tipo 00 | 4445
+cake flour|pastry flour | 4446
+whole wheat flour|whole-wheat flour|buckwheat flour | 4500
+almond flour|ground almond|almond meal | 2535
+chickpea flour|gram flour|besan | 4886
+cornstarch|corn starch|potato starch|tapioca starch|tapioca flour|arrowroot | 4419
+cornmeal|polenta|grits|masa harina|semolina | 4418
+rolled oats|quick oats|old-fashioned oats|steel-cut oats|^oats$|oat flour | 1413 | ml=0.36
+cooked (jasmine |basmati |white |long-grain |short-grain |brown )?rice|day-old rice|leftover rice|^rice, cooked | 4523
+brown rice | 4496
+wild rice | 4450
+short-grain|arborio|sushi rice|carnaroli|risotto rice | 4476
+glutinous rice|sticky rice|sweet rice | 4424
+jasmine rice|basmati rice|long-grain|white rice|^rice$|parboiled rice|instant rice | 4471
+cooked quinoa | 5917
+^quinoa | 4495
+couscous | 4420
+bulgur | 4414
+pearl barley|^barley | 4411
+rice noodle|rice vermicelli|vermicelli|rice stick|pad thai noodle|wide fresh rice noodle|flat rice noodle|glass noodle|sweet potato noodle|cellophane | 4888 | ml=0.4
+instant ramen|ramen noodle|ramen$ | 4512 | each=85
+udon|yakisoba|fresh ramen | 4512 | each=200
+egg noodle|lo mein|chow mein noodle|wheat noodle|soba | 4512
+egg roll wrapper|spring roll wrapper | 4001 | each=30
+wonton wrapper|dumpling wrapper|gyoza wrapper|rice paper | 4001 | each=9
+gnocchi | 501830
+tortellini|ravioli|pierogi|perogie|dumpling | 5455
+jumbo pasta shell | 4515 | each=12
+lasagna noodle | 4515 | each=20
+spaghetti|linguine|fettuccine|penne|rigatoni|rotini|macaroni|pasta|orzo|ziti|bucatini|pappardelle|tagliatelle|orecchiette|farfalle|fusilli|ditalini|cavatappi|tonnarelli|fideo|pasta shell|^shell | 4515 | ml=0.42 each=10
+panko|breadcrumb|bread crumb|cracker crumb | 4069
+graham cracker crumb|graham crumb|digestive crumb|graham cracker|gingersnap|vanilla wafer|ladyfinger|cookie crumb|speculoos | 3826
+chocolate cookie crumb|chocolate wafer|chocolate sandwich cookie|oreo | 3819 | ml=0.5
+tortilla chip | 4127
+corn tortilla|taco shell|tostada | 3997 | each=25
+mandarin pancake | 4049 | each=15
+flour tortilla|tortilla|wrap$ | 4049 | each=60
+pita|lavash|flatbread | 3708 | each=60
+naan | 501829 | each=90
+bagel | 3671 | ml=0.3
+english muffin | 3900
+croissant | 3882
+brioche|challah|egg bread | 3695 | ml=0.15 each=70
+bun$|slider bun|hamburger bun|dog bun|hot dog bun|kaiser|dinner roll|sub roll|hoagie|ciabatta|bolillo | 3985
+rye bread|pumpernickel | 4065
+crouton | 4063 | ml=0.12
+baguette|french bread|sourdough|crusty bread|italian loaf|italian bread|day-old bread|bread$|bread slice|toast$ | 4063 | ml=0.15 each=60
+pizza dough|pizza crust|naan dough | 3700
+puff pastry | 3973
+phyllo|filo | 3974
+empanada disc | 3970 | each=40
+pie crust|pie dough|pie shell|tart shell|pastry dough | 3970
+granola | 1222
+rice cereal|crispy rice|rice krispie | 1265
+corn flakes|cornflakes | 1242
+pretzel | 4394 | ml=0.25 each=10
+cracker|saltine|crispbread | 3862 | ml=0.3 each=4
+falafel | 3339 | each=17
+popcorn | 4110
+rice flour|mochiko | 6192 | ml=0.63
+// Sugars and sweet things
+brown sugar|demerara|turbinado|coconut sugar|palm sugar | 4317
+icing sugar|powdered sugar|confectioners | 4319
+cinnamon sugar|^sugar$|granulated sugar|white sugar|caster sugar|superfine|^sugar \(|cane sugar|coarse sugar|pearl sugar|sanding sugar|cinnamon sugar | 4318
+maple syrup|^maple$|pure maple | 4326
+^honey | 4294
+corn syrup|golden syrup|glucose | 4323
+molasses | 4299
+agave|simple syrup | 4323
+jam|preserve|marmalade|jelly | 4295
+cocoa powder|cocoa$|cacao powder | 4223
+chocolate baton|bar piece | 501893 | each=5
+dark chocolate|bittersweet|70% | 501893 | ml=0.6
+semi-sweet|semisweet|chocolate chip|milk chocolate|white chocolate|chocolate$|baking chocolate|chocolate bar|melting wafer|candy melt | 4373
+marshmallow | 4183
+sweetened shredded coconut|sweetened coconut|flaked coconut|coconut flake|shredded coconut|desiccated coconut|toasted coconut | 2560
+// Salt counts toward sodium (salt "to taste" can't be measured, so it isn't)
+^salt$|kosher salt|sea salt|flaky salt|table salt|coarse salt|^salt \( | 214
+// Herbs, spices and leaveners: too little to count
+\b(cumin|coriander|paprika|turmeric|cinnamon|nutmeg|clove$|cloves$|whole clove|allspice|cardamom|oregano|thyme|^fresh basil|^basil|basil leaf|thai basil|rosemary|sage|^fresh dill|^dill$|dill weed|parsley|cilantro|^fresh mint|mint leaf|^mint$|chive|tarragon|bay leaf|curry leaf|curry powder|chili powder|cayenne|pepper flake|chili flake|black pepper|white pepper|peppercorn|garam masala|five-spice|seasoning|everything bagel|za'atar|sumac|saffron|vanilla extract|vanilla bean|vanilla paste|almond extract|peppermint extract|maple extract|rum extract|coconut extract|extract$|baking powder|baking soda|cream of tartar|yeast|gelatin|agar|celery salt|msg|bouillon|food colou?ring|sprinkle|lemongrass|galangal|lime leaf|star anise|fennel seed|mustard seed|cumin seed|caraway|celery seed|anise|^fresh ginger|ginger$|ground ginger|garlic powder|onion powder|berbere|ras el hanout|herbes|lemon zest|lime zest|orange zest|zest$|cinnamon stick|whole spice|epazote|pandan|kombu|wakame|bonito|nori|liquid smoke|rose water|orange blossom|vinegar|lemon peel|orange peel|tajín|tajin)\b | 0
+
+// Nuts and seeds
+natural peanut butter|peanut butter|smooth peanut butter | 3399
+almond butter|cashew butter|sunflower seed butter | 2548
+tahini|sesame paste | 2593
+^almond|sliced almond|slivered almond | 2534 | each=1.2
+cashew | 2546
+pecan | 2582 | each=2
+walnut | 2590
+pistachio | 2588
+peanut | 3362
+pine nut|hazelnut|macadamia | 2582
+sesame seed | 2521
+pumpkin seed|pepita | 2516
+sunflower seed | 2526
+chia seed|^chia | 2511
+flaxseed|ground flax|flax seed | 4528
+hemp heart|hemp seed | 2526
+// Beans, lentils, soy
+^chickpea|garbanzo | 3279 | can=0.95
+black bean | 502451 | can=0.95
+kidney bean | 502279 | can=0.6
+pinto bean | 3270 | can=0.6
+navy bean|white bean|cannellini|great northern|white kidney | 3276 | can=0.95
+black-eyed pea|cowpea | 3284 | can=0.95
+refried bean | 3314 | can=1.05
+lentil | 3392 | can=0.6 canid=3393
+edamame | 6217
+extra-firm tofu|firm tofu|^tofu|medium tofu | 3418
+silken tofu|soft tofu | 4911
+tempeh | 3321
+hummus | 4870
+// Meat
+lean ground beef|extra-lean ground beef|ground beef|ground sirloin | 2683
+ground chuck | 2690
+flank steak|skirt steak|flank or skirt | 6022
+ribeye|rib-eye|rib eye|prime rib|beef rib | 6066 | each=300
+short rib|galbi | 502592 | use=0.8
+montreal smoked meat|smoked meat|pastrami | 2790
+brisket|corned beef | 2789
+roast beef | 6062
+pulled pork|roast pork | 1974
+striploin|strip loin|new york|sirloin|porterhouse|t-bone|tenderloin steak|beef tenderloin|filet mignon|picanha|steak | 6107 | each=300
+beef chuck|chuck roast|stewing beef|stew beef|beef shank|beef stew|^beef | 5945
+veal | 3509 | each=120
+venison|game meat | 3579
+pork rind|chicharr | 1936
+ground pork|pork mince | 6121
+pork tenderloin | 1931
+pork belly | 1813
+pork shoulder|pork butt|boston butt|carnitas | 1813
+back rib|spare rib|pork rib|^ribs | 1893
+pork chop|pork loin|pork cutlet|^pork | 1777
+peameal|back bacon|canadian bacon | 1981
+bacon|pancetta|guanciale | 1936 | use=0.6 each=25
+prosciutto|serrano | 501502
+ham|capicola|capocollo | 1148
+salami|soppressata|chorizo, cured|cured chorizo | 1200
+pepperoni | 1200
+breakfast sausage | 1152 | each=25
+italian sausage|sausage meat|pork sausage|fresh chorizo|chorizo|sausage$|sausages | 1152 | each=90
+kielbasa|smoked sausage|andouille|polish sausage|chouriço | 502375
+hot dog|wiener|frankfurter|cocktail sausage|^dog$ | 1185
+chicken thighs and drumstick|chicken drumsticks and thigh|chicken piece|bone-in chicken|whole chicken|chicken legs?$ | 560 | each=1000
+chicken thigh | 853
+chicken wing | 626
+chicken drumstick | 844
+chicken breast|chicken tender|chicken cutlet|chicken supreme | 841 | each=200
+cooked chicken|rotisserie chicken|shredded chicken|leftover chicken | 919
+ground chicken | 918
+ground turkey | 815
+sliced roast turkey|deli turkey|turkey breast slice|smoked turkey|sliced turkey | 1172
+whole turkey|turkey leg|turkey thigh|cooked turkey|^turkey | 688
+ground lamb | 3639
+lamb chop|rack of lamb|lamb rib | 3451 | each=60
+lamb leg|lamb shoulder|leg of lamb|lamb shank|^lamb | 3432
+duck | 662 | each=150 use=0.7
+// Fish and seafood
+smoked salmon|lox | 3050
+salmon | 3182 | each=150
+arctic char|trout | 3186 | each=150
+\bcod\b|haddock|pollock|white fish|whitefish|walleye|pickerel|\bsole\b|flounder|\bhake\b|basa|tilapia|snapper|sea bass|halibut|swordfish|catfish|\bperch\b|\bpike\b | 3194 | each=150
+tuna steak|sushi-grade tuna|ahi | 3079
+^tuna|canned tuna|tuna in | 3081 | each=120
+anchov | 3021 | each=4
+sardine|mackerel | 3021 | each=25
+shrimp|prawn | 3211
+scallop | 3213
+mussel | 3115
+clam | 3109
+crab|imitation crab|surimi | 3098
+lobster | 3210 | each=150
+squid|calamari | 3125
+octop | 3117
+// Vegetables
+green onion|scallion|spring onion | 2144
+red onion|yellow onion|white onion|sweet onion|^onion|pearl onion|cipollini | 2401
+shallot | 2326 | each=30
+leek | 2396
+garlic | 2394 | each=45
+yukon gold|russet|baby potato|red potato|new potato|fingerling|^potato|hash brown|tater tot|frozen fry|fries | 2505
+sweet potato|yam | 2240
+cherry tomato|grape tomato | 2460 | each=17
+plum tomato|roma tomato|^tomato$|^tomatoes|ripe tomato|heirloom tomato|beefsteak | 2460 | each=120
+crushed tomato|diced tomato|whole tomato|canned tomato|tomato passata|passata|stewed tomato|fire-roasted tomato|tomatoes with green chil | 4736 | can=1
+tomato paste | 2258
+tomato purée|tomato puree | 2259
+tomato sauce|pizza sauce|marinara|pasta sauce|spaghetti sauce|tomato-basil sauce | 4735
+salsa|pico de gallo | 1025
+sun-dried tomato | 2260
+carrot | 2380
+celery | 2386
+mini sweet pepper | 2484 | each=35
+red bell pepper|yellow bell pepper|orange bell pepper|sweet pepper|roasted red pepper | 2484 | each=120
+green bell pepper|bell pepper|^pepper$|poblano|anaheim|cubanelle | 2413 | each=120
+tomatillo | 2255 | each=35
+jalapeño|jalapeno|serrano|thai chil|bird's eye|green chil|red chil|chili pepper|hot pepper|fresno|habanero|scotch bonnet|shishito | 4860
+zucchini|courgette|yellow squash|summer squash | 2225
+pumpkin purée|pumpkin puree|canned pumpkin | 2192 | can=1.05
+butternut|acorn squash|squash|pumpkin | 2451 | each=1000
+eggplant|aubergine | 2088 | each=450
+cucumber|kirby | 2363
+broccolini|broccoli|rapini|chinese broccoli|gai lan | 2374 | each=350
+cauliflower | 2385 | each=600
+brussels sprout | 2378
+red cabbage | 2034 | each=800
+napa|savoy|green cabbage|cabbage|coleslaw mix|slaw mix|sauerkraut | 2361 | each=900
+bok choy|pak choi | 2038 | each=90
+baby spinach|spinach | 2213
+kale|collard|swiss chard|chard|mustard green | 2395 | each=200
+arugula|rocket | 2352
+romaine heart | 2116 | each=250
+romaine lettuce$|head of lettuce | 2116 | each=500
+lettuce leaf|romaine leaf|lettuce leaves | 2116 | each=10
+iceberg|butter lettuce | 2398 | each=400
+romaine|lettuce|mixed green|spring mix|salad green|mesclun|endive|radicchio|watercress | 2116
+green bean|string bean|snap bean|haricot | 2370
+snow pea|snap pea|sugar snap | 2146
+frozen peas and carrot|peas and carrot|mixed vegetable|frozen vegetable|stir-fry vegetable | 2155
+split pea | 3392
+pea$|^peas|green pea|frozen pea | 2151
+corn on the cob|corn kernel|^corn$|sweet corn|frozen corn|creamed corn|cream-style corn|hominy | 2391 | each=90
+asparagus | 1990
+beet | 2500
+parsnip | 2406
+rutabaga|turnip | 2444 | each=600
+radish|daikon | 2196
+portobello | 4973 | each=80
+mushroom|cremini|shiitake|oyster mushroom|enoki|chanterelle|porcini|morel | 4974 | each=18
+bean sprout | 2008
+avocado|guacamole | 1511
+okra | 2370
+artichoke | 2370
+jackfruit | 2225
+olive$|kalamata|green olive|black olive | 1613
+dill pickle|pickle|gherkin|cornichon | 2495
+kimchi | 2361
+// Fruit
+apple$|^apple|honeycrisp|granny smith|gala|fuji|mcintosh | 1696
+pear | 1731
+peach|nectarine | 1728
+plum$|^plum | 1728
+mango | 1603
+pineapple | 1734 | each=900
+orange$|mandarin|clementine|^orange|tangerine | 1616
+grapefruit | 1562
+banana|plantain | 1704 | each=118
+strawberr | 1749
+blueberr|saskatoon|wild blueberr | 1705
+raspberr | 1747
+cranberry sauce | 1539
+cranberries, dried|dried cranberr|craisin | 5390
+cranberr | 1538
+blackberr|mixed berr|berry|berries | 1515
+cherr | 1531 | each=8
+raisin|currant|sultana | 1745
+medjool|date$|dates|pitted date | 5401 | ml=0.6
+watermelon|cantaloupe|honeydew|melon | 1691 | each=2000
+rhubarb | 1748
+^lemon juice|lemon juice | 1589
+^lime juice|lime juice | 1594
+^lemon|meyer lemon | 1587 | each=60
+^lime | 1593 | each=45
+kiwi|passion fruit|fig|pomegranate|papaya|lychee|grape | 1696
+// Sauces and condiments
+ranch|caesar dressing|creamy dressing|blue cheese dressing | 5330
+tartar sauce | 531
+mayonnaise|mayo$|japanese mayo|aioli | 531
+ketchup|catsup | 2494
+bbq sauce|barbecue sauce | 1017
+hoisin | 4729
+oyster sauce | 4730
+fish sauce | 4731
+soy sauce|tamari|coconut aminos|shoyu | 3329
+teriyaki | 997
+worcestershire | 1133
+mustard|dijon | 4970
+sweet chili sauce|chili sauce|sriracha|hot sauce|gochujang|sambal|chili garlic | 5364
+enchilada sauce | 4735

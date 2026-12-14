@@ -4,9 +4,11 @@ import data from '@/data/recipes.json';
 
 export type Aisle = 'Meat' | 'Dairy' | 'Produce' | 'Bakery' | 'Frozen' | 'Pantry';
 /** staple: salt, oil, water and the like. Assumed at home, so pre-ticked and kept off the list. */
-export type Ingredient = { key: string; name: string; amount: number; unit: string; aisle: Aisle; staple?: boolean };
+/** group: the part of the recipe it's for ("Sauce", "Dough"), when a recipe has parts. */
+export type Ingredient = { key: string; name: string; amount: number; unit: string; aisle: Aisle; staple?: boolean; group?: string };
 export type Step = { title: string; text: string; timerMin?: number };
-export type FullRecipe = { serves: number; level: string; ingredients: Ingredient[]; steps: Step[] };
+/** description: a sentence or two about the dish, shown on its page and in Browse. */
+export type FullRecipe = { serves: number; level: string; ingredients: Ingredient[]; steps: Step[]; description?: string };
 
 export const recipes = { ...(data as unknown as Record<string, FullRecipe>) };
 const builtInIds = new Set(Object.keys(recipes));
@@ -16,6 +18,8 @@ export function setCustomRecipes(custom: Record<string, FullRecipe>) {
   for (const id of Object.keys(recipes)) if (!builtInIds.has(id)) delete recipes[id];
   Object.assign(recipes, custom);
 }
+
+export const describe = (id: string) => recipes[id]?.description ?? '';
 
 const FRAC: Record<string, string> = { '0.25': '¼', '0.5': '½', '0.75': '¾' };
 

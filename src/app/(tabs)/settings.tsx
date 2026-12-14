@@ -4,6 +4,7 @@ import type { ReactNode } from 'react';
 import { useState } from 'react';
 import { ActivityIndicator, Alert, Pressable, ScrollView, Text, TextInput, View } from 'react-native';
 import { Card, Chip, Divider, Label, Row, Screen, Segmented, Title, ToggleRow } from '@/components/ui';
+import { pickBackup, shareBackup } from '@/lib/backup';
 import { library } from '@/lib/library';
 import { postalArea } from '@/lib/flyers';
 import { SLOTS, WEEKDAYS } from '@/lib/plan';
@@ -35,7 +36,7 @@ function Inline({ children }: { children: ReactNode }) {
 
 export default function Settings() {
   const c = useTheme();
-  const { state, update, reset } = useApp();
+  const { state, update, reset, restore } = useApp();
   const { result, checking, check, install } = useUpdates();
   const p = state.prefs;
   const setPrefs = (patch: Partial<typeof p>) => update((s) => ({ prefs: { ...s.prefs, ...patch } }));
@@ -69,6 +70,32 @@ export default function Settings() {
           : result?.status === 'error' ? result.message
             : state.lastUpdateCheck ? `Last checked ${new Date(state.lastUpdateCheck).toLocaleString()}` : 'Not checked yet';
 
+  const [backingUp, setBackingUp] = useState(false);
+  const backup = async () => {
+    setBackingUp(true);
+    try {
+      await shareBackup(state);
+    } catch (e) {
+      Alert.alert("Couldn't make the backup", e instanceof Error ? e.message : String(e));
+    } finally {
+      setBackingUp(false);
+    }
+  };
+  const restoreFrom = async () => {
+    try {
+      const b = await pickBackup();
+      if (!b) return;
+      const when = b.made ? new Date(b.made).toLocaleString('en-CA', { dateStyle: 'medium', timeStyle: 'short' }) : 'an unknown date';
+      Alert.alert('Restore this backup?', `Made ${when}: ${b.summary}.\n\nEverything Mise has on this phone now is replaced by the backup.`, [
+        { text: 'Cancel', style: 'cancel' },
+        { text: 'Restore', style: 'destructive', onPress: () => { restore(b.state); Alert.alert('Restored', 'Your recipes, plans and settings are back.'); } },
+      ]);
+    } catch (e) {
+      Alert.alert("Couldn't restore", e instanceof Error ? e.message : String(e));
+    }
+  };
+  const loved = Object.values(state.ratings).filter((v) => v > 0).length;
+
   const confirm = (title: string, message: string, action: string, run: () => void) =>
     Alert.alert(title, message, [{ text: 'Cancel', style: 'cancel' }, { text: action, style: 'destructive', onPress: run }]);
 
@@ -84,6 +111,14 @@ export default function Settings() {
           <Row icon="sliders" title="Edit preferences" detail={prefSummary} onPress={() => router.push({ pathname: '/onboarding', params: { edit: '1' } })} />
           <Divider />
           <Row icon="bookmark" title="Saved recipes" detail={`${state.saved.length} saved`} onPress={() => router.push({ pathname: '/browse', params: { saved: '1' } })} />
+          <Divider />
+          <Row icon="check-square" title="Cooked and rated" detail={`${state.cooked.length} cooked · ${loved} loved. Loved dishes come up more in your plans.`} onPress={() => router.push('/history')} />
+        </Section>
+
+        <Section title="Pantry">
+          <Row icon="archive" title="What I keep at home" detail={state.pantry.length ? `${state.pantry.length} items, left off weekly grocery lists` : 'Add what you always have, so weekly lists skip it'} onPress={() => router.push('/pantry')} />
+          <Divider />
+          <Row icon="search" title="What can I make?" detail="Recipes you're closest to making with your pantry" onPress={() => router.push({ pathname: '/pantry', params: { tab: 'make' } })} />
         </Section>
 
         <Section title="Your kitchen">
@@ -216,18 +251,25 @@ export default function Settings() {
         </Section>
 
         <Section title="Your data">
+          <Row icon="upload" title={backingUp ? 'Making backup…' : 'Back up to a file'} detail="Saves everything (recipes, plans, list, pantry, notes) as one file. Keep it in Google Drive or email it to yourself." onPress={backingUp ? undefined : backup}
+            right={backingUp ? <ActivityIndicator color={c.link} /> : undefined} />
+          <Divider />
+          <Row icon="download" title="Restore from a backup" detail="Pick a Mise backup file to bring everything back, for example after reinstalling" onPress={restoreFrom} />
+          <Divider />
           <Row icon="trash" title="Clear grocery list" detail={`${state.list.length} items`} onPress={state.list.length ? () => confirm('Clear the grocery list?', 'Every item on your list will be removed.', 'Clear', () => update({ list: [] })) : undefined} />
           <Divider />
-          <Row icon="rotate-ccw" title="Reset Mise" detail="Erase preferences, saved recipes and your list" danger
-            onPress={() => confirm('Reset Mise?', 'This erases your preferences, saved recipes and grocery list from this phone. It cannot be undone.', 'Reset', () => { reset(); router.replace('/onboarding'); })} />
+          <Row icon="rotate-ccw" title="Reset Mise" detail="Erase everything on this phone: preferences, recipes, plans, list and notes" danger
+            onPress={() => confirm('Reset Mise?', 'This erases everything Mise keeps on this phone. It cannot be undone unless you have a backup file.', 'Reset', () => { reset(); router.replace('/onboarding'); })} />
         </Section>
 
         <Section title="About">
           <Row icon="book" title="Recipe library" detail={`${library.length.toLocaleString()} dishes: meals, snacks, desserts, sides and drinks`} />
           <Divider />
-          <Row icon="lock" title="Privacy" detail="Your preferences, plan, list and saved recipes stay on this phone. Mise only sends out the update check and, for prices, your postal code area and ingredient names." />
+          <Row icon="lock" title="Privacy" detail="Your preferences, plan, list, pantry, notes and saved recipes stay on this phone. Backups are files you save yourself. Mise only sends out the update check and, for prices, your postal code area and ingredient names." />
           <Divider />
           <Row icon="tag" title="Prices" detail="Flyer prices from Flipp's flyer search; everyday prices from Walmart.ca. Per-serving costs on recipe cards are estimates." />
+          <Divider />
+          <Row icon="activity" title="Nutrition" detail="Per-serving estimates calculated from Health Canada's Canadian Nutrient File (2015), Open Government Licence – Canada." />
           <Divider />
           <Row icon="type" title="Fonts" detail="Barlow Condensed and DM Sans, SIL Open Font License" />
         </Section>

@@ -1,13 +1,12 @@
 import Feather from '@expo/vector-icons/Feather';
 import { router } from 'expo-router';
 import { useState } from 'react';
-import { Pressable, ScrollView, Text, TextInput, View } from 'react-native';
-import { Body, Button, Card, Label, Screen, Title } from '@/components/ui';
+import { Pressable, ScrollView, Share, Text, TextInput, View } from 'react-native';
+import { Body, Button, Card, IconButton, Label, Screen, Title } from '@/components/ui';
 import { postalArea } from '@/lib/flyers';
+import { AISLES, listText } from '@/lib/shareList';
 import { useApp, useTheme, type ListItem } from '@/lib/store';
 import { F } from '@/lib/theme';
-
-const AISLES = ['Produce', 'Bakery', 'Meat', 'Dairy', 'Frozen', 'Pantry', 'Other'];
 
 export default function ListScreen() {
   const c = useTheme();
@@ -31,9 +30,17 @@ export default function ListScreen() {
   return (
     <Screen>
       <ScrollView contentContainerStyle={{ padding: 20, paddingBottom: 40, gap: 16 }} keyboardShouldPersistTaps="handled">
-        <View style={{ gap: 2 }}>
-          <Label>{left ? `${left} to buy` : 'All caught up'}</Label>
-          <Title>Grocery list</Title>
+        <View style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 12 }}>
+          <View style={{ flex: 1, gap: 2 }}>
+            <Label>{left ? `${left} to buy` : 'All caught up'}</Label>
+            <Title>Grocery list</Title>
+          </View>
+          {left ? (
+            <IconButton icon="share-2" label="Share the list as text" onPress={() => {
+              const message = listText(state.list);
+              if (message) Share.share({ message, title: 'Grocery list' }).catch(() => {});
+            }} />
+          ) : null}
         </View>
 
         <View style={{ flexDirection: 'row', gap: 8 }}>

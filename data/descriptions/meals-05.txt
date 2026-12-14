@@ -1,0 +1,200 @@
+greek-orzo-salad-jars | Orzo, chickpeas, cucumber, tomatoes and red onion layered in jars with a lemon-oregano dressing.
+chicken-caesar-pasta-salad | Pasta, chicken and romaine tossed in creamy Caesar dressing with Parmesan. A hearty, packable salad.
+turkey-and-hummus-bento-boxes | Turkey, hummus, pita and fresh vegetables packed bento-style. A balanced, no-cook lunch.
+taco-pasta-salad | Rotini tossed with taco beef, black beans, corn, cheese and a zesty dressing. Great for potlucks.
+tuna-pasta-salad | Pasta shells with tuna, celery, red onion and peas in a creamy dressing. A classic picnic salad.
+margherita-flatbread | Naan topped with sauce, fresh mozzarella, cherry tomatoes and basil and baked until crisp. Pizza in minutes.
+chicken-pesto-flatbread | Flatbread spread with pesto and topped with chicken, mozzarella and sun-dried tomatoes.
+mushroom-and-caramelized-onion-flatbread | A crisp flatbread topped with sweet caramelised onions, mushrooms and cheese.
+lahmacun-turkish-flatbread | Thin, crisp flatbread topped with spiced minced lamb, tomato and onion, rolled up with herbs and lemon.
+mediterranean-naan-pizzas | Naan spread with hummus and topped with feta, mozzarella, tomatoes and olives.
+pita-pizzas | Pitas topped with sauce, mozzarella and toppings and baked crisp. A quick personal pizza.
+beef-empanadas | Flaky pastry turnovers filled with cumin and paprika spiced beef. An Argentinian favourite.
+cornish-pasties | Shortcrust pastries packed with beef, potato, rutabaga and onion. The classic British miner's lunch.
+finnish-meat-pies-lihapiirakka | Fried yeasted pastries filled with beef and rice. A Finnish street-food favourite, beloved in Thunder Bay.
+jamaican-beef-patties | Golden, turmeric-tinted flaky pastry filled with spicy curried beef. A Jamaican-Canadian classic.
+spanakopita | Flaky phyllo filled with spinach, feta and herbs and baked until golden. A Greek favourite.
+sausage-rolls | Seasoned pork sausage meat wrapped in puff pastry and baked golden. A British bakery staple.
+stromboli | Pizza dough rolled around salami, ham, provolone and mozzarella and baked. Slice and dip in marinara.
+patty-melts | A beef patty with caramelised onions and Swiss on griddled rye. A diner classic.
+newfoundland-fish-cakes | Salt cod and potato cakes with savory and onion, fried golden. A Newfoundland breakfast and supper staple.
+salmon-cakes-with-lemon-aioli | Crispy salmon patties served with a bright lemon garlic aioli.
+sweet-potato-black-bean-wraps | Spiced sweet potatoes and black beans wrapped in tortillas. Hearty and vegetarian.
+hot-turkey-sandwich-with-gravy | Turkey on bread smothered in hot gravy, usually with fries and peas. A Canadian diner classic.
+diner-style-hot-chicken-sandwich | Chicken on white bread drowned in gravy with peas. Old-school Canadian diner comfort.
+greek-salad-wraps | Hummus, romaine, tomatoes, cucumber, olives and feta wrapped in a tortilla. A fresh vegetarian lunch.
+chicken-vermicelli-bowls-bun-ga | Lemongrass chicken over rice vermicelli with herbs, pickled veg and nuoc cham dressing.
+spam-musubi | Glazed Spam on a block of rice wrapped in nori. A beloved Hawaiian snack.
+gimbap | Korean rice rolls in seaweed with beef, egg and vegetables, brushed with sesame oil. Great for lunches.
+inari-sushi | Sweet, seasoned fried tofu pouches stuffed with sushi rice. A simple Japanese bento favourite.
+mushroom-shawarma-wraps | Oyster mushrooms roasted with shawarma spices and wrapped with garlic sauce. Meaty and meat-free.
+sabich-eggplant-and-egg-pita | Fried eggplant, hard-boiled egg, hummus, tahini and salad stuffed into pita. An Israeli street-food classic.
+turkey-and-cheese-roll-ups | Deli turkey and cheese rolled around cream cheese, spinach and pickles. A no-bread snack lunch.
+pizza-grilled-cheese | Mozzarella and pizza sauce grilled between garlic-buttered bread. Two favourites in one.
+upgraded-instant-ramen-with-egg-and-greens | Instant ramen made better with a soft egg, greens, green onion and corn.
+sopa-de-fideo | Toasted thin noodles simmered in a light tomato broth. Mexican home-style comfort soup.
+farro-bowls-with-roasted-veg | Chewy farro with roasted squash, Brussels sprouts, onion and chickpeas. Hearty and wholesome.
+mediterranean-couscous-salad | Fluffy couscous with chickpeas, cucumber, tomatoes and herbs in a lemon dressing.
+bbq-chicken-salad | BBQ chicken over romaine with black beans, corn and a tangy ranch-style dressing.
+nordic-shrimp-and-egg-open-sandwiches | Rye bread topped with egg, shrimp, lemony mayo and dill. A Scandinavian open sandwich.
+tantanmen-ramen | Ramen in a rich, spicy sesame broth topped with seasoned ground pork. A Japanese take on dan dan noodles.
+udon-noodle-soup | Thick, chewy udon in a light, savoury dashi broth with green onion. Simple and soothing.
+laksa | Noodles in a rich, spicy coconut curry broth with shrimp or chicken and tofu. A Malaysian favourite.
+khao-soi | Egg noodles in a creamy coconut curry broth topped with crispy noodles. A Northern Thai specialty.
+dan-dan-noodles | Noodles in a spicy, nutty sesame sauce with crisp seasoned pork. A Sichuan street-food classic.
+zha-jiang-mian | Noodles topped with a savoury ground pork and fermented bean sauce and fresh cucumber. A Beijing favourite.
+cold-soba-with-dipping-sauce | Chilled soba noodles served with a cold soy-mirin dipping sauce and edamame. Refreshing on hot days.
+ham-and-cheese-croissants | Warm croissants stuffed with ham, Gruyère and Dijon. A quick French-style lunch.
+smoked-turkey-and-apple-paninis | Smoked turkey, aged cheddar, apple and maple-mustard pressed until golden.
+buffalo-cauliflower-wraps | Crispy buffalo cauliflower wrapped with lettuce and a creamy dressing. A vegan take on buffalo chicken.
+tempeh-blt | Smoky, maple-glazed tempeh 'bacon' with lettuce and tomato. A plant-based BLT.
+harira-moroccan-lentil-soup | A hearty Moroccan soup of lentils, chickpeas and tomatoes with warm spices. Traditionally eaten during Ramadan.
+velvet-chicken-corn-soup | A silky Chinese soup of creamed corn, tender chicken and egg ribbons with ginger.
+sweet-potato-and-black-bean-quesadillas | Spiced sweet potato and black beans melted with cheese in crisp tortillas.
+turkey-avocado-wraps | Turkey, smashed lime avocado and spinach in a whole wheat wrap. Light and fresh.
+tandoori-chicken-naan-wraps | Tandoori chicken wrapped in warm naan with salad and a cool yogurt sauce.
+katsu-sando | Crispy pork cutlet with tangy tonkatsu sauce and cabbage on soft white bread. A Japanese convenience-store favourite.
+japanese-egg-sando | Creamy, slightly sweet egg salad with Japanese mayo on fluffy white bread. Simple and addictive.
+bacon-ranch-pasta-salad | Pasta tossed with crispy bacon, tomatoes and a creamy ranch dressing. A potluck crowd-pleaser.
+ham-and-bean-soup | Navy beans simmered with a ham bone and vegetables until creamy. Thrifty and hearty.
+pimento-cheese-sandwiches | Sharp cheddar, cream cheese and pimentos mixed into a spread for sandwiches. A Southern staple.
+garlic-parmesan-chicken-cutlets | Thin chicken cutlets with a crispy garlic-Parmesan crust. Great with pasta or salad.
+hawaiian-pork-chops | Pork chops glazed with a sweet tamari-brown sugar sauce and topped with pineapple rings.
+one-pot-chicken-taco-pasta | Chicken, pasta, salsa and taco spices cooked together in one pot with cheese.
+sheet-pan-shrimp-boil | Shrimp, sausage, potatoes and corn roasted with Cajun seasoning. A seafood boil without the big pot.
+honey-mustard-salmon | Salmon glazed with honey and two mustards, roasted with green beans.
+pork-and-snow-pea-stir-fry | Tender pork and crisp snow peas in a garlic-ginger sauce. Fast and fresh.
+kimchi-fried-rice | Rice fried with tangy kimchi, pork belly and gochujang, topped with a fried egg. Korean comfort food.
+udon-beef-stir-fry | Thick udon noodles stir-fried with beef, cabbage, onion and shiitake in a savoury sauce.
+chicken-gnocchi-soup | A creamy chicken soup with soft gnocchi and vegetables. Rich and cozy.
+shrimp-tostadas | Chili-lime shrimp on crisp tostadas with beans, slaw and avocado.
+beef-taco-skillet | Beef, rice, tomatoes and beans simmered in one skillet with taco spices and cheese.
+spicy-sausage-rigatoni | Rigatoni in a creamy, spicy tomato sauce with hot Italian sausage.
+chicken-milanese-with-arugula | Thin, crispy breaded chicken topped with a lemony arugula salad and Parmesan.
+gochujang-pork-stir-fry | Pork stir-fried in a spicy-sweet gochujang sauce with onions. A Korean jeyuk bokkeum-style dinner.
+lamb-keema-with-peas | Spiced ground lamb cooked with peas, ginger and garlic. A quick Indian curry for rice or naan.
+pasta-primavera | Pasta tossed with spring vegetables, garlic, olive oil and Parmesan. Light and colourful.
+blackened-chicken-alfredo | Cajun-spiced chicken over fettuccine in a creamy garlic Alfredo sauce.
+smoked-sausage-and-pepper-rice-skillet | Smoked sausage, rice and peppers cooked together with Cajun spices. A one-pan jambalaya-style meal.
+hoisin-glazed-salmon | Salmon brushed with hoisin glaze and roasted with broccoli. Sweet, savoury and fast.
+skillet-ravioli-lasagna | Frozen ravioli layered with beef marinara and ricotta in a skillet. Lasagna flavour, much faster.
+sheet-pan-pierogi-and-kielbasa | Pierogi, kielbasa, Brussels sprouts and onion roasted on one pan until crispy.
+firecracker-chicken | Crispy chicken in a sticky, sweet and spicy hot sauce glaze.
+potato-and-chorizo-tacos | Crispy potatoes and spicy chorizo in corn tortillas with queso fresco.
+fried-cabbage-with-bacon | Cabbage fried in bacon fat with onion and garlic and a splash of vinegar. Southern comfort.
+chicken-and-rice-soup | Chicken, rice and vegetables in a savoury broth. Simple and soothing.
+rajma-kidney-bean-curry | Kidney beans in a thick, spiced onion-tomato gravy. A Punjabi comfort dish served with rice.
+ground-beef-and-potato-skillet | Ground beef and crispy potatoes cooked with onion and smoked paprika. Cheap and filling.
+baked-bbq-drumsticks | Drumsticks with a smoky-sweet rub baked and glazed with BBQ sauce.
+pasta-with-peas-and-ham | Small pasta with ham, sweet peas, shallot and butter. Quick and kid-friendly.
+zucchini-fritters-with-yogurt-sauce | Crispy zucchini and feta fritters served with a garlicky yogurt sauce.
+spanish-chickpea-and-spinach-stew | Chickpeas and spinach thickened with garlicky fried bread and smoked paprika. A classic from Seville.
+egg-curry | Hard-boiled eggs simmered in a spiced onion-tomato gravy. Cheap, filling and full of flavour.
+sardine-pasta-with-lemon-and-breadcrumbs | Spaghetti with sardines, garlic, lemon, parsley and crunchy breadcrumbs. A Sicilian-style pantry pasta.
+polenta-with-mushroom-ragu | Creamy polenta topped with a rich mushroom and rosemary ragu.
+beans-on-toast | Homemade baked beans in tomato sauce on buttered toast. A British comfort classic.
+turkey-meatloaf | A tender, juicy turkey meatloaf with a tangy glaze. Lighter but still comforting.
+cheesy-rice-and-beans-skillet | Rice and beans simmered with salsa and broth and topped with melted cheese. A budget skillet dinner.
+pancit-canton | Egg noodles stir-fried with chicken, shrimp and vegetables. A Filipino celebration noodle.
+arroz-caldo | A gingery Filipino rice porridge with chicken, topped with crispy garlic and green onion.
+vegetable-lo-mein | Noodles stir-fried with mushrooms, carrot, snow peas and bok choy in a savoury sauce.
+corned-beef-and-cabbage | Corned beef brisket simmered with potatoes, carrots and cabbage. An Irish-American St. Patrick's Day classic.
+homemade-potato-gnocchi-in-marinara | Soft, pillowy homemade potato gnocchi in marinara with basil.
+black-eyed-pea-stew | Black-eyed peas and sweet potato stewed with vegetables and spices. Hearty Southern comfort.
+yu-xiang-eggplant-with-pork | Silky eggplant and pork in a garlicky, spicy, sweet-sour 'fish-fragrant' Sichuan sauce.
+chicken-pot-pie-soup | All the flavours of chicken pot pie in a creamy soup. Serve with biscuits or pastry croutons.
+cheeseburger-pie | Seasoned beef with ketchup, mustard and pickles baked under a cheesy topping. Cheeseburger in casserole form.
+soft-chicken-tacos-with-corn-salsa | Spiced chicken in soft tortillas topped with a fresh corn salsa.
+baked-mac-and-cheese-with-crispy-topping | Macaroni in a creamy cheddar sauce baked under a crunchy buttered crumb topping.
+chicken-noodle-casserole | Egg noodles, chicken and peas in a creamy sauce, baked until bubbly.
+hawaiian-pizza | Pizza with ham and pineapple. Invented in Ontario and still debated.
+popcorn-shrimp-with-fries | Bite-size crispy seasoned shrimp with fries. Fun for kids and adults.
+sweet-and-sour-chicken | Crispy chicken with pineapple and peppers in a tangy sweet and sour sauce.
+meatball-stroganoff | Meatballs and mushrooms in a creamy, tangy sauce over egg noodles.
+crispy-coated-baked-pork-chops | Pork chops brushed with Dijon mayo and baked under a crisp Parmesan-panko crust.
+french-bread-pizza | Garlic-buttered French bread topped with sauce and cheese and baked. Easy and nostalgic.
+cheesy-taco-pasta | Pasta shells and taco beef simmered with salsa and broth and finished with cheese.
+classic-chicken-cordon-bleu | Chicken breasts rolled around ham and Swiss, breaded and baked golden.
+bbq-pork-ribs | Pork ribs with a sweet, smoky dry rub, baked low and slow and glazed with BBQ sauce.
+spaghetti-pie | Spaghetti set with eggs and Parmesan into a crust, filled with ricotta and meat sauce and baked.
+cheesy-chicken-and-rice-burritos | Chicken, rice, beans and salsa rolled up with cheese. Easy to make in a batch.
+pierogi-lasagna | Layers of noodles, cheesy mashed potatoes and onions. Pierogi flavour in an easy casserole.
+chicken-and-mushroom-crepes | Thin crepes filled with chicken and mushrooms in a creamy sauce.
+cheesy-ham-and-potato-casserole | Potatoes and ham baked in a creamy cheese sauce. Great for leftover ham.
+white-chicken-chili | Chicken and white beans in a creamy, mildly spicy green chili broth.
+taco-pizza | Pizza crust topped with refried beans, salsa, taco beef and cheese, then fresh toppings.
+breaded-chicken-burgers | Crispy breaded chicken breasts on buns with lettuce and mayo. Better than the drive-thru.
+lemon-pepper-tilapia | Tilapia with lemon pepper and parsley, baked with asparagus. Light and quick.
+mexican-cauliflower-rice-bowls | Taco-seasoned turkey over cilantro-lime cauliflower rice with toppings. Low-carb.
+pesto-shrimp-zoodles | Shrimp and zucchini noodles tossed in basil pesto with cherry tomatoes.
+baked-chicken-with-salsa-verde | Chicken baked in tangy salsa verde with cumin and served with rice.
+asian-turkey-meatball-soup | Ginger-garlic turkey meatballs in a light soy broth with greens.
+shrimp-and-quinoa-stir-fry | Shrimp stir-fried with quinoa, egg and vegetables. A protein-packed twist on fried rice.
+herb-baked-haddock-with-tomatoes | Haddock baked with cherry tomatoes, olives, capers and garlic. Bright and Mediterranean.
+light-chicken-and-vegetable-curry | Chicken and vegetables in a lighter curry sauce. Warming and healthy.
+turkey-stuffed-acorn-squash | Roasted acorn squash halves stuffed with turkey, apple, celery and herbs. A fall dinner.
+grilled-chicken-with-strawberry-salsa | Balsamic grilled chicken topped with a fresh strawberry and red onion salsa.
+ginger-scallion-steamed-fish | Delicate white fish steamed and finished with ginger, scallions and sizzling oil. A Cantonese classic.
+chicken-cabbage-stir-fry | Chicken stir-fried with cabbage, carrot, garlic and ginger. Cheap, light and quick.
+veggie-packed-turkey-bolognese | A turkey Bolognese loaded with carrots, zucchini and mushrooms. Sneaky extra vegetables.
+shrimp-fajita-bowls | Fajita-spiced shrimp, peppers and onions in a bowl with rice and toppings.
+shish-tawook | Lebanese chicken skewers marinated in yogurt, lemon, garlic and tomato paste, served with garlic sauce.
+turkey-burger-bowls | Seasoned turkey burger patties over salad with all the burger toppings, no bun.
+five-spice-pork-tenderloin | Pork tenderloin glazed with five-spice, tamari and honey and roasted.
+teriyaki-chicken-lettuce-wraps | Ground chicken and carrot in teriyaki sauce served in crisp lettuce cups.
+turkey-taco-soup | Ground turkey, beans and tomatoes in a taco-spiced soup. Top with cheese and chips.
+lemongrass-chicken-skewers | Chicken thighs marinated in lemongrass, garlic and fish sauce and grilled. Vietnamese-style.
+moroccan-spiced-salmon | Salmon rubbed with cumin, coriander, paprika and cinnamon and roasted.
+cauliflower-topped-shepherd-s-pie | A turkey and vegetable filling under creamy mashed cauliflower. A lighter shepherd's pie.
+bacon-wrapped-pork-tenderloin | Pork tenderloin brushed with Dijon, wrapped in bacon and roasted until crisp.
+keto-meatloaf | A juicy beef meatloaf made with almond flour and Parmesan. Low-carb comfort.
+chicken-bacon-ranch-casserole | Chicken, bacon and broccoli baked in a creamy ranch sauce with cheese.
+cajun-shrimp-and-cauliflower-grits | Cajun shrimp over creamy cheddar cauliflower 'grits'. Low-carb Southern comfort.
+chicken-thighs-with-pesto-cream | Chicken thighs in a creamy pesto sauce with cherry tomatoes.
+keto-pizza-casserole | Cauliflower, sausage, pizza sauce and mozzarella baked together. Pizza flavour, low-carb.
+beef-kebabs-with-chimichurri | Sirloin, onion and zucchini skewers grilled and served with fresh chimichurri.
+garlic-butter-pork-chops-with-green-beans | Bone-in pork chops basted in garlic thyme butter with green beans.
+coconut-curry-shrimp-over-greens | Shrimp in a creamy red coconut curry over greens. Fragrant and low-carb.
+cheese-shell-chicken-enchiladas | Creamy chicken rolled in baked mozzarella 'tortillas' with enchilada sauce. Low-carb enchiladas.
+grilled-salmon-with-avocado-salsa | Chili-cumin grilled salmon topped with a fresh avocado and tomato salsa.
+meatza-meat-crust-pizza | A seasoned beef 'crust' topped with sauce, cheese and toppings. Pizza without the dough.
+shirataki-noodle-stir-fry | Low-carb shirataki noodles stir-fried with chicken, broccoli, garlic and ginger.
+turkey-kofta-with-tahini | Spiced turkey kofta grilled and drizzled with lemony tahini sauce.
+keto-gumbo | Sausage, chicken and shrimp in a rich, spicy Cajun stew without the flour roux.
+cabbage-rolls-with-cauliflower-rice | Cabbage rolls filled with beef, pork and cauliflower rice in tomato sauce. A low-carb classic.
+skirt-steak-with-blue-cheese-butter | Seared skirt steak topped with a melting blue cheese and chive butter.
+keto-chicken-marsala | Chicken and mushrooms in a Marsala wine sauce, without the flour dredge.
+parmesan-crusted-pork-chops | Pork chops with a crispy Parmesan and almond flour crust. Low-carb and gluten-free.
+beef-and-zucchini-skillet | Ground beef and zucchini simmered with tomatoes and garlic. Quick and low-carb.
+caprese-stuffed-chicken | Chicken breasts stuffed with fresh mozzarella, tomato and basil and baked.
+trout-amandine | Trout fillets pan-fried in butter and topped with toasted almonds and lemon. A French classic.
+vegan-enchiladas-verdes | Tortillas stuffed with black beans, sweet potato and spinach, baked in tangy green salsa.
+chickpea-pot-pie | Chickpeas and vegetables in a creamy gravy under a flaky crust. A vegan pot pie.
+three-bean-vegan-chili | Kidney, black and pinto beans simmered in a hearty, spiced tomato chili.
+tofu-katsu-curry | Crispy panko tofu with a rich Japanese curry sauce over rice. Vegan comfort food.
+mushroom-and-bok-choy-noodles | Noodles stir-fried with shiitakes and bok choy in a ginger-garlic sauce.
+vegan-pad-see-ew | Wide rice noodles stir-fried with tofu and Chinese broccoli in a sweet soy sauce.
+seitan-gyros | Thin-sliced seitan seasoned like gyro meat and wrapped in pita with vegan tzatziki.
+lentil-loaf | A hearty lentil, oat and walnut loaf with a tangy glaze. A vegan meatloaf.
+baingan-masala-eggplant-curry | Eggplant cooked in a spiced onion-tomato masala. A North Indian vegetarian curry.
+vegan-bibimbap | Rice topped with glazed tofu, seasoned vegetables and gochujang sauce.
+stuffed-portobello-mushrooms | Portobello caps filled with quinoa, spinach, sun-dried tomatoes and garlic and baked.
+lemon-pea-risotto-vegan | Creamy risotto with sweet peas and bright lemon, made without dairy.
+general-tso-s-tofu | Crispy tofu in a sweet, tangy and spicy General Tso sauce.
+mushroom-al-pastor-tacos | Mushrooms marinated in chilies, pineapple and chipotle, seared and served in tortillas.
+vegetable-korma-cashew-cream | Vegetables in a mild, creamy cashew korma sauce with warm spices.
+chickpea-fajitas | Smoky spiced chickpeas with peppers and onions, wrapped in tortillas.
+ratatouille | Eggplant, zucchini, squash, peppers and tomatoes stewed with herbs. A Provençal vegetable classic.
+tofu-ricotta-stuffed-shells | Jumbo shells filled with a creamy tofu-cashew ricotta and baked in marinara.
+west-african-peanut-stew | Sweet potatoes simmered in a rich, gingery peanut and tomato broth with greens.
+jackfruit-curry | Young jackfruit simmered in a spiced coconut curry. A Sri Lankan-style vegan curry.
+vegan-sushi-bowls | Seasoned sushi rice topped with marinated tofu, avocado and crunchy vegetables.
+gnocchi-with-vegan-pesto-and-peas | Gnocchi tossed with a dairy-free basil pesto, peas and cherry tomatoes.
+thai-yellow-curry-chicken | Chicken and potatoes in a mild, fragrant coconut yellow curry.
+korean-bbq-short-ribs-galbi | Thin-cut beef short ribs marinated in a sweet soy-pear sauce and grilled. Korean barbecue at home.
+lamb-kleftiko | Lamb slow-roasted with garlic, lemon and oregano until it falls off the bone. A Greek feast.
+brazilian-picanha-steak | Picanha (top sirloin cap) grilled with its fat cap and served with a fresh vinaigrette salsa. A Brazilian steakhouse favourite.
+chicken-fricassee | Chicken braised in a creamy white wine sauce with mushrooms and carrots. A French home-cooking classic.
+bun-cha-grilled-pork-and-noodles | Grilled pork patties and pork belly served with rice noodles, herbs and a sweet-sour dipping sauce. Hanoi's signature dish.
+turmeric-chicken-with-coconut-rice | Golden turmeric and ginger chicken served with fragrant coconut rice.
+pernil-puerto-rican-roast-pork | Pork shoulder marinated in garlic, oregano and sazón and slow-roasted until the skin crackles.

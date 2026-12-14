@@ -1,0 +1,200 @@
+pollo-asado | Chicken marinated in orange, lime, garlic and achiote, then grilled or roasted until charred. Mexican backyard barbecue.
+escovitch-fish | Crispy fried fish topped with a tangy, spicy pickle of onion, carrot and peppers. A Jamaican Easter and Sunday favourite.
+doro-wat-ethiopian-chicken-stew | Chicken slowly stewed with a mountain of onions, berbere and spiced butter, finished with eggs. Ethiopia's celebratory stew.
+shrimp-creole | Shrimp simmered in a spicy tomato sauce with the Cajun trinity, served over rice. A Louisiana classic.
+chicken-and-sausage-jambalaya | Rice cooked with chicken, andouille, the trinity and Cajun spices. A hearty one-pot Louisiana dish.
+saffron-risotto-with-seared-shrimp | Golden saffron risotto topped with seared shrimp. Elegant and fragrant.
+kerala-beef-fry | Beef slow-cooked with spices then fried with coconut, curry leaves and pepper until dark and crisp. A South Indian specialty.
+thai-basil-pork-with-fried-egg | Ground pork stir-fried with garlic, chilies and holy basil, served over rice with a crispy fried egg.
+greek-sheet-pan-chicken-and-potatoes | Chicken thighs and potatoes roasted with lemon, garlic and oregano until golden. Greek home cooking on one pan.
+pollo-al-ajillo-spanish-garlic-chicken | Chicken browned with lots of garlic and simmered in sherry or wine and bay leaves. A simple Spanish classic.
+blackened-catfish-with-dirty-rice | Spice-crusted catfish seared until dark, served with savoury Cajun dirty rice.
+seafood-paella | Saffron rice cooked in a wide pan with shrimp, mussels and squid. A Spanish seafood feast for sharing.
+lamb-biryani | Spiced lamb layered with fragrant basmati and slow-cooked together. A festive Indian rice dish.
+jollof-rice-with-chicken | Rice cooked in a smoky, spicy tomato and pepper sauce, served with chicken. A West African party favourite.
+chicken-francaise | Chicken cutlets dipped in egg and Parmesan, pan-fried and finished in a lemon-butter wine sauce.
+veal-parmesan | Breaded veal cutlets topped with marinara and melted mozzarella. An Italian-Canadian classic.
+maple-glazed-arctic-char | Arctic char glazed with maple, tamari and Dijon and roasted. A Canadian take on glazed salmon.
+seafood-risotto | Creamy risotto loaded with shrimp, scallops and mussels. A coastal Italian treat.
+pork-medallions-with-cider-cream | Pork tenderloin medallions with sautéed apple in a creamy cider and shallot sauce.
+steak-diane | Steak medallions in a flambéed sauce of mushrooms, shallots, mustard and cream. A retro steakhouse classic.
+lobster-thermidor | Lobster meat in a rich, creamy mustard sauce, piled back into the shells and browned with cheese.
+lobster-bisque | A silky, creamy soup made from lobster shells and finished with tender lobster meat. Luxurious.
+truffle-tagliatelle | Fresh tagliatelle tossed with butter, Parmesan, mushrooms and truffle. Simple and indulgent.
+crab-cakes-with-remoulade | Lump crab cakes with minimal filler, seared golden and served with a tangy rémoulade.
+sea-bass-with-lemon-herb-butter | Pan-seared sea bass with crispy skin and a bright lemon, garlic and herb butter.
+moules-frites | Mussels steamed in wine or beer with shallots and garlic, served with crispy fries. Belgium's national dish.
+bucatini-all-amatriciana | Thick bucatini in a tomato sauce with crispy guanciale and Pecorino. A Roman classic.
+spaghetti-carbonara | Spaghetti tossed with crisp guanciale, eggs, Pecorino and black pepper into a silky sauce. Roman, rich and quick.
+eggplant-involtini | Thin slices of eggplant rolled around ricotta and Parmesan, baked in tomato sauce with mozzarella.
+duck-a-l-orange | Crisp duck breast with a glossy, bittersweet orange sauce. A French bistro classic.
+braised-lamb-shanks | Lamb shanks braised with vegetables, wine and herbs until falling off the bone.
+grilled-octopus-with-potatoes | Tender octopus grilled until charred and served with potatoes, lemon and olive oil. A Greek taverna favourite.
+beef-tenderloin-with-mushroom-ragout | Roast beef tenderloin with a rich wild mushroom and thyme ragout. A special-occasion centrepiece.
+butternut-squash-ravioli-with-sage-butter | Ravioli filled with butternut squash and ricotta, tossed in brown butter and crispy sage.
+salmon-wellington | Salmon and creamy lemon spinach wrapped in puff pastry and baked golden.
+lemon-thyme-cornish-hens | Cornish hens roasted with lemon, thyme, garlic and shallots. An elegant individual roast.
+slow-cooker-beef-ragu | Beef chuck slow-cooked in tomato and wine until it shreds into a rich ragu for pasta.
+instant-pot-pot-roast | Tender beef chuck with potatoes and carrots in gravy, made fast in a pressure cooker.
+freezer-lasagna | A classic meat lasagna assembled ahead to freeze and bake later.
+chicken-and-black-bean-freezer-burritos | Chicken, black beans, rice and salsa rolled and frozen for quick lunches.
+slow-cooker-chicken-curry | Chicken thighs slow-cooked in a fragrant curry sauce. Set it and forget it.
+instant-pot-lentil-soup | Lentils and vegetables pressure-cooked into a hearty soup in minutes.
+slow-cooker-bbq-pulled-chicken | Chicken slow-cooked in BBQ sauce and shredded for sandwiches and bowls.
+teriyaki-beef-prep-bowls | Flank steak in homemade teriyaki with rice and vegetables, portioned for lunches.
+ground-turkey-and-veggie-prep-boxes | Seasoned turkey with roasted sweet potatoes, broccoli and zucchini, packed for the week.
+freezer-pizza-pockets | Homemade pizza pockets filled with sauce and mozzarella, baked and frozen for quick snacks.
+fried-rice-freezer-packs | Chicken fried rice made in a big batch and frozen in portions.
+slow-cooker-mongolian-beef | Tender flank steak slow-cooked in a sweet soy and brown sugar sauce.
+sheet-pan-shrimp-and-broccoli-prep | Garlic-ginger shrimp and broccoli roasted together and portioned for lunches.
+big-batch-freezer-meat-sauce | A big pot of rich beef and pork pasta sauce to portion and freeze.
+slow-cooker-lamb-curry | Lamb slow-cooked in a spiced curry sauce until meltingly tender.
+big-batch-taco-meat | A big batch of seasoned taco beef to freeze for quick taco nights.
+shredded-chicken-3-ways | One batch of poached shredded chicken to use three ways through the week.
+freezer-stuffed-peppers | Peppers stuffed with beef, rice and tomato, frozen ready to bake.
+vegan-freezer-burritos | Burritos packed with rice, beans, sweet potato and corn, wrapped and frozen.
+instant-pot-jambalaya | Chicken, sausage, shrimp and rice cooked together in the pressure cooker with Cajun spices.
+homemade-freezer-perogies | Homemade sour cream dough filled with potato and cheddar, pinched and frozen in batches. A Ukrainian-Canadian tradition.
+lemon-herb-chicken-and-couscous-prep | Lemon-oregano chicken with couscous and vegetables, portioned for the week.
+takeout-style-crispy-beef | Crispy fried beef strips in a sweet, sticky sauce. Just like the takeout version.
+sesame-chicken | Crispy chicken in a sweet honey-soy glaze topped with sesame seeds.
+cashew-chicken | Chicken stir-fried with crunchy cashews, celery and onion in a savoury sauce.
+salt-and-pepper-shrimp | Crispy shrimp tossed with garlic, jalapeño, green onion, salt and pepper. A Cantonese favourite.
+butter-chicken-poutine | Fries and cheese curds smothered in butter chicken sauce. A Canadian fusion mash-up.
+mexican-pizza | Crispy tortillas layered with beans and beef, topped with sauce and cheese. The fast-food favourite at home.
+nashville-hot-chicken | Crispy fried chicken brushed with a fiery cayenne oil and served with pickles on white bread.
+bourbon-street-chicken | Chicken thighs in a sweet, sticky bourbon and brown sugar glaze. A food court classic.
+chicago-deep-dish-pizza | A tall, buttery cornmeal crust filled with cheese and toppings and topped with chunky tomato sauce.
+detroit-style-pizza | A thick, airy rectangular pizza with crispy, caramelised cheese edges and sauce on top.
+mandarin-chicken | Crispy chicken in a sweet mandarin orange glaze. Bright and saucy.
+baja-fish-tacos | Crispy beer-style battered fish in tortillas with cabbage, crema and lime. A Baja California classic.
+spicy-salmon-sushi-rolls | Homemade sushi rolls filled with salmon in spicy mayo. Easier than they look.
+food-court-teriyaki-chicken | Juicy chicken thighs in a thick, sweet teriyaki glaze. Like the mall food court, only better.
+tteokbokki-spicy-rice-cakes | Chewy rice cakes and fish cakes in a sweet, spicy gochujang sauce. A Korean street-food favourite.
+chicken-jalfrezi | Chicken stir-fried with peppers, onions and green chilies in a spicy tomato sauce.
+paneer-butter-masala | Soft paneer in a rich, creamy, mildly spiced tomato and cashew sauce.
+moussaka | Layers of eggplant and spiced lamb in tomato sauce under a thick béchamel, baked golden. A Greek classic.
+beef-kafta-plates | Herby beef kafta grilled and served with rice, salad, hummus and garlic sauce.
+double-decker-special-sauce-burgers | Two thin patties, cheese, lettuce, onion and pickles with special sauce on a three-piece sesame bun.
+rotisserie-style-chicken-with-dipping-sauce | Roast chicken with a paprika-herb rub and a tangy dipping sauce. Like the takeout chicken joint.
+orange-beef | Crispy beef in a sticky, tangy orange sauce. A takeout favourite.
+spinach-artichoke-dip | A hot, creamy dip of spinach, artichokes and cheese. Serve with chips or bread.
+hummus-with-veggie-sticks | Smooth homemade hummus with tahini, lemon and garlic, served with crunchy vegetables.
+seven-layer-dip | Layers of beans, sour cream, guacamole, salsa, cheese and toppings. A party classic.
+tzatziki-and-pita-chips | Cool, garlicky yogurt and cucumber dip with crispy pita chips.
+salsa-fresca-and-tortilla-chips | Fresh chopped tomatoes, onion, jalapeño, cilantro and lime with crunchy tortilla chips.
+guacamole-and-chips | Chunky avocado mashed with lime, onion, jalapeño and tomato. Serve with chips.
+buffalo-chicken-dip | A hot, creamy, cheesy dip of buffalo chicken. A game-day essential.
+french-onion-dip | Sweet caramelised onions folded into sour cream and cream cheese. Way better than the packet.
+queso-dip | A smooth, melty cheese dip with tomatoes and green chilies. Perfect with tortilla chips.
+baba-ganoush | Smoky roasted eggplant blended with tahini, lemon and garlic. A Levantine favourite.
+muhammara-red-pepper-walnut-dip | A sweet, smoky and tangy dip of roasted red peppers, walnuts and pomegranate molasses.
+whipped-feta-dip-with-honey | Feta whipped until fluffy with lemon and garlic, drizzled with honey.
+spicy-black-bean-dip | Black beans blended with salsa, chipotle and lime. A smoky, healthy dip.
+hot-crab-dip | Crab in a creamy, cheesy hot dip. A party favourite with crackers.
+smoked-salmon-dip | Smoked salmon whipped with cream cheese, lemon and dill. Lovely on crackers.
+pimento-cheese-dip | A creamy cheddar spread with pimentos and a little smoky heat. Southern party food.
+roasted-red-pepper-hummus | Creamy hummus blended with sweet roasted red peppers and smoked paprika.
+white-bean-and-rosemary-dip | Cannellini beans blended with garlic, rosemary, lemon and olive oil. Simple and elegant.
+pub-cheese-dip-with-pretzels | A sharp, tangy cheddar dip made with beer, mustard and Worcestershire. Serve with pretzels.
+layered-taco-dip | Cream cheese, sour cream and taco seasoning topped with salsa, lettuce and cheese. A cold party dip.
+mango-salsa-with-plantain-chips | Sweet, spicy mango salsa served with crispy plantain chips. Tropical and bright.
+edamame-hummus | A bright green hummus made from edamame, tahini and lemon.
+hot-pizza-dip | Cream cheese, pizza sauce and mozzarella baked bubbly. Pizza flavour for dipping.
+mozzarella-sticks | Crispy breaded mozzarella with gooey centres. Serve with marinara.
+loaded-potato-skins | Crispy potato shells filled with cheddar and bacon, topped with sour cream and green onions.
+air-fryer-pickles | Crunchy breaded dill pickle chips made in the air fryer. Great with ranch.
+jalapeno-poppers | Jalapeños stuffed with cream cheese and cheddar, wrapped in bacon and baked.
+buffalo-cauliflower-bites | Crispy cauliflower tossed in buffalo sauce. A vegan take on wings.
+pigs-in-a-blanket | Little sausages wrapped in pastry and baked golden. A party classic.
+deviled-eggs | Hard-boiled eggs filled with a creamy, tangy yolk mixture and dusted with paprika.
+caprese-skewers | Cherry tomatoes, bocconcini and basil on skewers drizzled with balsamic glaze.
+boneless-wing-bites | Crispy bite-size chicken pieces to toss in your favourite wing sauce.
+cocktail-meatballs | Little beef and pork meatballs in a sweet, tangy sauce. A party staple.
+bacon-wrapped-dates | Sweet dates stuffed with almonds or Manchego and wrapped in crispy bacon. A Spanish tapas favourite.
+stuffed-mushrooms | Mushroom caps filled with a creamy, cheesy, garlicky breadcrumb stuffing.
+mini-egg-rolls | Crispy little egg rolls filled with pork and vegetables. Great with sweet chili sauce.
+vegetable-samosas | Flaky pastry triangles filled with spiced potatoes and peas, fried golden.
+vegetable-pakoras | Crispy fritters of onion, potato and spinach in a spiced chickpea batter.
+arancini-risotto-balls | Risotto balls stuffed with mozzarella, breaded and fried until crisp. A Sicilian street food.
+scotch-eggs | Boiled eggs wrapped in seasoned sausage meat, breaded and fried. A British picnic classic.
+mini-quiches | Bite-size quiches with cheese and spinach. Perfect for brunch or parties.
+coconut-shrimp | Shrimp coated in coconut and panko and fried until crisp. Serve with sweet chili sauce.
+korean-corn-dogs | Hot dogs and mozzarella in a crispy, sugar-dusted batter. A Korean street-food sensation.
+crispy-mini-tacos | Little rolled corn tortillas filled with taco beef and cheese, baked crisp.
+crispy-wontons-with-sweet-chili | Pork wontons fried until crunchy and served with sweet chili sauce.
+fried-cheese-curds | Squeaky cheese curds in a light batter, fried golden. A Canadian pub snack.
+beer-free-battered-onion-rings | Thick sweet onion rings in a crisp, light batter. No beer needed.
+loaded-tater-tots | Crispy tater tots topped with cheddar, bacon, sour cream and green onions.
+pierogi-bites-with-sour-cream | Mini pierogi fried with butter and onions, served with sour cream for dipping.
+mac-and-cheese-bites | Creamy mac and cheese baked into crispy little bites.
+zucchini-fries | Zucchini sticks coated in Parmesan panko and baked crisp.
+tomato-bruschetta | Toasted bread topped with fresh tomatoes, garlic, basil and balsamic. A simple Italian starter.
+chicken-satay-bites | Bite-size turmeric-coconut chicken skewers with peanut sauce.
+spanakopita-triangles | Little phyllo triangles filled with spinach and feta. A Greek party favourite.
+blueberry-muffins | Tender, fluffy muffins bursting with blueberries. A bakery classic.
+banana-bread | A moist, tender loaf made with very ripe bananas. The best use for spotty bananas.
+homemade-soft-pretzels | Chewy soft pretzels with a deep brown crust and coarse salt. Great with mustard or cheese dip.
+cheddar-chive-scones | Flaky savoury scones with sharp cheddar and chives. Great with soup.
+zucchini-bread | A moist, lightly spiced loaf that's a great way to use up zucchini.
+morning-glory-muffins | Hearty muffins packed with carrots, apple, oats, nuts and raisins.
+puff-pastry-cheese-twists | Crispy puff pastry twisted with Parmesan, cheddar and paprika. An easy party nibble.
+rosemary-focaccia | A thick, airy Italian bread dimpled and drizzled with olive oil, rosemary and sea salt.
+garlic-knots | Pizza dough tied into knots and brushed with garlic butter, parsley and Parmesan.
+pao-de-queijo-brazilian-cheese-bread | Chewy, cheesy little rolls made with tapioca flour. Naturally gluten-free.
+pulla-finnish-cardamom-bread | A soft, braided Finnish sweet bread scented with cardamom. A Thunder Bay coffee-table staple.
+hot-cross-buns | Soft, spiced Easter buns with currants and a cross on top.
+bran-muffins | Moist, hearty bran muffins sweetened with molasses. A Canadian coffee shop classic.
+pumpkin-spice-muffins | Tender pumpkin muffins with warm fall spices.
+lemon-poppy-seed-loaf | A bright lemon loaf with crunchy poppy seeds and a lemon glaze.
+apple-cinnamon-muffins | Soft muffins filled with diced apples and cinnamon.
+pizza-scrolls | Pizza dough rolled with sauce, ham and cheese, sliced and baked. A lunchbox favourite from Australia.
+everything-bagel-bites | Little two-ingredient-dough bagel bites filled with cream cheese and topped with everything seasoning.
+buttermilk-cheese-biscuits | Flaky buttermilk biscuits with sharp cheddar. Great with soup or chili.
+gougeres-cheese-puffs | Light, airy French choux puffs with Gruyère. Elegant party bites.
+no-bake-energy-bites | Oat, peanut butter, honey and chocolate chip balls. A quick, no-bake snack.
+crispy-roasted-chickpeas | Chickpeas roasted until crunchy with smoky spices. A healthy, salty snack.
+homemade-trail-mix | Nuts, seeds and dried fruit mixed for a quick energy snack.
+apple-slices-with-peanut-butter | Crisp apple slices with peanut butter and crunchy toppings. A simple snack.
+ants-on-a-log | Celery sticks filled with peanut butter and topped with raisins. A classic kids' snack.
+baked-kale-chips | Kale baked until crisp with nutritional yeast and garlic. A light, crunchy snack.
+spiced-roasted-almonds | Almonds roasted with smoked paprika, cumin and a touch of maple. Sweet, smoky and salty.
+cottage-cheese-fruit-cups | Cottage cheese topped with fruit, honey and nuts. A high-protein snack.
+hard-boiled-egg-snack-packs | Hard-boiled eggs with cheese and crunchy vegetables. A protein-packed snack box.
+cucumber-sushi-bites | Cucumber rounds topped with creamy crab, sriracha mayo and avocado. Light and fresh.
+date-and-nut-bars | Dates blended with almonds and cashews and pressed into chewy bars. No baking needed.
+homemade-granola-bars | Chewy oat bars with honey and peanut butter. Healthier than store-bought.
+rice-cakes-with-avocado | Crunchy rice cakes topped with lime avocado and tomatoes. A quick light snack.
+homemade-fruit-leather | Strawberries and apple puréed and slowly dried into chewy fruit leather.
+baked-apple-chips | Thin apple slices baked low and slow with cinnamon until crisp.
+smoked-salmon-cucumber-bites | Cucumber rounds topped with dill cream cheese and smoked salmon. An elegant bite.
+almond-butter-stuffed-dates | Dates filled with almond butter and drizzled with dark chocolate. A sweet, healthy treat.
+roasted-pumpkin-seeds | Fresh pumpkin seeds roasted until crunchy, savoury or sweet. A Halloween tradition.
+banana-sushi | A banana rolled in a tortilla with peanut butter and granola, sliced into 'sushi'. Fun for kids.
+greek-yogurt-berry-pops | Frozen Greek yogurt pops swirled with berries and honey.
+popcorn-three-ways | Freshly popped popcorn seasoned three ways: Parmesan garlic, smoky chili and classic butter.
+nuts-and-bolts-snack-mix | A savoury Canadian holiday snack mix of cereals, pretzels and nuts baked with seasoned butter.
+homemade-potato-chips | Thin potato slices fried until golden and crisp.
+kettle-corn | Popcorn popped with sugar and salt for a sweet-and-salty crunch.
+homemade-tortilla-chips | Corn tortillas cut and fried or baked until crisp, with lime and salt.
+baked-pita-chips | Pita wedges baked with olive oil and herbs until crunchy.
+sweet-potato-chips | Thin sweet potato slices baked or fried until crisp with smoked paprika.
+spicy-roasted-peanuts | Peanuts roasted with chili, garlic, brown sugar and lime.
+parmesan-crisps | Little rounds of Parmesan baked until lacy and crisp. A one-ingredient, low-carb snack.
+seasoned-pretzel-bites | Mini pretzels tossed in ranch, garlic and dill and baked. Addictive.
+caramel-popcorn | Popcorn coated in a crunchy homemade caramel. A sweet treat for movie night.
+furikake-snack-mix | Rice cereal and pretzels glazed with a sweet-salty sauce and furikake. A Hawaiian party mix.
+cinnamon-sugar-pita-chips | Pita wedges baked with cinnamon sugar. Great with fruit salsa.
+homemade-bagel-chips | Day-old bagels sliced thin and baked crisp with garlic and seasoning.
+chicharrones-pork-rinds | Puffy, crunchy fried pork skin with lime and chili. A Mexican snack.
+plantain-chips | Thin green plantain slices fried crisp with garlic and lime.
+crispy-roasted-edamame | Edamame roasted until crunchy with garlic and a little heat.
+mini-pizza-bagels | Mini bagels topped with sauce and cheese and baked. A nostalgic after-school snack.
+rainbow-fruit-kabobs | Colourful fruit threaded onto skewers in rainbow order. Fun for parties and kids.
+cheese-and-cracker-stacks | Crackers stacked with cheese, deli meat and vegetables. A DIY snack plate.
+homemade-frozen-yogurt-tubes | Yogurt blended with fruit and honey, frozen in pouches. A healthier freezer snack.
+pizza-pinwheels | Dough rolled with sauce and cheese, sliced into spirals and baked.
+homemade-animal-crackers | Lightly sweet, crunchy honey-oat crackers cut into animal shapes.
+homemade-cheese-crackers | Crispy, cheesy little crackers made with sharp cheddar.
+apple-nachos | Apple slices drizzled with peanut butter and topped with chocolate chips, granola and coconut.
+homemade-fruit-gummies | Chewy gummies made from fruit juice, gelatin and honey.

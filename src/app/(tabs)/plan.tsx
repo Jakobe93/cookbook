@@ -7,7 +7,7 @@ import { Body, Button, Card, Label, Screen, Segmented, Title, type IconName } fr
 import { getDish, minutesLabel } from '@/lib/library';
 import {
   SLOTS, WEEKDAYS, dayLabel, emptyWeek, fillWeek, lunchIsLeftovers, nextWeek, parseDay, planFor, plannedCooking, putPlan, setSlot, slotsFor,
-  swapSide, swapSlot, today, weekListItems, weekStart,
+  swapSide, swapSlot, tasteOf, today, weekListItems, weekStart,
 } from '@/lib/plan';
 import { useApp, useTheme, type Slot, type WeekPlan } from '@/lib/store';
 import { F } from '@/lib/theme';
@@ -58,13 +58,14 @@ export default function PlanScreen() {
   const plan = planFor(state.plans, start);
   const setPlan = (next: WeekPlan) => update((st) => ({ plans: putPlan(st.plans, next, current) }));
 
-  const make = () => setPlan(fillWeek(plan ?? emptyWeek(start), start, s, state.prefs, state.saved));
+  const taste = useMemo(() => tasteOf(state), [state.saved, state.ratings, state.cooked]); // eslint-disable-line react-hooks/exhaustive-deps
+  const make = () => setPlan(fillWeek(plan ?? emptyWeek(start), start, s, state.prefs, taste));
   const cooking = useMemo(() => (plan ? plannedCooking(plan, s, state.prefs.household) : []), [plan, s, state.prefs.household]);
   const inList = plan ? state.list.some((i) => i.week === plan.start) : false;
 
   const addWeek = () => {
     if (!plan) return;
-    const items = weekListItems(plan, s, state.prefs.household, state.units === 'imperial');
+    const items = weekListItems(plan, s, state.prefs.household, state.units === 'imperial', state.pantry);
     update((st) => ({ list: [...st.list.filter((i) => i.week !== plan.start), ...items] }));
     router.push('/list');
   };
@@ -135,7 +136,7 @@ export default function PlanScreen() {
                       <View key={slot}>
                       <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12, paddingLeft: 14, paddingRight: 6, paddingVertical: 8, borderTopWidth: 1, borderTopColor: c.line }}>
                         <Pressable
-                          onPress={dish ? () => router.push({ pathname: '/recipe/[id]', params: { id: dish.id } }) : () => setPlan(swapSlot(plan, i, slot, state.prefs, state.saved))}
+                          onPress={dish ? () => router.push({ pathname: '/recipe/[id]', params: { id: dish.id } }) : () => setPlan(swapSlot(plan, i, slot, state.prefs, taste))}
                           accessibilityRole="button"
                           style={{ flex: 1, flexDirection: 'row', alignItems: 'center', gap: 12 }}>
                           <View style={{ width: 52, height: 52, borderRadius: 10, overflow: 'hidden', backgroundColor: c.field, alignItems: 'center', justifyContent: 'center' }}>
@@ -151,12 +152,12 @@ export default function PlanScreen() {
                         {dish ? (
                           <>
                             <Tool icon={locked ? 'lock' : 'unlock'} label={locked ? 'Unlock' : 'Lock this meal'} on={locked} onPress={() => setPlan(setSlot(plan, i, slot, { locked: !locked }))} />
-                            <Tool icon="refresh-cw" label="Swap for another" onPress={() => setPlan(swapSlot(plan, i, slot, state.prefs, state.saved))} />
+                            <Tool icon="refresh-cw" label="Swap for another" onPress={() => setPlan(swapSlot(plan, i, slot, state.prefs, taste))} />
                             <Tool icon="x" label="Skip this meal" onPress={() => setPlan(setSlot(plan, i, slot, { skipped: true, locked: false }))} />
                           </>
                         ) : null}
                       </View>
-                      {slot === 'dinner' && dish ? <SideRow side={day.side} onSwap={() => setPlan(swapSide(plan, i, state.prefs))} onRemove={() => setPlan(swapSide(plan, i, state.prefs, true))} /> : null}
+                      {slot === 'dinner' && dish ? <SideRow side={day.side} onSwap={() => setPlan(swapSide(plan, i, state.prefs, false, taste))} onRemove={() => setPlan(swapSide(plan, i, state.prefs, true))} /> : null}
                       </View>
                     );
                   })}

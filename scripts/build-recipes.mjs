@@ -18,6 +18,7 @@
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { loadNutrition } from './nutrition.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const library = JSON.parse(readFileSync(join(root, 'src/data/library.json'), 'utf8'));
@@ -107,6 +108,66 @@ for (const [id, r] of Object.entries(recipes)) {
   delete r._where;
 }
 
+// Ingredient sections (data/sections.txt): "id | Sauce: 3-7,9 | To serve: 10". Unlisted ingredients join
+// the first section. Ingredients are reordered so each section's items sit together.
+const secFile = join(root, 'data/sections.txt');
+let sectioned = 0;
+readFileSync(secFile, 'utf8').split(/\r?\n/).forEach((line, n) => {
+  const where = `sections.txt:${n + 1}`;
+  const l = line.trim();
+  if (!l || l.startsWith('//')) return;
+  const [id, ...parts] = l.split('|').map((s) => s.trim());
+  const r = recipes[id];
+  if (!r) { errors.push(`${where}: no recipe "${id}"`); return; }
+  if (parts.length < 2) { errors.push(`${where}: needs at least two sections`); return; }
+  const groupOf = new Array(r.ingredients.length).fill(null);
+  const names = [];
+  for (const part of parts) {
+    const m = /^([^:]{1,32}):\s*([\d,\s-]+)$/.exec(part);
+    if (!m) { errors.push(`${where}: bad section "${part}"`); continue; }
+    const name = m[1].trim();
+    if (names.includes(name)) errors.push(`${where}: "${name}" twice`);
+    names.push(name);
+    for (const bit of m[2].split(',').map((x) => x.trim()).filter(Boolean)) {
+      const [a, b] = bit.split('-').map(Number);
+      for (let k = a; k <= (b || a); k++) {
+        if (!(k >= 1 && k <= r.ingredients.length)) { errors.push(`${where}: ${id} has no ingredient ${k}`); continue; }
+        if (groupOf[k - 1]) errors.push(`${where}: ingredient ${k} (${r.ingredients[k - 1].name}) is in two sections`);
+        groupOf[k - 1] = name;
+      }
+    }
+  }
+  r.ingredients.forEach((ing, k) => { ing.group = groupOf[k] ?? names[0]; });
+  r.ingredients = names.flatMap((nm) => r.ingredients.filter((i) => i.group === nm));
+  if (r.ingredients.some((i) => !names.includes(i.group))) errors.push(`${where}: lost an ingredient`);
+  sectioned++;
+});
+
+// Descriptions (data/descriptions/*.txt): "id | A sentence or two about the dish."
+const descDir = join(root, 'data/descriptions');
+let described = 0;
+for (const file of readdirSync(descDir).filter((f) => f.endsWith('.txt')).sort()) {
+  readFileSync(join(descDir, file), 'utf8').split(/\r?\n/).forEach((line, n) => {
+    const where = `${file}:${n + 1}`;
+    const l = line.trim();
+    if (!l || l.startsWith('//')) return;
+    const bar = l.indexOf('|');
+    const id = l.slice(0, bar).trim();
+    const text = l.slice(bar + 1).trim();
+    const r = recipes[id];
+    if (bar < 0 || !text) { errors.push(`${where}: expected "id | text"`); return; }
+    if (!r) { errors.push(`${where}: no recipe "${id}"`); return; }
+    if (r.description) errors.push(`${where}: "${id}" described twice`);
+    if (text.length > 400) errors.push(`${where}: description over 400 characters`);
+    r.description = text;
+    described++;
+  });
+}
+const undescribed = library.filter((d) => recipes[d.id] && !recipes[d.id].description);
+if (process.argv[2] !== 'todo' && process.env.ALLOW_UNDESCRIBED !== '1' && undescribed.length) {
+  errors.push(`${undescribed.length} dish(es) have no description, e.g. ${undescribed.slice(0, 5).map((d) => d.id).join(', ')}`);
+}
+
 const missing = library.filter((d) => !recipes[d.id]);
 
 if (process.argv[2] === 'todo') {
@@ -124,10 +185,28 @@ if (errors.length) {
   process.exit(1);
 }
 
+// Nutrition estimates per serving (scripts/nutrition.mjs), written beside the recipes.
+const nutrition = loadNutrition(root);
+errors.push(...nutrition.errors);
+const unmatched = new Map();
+const perServing = {};
+for (const d of library) {
+  const r = recipes[d.id];
+  const est = r ? nutrition.estimate(r, unmatched) : null;
+  if (est) perServing[d.id] = est;
+}
+if (process.argv[2] === 'nutrition') {
+  const top = [...unmatched].sort((a, b) => b[1] - a[1]).slice(0, Number(process.argv[3] ?? 60));
+  console.log(top.map(([n, g]) => `${n}: ${Math.round(g)} g/serving across recipes`).join('\n'));
+  console.log(`Counted items weighed by guess (100 g): ${[...nutrition.fallbacks].sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k} ×${v}`).join(', ')}`);
+  console.log(`Unused rules: ${nutrition.rules.filter((r) => !r.used).map((r) => r.line).join(', ') || 'none'}`);
+}
+
 // Same order as the library, so the output is stable.
 const ordered = Object.fromEntries(library.filter((d) => recipes[d.id]).map((d) => [d.id, recipes[d.id]]));
 writeFileSync(join(root, 'src/data/recipes.json'), JSON.stringify(ordered) + '\n');
+writeFileSync(join(root, 'src/data/nutrition.json'), JSON.stringify(perServing) + '\n');
 const byKind = {};
 for (const d of missing) byKind[d.kind] = (byKind[d.kind] ?? 0) + 1;
-console.log(`Wrote ${Object.keys(ordered).length} recipes to src/data/recipes.json`);
+console.log(`Wrote ${Object.keys(ordered).length} recipes to src/data/recipes.json (${sectioned} with ingredient sections, ${described} described, ${Object.keys(perServing).length} with nutrition)`);
 console.log(missing.length ? `Still to write: ${JSON.stringify(byKind)}` : 'Every dish has a recipe.');

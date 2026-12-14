@@ -1,6 +1,7 @@
 // The weekly meal plan: which week it is, filling it from the library, and turning
 // it into one merged grocery list.
 import { fitsDiet, fitsPrefs, library, proteinGroup, type Dish, type Prefs } from './library';
+import { baseName } from './pantry';
 import { formatAmount, recipes, type Ingredient } from './recipes';
 import type { ListItem, PlanDay, PlanSettings, Slot, WeekPlan } from './store';
 
@@ -96,11 +97,30 @@ function candidates(slot: Slot, date: string, prefs: Prefs) {
 // Fresh things that go off, so sharing them across the week cuts waste.
 const perishable = (i: Ingredient) => !i.staple && (i.aisle === 'Produce' || i.aisle === 'Dairy' || i.aisle === 'Bakery');
 
-type Ctx = { used: Set<string>; fresh: Map<string, number>; cuisines: Map<string, number>; saved: Set<string>; rand: () => number };
+type Ctx = {
+  used: Set<string>; fresh: Map<string, number>; cuisines: Map<string, number>; rand: () => number;
+  saved: Set<string>; liked: Set<string>; disliked: Set<string>; recent: Set<string>;
+};
+
+/** What the planner knows about your taste: saved and loved dishes come up more, "not for us"
+ *  dishes never do, and anything cooked in the last two weeks takes a back seat. */
+export type Taste = { saved: string[]; liked?: string[]; disliked?: string[]; recent?: string[] };
+
+export function tasteOf(st: { saved: string[]; ratings?: Record<string, 1 | -1>; cooked?: { id: string; at: number }[] }, now = Date.now()): Taste {
+  const r = Object.entries(st.ratings ?? {});
+  return {
+    saved: st.saved,
+    liked: r.filter(([, v]) => v > 0).map(([k]) => k),
+    disliked: r.filter(([, v]) => v < 0).map(([k]) => k),
+    recent: (st.cooked ?? []).filter((c) => now - c.at < 14 * 864e5).map((c) => c.id),
+  };
+}
 
 function score(d: Dish, ctx: Ctx, slot: Slot, prev?: Dish) {
   let s = ctx.rand() * 6;
   if (ctx.saved.has(d.id)) s += 4;
+  if (ctx.liked.has(d.id)) s += 3;
+  if (ctx.recent.has(d.id)) s -= 5;
   if (slot === 'lunch' && d.group === 'Meal Prep') s += 3;
   if (prev && slot === 'dinner') {
     if (proteinGroup(d.protein) === proteinGroup(prev.protein)) s -= 6;
@@ -125,7 +145,7 @@ function remember(d: Dish, ctx: Ctx) {
 }
 
 function choose(slot: Slot, date: string, prefs: Prefs, ctx: Ctx, prev?: Dish) {
-  const pool = candidates(slot, date, prefs).filter((d) => !ctx.used.has(d.id));
+  const pool = candidates(slot, date, prefs).filter((d) => !ctx.used.has(d.id) && !ctx.disliked.has(d.id));
   let best: Dish | undefined;
   let bestScore = -Infinity;
   for (const d of pool) {
@@ -142,7 +162,7 @@ function choose(slot: Slot, date: string, prefs: Prefs, ctx: Ctx, prev?: Dish) {
 function chooseSide(dinner: Dish, prefs: Prefs, ctx: Ctx, avoid?: string) {
   const options = dinner.pairs
     .map((id) => library.find((d) => d.id === id))
-    .filter((d): d is Dish => !!d && d.kind === 'side' && !!recipes[d.id] && fitsDiet(d, prefs.diets) && d.id !== avoid);
+    .filter((d): d is Dish => !!d && d.kind === 'side' && !!recipes[d.id] && fitsDiet(d, prefs.diets) && d.id !== avoid && !ctx.disliked.has(d.id));
   const fresh = options.filter((d) => !ctx.used.has(d.id));
   const pool = fresh.length ? fresh : options;
   const pick = pool[Math.floor(ctx.rand() * pool.length)];
@@ -150,14 +170,17 @@ function chooseSide(dinner: Dish, prefs: Prefs, ctx: Ctx, avoid?: string) {
   return pick;
 }
 
-function makeCtx(seed: number, saved: string[]): Ctx {
-  return { used: new Set(), fresh: new Map(), cuisines: new Map(), saved: new Set(saved), rand: rng(seed) };
+function makeCtx(seed: number, taste: Taste): Ctx {
+  return {
+    used: new Set(), fresh: new Map(), cuisines: new Map(), rand: rng(seed),
+    saved: new Set(taste.saved), liked: new Set(taste.liked), disliked: new Set(taste.disliked), recent: new Set(taste.recent),
+  };
 }
 
 /** Fills every open slot. Locked and skipped slots are kept as they are. */
-export function fillWeek(base: WeekPlan | null, start: string, s: PlanSettings, prefs: Prefs, saved: string[], seed = Date.now()): WeekPlan {
+export function fillWeek(base: WeekPlan | null, start: string, s: PlanSettings, prefs: Prefs, taste: Taste, seed = Date.now()): WeekPlan {
   const dates = weekDates(start);
-  const ctx = makeCtx(seed, saved);
+  const ctx = makeCtx(seed, taste);
   const old = base && base.start === start ? base : null;
   // Keep what's locked first so the rest is chosen around it.
   for (const day of old?.days ?? []) for (const slot of day.locked) {
@@ -194,8 +217,8 @@ export function fillWeek(base: WeekPlan | null, start: string, s: PlanSettings, 
 }
 
 /** Swaps one slot for the next best dish that isn't already in the week. */
-export function swapSlot(plan: WeekPlan, dayIndex: number, slot: Slot, prefs: Prefs, saved: string[], withSide = true): WeekPlan {
-  const ctx = makeCtx(Date.now(), saved);
+export function swapSlot(plan: WeekPlan, dayIndex: number, slot: Slot, prefs: Prefs, taste: Taste, withSide = true): WeekPlan {
+  const ctx = makeCtx(Date.now(), taste);
   plan.days.forEach((d) => Object.values(d.meals).forEach((id) => {
     const dish = id ? library.find((x) => x.id === id) : undefined;
     if (dish) remember(dish, ctx);
@@ -214,12 +237,12 @@ export function swapSlot(plan: WeekPlan, dayIndex: number, slot: Slot, prefs: Pr
 }
 
 /** Another side for the day's dinner, or none if `remove`. */
-export function swapSide(plan: WeekPlan, dayIndex: number, prefs: Prefs, remove = false): WeekPlan {
+export function swapSide(plan: WeekPlan, dayIndex: number, prefs: Prefs, remove = false, taste: Taste = { saved: [] }): WeekPlan {
   const day = plan.days[dayIndex];
   const dinner = day.meals.dinner ? library.find((d) => d.id === day.meals.dinner) : undefined;
   let side: string | undefined;
   if (!remove && dinner) {
-    const ctx = makeCtx(Date.now(), []);
+    const ctx = makeCtx(Date.now(), taste);
     plan.days.forEach((d) => d.side && ctx.used.add(d.side));
     side = chooseSide(dinner, prefs, ctx, day.side)?.id ?? day.side;
   }
@@ -261,8 +284,10 @@ export function plannedCooking(plan: WeekPlan, s: PlanSettings, household: numbe
   return out;
 }
 
-/** Merges the week's recipes into grocery list items, one line per ingredient and unit. */
-export function weekListItems(plan: WeekPlan, s: PlanSettings, household: number, imperial: boolean): ListItem[] {
+/** Merges the week's recipes into grocery list items, one line per ingredient and unit.
+ *  Pantry items (pantry.ts baseName form) are left off: they're assumed to be at home. */
+export function weekListItems(plan: WeekPlan, s: PlanSettings, household: number, imperial: boolean, pantry: string[] = []): ListItem[] {
+  const stocked = new Set(pantry);
   const merged = new Map<string, { ing: Ingredient; total: number; dishes: Set<string> }>();
   for (const cook of plannedCooking(plan, s, household)) {
     const r = recipes[cook.dish];
@@ -270,7 +295,7 @@ export function weekListItems(plan: WeekPlan, s: PlanSettings, household: number
     const scale = cook.servings / r.serves;
     const name = library.find((d) => d.id === cook.dish)?.name ?? cook.dish;
     for (const ing of r.ingredients) {
-      if (ing.staple) continue;
+      if (ing.staple || stocked.has(baseName(ing.name))) continue;
       const k = `${ing.key}|${ing.unit}`;
       const m = merged.get(k) ?? { ing, total: 0, dishes: new Set<string>() };
       m.total += ing.amount * scale;

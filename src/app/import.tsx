@@ -1,6 +1,6 @@
 import Feather from '@expo/vector-icons/Feather';
 import { router, useLocalSearchParams } from 'expo-router';
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { ActivityIndicator, Image, ScrollView, Text, TextInput, View } from 'react-native';
 import { Body, Button, Card, IconButton, Label, Screen } from '@/components/ui';
 import { parseRecipePage, unsupportedReason, type Imported } from '@/lib/importParse';
@@ -32,7 +32,7 @@ async function fetchRecipe(url: string): Promise<Imported> {
 }
 
 export default function ImportScreen() {
-  const params = useLocalSearchParams<{ url?: string }>();
+  const params = useLocalSearchParams<{ url?: string; auto?: string }>();
   const c = useTheme();
   const { update } = useApp();
   const [url, setUrl] = useState(params.url ?? '');
@@ -40,11 +40,12 @@ export default function ImportScreen() {
   const [error, setError] = useState('');
   const [found, setFound] = useState<Imported | null>(null);
 
-  const go = async () => {
-    const link = url.trim().match(/https?:\/\/\S+/)?.[0] ?? (url.trim().includes('.') ? `https://${url.trim()}` : '');
+  const go = async (from = url) => {
+    const link = from.trim().match(/https?:\/\/\S+/)?.[0] ?? (url.trim().includes('.') ? `https://${url.trim()}` : '');
     setError('');
     setFound(null);
     const why = link ? unsupportedReason(link) : 'Paste a link that starts with https://';
+    if (from !== url) setUrl(link || from);
     if (why) return setError(why);
     setBusy(true);
     try {
@@ -62,6 +63,15 @@ export default function ImportScreen() {
     router.replace({ pathname: '/recipe/[id]', params: { id: found.dish.id } });
   };
 
+  // Shared from another app (Chrome's Share → Mise): read the page straight away.
+  const sharedUrl = useRef('');
+  useEffect(() => {
+    if (params.auto === '1' && params.url && sharedUrl.current !== params.url) {
+      sharedUrl.current = params.url;
+      go(params.url);
+    }
+  }, [params.auto, params.url]); // eslint-disable-line react-hooks/exhaustive-deps
+
   const host = found?.dish.source ? found.dish.source.replace(/^https?:\/\/(www\.)?/, '').split('/')[0] : '';
 
   return (
@@ -73,13 +83,13 @@ export default function ImportScreen() {
         </View>
 
         <Card style={{ padding: 14, gap: 10 }}>
-          <Body style={{ fontSize: 14, color: c.muted }}>Paste a link to a recipe page. Mise reads the recipe and saves a clean copy you can plan, shop and price like any other.</Body>
+          <Body style={{ fontSize: 14, color: c.muted }}>Paste a link to a recipe page, or in Chrome tap Share and pick Mise. Mise reads the recipe and saves a clean copy you can plan, shop and price like any other.</Body>
           <View style={{ minHeight: 50, borderRadius: 12, backgroundColor: c.field, borderWidth: 1, borderColor: c.line, paddingHorizontal: 12, flexDirection: 'row', alignItems: 'center', gap: 10 }}>
             <Feather name="link" size={18} color={c.muted} />
             <TextInput
               value={url}
               onChangeText={setUrl}
-              onSubmitEditing={go}
+              onSubmitEditing={() => go()}
               placeholder="https://"
               placeholderTextColor={c.muted}
               autoCapitalize="none"
@@ -90,7 +100,7 @@ export default function ImportScreen() {
               style={{ flex: 1, fontFamily: F.body, fontSize: 15, color: c.text, paddingVertical: 10 }}
             />
           </View>
-          <Button label={busy ? 'Reading the page…' : 'Get recipe'} icon="download" onPress={go} disabled={busy || !url.trim()} />
+          <Button label={busy ? 'Reading the page…' : 'Get recipe'} icon="download" onPress={() => go()} disabled={busy || !url.trim()} />
           {busy ? <ActivityIndicator color={c.link} /> : null}
           {error ? (
             <View style={{ flexDirection: 'row', gap: 8 }}>

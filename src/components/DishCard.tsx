@@ -4,6 +4,7 @@ import { Pressable, Text, View } from 'react-native';
 import Svg, { Defs, LinearGradient, Rect, Stop } from 'react-native-svg';
 import DishArt from './DishArt';
 import { minutesLabel, money, type Dish } from '@/lib/library';
+import { describe } from '@/lib/recipes';
 import { useTheme } from '@/lib/store';
 import { F, R } from '@/lib/theme';
 
@@ -40,6 +41,7 @@ export function DishTile({ dish, width = 158 }: { dish: Dish; width?: number }) 
 /** Full-width row for lists. */
 export function DishRow({ dish, saved }: { dish: Dish; saved?: boolean }) {
   const c = useTheme();
+  const about = describe(dish.id);
   return (
     <Pressable onPress={() => open(dish)} accessibilityRole="button" accessibilityLabel={dish.name}
       style={({ pressed }) => ({ flexDirection: 'row', gap: 12, padding: 10, backgroundColor: c.surface, borderColor: c.line, borderWidth: 1, borderRadius: R.card, opacity: pressed ? 0.85 : 1 })}>
@@ -48,11 +50,9 @@ export function DishRow({ dish, saved }: { dish: Dish; saved?: boolean }) {
       </View>
       <View style={{ flex: 1, gap: 3, justifyContent: 'center' }}>
         <Text numberOfLines={2} style={{ fontFamily: F.display, fontSize: 18, lineHeight: 19, color: c.text }}>{dish.name}</Text>
+        {about ? <Text numberOfLines={1} style={{ fontFamily: F.body, fontSize: 13, color: c.body }}>{about}</Text> : null}
         <Text numberOfLines={1} style={{ fontFamily: F.body, fontSize: 12, color: c.muted }}>
-          {dish.group} · {dish.cuisine}
-        </Text>
-        <Text style={{ fontFamily: F.body, fontSize: 12, color: c.muted }}>
-          {minutesLabel(dish.minutes)}{dish.cost ? <> · <Text style={{ color: c.money, fontFamily: F.bodySemi }}>~{money(dish.cost)}</Text>/serving</> : null}
+          {minutesLabel(dish.minutes)} · {dish.cuisine}{dish.cost ? <> · <Text style={{ color: c.money, fontFamily: F.bodySemi }}>~{money(dish.cost)}</Text>/serving</> : null}
         </Text>
       </View>
       {saved ? <Feather name="bookmark" size={18} color={c.link} style={{ alignSelf: 'center' }} /> : null}

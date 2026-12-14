@@ -1,0 +1,200 @@
+chicken-karaage | Juicy chicken thighs marinated in soy, sake, ginger and garlic, then fried extra-crisp. Japan's beloved fried chicken.
+chicken-doner-kebab | Yogurt and paprika marinated chicken, cooked and shaved thin, wrapped in bread with salad and garlic sauce.
+butter-chicken-pizza | Pizza topped with creamy butter chicken, mozzarella, red onion and cilantro. A Canadian fusion favourite.
+crispy-fried-chicken-bucket | Buttermilk-brined chicken pieces in a crunchy, well-seasoned crust. Southern-style fried chicken for a crowd.
+egg-foo-young | Fluffy egg omelettes packed with bean sprouts, shrimp or ham and mushrooms, served with a savoury brown gravy.
+montreal-smoked-meat-sandwiches | Piles of spiced, smoked brisket on rye with yellow mustard, plus a pickle and slaw on the side. A Montreal deli icon.
+peri-peri-chicken-with-rice | Chicken marinated in a fiery bird's eye chili, garlic and lemon peri-peri sauce and roasted, with rice. Portuguese-African heat.
+lemon-ricotta-pancakes | Light, tender pancakes made with ricotta and lemon zest. Fluffy and bright with berries.
+blueberry-buckwheat-pancakes | Nutty buckwheat pancakes studded with blueberries. Gluten-free and hearty.
+pumpkin-spice-pancakes | Fluffy pancakes with pumpkin and warm fall spices. Perfect for an autumn weekend.
+chocolate-chip-pancakes | Classic fluffy pancakes dotted with melty chocolate chips. A kid-favourite weekend treat.
+dutch-baby-pancake | A big, puffy oven pancake with crisp edges and a custardy centre, dusted with icing sugar and lemon.
+japanese-souffle-pancakes | Tall, jiggly, cloud-like pancakes made with whipped egg whites. A café-style treat that's worth the effort.
+vegan-banana-pancakes | Fluffy pancakes sweetened with ripe banana, made without eggs or dairy.
+cream-cheese-keto-pancakes | Thin, tender pancakes made from cream cheese, eggs and almond flour. Low-carb and quick.
+fried-chicken-and-cornmeal-waffles | Crispy buttermilk fried chicken on cornmeal waffles with maple syrup and hot sauce. Sweet, salty and Southern.
+chocolate-waffles-with-strawberries | Rich cocoa waffles topped with fresh strawberries and cream. Brunch that tastes like dessert.
+cheddar-chive-waffles | Savoury waffles with sharp cheddar and chives. Great with eggs or fried chicken.
+cream-cheese-stuffed-french-toast | Thick brioche sandwiched with sweet cream cheese, dipped in custard and griddled golden.
+brioche-french-toast-with-maple-syrup | Thick slices of buttery brioche soaked in vanilla custard, griddled and drowned in maple syrup.
+croque-madame | A grilled ham and Gruyère sandwich with creamy béchamel, topped with a fried egg. A Parisian café classic.
+classic-bacon-and-eggs-with-toast | Crispy bacon, eggs your way, buttered toast and grilled tomato. The simple breakfast done right.
+lumberjack-breakfast | A big plate of crispy home fries, eggs, bacon and sausage. Fuel for a long day.
+eggs-in-purgatory | Eggs poached in a spicy, garlicky tomato sauce with basil. An Italian take on shakshuka.
+turkish-eggs-c-lb-r | Poached eggs over garlicky yogurt, drizzled with sizzling chili butter and dill. Turkish çılbır, served with bread.
+spinach-and-feta-omelette | A fluffy omelette filled with spinach, feta and tomatoes. A quick Greek-style breakfast.
+cheesy-scrambled-eggs-on-sourdough | Soft, buttery scrambled eggs with sharp cheddar and chives on toasted sourdough.
+egg-white-veggie-scramble | Egg whites scrambled with spinach, mushrooms and green onions. A light, high-protein breakfast.
+mushroom-and-gruyere-omelette | A French-style omelette filled with thyme-sautéed mushrooms and nutty Gruyère.
+spanish-tortilla | A thick Spanish omelette of slow-cooked potatoes and onion. Great warm or at room temperature.
+quiche-lorraine | A buttery crust filled with bacon, onion and Gruyère in a silky egg custard. A French classic.
+broccoli-cheddar-quiche | Broccoli and sharp cheddar baked in a creamy egg custard in a flaky crust.
+breakfast-pizza | Pizza topped with cheese, hash browns, sausage and eggs. Breakfast and pizza in one.
+biscuits-and-sausage-gravy | Fluffy buttermilk biscuits smothered in a creamy, peppery sausage gravy. A Southern breakfast staple.
+breakfast-burrito-bowls | Scrambled eggs, potatoes, black beans and avocado in a bowl with salsa. All the burrito, no wrap.
+chilaquiles-rojos | Crispy tortilla chips simmered in a red guajillo chili sauce, topped with eggs, cream and cheese. A Mexican breakfast favourite.
+migas | Eggs scrambled with crispy tortilla strips, onion, jalapeño and tomato. Tex-Mex comfort breakfast.
+breakfast-enchiladas | Tortillas rolled around sausage and scrambled eggs and baked under sauce and cheese.
+green-shakshuka | Eggs baked in a bed of spinach, kale, leek and zucchini with herbs and feta. A fresh green twist on shakshuka.
+ful-medames-fava-beans | Fava beans stewed with garlic, cumin and lemon, topped with olive oil and tomato. An Egyptian breakfast staple.
+japanese-breakfast-set | A traditional Japanese breakfast of grilled salmon, steamed rice, miso soup with tofu, and small sides.
+tamagoyaki-on-rice | A slightly sweet Japanese rolled omelette seasoned with soy and mirin, served over rice.
+korean-egg-bread-gyeran-ppang | Sweet, fluffy little breads with a whole egg baked on top. A Korean street-food snack.
+jianbing-chinese-breakfast-crepe | A thin crepe cooked with egg, brushed with hoisin and chili sauce and folded around crunchy fillings. Chinese street breakfast.
+masala-omelette | An Indian omelette with onion, tomato, green chili and cilantro. Spicy, fragrant and quick.
+poha-flattened-rice-with-peas | Flattened rice cooked with onions, potato, peas, mustard seeds and turmeric. A light Indian breakfast.
+upma | A savoury semolina porridge with vegetables, chilies and tempered spices. A South Indian breakfast classic.
+aloo-paratha-with-yogurt | Whole wheat flatbreads stuffed with spiced mashed potato and griddled with butter, served with yogurt.
+rava-dosa-with-coconut-chutney | Thin, lacy, crispy semolina crepes with cumin and chilies, served with coconut chutney. No fermenting needed.
+besan-chilla-chickpea-flour-omelette | Savoury chickpea flour pancakes with onion, tomato and chili. A vegan, protein-rich Indian breakfast.
+full-english-breakfast | Sausages, bacon, eggs, beans, mushrooms, tomato and toast. The full British fry-up.
+irish-boxty-with-eggs | Crispy Irish potato pancakes made with grated and mashed potato, topped with eggs.
+croissant-breakfast-sandwiches | Flaky croissants filled with egg, ham and cheese with a swipe of Dijon.
+bagel-breakfast-sandwiches | Toasted bagels with egg, bacon, cheddar and cream cheese. A hearty breakfast to go.
+bacon-and-egg-breakfast-grilled-cheese | A grilled cheese stuffed with crispy bacon and a fried egg. Breakfast in sandwich form.
+english-muffin-breakfast-pizzas | English muffins topped with pizza sauce, egg, ham and mozzarella. Fun and fast.
+breakfast-sliders | Soft slider buns filled with fluffy baked eggs, ham and cheddar. Great for feeding a group.
+peanut-butter-banana-baked-oats | Oats baked with banana and peanut butter into a soft, cake-like breakfast.
+savoury-oatmeal-with-fried-egg | Oats cooked in broth with cheddar and topped with a fried egg and green onions. A savoury twist on porridge.
+quinoa-breakfast-bowls-with-berries | Quinoa simmered in almond milk with maple and cinnamon, topped with berries. Warm and protein-rich.
+maple-pecan-granola-with-yogurt | Crunchy homemade granola of oats, pecans, coconut and seeds sweetened with maple, served over yogurt.
+berry-smoothie-packs | Freezer packs of berries, banana, spinach, chia and oats, ready to blend for a quick breakfast.
+green-protein-smoothie | Spinach, banana, mango, Greek yogurt and protein powder blended until creamy. Green but fruity.
+acai-bowls | Thick blended acai, banana and berries topped with granola and fresh fruit. A Brazilian-inspired breakfast bowl.
+peanut-butter-banana-toast | Whole-grain toast with peanut butter, sliced banana, maple and cinnamon. Simple and satisfying.
+cottage-cheese-toast-with-tomato | Toast topped with creamy cottage cheese, cherry tomatoes, basil and everything bagel seasoning. High-protein and fresh.
+ricotta-toast-with-honey-and-figs | Sourdough topped with creamy ricotta, fresh figs, honey and nuts. A pretty, café-style breakfast.
+mushroom-toast-with-poached-egg | Garlicky, thyme-sautéed mushrooms on buttered sourdough with a runny poached egg.
+potato-and-egg-breakfast-tacos | Crispy potatoes and scrambled eggs in corn tortillas with cheese and salsa. A Texas breakfast staple.
+steak-and-eggs | Seared steak with garlic butter, eggs and blistered tomatoes. A hearty diner-style breakfast.
+keto-breakfast-casserole | Sausage, spinach and onion baked in a rich egg and cream custard. Low-carb and great for meal prep.
+smoked-salmon-scrambled-eggs | Soft, creamy scrambled eggs with smoked salmon, cream cheese and chives.
+avocado-baked-eggs | Eggs baked inside avocado halves with bacon, cheddar and chives. Low-carb and pretty.
+chaffle-breakfast-sandwiches | Crispy cheese-and-egg waffles used as the bread for sausage and cheddar sandwiches. A low-carb breakfast.
+cauliflower-hash-breakfast-bowls | Crispy cauliflower with bacon, onion and paprika, topped with eggs. A low-carb take on hash.
+tofu-shakshuka | Tofu simmered in a spiced tomato and pepper sauce in place of eggs. A vegan take on shakshuka.
+vegan-breakfast-hash | Crispy potatoes, sweet potato, black beans and kale. A hearty plant-based breakfast skillet.
+vegan-french-toast | Thick bread dipped in a chickpea flour and plant milk batter and griddled until golden. Egg-free and dairy-free.
+chickpea-scramble-wraps | Turmeric-spiced chickpeas scrambled with vegetables and wrapped up. A protein-rich vegan breakfast.
+coconut-yogurt-bowls-with-mango | Coconut yogurt topped with mango, passion fruit, granola and toasted coconut. Tropical and dairy-free.
+banana-oat-pancakes | Simple blender pancakes made from banana, eggs and oats. Gluten-free and naturally sweet.
+hash-brown-egg-nests | Crispy hash brown and cheddar cups baked in a muffin tin with an egg in each. Cute and portable.
+sweet-potato-breakfast-hash-with-sausage | Sausage, sweet potatoes, red onion and kale cooked into a crispy hash and topped with eggs.
+polenta-breakfast-bowls-with-eggs | Creamy Parmesan polenta topped with eggs. A warm, savoury Italian-style breakfast bowl.
+cinnamon-rice-porridge-riisipuuro | Rice slowly simmered in milk until creamy, served with butter, cinnamon and sugar. A Finnish Christmas morning tradition.
+breakfast-fried-rice | Leftover rice fried with eggs, peas, garlic and green onions. A quick savoury breakfast.
+corned-beef-hash | Crispy potatoes and corned beef fried with onion and topped with eggs. A classic diner breakfast.
+sausage-and-egg-freezer-muffins | Egg muffins packed with sausage, cheddar and green onions, made ahead and frozen.
+make-ahead-breakfast-bowls | Eggs, potatoes, sausage, spinach and cheese portioned into containers for the week.
+freezer-waffles | Homemade waffles made in a big batch and frozen. Toast them straight from frozen.
+freezer-pancakes | A big batch of fluffy pancakes to freeze and reheat on busy mornings.
+bacon-gruyere-egg-bites | Velvety egg bites with cottage cheese, Gruyère and bacon, baked in a water bath. Café-style and portable.
+yogurt-parfait-jars | Greek yogurt, granola, berries and chia layered in jars. Grab-and-go breakfasts for the week.
+drive-thru-style-egg-muffin-sandwiches | Toasted English muffins with a round egg, back bacon and American cheese. The drive-thru classic at home.
+diner-style-big-breakfast-platter | Eggs, bacon, sausage and crispy home fries with toast. The full diner experience.
+breakfast-crunchwrap | Sausage, eggs, a crispy hash brown and cheese folded in a big tortilla and griddled.
+diner-style-western-sandwich | A fluffy egg patty with ham and onion on buttered toast. A Canadian diner lunch-counter classic.
+cafe-style-egg-and-avocado-bagel | An everything bagel with cream cheese, fried egg, avocado and tomato.
+eggs-florentine | English muffins topped with spinach, poached eggs and hollandaise. A vegetarian take on eggs Benedict.
+crab-cake-benedict | Golden crab cakes topped with poached eggs and hollandaise. A brunch splurge.
+huevos-divorciados | Two fried eggs on tortillas, one in red salsa and one in green, separated by refried beans.
+bananas-foster-french-toast | Brioche French toast topped with bananas in a buttery brown sugar and rum caramel.
+sausage-and-spinach-breakfast-strata | Bread, sausage, spinach and cheese soaked in eggs overnight and baked. Perfect for holiday mornings.
+eggnog-french-toast | Thick bread soaked in eggnog with nutmeg and cinnamon and griddled. A festive breakfast.
+gingerbread-pancakes | Fluffy pancakes spiced with ginger, cinnamon and molasses. Christmas morning in a stack.
+ham-and-asparagus-quiche | Ham, asparagus and Gruyère in a creamy custard and flaky crust. A spring brunch favourite.
+wild-blueberry-pancakes | Fluffy buttermilk pancakes packed with tiny, sweet wild blueberries. A northern Ontario summer treat.
+bannock-with-jam | A simple Indigenous Canadian fry bread, golden outside and fluffy inside, served warm with jam.
+mexican-breakfast-torta | A crusty roll stuffed with eggs, refried beans, avocado and cheese. A hearty Mexican breakfast sandwich.
+arepas-with-eggs-and-cheese | Crisp corn cakes split and stuffed with eggs, cheese and avocado. A Venezuelan staple.
+gallo-pinto-with-eggs | Rice and black beans fried with onion and Salsa Lizano, served with eggs. Costa Rica's national breakfast.
+kaya-toast-with-soft-eggs | Toast with sweet coconut kaya jam and cold butter, served with soft eggs and soy sauce. A Singaporean coffee-shop breakfast.
+swedish-pancakes-with-lingonberry | Thin, tender Swedish pancakes served with tart lingonberry jam and whipped cream.
+nalesniki-polish-cheese-crepes | Thin crepes filled with sweetened farmer's cheese, folded and browned in butter. A Polish comfort food.
+syrniki-cottage-cheese-pancakes | Golden Ukrainian pancakes made from farmer's cheese. Crisp outside, soft inside, served with sour cream and jam.
+soft-boiled-eggs-and-soldiers | Soft-boiled eggs with strips of buttered toast for dipping. A cozy British breakfast.
+breakfast-nachos | Tortilla chips topped with eggs, black beans and melted cheese. A fun weekend breakfast.
+sweet-potato-toast-with-almond-butter | Toasted sweet potato slices topped with almond butter, banana, cinnamon and maple. Gluten-free toast.
+classic-blt | Crispy bacon, ripe tomato and crisp lettuce with mayo on toasted bread. Simple perfection.
+chicken-avocado-blt-wraps | Chicken, bacon, avocado, lettuce and tomato rolled in a tortilla. A hearty, portable lunch.
+reuben-sandwiches | Corned beef, Swiss, sauerkraut and Russian dressing grilled on rye. A New York deli classic.
+cuban-sandwiches | Roast pork, ham, Swiss, pickles and mustard pressed on Cuban bread until crisp and melty.
+muffuletta | A round loaf layered with Italian meats, cheese and a tangy olive salad. A New Orleans sandwich to share.
+croque-monsieur | Ham and Gruyère toasted with creamy béchamel until bubbling. The classic French café sandwich.
+pesto-chicken-paninis | Chicken, pesto, provolone and spinach pressed in ciabatta until warm and melty.
+turkey-cranberry-brie-sandwiches | Roast turkey, creamy brie, cranberry sauce and arugula. Holiday leftovers at their best.
+roast-beef-and-horseradish-sandwiches | Rare roast beef with sharp horseradish mayo, arugula and cheddar on a kaiser or rye.
+grilled-veggie-and-hummus-wraps | Grilled zucchini, eggplant and onion wrapped with creamy hummus. A colourful vegetarian lunch.
+falafel-pitas-with-tahini-slaw | Crispy falafel in pitas with vegetables, pickles and a crunchy tahini slaw.
+chicken-tikka-wraps | Tikka-spiced chicken wrapped with cucumber, mint yogurt and salad. Indian flavours to go.
+thai-peanut-chicken-wraps | Chicken, crunchy cabbage, carrot and cilantro wrapped with a creamy peanut sauce.
+spicy-tuna-wraps | Tuna mixed with sriracha mayo and soy, wrapped with crunchy vegetables. A sushi-inspired lunch.
+hummus-turkey-pinwheels | Tortillas spread with hummus and rolled with turkey, spinach and cheddar, then sliced into pinwheels.
+pb-and-j-sushi-rolls | Flattened bread rolled around peanut butter, jam and banana and sliced into fun 'sushi' pieces. Great for kids.
+chicken-bacon-ranch-melts | Chicken, bacon and ranch grilled on sourdough with melted cheese. Indulgent and quick.
+chicken-parm-sandwiches | Crispy chicken cutlets with marinara and melted cheese on a soft roll.
+pulled-pork-sandwiches-with-slaw | Saucy BBQ pulled pork piled on brioche buns with crunchy slaw and pickles.
+fried-fish-sandwiches | Crispy battered fish on soft buns with tartar sauce and lettuce. A fish-fry favourite.
+shrimp-po-boys | Crispy cornmeal-crusted Cajun shrimp on a baguette with lettuce, tomato and rémoulade. A New Orleans classic.
+crab-salad-rolls | A creamy crab salad with celery, green onion and lemon in soft rolls. Light and summery.
+mediterranean-tuna-salad-sandwiches | Olive-oil tuna mixed with white beans, olives, capers and red onion. A mayo-free, Mediterranean tuna salad.
+curry-chicken-salad-sandwiches | Chicken in a creamy curry dressing with mango chutney. Sweet, savoury and a little spicy.
+smoked-salmon-sm-rrebr-d | Danish open-faced rye sandwiches topped with smoked salmon, cream cheese, cucumber, red onion and dill.
+lemongrass-tofu-banh-mi | Lemongrass-glazed tofu in a baguette with pickled vegetables, cucumber and cilantro. A vegetarian banh mi.
+veggie-quesadillas | Tortillas filled with black beans, corn, zucchini and melted cheese, griddled until crisp.
+steak-sandwiches-with-caramelized-onions | Sliced steak on toasted bread with sweet balsamic caramelised onions.
+peanut-butter-banana-wraps | Whole wheat tortillas rolled with peanut butter, banana, maple and cinnamon. A quick snack or lunch.
+tuna-salad-lettuce-cups | Classic tuna salad with celery and pickle served in crisp lettuce cups. Low-carb and fast.
+blt-lettuce-wraps | Bacon, tomato and avocado wrapped in crisp iceberg instead of bread. A low-carb BLT.
+cloud-bread-turkey-sandwiches | Turkey and Swiss sandwiched in light, airy 'cloud bread' made from eggs and cream cheese. Low-carb.
+egg-salad-stuffed-avocados | Creamy egg salad piled into avocado halves. A low-carb, protein-rich lunch.
+rice-paper-chicken-rolls | Chicken, vermicelli, lettuce and herbs rolled in rice paper with a dipping sauce. Fresh and light.
+chicken-waldorf-salad | Chicken, crisp apples, celery, grapes and walnuts in a creamy dressing. A classic New York salad.
+chopped-italian-salad | Romaine, salami, provolone, chickpeas and tomatoes chopped small and tossed in Italian dressing.
+grilled-halloumi-salad | Golden grilled halloumi over greens, tomatoes and cucumber with a lemony dressing.
+fattoush | A crunchy Levantine salad of greens, tomatoes, cucumber, radishes and toasted pita in a tangy sumac dressing.
+taco-salad | Seasoned beef, beans, corn and cheese over crisp romaine with salsa and crushed tortilla chips.
+chef-s-salad | Romaine topped with rows of ham, turkey, Swiss, cheddar and eggs. A hearty diner classic.
+thai-beef-salad | Seared steak sliced over herbs and greens with a spicy, tangy lime and fish sauce dressing.
+panzanella | A Tuscan bread salad of crusty bread, ripe tomatoes, cucumber, onion and basil soaking up a tangy dressing.
+lentil-feta-salad | Lentils tossed with feta, tomatoes, cucumber and red onion in a lemony vinaigrette. Great for lunches.
+strawberry-spinach-salad-with-chicken | Spinach, strawberries, cheese and chicken with a sweet poppyseed or balsamic dressing.
+sesame-ginger-salmon-salad | Salmon over greens, cabbage, edamame and carrot with a sesame-ginger dressing.
+black-bean-and-corn-salad | Black beans, corn, tomatoes, red onion and jalapeño in a zesty lime dressing. Great as a side or a dip.
+buffalo-chicken-salad | Spicy buffalo chicken over romaine and celery with ranch or blue cheese dressing.
+roasted-beet-and-goat-cheese-salad | Roasted beets with tangy goat cheese, walnuts and orange over greens. A classic French bistro salad.
+harvest-salad-with-apples-and-pecans | Greens and kale with apples, dried cranberries, cheddar and candied pecans. A fall favourite.
+shrimp-louie-salad | Shrimp, eggs, avocado and tomatoes over lettuce with a creamy Louie dressing. A West Coast classic.
+quinoa-power-salad | Quinoa, chickpeas, kale, roasted sweet potato and red cabbage. A filling, nutrient-packed salad.
+german-potato-and-bacon-salad | Warm potatoes tossed with bacon, onion and a tangy vinegar dressing. No mayo, all flavour.
+smoked-trout-salad | Flaked smoked trout over greens with potatoes, cucumber and radishes in a creamy dill dressing.
+butternut-squash-soup | A velvety soup of roasted butternut squash, carrots and apple. Cozy, sweet and lightly spiced.
+cream-of-mushroom-soup | A rich, creamy mushroom soup deepened with dried porcini and thyme. Nothing like the can.
+new-england-clam-chowder | A creamy chowder of clams, potatoes and bacon. A New England classic.
+italian-wedding-soup | Tiny meatballs, greens and small pasta in a savoury broth. A comforting Italian-American soup.
+mulligatawny-soup | A curry-spiced chicken, vegetable and apple soup. An Anglo-Indian classic.
+borscht | A vivid beet soup with beef, potatoes and cabbage, served with sour cream and dill. A Ukrainian staple.
+wonton-soup | Pork and shrimp wontons in a clear, gingery broth with greens. Comforting Cantonese soup.
+roasted-red-pepper-soup | Smoky roasted red peppers and tomatoes blended into a silky soup with smoked paprika.
+gazpacho | A chilled Spanish soup of ripe tomatoes, cucumber, onion, garlic and sherry vinegar. Refreshing on hot days.
+carrot-ginger-soup | A bright, silky carrot soup with fresh ginger and cumin. Light and warming.
+turkey-and-wild-rice-soup | Turkey and wild rice in a creamy vegetable soup. A great use for holiday leftovers.
+loaded-baked-potato-soup | A thick potato soup topped with bacon, cheddar, sour cream and green onions. Like a loaded baked potato in a bowl.
+beef-barley-soup | Tender beef and chewy barley in a rich vegetable broth. Hearty winter food.
+zuppa-toscana | Italian sausage, potatoes, bacon and kale in a creamy broth. Rich and hearty.
+tom-yum-soup | A hot and sour Thai soup of shrimp, lemongrass, galangal, lime leaves and chili. Bright and fiery.
+pasta-e-ceci | Chickpeas and small pasta in a thick, rosemary-scented broth. Simple Roman comfort food.
+caldo-verde | A Portuguese soup of potatoes, kale and smoky chouriço. Simple, hearty and green.
+finnish-salmon-soup-lohikeitto | Salmon, potatoes and leek in a creamy, dill-scented broth. A cozy Finnish classic.
+matzo-ball-soup | Fluffy matzo balls in a golden chicken broth with dill. Jewish comfort food.
+maritime-seafood-chowder | A rich, creamy chowder of haddock, scallops and shrimp with bacon and potatoes. East Coast comfort.
+cauliflower-cheese-soup | Cauliflower and sharp cheese blended into a creamy soup. Inspired by the British side dish.
+mushroom-barley-soup | Mushrooms, porcini and barley simmered into an earthy, hearty soup. A Polish favourite.
+spicy-tuna-poke-bowls | Cubes of sushi-grade tuna in a spicy soy dressing over seasoned rice with avocado and cucumber.
+sushi-burritos | A giant sushi roll wrapped in nori with rice, fish and vegetables, eaten like a burrito.
+mediterranean-mezze-plate | A spread of hummus, baba ghanoush, falafel, feta, olives, vegetables and pita. Perfect for grazing.
+bulgogi-tofu-bowls | Tofu in a sweet, garlicky bulgogi marinade over rice with vegetables. A plant-based Korean bowl.
+ploughman-s-lunch | A British pub plate of aged cheddar, crusty bread, butter, chutney, pickles and apple.
+homemade-lunch-kit-boxes | Crackers, deli meat, cheese and veggies packed into boxes. A healthier homemade lunch kit.
+instant-noodle-jars-with-chicken | Jars of noodles, chicken, vegetables and flavourings. Add boiling water at lunch for a fresh noodle soup.

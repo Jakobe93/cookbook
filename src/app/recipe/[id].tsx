@@ -1,7 +1,7 @@
 import Feather from '@expo/vector-icons/Feather';
 import { router, useLocalSearchParams } from 'expo-router';
 import { useMemo, useState } from 'react';
-import { Alert, Linking, Pressable, ScrollView, Share, Text, View } from 'react-native';
+import { Alert, Linking, Pressable, ScrollView, Share, Text, TextInput, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import AddToPlan from '@/components/AddToPlan';
 import DishArt from '@/components/DishArt';
@@ -9,7 +9,9 @@ import { photos } from '@/data/photos';
 import { DishTile } from '@/components/DishCard';
 import { Body, Button, Card, Label, Screen, Segmented, Title } from '@/components/ui';
 import { dailyShuffle, getDish, library, minutesLabel, money } from '@/lib/library';
-import { formatAmount, recipes } from '@/lib/recipes';
+import { nutritionFor } from '@/lib/nutrition';
+import { baseName } from '@/lib/pantry';
+import { describe, formatAmount, recipes } from '@/lib/recipes';
 import { useApp, useTheme } from '@/lib/store';
 import { F } from '@/lib/theme';
 
@@ -32,6 +34,104 @@ function RoundButton({ icon, label, onPress, color }: { icon: 'chevron-left' | '
   );
 }
 
+function NutritionCard({ id }: { id: string }) {
+  const c = useTheme();
+  const n = nutritionFor(id);
+  if (!n) return null;
+  const cell = (label: string, value: string) => (
+    <View key={label} style={{ width: '33.33%', paddingVertical: 6, gap: 1 }}>
+      <Text style={{ fontFamily: F.display, fontSize: 19, color: c.text }}>{value}</Text>
+      <Text style={{ fontFamily: F.body, fontSize: 12, color: c.muted }}>{label}</Text>
+    </View>
+  );
+  return (
+    <View style={{ gap: 10 }}>
+      <Label>Nutrition per serving · estimate</Label>
+      <Card style={{ padding: 14, gap: 6 }}>
+        <View style={{ flexDirection: 'row', alignItems: 'baseline', gap: 8 }}>
+          <Text style={{ fontFamily: F.display, fontSize: 34, color: c.text }}>{n.kcal}</Text>
+          <Text style={{ fontFamily: F.bodySemi, fontSize: 14, color: c.muted }}>calories</Text>
+        </View>
+        <View style={{ flexDirection: 'row', flexWrap: 'wrap' }}>
+          {cell('Protein', `${Math.round(n.protein)} g`)}
+          {cell('Carbs', `${Math.round(n.carb)} g`)}
+          {cell('Fat', `${Math.round(n.fat)} g`)}
+          {cell('Fibre', `${Math.round(n.fibre)} g`)}
+          {cell('Sugars', `${Math.round(n.sugar)} g`)}
+          {cell('Sodium', `${n.sodium} mg`)}
+        </View>
+        <Text style={{ fontFamily: F.body, fontSize: 12, lineHeight: 17, color: c.muted }}>
+          Estimated from Health Canada's Canadian Nutrient File. Brands, portions and cooking change the real numbers, and salt added to taste isn't counted.
+        </Text>
+      </Card>
+    </View>
+  );
+}
+
+function YourTake({ id }: { id: string }) {
+  const c = useTheme();
+  const { state, update } = useApp();
+  const rating = state.ratings[id];
+  const times = state.cooked.filter((x) => x.id === id);
+  const [note, setNote] = useState(state.notes[id] ?? '');
+  const rate = (v: 1 | -1) => update((s) => {
+    const ratings = { ...s.ratings };
+    if (ratings[id] === v) delete ratings[id];
+    else ratings[id] = v;
+    return { ratings };
+  });
+  const cookedNow = () => update((s) => ({ cooked: [{ id, at: Date.now() }, ...s.cooked].slice(0, 500) }));
+  const saveNote = (text: string) => {
+    setNote(text);
+    update((s) => {
+      const notes = { ...s.notes };
+      if (text.trim()) notes[id] = text;
+      else delete notes[id];
+      return { notes };
+    });
+  };
+  const pill = (on: boolean) => ({
+    flex: 1, minHeight: 48, borderRadius: 12, borderWidth: 1, borderColor: on ? c.accent : c.line, backgroundColor: on ? c.accentSoft : c.surface,
+    flexDirection: 'row' as const, alignItems: 'center' as const, justifyContent: 'center' as const, gap: 8,
+  });
+  const last = times[0] ? new Date(times[0].at).toLocaleDateString('en-CA', { month: 'short', day: 'numeric' }) : '';
+  return (
+    <View style={{ gap: 10 }}>
+      <Label>Your take</Label>
+      <View style={{ flexDirection: 'row', gap: 8 }}>
+        <Pressable onPress={() => rate(1)} accessibilityRole="button" accessibilityState={{ selected: rating === 1 }} style={pill(rating === 1)}>
+          <Feather name="thumbs-up" size={17} color={rating === 1 ? c.link : c.muted} />
+          <Text style={{ fontFamily: F.bodySemi, fontSize: 14, color: rating === 1 ? c.link : c.body }}>Loved it</Text>
+        </Pressable>
+        <Pressable onPress={() => rate(-1)} accessibilityRole="button" accessibilityState={{ selected: rating === -1 }} style={pill(rating === -1)}>
+          <Feather name="thumbs-down" size={17} color={rating === -1 ? c.link : c.muted} />
+          <Text style={{ fontFamily: F.bodySemi, fontSize: 14, color: rating === -1 ? c.link : c.body }}>Not for us</Text>
+        </Pressable>
+      </View>
+      <Pressable onPress={cookedNow} accessibilityRole="button" style={pill(false)}>
+        <Feather name="check-circle" size={17} color={c.link} />
+        <Text style={{ fontFamily: F.bodySemi, fontSize: 14, color: c.body }}>
+          {times.length ? `I cooked this again · ${times.length === 1 ? 'once' : `${times.length} times`}, last ${last}` : 'I cooked this'}
+        </Text>
+      </Pressable>
+      {rating ? (
+        <Text style={{ fontFamily: F.body, fontSize: 12, color: c.muted }}>
+          {rating > 0 ? 'Weekly plans will pick this more often.' : "Weekly plans won't pick this. Tap again to undo."}
+        </Text>
+      ) : null}
+      <TextInput
+        value={note}
+        onChangeText={saveNote}
+        placeholder="Notes for next time (less salt, double the sauce…)"
+        placeholderTextColor={c.muted}
+        multiline
+        accessibilityLabel="Your notes on this recipe"
+        style={{ minHeight: 76, borderRadius: 12, borderWidth: 1, borderColor: c.line, backgroundColor: c.field, padding: 12, fontFamily: F.body, fontSize: 15, lineHeight: 21, color: c.text, textAlignVertical: 'top' }}
+      />
+    </View>
+  );
+}
+
 export default function RecipeScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const dish = getDish(id ?? '');
@@ -41,9 +141,13 @@ export default function RecipeScreen() {
   const { state, update } = useApp();
   const [tab, setTab] = useState<'ing' | 'steps'>('ing');
   const [serves, setServes] = useState(full?.serves ?? state.prefs.household);
-  const [have, setHave] = useState<string[]>(() => full?.ingredients.filter((i) => i.staple).map((i) => i.key) ?? []);
+  // Staples and pantry items start ticked: they're assumed to be in the kitchen already.
+  const [have, setHave] = useState<string[]>(() => full?.ingredients.filter((i) => i.staple || state.pantry.includes(baseName(i.name))).map((i) => i.key) ?? []);
   const [planOpen, setPlanOpen] = useState(false);
   const [planned, setPlanned] = useState('');
+  const [aboutOpen, setAboutOpen] = useState(false);
+  const [readMore, setReadMore] = useState(false);
+  const [aboutLines, setAboutLines] = useState(0);
 
   const similar = useMemo(
     () => (dish ? dailyShuffle(library.filter((d) => d.kind === dish.kind && d.group === dish.group && d.id !== dish.id), 11).slice(0, 8) : []),
@@ -65,6 +169,10 @@ export default function RecipeScreen() {
   const scale = full ? serves / full.serves : 1;
   const imperial = state.units === 'imperial';
   const toBuy = full ? full.ingredients.filter((i) => !have.includes(i.key)) : [];
+  const about = describe(dish.id);
+  // Measured once at full length, then clamped to three lines with "Read more" if it runs longer.
+  const longAbout = aboutLines > 3;
+  const clamped = longAbout && !readMore;
 
   const addToList = () => {
     if (!full) return;
@@ -82,8 +190,18 @@ export default function RecipeScreen() {
       {full ? <AddToPlan dish={dish} visible={planOpen} onClose={() => setPlanOpen(false)} onAdded={setPlanned} /> : null}
       <ScrollView contentContainerStyle={{ paddingBottom: 120 }}>
         <View style={{ height: 300, borderBottomLeftRadius: 24, borderBottomRightRadius: 24, overflow: 'hidden' }}>
-          <DishArt dish={dish} size="hero" />
-          <View style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: 150, backgroundColor: 'rgba(10,10,12,0.6)' }} />
+          <Pressable onPress={() => about && setAboutOpen(!aboutOpen)} disabled={!about} accessibilityRole="button"
+            accessibilityLabel={aboutOpen ? 'Hide description' : 'About this dish'} style={{ flex: 1 }}>
+            <DishArt dish={dish} size="hero" />
+            <View style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: 150, backgroundColor: 'rgba(10,10,12,0.6)' }} />
+            {aboutOpen ? (
+              <View style={{ position: 'absolute', left: 0, right: 0, top: 0, bottom: 0, backgroundColor: 'rgba(10,10,12,0.86)', paddingHorizontal: 22, paddingTop: insets.top + 64, paddingBottom: 18, gap: 10 }}>
+                <Text style={{ fontFamily: F.label, fontSize: 13, letterSpacing: 1.6, color: '#E8E4DE' }}>ABOUT THIS DISH</Text>
+                <Text style={{ fontFamily: F.body, fontSize: 16, lineHeight: 23, color: '#FFFFFF' }}>{about}</Text>
+                <Text style={{ fontFamily: F.body, fontSize: 12, color: '#C9C4BC' }}>Tap the photo to close</Text>
+              </View>
+            ) : null}
+          </Pressable>
           <View style={{ position: 'absolute', top: insets.top + 8, left: 16, right: 16, flexDirection: 'row', justifyContent: 'space-between' }}>
             <RoundButton icon="chevron-left" label="Back" onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))} />
             <View style={{ flexDirection: 'row', gap: 8 }}>
@@ -92,7 +210,7 @@ export default function RecipeScreen() {
               <RoundButton icon="bookmark" label={saved ? 'Remove from saved' : 'Save recipe'} onPress={toggleSave} color={saved ? c.accent : '#FFFFFF'} />
             </View>
           </View>
-          <View style={{ position: 'absolute', left: 20, right: 20, bottom: 16, gap: 6 }}>
+          <View pointerEvents="none" style={{ position: 'absolute', left: 20, right: 20, bottom: 16, gap: 6, opacity: aboutOpen ? 0 : 1 }}>
             <Text style={{ fontFamily: F.label, fontSize: 13, letterSpacing: 1.6, color: '#E8E4DE' }}>{`${dish.group} · ${dish.cuisine}`.toUpperCase()}</Text>
             <Text style={{ fontFamily: F.display, fontSize: 40, lineHeight: 38, color: '#FFFFFF', textTransform: 'uppercase' }}>{dish.name}</Text>
           </View>
@@ -163,6 +281,14 @@ export default function RecipeScreen() {
               </Card>
             </Pressable>
           ) : null}
+          {about ? (
+            <Pressable onPress={() => longAbout && setReadMore(!readMore)} disabled={!longAbout} accessibilityRole={longAbout ? 'button' : 'text'}
+              accessibilityHint={longAbout ? (readMore ? 'Shows less' : 'Shows the whole description') : undefined} style={{ gap: 4 }}>
+              <Text numberOfLines={clamped ? 3 : undefined} onTextLayout={(e) => { if (!clamped) setAboutLines(e.nativeEvent.lines.length); }}
+                style={{ fontFamily: F.body, fontSize: 15, lineHeight: 22, color: c.body }}>{about}</Text>
+              {longAbout ? <Text style={{ fontFamily: F.bodySemi, fontSize: 13, color: c.link }}>{readMore ? 'Show less' : 'Read more'}</Text> : null}
+            </Pressable>
+          ) : null}
           <Card style={{ flexDirection: 'row' }}>
             <Stat label="Time" value={minutesLabel(dish.minutes).toUpperCase()} />
             {dish.cost ? <Stat label="Per serving (est.)" value={`~${money(dish.cost)}`} color={c.money} /> : <Stat label="Serves" value={String(full?.serves ?? '')} />}
@@ -181,6 +307,7 @@ export default function RecipeScreen() {
 
           {full ? (
             <>
+              <Button label="Start cooking" icon="play" onPress={() => router.push({ pathname: '/cook/[id]', params: { id: dish.id, serves: String(serves) } })} />
               <View style={{ flexDirection: 'row', gap: 8, alignItems: 'center' }}>
                 <View style={{ flex: 1 }}>
                   <Segmented options={[{ id: 'ing', label: 'Ingredients' }, { id: 'steps', label: 'Steps' }]} value={tab} onChange={setTab} />
@@ -202,10 +329,13 @@ export default function RecipeScreen() {
               {tab === 'ing' ? (
                 <View style={{ gap: 6 }}>
                   <Body style={{ fontSize: 13, color: c.muted }}>Tap what you already have. It stays off your shopping list.</Body>
-                  {full.ingredients.map((i) => {
+                  {full.ingredients.map((i, n) => {
                     const h = have.includes(i.key);
+                    const header = i.group && i.group !== full.ingredients[n - 1]?.group;
                     return (
-                      <Pressable key={i.key} onPress={() => setHave(h ? have.filter((x) => x !== i.key) : [...have, i.key])}
+                      <View key={i.key} style={{ gap: 6 }}>
+                      {header ? <Label style={{ marginTop: n ? 10 : 2, color: c.link }}>{i.group}</Label> : null}
+                      <Pressable onPress={() => setHave(h ? have.filter((x) => x !== i.key) : [...have, i.key])}
                         accessibilityRole="checkbox" accessibilityState={{ checked: h }}
                         style={{ minHeight: 54, flexDirection: 'row', alignItems: 'center', gap: 12, paddingHorizontal: 12, borderRadius: 10, borderWidth: 1, borderColor: c.line, backgroundColor: h ? c.field : c.surface }}>
                         <View style={{ width: 26, height: 26, borderRadius: 7, borderWidth: 2, borderColor: h ? c.check : c.line, backgroundColor: h ? c.check : 'transparent', alignItems: 'center', justifyContent: 'center' }}>
@@ -220,6 +350,7 @@ export default function RecipeScreen() {
                         </View>
                         <Text style={{ fontFamily: F.display, fontSize: 18, color: h ? c.muted : c.text }}>{formatAmount(i.amount, i.unit, scale, imperial)}</Text>
                       </Pressable>
+                      </View>
                     );
                   })}
                 </View>
@@ -256,6 +387,9 @@ export default function RecipeScreen() {
               </Body>
             </Card>
           )}
+
+          {full ? <NutritionCard id={dish.id} /> : null}
+          {full ? <YourTake id={dish.id} /> : null}
 
           {pairs.length ? (
             <View style={{ gap: 10 }}>

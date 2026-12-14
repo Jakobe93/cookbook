@@ -1,0 +1,183 @@
+garlic-roasted-asparagus | Asparagus roasted with garlic and finished with lemon. A quick, elegant side.
+lemon-garlic-green-beans | Tender-crisp green beans sautéed with garlic and lemon.
+maple-roasted-carrots | Carrots roasted with maple syrup and thyme until caramelised.
+roasted-broccoli-with-parmesan | Broccoli roasted until crisp at the edges, finished with Parmesan and lemon.
+roasted-brussels-sprouts-with-bacon | Crispy roasted Brussels sprouts with bacon and a touch of maple.
+garlic-parmesan-zucchini | Zucchini roasted with garlic, oregano and Parmesan.
+garlic-bok-choy | Baby bok choy stir-fried with garlic and tamari. Quick and fresh.
+mexican-street-corn-elote | Grilled corn slathered in creamy mayo and crema, rolled in cotija and dusted with chili.
+corn-on-the-cob-with-herb-butter | Sweet corn on the cob with a garlicky fresh herb butter.
+honey-glazed-carrots-and-parsnips | Carrots and parsnips roasted with honey, butter and thyme.
+sauteed-spinach-with-garlic | Spinach wilted with olive oil, garlic and lemon. Ready in minutes.
+creamed-spinach | Spinach in a rich, creamy sauce with Parmesan and nutmeg. A steakhouse classic.
+green-bean-casserole | Green beans in a creamy mushroom sauce topped with crispy fried onions. A holiday staple.
+grilled-vegetable-platter | Zucchini, eggplant, peppers, onion and asparagus grilled and drizzled with balsamic.
+roasted-cauliflower-with-tahini | Cumin-roasted cauliflower drizzled with a lemony tahini sauce.
+glazed-snap-peas | Crisp snap peas seared and glazed with maple, tamari and sesame.
+ratatouille-skillet-vegetables | Eggplant, zucchini, onion and tomatoes cooked in one skillet. A quick ratatouille.
+roasted-beets-with-orange | Roasted beets tossed with orange, red onion and herbs.
+braised-red-cabbage | Red cabbage braised with apple, onion, vinegar and brown sugar. Sweet and sour.
+stir-fried-mixed-vegetables | Colourful vegetables stir-fried in a light ginger-garlic sauce.
+garlic-butter-mushrooms | Mushrooms sautéed in garlic butter with thyme and parsley.
+cauliflower-mash | Creamy mashed cauliflower with garlic, butter and Parmesan. A low-carb mash.
+crispy-smashed-potatoes | Baby potatoes boiled, smashed and roasted until crispy with garlic, rosemary and Parmesan.
+garlic-mashed-potatoes | Creamy, buttery mashed potatoes with roasted garlic and chives.
+scalloped-potatoes | Thin potato slices baked in a creamy, cheesy sauce until golden.
+sweet-potato-fries | Crispy baked sweet potato fries with smoked paprika.
+oven-fries | Crispy, golden potato fries baked in the oven.
+crispy-hash-browns | Shredded potatoes fried until golden and crisp.
+sweet-potato-casserole-with-pecans | Creamy sweet potatoes under a crunchy brown sugar pecan topping. A holiday favourite.
+potato-latkes-with-applesauce | Crispy potato pancakes served with applesauce and sour cream.
+lemon-roasted-greek-potatoes | Potatoes roasted in lemon, garlic and oregano until crisp outside and tender inside.
+baked-potatoes-with-sour-cream-and-chives | Fluffy baked potatoes with butter, sour cream and chives.
+potato-salad | Creamy potato salad with eggs, mustard and a tangy dressing.
+duchess-potatoes | Rich mashed potatoes piped into swirls and baked golden.
+hasselback-potatoes | Thinly sliced potatoes roasted with garlic butter until crispy, then topped with Parmesan.
+bombay-potatoes | Potatoes cooked with cumin, mustard seeds and spices. A spicy Indian side.
+steamed-jasmine-rice | Fluffy, fragrant steamed jasmine rice.
+cumin-basmati-rice | Basmati rice cooked with cumin, cardamom and bay leaf.
+cilantro-lime-rice | Fluffy rice tossed with lime and fresh cilantro.
+coconut-rice | Jasmine rice cooked in coconut milk. Lightly sweet and creamy.
+wild-rice-pilaf | A nutty wild rice blend cooked with onion, celery and mushrooms.
+lemon-herb-orzo | Orzo tossed with butter, lemon, Parmesan and fresh herbs.
+mexican-red-rice | Rice cooked in a tomato and garlic broth. Classic with tacos and enchiladas.
+herbed-couscous | Fluffy couscous with lemon, fresh herbs and green onions.
+garlic-parmesan-risotto | A creamy risotto with garlic and Parmesan.
+quinoa-pilaf-with-herbs | Fluffy quinoa cooked with onion, garlic and herbs.
+egg-fried-rice-side | Simple fried rice with egg, peas and green onions.
+dirty-rice | Rice cooked with pork, chicken livers and Cajun spices. A savoury Louisiana side.
+jeera-rice | Basmati rice with toasted cumin seeds. A simple Indian side.
+creamy-polenta | Soft, creamy polenta with butter and Parmesan.
+caesar-salad | Crisp romaine with a garlicky, anchovy-rich dressing, Parmesan and crunchy croutons.
+simple-green-salad | Mixed greens with cucumber and radish in a simple Dijon vinaigrette.
+greek-salad | Tomatoes, cucumber, red onion, olives and feta with oregano and olive oil.
+smashed-cucumber-salad | Smashed cucumbers in a garlicky soy and vinegar dressing. A refreshing Chinese side.
+creamy-coleslaw | Crunchy cabbage and carrots in a creamy, tangy dressing.
+italian-pasta-salad | Rotini with vegetables, olives and bocconcini in an Italian vinaigrette.
+macaroni-salad | Elbow macaroni in a creamy, tangy dressing with crunchy vegetables. A picnic classic.
+three-bean-salad | Green beans, chickpeas and kidney beans in a sweet-tangy vinaigrette.
+arugula-salad-with-lemon-and-parmesan | Peppery arugula with lemon, Parmesan and pine nuts.
+kachumber-salad | A crunchy Indian salad of tomato, cucumber, onion, chili and cilantro.
+asian-sesame-slaw | Crunchy cabbage and carrots in a sesame-ginger dressing.
+watermelon-feta-salad | Juicy watermelon with salty feta, mint and lime.
+broccoli-bacon-salad | Crunchy broccoli with bacon, cheddar and cranberries in a creamy dressing.
+fresh-fruit-salad | A colourful mix of fresh fruit.
+quick-pickled-vegetables | Crunchy vegetables pickled in a sweet-sour brine. Ready in an hour.
+kimchi-cucumber-salad | Crunchy cucumbers in a spicy gochugaru and garlic dressing. A quick Korean side.
+garlic-bread | Crusty bread with garlic butter, parsley and Parmesan, baked until golden.
+garlic-naan | Soft, chewy naan brushed with garlic butter and cilantro.
+cornbread | Golden, tender buttermilk cornbread. Great with chili.
+hummus-and-warm-pita | Creamy homemade hummus with warm pita.
+yorkshire-puddings | Puffy, crisp popovers baked in hot fat. The classic roast beef side.
+dinner-rolls | Soft, fluffy homemade dinner rolls.
+classic-stuffing | Bread stuffing with butter, onion, celery and herbs. A holiday essential.
+cheddar-bay-style-biscuits | Cheddar biscuits brushed with garlic herb butter.
+homemade-flour-tortillas | Soft, pliable homemade flour tortillas.
+fluffy-steamed-buns-mantou | Soft, fluffy Chinese steamed buns.
+refried-black-beans | Black beans cooked with onion, garlic and spices and mashed until creamy.
+maple-baked-beans | Navy beans slow-baked with maple syrup, molasses and bacon. A Canadian classic.
+charro-beans | Pinto beans simmered with bacon, onion, jalapeño and tomato. A Mexican cowboy-style side.
+edamame-with-sea-salt | Steamed edamame pods tossed with sesame oil and sea salt.
+garlicky-white-beans | White beans simmered with garlic, rosemary and lemon.
+mushy-peas | Peas mashed with butter and mint. The classic fish and chips side.
+cucumber-raita | Cool yogurt with cucumber, cumin and mint. Great with spicy dishes.
+pico-de-gallo-and-guacamole | Fresh tomato pico de gallo and chunky guacamole, made together.
+cranberry-sauce | Tart cranberries simmered with sugar, orange and cinnamon.
+turkey-gravy | A rich gravy made from turkey drippings with herbs.
+miso-soup | A light Japanese soup of miso, tofu and wakame in a homemade kombu-shiitake broth.
+egg-drop-soup-side | A silky broth with ginger and ribbons of egg.
+vegetable-spring-rolls | Crispy fried spring rolls filled with cabbage, carrots and vermicelli.
+roasted-root-vegetables | Carrots, parsnips, sweet potato and beets roasted until caramelised.
+honey-balsamic-brussels-sprouts | Roasted Brussels sprouts with a sticky honey-balsamic glaze and Parmesan.
+sesame-green-beans | Green beans stir-fried with garlic, tamari and sesame.
+blistered-shishito-peppers | Shishito peppers seared until blistered, with lime and salt. About one in ten is spicy.
+maple-roasted-acorn-squash | Acorn squash roasted with maple syrup and a hint of cinnamon and cayenne.
+creamed-corn | Sweet corn simmered in butter and cream. Rich and comforting.
+southern-collard-greens | Collard greens slow-simmered with smoked turkey, onion and vinegar.
+charred-broccolini-with-lemon | Broccolini charred in a hot pan with garlic and lemon.
+buttered-peas-with-mint | Sweet peas with butter, shallot and fresh mint.
+steamed-broccoli-with-lemon | Simple steamed broccoli with lemon.
+roasted-butternut-squash | Butternut squash roasted with sage, maple and smoked paprika.
+fried-okra | Okra coated in seasoned cornmeal and fried crisp. A Southern favourite.
+dry-fried-szechuan-green-beans | Green beans fried until blistered and tossed with garlic, ginger and chilies.
+roasted-radishes | Radishes roasted until mellow and tender, with herbs and lemon.
+ginger-garlic-carrots | Steamed carrots glazed with ginger, garlic, maple and tamari.
+parmesan-roasted-potatoes | Baby potatoes roasted with Parmesan, garlic and Italian herbs.
+seasoned-potato-wedges | Crispy potato wedges with smoked paprika and herbs.
+mashed-sweet-potatoes | Creamy sweet potatoes mashed with butter, maple and cinnamon.
+rosti | A big, crispy Swiss potato cake fried in butter.
+colcannon | Creamy mashed potatoes with cabbage or kale and green onions. An Irish classic.
+potatoes-dauphinoise | Thin potato slices baked in garlicky cream until tender and golden.
+patatas-bravas | Crispy potatoes with a smoky, spicy tomato sauce. A Spanish tapas favourite.
+twice-baked-potatoes | Baked potatoes scooped, mashed with sour cream and cheese, and baked again.
+lyonnaise-potatoes | Sliced potatoes pan-fried with caramelised onions and parsley. A French bistro side.
+brown-rice-pilaf | Nutty brown rice cooked with onion, carrot and garlic.
+saffron-rice | Fragrant golden basmati rice with saffron.
+lemon-rice | Rice tossed with lemon, mustard seeds, curry leaves and chilies. A South Indian favourite.
+coconut-lime-quinoa | Quinoa cooked in coconut milk with lime and cilantro.
+mushroom-barley-pilaf | Chewy barley cooked with mushrooms, onion and thyme.
+bulgur-pilaf | Coarse bulgur cooked with tomato paste and toasted vermicelli. A Turkish side.
+ghee-rice | Basmati rice cooked in ghee with whole spices, onion and cashews. A South Indian side.
+sticky-rice | Glutinous rice soaked and steamed until chewy and sticky.
+garlic-butter-rice | Rice cooked with butter and garlic. Simple and fragrant.
+orzo-with-parmesan-and-peas | Orzo cooked in broth with peas, butter and Parmesan.
+apple-walnut-slaw | Crunchy cabbage, apples and walnuts in a creamy yogurt dressing.
+creamy-cucumber-dill-salad | Thin cucumbers in a creamy sour cream and dill dressing. A Polish classic.
+tomato-cucumber-salad | Ripe tomatoes and cucumber with red onion, herbs and vinegar.
+beet-and-arugula-salad | Roasted beets, arugula, goat cheese and walnuts in a honey-balsamic dressing.
+orzo-feta-salad | Orzo with tomatoes, cucumber, olives and feta in a lemon-oregano dressing.
+caprese-salad | Ripe tomatoes, fresh mozzarella and basil with balsamic glaze.
+spinach-salad-with-warm-bacon-dressing | Spinach with egg and mushrooms under a warm bacon vinaigrette.
+mango-avocado-salad | Mango and avocado with red onion, cilantro and lime.
+ambrosia-salad | Mandarin oranges, pineapple, marshmallows and coconut in a creamy dressing. A retro potluck favourite.
+japanese-ginger-dressing-salad | Crisp lettuce with the carrot-ginger dressing from Japanese restaurants.
+classic-tabbouleh | A parsley-heavy salad with bulgur, mint, tomato and lemon.
+grilled-corn-salad | Charred corn with tomatoes, red onion, jalapeño and cheese in a lime dressing.
+cheesy-garlic-pull-apart-bread | A sourdough loaf cut into a grid and stuffed with garlic butter and cheese.
+parker-house-rolls | Soft, buttery folded dinner rolls with flaky salt.
+whole-wheat-roti | Soft whole wheat flatbreads cooked on a hot pan.
+homemade-pita-bread | Puffy homemade pitas with pockets.
+homemade-corn-tortillas | Soft corn tortillas made from masa harina.
+brioche-buns | Soft, rich, golden brioche buns. Great for burgers.
+herb-popovers | Tall, airy popovers with fresh herbs.
+cumin-black-beans | Black beans simmered with onion, garlic, cumin and oregano. A Cuban-style side.
+braised-chickpeas-with-tomato | Chickpeas braised in a smoky paprika and tomato sauce.
+frijoles-de-la-olla | Pinto beans simmered simply with onion, garlic and herbs. Mexican pot beans.
+edamame-succotash | Edamame, corn, onion and tomatoes sautéed in butter.
+garlic-butter-lima-beans | Lima beans tossed with garlic butter, lemon zest and parsley.
+chimichurri | A bright Argentinian sauce of parsley, oregano, garlic and vinegar. Great on steak.
+tzatziki-sauce | Cool Greek yogurt with cucumber, garlic, lemon and dill.
+mint-chutney | A fresh green chutney of mint, cilantro, chili and lime.
+mushroom-gravy | A rich, savoury gravy of mushrooms and thyme. Vegetarian-friendly.
+hollandaise-sauce | A silky, buttery emulsion of egg yolks and lemon. For eggs Benedict and asparagus.
+homemade-eggnog | A creamy, spiced homemade eggnog. Gently cooked and served cold.
+hot-chocolate-bar | Rich homemade hot chocolate with a spread of toppings to choose from.
+spiced-apple-cider | Apple cider warmed with cinnamon, cloves, star anise and orange.
+masala-chai | Black tea simmered with milk, ginger, cardamom and warm spices.
+london-fog-latte | Earl Grey tea with steamed milk and vanilla. A Vancouver café invention.
+golden-milk-turmeric-latte | Warm milk with turmeric, ginger and cinnamon, sweetened with maple.
+mexican-hot-chocolate | Rich hot chocolate with cinnamon and a hint of spice.
+pumpkin-spice-latte | Homemade pumpkin spice latte with real pumpkin and maple.
+peppermint-mocha | Chocolate, espresso and peppermint with steamed milk. A holiday favourite.
+berry-banana-smoothie | A creamy smoothie of berries, banana and yogurt.
+mango-lassi | A creamy Indian yogurt drink with mango and cardamom.
+peanut-butter-chocolate-protein-shake | A thick shake of banana, peanut butter, cocoa and protein powder.
+tropical-green-smoothie | Spinach blended with pineapple, mango, banana and ginger.
+classic-vanilla-milkshake | A thick, creamy vanilla milkshake with whipped cream and a cherry.
+strawberry-milkshake | A creamy milkshake made with fresh strawberries.
+wild-blueberry-smoothie | Wild blueberries blended with banana, oats and almond butter.
+cold-brew-coffee-shake | Cold brew coffee blended with vanilla ice cream and chocolate syrup.
+fresh-lemonade | Tart, refreshing homemade lemonade.
+strawberry-basil-lemonade | Lemonade blended with strawberries and a basil syrup.
+southern-sweet-tea | Strong, sweet iced black tea with lemon. A Southern staple.
+peach-iced-tea | Black iced tea sweetened with homemade peach syrup.
+thai-iced-tea | Spiced Thai tea sweetened with condensed milk and served over ice.
+agua-fresca-watermelon | Watermelon blended with lime and a little sugar. Light and refreshing.
+horchata | A creamy, cinnamon-spiced Mexican rice drink served cold.
+virgin-mojito | Mint and lime muddled with sugar and topped with club soda. All the refreshment, no alcohol.
+cranberry-spritzer | Cranberry juice and lime topped with fizz and garnished with rosemary.
+sparkling-pomegranate-punch | Pomegranate, orange and lime juices topped with ginger ale. A festive non-alcoholic punch.
+virgin-caesar | Clamato with Worcestershire, hot sauce, horseradish and lime in a celery-salt rimmed glass. Canada's national cocktail, alcohol-free.
+shirley-temple | Ginger ale with grenadine and a maraschino cherry. A classic kids' mocktail.
+cucumber-mint-cooler | Cucumber, mint and lime blended and topped with fizz. Cool and refreshing.
+sparkling-apple-cider-punch | Apple cider, cranberry juice and ginger ale with apple slices and cinnamon.

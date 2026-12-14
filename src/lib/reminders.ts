@@ -5,8 +5,12 @@ import { WEEKDAYS } from './plan';
 
 const TAG = 'mise-grocery-day';
 
+// Cooking timers ring out loud even with Mise open; reminders stay quiet.
 Notifications.setNotificationHandler({
-  handleNotification: async () => ({ shouldShowBanner: true, shouldShowList: true, shouldPlaySound: false, shouldSetBadge: false }),
+  handleNotification: async (n) => {
+    const timer = n.request.content.data?.tag === 'mise-timer';
+    return { shouldShowBanner: true, shouldShowList: true, shouldPlaySound: timer, shouldSetBadge: false };
+  },
 });
 
 /** Asks for permission if needed. Returns false if the user said no. */

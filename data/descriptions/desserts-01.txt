@@ -1,0 +1,193 @@
+tiramisu | Coffee-soaked ladyfingers layered with a light mascarpone cream and dusted with cocoa. Italy's famous pick-me-up dessert.
+creme-brulee | A silky vanilla custard under a thin, crackly layer of torched sugar.
+chocolate-avocado-mousse | A rich, silky chocolate mousse made with avocado, cocoa and maple. Dairy-free and surprisingly decadent.
+bread-pudding | Day-old bread soaked in a cinnamon-vanilla custard with raisins and baked until golden. Serve warm with sauce.
+mango-sticky-rice | Sweet coconut sticky rice served with ripe mango and a drizzle of salty-sweet coconut sauce. A Thai favourite.
+rice-pudding | Creamy rice slowly simmered in milk with cinnamon and vanilla. Old-fashioned comfort.
+panna-cotta-with-berry-compote | A silky, softly set Italian cream with a bright berry compote.
+chocolate-pudding-from-scratch | Rich, smooth homemade chocolate pudding. Much better than the box.
+banana-pudding | Layers of vanilla custard, sliced bananas and vanilla wafers topped with whipped cream. A Southern classic.
+sticky-toffee-pudding | A moist date sponge drenched in a warm toffee sauce. A British pub dessert at its best.
+pouding-chomeur | A simple cake batter baked in a rich maple syrup sauce that becomes a gooey caramel. A Québec classic.
+flan | A smooth, creamy custard with a layer of golden caramel, chilled and flipped.
+chocolate-mousse | A light, airy, rich French chocolate mousse.
+chia-seed-pudding-parfaits | Chia pudding layered with coconut yogurt, berries and granola. Pretty and wholesome.
+trifle | Layers of sponge, jam, custard, fruit and whipped cream in a big glass bowl. A British party dessert.
+lemon-posset | A silky, tangy lemon cream that sets with just cream, sugar and lemon. Three ingredients, very elegant.
+sticky-rice-pudding-with-coconut | Glutinous rice cooked in coconut milk and palm sugar with pandan. A Filipino-style sweet rice pudding.
+banana-nice-cream | Frozen bananas blended into a creamy, soft-serve style 'ice cream'. One main ingredient.
+frozen-yogurt-bark | Greek yogurt spread thin with berries and chocolate chips and frozen, then broken into pieces.
+no-churn-vanilla-ice-cream | Creamy vanilla ice cream made with whipped cream and condensed milk. No machine needed.
+ice-cream-sandwiches | Soft homemade cookies sandwiched around ice cream. A summer treat.
+fruit-popsicles | Layered fruit popsicles made with real fruit and juice. Colourful and refreshing.
+lemon-sorbet | A bright, tart, refreshing lemon sorbet.
+mango-lassi-popsicles | Creamy mango yogurt popsicles with a hint of cardamom.
+ice-cream-cake | Layers of chocolate and vanilla ice cream with a cookie crunch and fudge, topped with whipped cream.
+affogato | A scoop of vanilla gelato 'drowned' in hot espresso. The simplest Italian dessert.
+frozen-chocolate-bananas | Frozen bananas dipped in chocolate and rolled in chopped peanuts.
+strawberry-granita | A flaky, icy Italian dessert of frozen strawberry purée scraped into crystals.
+peanut-butter-ice-cream-pie | A chocolate cookie crust filled with peanut butter ice cream and peanut butter cups.
+coconut-ice-cream-dairy-free | Creamy coconut milk ice cream with toasted coconut. Dairy-free.
+apple-crisp | Warm cinnamon apples under a crunchy oat and brown sugar topping. Best with vanilla ice cream.
+wild-blueberry-cobbler | Wild blueberries baked under tender buttermilk biscuits. A summer favourite.
+baked-cinnamon-apples | Whole apples stuffed with oats, pecans and maple and baked until tender.
+peach-cobbler | Juicy cinnamon peaches baked under a buttery, cake-like batter.
+grilled-pineapple-with-honey-lime | Caramelised grilled pineapple drizzled with honey and lime. A light, tropical dessert.
+poached-pears-in-spiced-syrup | Pears gently poached in a syrup with cinnamon, star anise and orange. Elegant and light.
+strawberry-rhubarb-crumble | Sweet strawberries and tart rhubarb under a buttery oat crumble.
+berry-pavlova | A crisp meringue with a marshmallowy centre, topped with whipped cream and fresh berries.
+eton-mess | Crushed meringue, strawberries and whipped cream folded together. A quick British summer dessert.
+chocolate-dipped-strawberries | Fresh strawberries dipped in dark and white chocolate.
+bananas-foster | Bananas cooked in butter, brown sugar and cinnamon, flambéed and served over ice cream. A New Orleans classic.
+cherry-clafoutis | Sweet cherries baked in a custardy, pancake-like batter. A French country dessert.
+apple-dumplings | Whole apples wrapped in pastry and baked in a buttery cinnamon syrup.
+saskatoon-berry-crumble | Saskatoon berries baked under a buttery oat crumble. A Prairie favourite.
+grilled-peaches-with-mascarpone | Caramelised grilled peaches topped with honey-vanilla mascarpone.
+maple-fudge | Creamy, melt-in-your-mouth fudge made with pure maple syrup and walnuts.
+chocolate-peanut-butter-truffles | Creamy peanut butter balls dipped in chocolate. Like homemade Buckeyes.
+peppermint-bark | Layers of dark and white chocolate topped with crushed candy canes. A Christmas classic.
+maple-taffy-on-snow | Hot maple syrup poured on snow and rolled onto sticks as it sets. A Québec sugar shack tradition.
+homemade-caramels | Soft, chewy, buttery caramels wrapped in wax paper.
+chocolate-bark-with-nuts-and-fruit | Dark chocolate scattered with nuts, dried fruit and seeds, broken into shards.
+rocky-road | Chocolate with marshmallows and nuts set into chunky squares.
+english-toffee | Crunchy buttery toffee topped with chocolate and almonds.
+peanut-brittle | A crisp, glassy candy packed with roasted peanuts.
+coconut-haystacks | Crispy chow mein noodles and coconut bound in chocolate and butterscotch. A no-bake holiday treat.
+chocolate-covered-pretzels | Mini pretzels dipped in chocolate. Sweet and salty.
+puppy-chow-muddy-buddies | Cereal coated in chocolate and peanut butter and tossed in icing sugar.
+candy-apples | Apples dipped in a shiny, crunchy red cinnamon candy coating. A fall fair favourite.
+cake-pops | Balls of cake and frosting on sticks, dipped in candy melts and decorated.
+turtles-pecan-caramel-clusters | Pecans topped with soft caramel and milk chocolate. A homemade version of the Canadian classic.
+rum-free-rum-balls | No-bake balls of wafer crumbs, cocoa and pecans with rum flavour but no alcohol.
+cinnamon-rolls | Soft, fluffy rolls swirled with cinnamon sugar and topped with cream cheese icing.
+thunder-bay-persians | A Thunder Bay original: a fried cinnamon bun topped with sweet pink berry icing.
+churros-with-chocolate-sauce | Crispy fried dough sticks rolled in cinnamon sugar and dunked in thick chocolate sauce.
+beavertail-style-fried-dough | Stretched whole wheat dough fried and topped with cinnamon sugar and lemon. A Canadian winter treat.
+baked-glazed-doughnuts | Soft cake doughnuts baked instead of fried and dipped in a sweet glaze.
+apple-fritters | Apple-studded fried dough dipped in a sweet glaze.
+cream-puffs | Light choux pastry puffs filled with whipped cream and dusted with icing sugar.
+chocolate-eclairs | Choux pastry filled with vanilla pastry cream and topped with chocolate glaze.
+baklava | Layers of buttery phyllo and spiced nuts soaked in honey syrup.
+danish-pastries | Flaky pastries filled with sweet cream cheese and jam, drizzled with glaze.
+apple-turnovers | Puff pastry folded around a cinnamon apple filling and baked golden.
+cannoli | Crisp pastry shells filled with sweet ricotta, chocolate chips and pistachios. A Sicilian classic.
+beignets | Pillowy fried squares of dough buried in icing sugar. A New Orleans café classic.
+paczki-polish-doughnuts | Rich, fluffy Polish doughnuts filled with plum jam. Traditionally eaten before Lent.
+funnel-cakes | Batter swirled into hot oil, fried crisp and dusted with icing sugar. A fair favourite.
+sopapillas-with-honey | Puffy fried dough pillows drizzled with honey. A New Mexican treat.
+gulab-jamun | Soft milk dough balls fried and soaked in a cardamom and rose syrup. An Indian festival sweet.
+finnish-cinnamon-buns-korvapuusti | Cardamom-scented buns rolled with cinnamon and pressed into 'slapped ear' shapes. A Finnish coffee-break classic.
+mochi-with-red-bean | Soft, chewy rice flour dough wrapped around sweet red bean paste. A Japanese treat.
+kringle | A flaky pastry ring filled with pecans and brown sugar and drizzled with icing. A Danish-American favourite.
+mexican-wedding-cookies | Buttery pecan cookies rolled in icing sugar. They melt in your mouth.
+chocolate-hazelnut-rugelach | Flaky cream cheese dough rolled around chocolate-hazelnut spread.
+oatmeal-chocolate-chip-cookies | Chewy oatmeal cookies loaded with chocolate chips.
+lemon-crinkle-cookies | Soft, zesty lemon cookies rolled in icing sugar so they crackle as they bake.
+salted-brown-butter-toffee-cookies | Chewy brown butter cookies with toffee bits, chocolate and flaky salt.
+red-velvet-cookies | Soft, chewy red velvet cookies with white chocolate chips.
+s-mores-cookies | Chocolate chip cookies with graham crumbs, topped with melted marshmallow and chocolate.
+funfetti-cookies | Soft, chewy sugar cookies packed with rainbow sprinkles.
+maple-leaf-cream-cookies | Maple leaf-shaped cookies sandwiched with maple cream. A homemade Canadian classic.
+pecan-sandies | Buttery, crumbly shortbread cookies with toasted pecans.
+chocolate-crinkle-cookies | Fudgy chocolate cookies rolled in icing sugar so they crack as they bake.
+pumpkin-chocolate-chip-cookies | Soft, cakey pumpkin cookies with chocolate chips and fall spices.
+almond-flour-cookies | Chewy chocolate chip cookies made with almond flour. Gluten-free.
+vegan-oatmeal-cookies | Chewy oatmeal cookies made with flax and applesauce instead of eggs.
+linzer-cookies | Almond shortbread sandwich cookies with raspberry jam peeking through a cut-out window.
+pfeffernusse | Little spiced German cookies with black pepper, rolled in icing sugar. A Christmas tradition.
+speculoos-cookies | Crisp, caramelised spice cookies. The Belgian biscuit served with coffee.
+alfajores | Tender cornstarch cookies sandwiched with dulce de leche and rolled in coconut. A South American favourite.
+ranger-cookies | Chewy cookies packed with oats, corn flakes, coconut and pecans.
+lemon-tart | A crisp sweet pastry shell filled with a smooth, tangy lemon custard.
+chocolate-ganache-tart | A chocolate cookie crust filled with silky dark chocolate ganache and flaky salt.
+bakewell-tart | A shortcrust tart with raspberry jam under a layer of almond frangipane. A British classic.
+peach-pie | Juicy, cinnamon-kissed peaches in a flaky double crust.
+raspberry-pie | Fresh raspberries in a flaky crust. Sweet, tart and summery.
+blueberry-hand-pies | Little pastry pockets filled with blueberries and glazed with lemon icing.
+mixed-berry-galette | A rustic free-form tart with berries folded into flaky pastry.
+plum-galette | Sliced plums baked on almond flour in a rustic folded pastry.
+coconut-cream-pie | A creamy coconut custard in a graham crust under whipped cream and toasted coconut.
+sweet-potato-pie | A silky spiced sweet potato custard in a flaky crust. A Southern holiday classic.
+tarte-tatin | Apples caramelised in butter and sugar, baked under pastry and flipped. A French upside-down tart.
+mississippi-mud-pie | A chocolate crust, a fudgy brownie layer, chocolate pudding and whipped cream. Chocolate on chocolate.
+pear-frangipane-tart | Pears baked into almond frangipane in a sweet pastry shell, glazed with apricot.
+rhubarb-custard-pie | Tart rhubarb baked in a creamy custard in a flaky crust.
+salted-caramel-brownies | Fudgy brownies swirled with caramel and sprinkled with flaky salt.
+s-mores-bars | A graham base topped with chocolate and toasted marshmallows. S'mores without a campfire.
+pumpkin-spice-bars | Soft, spiced pumpkin bars with cream cheese frosting.
+lemon-blueberry-bars | Shortbread crust topped with a tangy lemon filling studded with blueberries.
+oatmeal-fudge-bars | Chewy oat dough layered with a rich chocolate fudge filling.
+chocolate-chip-cookie-bars | Chocolate chip cookie dough baked in a pan and cut into chewy bars.
+apple-pie-bars | A buttery shortbread base topped with spiced apples and a drizzle of glaze.
+saskatoon-berry-squares | A saskatoon berry filling between layers of oat crumble.
+butter-tart-squares | All the gooey goodness of butter tarts in an easy shortbread square.
+chocolate-zucchini-brownies | Fudgy brownies made moist with grated zucchini.
+lemon-blueberry-bundt-cake | A tender lemon bundt cake studded with blueberries and drizzled with glaze.
+chocolate-zucchini-cake | A moist chocolate cake made with grated zucchini and chocolate chips.
+hummingbird-cake | A Southern spice cake with banana, pineapple and pecans, frosted with cream cheese.
+coconut-layer-cake | A tall, fluffy coconut cake with cream cheese frosting and shredded coconut.
+funfetti-birthday-cake | A vanilla layer cake full of rainbow sprinkles with fluffy buttercream.
+german-chocolate-cake | Chocolate layers with a gooey coconut-pecan frosting.
+opera-cake | Thin almond sponge layered with coffee syrup, coffee buttercream and chocolate ganache. A French pâtisserie classic.
+citrus-olive-oil-cake | A moist, fragrant cake made with olive oil and orange and lemon zest.
+basque-burnt-cheesecake | A crustless cheesecake baked hot until deeply caramelised outside and creamy inside.
+matcha-swiss-roll | A soft green tea sponge rolled around whipped matcha cream.
+spice-cake-with-maple-frosting | A warmly spiced cake with a maple cream cheese frosting.
+victoria-sponge | Two light sponges sandwiched with jam and whipped cream. A British teatime classic.
+mango-mousse-cake | A light mango mousse on a crumb base topped with a mango glaze.
+vegan-carrot-cake | A moist, spiced carrot cake with vegan cream cheese frosting.
+chocolate-peanut-butter-cupcakes | Chocolate cupcakes with fluffy peanut butter frosting and peanut butter cups.
+pumpkin-roll | A spiced pumpkin sponge rolled around cream cheese filling.
+blueberry-buckle | A tender cake loaded with blueberries under a cinnamon streusel.
+butterscotch-pudding | A creamy brown sugar pudding with deep caramel flavour.
+vanilla-bean-custard | A smooth, creamy vanilla custard. Lovely on its own or poured over fruit and cake.
+coconut-panna-cotta | A softly set coconut milk panna cotta with mango or passion fruit. Dairy-free.
+chocolate-pots-de-creme | Little baked chocolate custards, rich and silky.
+tapioca-pudding | Creamy vanilla pudding with soft tapioca pearls. Nostalgic comfort.
+kheer-cardamom-rice-pudding | Basmati rice slowly cooked in milk with cardamom and saffron. An Indian festive dessert.
+lemon-curd-mousse | Tangy lemon curd folded into whipped cream with blueberries.
+steamed-christmas-pudding | A dark, rich fruit pudding steamed for hours. A British Christmas tradition.
+mint-chocolate-chip-ice-cream | Fresh mint ice cream studded with dark chocolate.
+maple-walnut-ice-cream | Creamy maple ice cream with buttery toasted walnuts. A Canadian favourite.
+strawberry-frozen-yogurt | Frozen strawberries blended with Greek yogurt and honey into an instant frozen yogurt.
+mango-sorbet | A bright, smooth sorbet of ripe mango and lime.
+chocolate-gelato | Dense, silky Italian-style chocolate gelato.
+neapolitan-ice-cream-bars | Chocolate, vanilla and strawberry ice cream layered on a cookie base.
+frozen-key-lime-bars | A tangy frozen lime filling on a graham crust.
+kulfi | A dense, creamy Indian frozen dessert flavoured with cardamom and saffron.
+blueberry-frozen-yogurt-bites | Blueberries dipped in yogurt and frozen into little bites.
+root-beer-float-popsicles | Root beer and vanilla ice cream frozen into popsicles.
+vegan-chocolate-fudge-pops | Creamy chocolate fudge pops made with coconut milk and banana.
+pear-crisp | Ginger-spiced pears under a buttery oat topping.
+mixed-berry-crisp | Mixed berries under a crunchy oat and almond topping.
+maple-walnut-baked-pears | Pears baked with maple syrup, butter and walnuts.
+strawberries-romanoff | Strawberries soaked in orange and folded into sweetened cream.
+watermelon-fruit-pizza | A watermelon 'pizza' spread with honey yogurt and topped with fresh fruit.
+caramelized-banana-splits | Banana splits made with caramelised bananas, ice cream and all the toppings.
+rhubarb-fool | Tart rhubarb compote swirled into whipped cream and yogurt.
+spiced-apple-galette | A rustic folded pastry filled with spiced apples.
+sucre-a-la-creme | A rich, creamy Québécois brown sugar fudge.
+chocolate-fudge | Easy, creamy chocolate fudge made with condensed milk and walnuts.
+homemade-marshmallows | Fluffy, light homemade vanilla marshmallows. Great in hot chocolate.
+chocolate-truffles | Silky dark chocolate ganache rolled into balls and dusted with cocoa.
+sponge-toffee-honeycomb | Crunchy, airy honeycomb candy dipped in chocolate. Like a homemade Crunchie.
+homemade-peanut-butter-cups | Chocolate cups filled with a sweet peanut butter centre.
+maple-cream-candies | Smooth maple cream candies made from pure maple syrup.
+chocolate-covered-cherries | Maraschino cherries wrapped in fondant and dipped in chocolate. The centres turn liquid over time.
+candied-pecans | Crunchy pecans coated in cinnamon sugar. Great for snacking or gifting.
+saltine-cracker-toffee | Saltines baked under buttery toffee and chocolate. Addictive 'Christmas crack'.
+brigadeiros | Fudgy Brazilian chocolate truffles rolled in chocolate sprinkles. A party staple.
+palmiers | Crisp, caramelised puff pastry cookies with cinnamon sugar.
+cinnamon-sugar-doughnut-holes | Little fried doughnut balls tossed in cinnamon sugar.
+maple-bacon-doughnuts | Yeast doughnuts with maple glaze and crispy bacon. Sweet and salty.
+kouign-amann | Buttery, flaky, caramelised Breton pastries made with laminated dough and sugar.
+pain-au-chocolat | Flaky puff pastry wrapped around dark chocolate and baked golden.
+profiteroles | Choux puffs filled with ice cream and drizzled with warm chocolate sauce.
+mille-feuille | Layers of crisp puff pastry and vanilla pastry cream topped with icing. A French classic.
+bomboloni | Italian doughnuts filled with pastry cream or Nutella and rolled in sugar.
+apple-strudel | Thin pastry rolled around spiced apples, raisins and walnuts. An Austrian classic.
+chocolate-babka | A rich, buttery bread swirled with chocolate and soaked in syrup.
+malasadas | Portuguese-Hawaiian doughnuts rolled in sugar. Light and fluffy.
+sufganiyot-jelly-doughnuts | Jam-filled doughnuts dusted with icing sugar. A Hanukkah tradition.
+pumpkin-cheesecake | A creamy spiced pumpkin cheesecake on a gingersnap or graham crust.
+raspberry-white-chocolate-blondies | Chewy blondies with raspberries and white chocolate.

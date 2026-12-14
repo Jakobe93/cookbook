@@ -200,7 +200,9 @@ export function parseRecipePage(html: string, url: string): Imported | null {
     image: image(r.image),
     source: url,
   };
-  return { dish, recipe: { serves: servings(r.recipeYield), level: total > 75 ? 'Medium' : 'Easy', ingredients, steps: how } };
+  const about = decode(String(r.description ?? '')).replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+  const description = about.length > 400 ? `${about.slice(0, 397).replace(/\s+\S*$/, '')}…` : about;
+  return { dish, recipe: { serves: servings(r.recipeYield), level: total > 75 ? 'Medium' : 'Easy', ingredients, steps: how, ...(description ? { description } : {}) } };
 }
 
 const VIDEO = /(^|\.)(youtube\.com|youtu\.be|tiktok\.com|instagram\.com|facebook\.com|fb\.watch|pinterest\.[a-z.]+|pin\.it)$/i;

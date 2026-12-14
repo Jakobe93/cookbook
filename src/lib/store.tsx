@@ -41,6 +41,8 @@ export type PlanDay = {
 /** A recipe the user imported from a link. Works everywhere a built-in dish does. */
 export type CustomRecipe = { dish: Dish; recipe: FullRecipe; addedAt: number };
 export type WeekPlan = { start: string; days: PlanDay[]; seed: number };
+/** A cook-mode countdown. notif is the scheduled notification that rings when it ends. */
+export type CookTimer = { id: string; dish: string; label: string; endsAt: number; notif?: string };
 export type ThemeChoice = 'system' | 'dark' | 'light';
 export type Units = 'metric' | 'imperial';
 
@@ -62,6 +64,14 @@ export type AppState = {
   /** This week's plan and, once started, next week's. Older weeks are dropped. */
   plans: WeekPlan[];
   custom: CustomRecipe[];
+  /** Ingredients always in the kitchen (pantry.ts baseName form). Left off weekly lists. */
+  pantry: string[];
+  /** 1 = loved it, -1 = not for us. The planner leans on these. */
+  ratings: Record<string, 1 | -1>;
+  notes: Record<string, string>;
+  /** Newest first. */
+  cooked: { id: string; at: number }[];
+  timers: CookTimer[];
 };
 
 export const defaultPlanSettings: PlanSettings = {
@@ -84,15 +94,29 @@ const initial: AppState = {
   planSettings: defaultPlanSettings,
   plans: [],
   custom: [],
+  pantry: [],
+  ratings: {},
+  notes: {},
+  cooked: [],
+  timers: [],
 };
 
 const KEY = 'mise.state.v1';
+
+/** Fills in anything an older build (or an older backup) didn't have. */
+export function hydrate(saved: Partial<AppState> & { plan?: WeekPlan | null }): AppState {
+  const { plan, ...rest } = saved;
+  const plans = rest.plans ?? (plan ? [plan] : []); // builds before b22 kept a single plan
+  return { ...initial, ...rest, plans, prefs: { ...defaultPrefs, ...rest.prefs }, planSettings: { ...defaultPlanSettings, ...rest.planSettings } };
+}
 
 type Ctx = {
   ready: boolean;
   state: AppState;
   update: (patch: Partial<AppState> | ((s: AppState) => Partial<AppState>)) => void;
   reset: () => void;
+  /** Replaces everything with a restored backup (already checked by backup.ts). */
+  restore: (s: Partial<AppState>) => void;
 };
 
 const AppContext = createContext<Ctx | null>(null);
@@ -106,10 +130,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
     AsyncStorage.getItem(KEY)
       .then((json) => {
         if (!json) return;
-        const saved = JSON.parse(json) as Partial<AppState> & { plan?: WeekPlan | null };
-        const { plan, ...rest } = saved;
-        const plans = rest.plans ?? (plan ? [plan] : []); // builds before b22 kept a single plan
-        setState({ ...initial, ...rest, plans, prefs: { ...defaultPrefs, ...rest.prefs }, planSettings: { ...defaultPlanSettings, ...rest.planSettings } });
+        setState(hydrate(JSON.parse(json)));
       })
       .catch(() => {})
       .finally(() => {
@@ -138,6 +159,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
       state,
       update: (patch) => setState((s) => ({ ...s, ...(typeof patch === 'function' ? patch(s) : patch) })),
       reset: () => setState({ ...initial }),
+      restore: (saved) => setState(hydrate(saved)),
     }),
     [ready, state],
   );

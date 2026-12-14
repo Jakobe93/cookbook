@@ -1,0 +1,705 @@
+// Ingredient sections, so a recipe with a sauce, dough or frosting lists those parts separately.
+// id | Section: ingredient numbers | Section: numbers ...   (numbers are 1-based, in recipe order; ranges like 3-7)
+// Ingredients not listed go in the first section. Built into src/data/recipes.json by `npm run recipes`.
+garlic-butter-shrimp-linguine | Pasta and shrimp: 1,2,9,10 | Sauce: 3,4,5,6 | To finish: 7,8
+honey-garlic-chicken-stir-fry | Stir-fry: 1,2,7,8,11 | Glaze: 3,4,5,6 | To serve: 9,10
+beef-and-broccoli-rice-bowls | Beef and broccoli: 1,2,3,11 | Sauce: 4-8 | To serve: 9,10
+chicken-quesadillas-with-pico | Quesadillas: 1,2,3,9,11 | Pico de gallo: 4-8,12 | To serve: 10
+creamy-tuscan-chicken | Chicken: 1,2,10,11 | Sauce: 3-9
+korean-beef-bowls | Beef: 1 | Sauce: 2-7 | Bowls: 8-11
+teriyaki-salmon-with-rice | Salmon: 1,11 | Teriyaki sauce: 2-7 | To serve: 8,9,10
+turkey-taco-lettuce-wraps | Filling: 1,2,9 | Toppings: 3-8
+spicy-peanut-noodles | Noodles: 1 | Peanut sauce: 2-7 | Toppings: 8-11
+greek-chicken-pitas-with-tzatziki | Chicken: 1-4,11,12 | Tzatziki: 5,6,7 | To serve: 8,9,10
+thai-basil-chicken-pad-kra-pao | Stir-fry: 1-4,9,12 | Sauce: 5-8 | To serve: 10,11
+bang-bang-shrimp-rice-bowls | Shrimp: 1,2,11,12 | Bang bang sauce: 3,4,5 | Bowls: 6-10
+baked-potato-bar | Potatoes: 1,9,10 | Toppings: 2-8
+cheesy-broccoli-rice-casserole | Rice and broccoli: 1,2 | Cheese sauce: 3-8,10 | Topping: 9
+bean-and-cheese-enchiladas | Filling: 1,2,3 | Enchiladas: 4,5,6 | To serve: 7,8,9
+homemade-mac-and-cheese-with-ham | Pasta: 1,7,8 | Cheese sauce: 2-6,9
+chicken-pot-pie | Filling: 1-10,13 | Topping: 11,12
+shepherd-s-pie | Filling: 1-9,14 | Potato topping: 10-13
+baked-ziti | Pasta and sauce: 1,2,3,8,9,10 | Cheese: 4-7
+bbq-pulled-chicken-sandwiches | Pulled chicken: 1-4,9 | Slaw: 6,7 | To serve: 5,8
+fish-sticks-with-coleslaw | Fish sticks: 1-5,12,13 | Coleslaw: 6-9 | To serve: 10,11
+hawaiian-chicken-skewers | Skewers: 1-4,11 | Marinade: 5-9 | To serve: 10
+lasagna-roll-ups | Noodles and sauce: 1,8 | Filling: 2-7,9
+honey-mustard-chicken-drumsticks | Chicken and vegetables: 1,6,7,8,9 | Honey mustard: 2-5
+mini-meatball-subs | Meatballs: 1-5,9 | To build: 6,7,8
+cheesy-chicken-enchilada-bake | Filling: 1,4,5,7 | Layers: 2,3,6 | To serve: 8,9,10
+beef-stew-with-biscuits | Stew: 1-12,14,15 | Topping: 13
+lemon-herb-chicken-with-quinoa | Chicken: 1-4,10,11 | Quinoa salad: 5-9
+shrimp-poke-bowls | Shrimp and marinade: 1,4,5,6 | Rice: 2,3 | Bowls: 7-12
+turkey-meatballs-with-zucchini-noodles | Meatballs: 1-6,11 | Zoodles and sauce: 7-10
+miso-glazed-salmon-with-bok-choy | Salmon: 1 | Miso glaze: 2-6 | Bok choy: 7,8,10 | To serve: 9
+chicken-souvlaki-bowls | Chicken: 1-4,11,12 | Tzatziki: 6,7 | Bowls: 5,8,9,10
+steak-salad-with-balsamic | Steak and salad: 1-6,10 | Dressing: 7,8,9
+tofu-veggie-stir-fry | Stir-fry: 1-7,12 | Sauce: 8,9,10 | To serve: 11
+chicken-tikka-skewers-with-cucumber-salad | Chicken: 1-9,13 | Cucumber salad: 10,11,12
+sweet-chili-salmon-bowls | Salmon: 1 | Glaze: 2,3,4 | Bowls: 5-10
+grilled-chicken-cobb-salad | Salad: 1-7,11 | Dressing: 8,9,10
+shrimp-and-veggie-skewers | Skewers: 1-4 | Marinade: 5-8,10,11 | To serve: 9
+turkey-and-black-bean-stuffed-peppers | Peppers: 1,10 | Filling: 2-7,11 | Topping: 8,9
+spaghetti-squash-bolognese | Squash: 1 | Bolognese: 2-8,11,12 | To serve: 9,10
+chicken-shawarma-salad | Chicken: 1-8,15,16 | Salad: 9-12 | Tahini sauce: 13,14
+hoisin-pork-lettuce-cups | Filling: 1,5,6,7,11 | Sauce: 2,3,4 | To serve: 8,9,10
+harissa-chickpea-and-veggie-bowls | Roasted vegetables: 1-5,11,12 | Bowls: 6,9,10 | Tahini sauce: 7,8
+garlic-butter-steak-bites | Steak and beans: 1,6,7,8 | Garlic butter: 2-5
+chicken-alfredo-with-zucchini-noodles | Chicken and zoodles: 1,2,8,9 | Alfredo sauce: 3-7
+salmon-with-creamy-spinach | Salmon: 1,9,10 | Creamy spinach: 2-8
+cheeseburger-lettuce-wraps | Burgers: 1,2,10 | Wraps: 3-6 | Burger sauce: 7,8,9
+cauliflower-mac-and-cheese-with-sausage | Cauliflower and sausage: 1,2 | Cheese sauce: 3-9
+pork-chops-with-mushroom-cream-sauce | Pork: 1,10,11 | Mushroom sauce: 2-9
+chicken-cordon-bleu-bake | Chicken: 1,2,3,9 | Sauce: 4-8
+buffalo-chicken-stuffed-peppers | Peppers: 1 | Filling: 2-6 | Topping: 7,8
+zucchini-lasagna | Layers: 1,3 | Meat sauce: 2,8,9,10 | Cheese filling: 4-7
+garlic-shrimp-scampi-with-zoodles | Shrimp and zoodles: 1,2,10,11 | Sauce: 3-7 | To finish: 8,9
+ribeye-with-herb-butter-and-broccolini | Steak: 1,8,9 | Herb butter: 2-5 | Broccolini: 6,7
+mozzarella-stuffed-meatballs-in-marinara | Meatballs: 1-7,10 | Sauce: 8,9
+chicken-caesar-salad-with-parmesan-crisps | Salad: 1,2,3,10,11 | Dressing: 4-9
+lamb-kofta-with-tzatziki | Kofta: 1-8,13 | Tzatziki: 9,10,11 | To serve: 12
+jalapeno-popper-chicken | Chicken: 1,6-9 | Filling: 2,3,4 | Topping: 5
+cauliflower-crust-margherita-pizza | Crust: 1-5,10 | Toppings: 6-9
+tuscan-salmon | Salmon: 1,9,10 | Sauce: 2-8
+crispy-tofu-pad-thai | Noodles and tofu: 1,2,3,9,10,13 | Sauce: 4-8 | To serve: 11,12
+chickpea-shawarma-wraps | Chickpeas: 1-6,14,15 | Tahini sauce: 8,9 | Wraps: 7,10-13
+cauliflower-tacos-with-chipotle-crema | Cauliflower: 1-4,12,13 | Chipotle crema: 6,7,8 | Tacos: 5,9,10,11
+sesame-tofu-rice-bowls | Tofu: 1,2,13 | Sesame glaze: 3-8 | Bowls: 9-12
+teriyaki-tempeh-stir-fry | Stir-fry: 1,8,9,10,13 | Teriyaki sauce: 2-7 | To serve: 11,12
+portobello-steak-frites | Mushrooms: 1-5 | Fries: 6,7,10,11 | Dijon mayo: 8,9
+bbq-jackfruit-sandwiches | Jackfruit: 1-6,10,11 | Slaw: 8,9 | To serve: 7
+peanut-tofu-satay-bowls | Tofu: 1,14 | Peanut sauce: 2-8 | Bowls: 9-13
+gochujang-glazed-cauliflower | Cauliflower: 1,2,11,12 | Glaze: 3-7 | To serve: 8,9,10
+roasted-veggie-quinoa-buddha-bowl | Bowls: 1-7,11,12,13 | Dressing: 8,9,10
+lentil-shepherd-s-pie | Filling: 1-11,15,16 | Mash: 12,13,14
+creamy-cashew-tomato-pasta | Pasta: 1,9 | Sauce: 2-7,10,11 | To finish: 8
+moroccan-chickpea-tagine | Tagine: 1-12,16,17 | To serve: 13,14,15
+edamame-soba-noodle-salad | Salad: 1-6 | Dressing: 7-11 | To finish: 12
+butter-chicken | Chicken and marinade: 1,2,8,9 | Sauce: 3-7
+beef-pho | Broth: 1-8 | Bowls: 9,10 | Toppings: 11-15
+chicken-tinga-rice-bowls | Tinga: 1-7,13,14 | Bowls: 8-12
+blackened-salmon-with-mango-salsa | Salmon: 1-6,14,15 | Mango salsa: 7-12 | To serve: 13
+chicken-tikka-masala | Chicken and marinade: 1-6 | Sauce: 7-12,15,16 | To serve: 13,14
+beef-bulgogi-rice-bowls | Beef and marinade: 1-8,13 | Bowls: 9-12
+jerk-chicken-with-rice-and-peas | Chicken and jerk marinade: 1-9,13 | Rice and peas: 10,11,12,14
+huevos-rancheros | Ranchero sauce: 4-8,12,13 | Beans: 3 | Eggs and tortillas: 1,2 | To serve: 9,10,11
+peruvian-roast-chicken-with-green-sauce | Chicken: 1-6,11,12 | Green sauce: 7,8,9 | Potatoes: 10
+lemongrass-pork-noodle-bowls | Pork and marinade: 1-6,15 | Bowls: 7-14
+chicken-biryani | Chicken marinade: 1-7 | Rice: 9-13 | Layers: 8,14-18
+swedish-meatballs-over-mashed-potatoes | Meatballs: 1-8 | Gravy: 9-12 | To serve: 13,14,15
+pan-seared-duck-breast-with-cherry-sauce | Duck: 1,10 | Cherry sauce: 2-9
+steak-frites-with-peppercorn-sauce | Steak and frites: 1,2,10,11 | Peppercorn sauce: 3-9
+braised-short-ribs-with-polenta | Short ribs: 1-10,14,15 | Polenta: 11,12,13
+lobster-mac-and-cheese | Pasta: 1,2 | Cheese sauce: 3-9,12 | Topping: 10,11
+chicken-marsala | Chicken: 1,2,11,12 | Marsala sauce: 3-10
+miso-black-cod | Fish and marinade: 1-5 | To serve: 6-9
+lamb-chops-with-mint-gremolata | Lamb: 1,2,3,8,9 | Gremolata: 4,5,6 | Asparagus: 7
+seafood-linguine-fra-diavolo | Seafood and pasta: 1-4,11 | Sauce: 5-8,10 | To finish: 9
+maple-glazed-pork-belly-with-apple-slaw | Pork belly: 1,12 | Maple glaze: 2-6 | Apple slaw: 7-11
+chicken-piccata | Chicken: 1,2,11,12 | Lemon caper sauce: 3-9 | To serve: 10
+cedar-plank-salmon | Salmon: 1,2,9,10 | Maple glaze: 3-7 | To serve: 8
+shrimp-and-chorizo-tacos-with-mango-slaw | Shrimp and chorizo: 1,2,11,12 | Mango slaw: 3-8 | To serve: 9,10
+osso-buco | Braise: 1-11,15,16 | Gremolata: 12,13 | To serve: 14
+korean-fried-chicken-sandwiches | Fried chicken: 1-4,14,15 | Gochujang glaze: 5-8 | Slaw: 10,11,12 | To build: 9,13
+wild-mushroom-pappardelle | Pasta and mushrooms: 1-5,11,12 | Sauce: 6-9 | To finish: 10
+chicken-saltimbocca | Chicken: 1-4,10,11 | Pan sauce: 5-8 | Spinach: 9
+smash-burgers-with-special-sauce | Burgers: 1,2,3,4,11,12 | Special sauce: 7-10 | Toppings: 5,6
+grilled-swordfish-with-salsa-verde | Swordfish and potatoes: 1,9,10,11 | Salsa verde: 2-8
+honey-sesame-chicken-prep-bowls | Chicken: 1,2,13 | Honey sesame sauce: 3-8 | Bowls: 9-12
+greek-chicken-grain-bowls | Chicken: 1-4,12,13 | Bowls: 5-11
+beef-and-broccoli-freezer-packs | Beef and broccoli: 1,2,10 | Sauce: 3-9
+teriyaki-chicken-and-rice-prep | Chicken: 1,12 | Teriyaki sauce: 2-7 | Bowls: 8-11
+pesto-chicken-pasta-salad-jars | Salad: 1,2,5-8 | Dressing: 3,4,9
+pulled-pork-3-ways | Pork: 1,6-10 | Spice rub: 2-5
+mason-jar-thai-peanut-salads | Salad: 1,7-12 | Peanut dressing: 2-6
+shredded-beef-barbacoa | Beef: 1,10,11,12 | Adobo sauce: 2-9
+chicken-sausage-and-quinoa-bowls | Bowls: 1-7,10,11 | Dressing: 8,9
+stuffed-shells-freezer-pan | Shells and sauce: 1,9 | Filling: 2-8,10
+pork-dumplings-freeze-50 | Filling: 1-7,12 | To fold and cook: 9,11 | Dipping sauce: 8,10
+general-tso-s-chicken | Chicken: 1,2,3,14 | Sauce: 4-10 | To serve: 11,12,13
+orange-chicken | Chicken: 1,2,3,13 | Orange sauce: 4-10 | To serve: 11,12
+shrimp-pad-thai | Noodles and shrimp: 1,2,3,7,8,14 | Sauce: 4,5,6 | To finish: 9-13
+chicken-shawarma-wraps-with-garlic-sauce | Chicken: 1,2,3,12,13 | Garlic sauce: 4,5,6 | Wraps: 7-11
+homemade-pepperoni-pizza | Dough: 1,2,3,4,11,12 | Sauce: 5,6,7 | Toppings: 8,9,10
+crispy-fish-and-chips | Fish and batter: 1-4 | Chips: 5,11,12 | Mushy peas: 9,10 | To serve: 6,7,8
+sweet-and-sour-pork | Pork: 1,2,3,13 | Sauce and vegetables: 4-11 | To serve: 12
+donair-with-sweet-sauce | Donair meat: 1-7,14 | Sweet sauce: 8,9,10 | To serve: 11,12,13
+poutine-with-homemade-gravy | Fries: 1,11 | Gravy: 3-10,12 | To serve: 2
+chicken-souvlaki-plate-with-lemon-potatoes | Chicken: 1-4,12,13 | Lemon potatoes: 5,6 | Tzatziki: 7,8 | Salad: 9,10,11
+tonkotsu-style-pork-ramen | Broth: 3-9 | Pork: 1,2 | Bowls: 10-14
+honey-garlic-and-buffalo-wings | Wings: 1,2,11 | Buffalo sauce: 3,4 | Honey garlic sauce: 5,6,7 | To serve: 8,9,10
+kung-pao-chicken | Chicken: 1,2,14 | Sauce: 3-6 | Stir-fry: 7-12 | To serve: 13
+lamb-gyros | Gyro meat: 1-6,13 | Tzatziki: 7,8,9 | To serve: 10,11,12
+loaded-nachos-supreme | Nachos: 1-6 | Toppings: 7-13
+banh-mi-sandwiches | Pork and marinade: 1-5,16 | Quick pickles: 6-9 | To build: 10-15
+chicken-pakora-with-mint-chutney | Chicken and batter: 1-8,14,15 | Mint chutney: 9-13
+belgian-waffles-with-berries | Waffles: 1-7,11 | To serve: 8,9,10
+crepes-with-strawberries-and-chocolate | Crepes: 1-6,10 | Filling: 7,8,9
+congee-with-ginger-and-scallions | Congee: 1,2,3,4,10,11 | Toppings: 5-9
+italian-sub | Sandwich: 1-9 | Dressing: 10-13
+tuna-onigiri | Rice: 1,7 | Filling: 2,3,4 | To wrap: 5,6
+buffalo-chicken-wraps | Filling: 1,2,3 | Wraps: 4-9
+vietnamese-fresh-spring-rolls | Rolls: 1-8 | Peanut dipping sauce: 9-12
+french-onion-soup | Soup: 1-9,12 | Cheese toast: 10,11
+kale-caesar-with-crispy-chickpeas | Salad: 1 | Crispy chickpeas: 2,3,4 | Dressing: 5-12
+cold-sesame-noodles | Noodles: 1 | Sesame sauce: 2-9 | Toppings: 10,11,12
+roast-turkey-with-herb-butter | Turkey: 1,6,7,8,11 | Herb butter: 2,3,4,5 | Gravy: 9,10
+honey-glazed-ham | Ham: 1,8 | Glaze: 2-7
+tourtiere | Filling: 1-10,13 | Pastry: 11,12
+prime-rib-roast | Roast: 1,8,9 | Herb paste: 2-7
+mongolian-beef | Beef: 1,2,9 | Sauce: 3-6 | To serve: 7,8
+chicken-satay-noodles | Noodles and chicken: 1,2,9,10,13 | Satay sauce: 3-8 | To finish: 11,12
+fish-tacos-with-lime-crema | Fish: 1-4,12,13 | Lime crema: 6,7 | Tacos: 5,8-11
+black-pepper-tofu | Tofu: 1,2,12 | Black pepper sauce: 3-9 | To serve: 10,11
+chili-lime-shrimp-tacos | Shrimp: 1-4,13,14 | Mango salsa: 6,7,8,10 | Sriracha mayo: 11,12 | Tacos: 5,9
+beef-stroganoff | Beef and noodles: 1,10,12,13 | Sauce: 2-9 | To finish: 11
+salmon-burgers-with-dill-sauce | Salmon patties: 1-6,11,12 | Dill sauce: 7,8 | To build: 9,10
+japchae-glass-noodle-stir-fry | Noodles and vegetables: 1,2,7-14 | Sauce: 3-6
+chicken-yakisoba | Noodles and stir-fry: 1-6,12 | Sauce: 7-11
+cumin-lamb-stir-fry | Lamb: 1,6,7 | Stir-fry: 2-5,8-11,13 | To serve: 12
+chicken-tortilla-soup | Soup: 1-11,15,16 | Toppings: 12,13,14
+egg-drop-noodle-soup | Broth: 1,4,5,6,10 | Noodles and egg: 2,3,7,8,9
+tuna-noodle-casserole | Noodles and tuna: 1,2,9 | Sauce: 3-8,10,12 | Topping: 11
+chicken-and-dumplings | Stew: 1-9,15 | Dumplings: 10-14
+garlic-butter-noodles-with-peas | Noodles: 1,4,7 | Garlic butter: 2,3 | To finish: 5,6
+baked-chicken-taquitos | Filling: 1-5,10 | Taquitos: 6,9 | To serve: 7,8
+sticky-honey-garlic-meatballs | Meatballs: 1-6 | Sauce: 7-10 | To serve: 11,12
+mini-meatloaf-muffins | Meatloaf: 1-7,10 | Glaze: 8,9
+pizza-pasta-bake | Pasta and sauce: 1,2,3,5,6,9 | Topping: 4,7,8
+corn-dog-muffins | Batter: 2-9,11 | Hot dogs: 1 | To serve: 10
+pork-schnitzel-with-spaetzle | Schnitzel: 1,2,3,4,10,11 | Spaetzle: 5,6,7 | To serve: 8,9
+chicken-alfredo-bake | Pasta and chicken: 1,2,10,11 | Alfredo sauce: 3-8 | Topping: 9
+sweet-and-sour-meatballs | Meatballs: 1-4,13 | Sauce: 5-11 | To serve: 12
+tater-tot-casserole | Filling: 1-4,12 | Gravy: 5-9 | Topping: 10,11
+stuffed-shells-with-meat-sauce | Shells: 1 | Meat sauce: 2-5,11 | Filling: 6-10
+chicken-and-broccoli-rice-bake | Rice and chicken: 1-6,11 | Cheese sauce: 7-10
+beef-enchilada-casserole | Filling: 1-5 | Layers: 6,7,8 | To serve: 9,10
+lemon-chicken-orzo-soup | Soup: 1-7,11,12 | Avgolemono: 8,9 | To finish: 10
+grilled-tilapia-with-mango-salsa | Tilapia: 1-4,12,13 | Mango salsa: 5-10 | To serve: 11
+shrimp-and-broccoli-stir-fry | Stir-fry: 1-4,10 | Sauce: 5-8 | To serve: 9
+greek-turkey-meatball-bowls | Meatballs: 1-7,13 | Tzatziki: 9,10,12 | Bowls: 8,11
+chicken-pho | Broth: 1-9 | Bowls: 10 | Toppings: 11-14
+soy-ginger-tuna-steaks | Tuna and marinade: 1-6,11 | To serve: 7-10
+southwest-chicken-quinoa-salad | Chicken: 1,2,14 | Salad: 3-9,11,12 | Dressing: 10,13
+parmesan-crusted-haddock | Fish: 1,10 | Parmesan crust: 2-7 | Green beans: 8,9
+chicken-kebabs-with-herb-yogurt | Kebabs: 1-9,12,13 | Herb yogurt: 10,11
+asian-chopped-chicken-salad | Salad: 1-9 | Dressing: 10-15
+pork-souvlaki-skewers | Pork and marinade: 1-5,9,10 | Tzatziki: 6,7 | To serve: 8
+chicken-enchilada-soup | Soup: 1-9,14 | To serve: 10-13
+thai-peanut-chicken-zoodles | Chicken and vegetables: 1-4,14 | Peanut sauce: 5-11 | To finish: 12,13
+chicken-florentine-skillet | Chicken: 1,9,10 | Sauce: 2-8
+tandoori-chicken-with-kachumber-salad | Chicken and marinade: 1-9,14,15 | Kachumber salad: 10-13
+chicken-with-creamy-garlic-mushrooms | Chicken: 1,10,11 | Creamy mushrooms: 2-8 | To finish: 9
+lemon-butter-cod-with-spinach | Cod and spinach: 1,6,8,9 | Lemon butter sauce: 2-5 | To finish: 7
+bacon-cheeseburger-casserole | Casserole: 1-4,12 | Custard: 5-9 | Toppings: 10,11
+chicken-parmesan-meatballs | Meatballs: 1-6,10 | Sauce and cheese: 7,8,9
+spinach-and-feta-stuffed-pork-tenderloin | Pork: 1,8,9 | Filling: 2-7
+greek-lamb-burgers-with-feta | Burgers: 1-6,13 | Tzatziki: 7,8,9 | To serve: 10,11,12
+spinach-artichoke-stuffed-chicken | Chicken: 1,8,9,10 | Filling: 2-7
+keto-beef-and-broccoli | Beef and broccoli: 1,2,9 | Sauce: 3-7 | To finish: 8
+chicken-tikka-cauliflower-bowls | Chicken and marinade: 1-7,13 | Sauce: 8,9,10 | Cauliflower rice: 11,12
+lasagna-stuffed-peppers | Peppers and meat sauce: 1,2,3,4,8,10 | Cheese: 5,6,7 | To finish: 9
+halloumi-and-veggie-skewers | Skewers: 1-5 | Marinade: 6,7,8,10,11 | To finish: 9
+tofu-pho | Broth: 2-8,15 | Tofu and noodles: 1,9,10 | Toppings: 11-14
+vegan-lasagna-with-cashew-ricotta | Lasagna: 1,7,8,9,10,11,13,14 | Cashew ricotta: 2-6 | To finish: 12
+tofu-tikka-masala | Tofu: 1-6 | Sauce: 7-11,14,15 | To serve: 12,13
+black-bean-stuffed-sweet-potatoes | Sweet potatoes: 1,11,12 | Filling: 2-6 | Toppings: 7-10
+kung-pao-tofu | Tofu: 1,2,15 | Sauce: 3,4,5 | Stir-fry: 6-13 | To serve: 14
+mushroom-bourguignon | Bourguignon: 1-10,13,14 | Mash: 11,12
+spaghetti-with-lentil-meatballs | Lentil meatballs: 1-9,13,14 | Pasta and sauce: 10,11,12
+butternut-squash-mac-and-cheese | Pasta: 1 | Squash cheese sauce: 2-10
+tempeh-tacos-with-pineapple-salsa | Tempeh: 1-6,13,14 | Pineapple salsa: 7-10 | To serve: 11,12
+miso-ramen-with-tofu | Tofu: 1,14 | Broth: 2-7 | Bowls: 8-13
+quinoa-and-lentil-stuffed-peppers | Peppers and filling: 1-11,14,15 | Tahini drizzle: 12,13
+pork-pozole | Pozole: 1-8,13 | Toppings: 9-12
+chicken-satay-with-peanut-sauce | Chicken and marinade: 1-6,12 | Peanut sauce: 7,8,9 | To serve: 10,11
+salmon-nicoise-salad | Salad: 1-7,12 | Dressing: 8-11
+moroccan-lamb-tagine | Tagine: 1-13,17,18 | To serve: 14,15,16
+beef-rendang | Beef and coconut: 1,2,11,12,13,14,16,17 | Spice paste: 3-10 | To serve: 15
+vietnamese-caramel-pork | Pork: 1,3-8,11 | Caramel: 2 | To serve: 9,10
+grilled-pork-chops-with-peach-salsa | Pork and corn: 1-4,10,11,12 | Peach salsa: 5-9
+chicken-tamale-pie | Filling: 1-6,15 | Cornbread topping: 7-13,16 | To serve: 14
+hainanese-chicken-rice | Chicken: 1,2,4,13 | Rice: 3,5,6 | Sauces: 7-11 | To serve: 12
+bibimbap | Beef and marinade: 1-5 | Rice: 6 | Vegetables and eggs: 7-12,16,17 | Gochujang sauce: 13,14,15
+chicken-tagine-with-olives-and-lemon | Tagine: 1-11,14,15 | To serve: 12,13
+beef-bourguignon | Braise: 1-11,15,16 | Garnish: 12,13,14
+chicken-kyiv | Chicken and coating: 1,7-11 | Garlic butter: 2-6
+lake-superior-whitefish-with-lemon-caper-butter | Fish: 1,2,9,10 | Lemon caper butter: 3-6 | Sides: 7,8
+herb-crusted-rack-of-lamb | Lamb: 1,2,9,10 | Herb crust: 3-7 | Potatoes: 8
+bouillabaisse | Soup: 1-13,17,18 | Rouille toasts: 14,15,16
+chicken-supreme-with-mushroom-cream | Chicken: 1,11,12 | Mushroom cream: 2-9 | To finish: 10
+short-rib-ragu-pappardelle | Ragù: 1-11,14,15 | To serve: 12,13
+porchetta-style-pork-roast | Pork: 1,8,9,10 | Herb paste: 2-7
+pork-belly-bao-buns | Braised pork: 1-7,14 | To fill: 8-13
+lobster-ravioli-in-tomato-cream | Ravioli: 1 | Tomato cream sauce: 2-7,10 | To finish: 8,9
+venison-medallions-with-blueberry-sauce | Venison: 1,10,11 | Blueberry sauce: 2-9
+beef-burrito-freezer-pack | Filling: 1-8 | To roll: 9
+chicken-shawarma-prep-bowls | Chicken: 1-8,14,15 | Bowls: 9-13
+turkey-meatballs-with-rice-and-broccoli | Meatballs: 1-5 | Glaze: 6-9 | To pack: 10,11,12
+freezer-chicken-enchiladas | Filling: 1-5 | Enchiladas: 6,7 | To finish: 8
+gochujang-chicken-prep-bowls | Chicken and marinade: 1-7 | Bowls: 8-13
+mediterranean-chickpea-salad-jars | Salad: 1-7,11 | Dressing: 8,9,10,12,13
+individual-freezer-shepherd-s-pies | Filling: 1-9,14 | Potato topping: 10-13
+chicken-and-veggie-quinoa-prep-bowls | Chicken and vegetables: 1,3-8,11,12 | Quinoa: 2 | Tahini sauce: 9,10
+mini-freezer-chicken-pot-pies | Filling: 1-10,13 | Pastry: 11,12
+freezer-cabbage-rolls | Cabbage rolls: 1-9,13 | Sauce: 10,11,12
+szechuan-beef | Beef: 1,2,15 | Sauce: 3-6 | Stir-fry: 7-13 | To serve: 14
+honey-garlic-ribs | Ribs: 1,11 | Honey garlic sauce: 2-8 | To finish: 9,10
+canadian-chinese-lemon-chicken | Chicken and batter: 1-5,11,12 | Lemon sauce: 6,7,8 | To serve: 9,10
+calgary-style-ginger-beef | Beef and coating: 1,2,3,14 | Sauce and vegetables: 4-12 | To serve: 13
+chicken-balls-with-sweet-and-sour-sauce | Chicken balls: 1-4,11,12 | Sweet and sour sauce: 5-9 | To serve: 10
+panang-curry-chicken | Curry: 1-9,11 | To serve: 10
+lamb-vindaloo | Lamb: 1,12,14,15 | Vindaloo paste: 2-11 | To serve: 13
+carne-asada-burritos | Steak and marinade: 1-7,14,15 | Burritos: 8-13
+buffalo-chicken-pizza | Pizza: 1,6,10 | Buffalo chicken: 2,3,4 | Toppings: 5,7,8,9
+chicken-karaage | Chicken and marinade: 1-6,11 | To serve: 7-10
+chicken-doner-kebab | Chicken and marinade: 1-8,14 | To serve: 9-13
+butter-chicken-pizza | Pizza: 1,9,10,11 | Butter chicken: 2,3,12 | Sauce: 4-8
+egg-foo-young | Omelettes: 1-5,12,13 | Gravy: 6-10 | To serve: 11
+montreal-smoked-meat-sandwiches | Sandwiches: 1-4 | Coleslaw: 5-9
+peri-peri-chicken-with-rice | Chicken: 1,13,14 | Peri-peri sauce: 2-8 | Rice: 9-12
+lemon-ricotta-pancakes | Pancakes: 1-9,12 | To serve: 10,11
+pumpkin-spice-pancakes | Pancakes: 1-9,12 | To serve: 10,11
+japanese-souffle-pancakes | Pancakes: 1-8 | To serve: 9,10,11
+chocolate-waffles-with-strawberries | Waffles: 1-8,11 | To serve: 9,10
+cream-cheese-stuffed-french-toast | French toast: 1,5-9 | Filling: 2,3,4 | To serve: 10
+lumberjack-breakfast | Home fries: 4,5,11 | Eggs and meats: 1,2,3,12 | Pancakes: 6-9 | To serve: 10
+eggs-in-purgatory | Sauce and eggs: 1-5,9,10 | To serve: 6,7,8
+quiche-lorraine | Crust: 1 | Filling: 2,3,4 | Custard: 5-9
+broccoli-cheddar-quiche | Crust: 1 | Filling: 2,3,4,9 | Custard: 5-8,10
+breakfast-pizza | Pizza: 1,4,5,6,8 | Sausage and eggs: 2,3,9 | To finish: 7
+biscuits-and-sausage-gravy | Biscuits: 1-4,8 | Sausage gravy: 5,6,7
+chilaquiles-rojos | Chips: 1,12,13 | Salsa roja: 2-7 | Toppings: 8-11
+breakfast-enchiladas | Filling: 1,2,4,5,10 | Enchiladas: 3,6,7 | To serve: 8,9
+korean-egg-bread-gyeran-ppang | Batter: 1-5,9 | Filling: 6,7,8
+jianbing-chinese-breakfast-crepe | Batter: 1,2,3,12 | Fillings: 4-11
+aloo-paratha-with-yogurt | Dough: 1,11,12 | Potato filling: 2-7 | To cook and serve: 8,9,10
+rava-dosa-with-coconut-chutney | Dosa batter: 1-7,12,13,14 | Coconut chutney: 8-11
+irish-boxty-with-eggs | Boxty: 1-5,9 | To serve: 6,7,8
+keto-breakfast-casserole | Fillings: 1,5,6,7 | Custard: 2,3,4,8,9
+chaffle-breakfast-sandwiches | Chaffles: 1,2,3 | Fillings: 4,5,6
+polenta-breakfast-bowls-with-eggs | Polenta: 1-5,11 | Toppings: 6-10
+sausage-and-egg-freezer-muffins | Fillings: 1,4,5,6 | Batter: 2,3,7,8,9
+crab-cake-benedict | Crab cakes: 1-7,13,14 | Hollandaise: 10,11,12 | Poached eggs: 8,9
+bananas-foster-french-toast | French toast: 1-5 | Bananas foster sauce: 6-10
+sausage-and-spinach-breakfast-strata | Fillings: 1-4,8,9 | Custard: 5,6,7,10
+eggnog-french-toast | French toast: 1-6 | To serve: 7,8
+gingerbread-pancakes | Pancakes: 1-10,13 | To serve: 11,12
+ham-and-asparagus-quiche | Crust: 1 | Filling: 2,3,4,9 | Custard: 5-8,10
+wild-blueberry-pancakes | Pancakes: 1-9,11 | To serve: 10
+bannock-with-jam | Bannock: 1-7 | To serve: 8,9
+arepas-with-eggs-and-cheese | Arepas: 1,2,8 | Filling: 3-7
+gallo-pinto-with-eggs | Gallo pinto: 1-7,10,11 | To serve: 8,9
+swedish-pancakes-with-lingonberry | Pancakes: 1-5,8 | To serve: 6,7
+nalesniki-polish-cheese-crepes | Crepes: 1,2,3,4,10 | Cheese filling: 5-8 | To serve: 9
+breakfast-nachos | Nachos: 1-5,12 | Toppings: 6-11
+reuben-sandwiches | Sandwiches: 1-4,8 | Russian dressing: 5,6,7
+roast-beef-and-horseradish-sandwiches | Sandwiches: 1,5-9 | Horseradish sauce: 2,3,4
+falafel-pitas-with-tahini-slaw | Pitas: 1,2,8-11 | Tahini sauce: 5,6,7,12 | Slaw: 3,4
+chicken-tikka-wraps | Chicken and marinade: 1,2,3,12 | Raita: 6,7,9 | Wraps: 4,5,8,10,11
+thai-peanut-chicken-wraps | Wraps: 1,7-12 | Peanut sauce: 2-6
+pulled-pork-sandwiches-with-slaw | Sandwiches: 1,2,3,8 | Slaw: 4-7,9
+fried-fish-sandwiches | Fish and batter: 1-4,10,11 | To build: 5-9
+shrimp-po-boys | Shrimp: 1-5,13 | Remoulade: 10,11,12 | To build: 6-9
+lemongrass-tofu-banh-mi | Tofu and marinade: 1-5,16,17 | Quick pickles: 6-9 | To build: 10-15
+cloud-bread-turkey-sandwiches | Cloud bread: 1,2,3,9 | Fillings: 4-8
+rice-paper-chicken-rolls | Rolls: 1-8 | Dipping sauce: 9-13
+chicken-waldorf-salad | Salad: 1-5,9,10 | Dressing: 6,7,8
+chopped-italian-salad | Salad: 1-9 | Dressing: 10-14
+grilled-halloumi-salad | Salad: 1-7 | Dressing: 8-11
+fattoush | Salad: 1-8 | Dressing: 9-14
+taco-salad | Taco beef: 1,2 | Salad: 3-9 | Dressing: 10,11,12
+thai-beef-salad | Steak: 1,14 | Dressing: 2-6 | Salad: 7-13
+panzanella | Salad: 1-7 | Dressing: 8-11
+lentil-feta-salad | Salad: 1-7 | Dressing: 8-12
+strawberry-spinach-salad-with-chicken | Chicken: 1 | Salad: 2-6 | Dressing: 7-11
+sesame-ginger-salmon-salad | Salmon: 1 | Salad: 2-7,13 | Dressing: 8-12,14
+black-bean-and-corn-salad | Salad: 1-8 | Dressing: 9-12
+roasted-beet-and-goat-cheese-salad | Salad: 1-5 | Dressing: 6-11
+harvest-salad-with-apples-and-pecans | Salad: 1-4,7 | Candied pecans: 5,6 | Dressing: 8-11
+shrimp-louie-salad | Salad: 1-7 | Louie dressing: 8-12
+quinoa-power-salad | Salad: 1-8 | Dressing: 9-13
+german-potato-and-bacon-salad | Potatoes and bacon: 1,2,3,8 | Dressing: 4,5,6,7,9
+smoked-trout-salad | Salad: 1-6 | Dressing: 7-11
+italian-wedding-soup | Meatballs: 1-6,14 | Soup: 7-13
+wonton-soup | Wontons: 1-7,11 | Broth: 8,9,10
+spicy-tuna-poke-bowls | Tuna: 1,2,3 | Rice: 7,8,9 | Spicy mayo: 4,5 | Bowls: 6,10-14
+sushi-burritos | Sushi rice: 1,2,3,14 | Fillings: 4-6,9-12 | Spicy mayo: 7,8 | To serve: 13
+bulgogi-tofu-bowls | Tofu and marinade: 1-8,15 | Bowls: 9-14
+greek-orzo-salad-jars | Salad: 1-8 | Dressing: 9-13
+taco-pasta-salad | Salad: 1-9,13 | Dressing: 10,11,12
+tuna-pasta-salad | Salad: 1,2,6-11 | Dressing: 3,4,5,12
+lahmacun-turkish-flatbread | Dough: 1 | Lamb topping: 2-11,14 | To serve: 12,13
+beef-empanadas | Filling: 1-9,13 | To fill and bake: 10,12 | To serve: 11
+cornish-pasties | Pastry: 1,2,3 | Filling: 4-7,9 | Egg wash: 8
+finnish-meat-pies-lihapiirakka | Dough: 1-5 | Filling: 6-10,12 | To fry: 11
+jamaican-beef-patties | Pastry: 1-5 | Filling: 6-14,16 | Egg wash: 15
+spanakopita | Phyllo: 1,10,11 | Filling: 2-9,12
+sausage-rolls | Filling: 2-6,9 | Pastry: 1,7,8
+salmon-cakes-with-lemon-aioli | Salmon cakes: 1-8,12,13 | Lemon aioli: 9,10 | To serve: 11
+hot-turkey-sandwich-with-gravy | Sandwich: 1,2 | Gravy: 3-6,9 | To serve: 7,8
+diner-style-hot-chicken-sandwich | Sandwich: 1,2 | Gravy: 3-6,9 | To serve: 7,8
+chicken-vermicelli-bowls-bun-ga | Chicken and marinade: 1-5,14 | Nuoc cham: 11,12 | Bowls: 6-10,13
+spam-musubi | Rice: 2,3,9 | Spam and glaze: 1,4,5,6 | To wrap: 7,8
+gimbap | Rice: 1,2,13 | Beef: 4,5,6 | Fillings: 3,7-12
+mushroom-shawarma-wraps | Mushrooms: 1-8,14,15 | Tahini sauce: 9 | Wraps: 10-13
+farro-bowls-with-roasted-veg | Bowls: 1-6,10,11,12 | Dressing: 7,8,9
+mediterranean-couscous-salad | Salad: 1-9 | Dressing: 10,11,12
+bbq-chicken-salad | Chicken: 1,2,11,12 | Salad: 3-8,10 | Dressing: 9
+tantanmen-ramen | Pork: 1-5,14 | Broth: 6,7,8,9 | Bowls: 10-13
+laksa | Broth: 2-6,13 | Shrimp and noodles: 1,7,8,10 | Toppings: 9,11,12
+dan-dan-noodles | Pork: 1,2,3,15 | Sauce: 5-11 | Noodles: 4,12,13,14
+zha-jiang-mian | Sauce: 1-8,13 | Noodles and toppings: 9-12
+cold-soba-with-dipping-sauce | Noodles: 1,9,10 | Dipping sauce: 2-5 | To serve: 6,7,8
+buffalo-cauliflower-wraps | Cauliflower: 1-4,12 | Buffalo sauce: 5,6 | Wraps: 7-11
+tempeh-blt | Tempeh and marinade: 1-5,10 | To build: 6-9
+tandoori-chicken-naan-wraps | Chicken and marinade: 1-5,12 | Mint sauce: 9 | Wraps: 6,7,8,10,11
+japanese-egg-sando | Egg filling: 1-4,7 | Bread: 5,6
+hawaiian-pork-chops | Pork chops: 1,10,11 | Pineapple sauce: 2-7 | To serve: 8,9
+honey-mustard-salmon | Salmon and beans: 1,6,7,8,9 | Glaze: 2-5
+pork-and-snow-pea-stir-fry | Stir-fry: 1-6,12 | Sauce: 7-10 | To serve: 11
+gochujang-pork-stir-fry | Pork and marinade: 1-7 | Stir-fry: 8,9,10,13 | To serve: 11,12
+blackened-chicken-alfredo | Chicken and pasta: 1,2,3,9,10 | Alfredo sauce: 4-7 | To finish: 8
+hoisin-glazed-salmon | Salmon and broccoli: 1,7,11 | Hoisin glaze: 2-6 | To serve: 8,9,10
+firecracker-chicken | Chicken: 1,2,3,11,12 | Firecracker sauce: 4-8 | To serve: 9,10
+baked-bbq-drumsticks | Drumsticks: 1,8,9 | Spice rub: 2-5 | To glaze and serve: 6,7
+pasta-with-peas-and-ham | Pasta: 1,2,3,10 | Sauce: 4-9
+zucchini-fritters-with-yogurt-sauce | Fritters: 1-7,11,12 | Yogurt sauce: 8,9,10
+sardine-pasta-with-lemon-and-breadcrumbs | Pasta and sauce: 1-6,8,9,10 | Crispy crumbs: 7
+homemade-potato-gnocchi-in-marinara | Gnocchi: 1,2,3,7 | To serve: 4,5,6
+yu-xiang-eggplant-with-pork | Eggplant and pork: 1,2,12 | Sauce: 3-9 | To serve: 10,11
+chicken-pot-pie-soup | Soup: 1-11,13 | Pastry topping: 12
+cheeseburger-pie | Filling: 1-6,11 | Batter: 7-10
+soft-chicken-tacos-with-corn-salsa | Chicken: 1-4,13,14 | Corn salsa: 6-10 | To serve: 5,11,12
+baked-mac-and-cheese-with-crispy-topping | Pasta: 1 | Cheese sauce: 2-8,11 | Topping: 9,10
+chicken-noodle-casserole | Noodles and chicken: 1,2,10 | Sauce: 3-9,11,13 | Topping: 12
+sweet-and-sour-chicken | Chicken: 1,2,3,13,14 | Sauce and vegetables: 4-11 | To serve: 12
+meatball-stroganoff | Meatballs and noodles: 1,2 | Sauce: 3-11,13 | To finish: 12
+french-bread-pizza | Bread: 1 | Garlic butter: 2,3 | Toppings: 4-7
+classic-chicken-cordon-bleu | Chicken: 1-6,11 | Dijon cream sauce: 7-10
+bbq-pork-ribs | Ribs: 1 | Dry rub: 2-7,10 | Glaze: 8,9
+spaghetti-pie | Spaghetti crust: 1-4 | Filling: 5-9
+cheesy-chicken-and-rice-burritos | Filling: 1-6 | To roll and crisp: 7,9 | To serve: 8
+pierogi-lasagna | Potato filling: 2,3,4,9,10 | Onions: 5,6 | Layers: 1,7,8
+chicken-and-mushroom-crepes | Crepes: 1,2,3,4 | Filling: 5-13
+cheesy-ham-and-potato-casserole | Potatoes and ham: 1,2,3,9 | Cheese sauce: 4-8,10
+white-chicken-chili | Chili: 1-10,14,15 | To serve: 11,12,13
+taco-pizza | Pizza: 1,4,5,6 | Taco beef: 2,3 | Toppings: 7-10
+asian-turkey-meatball-soup | Meatballs: 1-6 | Soup: 7-12
+grilled-chicken-with-strawberry-salsa | Chicken and marinade: 1,2,3,10,11 | Strawberry salsa: 4-8 | To serve: 9
+ginger-scallion-steamed-fish | Fish: 1 | Ginger scallion sauce: 2-6,9 | To serve: 7,8
+shish-tawook | Chicken and marinade: 1-7,10,11 | Skewers: 8,9
+turkey-burger-bowls | Turkey patties: 1,2,3,14 | Bowls: 4-9,13 | Burger sauce: 10,11,12
+five-spice-pork-tenderloin | Pork and marinade: 1-6 | To serve: 7-10
+teriyaki-chicken-lettuce-wraps | Filling: 1,7,8,12 | Teriyaki glaze: 2-6 | To serve: 9,10,11
+lemongrass-chicken-skewers | Chicken and marinade: 1-8,12 | To serve: 9,10,11
+cauliflower-topped-shepherd-s-pie | Filling: 1-9,13,14 | Cauliflower mash: 10,11,12
+keto-meatloaf | Meatloaf: 1-8,11 | Glaze: 9,10
+chicken-thighs-with-pesto-cream | Chicken: 1,9,10 | Pesto cream: 2-8
+keto-pizza-casserole | Base: 3,4,5 | Toppings: 1,2,6-10
+beef-kebabs-with-chimichurri | Kebabs: 1-4,10,11 | Chimichurri: 5-9
+coconut-curry-shrimp-over-greens | Shrimp: 1,11 | Curry sauce: 2-7 | To serve: 8,9,10
+cheese-shell-chicken-enchiladas | Cheese shells: 1 | Filling: 2,3,5 | To bake: 4,6 | To serve: 7,8
+grilled-salmon-with-avocado-salsa | Salmon: 1,2,3,10,11 | Avocado salsa: 4-9
+meatza-meat-crust-pizza | Meat crust: 1-5,11 | Toppings: 6-10
+cabbage-rolls-with-cauliflower-rice | Cabbage rolls: 1-9,12 | Sauce: 10,11
+keto-chicken-marsala | Chicken: 1,10,11 | Marsala sauce: 2-8 | To finish: 9
+caprese-stuffed-chicken | Chicken: 1,6-9 | Filling: 2,3,4 | To finish: 5
+vegan-enchiladas-verdes | Filling: 2-6,12,13 | Cashew crema: 8,9 | Enchiladas: 1,7 | To serve: 10,11
+chickpea-pot-pie | Filling: 1-12,14 | Topping: 13
+three-bean-vegan-chili | Chili: 1-12,15,16 | To serve: 13,14
+seitan-gyros | Seitan and marinade: 1-7,14,15 | Tzatziki: 9,10,11 | To serve: 8,12,13
+stuffed-portobello-mushrooms | Mushrooms: 1,10,11 | Filling: 2-8 | To finish: 9
+general-tso-s-tofu | Tofu: 1,2,13 | Sauce: 3-9 | To serve: 10,11,12
+mushroom-al-pastor-tacos | Mushrooms: 1,4,13,14 | Al pastor marinade: 2,3,5-8 | Tacos: 9-12
+vegetable-korma-cashew-cream | Korma: 2-13,16,17 | Cashew cream: 1 | To serve: 14,15
+west-african-peanut-stew | Stew: 1-13,16,17 | To serve: 14,15
+gnocchi-with-vegan-pesto-and-peas | Gnocchi: 1,7,8 | Pesto: 2-6,9,10
+korean-bbq-short-ribs-galbi | Ribs and marinade: 1-9 | To serve: 10-13
+lamb-kleftiko | Lamb and marinade: 1,6-12 | Vegetables: 2-5
+brazilian-picanha-steak | Steak: 1,2,3 | Vinaigrette salsa: 4-9 | To serve: 10,11
+bun-cha-grilled-pork-and-noodles | Pork and marinade: 1-6,14 | Dipping broth: 7,8,9 | Bowls: 10-13
+turmeric-chicken-with-coconut-rice | Chicken and marinade: 1-6,11,12 | Coconut rice: 7,8 | To serve: 9,10
+pernil-puerto-rican-roast-pork | Pork: 1 | Marinade: 2-9
+pollo-asado | Chicken and marinade: 1-7,11,12 | To serve: 8,9,10
+escovitch-fish | Fish: 1,2,3,11,12 | Escovitch pickle: 4-10
+shrimp-creole | Creole sauce: 2-11,14,15 | Shrimp: 1 | To serve: 12,13
+saffron-risotto-with-seared-shrimp | Risotto: 1-8,13 | Shrimp: 9,10,11,12
+thai-basil-pork-with-fried-egg | Pork: 1-4,9,12 | Sauce: 5-8 | To serve: 10,11
+greek-sheet-pan-chicken-and-potatoes | Chicken and potatoes: 1,2,3,10,11 | Lemon marinade: 4-7 | To finish: 8,9
+lamb-biryani | Lamb marinade: 1-7 | Rice: 9-14 | Layers: 8,15,16,17,18
+jollof-rice-with-chicken | Chicken: 1 | Pepper base: 3-8 | Rice: 2,9-15
+chicken-francaise | Chicken: 1-4,11,12 | Lemon sauce: 5-9 | To serve: 10
+maple-glazed-arctic-char | Fish: 1,10 | Maple glaze: 2-6 | Sides: 7,8,9
+pork-medallions-with-cider-cream | Pork: 1,10,11 | Cider cream: 2-9
+steak-diane | Steak: 1,12,13 | Diane sauce: 2-10 | To finish: 11
+lobster-thermidor | Lobster: 1,13,14 | Thermidor sauce: 2-9,12 | Topping: 10,11
+crab-cakes-with-remoulade | Crab cakes: 1-9,14,16 | Remoulade: 10-13 | To serve: 15
+sea-bass-with-lemon-herb-butter | Fish: 1,10,11 | Lemon herb butter: 2-7 | Sides: 8,9
+eggplant-involtini | Eggplant: 1,10,11 | Filling: 2-7,9 | Sauce: 8
+duck-a-l-orange | Duck: 1,10 | Orange sauce: 2-9
+instant-pot-pot-roast | Pot roast: 1-9,11,12 | Gravy: 10
+freezer-lasagna | Meat sauce: 2-5,10,12 | Cheese filling: 6-9,11 | Noodles: 1
+chicken-and-black-bean-freezer-burritos | Filling: 1-7,9,10 | To roll: 8
+teriyaki-beef-prep-bowls | Beef: 1,12 | Teriyaki sauce: 2-7 | Bowls: 8-11
+ground-turkey-and-veggie-prep-boxes | Roasted vegetables: 2-5,13,14 | Turkey: 1,6,7 | Sauce: 8-11 | To finish: 12
+vegan-freezer-burritos | Filling: 1-9,11-14 | To roll: 10
+homemade-freezer-perogies | Dough: 1-4 | Filling: 5,6,7,10 | To serve: 8,9
+lemon-herb-chicken-and-couscous-prep | Chicken and marinade: 1-4,11,12 | Couscous salad: 5-10
+takeout-style-crispy-beef | Beef: 1,2,3,13 | Sauce: 4-10 | To serve: 11,12
+sesame-chicken | Chicken: 1,2,3,13 | Sesame sauce: 4-9 | To serve: 10,11,12
+cashew-chicken | Stir-fry: 1-8,14 | Sauce: 9-12 | To serve: 13
+bourbon-street-chicken | Chicken: 1,13 | Bourbon glaze: 2-10 | To serve: 11,12
+chicago-deep-dish-pizza | Dough: 1-6,13,14 | Sauce: 9,10,11 | Fillings: 7,8,12
+detroit-style-pizza | Dough: 1,2,3,9,10 | Toppings: 4,5 | Sauce: 6,7,8
+mandarin-chicken | Chicken: 1,2,3,13 | Mandarin sauce: 4-10 | To serve: 11,12
+baja-fish-tacos | Fish and batter: 1-4,12,13 | Chipotle sauce: 7,8,9 | Tacos: 5,6,10,11
+food-court-teriyaki-chicken | Chicken: 1,12 | Teriyaki sauce: 2-7 | To serve: 8-11
+tteokbokki-spicy-rice-cakes | Rice cakes: 1,2,10 | Sauce: 3-8 | To finish: 9,11
+paneer-butter-masala | Sauce: 2-13,15 | Paneer: 1 | To serve: 14
+moussaka | Eggplant: 1,17 | Meat sauce: 2-10,18 | Béchamel: 11-16
+double-decker-special-sauce-burgers | Burgers: 1-6,12 | Special sauce: 7-11
+rotisserie-style-chicken-with-dipping-sauce | Chicken: 1-6,13,14 | Dipping sauce: 7,8,9 | Sides: 10,11,12
+orange-beef | Beef: 1,2,3,13 | Orange sauce: 4-10 | To serve: 11,12
+tzatziki-and-pita-chips | Tzatziki: 1-5,9 | Pita chips: 6,7,8
+mango-salsa-with-plantain-chips | Mango salsa: 1-6 | Plantain chips: 7,8,9
+buffalo-cauliflower-bites | Cauliflower: 1-5,10 | Buffalo sauce: 6,7 | To serve: 8,9
+cocktail-meatballs | Meatballs: 1-6,9 | Sauce: 7,8
+stuffed-mushrooms | Mushrooms: 1,8 | Filling: 2-7,9
+mini-egg-rolls | Filling: 1-8 | To roll and fry: 9,11 | To serve: 10
+vegetable-samosas | Pastry: 1,2,3 | Potato filling: 4-13,16 | To fry and serve: 14,15
+korean-corn-dogs | Corn dogs: 1,2,11 | Batter: 3-7,12 | Coating: 8,9 | To serve: 10
+crispy-wontons-with-sweet-chili | Filling: 1-6 | To fold and fry: 7,9 | To serve: 8
+fried-cheese-curds | Curds: 1,8 | Batter: 2-6,9 | To serve: 7
+beer-free-battered-onion-rings | Onion rings: 1,8 | Batter: 2-6,9 | To serve: 7
+tomato-bruschetta | Topping: 1-5,7,8 | Toasts: 6
+chicken-satay-bites | Chicken and marinade: 1-6 | Peanut sauce: 7,8,9 | To serve: 10
+spanakopita-triangles | Filling: 2-8 | Phyllo: 1,9
+homemade-soft-pretzels | Dough: 1-5,9 | Baking soda bath: 6 | Topping: 7,8 | To serve: 10
+garlic-knots | Knots: 1 | Garlic butter: 2-5,7 | To serve: 6
+pulla-finnish-cardamom-bread | Dough: 1-7,9 | Topping: 8
+hot-cross-buns | Dough: 1-10,13 | Crosses: 11 | Glaze: 12
+lemon-poppy-seed-loaf | Loaf: 1-8,10 | Glaze: 9
+bruschetta-bar | Toasts: 1,2,12,13 | Tomato basil: 3,4 | Ricotta and honey: 5,6 | Mushroom: 7,8 | Caprese: 9,10,11
+tortilla-pinwheel-platter | Spread: 2,3 | Pinwheels: 1,4-8
+crescent-veggie-pizza | Crust: 1 | Ranch spread: 2,3,4 | Toppings: 5-10
+hot-wing-platter | Wings: 1,2,8 | Buffalo sauce: 3,4 | To serve: 5,6,7
+cowboy-caviar | Salad: 1-8 | Dressing: 9-12,14,15 | To serve: 13
+mini-crab-cakes | Crab cakes: 1-8,12,13 | Sauce: 9,10,11
+pork-potstickers | Filling: 1-7,13 | To fold and cook: 8,11,12 | Dipping sauce: 9,10
+vegetable-gyoza | Filling: 1-9 | To fold and cook: 10,12,13 | Dipping sauce: 11
+shrimp-tempura-bites | Shrimp: 1,9 | Batter: 2-5 | Dipping sauce: 6,7,8
+chicken-wonton-cups | Cups: 1,9 | Filling: 2-8
+mini-shepherd-s-pie-bites | Pastry cups: 1 | Filling: 2-8,11 | Topping: 9,10
+falafel-bites-with-tahini | Falafel: 1-8,11,12 | Tahini sauce: 9,10
+popcorn-chicken | Chicken: 1,2,9,10 | Coating: 3-7 | To serve: 8
+scallion-pancake-wedges | Pancakes: 1-6,10 | Dipping sauce: 7,8,9
+takoyaki | Batter: 1-4,12 | Fillings: 5-8 | Toppings: 9,10,11
+mini-tourtiere-bites | Pastry cups: 1,12 | Filling: 2-11,13
+vegetable-tempura | Vegetables: 1-5,11 | Batter: 6,7,8 | Dipping sauce: 9,10
+dolmas-stuffed-grape-leaves | Filling: 2-7,11 | To roll and cook: 1,8,9,10
+sweet-and-sour-chicken-bites | Chicken: 1,2,3,10 | Sweet and sour sauce: 4-8 | To finish: 9
+cranberry-orange-scones | Scones: 1-8,11 | Orange glaze: 9,10
+coffee-cake-muffins | Muffins: 1-8,13 | Streusel: 9-12
+carrot-cake-muffins | Muffins: 1-13,16 | Cream cheese topping: 14,15
+lemon-blueberry-muffins | Muffins: 1-8,10 | Lemon glaze: 9
+maple-oat-scones | Scones: 1-8,11 | Maple glaze: 9,10
+cucumber-tomato-feta-cups | Cups: 1 | Filling: 2-8
+tuna-cucumber-boats | Boats: 1 | Tuna filling: 2-8
+homemade-maki-platter | Sushi rice: 1,2,3,16 | Fillings: 4-9 | Spicy mayo: 10,11 | To serve: 12-15
+tea-sandwich-platter | Bread: 1,2 | Cucumber: 3,4,5 | Egg salad: 6,7,11 | Salmon and ham: 8,9,10
+poutine-bar | Fries: 1,11 | Gravy: 3,4,5,6,12 | Toppings: 2,7-10
+sugar-cookies-with-icing | Cookies: 1-6,11 | Icing: 7-10
+gingerbread-cookies | Cookies: 1-9,12 | Royal icing: 10,11
+thumbprint-jam-cookies | Cookies: 1-5,7 | Filling: 6
+almond-crescent-cookies | Cookies: 1-6,8 | Coating: 7
+french-macarons | Shells: 1-6 | Buttercream: 7,8,9
+butter-tarts | Pastry: 1,2,3,11 | Filling: 4-10
+pumpkin-pie | Pastry: 1,2,3 | Filling: 4-11,13 | To serve: 12
+classic-apple-pie | Pastry: 1,2,3,11 | Filling: 4-9 | Egg wash: 10
+wild-blueberry-pie | Pastry: 1,2,3,10 | Filling: 4-8 | Egg wash: 9
+sugar-pie-tarte-au-sucre | Pastry: 1,2,3 | Filling: 4-10
+pecan-pie | Pastry: 1,2,3 | Filling: 4-10
+lemon-meringue-pie | Crust: 1,2,3,12 | Lemon filling: 4-9 | Meringue: 10,11
+key-lime-pie | Crust: 1,2,3 | Filling: 4-7 | To serve: 8
+strawberry-rhubarb-pie | Pastry: 1,2,3,10 | Filling: 4-8 | Egg wash: 9
+chocolate-cream-pie | Crust: 1,2 | Chocolate custard: 3-10,13 | Whipped cream: 11,12
+banana-cream-pie | Crust: 1,2,3 | Custard: 4-8,12 | Layers: 9 | Whipped cream: 10,11
+cherry-pie | Pastry: 1,2,3,10 | Filling: 4-8 | Egg wash: 9
+saskatoon-berry-pie | Pastry: 1,2,3,9 | Filling: 4-7 | Egg wash: 8
+french-apple-tart | Tart: 1-4,6 | Glaze: 5
+fresh-fruit-tart | Sweet pastry: 1-4,13 | Pastry cream: 5-10 | Topping: 11,12
+portuguese-custard-tarts-pasteis-de-nata | Shells: 1 | Syrup: 4,5,6,7 | Custard: 2,3,8,9 | To serve: 10
+mincemeat-tarts | Pastry: 1,2,3,9 | Filling: 4,5,6 | To finish: 7,8
+nanaimo-bars | Base: 1-7 | Filling: 8-11 | Topping: 12,13
+lemon-bars | Crust: 1,2,3,9 | Filling: 4-7 | To finish: 8
+date-squares-matrimonial-cake | Date filling: 1,2,3 | Oat crumb: 4-9
+magic-cookie-bars | Base: 1,2 | Layers: 3-7
+millionaire-s-shortbread | Shortbread: 1,2,3 | Caramel: 4-7 | Topping: 8,9
+raspberry-oat-crumble-bars | Oat crumb: 1-5,10 | Raspberry filling: 6-9
+pumpkin-cheesecake-bars | Crust: 1,2 | Filling: 3-8
+cheesecake-brownies | Brownie: 1-6,10 | Cheesecake swirl: 7,8,9
+vegan-peanut-butter-chocolate-bars | Base: 1-5 | Topping: 6,7
+classic-chocolate-layer-cake | Cake: 1-10,15 | Frosting: 11-14
+carrot-cake-with-cream-cheese-frosting | Cake: 1-11,16 | Frosting: 12-15
+new-york-cheesecake | Crust: 1,2,3 | Filling: 4-10
+vanilla-birthday-cupcakes | Cupcakes: 1-7,12 | Frosting: 8-11
+red-velvet-cupcakes | Cupcakes: 1-10,14 | Frosting: 11,12,13
+lemon-drizzle-cake | Cake: 1-6,9 | Lemon drizzle: 7,8
+pineapple-upside-down-cake | Topping: 1-4 | Cake: 5-12
+black-forest-cake | Cake: 1-8,15 | Cherry filling: 9,10 | Whipped cream: 11,12 | To decorate: 13,14
+tres-leches-cake | Sponge: 1-6,12 | Three-milk soak: 7,8 | Topping: 9,10,11
+angel-food-cake-with-berries | Cake: 1-6,9 | To serve: 7,8
+boston-cream-pie | Cake: 1-7,14 | Pastry cream: 8-11 | Chocolate glaze: 12,13
+coffee-cake-with-streusel | Streusel: 1-4 | Cake: 5-13
+gingerbread-cake | Cake: 1-10,12 | To serve: 11
+buche-de-noel-yule-log | Sponge: 1-6,11 | Cream filling: 7,8 | Ganache: 9,10
+vegan-chocolate-cake | Cake: 1-8,11 | Ganache: 9,10
+japanese-cotton-cheesecake | Cheese batter: 1-7 | Meringue: 8,9,10
+strawberry-shortcake | Biscuits: 1-5,10 | Strawberries: 6,7 | Whipped cream: 8,9
+banana-cake-with-brown-butter-frosting | Cake: 1-8,12 | Brown butter frosting: 9,10,11
+lava-cakes | Cakes: 1-7,9 | To serve: 8
+tiramisu | Cream: 1-4 | Dip: 5,6 | Layer: 7,8
+creme-brulee | Custard: 1-4,6 | Topping: 5
+bread-pudding | Pudding: 1-9,11 | To serve: 10
+mango-sticky-rice | Rice and sauce: 1,2,3,5,7 | To serve: 4,6
+panna-cotta-with-berry-compote | Panna cotta: 1-5 | Berry compote: 6-8
+banana-pudding | Custard: 1-6,11 | Layers: 7,8 | Topping: 9,10
+sticky-toffee-pudding | Pudding: 1-9,13 | Toffee sauce: 10-12
+pouding-chomeur | Syrup: 1-3 | Batter: 4-10
+flan | Caramel: 1,2 | Custard: 3-7
+chia-seed-pudding-parfaits | Chia pudding: 1-4 | Layers: 5-7
+trifle | Cake: 1-3 | Custard: 5-9 | Fruit and cream: 4,10,11
+ice-cream-cake | Crunch: 1,2 | Ice cream: 3,4,5 | Topping: 6,7,8
+peanut-butter-ice-cream-pie | Crust: 1,2 | Filling: 3,4,5 | To serve: 6
+apple-crisp | Fruit: 1-5 | Topping: 6-9,11 | To serve: 10
+wild-blueberry-cobbler | Fruit: 1-4 | Biscuit: 5-10
+baked-cinnamon-apples | Apples: 1,8 | Filling: 2-7
+peach-cobbler | Peaches: 1-4 | Batter: 5-10
+strawberry-rhubarb-crumble | Fruit: 1-4 | Crumble: 5-10
+berry-pavlova | Meringue: 1-5 | Topping: 6-9
+apple-dumplings | Pastry: 1,2,3,11 | Filling: 4-7 | Syrup: 8-10
+saskatoon-berry-crumble | Fruit: 1-4 | Crumble: 5-10
+cake-pops | Cake balls: 1,2 | Coating: 3-6
+turtles-pecan-caramel-clusters | Clusters: 1,2,3 | Chocolate: 4,5
+rum-free-rum-balls | Balls: 1-7 | Coating: 8
+cinnamon-rolls | Dough: 1-6,13 | Filling: 7-9 | Icing: 10-12
+thunder-bay-persians | Dough: 1-7,13 | Frying: 8 | Pink icing: 9-12
+churros-with-chocolate-sauce | Dough: 1-6,11 | Frying and coating: 7,8 | Chocolate sauce: 9,10
+beavertail-style-fried-dough | Dough: 1-8,12 | Frying: 9 | Topping: 10,11
+baked-glazed-doughnuts | Doughnuts: 1-8,12 | Glaze: 9-11
+apple-fritters | Batter: 1-8,13 | Frying: 9 | Glaze: 10-12
+chocolate-eclairs | Choux pastry: 1-4,12 | Pastry cream: 5-9 | Glaze: 10,11
+baklava | Pastry: 1,2 | Nut filling: 3-5 | Syrup: 6-9
+danish-pastries | Pastry: 1,8 | Filling: 2-7 | Glaze: 9,10
+apple-turnovers | Pastry: 1,8,9 | Filling: 2-7
+cannoli | Filling: 1-5 | Shells: 6-8
+beignets | Dough: 1-7,10 | Frying: 8 | Dusting: 9
+paczki-polish-doughnuts | Dough: 1-8,12 | Frying: 9 | Filling and topping: 10,11
+funnel-cakes | Batter: 1-6,10 | Frying: 7 | Topping: 8,9
+sopapillas-with-honey | Dough: 1-4,8 | Frying: 5 | To serve: 6,7
+gulab-jamun | Dough: 1-5 | Syrup: 6-9 | Frying: 10 | Garnish: 11
+finnish-cinnamon-buns-korvapuusti | Dough: 1-7,13 | Filling: 8-10 | Topping: 11,12
+mochi-with-red-bean | Dough: 1-3,5 | Filling: 4
+kringle | Pastry: 1-3,8,12 | Filling: 4-7 | Glaze: 9-11
+mexican-wedding-cookies | Dough: 1-5,7 | Coating: 6
+chocolate-hazelnut-rugelach | Dough: 1-3,8 | Filling: 4,5 | Topping: 6,7
+lemon-crinkle-cookies | Dough: 1-7,9 | Coating: 8
+maple-leaf-cream-cookies | Cookies: 1-5,10 | Filling: 6-9
+chocolate-crinkle-cookies | Dough: 1-7,9 | Coating: 8
+linzer-cookies | Cookies: 1-7,10 | Filling: 8,9
+pfeffernusse | Dough: 1-12,14 | Coating: 13
+alfajores | Cookies: 1-8,12 | Filling and finish: 9,10,11
+lemon-tart | Pastry: 1-4,9 | Filling: 5-8
+chocolate-ganache-tart | Crust: 1,2 | Ganache: 3-6 | Topping: 7,8
+bakewell-tart | Pastry: 1-4,12 | Filling: 5-11
+peach-pie | Pastry: 1,2,3,9,10 | Filling: 4-8
+raspberry-pie | Pastry: 1,2,3,8,9 | Filling: 4-7
+blueberry-hand-pies | Pastry: 1,2,3,8,11 | Filling: 4-7 | Glaze: 9,10
+mixed-berry-galette | Pastry: 1,2,3,8,9,10 | Filling: 4-7
+plum-galette | Pastry: 1,2,3,9,10 | Filling: 4-8
+coconut-cream-pie | Crust: 1,2 | Custard: 3-9,12 | Topping: 10,11
+sweet-potato-pie | Pastry: 1,2,3,12 | Filling: 4-11
+tarte-tatin | Caramel apples: 1-4,7 | Pastry: 5 | To serve: 6
+mississippi-mud-pie | Crust: 1,2 | Brownie layer: 3-7 | Pudding and topping: 8-10
+pear-frangipane-tart | Pastry: 1-4,12 | Frangipane: 5-9 | Fruit and glaze: 10,11
+rhubarb-custard-pie | Pastry: 1,2,3,10 | Filling: 4-9
+salted-caramel-brownies | Brownies: 1-7,10 | Caramel swirl: 8,9
+s-mores-bars | Base: 1-4,7 | Topping: 5,6
+pumpkin-spice-bars | Bars: 1-8,12 | Frosting: 9-11
+lemon-blueberry-bars | Crust: 1-3,9 | Filling: 4-8
+oatmeal-fudge-bars | Oat dough: 1-7,11 | Fudge: 8-10
+apple-pie-bars | Base: 1-3,11 | Apples: 4-8 | Glaze: 9,10
+saskatoon-berry-squares | Crumb: 1-5,10 | Filling: 6-9
+butter-tart-squares | Base: 1-3,11 | Filling: 4-10
+lemon-blueberry-bundt-cake | Cake: 1-9,11 | Glaze: 10
+hummingbird-cake | Cake: 1-10,14 | Frosting: 11-13
+coconut-layer-cake | Cake: 1-8,13 | Frosting: 9-12
+funfetti-birthday-cake | Cake: 1-8,12 | Frosting: 9-11
+german-chocolate-cake | Cake: 1-9,16 | Frosting: 10-15
+opera-cake | Sponge: 1-7 | Coffee syrup: 8,9 | Buttercream: 10,11,12 | Ganache: 13,14
+matcha-swiss-roll | Sponge: 1-6 | Filling: 7-9
+spice-cake-with-maple-frosting | Cake: 1-11,16 | Frosting: 12-15
+victoria-sponge | Sponge: 1-7 | Filling: 8-10
+mango-mousse-cake | Base: 1,2 | Mousse: 3-8 | Glaze: 9,10
+vegan-carrot-cake | Cake: 1-12,16 | Frosting: 13-15
+chocolate-peanut-butter-cupcakes | Cupcakes: 1-8,14 | Frosting: 9-13
+pumpkin-roll | Cake: 1-7,12 | Filling: 8-11
+blueberry-buckle | Cake: 1-8,13 | Streusel: 9-12
+butterscotch-pudding | Pudding: 1-6,8 | To serve: 7
+lemon-curd-mousse | Lemon curd: 1-4 | Mousse: 5 | To serve: 6
+steamed-christmas-pudding | Pudding: 1-14 | To serve: 15
+maple-walnut-ice-cream | Ice cream: 1-4,7 | Candied walnuts: 5,6
+mango-sorbet | Sorbet: 1,4,5 | Syrup: 2,3
+neapolitan-ice-cream-bars | Base: 1,2 | Ice cream: 3-6
+frozen-key-lime-bars | Crust: 1,2 | Filling: 3-5 | Topping: 6
+pear-crisp | Fruit: 1-5 | Topping: 6-11
+mixed-berry-crisp | Fruit: 1-4 | Topping: 5-10
+watermelon-fruit-pizza | Base: 1 | Yogurt spread: 2,3 | Toppings: 4-7
+caramelized-banana-splits | Caramelized bananas: 1-3 | To build: 4-9
+rhubarb-fool | Compote: 1-3 | Cream: 4-6
+spiced-apple-galette | Pastry: 1,2,3,10,11 | Filling: 4-9
+homemade-marshmallows | Gelatin: 1,2 | Syrup: 3-6,9 | Coating: 7,8
+chocolate-truffles | Ganache: 1-4 | Coating: 5
+homemade-peanut-butter-cups | Chocolate: 1,2,6 | Filling: 3-5
+cinnamon-sugar-doughnut-holes | Batter: 1-8,11 | Frying: 9 | Coating: 10
+maple-bacon-doughnuts | Dough: 1-6,12 | Frying: 7 | Maple bacon glaze: 8-11
+kouign-amann | Dough: 1-4,7 | Butter block and sugar: 5,6
+profiteroles | Choux: 1-4,8 | Filling: 5 | Chocolate sauce: 6,7
+mille-feuille | Pastry: 1 | Pastry cream: 2-8 | Glaze: 9-11
+bomboloni | Dough: 1-7,11 | Frying: 8 | Filling and coating: 9,10
+apple-strudel | Pastry: 1,2,3 | Filling: 4-9 | To serve: 10
+chocolate-babka | Dough: 1-6,13 | Filling: 7-10 | Syrup: 11,12
+malasadas | Dough: 1-8,11 | Frying: 9 | Coating: 10
+sufganiyot-jelly-doughnuts | Dough: 1-6,10 | Frying: 7 | Filling: 8,9
+pumpkin-cheesecake | Crust: 1,2 | Filling: 3-10 | To serve: 11
+green-bean-casserole | Beans: 1 | Sauce: 2-7,9 | Topping: 8
+roasted-cauliflower-with-tahini | Cauliflower: 1,2,7 | Tahini sauce: 3-6,8,9
+stir-fried-mixed-vegetables | Vegetables: 1-6,10 | Sauce: 7-9
+sweet-potato-casserole-with-pecans | Sweet potatoes: 1-7,11 | Pecan topping: 8-10
+caesar-salad | Salad: 1 | Dressing: 2-8,10,11 | Croutons: 9
+simple-green-salad | Salad: 1-3 | Vinaigrette: 4-9
+creamy-coleslaw | Slaw: 1,2 | Dressing: 3-8
+italian-pasta-salad | Salad: 1-8 | Dressing: 9-13
+macaroni-salad | Salad: 1,6-9 | Dressing: 2-5,10,11
+three-bean-salad | Salad: 1-5 | Dressing: 6-9
+asian-sesame-slaw | Slaw: 1-5,11 | Dressing: 6-10,12
+broccoli-bacon-salad | Salad: 1-6 | Dressing: 7-10
+garlic-naan | Dough: 1-5,9 | Garlic butter: 6-8
+dinner-rolls | Dough: 1-6,8 | Topping: 7
+cheddar-bay-style-biscuits | Biscuits: 1-6,10 | Garlic butter: 7-9
+pico-de-gallo-and-guacamole | Pico de gallo: 1-4 | Guacamole: 6,7 | For both: 5,8
+vegetable-spring-rolls | Filling: 2-9 | Wrapping and frying: 1,11 | To serve: 10
+fried-okra | Okra: 1-3 | Coating: 4-6,8 | Frying: 7
+patatas-bravas | Potatoes: 1,2,10 | Bravas sauce: 3-8 | Garnish: 9
+apple-walnut-slaw | Slaw: 1-4 | Dressing: 5-9
+beet-and-arugula-salad | Salad: 1-4 | Dressing: 5-9
+orzo-feta-salad | Salad: 1-7 | Dressing: 8-11
+spinach-salad-with-warm-bacon-dressing | Salad: 1,7,8,9 | Warm bacon dressing: 2-6,10
+japanese-ginger-dressing-salad | Salad: 1-4 | Dressing: 5-12
+classic-tabbouleh | Salad: 1-5 | Dressing: 6-8
+parker-house-rolls | Dough: 1-6,9 | Topping: 7,8
+brioche-buns | Dough: 1-6,9 | Topping: 7,8
+fresh-lemonade | Lemonade: 1,4,5 | Simple syrup: 2,3
+strawberry-basil-lemonade | Lemonade: 1,3,6,7 | Basil syrup: 2,4,5
+peach-iced-tea | Tea: 4-7 | Peach syrup: 1-3
