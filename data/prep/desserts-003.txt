@@ -1,0 +1,52 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+apple-crisp | keeps 4 ; freezes 3 ; ahead 5 @2: Make the crisp topping and refrigerate
+wild-blueberry-cobbler | keeps 3
+baked-cinnamon-apples | keeps 3 ; ahead 2 @2: Mix the oat and pecan stuffing
+peach-cobbler | keeps 3
+grilled-pineapple-with-honey-lime | keeps 1 ; ahead 2 @1: Peel, core and cut the pineapple
+poached-pears-in-spiced-syrup | keeps 5 ; ahead 3 @1-3: Poach the pears and refrigerate them in the syrup (they absorb more colour and flavour)
+strawberry-rhubarb-crumble | keeps 4 ; freezes 3 ; ahead 5 @2: Make the crumble topping and refrigerate
+berry-pavlova | keeps 1 ; ahead 2 @1-3: Bake the meringue and keep it airtight at room temperature (top just before serving)
+eton-mess | keeps 0
+chocolate-dipped-strawberries | keeps 1 ; window 1-24h @1-3: Dip the strawberries and chill
+bananas-foster | keeps 0
+cherry-clafoutis | keeps 2 ; window 1-24h @1: Blend the batter and refrigerate
+apple-dumplings | keeps 3 ; ahead 3 @1: Make the pastry and refrigerate
+saskatoon-berry-crumble | keeps 4 ; freezes 3 ; ahead 5 @2: Make the crumble topping and refrigerate
+grilled-peaches-with-mascarpone | keeps 1
+maple-fudge | keeps 14
+chocolate-peanut-butter-truffles | keeps 14 ; freezes 3
+peppermint-bark | keeps 21
+maple-taffy-on-snow | keeps 0
+homemade-caramels | keeps 21
+chocolate-bark-with-nuts-and-fruit | keeps 21
+rocky-road | keeps 14
+english-toffee | keeps 21
+peanut-brittle | keeps 21
+coconut-haystacks | keeps 10
+chocolate-covered-pretzels | keeps 14
+puppy-chow-muddy-buddies | keeps 7
+candy-apples | keeps 3
+cake-pops | keeps 7 ; ahead 2: Bake the cake ; ahead 3 @1-2: Make and roll the cake balls and refrigerate
+turtles-pecan-caramel-clusters | keeps 14
+rum-free-rum-balls | keeps 21 ; window 24-336h @1-3: Make the rum balls and store them airtight (they need a day to mellow)
+cinnamon-rolls | keeps 3 ; freezes 3 ; window 8-16h @1-4: Make, fill and pan the rolls, cover and refrigerate overnight; let them rise an hour at room temperature before baking
+thunder-bay-persians | keeps 2 ; freezes 2 ; window 8-24h @1-2: Make the dough and let it rise slowly in the fridge
+churros-with-chocolate-sauce | keeps 0
+beavertail-style-fried-dough | keeps 0 ; window 8-24h @1-2: Make the dough and let it rise slowly in the fridge
+baked-glazed-doughnuts | keeps 2 ; freezes 2
+apple-fritters | keeps 1
+cream-puffs | keeps 1 ; freezes 2 ; ahead 2 @1-3: Bake the choux puffs and keep them airtight (re-crisp 5 minutes in the oven); fill on the day
+chocolate-eclairs | keeps 2 ; ahead 2 @1: Make the pastry cream and chill ; ahead 2 @2-3: Bake the éclair shells and keep them airtight
+baklava | keeps 14 ; window 4-336h @1-5: Make the baklava and let it soak, uncovered
+danish-pastries | keeps 2 ; freezes 2 ; ahead 2 @1: Make the cream cheese filling
+apple-turnovers | keeps 2 ; freezes 3 ; ahead 2 @1: Cook the apple filling and refrigerate
+cannoli | keeps 1 ; window 12-24h @1: Drain the ricotta in a cheesecloth-lined sieve in the fridge
+beignets | keeps 0 ; window 8-24h @1-2: Make the dough and let it rise slowly in the fridge
+paczki-polish-doughnuts | keeps 1 ; window 8-24h @1-2: Make the dough and let it rise slowly in the fridge
+funnel-cakes | keeps 0
+sopapillas-with-honey | keeps 0 ; ahead 1 @1: Make the dough and refrigerate
+gulab-jamun | keeps 5 ; window 2-48h @1-4: Make the gulab jamun and let them soak in the syrup
+finnish-cinnamon-buns-korvapuusti | keeps 3 ; freezes 3 ; window 8-24h @1-2: Make the dough and let it rise slowly in the fridge
+mochi-with-red-bean | keeps 2 ; ahead 3 @1: Roll and freeze the red bean balls
+kringle | keeps 4 ; freezes 3 ; ahead 3 @1: Make the pastry and refrigerate

@@ -1,0 +1,61 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+mexican-wedding-cookies | keeps 14 ; freezes 3 ; ahead 3 @1: Make the dough and refrigerate
+chocolate-hazelnut-rugelach | keeps 7 ; freezes 3 ; ahead 3 @1: Make the dough discs and refrigerate
+oatmeal-chocolate-chip-cookies | keeps 7 ; freezes 3 ; ahead 3 @1-2: Make the dough and refrigerate
+lemon-crinkle-cookies | keeps 7 ; freezes 3 ; ahead 3 @1-2: Make the dough and refrigerate
+salted-brown-butter-toffee-cookies | keeps 7 ; freezes 3 ; ahead 3 @1-3: Make the dough and refrigerate
+red-velvet-cookies | keeps 7 ; freezes 3 ; ahead 3 @1-2: Make the dough and refrigerate
+s-mores-cookies | keeps 5 ; freezes 3
+funfetti-cookies | keeps 7 ; freezes 3
+maple-leaf-cream-cookies | keeps 10 ; freezes 3 ; ahead 3 @1-2: Make the dough and refrigerate
+pecan-sandies | keeps 14 ; freezes 3 ; ahead 5 @1-2: Make and shape the log and refrigerate (or freeze)
+chocolate-crinkle-cookies | keeps 7 ; freezes 3 ; window 2-72h @1-2: Make the dough and chill
+pumpkin-chocolate-chip-cookies | keeps 5 ; freezes 3
+almond-flour-cookies | keeps 7 ; freezes 3
+vegan-oatmeal-cookies | keeps 7 ; freezes 3
+linzer-cookies | keeps 7 ; freezes 3 ; ahead 3 @1-2: Make the dough discs and refrigerate
+pfeffernusse | keeps 21 ; freezes 3 ; ahead 3 @1-2: Make the dough and refrigerate
+speculoos-cookies | keeps 21 ; freezes 3 ; window 2-72h @1-2: Make the dough and chill
+alfajores | keeps 7 ; freezes 3 ; ahead 3 @1-2: Make the dough and refrigerate
+ranger-cookies | keeps 7 ; freezes 3
+lemon-tart | keeps 3 ; ahead 3 @1: Make the pastry and refrigerate ; window 2-48h @1-5: Bake the tart and chill
+chocolate-ganache-tart | keeps 5 ; window 3-72h @1-3: Make the tart and chill
+bakewell-tart | keeps 4 ; freezes 3 ; ahead 3 @1: Make the pastry and refrigerate
+peach-pie | keeps 3 ; freezes 3 ; ahead 3 @1: Make the pastry discs and refrigerate ; ahead 1 @1-5: Bake the pie the day before so it sets
+raspberry-pie | keeps 3 ; freezes 3 ; ahead 3 @1: Make the pastry discs and refrigerate ; ahead 1 @1-5: Bake the pie the day before so it sets
+blueberry-hand-pies | keeps 3 ; freezes 3 ; ahead 3 @1: Make the pastry and refrigerate
+mixed-berry-galette | keeps 2 ; ahead 3 @1: Make the pastry and refrigerate
+plum-galette | keeps 2 ; ahead 3 @1: Make the pastry and refrigerate
+coconut-cream-pie | keeps 3 ; window 4-48h @1-3: Make the pie and chill (top with cream before serving)
+sweet-potato-pie | keeps 4 ; freezes ; ahead 3 @1: Roast and mash the sweet potatoes ; ahead 1 @1-4: Bake the pie and chill
+tarte-tatin | keeps 2
+mississippi-mud-pie | keeps 4 ; window 4-48h @1-3: Make the pie and chill (top with cream before serving)
+pear-frangipane-tart | keeps 3 ; ahead 3 @1: Make the pastry and refrigerate
+rhubarb-custard-pie | keeps 3 ; ahead 3 @1: Make the pastry and refrigerate ; ahead 1 @1-4: Bake the pie and chill
+salted-caramel-brownies | keeps 5 ; freezes 3
+s-mores-bars | keeps 4
+pumpkin-spice-bars | keeps 5 ; freezes 3
+lemon-blueberry-bars | keeps 5 ; freezes 2 ; window 2-72h @1-4: Bake the bars and chill
+oatmeal-fudge-bars | keeps 7 ; freezes 3
+chocolate-chip-cookie-bars | keeps 5 ; freezes 3
+apple-pie-bars | keeps 4 ; freezes 3
+saskatoon-berry-squares | keeps 5 ; freezes 3 ; ahead 3 @1: Cook the berry filling and refrigerate
+butter-tart-squares | keeps 7 ; freezes 3
+chocolate-zucchini-brownies | keeps 4 ; freezes 3
+lemon-blueberry-bundt-cake | keeps 4 ; freezes 3
+chocolate-zucchini-cake | keeps 4 ; freezes 3
+hummingbird-cake | keeps 5 ; freezes 3 ; ahead 2 @1-2: Bake the layers, wrap and refrigerate (or freeze)
+coconut-layer-cake | keeps 4 ; freezes 3 ; ahead 2 @1-2: Bake the layers, wrap and refrigerate (or freeze)
+funfetti-birthday-cake | keeps 4 ; freezes 3 ; ahead 2 @1-2: Bake the layers, wrap and refrigerate (or freeze)
+german-chocolate-cake | keeps 4 ; freezes 3 ; ahead 2 @1-2: Bake the layers, wrap and refrigerate (or freeze)
+opera-cake | keeps 4 ; freezes 2 ; ahead 2 @1-5: Make the opera cake and chill; it cuts best cold
+citrus-olive-oil-cake | keeps 4 ; freezes 3
+basque-burnt-cheesecake | keeps 5 ; freezes 2 ; window 4-72h @1-4: Bake the cheesecake and cool (chill if you like it firmer)
+matcha-swiss-roll | keeps 3 ; window 1-24h @1-5: Make the Swiss roll and chill
+spice-cake-with-maple-frosting | keeps 4 ; freezes 3
+victoria-sponge | keeps 2 ; freezes 3 ; ahead 2 @1-2: Bake the sponges, wrap and keep at room temperature; fill on the day
+mango-mousse-cake | keeps 3 ; window 6-48h @1-4: Make the mousse cake and chill until set
+vegan-carrot-cake | keeps 5 ; freezes 3 ; ahead 2 @1-2: Bake the layers, wrap and refrigerate (or freeze)
+chocolate-peanut-butter-cupcakes | keeps 4 ; freezes 3 ; ahead 2 @1-2: Bake the cupcakes and keep them airtight; frost on the day
+pumpkin-roll | keeps 4 ; freezes 2 ; window 1-48h @1-5: Make the pumpkin roll and chill
+blueberry-buckle | keeps 3 ; freezes 3
