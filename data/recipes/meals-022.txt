@@ -651,7 +651,7 @@ Butter | 3 tbsp | D
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Sear | 8 | Tie the roast, season generously and sear on all sides in the oil.
-- Roast | 30 | Roast at 220°C (425°F) until 52°C inside for medium-rare. Rest 15 minutes.
+- Roast | 30 | Roast at 220°C (425°F) until 60°C inside. Rest 15 minutes; it climbs to about 63°C, medium-rare.
 - Ragout | 15 | Brown the mushrooms in the butter, add the shallots, garlic and thyme, then the wine and broth and reduce. Stir in the cream and season.
 - Serve | | Slice the beef and spoon the ragout over.
 
@@ -685,7 +685,7 @@ Garlic | 1 clove | V
 Salt and pepper | taste | S
 - Spinach | 3 | Wilt the spinach with the garlic, cool and squeeze dry. Mix with the cream cheese, dill, lemon zest, salt and pepper.
 - Wrap | | Heat the oven to 200°C (400°F). Roll out the pastry. Spread the spinach mixture in the middle, set the seasoned salmon on top and brush it with mustard. Fold the pastry around and seal, seam down.
-- Bake | 30 | Brush with beaten egg, score and bake until deep golden and the salmon reaches 52°C. Rest 5 minutes before slicing.
+- Bake | 30 | Brush with beaten egg, score and bake until deep golden and the salmon reaches 70°C, Health Canada's temperature for fish. Rest 5 minutes before slicing.
 
 # lemon-thyme-cornish-hens | 4 | Medium
 Cornish hens | 2 | M

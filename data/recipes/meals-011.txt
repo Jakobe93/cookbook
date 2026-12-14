@@ -763,7 +763,7 @@ Salt and pepper | taste | S
 - Potatoes | 35 | Heat the oven to 220°C (425°F). Roast the halved potatoes with 2 tbsp oil and salt.
 - Sear | 6 | Season the racks and sear fat-side down in 1 tbsp oil until browned.
 - Crust | | Mix the panko, chopped herbs, garlic and the last of the oil. Brush the lamb with mustard and press on the crumbs.
-- Roast | 18 | Roast until 54°C inside for medium-rare. Rest 10 minutes and cut into chops.
+- Roast | 18 | Roast until 60°C inside. Rest 10 minutes (it climbs to about 63°C, medium-rare) and cut into chops.
 
 # lobster-rolls | 4 | Easy
 Cooked lobster meat | 450 g | M
