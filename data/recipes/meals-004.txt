@@ -342,7 +342,7 @@ Avocado | 1 | V
 Fresh cilantro | 1/4 cup | V
 Olive oil | 3 tbsp | S
 Salt | taste | S
-- Roast | 25 | Heat the oven to 220°C (425°F). Toss the cauliflower florets with the oil, spices and salt and roast until charred and tender.
+- Roast | 30 | Heat the oven to 220°C (425°F). Toss the cauliflower florets with the oil, spices and salt and roast, stirring halfway, until charred and tender, about 30 minutes.
 - Crema | | Blend the mayonnaise, chipotles and the juice of one lime.
 - Slaw | | Toss the cabbage with the rest of the lime juice and a pinch of salt.
 - Assemble | | Warm the tortillas and fill with cauliflower, slaw, avocado, crema and cilantro.

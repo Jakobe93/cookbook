@@ -107,3 +107,44 @@ src Skinnytaste | https://www.skinnytaste.com/lentil-bolognese/
 src Veggie Inspired | https://www.veggieinspired.com/lentil-mushroom-healthy-bolognese/
 fix Simmer 25 -> 30-40 minutes, covered, with water added if it thickens before the lentils are tender (Skinnytaste: dry brown lentils take 35-40 minutes)
 ok  Finely chopped mushrooms cooked until browned, soffritto, tomato paste, a 796 ml can of crushed tomatoes, matches Veggie Inspired
+
+# vegetable-coconut-curry
+src Chelsea's Messy Apron | https://www.chelseasmessyapron.com/vegetable-curry/
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/cauliflower-sweet-potato-chickpea-curry/
+ok  Red curry paste fried with garlic and ginger, coconut milk, sweet potato and cauliflower simmered until tender (Chelsea's Messy Apron: 18-25 minutes), chickpeas and spinach stirred in, matches both
+
+# cauliflower-tacos-with-chipotle-crema
+src Two Peas & Their Pod | https://www.twopeasandtheirpod.com/smoky-cauliflower-tacos/
+src Olives for Dinner | https://olivesfordinner.com/roasted-cauliflower-tacos/
+fix Roast 25 -> about 30 minutes, stirred halfway (Two Peas & Their Pod: 425°F, 15 + 15)
+ok  Smoked paprika and chili on the cauliflower, chipotle-lime crema, slaw and avocado in corn tortillas, matches both
+
+# sesame-tofu-rice-bowls
+src Feasting at Home | https://www.feastingathome.com/tofu-bowl/
+src Sweet Simple Vegan | https://sweetsimplevegan.com/sticky-sesame-tofu/
+ok  Pressed tofu, cornstarch, fried until golden on all sides, then a soy-maple-vinegar-garlic glaze tossed until sticky, matches both (3 tbsp soy, 2-3 tbsp maple per 14 oz tofu)
+
+# falafel-bowls-with-tahini
+src Spend With Pennies | https://www.spendwithpennies.com/falafel-recipe/
+src Food Faith Fitness | https://www.foodfaithfitness.com/wprm_print/falafel-with-canned-chickpeas
+ok  One can of well-dried chickpeas pulsed with onion, garlic, parsley, cilantro, cumin and coriander, bound with flour and baking powder, shallow-fried until golden, matches Spend With Pennies (1/4 cup flour, 1 tsp baking powder, about 15 patties)
+
+# sweet-potato-and-black-bean-enchiladas
+src Cookie and Kate | https://cookieandkate.com/black-bean-sweet-potato-enchiladas/
+src Connoisseurus Veg | https://www.connoisseurusveg.com/sweet-potato-black-bean-enchiladas/
+ok  Tender sweet potato with black beans and cumin rolled in tortillas under enchilada sauce, baked until bubbling (Connoisseurus Veg: 400°F about 20 minutes), matches both; ours cooks the sweet potato diced in the pan instead of roasting it whole
+
+# mapo-tofu
+src Omnivore's Cookbook | https://omnivorescookbook.com/vegetarian-mapo-tofu/
+src No Recipes | https://norecipes.com/vegan-mapo-tofu/
+ok  450 g soft tofu warmed in hot salted water, 2 tbsp doubanjiang and 1 tbsp fermented black beans fried in oil with mushrooms, garlic and ginger, about a cup of liquid, simmered and thickened with cornstarch, Sichuan pepper on top, matches both
+
+# vegan-chili-mac
+src Rainbow Plant Life | https://rainbowplantlife.com/one-pot-vegan-chili-mac
+src Budget Bytes | https://www.budgetbytes.com/cheesy-vegetarian-chili-mac/
+ok  Macaroni cooked in the pot with broth, a 796 ml can of tomatoes, beans and chili spices for 12-15 minutes until tender and saucy, matches both (Rainbow Plant Life: 12 oz pasta, 4 cups broth, 28 oz tomatoes)
+
+# teriyaki-tempeh-stir-fry
+src Eat With Clarity | https://eatwithclarity.com/teriyaki-tempeh-stir-fry/
+src Vegan on Board | https://veganonboard.com/wprm_print/teriyaki-tempeh-stir-fry
+ok  Tempeh steamed first to take the bitterness out (Eat With Clarity: about 10 minutes, optional), fried golden, vegetables stir-fried, soy-sweetener-vinegar sauce thickened with cornstarch, matches Vegan on Board
