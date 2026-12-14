@@ -170,3 +170,43 @@ src Taste of Home | https://www.tasteofhome.com/recipes/cornmeal-crusted-walleye
 src Chew Out Loud | https://www.chewoutloud.com/wprm_print/pan-fried-walleye
 fix Fish fried over medium-high 2 to 3 minutes a side until it flakes (70°C) (Taste of Home: 2-3 minutes a side; Chew Out Loud: about 3 minutes a side, medium heat so the centre cooks)
 ok  Fillets dusted in seasoned cornmeal and pan-fried matches Taste of Home (1/2 cup cornmeal for 4 fillets)
+
+# pan-seared-duck-breast-with-cherry-sauce
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/5715-pan-seared-duck-breasts-with-dried-cherry-sauce
+src Food Network (Anne Burrell) | https://www.foodnetwork.com/recipes/anne-burrell/seared-duck-breast-with-port-wine-cherry-sauce-13951700
+fix Rendering given as 15 to 20 minutes until most of the fat is gone (America's Test Kitchen: 25-30 minutes on medium-low; Anne Burrell: 8-9 minutes plus a hard sear)
+ok  Duck follows the doneness setting: Health Canada's 74°C, or chef's 57°C with the safety note (America's Test Kitchen pulls at 52°C)
+ok  Scored, started skin-side down and fat poured off as it renders, rested 8 minutes, matches both (Anne Burrell rests 10)
+ok  Shallot in a spoonful of duck fat, red wine, broth and cherries reduced and finished with cold butter matches America's Test Kitchen
+
+# steak-frites-with-peppercorn-sauce
+src RecipeTin Eats | https://www.recipetineats.com/wprm_print/steak-with-creamy-peppercorn-sauce
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/13115-steak-au-poivre-with-brandied-cream-sauce-for-two
+fix Steak now cooks to your chosen doneness with a temperature (America's Test Kitchen pulls strip steaks at 49-52°C for medium-rare)
+ok  Cracked pepper pressed into one side of strip steaks seared in a very hot pan, 3 to 4 minutes a side, matches America's Test Kitchen (3-5 then 1-4 minutes)
+ok  Pan sauce of shallot and butter, brandy, broth and cream with a little mustard matches both (RecipeTin: 1/3 cup brandy, 3/4 cup broth, 1/2 cup cream; America's Test Kitchen adds Dijon)
+
+# seared-scallops-with-lemon-risotto
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/lemon-herb-risotto-with-scallops-3612442.amp
+src Olive Magazine | https://olivemagazine.com/recipes/fish-and-seafood/scallop-risotto
+fix Scallops cooked until just opaque in the centre
+ok  Scallops patted very dry and seared in a smoking pan about 2 minutes a side without moving matches both (Food Network 2-3 then 1; Olive 1-3 a side)
+ok  Risotto finished off the heat with butter, parmesan and lemon zest and juice matches Food Network
+
+# braised-short-ribs-with-polenta
+src Williams Sonoma | https://www.williams-sonoma.com/m/recipe/braised-short-ribs-with-creamy-polenta.amp.html
+src Olive Magazine | https://www.olivemagazine.com/recipes/meat-and-poultry/red-wine-braised-short-ribs
+fix Braise given as 2 1/2 to 3 hours, turning the ribs once or twice, not a flat 2 1/2 (Williams Sonoma: about 2 1/2 hours at 165°C, turning every 45 minutes; Olive: 3-3 1/2 hours)
+ok  Ribs browned, vegetables and tomato paste, red wine reduced, then beef broth, covered at 160°C, matches both (Williams Sonoma: 2 cups wine, 3 cups stock for 3 kg)
+
+# lobster-mac-and-cheese
+src A Family Feast | https://www.afamilyfeast.com/lobster-mac-and-cheese/
+src Foodie Crush | https://www.foodiecrush.com/lobster-mac-and-cheese/
+ok  Pasta boiled 2 minutes short of al dente matches A Family Feast
+ok  Butter and flour roux with milk and cheddar, lobster folded in, buttered crumb topping, baked about 15 minutes until bubbling, matches both (190°C and 180°C for 15-20 minutes; ours at 200°C is a touch hotter for a browner top)
+
+# chicken-marsala
+src Cooking Classy | https://www.cookingclassy.com/chicken-marsala/
+src Tasting Table | https://tastingtable.com/878238/creamy-chicken-marsala-recipe
+fix Chicken simmered in the sauce to 74°C (Cooking Classy cooks it to 165°F)
+ok  Breasts halved, pounded and floured, seared in oil and butter, mushrooms browned, Marsala and broth reduced, cream stirred in, matches Cooking Classy

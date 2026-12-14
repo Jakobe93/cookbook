@@ -472,7 +472,7 @@ Fresh thyme | 2 | V
 Butter | 1 tbsp | D
 Salt and pepper | taste | S
 - Score | | Score the skin in a crosshatch without cutting the meat and season well.
-- Render | 15 | Put the duck skin-side down in a cold pan and cook over medium-low, pouring off fat, until the skin is thin and crisp.
+- Render | 18 | Put the duck skin-side down in a cold pan and cook over medium-low, pouring off fat, until most of the fat has rendered and the skin is thin, deep golden and crisp, 15 to 20 minutes.
 - Finish | 4 | Flip and cook until {duck}. Rest for 8 minutes.
 - Cherry sauce | 8 | In 1 tbsp of the duck fat, soften the shallot, then add the wine, broth, cherries, vinegar, honey and thyme and reduce until syrupy. Whisk in the butter. Slice the duck and spoon the sauce over.
 
@@ -489,7 +489,7 @@ Butter | 1 tbsp | D
 Vegetable oil | 3 tbsp | S
 Salt | taste | S
 - Frites | 30 | Heat the oven to 220°C (425°F). Cut the potatoes into thin fries, soak in cold water, dry well, toss with 2 tbsp oil and salt and roast until crisp, turning once.
-- Steaks | 8 | Season the steaks with salt and press the crushed pepper into one side. Sear in the rest of the oil in a very hot pan, 3 to 4 minutes a side. Rest.
+- Steaks | 8 | Season the steaks with salt and press the crushed pepper into one side. Sear in the rest of the oil in a very hot pan, 3 to 4 minutes a side, to {red}. Rest while you make the sauce.
 - Sauce | 5 | Lower the heat, add the butter and shallot, then the brandy (stand back), broth, cream and mustard. Simmer until it coats a spoon.
 - Serve | | Slice the steak and serve with the frites and sauce.
 
@@ -508,7 +508,7 @@ Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Risotto | 25 | Soften the shallot and garlic in 1 tbsp oil and 1 tbsp butter, toast the rice, add the wine, then the hot broth a ladle at a time, stirring often, until creamy and just tender.
 - Finish the risotto | | Off the heat, beat in 1 tbsp butter, the parmesan and lemon zest and juice. Season.
-- Scallops | 4 | Pat the scallops very dry and season. Sear in the rest of the oil in a smoking hot pan, 2 minutes a side, without moving, until deep golden. Baste with the last of the butter.
+- Scallops | 4 | Pat the scallops very dry and season. Sear in the rest of the oil in a smoking hot pan, 2 minutes a side, without moving, until deep golden and just opaque in the centre. Baste with the last of the butter.
 - Serve | | Serve the scallops on the risotto with chives.
 
 # braised-short-ribs-with-polenta | 4 | Medium
@@ -529,7 +529,7 @@ Vegetable oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Brown | 15 | Season the ribs well and brown on all sides in the oil in a Dutch oven. Set aside.
 - Base | 8 | Cook the chopped vegetables and garlic until soft, stir in the tomato paste, then the wine, scraping the bottom. Reduce by half.
-- Braise | 150 | Return the ribs with the broth and herbs, cover and braise at 160°C (325°F) until very tender. Skim the fat and reduce the sauce if needed.
+- Braise | 165 | Return the ribs with the broth and herbs, cover and braise at 160°C (325°F) until very tender, 2 1/2 to 3 hours, turning the ribs once or twice. Skim the fat and reduce the sauce if needed.
 - Polenta | 20 | Whisk the cornmeal into 1 l of boiling salted water and cook on low, stirring, until thick. Stir in the butter and parmesan. Serve the ribs and sauce over it.
 
 # lobster-mac-and-cheese | 4 | Medium
@@ -566,7 +566,7 @@ Salt and pepper | taste | S
 - Cutlets | | Halve the breasts horizontally and pound thin. Season and dredge in flour.
 - Sear | 6 | Cook in the oil and 1 tbsp butter until golden, about 3 minutes a side. Set aside.
 - Sauce | 10 | Brown the sliced mushrooms in 1 tbsp butter, add the shallot and garlic, then the Marsala and broth and reduce by half. Stir in the cream.
-- Finish | 3 | Return the chicken, simmer until cooked through, swirl in the last of the butter and top with parsley.
+- Finish | 3 | Return the chicken, simmer until cooked through (74°C), swirl in the last of the butter and top with parsley.
 
 # miso-black-cod | 4 | Easy
 Black cod (sablefish) fillets | 4 | M
