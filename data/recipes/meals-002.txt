@@ -1,6 +1,6 @@
 # pasta-e-fagioli | 4 | Easy
-Ditalini or small pasta | 200 g | P
-Cannellini beans (540 ml can) | 1 | P
+Ditalini or small pasta | 150 g | P
+Cannellini beans (540 ml cans) | 2 | P
 Diced tomatoes (796 ml can) | 1 | P
 Vegetable broth | 1 l | P
 Onion | 1 | V
@@ -12,7 +12,7 @@ Parmesan, grated | 40 g | D
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Soffritto | 8 | Cook the diced onion, carrot and celery in the oil until soft, then the garlic and rosemary for a minute.
-- Simmer | 10 | Add the tomatoes, broth and rinsed beans. Mash a few beans against the pot to thicken it, and simmer.
+- Simmer | 15 | Add the tomatoes, broth and rinsed beans. Mash a few beans against the pot to thicken it, and simmer.
 - Pasta | 10 | Stir in the pasta and simmer, stirring often, until tender. Add water if it gets too thick.
 - Serve | | Season and serve topped with parmesan and a drizzle of oil.
 
@@ -27,7 +27,7 @@ Garlic powder | 1 tsp | P
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Potatoes | 12 | Cook the diced sweet potatoes in the oil in a large covered skillet over medium, stirring now and then, until tender.
-- Turkey | 8 | Push the potatoes aside, add the turkey, onion and pepper and cook until the turkey is browned.
+- Turkey | 8 | Push the potatoes aside, add the turkey, onion and pepper and cook until the turkey is browned with no pink left.
 - Season | 2 | Stir in the paprika, garlic powder, salt and pepper, then the spinach until wilted.
 
 # shakshuka-with-crusty-bread | 4 | Easy

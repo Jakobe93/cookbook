@@ -1,0 +1,30 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+
+# pasta-e-fagioli
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/pasta-fagioli.html
+src Love and Lemons | https://www.loveandlemons.com/pasta-fagioli/
+fix Beans 1 can -> 2 (both use 2 cans or 3 cups); pasta 200 -> 150 g (both use 3/4-1 cup, about 105-140 g, for 4-6 cups broth); broth simmer 10 -> 15 minutes before the pasta goes in
+ok  Soffritto of onion, carrot and celery with garlic and rosemary, tomatoes and broth, pasta cooked in the soup, parmesan on top, as both do
+
+# ground-turkey-sweet-potato-hash
+src The Anthony Kitchen | https://www.theanthonykitchen.com/sweet-potato-and-turkey-hash/
+src Budget Bytes | https://www.budgetbytes.com/sweet-potato-and-ground-turkey-skillet/
+fix Turkey cooked until no pink is left (ground poultry)
+ok  2 sweet potatoes, 450 g turkey, red onion and red pepper match The Anthony Kitchen; smoked paprika as Budget Bytes
+
+# shakshuka-with-crusty-bread
+src Cookie and Kate | https://cookieandkate.com/foolproof-shakshuka-recipe/
+src RecipeTin Eats | https://www.recipetineats.com/shakshuka/
+ok  A 796 ml (28 oz) can of crushed tomatoes for 6 eggs, onion, red pepper, garlic, cumin and smoked paprika matches Cookie and Kate; sauce simmered until thick, eggs cooked until the whites set with runny yolks (RecipeTin Eats: covered on the stove about 3 minutes, or baked)
+
+# chicken-drumsticks-with-roasted-carrots
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/16102-honey-roasted-chicken-drumsticks-with-carrots
+src Snacking in Sneakers | https://www.snackinginsneakers.com/sheet-pan-chicken-drumsticks-vegetables/
+ok  220°C (425°F) for about 40 minutes matches Snacking in Sneakers (425°F, 40-50); 80°C at the bone matches America's Test Kitchen (at least 175°F for drumsticks), above Health Canada's 74°C
+ok  Carrots with a little honey on the same pan, as America's Test Kitchen does
+
+# cheesy-broccoli-rice-casserole
+src Spend With Pennies | https://spendwithpennies.com/broccoli-rice-casserole-scratch/
+src Budget Bytes | https://www.budgetbytes.com/broccoli-cheddar-casserole/
+ok  Sauce of 3 tbsp each butter and flour, 2 cups milk and about 2 cups cheddar matches both exactly; 1 cup raw rice (about 3 cups cooked) is between their 2 and 4 cups
+ok  Ours bakes 20 minutes at 190°C because everything goes in hot; both bake 35 minutes at 350°F from assembled
