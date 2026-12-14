@@ -1,0 +1,46 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+bun-cha-grilled-pork-and-noodles | keeps 2 ; window 1-24h @1: Make the marinade, shape the pork patties and coat the sliced pork, then refrigerate ; ahead 4 @2: Make the dipping broth
+turmeric-chicken-with-coconut-rice | keeps 3 ; window 1-24h @1: Rub the chicken with the turmeric marinade and refrigerate
+pernil-puerto-rican-roast-pork | keeps 5 ; freezes ; twice ; window 12-48h @1-2: Score the pork, rub the garlic paste into the slits and refrigerate
+pollo-asado | keeps 3 ; freezes ; window 4-24h @1: Blend the citrus marinade and coat the chicken, then refrigerate
+escovitch-fish | keeps 2 ; ahead 3: Slice the onion, carrot and peppers for the pickle
+doro-wat-ethiopian-chicken-stew | keeps 4 ; freezes ; twice ; ahead 3 @1: Cook the onions down until jammy and refrigerate
+shrimp-creole | keeps 2 ; ahead 3 @2-3: Make the creole sauce and refrigerate; add the shrimp on the night
+chicken-and-sausage-jambalaya | keeps 4 ; freezes ; twice ; ahead 2: Chop the onion, pepper and celery and slice the sausage
+saffron-risotto-with-seared-shrimp | keeps 1 ; ahead 2: Chop the shallots and garlic
+kerala-beef-fry | keeps 4 ; freezes ; ahead 3 @1: Pressure cook the spiced beef and refrigerate in its liquid
+thai-basil-pork-with-fried-egg | keeps 2 ; ahead 3: Cook the rice, cool it quickly and refrigerate
+greek-sheet-pan-chicken-and-potatoes | keeps 3 ; window 2-24h @1: Toss the chicken and potatoes with the lemon, garlic, oregano and oil and refrigerate
+pollo-al-ajillo-spanish-garlic-chicken | keeps 3 ; ahead 3: Peel the garlic cloves
+blackened-catfish-with-dirty-rice | keeps 2 ; ahead 2 @1: Make the dirty rice and refrigerate
+seafood-paella | keeps 1 ; ahead 2: Chop the onion, pepper and garlic and grate the tomatoes
+lamb-biryani | keeps 3 ; freezes ; window 4-24h @1: Mix the lamb with the yogurt, spices, garlic and ginger and refrigerate ; ahead 3 @2: Fry the onions until crisp
+jollof-rice-with-chicken | keeps 4 ; freezes ; ahead 3 @2: Blend the pepper base and refrigerate
+chicken-francaise | keeps 2 ; ahead 1: Pound the cutlets and refrigerate
+veal-parmesan | keeps 2 ; ahead 1 @1: Pound and bread the veal and refrigerate on a rack
+maple-glazed-arctic-char | keeps 2 ; ahead 4 @2: Mix the maple glaze ; ahead 2: Halve the potatoes (in cold water) and trim the asparagus
+seafood-risotto | keeps 1 ; ahead 2: Chop the shallots and garlic and scrub the mussels
+pork-medallions-with-cider-cream | keeps 3 ; ahead 1: Slice the pork into medallions and the apple and shallot
+steak-diane | keeps 1 ; ahead 2: Slice the mushrooms and chop the shallot and garlic
+lobster-thermidor | keeps 1 ; ahead 1 @1: Take the lobster meat out and keep the shells, refrigerated
+lobster-bisque | keeps 3 ; freezes ; ahead 2 @1-4: Make and strain the bisque base and refrigerate; add the cream and lobster on the night
+truffle-tagliatelle | keeps 1
+crab-cakes-with-remoulade | keeps 2 ; freezes ; ahead 1 @1-2: Mix, shape and coat the crab cakes and refrigerate ; ahead 3 @3: Make the remoulade
+sea-bass-with-lemon-herb-butter | keeps 1 ; ahead 2: Trim the green beans
+moules-frites | keeps 0 ; ahead 1: Cut the potatoes into fries and keep them in cold water in the fridge
+bucatini-all-amatriciana | keeps 3 ; ahead 3 @1-2: Make the amatriciana sauce and refrigerate
+spaghetti-carbonara | keeps 0
+eggplant-involtini | keeps 3 ; freezes ; ahead 1 @1-3: Roast the eggplant, fill and roll, then refrigerate in the sauced dish
+duck-a-l-orange | keeps 2 ; window 8-24h: Score and salt the duck and leave it uncovered in the fridge
+braised-lamb-shanks | keeps 4 ; freezes ; twice ; ahead 2 @1-3: Braise the shanks and refrigerate; lift off the set fat and reheat
+grilled-octopus-with-potatoes | keeps 2 ; ahead 2 @1: Simmer the octopus until tender, cool and refrigerate
+beef-tenderloin-with-mushroom-ragout | keeps 3 ; window 8-24h: Tie and salt the tenderloin and refrigerate uncovered
+butternut-squash-ravioli-with-sage-butter | keeps 2 ; freezes 2 ; ahead 1 @1-2: Make the filling and fill the ravioli, then refrigerate on a floured tray (or freeze)
+salmon-wellington | keeps 2 ; ahead 1 @1-2: Make the spinach filling and wrap the salmon, then refrigerate
+lemon-thyme-cornish-hens | keeps 3 ; window 8-24h: Pat the hens dry, salt them and leave them uncovered in the fridge
+slow-cooker-beef-ragu | keeps 4 ; freezes 3 ; twice
+instant-pot-pot-roast | keeps 4 ; freezes ; twice
+freezer-lasagna | keeps 4 ; freezes 3
+chicken-and-black-bean-freezer-burritos | keeps 4 ; freezes 3
+slow-cooker-chicken-curry | keeps 4 ; freezes ; twice
+instant-pot-lentil-soup | keeps 5 ; freezes ; twice

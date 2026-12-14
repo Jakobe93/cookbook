@@ -1,0 +1,39 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+slow-cooker-bbq-pulled-chicken | keeps 4 ; freezes ; twice
+teriyaki-beef-prep-bowls | keeps 4 ; ahead 5 @3: Make the teriyaki sauce
+ground-turkey-and-veggie-prep-boxes | keeps 4
+freezer-pizza-pockets | keeps 3 ; freezes 3 ; window 8-24h: If the pizza dough is frozen, move it to the fridge to thaw, in an oiled bag
+fried-rice-freezer-packs | keeps 3 ; freezes 3 ; ahead 3: Cook the rice and refrigerate (day-old rice fries best)
+slow-cooker-mongolian-beef | keeps 4 ; freezes ; twice
+sheet-pan-shrimp-and-broccoli-prep | keeps 3
+big-batch-freezer-meat-sauce | keeps 4 ; freezes 4 ; twice
+slow-cooker-lamb-curry | keeps 4 ; freezes ; twice
+big-batch-taco-meat | keeps 4 ; freezes 3
+shredded-chicken-3-ways | keeps 4 ; freezes
+freezer-stuffed-peppers | keeps 3 ; freezes 3
+vegan-freezer-burritos | keeps 4 ; freezes 3
+instant-pot-jambalaya | keeps 4 ; freezes ; twice
+homemade-freezer-perogies | keeps 2 ; freezes 3 ; ahead 2 @2: Make the potato and cheddar filling and refrigerate
+lemon-herb-chicken-and-couscous-prep | keeps 4 ; window 2-24h @1: Toss the chicken with the oil, lemon, garlic and oregano and refrigerate
+takeout-style-crispy-beef | keeps 1 ; ahead 1: Slice the beef and pepper and mix the sauce
+sesame-chicken | keeps 2 ; ahead 3: Whisk the sauce ingredients together
+cashew-chicken | keeps 3 ; ahead 2: Dice the chicken, pepper, celery and onion
+salt-and-pepper-shrimp | keeps 0
+butter-chicken-poutine | keeps 1 ; ahead 3 @1: Make the butter chicken and refrigerate ; ahead 1: Cut the fries and keep them in cold water in the fridge
+mexican-pizza | keeps 1 ; ahead 3 @1: Cook the taco beef and refrigerate
+nashville-hot-chicken | keeps 1 ; window 2-24h @1: Soak the chicken in the buttermilk, hot sauce and salt and refrigerate
+bourbon-street-chicken | keeps 3 ; ahead 3: Mix the glaze ingredients
+chicago-deep-dish-pizza | keeps 3 ; freezes ; window 12-48h @1: Make the dough and let it rise slowly in the fridge ; ahead 4 @2: Make the sauce
+detroit-style-pizza | keeps 3 ; window 12-48h @1: Make the dough, press it into the oiled pan and let it rise slowly in the fridge (take it out an hour before baking)
+mandarin-chicken | keeps 2 ; ahead 3: Mix the sauce
+baja-fish-tacos | keeps 0 ; ahead 4 @1: Make the chipotle sauce ; ahead 1: Shred the cabbage
+spicy-salmon-sushi-rolls | keeps 0
+food-court-teriyaki-chicken | keeps 3 ; window 1-24h: Toss the chicken with a spoonful of the teriyaki sauce and refrigerate ; ahead 5 @3: Make the teriyaki sauce
+tteokbokki-spicy-rice-cakes | keeps 1 ; ahead 3 @2: Boil, cool and peel the eggs
+chicken-jalfrezi | keeps 3 ; freezes ; ahead 2: Cube the chicken and cut the onion, peppers and tomatoes
+paneer-butter-masala | keeps 4 ; freezes ; ahead 3 @2-3: Make the masala sauce and refrigerate; add the paneer on the night
+moussaka | keeps 4 ; freezes ; twice ; ahead 2 @1-2: Roast the eggplant and make the meat sauce, then refrigerate ; ahead 1 @1-4: Assemble the moussaka, cover and refrigerate; bake 15 minutes longer
+beef-kafta-plates | keeps 3 ; freezes ; ahead 1 @1: Mix and shape the kafta and refrigerate
+double-decker-special-sauce-burgers | keeps 1 ; ahead 5 @1: Mix the special sauce ; ahead 1: Shape the patties and refrigerate between parchment
+rotisserie-style-chicken-with-dipping-sauce | keeps 3 ; window 8-24h @1: Rub the chicken with the spice mix and refrigerate uncovered
+orange-beef | keeps 2 ; ahead 1: Slice the beef and cut the orange peel strips
