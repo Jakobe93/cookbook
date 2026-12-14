@@ -80,3 +80,41 @@ ok  Searing over medium-high with lemon zest, pepper and garlic powder matches b
 src Cooking Classy | https://www.cookingclassy.com/2015/08/spicy-thai-peanut-noodles/
 src A Couple Cooks | https://www.acouplecooks.com/peanut-noodles/
 ok  1/3 cup peanut butter and 3 tbsp soy sauce to 350 g noodles is in range (6-8 tbsp peanut butter, 1 1/2-3 tbsp soy per 12 oz), thinned with hot water
+
+# steak-tacos-with-chimichurri
+src Pinch of Yum | https://pinchofyum.com/steak-tacos
+src Noble Pig | https://noblepig.com/flank-steak-tacos-with-garlicky-cilantro-chimichurri/
+src Health Canada: safe cooking temperatures | https://www.canada.ca/en/health-canada/services/general-food-safety-tips/safe-internal-cooking-temperatures.html
+fix Added a doneness temperature: pull at 60°C, rests up to 63°C, Health Canada's medium-rare (Pinch of Yum pulls at 140-145°F)
+ok  Chimichurri of 1 cup parsley, oregano, garlic, chili flakes, red wine vinegar and olive oil matches Pinch of Yum, with less vinegar (their commenters found 1/3 cup too sharp)
+
+# caprese-chicken
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/chicken-caprese/
+src Skinnytaste | https://www.skinnytaste.com/caprese-chicken/
+ok  Seared, topped with tomato and fresh mozzarella, then baked to 74°C (165°F), as Tastes Better From Scratch does (they bake at 350°F for 10-20 minutes; 200°C for 10 matches for seared breasts)
+ok  200 g fresh mozzarella for 4 breasts is between the two (4-8 oz)
+
+# cajun-shrimp-and-sausage-skillet
+src The Recipe Critic | https://therecipecritic.com/cajun-shrimp-and-sausage-vegetable-skillet
+src Lunds & Byerlys | https://corporate.lundsandbyerlys.com/shrimp-sausage-skillet/
+ok  450 g shrimp with 300 g smoked sausage, peppers, onion and zucchini over medium-high matches both (1 lb shrimp, 12-14 oz sausage)
+ok  1 tbsp Cajun seasoning is between Lunds & Byerlys' 2 tsp and The Recipe Critic's 2 tbsp (their readers found 2 tbsp very hot)
+
+# greek-chicken-pitas-with-tzatziki
+src RecipeTin Eats | https://www.recipetineats.com/wprm_print/greek-chicken-gyros-with-tzaziki
+src Damn Delicious | https://damndelicious.net/wprm_print/greek-chicken-gyros-2
+fix Both marinate 2 hours or more (up to 24); the step now says 10 minutes works but 2 hours+ in the fridge is best (the Get ahead window already allows a day)
+fix Added heat, time and 74°C for the chicken thighs (both use medium-high and 165°F)
+ok  Tzatziki of grated, squeezed cucumber, Greek yogurt, dill, garlic and lemon matches both
+
+# tomato-basil-tortellini
+src Taste of Home | https://www.tasteofhome.com/recipes/tortellini-with-tomato-cream-sauce
+src Nourish and Fete | https://www.nourish-and-fete.com/creamy-tomato-basil-tortellini/
+ok  600 g fresh tortellini for 4 matches (16-20 oz); tortellini boiled until they float and tender
+ok  Ours is a tomato sauce finished with a little cream (1/4 cup), lighter than Taste of Home's 1 1/2 cups; by design
+
+# sesame-ginger-chicken-noodles
+src Averie Cooks | https://averiecooks.com/chicken-stir-fry-noodles
+src Cooking Classy | https://www.cookingclassy.com/?p=75554
+ok  Sliced chicken stir-fried on high, then crisp-tender vegetables with ginger and garlic, then noodles tossed in a soy, sesame, vinegar and honey sauce, as both do
+ok  1/4 cup soy sauce for 300 g noodles and 500 g chicken is in line (Cooking Classy: 1/4 cup soy + 1/4 cup hoisin; Averie: 1/3 cup soy + hoisin)

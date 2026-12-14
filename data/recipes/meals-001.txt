@@ -241,7 +241,7 @@ Red onion | 1/2 | V
 Olive oil | 1/2 cup | S
 Salt and pepper | taste | S
 - Chimichurri | | Finely chop the parsley, oregano and garlic and stir with the vinegar, pepper flakes, all but 1 tbsp of the oil and a pinch of salt.
-- Sear the steak | 8 | Season the steak with salt, pepper and cumin and sear in the remaining oil over high heat, 3 to 4 minutes a side for medium-rare.
+- Sear the steak | 8 | Season the steak with salt, pepper and cumin and sear in the remaining oil over high heat, 3 to 5 minutes a side, to 60°C; it climbs to about 63°C, medium-rare, as it rests.
 - Rest and slice | 5 | Rest the steak, then slice thinly against the grain.
 - Serve | | Warm the tortillas, fill with steak and diced onion and spoon over the chimichurri.
 
@@ -287,9 +287,9 @@ Tomatoes | 2 | V
 Red onion | 1/2 | V
 Olive oil | 3 tbsp | S
 Salt | taste | S
-- Marinate | 10 | Toss the chicken with 2 tbsp oil, half the lemon juice, the oregano, 2 garlic cloves and salt.
+- Marinate | 10 | Toss the chicken with 2 tbsp oil, half the lemon juice, the oregano, 2 garlic cloves and salt. Ten minutes works; 2 hours or more in the fridge (up to a day) gives the best flavour.
 - Tzatziki | | Grate half the cucumber and squeeze it dry. Mix with the yogurt, dill, the last garlic clove, a squeeze of lemon and salt.
-- Cook the chicken | 10 | Cook in a hot grill pan or skillet until charred and cooked through, then slice.
+- Cook the chicken | 10 | Cook in a hot grill pan or skillet over medium-high, 4 to 5 minutes a side, until charred and 74°C inside. Rest 5 minutes, then slice.
 - Build | | Warm the pitas and fill with chicken, tzatziki, sliced tomato, onion and the rest of the cucumber.
 
 # tomato-basil-tortellini | 4 | Easy
