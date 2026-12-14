@@ -305,9 +305,9 @@ English cucumber | 1 | V
 Red onion | 1/2 | V
 Fresh mint | 2 tbsp | V
 Salt | taste | S
-- Marinate | 20 | Mix the yogurt, spices, garlic, ginger, half the lemon juice and salt. Coat the cubed chicken.
+- Marinate | 20 | Mix the yogurt, spices, garlic, ginger, half the lemon juice and salt. Coat the cubed chicken. Twenty minutes works; 2 hours or more in the fridge (up to a day) gives the best flavour.
 - Salad | | Slice the cucumber and onion thinly and toss with the rest of the lemon juice, mint and salt.
-- Grill | 12 | Thread onto skewers and grill or broil, turning, until charred and cooked through. Serve with the salad.
+- Grill | 12 | Thread onto skewers and grill or broil, turning, until charred and 74°C inside, 10 to 12 minutes. Serve with the salad.
 
 # egg-roll-in-a-bowl | 4 | Easy
 Ground pork | 450 g | M
@@ -320,7 +320,7 @@ Rice vinegar | 1 tbsp | P
 Sesame oil | 1 tsp | P
 Sriracha | 1 tsp | P
 Sesame seeds | 1 tsp | P
-- Pork | 7 | Brown the pork in a large skillet, breaking it up. Add the garlic, ginger and green onion whites for a minute.
+- Pork | 7 | Brown the pork in a large skillet, breaking it up, until no pink is left. Add the garlic, ginger and green onion whites for a minute.
 - Cabbage | 5 | Add the coleslaw mix and cook, stirring, until just wilted.
 - Season | | Stir in the soy sauce, vinegar, sesame oil and sriracha. Top with green onion tops and sesame seeds.
 
@@ -337,7 +337,7 @@ Green onions | 2 | V
 Sesame seeds | 1 tsp | P
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
 - Glaze | | Mix the sweet chili sauce, soy sauce and lime juice.
-- Bake | 12 | Brush the salmon with half the glaze and bake at 200°C (400°F) until it flakes. Boil the edamame for 3 minutes.
+- Bake | 13 | Brush the salmon with half the glaze and bake at 200°C (400°F) until it flakes and reaches 70°C, 12 to 15 minutes. Boil the edamame for 3 minutes.
 - Bowls | | Serve the salmon over rice with edamame, cucumber, shredded carrot, green onions, sesame seeds and the rest of the glaze.
 
 # cauliflower-fried-rice-with-chicken | 4 | Easy
@@ -350,7 +350,7 @@ Garlic | 2 cloves | V
 Soy sauce | 3 tbsp | P
 Sesame oil | 1 tsp | P
 Vegetable oil | 3 tbsp | S
-- Chicken | 7 | Dice the chicken and stir-fry in 1 tbsp oil until cooked. Set aside.
+- Chicken | 7 | Dice the chicken and stir-fry in 1 tbsp oil over medium-high until cooked through (74°C). Set aside.
 - Eggs | 1 | Scramble the eggs in a little oil and set aside.
 - Cauliflower | 6 | Fry the garlic, peas and carrots and cauliflower rice in the rest of the oil over high heat until tender and dry.
 - Finish | | Add the chicken, egg, soy sauce, sesame oil and green onions and toss.
@@ -401,7 +401,7 @@ Green onions | 2 | V
 Olive oil | 1 tbsp | S
 Salt | taste | S
 - Peppers | | Heat the oven to 190°C (375°F). Halve the peppers and remove the seeds.
-- Filling | 8 | Brown the turkey in the oil with the spices and salt. Stir in the rinsed beans, rice and salsa.
+- Filling | 8 | Brown the turkey in the oil with the spices and salt until no pink is left. Stir in the rinsed beans, rice and salsa.
 - Bake | 30 | Fill the peppers, cover with foil and bake until tender. Uncover, top with cheese and bake until melted.
 - Serve | | Top with sliced green onions.
 
@@ -419,7 +419,7 @@ Fresh basil | 1/4 cup | V
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Squash | 45 | Heat the oven to 200°C (400°F). Halve the squash, scoop out the seeds, rub with 1 tbsp oil and salt and roast cut-side down until tender.
-- Sauce | 25 | Meanwhile soften the finely chopped onion and carrot in the rest of the oil. Brown the beef, then add the garlic, tomato paste, tomatoes and oregano and simmer.
+- Sauce | 25 | Meanwhile soften the finely chopped onion and carrot in the rest of the oil. Brown the beef until no pink is left, then add the garlic, tomato paste, tomatoes and oregano and simmer.
 - Serve | | Scrape the squash into strands with a fork and top with the sauce, parmesan and basil.
 
 # chicken-shawarma-salad | 4 | Easy
@@ -439,8 +439,8 @@ Plain yogurt | 1/2 cup | D
 Tahini | 2 tbsp | P
 Olive oil | 3 tbsp | S
 Salt | taste | S
-- Marinate | 15 | Toss the chicken with 2 tbsp oil, the spices, half the lemon juice, 2 garlic cloves and salt.
-- Roast | 20 | Roast at 220°C (425°F) or cook in a hot pan until charred and cooked through. Slice.
+- Marinate | 15 | Toss the chicken with 2 tbsp oil, the spices, half the lemon juice, 2 garlic cloves and salt. Fifteen minutes works; 2 hours or more in the fridge (up to a day) gives the best flavour.
+- Roast | 25 | Roast at 220°C (425°F), 20 to 25 minutes, or cook in a hot pan, until charred and 74°C inside. Rest 5 minutes, then slice.
 - Sauce | | Whisk the yogurt, tahini, the rest of the lemon juice, the last garlic clove, a splash of water and salt.
 - Salad | | Toss the chopped romaine, tomatoes, cucumber and onion with the rest of the oil, then top with the chicken and sauce.
 
@@ -456,7 +456,7 @@ Green onions | 3 | V
 Butter lettuce | 1 | V
 Carrots | 1 | V
 Vegetable oil | 1 tbsp | S
-- Pork | 7 | Brown the pork in the oil, then add the garlic, ginger and chopped water chestnuts.
+- Pork | 7 | Brown the pork in the oil until no pink is left, then add the garlic, ginger and chopped water chestnuts.
 - Sauce | 2 | Stir in the hoisin, soy sauce and vinegar and cook until glossy.
 - Serve | | Spoon into lettuce cups and top with shredded carrot and green onions.
 
