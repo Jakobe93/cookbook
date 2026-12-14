@@ -120,3 +120,48 @@ src Damn Delicious | https://damndelicious.net/2022/05/06/sheet-pan-pizza/
 src Love and Lemons | https://www.loveandlemons.com/sheet-pan-pizza/
 ok  Dough stretched into an oiled sheet pan, rested if it springs back, baked on the lowest rack until golden underneath, as Damn Delicious does (1 1/2 lb dough for a 15x10 pan; ours 900 g for a full sheet pan)
 ok  230°C (450°F) for about 18 minutes matches Love and Lemons (450°F, 20-25) and sits under Damn Delicious (500°F, 16-18)
+
+# cheeseburger-sliders
+src The Cookie Rookie | https://www.thecookierookie.com/baked-cheeseburger-sliders
+src The Forked Spoon | https://theforkedspoon.com/cheeseburger-sliders/
+fix Beef sheet baked to 71°C, 12-15 minutes (The Cookie Rookie bakes a thicker 9x13 layer 20 minutes at 350°F)
+ok  700 g beef for 12 sliders is between the two (1 1/2-2 lb); assembled sliders brushed with butter, sesame seeds, baked until the cheese melts, as both do
+
+# chicken-pot-pie
+src RecipeTin Eats | https://www.recipetineats.com/wprm_print/chicken-pot-pie
+src Taste of Home | https://www.tasteofhome.com/recipes/puff-pastry-chicken-potpie/
+ok  600 g chicken, 1/3 cup flour and 3 cups liquid (broth plus milk) match RecipeTin Eats exactly; puff pastry lid brushed with egg and baked until deep golden at 200°C (Taste of Home: 400°F)
+
+# taco-night
+src Wholesome Yum | https://www.wholesomeyum.com/taco-meat/
+src The BakerMama | https://thebakermama.com/recipes/basics-by-the-bakermama-how-to-make-ground-beef-for-tacos/
+fix Beef browned until no pink is left
+ok  1 tbsp chili powder, 1 tsp cumin and garlic powder per 500 g beef with about 1/3 cup water, simmered until saucy, matches both (1 lb beef, 2 tsp-1 tbsp chili powder, 1/4-1/2 cup water)
+
+# shepherd-s-pie
+src Natasha's Kitchen | https://natashaskitchen.com/shepherds-pie-recipe
+src The Forked Spoon | https://theforkedspoon.com/shepherds-pie/
+ok  Meat browned with onion and carrot, tomato paste, broth and Worcestershire thickened, peas, under a mash of 1 kg potatoes, at 200°C (400°F) for about 25 minutes, matches both (400°F, 20-30 minutes)
+
+# baked-ziti
+src RecipeTin Eats | https://www.recipetineats.com/baked-ziti/
+src Real Food Whole Life | https://realfoodwholelife.com/recipes/baked-ziti/
+ok  Pasta cooked short, 450 g beef in marinara, ricotta mixed with egg and parmesan, mozzarella on top, baked at 190°C (375°F) until bubbling, as Real Food Whole Life does (they cover for the first 20 minutes)
+
+# sloppy-joes
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/sloppy-joes.html
+src Cooking Classy | https://www.cookingclassy.com/?p=104
+fix Beef browned until no pink is left
+ok  500 g beef with a can of tomato sauce, ketchup, Worcestershire and mustard, simmered about 10 minutes until thick, matches both
+
+# chicken-noodle-soup
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/chicken-noodle-soup.html
+src Skinnytaste | https://www.skinnytaste.com/chicken-noodle-soup
+fix Chicken simmered to 74°C
+ok  Thighs simmered in 2 litres broth about 20 minutes, shredded, noodles cooked in the soup, matches Once Upon a Chef (thighs about 20 minutes, 8 cups broth, 5 oz noodles)
+
+# bbq-pulled-chicken-sandwiches
+src America's Test Kitchen | https://www.americastestkitchen.com/lessons/recipes/698-indoor-pulled-chicken-with-sweet-and-tangy-barbecue-sauce
+src Black People's Recipes | https://blackpeoplesrecipes.com/pulled-chicken-stove-top/
+fix Simmer 20 -> 25 minutes over medium-low, until it shreds easily (America's Test Kitchen: covered about 25 minutes on medium-low)
+ok  Boneless thighs simmered covered in liquid and sauce, shredded, then tossed with more sauce, as both do

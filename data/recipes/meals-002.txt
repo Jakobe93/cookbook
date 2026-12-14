@@ -342,7 +342,7 @@ Butter, melted | 2 tbsp | D
 Sesame seeds | 1 tsp | P
 Salt and pepper | taste | S
 - Beef | | Heat the oven to 190°C (375°F). Press the beef into one thin rectangle on a lined sheet pan, season and sprinkle with minced onion.
-- Bake the patty | 12 | Bake until cooked through, then drain the fat.
+- Bake the patty | 15 | Bake until cooked through, 71°C in the centre, 12 to 15 minutes. Drain the fat.
 - Assemble | | Lay the bottom buns in a baking dish, add the beef sheet, cheese, pickles, ketchup and mustard, then the tops.
 - Toast | 8 | Brush with butter, sprinkle with sesame seeds and bake until the cheese melts and the tops are golden. Cut into sliders.
 
@@ -377,7 +377,7 @@ Cheddar, shredded | 150 g | D
 Sour cream | 1/2 cup | D
 Salsa | 1/2 cup | P
 Salt | taste | S
-- Beef | 8 | Brown the beef and drain. Add the spices, a pinch of salt and 1/3 cup water and simmer until saucy.
+- Beef | 8 | Brown the beef until no pink is left and drain. Add the spices, a pinch of salt and 1/3 cup water and simmer until saucy.
 - Shells | 5 | Warm the taco shells in a 180°C (350°F) oven.
 - Set out | | Set out the beef, lettuce, diced tomatoes, cheese, sour cream and salsa so everyone builds their own.
 
@@ -428,7 +428,7 @@ Brown sugar | 1 tbsp | P
 Worcestershire sauce | 1 tbsp | P
 Yellow mustard | 1 tsp | P
 Hamburger buns | 4 | B
-- Brown | 8 | Brown the beef with the diced onion and pepper and drain the fat. Add the garlic.
+- Brown | 8 | Brown the beef with the diced onion and pepper until no pink is left, and drain the fat. Add the garlic.
 - Simmer | 10 | Stir in the tomato sauce, ketchup, sugar, Worcestershire and mustard and simmer until thick.
 - Serve | | Spoon onto toasted buns.
 
@@ -446,7 +446,7 @@ Fresh parsley | 2 tbsp | V
 Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
 - Vegetables | 6 | Cook the onion, carrots and celery in the oil until starting to soften. Add the garlic.
-- Simmer | 20 | Add the broth, chicken, thyme and bay leaf and simmer until the chicken is cooked. Lift it out and shred it.
+- Simmer | 20 | Add the broth, chicken, thyme and bay leaf and simmer until the chicken is cooked through (74°C). Lift it out and shred it.
 - Noodles | 8 | Add the noodles and cook until tender. Return the chicken, season, remove the bay leaf and stir in the parsley.
 
 # bbq-pulled-chicken-sandwiches | 4 | Easy
@@ -459,7 +459,7 @@ Coleslaw mix | 3 cup | V
 Mayonnaise | 1/4 cup | P
 Dill pickle slices | 1/2 cup | P
 Salt | taste | S
-- Simmer | 20 | Season the chicken with paprika and salt and simmer in a covered pan with half the BBQ sauce and 1/2 cup water until very tender.
+- Simmer | 25 | Season the chicken with paprika and salt and simmer in a covered pan over medium-low with half the BBQ sauce and 1/2 cup water until it shreds easily with a fork, about 25 minutes.
 - Shred | 3 | Shred the chicken with two forks and stir in the rest of the sauce and the vinegar.
 - Slaw | | Toss the coleslaw mix with the mayonnaise and a pinch of salt.
 - Build | | Pile the chicken onto toasted buns with slaw and pickles.
