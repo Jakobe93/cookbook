@@ -1,0 +1,46 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+grilled-veggie-and-hummus-wraps | keeps 2 ; ahead 2 @1: Grill the vegetables and refrigerate
+falafel-pitas-with-tahini-slaw | keeps 1 ; ahead 3 @2: Make the tahini sauce ; ahead 1: Shred the cabbage and grate the carrot
+chicken-tikka-wraps | keeps 2 ; window 2-24h @1: Toss the chicken with the yogurt, tikka paste, lemon and salt and refrigerate ; ahead 2 @3: Make the raita
+thai-peanut-chicken-wraps | keeps 1 ; ahead 4: Whisk the peanut sauce ; ahead 2: Shred the cabbage and carrot and slice the pepper
+spicy-tuna-wraps | keeps 1 ; ahead 3: Cook the rice and refrigerate
+hummus-turkey-pinwheels | keeps 2 ; window 1-24h @1-3: Roll the pinwheels, wrap and refrigerate; slice before serving
+pb-and-j-sushi-rolls | keeps 1
+chicken-bacon-ranch-melts | keeps 1 ; ahead 3 @1: Cook the bacon
+chicken-parm-sandwiches | keeps 2 ; ahead 1 @1: Pound and bread the cutlets and refrigerate on a rack
+pulled-pork-sandwiches-with-slaw | keeps 3 ; ahead 1 @2: Toss the slaw
+fried-fish-sandwiches | keeps 0
+shrimp-po-boys | keeps 0 ; ahead 3 @1: Make the remoulade
+crab-salad-rolls | keeps 1 ; ahead 1 @1: Make the crab salad and refrigerate
+mediterranean-tuna-salad-sandwiches | keeps 3 ; ahead 3 @1: Make the tuna and bean salad and refrigerate
+curry-chicken-salad-sandwiches | keeps 3 ; ahead 3 @1: Make the curry chicken salad and refrigerate
+smoked-salmon-sm-rrebr-d | keeps 0 ; ahead 3 @1: Boil, cool and peel the eggs
+lemongrass-tofu-banh-mi | keeps 2 ; ahead 5 @1: Make the pickled carrot and daikon ; window 1-24h @2: Marinate the pressed tofu in the lemongrass mixture and refrigerate
+veggie-quesadillas | keeps 1 ; ahead 2 @1: Cook the vegetable filling and refrigerate
+steak-sandwiches-with-caramelized-onions | keeps 1 ; ahead 4 @1: Caramelize the onions and refrigerate
+peanut-butter-banana-wraps | keeps 0
+tuna-salad-lettuce-cups | keeps 2 ; ahead 2 @1: Make the tuna salad and refrigerate
+blt-lettuce-wraps | keeps 0 ; ahead 3 @1: Cook the bacon
+cloud-bread-turkey-sandwiches | keeps 2 ; ahead 2 @1-2: Bake the cloud bread and keep it in a covered container in the fridge
+egg-salad-stuffed-avocados | keeps 0 ; ahead 3 @1-2: Boil the eggs and make the egg salad
+rice-paper-chicken-rolls | keeps 0 ; ahead 4 @2: Make the dipping sauce ; ahead 1: Cook the vermicelli and cut the vegetables
+chicken-waldorf-salad | keeps 2 ; ahead 2 @1: Mix the dressing
+chopped-italian-salad | keeps 1 ; ahead 5 @1: Whisk the dressing ; ahead 2: Chop the meats and cheese
+grilled-halloumi-salad | keeps 0
+fattoush | keeps 0 ; ahead 3 @1: Bake the pita chips and keep them in a tin ; ahead 3 @2: Whisk the dressing
+taco-salad | keeps 1 ; ahead 3 @1: Cook the taco beef and refrigerate
+chef-s-salad | keeps 1 ; ahead 3 @1: Boil, cool and peel the eggs
+thai-beef-salad | keeps 1 ; ahead 3 @2: Mix the dressing
+panzanella | keeps 0 ; ahead 2 @1: Toast the bread and keep it in a tin
+lentil-feta-salad | keeps 3
+strawberry-spinach-salad-with-chicken | keeps 1 ; ahead 5 @3: Whisk the dressing ; ahead 3 @2: Toast the almonds
+sesame-ginger-salmon-salad | keeps 1 ; ahead 5 @2: Whisk the dressing
+black-bean-and-corn-salad | keeps 3
+buffalo-chicken-salad | keeps 1
+roasted-beet-and-goat-cheese-salad | keeps 2 ; ahead 4 @1: Roast and peel the beets and refrigerate ; ahead 5 @3: Whisk the dressing
+harvest-salad-with-apples-and-pecans | keeps 1 ; ahead 7 @1: Candy the pecans and keep them in a jar ; ahead 5 @2: Whisk the dressing
+shrimp-louie-salad | keeps 1 ; ahead 3 @1: Boil the eggs and blanch the asparagus ; ahead 4 @2: Make the Louie dressing
+quinoa-power-salad | keeps 4 ; ahead 3 @1-2: Cook the quinoa and roast the sweet potato ; ahead 5 @3: Whisk the dressing
+german-potato-and-bacon-salad | keeps 4
+smoked-trout-salad | keeps 1 ; ahead 2 @1: Boil and cool the potatoes ; ahead 3 @2: Make the horseradish dressing
+butternut-squash-soup | keeps 5 ; freezes ; twice ; ahead 3: Peel and cube the squash and chop the onion and carrots

@@ -1,0 +1,46 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+cream-of-mushroom-soup | keeps 4 ; freezes ; ahead 2: Slice the mushrooms and chop the onion
+new-england-clam-chowder | keeps 3 ; ahead 2: Dice the potatoes (in cold water), onion and celery, and cook the bacon
+italian-wedding-soup | keeps 3 ; freezes ; ahead 1 @1: Mix and roll the tiny meatballs and refrigerate
+mulligatawny-soup | keeps 4 ; freezes ; twice ; ahead 2: Chop the onion, carrots, celery and apple
+borscht | keeps 5 ; freezes ; twice ; ahead 3 @1: Make the beef broth, shred the beef and refrigerate both
+wonton-soup | keeps 2 ; freezes 3 ; ahead 1 @1-2: Make the filling and fold the wontons, then refrigerate on a floured tray (or freeze)
+roasted-red-pepper-soup | keeps 5 ; freezes ; twice
+gazpacho | keeps 3 ; window 2-48h @1-2: Blend the gazpacho and chill
+carrot-ginger-soup | keeps 5 ; freezes ; twice ; ahead 3: Slice the carrots and chop the onion
+turkey-and-wild-rice-soup | keeps 4 ; freezes ; twice ; ahead 3: Chop the onion, carrots, celery and mushrooms
+loaded-baked-potato-soup | keeps 3 ; ahead 3 @1: Cook the bacon ; ahead 2: Peel and cube the potatoes (in cold water)
+beef-barley-soup | keeps 5 ; freezes ; twice ; ahead 3: Chop the onion, carrots, celery and mushrooms
+zuppa-toscana | keeps 3 ; ahead 3 @1: Cook the bacon and sausage and refrigerate
+tom-yum-soup | keeps 2 ; ahead 2: Cut the lemongrass and galangal and slice the mushrooms
+pasta-e-ceci | keeps 3 ; ahead 2: Chop the onion, garlic and rosemary
+caldo-verde | keeps 4 ; freezes ; ahead 2: Slice the potatoes (in cold water) and cut the greens into thin ribbons
+finnish-salmon-soup-lohikeitto | keeps 2 ; ahead 2: Dice the potatoes (in cold water) and carrot and slice the leek
+matzo-ball-soup | keeps 4 ; freezes ; window 1-24h @1: Make the matzo ball mix and refrigerate ; ahead 3 @2: Make the soup and refrigerate
+maritime-seafood-chowder | keeps 2 ; ahead 2 @1-3: Make the chowder base without the seafood and refrigerate; add the seafood on the night
+cauliflower-cheese-soup | keeps 4 ; ahead 2: Cut the cauliflower and chop the onion
+mushroom-barley-soup | keeps 5 ; freezes ; twice ; ahead 3: Slice the mushrooms and chop the onion, carrots and celery
+spicy-tuna-poke-bowls | keeps 0 ; ahead 3 @3: Mix the spicy mayo
+sushi-burritos | keeps 0 ; ahead 1: Cut the vegetables into matchsticks and mix the crab
+mediterranean-mezze-plate | keeps 2
+bulgogi-tofu-bowls | keeps 3 ; window 1-24h @2: Slice the tofu and coat it in the bulgogi marinade, then refrigerate
+ploughman-s-lunch | keeps 0 ; ahead 3 @1: Boil, cool and peel the eggs
+homemade-lunch-kit-boxes | keeps 4
+instant-noodle-jars-with-chicken | keeps 4
+greek-orzo-salad-jars | keeps 5
+chicken-caesar-pasta-salad | keeps 3
+turkey-and-hummus-bento-boxes | keeps 4
+taco-pasta-salad | keeps 4
+tuna-pasta-salad | keeps 3
+margherita-flatbread | keeps 1
+chicken-pesto-flatbread | keeps 1
+mushroom-and-caramelized-onion-flatbread | keeps 2 ; ahead 4 @1-2: Caramelize the onions and cook the mushrooms, then refrigerate ; window 8-24h: If the pizza dough is frozen, move it to the fridge to thaw, in an oiled bag
+lahmacun-turkish-flatbread | keeps 2 ; freezes ; ahead 1 @1: Make the meat topping and refrigerate ; window 8-24h: If the pizza dough is frozen, move it to the fridge to thaw, in an oiled bag
+mediterranean-naan-pizzas | keeps 1
+pita-pizzas | keeps 1
+beef-empanadas | keeps 3 ; freezes 3 ; ahead 2 @1: Make the filling and cool it completely in the fridge
+cornish-pasties | keeps 3 ; freezes 3 ; ahead 2 @1: Make the pastry and refrigerate
+finnish-meat-pies-lihapiirakka | keeps 3 ; freezes 3 ; ahead 2 @2: Make the filling and refrigerate ; window 8-24h @1: Make the dough and let it rise slowly in the fridge
+jamaican-beef-patties | keeps 3 ; freezes 3 ; ahead 2 @1-2: Make the pastry and filling and refrigerate both
+spanakopita | keeps 4 ; freezes 3 ; ahead 1 @1-2: Make the spinach filling and refrigerate
+sausage-rolls | keeps 3 ; freezes 3 ; ahead 1 @1-3: Fill, roll and cut the sausage rolls and refrigerate on the tray; bake straight from the fridge

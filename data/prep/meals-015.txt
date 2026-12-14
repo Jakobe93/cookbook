@@ -1,0 +1,46 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+sweet-potato-breakfast-hash-with-sausage | keeps 2 ; ahead 2: Dice the sweet potatoes (in cold water), onion and pepper
+polenta-breakfast-bowls-with-eggs | keeps 1
+cinnamon-rice-porridge-riisipuuro | keeps 4 ; ahead 3 @1-2: Cook the porridge and refrigerate; loosen with milk as you reheat
+breakfast-fried-rice | keeps 1 ; ahead 3: Cook the rice and refrigerate (day-old rice fries best)
+corned-beef-hash | keeps 3 ; ahead 2 @1: Boil and drain the potatoes and refrigerate (they crisp better cold)
+sausage-and-egg-freezer-muffins | keeps 4 ; freezes 2
+make-ahead-breakfast-bowls | keeps 4
+freezer-waffles | keeps 3 ; freezes 3
+freezer-pancakes | keeps 3 ; freezes 3
+bacon-gruyere-egg-bites | keeps 5 ; freezes 2
+yogurt-parfait-jars | keeps 4
+drive-thru-style-egg-muffin-sandwiches | keeps 3 ; freezes 2
+diner-style-big-breakfast-platter | keeps 0 ; ahead 2: Dice the potatoes (in cold water) and the onion
+breakfast-crunchwrap | keeps 2 ; freezes 1
+diner-style-western-sandwich | keeps 0 ; ahead 2: Dice the ham, pepper and onion
+cafe-style-egg-and-avocado-bagel | keeps 0
+eggs-florentine | keeps 0
+crab-cake-benedict | keeps 1 ; ahead 1 @1: Shape and coat the crab cakes and refrigerate (chilled, they hold together better)
+huevos-divorciados | keeps 0
+bananas-foster-french-toast | keeps 0
+sausage-and-spinach-breakfast-strata | keeps 4 ; freezes ; window 8-24h @1-3: Assemble the strata, cover and refrigerate overnight
+eggnog-french-toast | keeps 1
+gingerbread-pancakes | keeps 2 ; freezes 1 ; ahead 3: Whisk the dry ingredients together in a covered bowl
+ham-and-asparagus-quiche | keeps 4 ; freezes ; ahead 2 @1-4: Bake the quiche and refrigerate; serve cold or warm slices at 160°C (325°F)
+wild-blueberry-pancakes | keeps 2 ; freezes 1 ; ahead 3: Whisk the dry ingredients together in a covered bowl
+bannock-with-jam | keeps 2 ; freezes 1
+mexican-breakfast-torta | keeps 0
+arepas-with-eggs-and-cheese | keeps 2 ; freezes 2 ; ahead 2 @1-2: Shape and cook the arepas, cool and refrigerate; reheat in a dry pan
+gallo-pinto-with-eggs | keeps 3 ; ahead 3: Cook the rice and refrigerate (day-old rice works best)
+kaya-toast-with-soft-eggs | keeps 0
+swedish-pancakes-with-lingonberry | keeps 2 ; freezes 1 ; window 1-24h @1: Whisk the batter and refrigerate
+nalesniki-polish-cheese-crepes | keeps 2 ; freezes 2 ; ahead 1 @1-3: Make the crepes and filling and fill them, then refrigerate; fry on the morning
+syrniki-cottage-cheese-pancakes | keeps 2 ; freezes 2 ; ahead 1 @1-2: Mix and shape the syrniki and refrigerate on a floured tray
+soft-boiled-eggs-and-soldiers | keeps 0
+breakfast-nachos | keeps 0
+sweet-potato-toast-with-almond-butter | keeps 0 ; ahead 3 @1: Slice the sweet potato and keep it in water in the fridge
+classic-blt | keeps 0 ; ahead 3 @1: Cook the bacon
+chicken-avocado-blt-wraps | keeps 1 ; ahead 3 @1: Cook the bacon
+reuben-sandwiches | keeps 1 ; ahead 5 @1: Mix the Russian dressing
+cuban-sandwiches | keeps 1 ; freezes 1
+muffuletta | keeps 2 ; ahead 5 @1: Make the olive salad ; window 1-24h @2-3: Build the muffuletta, wrap tightly and refrigerate under a weight
+croque-monsieur | keeps 1 ; ahead 2 @1: Make the béchamel and refrigerate
+pesto-chicken-paninis | keeps 1
+turkey-cranberry-brie-sandwiches | keeps 1
+roast-beef-and-horseradish-sandwiches | keeps 1 ; ahead 5 @1: Mix the horseradish sauce

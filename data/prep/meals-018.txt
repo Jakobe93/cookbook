@@ -1,0 +1,46 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+stromboli | keeps 3 ; freezes ; window 8-24h: If the pizza dough is frozen, move it to the fridge to thaw, in an oiled bag
+patty-melts | keeps 1 ; ahead 3 @1: Cook the onions and refrigerate
+newfoundland-fish-cakes | keeps 3 ; freezes ; window 24-48h @1: Soak the salt cod in cold water in the fridge, changing the water a few times ; ahead 2 @2-3: Make the fish cake mix and refrigerate
+salmon-cakes-with-lemon-aioli | keeps 2 ; freezes ; ahead 1 @1: Mix and shape the salmon cakes and refrigerate ; ahead 3 @2: Make the aioli
+sweet-potato-black-bean-wraps | keeps 2 ; ahead 3 @1: Roast the sweet potatoes and refrigerate
+hot-turkey-sandwich-with-gravy | keeps 1 ; ahead 3 @1: Make the gravy and refrigerate
+diner-style-hot-chicken-sandwich | keeps 1 ; ahead 3 @2: Make the gravy and refrigerate
+greek-salad-wraps | keeps 1 ; ahead 1 @1: Chop the salad vegetables and refrigerate (dress them at lunchtime)
+chicken-vermicelli-bowls-bun-ga | keeps 2 ; window 1-24h @1: Coat the chicken in the lemongrass marinade and refrigerate ; ahead 4 @2: Make the nuoc cham
+spam-musubi | keeps 1
+gimbap | keeps 1 ; ahead 1 @2: Cook the beef, omelette strips, carrots and spinach and refrigerate
+inari-sushi | keeps 1
+mushroom-shawarma-wraps | keeps 2 ; ahead 3 @2: Make the tahini sauce
+sabich-eggplant-and-egg-pita | keeps 1 ; ahead 3 @2: Boil, cool and peel the eggs ; ahead 1 @1: Fry the eggplant and refrigerate
+turkey-and-cheese-roll-ups | keeps 2
+pizza-grilled-cheese | keeps 0
+upgraded-instant-ramen-with-egg-and-greens | keeps 0 ; ahead 3 @1: Boil, cool and peel the egg
+sopa-de-fideo | keeps 2
+farro-bowls-with-roasted-veg | keeps 4 ; ahead 4 @1: Cook the farro ; ahead 5 @3: Whisk the tahini dressing
+mediterranean-couscous-salad | keeps 4
+bbq-chicken-salad | keeps 1
+nordic-shrimp-and-egg-open-sandwiches | keeps 0 ; ahead 3 @1: Boil, cool and peel the eggs
+tantanmen-ramen | keeps 2 ; ahead 3 @1: Cook the pork topping and refrigerate
+udon-noodle-soup | keeps 1
+laksa | keeps 2 ; ahead 2 @1-2: Make the laksa broth and refrigerate ; ahead 3: Boil and peel the eggs
+khao-soi | keeps 3 ; freezes ; ahead 2 @1-2: Make the curry with the chicken and refrigerate
+dan-dan-noodles | keeps 2 ; ahead 3 @1: Cook the pork topping and refrigerate
+zha-jiang-mian | keeps 3 ; freezes ; ahead 3 @1: Make the meat sauce and refrigerate
+cold-soba-with-dipping-sauce | keeps 2 ; ahead 5 @1: Make the dipping sauce and chill
+ham-and-cheese-croissants | keeps 0
+smoked-turkey-and-apple-paninis | keeps 0
+buffalo-cauliflower-wraps | keeps 1
+tempeh-blt | keeps 2 ; window 1-24h @1: Marinate the tempeh strips and refrigerate
+harira-moroccan-lentil-soup | keeps 5 ; freezes ; twice ; ahead 3: Chop the onion and celery
+velvet-chicken-corn-soup | keeps 2
+sweet-potato-and-black-bean-quesadillas | keeps 2 ; ahead 3 @1: Make the sweet potato and bean filling and refrigerate
+turkey-avocado-wraps | keeps 0
+tandoori-chicken-naan-wraps | keeps 2 ; window 2-24h @1: Coat the chicken in the tandoori yogurt and refrigerate ; ahead 2 @3: Make the mint sauce
+katsu-sando | keeps 1 ; ahead 1 @1: Pound and bread the pork and refrigerate on a rack
+japanese-egg-sando | keeps 1 ; ahead 2 @1-2: Boil the eggs and make the egg filling
+bacon-ranch-pasta-salad | keeps 4
+ham-and-bean-soup | keeps 5 ; freezes ; twice ; window 8-24h: Soak the navy beans in plenty of cold water
+pimento-cheese-sandwiches | keeps 1 ; ahead 5 @1: Make the pimento cheese and refrigerate
+garlic-parmesan-chicken-cutlets | keeps 2 ; ahead 1 @1-2: Pound and bread the cutlets and refrigerate on a rack
+hawaiian-pork-chops | keeps 3 ; ahead 3 @1: Cook the rice, cool it quickly and refrigerate
