@@ -1,0 +1,46 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+
+# cheesy-chicken-enchilada-bake
+src Pinch of Yum | https://pinchofyum.com/Chicken-Enchilada-Casserole
+src The Cozy Cook | https://thecozycook.com/chicken-enchilada-casserole/
+ok  500 g cooked chicken (about 3 cups), a 540 ml can of sauce, beans, 8 small tortillas and 300 g cheese layered twice match both (2-3 cups chicken, 2 1/2 cups sauce, 2-3 1/2 cups cheese, 6-8 tortillas)
+ok  190°C (375°F) about 25 minutes until bubbling matches (Pinch of Yum: 375°F, 30 covered + 5; The Cozy Cook: 350°F, 15 + 15)
+
+# grilled-cheese-and-tomato-soup
+src Mel's Kitchen Cafe | https://www.melskitchencafe.com/the-best-tomato-soup/
+src Once Upon a Chef | https://www.onceuponachef.com/2009/12/classic-tomato-soup.html
+ok  Canned tomatoes with onion, broth, a little sugar and basil, simmered about 15 minutes, blended and finished with cream, matches Mel's Kitchen Cafe (10-15 minutes, 1/2-3/4 cup cream for twice our tomatoes)
+
+# beef-stew-with-biscuits
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/beef-stew-with-carrots-potatoes.html
+src Jessica Gavin | https://www.jessicagavin.com/classic-beef-stew/
+fix Simmer 75 -> 90 minutes (1 1/2-2 hours) before the vegetables and 35 after: stewing beef needs 2-3 hours to go tender (Once Upon a Chef: 2 hours, then 1 more with the vegetables)
+ok  900 g beef floured and browned in batches, tomato paste, 1 litre broth, thyme and bay leaves match both
+
+# lemon-herb-chicken-with-quinoa
+src Feasting at Home | https://www.feastingathome.com/quinoa-chicken-salad-with-heirloom-tomatoes
+src Little Broken | https://www.littlebroken.com/lemon-chicken-quinoa-salad/
+ok  1 cup quinoa simmered covered about 15 minutes (ours 2 cups water; both use 1 3/4), with tomatoes, cucumber, lots of parsley, red onion, olive oil and lemon, matches both; chicken to 74°C
+
+# shrimp-poke-bowls
+src We Are Not Martha | https://wearenotmartha.com/shrimp-poke-bowls/
+src Platings and Pairings | https://www.platingsandpairings.com/shrimp-sushi-bowls-recipe/
+ok  1 1/2 cups sushi rice seasoned with rice vinegar, 450 g shrimp, edamame, cucumber, avocado and carrot match We Are Not Martha; cooked shrimp tossed with soy, sesame oil and sriracha as Platings and Pairings does
+
+# turkey-meatballs-with-zucchini-noodles
+src Damn Delicious | https://damndelicious.net/2017/01/20/zucchini-noodles-with-turkey-meatballs
+src Diabetes Food Hub | https://diabetesfoodhub.org/recipes/turkey-meatballs-and-zucchini-noodles
+fix Meatballs baked to 74°C (ground poultry)
+ok  200°C (400°F) for about 18 minutes matches Damn Delicious (18-20); zucchini cooked only until just tender, as both do. Almond flour in place of crumbs keeps it low-carb
+
+# miso-glazed-salmon-with-bok-choy
+src Foodie Crush | https://www.foodiecrush.com/miso-salmon/
+src White On Rice Couple | https://whiteonricecouple.com/miso-salmon-recipe/
+fix Added the broiler distance (about 15 cm), 8-10 minutes and 70°C; foil tent if the glaze darkens (both: rack 6-7 inches from the broiler, 5-10 minutes)
+ok  Miso glaze with a sweetener (maple instead of mirin and sugar) brushed on and broiled, as both do
+
+# chicken-burrito-bowls
+src Cooking Classy | https://www.cookingclassy.com/chicken-burrito-bowl/
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/chicken-burrito-bowl-cilantro-lime-rice/
+fix Chicken thighs about 6 minutes a side over medium-high to 74°C, as Cooking Classy does
+ok  Chili powder and cumin on thighs, cilantro-lime rice, black beans, corn, tomato, avocado and cheddar match Cooking Classy
