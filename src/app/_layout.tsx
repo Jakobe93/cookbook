@@ -10,11 +10,12 @@ import { ShareIntentProvider, useShareIntentContext } from 'expo-share-intent';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
 import * as SystemUI from 'expo-system-ui';
-import { useEffect } from 'react';
+import { useEffect, useMemo } from 'react';
 import { Alert } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { AppProvider, useApp, useTheme } from '@/lib/store';
-import { scheduleGroceryReminder } from '@/lib/reminders';
+import { allJobs } from '@/lib/getAhead';
+import { scheduleGroceryReminder, schedulePrep } from '@/lib/reminders';
 import { UpdateProvider } from '@/lib/useUpdates';
 
 SplashScreen.preventAutoHideAsync().catch(() => {});
@@ -60,11 +61,28 @@ function Shell({ fontsReady }: { fontsReady: boolean }) {
     scheduleGroceryReminder(reminder, groceryDay, reminderHour).catch(() => {});
   }, [ready, reminder, groceryDay, reminderHour]);
 
+  // Get-ahead reminders follow the plans, your routine and what's ticked off. Rescheduled only when
+  // the moments themselves change.
+  const { plans, planSettings, prefs, routine, prepDone } = state;
+  const prepKey = useMemo(() => {
+    const done = new Set(prepDone);
+    const jobs = allJobs({ plans, planSettings, prefs, routine, prepDone }).filter((j) => !done.has(j.id));
+    return JSON.stringify(jobs.map((j) => [j.id, j.when]));
+  }, [plans, planSettings, prefs, routine, prepDone]);
+  useEffect(() => {
+    if (!ready) return;
+    const t = setTimeout(() => {
+      const done = new Set(prepDone);
+      schedulePrep(allJobs({ plans, planSettings, prefs, routine, prepDone }).filter((j) => !done.has(j.id)), routine).catch(() => {});
+    }, 1500);
+    return () => clearTimeout(t);
+  }, [ready, prepKey]); // eslint-disable-line react-hooks/exhaustive-deps -- prepKey covers the inputs
+
   // Tapping a reminder opens the plan or the list.
   useEffect(() => {
     const sub = Notifications.addNotificationResponseReceivedListener((r) => {
       const open = r.notification.request.content.data?.open;
-      if (open === '/plan' || open === '/list') router.push(open);
+      if (open === '/plan' || open === '/list' || open === '/prep') router.push(open);
       else if (typeof open === 'string' && /^\/cook\/[\w-]+$/.test(open)) router.push({ pathname: '/cook/[id]', params: { id: open.slice(6) } });
     });
     return () => sub.remove();
@@ -94,6 +112,7 @@ function Shell({ fontsReady }: { fontsReady: boolean }) {
         <Stack.Screen name="cook/[id]" options={{ animation: 'fade' }} />
         <Stack.Screen name="pantry" />
         <Stack.Screen name="history" />
+        <Stack.Screen name="prep" />
       </Stack>
     </>
   );

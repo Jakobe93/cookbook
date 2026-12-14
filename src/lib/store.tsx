@@ -3,6 +3,7 @@ import { createContext, useContext, useEffect, useMemo, useRef, useState, type R
 import { useColorScheme } from 'react-native';
 import { defaultPrefs, setCustomDishes, type Dish, type Prefs } from './library';
 import { setCustomRecipes, type FullRecipe } from './recipes';
+import { defaultRoutine, type Routine } from './prep';
 import { palettes, type Palette } from './theme';
 
 // Everything the app remembers lives on the phone only (AsyncStorage).
@@ -43,6 +44,14 @@ export type PlanDay = {
   side?: string;
   /** Why the planner picked a meal: "Chicken thighs on sale at Metro". */
   why?: Partial<Record<Slot, string>>;
+  /** Eaten again from a double batch cooked earlier in the week (cook once, eat twice). */
+  again?: Slot[];
+  /** From the freezer stash: thawed and reheated, nothing to buy. */
+  frozen?: Slot[];
+  /** Cook a second batch to freeze. */
+  double?: Slot[];
+  /** The freezer stash has been counted down for this day's frozen meals. */
+  settled?: boolean;
 };
 /** A recipe the user imported from a link. Works everywhere a built-in dish does. */
 export type CustomRecipe = { dish: Dish; recipe: FullRecipe; addedAt: number };
@@ -80,6 +89,12 @@ export type AppState = {
   timers: CookTimer[];
   /** Fresh things left over from last week's shop, to use up first. Gone after `until`. */
   leftovers: { name: string; until: number }[];
+  /** Your week: work hours, dinner time, fresh or frozen meat, busy nights. */
+  routine: Routine;
+  /** Cooked meals in the freezer, ready for busy nights. */
+  freezer: { id: string; dish: string; servings: number; at: number }[];
+  /** Prep jobs ticked off (prep.ts Job ids). Old ones are dropped with their week. */
+  prepDone: string[];
 };
 
 export const defaultPlanSettings: PlanSettings = {
@@ -108,6 +123,9 @@ const initial: AppState = {
   cooked: [],
   timers: [],
   leftovers: [],
+  routine: defaultRoutine,
+  freezer: [],
+  prepDone: [],
 };
 
 const KEY = 'mise.state.v1';
@@ -116,7 +134,7 @@ const KEY = 'mise.state.v1';
 export function hydrate(saved: Partial<AppState> & { plan?: WeekPlan | null }): AppState {
   const { plan, ...rest } = saved;
   const plans = rest.plans ?? (plan ? [plan] : []); // builds before b22 kept a single plan
-  return { ...initial, ...rest, plans, prefs: { ...defaultPrefs, ...rest.prefs }, planSettings: { ...defaultPlanSettings, ...rest.planSettings } };
+  return { ...initial, ...rest, plans, prefs: { ...defaultPrefs, ...rest.prefs }, planSettings: { ...defaultPlanSettings, ...rest.planSettings }, routine: { ...defaultRoutine, ...rest.routine } };
 }
 
 type Ctx = {

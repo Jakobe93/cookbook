@@ -1,0 +1,36 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+garlic-butter-shrimp-linguine | keeps 2 ; ahead 1: Mince the garlic, chop the parsley and grate the parmesan
+honey-garlic-chicken-stir-fry | keeps 3 ; ahead 1 @2: Cut the chicken and toss it with the cornstarch, and whisk the sauce ; ahead 3: Cut the broccoli into florets and slice the pepper ; ahead 3 @1: Cook the rice, cool it quickly and refrigerate
+beef-and-broccoli-rice-bowls | keeps 3 ; ahead 1 @2: Slice the steak and toss it with the cornstarch, and whisk the sauce ; ahead 3: Cut the broccoli into florets ; ahead 3 @1: Cook the rice, cool it quickly and refrigerate
+chicken-quesadillas-with-pico | keeps 1 ; ahead 1 @1: Make the pico de gallo and keep it covered in the fridge
+creamy-tuscan-chicken | keeps 3 ; ahead 1 @1: Pound and season the chicken and keep it covered in the fridge
+korean-beef-bowls | keeps 3 ; freezes ; ahead 3 @1: Cook the rice, cool it quickly and refrigerate ; ahead 2: Whisk the sugar, soy sauce, gochujang and sesame oil together
+pesto-gnocchi-with-cherry-tomatoes | keeps 2
+teriyaki-salmon-with-rice | keeps 2 ; ahead 5 @2: Make the teriyaki sauce and refrigerate it ; ahead 3 @1: Cook the rice, cool it quickly and refrigerate
+turkey-taco-lettuce-wraps | keeps 2 ; freezes ; ahead 2: Wash and separate the lettuce leaves and dice the tomatoes
+chicken-fajita-sheet-pan | keeps 3 ; window 1-24h @2: Slice the chicken, peppers and onion and toss with the oil and spices, then refrigerate
+shrimp-fried-rice | keeps 2 ; ahead 3: Cook the rice, spread it out to cool and refrigerate (day-old rice fries best)
+black-bean-tostadas | keeps 1 ; ahead 3 @1: Make the refried beans and refrigerate ; ahead 1: Dice the tomatoes and shred the lettuce
+lemon-pepper-pork-chops-with-green-beans | keeps 3 ; ahead 3: Trim the green beans
+spicy-peanut-noodles | keeps 3 ; ahead 5 @2: Whisk the peanut sauce and refrigerate ; ahead 3: Shred the cabbage and grate the carrots
+steak-tacos-with-chimichurri | keeps 2 ; ahead 2 @1: Make the chimichurri and refrigerate
+caprese-chicken | keeps 2
+cajun-shrimp-and-sausage-skillet | keeps 2 ; ahead 2: Chop the peppers, onion and zucchini and slice the sausage
+greek-chicken-pitas-with-tzatziki | keeps 3 ; window 1-24h @1: Toss the chicken with the oil, lemon, oregano, garlic and salt and refrigerate ; ahead 2 @2: Make the tzatziki
+tomato-basil-tortellini | keeps 3 ; ahead 3: Make the tomato sauce (without the cream) and refrigerate
+sesame-ginger-chicken-noodles | keeps 3 ; ahead 2: Slice the chicken, slice the pepper and trim the snow peas ; ahead 3: Whisk the soy sauce, sesame oil, vinegar and honey
+chorizo-and-egg-breakfast-tacos | keeps 1
+pan-seared-cod-with-lemon-butter | keeps 2 ; ahead 2 @1: Boil the potatoes, cool and refrigerate, then warm them in the pan
+thai-basil-chicken-pad-kra-pao | keeps 2 ; ahead 1: Chop the chicken, mince the garlic and chilies and slice the shallots ; ahead 3 @1: Cook the rice, cool it quickly and refrigerate
+chicken-caesar-wraps | keeps 1 ; ahead 3: Cook and crumble the bacon ; ahead 2: Wash, dry and chop the romaine
+mushroom-stroganoff | keeps 3 ; ahead 2: Slice the mushrooms and chop the onion and garlic
+bang-bang-shrimp-rice-bowls | keeps 2 ; ahead 3 @1: Cook the rice, cool it quickly and refrigerate ; ahead 3 @2: Stir the bang bang sauce together and refrigerate ; ahead 1: Slice the cucumber and shred the carrot
+chicken-and-rice-skillet | keeps 3 ; freezes ; ahead 2: Chop the onion and garlic
+black-bean-and-sweet-potato-chili | keeps 5 ; freezes ; twice ; ahead 3: Peel and cube the sweet potatoes (cover with cold water in the fridge) and chop the onion and pepper
+sausage-and-peppers-pasta | keeps 3 ; freezes ; ahead 2: Slice the peppers and onion and mince the garlic
+egg-fried-rice-with-veggies | keeps 2 ; ahead 3: Cook the rice, spread it out to cool and refrigerate (day-old rice fries best)
+lentil-sloppy-joes | keeps 4 ; freezes ; twice ; ahead 3 @1-2: Make the filling and refrigerate; reheat with a splash of water
+baked-potato-bar | keeps 3 ; ahead 2: Scrub the potatoes and slice the green onions
+beef-and-bean-burritos | keeps 3 ; freezes ; ahead 3 @1: Cook the taco beef and refrigerate ; ahead 3: Cook the rice, cool it quickly and refrigerate
+chickpea-curry | keeps 4 ; freezes ; twice ; ahead 3 @2-3: Make the curry without the spinach and refrigerate; add the spinach when you reheat it ; ahead 3 @1: Cook the rice, cool it quickly and refrigerate
+tuna-melt-sandwiches | keeps 1 ; ahead 2 @1: Make the tuna salad and refrigerate

@@ -168,6 +168,72 @@ if (process.argv[2] !== 'todo' && process.env.ALLOW_UNDESCRIBED !== '1' && undes
   errors.push(`${undescribed.length} dish(es) have no description, e.g. ${undescribed.slice(0, 5).map((d) => d.id).join(', ')}`);
 }
 
+// Prep tags (data/prep/*.txt), one line per dish, tags split by " ; ":
+//   chili-con-carne | keeps 4 ; freezes ; twice ; ahead 2 @1: Chop the onion, pepper and garlic
+//   keeps N            days it keeps in the fridge once cooked (0: eat it right away)
+//   freezes [months]   freezes well once cooked (3 months unless given)
+//   twice              as good or better on a second night (cook once, eat twice)
+//   ahead N [@steps]: task          can be done up to N days before cooking (0: earlier the same day)
+//   window A-Bh [@steps]: task      must start between B and A hours before cooking (marinate, soak, rise)
+//   thaw: name / nothaw: name       override which ingredients need thawing
+// @steps lists the recipe steps the task covers (1-based), so cook mode and back-timing can skip them.
+const prepDir = join(root, 'data/prep');
+const prep = {};
+const parseSteps = (s, r, where) => {
+  if (!s) return undefined;
+  const out = [];
+  for (const bit of s.split(',')) {
+    const [a, b] = bit.split('-').map(Number);
+    for (let k = a; k <= (b || a); k++) {
+      if (!(k >= 1 && k <= r.steps.length)) errors.push(`${where}: no step ${k}`);
+      else out.push(k);
+    }
+  }
+  return out;
+};
+for (const file of readdirSync(prepDir).filter((f) => f.endsWith('.txt')).sort()) {
+  readFileSync(join(prepDir, file), 'utf8').split(/\r?\n/).forEach((line, n) => {
+    const where = `prep/${file}:${n + 1}`;
+    const l = line.trim();
+    if (!l || l.startsWith('//')) return;
+    const bar = l.indexOf('|');
+    const id = l.slice(0, bar).trim();
+    const r = recipes[id];
+    if (bar < 0) { errors.push(`${where}: expected "id | tags"`); return; }
+    if (!r) { errors.push(`${where}: no recipe "${id}"`); return; }
+    if (prep[id]) { errors.push(`${where}: "${id}" tagged twice`); return; }
+    const p = {};
+    for (const tag of l.slice(bar + 1).split(' ; ').map((t) => t.trim()).filter(Boolean)) {
+      let m;
+      if ((m = /^keeps (\d+)$/.exec(tag))) p.keeps = Number(m[1]);
+      else if ((m = /^freezes(?: (\d+))?$/.exec(tag))) p.freezes = Number(m[1] ?? 3);
+      else if (tag === 'twice') p.twice = true;
+      else if ((m = /^ahead (\d+)(?: @([\d,-]+))?: (.+)$/.exec(tag))) {
+        if (Number(m[1]) > 7) errors.push(`${where}: ahead more than 7 days`);
+        (p.ahead ??= []).push({ days: Number(m[1]), steps: parseSteps(m[2], r, where), text: m[3] });
+      } else if ((m = /^window (\d+(?:\.\d+)?)-(\d+)h(?: @([\d,-]+))?: (.+)$/.exec(tag))) {
+        const [min, max] = [Number(m[1]), Number(m[2])];
+        if (!(max > min)) errors.push(`${where}: window must run from fewer to more hours`);
+        (p.windows ??= []).push({ min, max, steps: parseSteps(m[3], r, where), text: m[4] });
+      } else if ((m = /^(no)?thaw: (.+)$/.exec(tag))) {
+        const name = m[2].toLowerCase();
+        if (!r.ingredients.some((i) => i.name.toLowerCase().includes(name))) errors.push(`${where}: no ingredient like "${m[2]}"`);
+        (p[m[1] ? 'nothaw' : 'thaw'] ??= []).push(name);
+      } else errors.push(`${where}: unknown tag "${tag}"`);
+    }
+    if (p.keeps === undefined) errors.push(`${where}: needs "keeps N"`);
+    if (p.twice && !(p.keeps >= 3)) errors.push(`${where}: "twice" needs keeps 3 or more`);
+    for (const t of [...(p.ahead ?? []), ...(p.windows ?? [])]) for (const s of t.steps ?? []) {
+      if (!(t.steps.length && s)) errors.push(`${where}: bad steps`);
+    }
+    prep[id] = p;
+  });
+}
+const untagged = library.filter((d) => recipes[d.id] && !prep[d.id]);
+if (process.argv[2] !== 'todo' && process.env.ALLOW_UNTAGGED !== '1' && untagged.length) {
+  errors.push(`${untagged.length} dish(es) have no prep tags, e.g. ${untagged.slice(0, 5).map((d) => d.id).join(', ')}`);
+}
+
 const missing = library.filter((d) => !recipes[d.id]);
 
 if (process.argv[2] === 'todo') {
@@ -206,7 +272,9 @@ if (process.argv[2] === 'nutrition') {
 const ordered = Object.fromEntries(library.filter((d) => recipes[d.id]).map((d) => [d.id, recipes[d.id]]));
 writeFileSync(join(root, 'src/data/recipes.json'), JSON.stringify(ordered) + '\n');
 writeFileSync(join(root, 'src/data/nutrition.json'), JSON.stringify(perServing) + '\n');
+const prepOrdered = Object.fromEntries(library.filter((d) => prep[d.id]).map((d) => [d.id, prep[d.id]]));
+writeFileSync(join(root, 'src/data/prep.json'), JSON.stringify(prepOrdered) + '\n');
 const byKind = {};
 for (const d of missing) byKind[d.kind] = (byKind[d.kind] ?? 0) + 1;
-console.log(`Wrote ${Object.keys(ordered).length} recipes to src/data/recipes.json (${sectioned} with ingredient sections, ${described} described, ${Object.keys(perServing).length} with nutrition)`);
+console.log(`Wrote ${Object.keys(ordered).length} recipes to src/data/recipes.json (${sectioned} with ingredient sections, ${described} described, ${Object.keys(perServing).length} with nutrition, ${Object.keys(prepOrdered).length} with prep tags)`);
 console.log(missing.length ? `Still to write: ${JSON.stringify(byKind)}` : 'Every dish has a recipe.');

@@ -8,6 +8,7 @@ import { pickBackup, shareBackup } from '@/lib/backup';
 import { library } from '@/lib/library';
 import { postalArea } from '@/lib/flyers';
 import { SLOTS, WEEKDAYS } from '@/lib/plan';
+import type { Routine } from '@/lib/prep';
 import { allowReminders } from '@/lib/reminders';
 import { useApp, useTheme, type PlanSettings, type Slot, type ThemeChoice, type Units } from '@/lib/store';
 import { F } from '@/lib/theme';
@@ -30,6 +31,27 @@ function Section({ title, children }: { title: string; children: ReactNode }) {
   );
 }
 
+const clock = (m: number) => new Date(2000, 0, 1, 0, m).toLocaleTimeString('en-CA', { hour: 'numeric', minute: '2-digit' });
+
+/** A time of day in 15-minute steps. */
+function TimeStep({ label, value, onChange, min = 4 * 60, max = 23 * 60 }: { label: string; value: number; onChange: (v: number) => void; min?: number; max?: number }) {
+  const c = useTheme();
+  const btn = (icon: 'minus' | 'plus', by: number, name: string) => (
+    <Pressable accessibilityRole="button" accessibilityLabel={`${label}: ${name}`} onPress={() => onChange(Math.min(max, Math.max(min, value + by)))} hitSlop={4}
+      style={({ pressed }) => ({ width: 40, height: 40, borderRadius: 20, alignItems: 'center', justifyContent: 'center', backgroundColor: c.field, opacity: pressed ? 0.6 : 1 })}>
+      <Feather name={icon} size={16} color={c.text} />
+    </Pressable>
+  );
+  return (
+    <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, paddingHorizontal: 16, paddingVertical: 8 }}>
+      <Text style={{ flex: 1, fontFamily: F.body, fontSize: 15, color: c.body }}>{label}</Text>
+      {btn('minus', -15, '15 minutes earlier')}
+      <Text style={{ width: 82, textAlign: 'center', fontFamily: F.bodySemi, fontSize: 15, color: c.text }}>{clock(value)}</Text>
+      {btn('plus', 15, '15 minutes later')}
+    </View>
+  );
+}
+
 function Inline({ children }: { children: ReactNode }) {
   return <View style={{ paddingHorizontal: 16, paddingBottom: 14, paddingTop: 2 }}>{children}</View>;
 }
@@ -47,6 +69,16 @@ export default function Settings() {
   const savePostal = () => {
     if (postalOk) update({ postal: postalOk });
     else setPostal(state.postal);
+  };
+  const rt = state.routine;
+  const setRoutine = (patch: Partial<Routine>) => update((s) => ({ routine: { ...s.routine, ...patch } }));
+  const toggleDay = (key: 'workDays' | 'busyDays', i: number) => setRoutine({ [key]: rt[key].includes(i) ? rt[key].filter((x) => x !== i) : [...rt[key], i].sort() });
+  const toggleNudges = async (on: boolean) => {
+    if (on && !(await allowReminders().catch(() => false))) {
+      Alert.alert('Notifications are off', 'Turn on notifications for Mise in your phone settings to get get-ahead reminders.');
+      return;
+    }
+    setRoutine({ nudges: on });
   };
   const toggleSlot = (slot: Slot) => setPlan({ slots: ps.slots.includes(slot) ? ps.slots.filter((x) => x !== slot) : [...ps.slots, slot] });
   const toggleReminder = async (on: boolean) => {
@@ -231,6 +263,39 @@ export default function Settings() {
           </Inline>
           <Divider />
           <ToggleRow icon="bell" title="Grocery day reminder" detail={`The night before: plan your week. ${WEEKDAYS[ps.groceryDay]} at ${ps.reminderHour} a.m.: your list is ready.`} value={ps.reminder} onChange={toggleReminder} />
+        </Section>
+
+        <Section title="Your week">
+          <Row icon="clock" title="Get ahead" detail="Thawing, marinating and chopping are timed to when you're home" onPress={() => router.push('/prep')} />
+          <Divider />
+          <Row icon="briefcase" title="Work days" detail="Days you're out. Jobs land before you leave or after you're home." />
+          <Inline>
+            <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+              {WEEKDAYS.map((d, i) => <Chip key={d} label={d.slice(0, 3)} on={rt.workDays.includes(i)} onPress={() => toggleDay('workDays', i)} />)}
+            </View>
+          </Inline>
+          <TimeStep label="Leave for work" value={rt.leave} onChange={(leave) => setRoutine({ leave })} />
+          <TimeStep label="Home from work" value={rt.home} onChange={(home) => setRoutine({ home })} />
+          <TimeStep label="Dinner time" value={rt.dinner} onChange={(dinner) => setRoutine({ dinner })} />
+          <TimeStep label="Evening check" value={rt.evening} onChange={(evening) => setRoutine({ evening })} />
+          <Divider />
+          <Row icon="thermometer" title="Meat and fish" detail={rt.meat === 'fresh' ? 'Anything cooked after it would keep gets a "freeze it" reminder on grocery day, then a thaw reminder' : 'Every thaw is planned: a day in the fridge, at a time you\'re home'} />
+          <Inline>
+            <Segmented<Routine['meat']> options={[{ id: 'fresh', label: 'Bought fresh' }, { id: 'freezer', label: 'From the freezer' }]} value={rt.meat} onChange={(meat) => setRoutine({ meat })} />
+          </Inline>
+          <Divider />
+          <ToggleRow icon="sunrise" title="Prep Day" detail="Do the week's make-ahead jobs in one go after the grocery run" value={rt.prepDay} onChange={(prepDay) => setRoutine({ prepDay })} />
+          <Divider />
+          <ToggleRow icon="bell" title="Get-ahead reminders" detail="A nudge at each prep time, plus a check on the day in case a thaw was missed" value={rt.nudges} onChange={toggleNudges} />
+          <Divider />
+          <ToggleRow icon="repeat" title="Cook once, eat twice" detail="Up to two dinners a week that are good again two nights later, cooked as one double batch" value={rt.planOvers} onChange={(planOvers) => setRoutine({ planOvers })} />
+          <Divider />
+          <Row icon="zap" title="Busy nights" detail="Dinner comes from your freezer stash, or takes 25 minutes or less" />
+          <Inline>
+            <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+              {WEEKDAYS.map((d, i) => <Chip key={d} label={d.slice(0, 3)} on={rt.busyDays.includes(i)} onPress={() => toggleDay('busyDays', i)} />)}
+            </View>
+          </Inline>
         </Section>
 
         <Section title="Appearance">

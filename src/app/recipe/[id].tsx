@@ -11,6 +11,10 @@ import { Body, Button, Card, Label, Screen, Segmented, Title } from '@/component
 import { dailyShuffle, getDish, library, minutesLabel, money } from '@/lib/library';
 import { nutritionFor } from '@/lib/nutrition';
 import { baseName } from '@/lib/pantry';
+import { allJobs } from '@/lib/getAhead';
+import { planFor, today, weekStart } from '@/lib/plan';
+import { at, backTime, prepOf, thawNeeds } from '@/lib/prep';
+import { remindStart } from '@/lib/reminders';
 import { describe, formatAmount, recipes } from '@/lib/recipes';
 import { useApp, useTheme } from '@/lib/store';
 import { F } from '@/lib/theme';
@@ -63,6 +67,100 @@ function NutritionCard({ id }: { id: string }) {
         <Text style={{ fontFamily: F.body, fontSize: 12, lineHeight: 17, color: c.muted }}>
           Estimated from Health Canada's Canadian Nutrient File. Brands, portions and cooking change the real numbers, and salt added to taste isn't counted.
         </Text>
+      </Card>
+    </View>
+  );
+}
+
+const hm = (t: number) => new Date(t).toLocaleTimeString('en-CA', { hour: 'numeric', minute: '2-digit' });
+
+/** Dinner at six: when to start each step so the dish (and tonight's side) is ready together.
+ *  Steps already done ahead (ticked on Get ahead) are left out. */
+function ReadyAt({ id }: { id: string }) {
+  const c = useTheme();
+  const { state } = useApp();
+  const [target, setTarget] = useState(state.routine.dinner);
+  const [open, setOpen] = useState(false);
+  const date = today();
+  const plan = planFor(state.plans, weekStart(state.planSettings.groceryDay));
+  const day = plan?.days.find((d) => d.date === date);
+  const side = day?.meals.dinner === id ? day.side : undefined;
+  const done = new Set(state.prepDone);
+  const skip = (dish: string) => allJobs(state).filter((j) => j.dish === dish && j.date === date && done.has(j.id)).flatMap((j) => j.steps ?? []);
+  const readyAt = at(date, target);
+  const { steps, start } = backTime([{ id, skip: skip(id) }, ...(side ? [{ id: side, skip: skip(side) }] : [])], readyAt);
+  if (!steps.length) return null;
+  const late = start < Date.now();
+  const remind = async () => {
+    const ok = await remindStart(start, id, getDish(id)?.name ?? 'dinner').catch(() => false);
+    Alert.alert(ok ? 'Reminder set' : 'Notifications are off', ok ? `We'll remind you at ${hm(start)}.` : 'Turn on notifications for Mise in your phone settings.');
+  };
+  return (
+    <Card style={{ padding: 14, gap: 10 }}>
+      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+        <Pressable onPress={() => setTarget(target - 15)} accessibilityRole="button" accessibilityLabel="Ready 15 minutes earlier" hitSlop={6}>
+          <Feather name="minus-circle" size={22} color={c.muted} />
+        </Pressable>
+        <View style={{ flex: 1, alignItems: 'center' }}>
+          <Text style={{ fontFamily: F.display, fontSize: 20, color: c.text }}>{`READY AT ${hm(readyAt).toUpperCase()}`}</Text>
+          <Text style={{ fontFamily: F.body, fontSize: 13, color: late ? c.danger : c.money }}>
+            {late ? `Start now: ready about ${hm(Date.now() + (readyAt - start))}` : `Start at ${hm(start)}${side ? `, side included` : ''}`}
+          </Text>
+        </View>
+        <Pressable onPress={() => setTarget(target + 15)} accessibilityRole="button" accessibilityLabel="Ready 15 minutes later" hitSlop={6}>
+          <Feather name="plus-circle" size={22} color={c.muted} />
+        </Pressable>
+      </View>
+      <View style={{ flexDirection: 'row', gap: 8 }}>
+        <Button label={open ? 'Hide timing' : 'Show timing'} icon="list" kind="secondary" onPress={() => setOpen(!open)} style={{ flex: 1 }} />
+        {!late ? <Button label="Remind me" icon="bell" kind="secondary" onPress={remind} style={{ flex: 1 }} /> : null}
+      </View>
+      {open ? steps.map((st) => (
+        <View key={`${st.dish}-${st.step}`} style={{ flexDirection: 'row', gap: 10 }}>
+          <Text style={{ width: 70, fontFamily: F.bodySemi, fontSize: 14, color: c.link }}>{hm(st.start)}</Text>
+          <Text style={{ flex: 1, fontFamily: F.body, fontSize: 14, color: c.body }}>
+            {`${side ? `${getDish(st.dish)?.name}: ` : ''}${st.title}`}
+          </Text>
+        </View>
+      )) : null}
+    </Card>
+  );
+}
+
+/** What can be done ahead, how long it keeps, and the freezer. */
+function MakeAhead({ id, serves }: { id: string; serves: number }) {
+  const c = useTheme();
+  const { state, update } = useApp();
+  const tags = prepOf(id);
+  const thaw = thawNeeds(id).filter((n) => n.life === 'frozen' || state.routine.meat === 'freezer');
+  if (!tags && !thaw.length) return null;
+  const inStash = state.freezer.filter((f) => f.dish === id).reduce((n, f) => n + f.servings, 0);
+  const addStash = () => {
+    update((s) => ({ freezer: [...s.freezer, { id: `manual-${Date.now()}`, dish: id, servings: serves, at: Date.now() }] }));
+    Alert.alert('In the freezer stash', `${serves} servings added. Mark busy nights in Settings and the planner serves them on those nights.`);
+  };
+  const days = (n: number) => (n === 0 ? 'Earlier the same day' : n === 1 ? 'Up to a day ahead' : `Up to ${n} days ahead`);
+  const hours = (a: number, b: number) => (b >= 24 && a >= 8 ? `${a} to ${b} hours ahead (overnight works)` : `${a} to ${b} hours ahead`);
+  const line = (icon: 'clock' | 'thermometer' | 'archive' | 'repeat' | 'box', head: string, text: string, k: string) => (
+    <View key={k} style={{ flexDirection: 'row', gap: 10 }}>
+      <Feather name={icon} size={16} color={c.link} style={{ marginTop: 2 }} />
+      <View style={{ flex: 1 }}>
+        <Text style={{ fontFamily: F.bodySemi, fontSize: 13, color: c.muted }}>{head}</Text>
+        <Text style={{ fontFamily: F.body, fontSize: 15, lineHeight: 21, color: c.body }}>{text}</Text>
+      </View>
+    </View>
+  );
+  return (
+    <View style={{ gap: 10 }}>
+      <Label>Make ahead</Label>
+      <Card style={{ padding: 14, gap: 12 }}>
+        {thaw.map((n) => line('thermometer', `Thaw: ${n.fridgeHours} hours in the fridge`, `${n.name}. ${n.quick}`, `t-${n.name}`))}
+        {(tags?.windows ?? []).map((w) => line('clock', hours(w.min, w.max), w.text, `w-${w.text}`))}
+        {(tags?.ahead ?? []).map((a) => line('clock', days(a.days), a.text, `a-${a.text}`))}
+        {tags ? line('box', 'Leftovers', tags.keeps ? `Keep ${tags.keeps} ${tags.keeps === 1 ? 'day' : 'days'} in the fridge, covered.` : 'Best eaten right away.', 'keeps') : null}
+        {tags?.twice ? line('repeat', 'Good twice', 'Just as good, or better, a couple of nights later. Turn on "Cook once, eat twice" in Settings.', 'twice') : null}
+        {tags?.freezes ? line('archive', 'Freezes well', `Up to ${tags.freezes} months. Cool it, then freeze in portions.${inStash ? ` You have ${inStash} ${inStash === 1 ? 'serving' : 'servings'} in the freezer.` : ''}`, 'freezes') : null}
+        {tags?.freezes ? <Button label={`I froze ${serves} servings`} icon="archive" kind="secondary" onPress={addStash} /> : null}
       </Card>
     </View>
   );
@@ -308,6 +406,7 @@ export default function RecipeScreen() {
           {full ? (
             <>
               <Button label="Start cooking" icon="play" onPress={() => router.push({ pathname: '/cook/[id]', params: { id: dish.id, serves: String(serves) } })} />
+              {dish.kind === 'meal' || dish.kind === 'side' ? <ReadyAt id={dish.id} /> : null}
               <View style={{ flexDirection: 'row', gap: 8, alignItems: 'center' }}>
                 <View style={{ flex: 1 }}>
                   <Segmented options={[{ id: 'ing', label: 'Ingredients' }, { id: 'steps', label: 'Steps' }]} value={tab} onChange={setTab} />
@@ -388,6 +487,7 @@ export default function RecipeScreen() {
             </Card>
           )}
 
+          {full ? <MakeAhead id={dish.id} serves={serves} /> : null}
           {full ? <NutritionCard id={dish.id} /> : null}
           {full ? <YourTake id={dish.id} /> : null}
 

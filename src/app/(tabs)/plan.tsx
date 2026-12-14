@@ -5,12 +5,14 @@ import { ActivityIndicator, Pressable, ScrollView, Text, View } from 'react-nati
 import DishArt from '@/components/DishArt';
 import { Body, Button, Card, Chip, Label, Screen, Segmented, Title, type IconName } from '@/components/ui';
 import { findPrices, postalArea } from '@/lib/flyers';
+import { openJobs, stashLeft } from '@/lib/getAhead';
 import { baseName } from '@/lib/pantry';
+import { momentTitle, moments, prepOf } from '@/lib/prep';
 import { SALE_TERMS, salesFrom } from '@/lib/sales';
 import { getDish, minutesLabel } from '@/lib/library';
 import {
   SLOTS, WEEKDAYS, dayLabel, emptyWeek, fillWeek, lunchIsLeftovers, nextWeek, parseDay, planFor, plannedCooking, putPlan, setSlot, slotsFor,
-  plannedServings, swapSide, swapSlot, tasteOf, today, weekCost, weekListItems, weekStart,
+  plannedServings, setDouble, swapSide, swapSlot, tasteOf, today, weekCost, weekListItems, weekStart,
 } from '@/lib/plan';
 import { useApp, useTheme, type Slot, type WeekPlan } from '@/lib/store';
 import { F } from '@/lib/theme';
@@ -91,6 +93,10 @@ export default function PlanScreen() {
     sales: found,
     useUp: leftovers.map((l) => l.name),
     budget: s.budget ? { amount: s.budget, servings } : null,
+    meat: state.routine.meat,
+    busyDays: state.routine.busyDays,
+    planOvers: state.routine.planOvers,
+    stash: stashLeft(state, start),
   });
   const taste = tasteNow(sales ?? {});
   const make = async () => setPlan(fillWeek(plan ?? emptyWeek(start), start, s, state.prefs, tasteNow(await loadSales())));
@@ -117,6 +123,29 @@ export default function PlanScreen() {
   ) : null;
   const cooking = useMemo(() => (plan ? plannedCooking(plan, s, state.prefs.household) : []), [plan, s, state.prefs.household]);
   const inList = plan ? state.list.some((i) => i.week === plan.start) : false;
+
+  // Freezer meals that have been eaten come off the stash once their day is over.
+  useEffect(() => {
+    const t = today();
+    const due = state.plans.flatMap((p) => p.days.filter((d) => d.date < t && !d.settled && d.frozen?.length).map((d) => ({ p: p.start, d })));
+    if (!due.length) return;
+    update((st) => {
+      const freezer = st.freezer.map((f) => ({ ...f }));
+      for (const { d } of due) for (const slot of d.frozen ?? []) {
+        let need = st.prefs.household;
+        for (const f of freezer) if (f.dish === d.meals[slot] && need > 0) {
+          const take = Math.min(need, f.servings);
+          f.servings -= take;
+          need -= take;
+        }
+      }
+      const plans = st.plans.map((p) => ({ ...p, days: p.days.map((d) => (d.date < t && d.frozen?.length ? { ...d, settled: true } : d)) }));
+      return { freezer: freezer.filter((f) => f.servings > 0), plans };
+    });
+  }, [state.plans, update]);
+
+  // The next get-ahead moment, for the card at the top.
+  const nextMoment = moments(openJobs(state).filter((j) => j.when > Date.now() - 2 * 36e5))[0];
 
   const addWeek = () => {
     if (!plan) return;
@@ -170,6 +199,20 @@ export default function PlanScreen() {
                 </Body>
               </Card>
             ) : null}
+            <Pressable onPress={() => router.push('/prep')} accessibilityRole="button">
+              <Card style={{ padding: 14, flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+                <Feather name="clock" size={20} color={c.link} />
+                <View style={{ flex: 1 }}>
+                  <Text style={{ fontFamily: F.bodySemi, fontSize: 15, color: c.text }}>
+                    {nextMoment ? `${momentTitle(nextMoment.when, nextMoment.jobs, state.routine)} · ${new Date(nextMoment.when).toLocaleString('en-CA', { weekday: 'short', hour: 'numeric', minute: '2-digit' })}` : 'Get ahead'}
+                  </Text>
+                  <Text numberOfLines={2} style={{ fontFamily: F.body, fontSize: 13, color: c.muted }}>
+                    {nextMoment ? nextMoment.jobs.map((j) => j.text).join(' · ') : 'Nothing to thaw or prep ahead right now.'}
+                  </Text>
+                </View>
+                <Feather name="chevron-right" size={18} color={c.muted} />
+              </Card>
+            </Pressable>
             <View style={{ flexDirection: 'row', gap: 10 }}>
               <Button label={loadingSales ? 'Checking sales…' : 'Shuffle'} icon="shuffle" kind="secondary" onPress={make} disabled={loadingSales} style={{ flex: 1 }} />
               <Button label="Settings" icon="sliders" kind="secondary" onPress={() => router.push('/settings')} style={{ flex: 1 }} />
@@ -207,6 +250,9 @@ export default function PlanScreen() {
                     const dish = day.meals[slot] ? getDish(day.meals[slot]!) : undefined;
                     const locked = day.locked.includes(slot);
                     const skipped = day.skipped.includes(slot);
+                    const reheat = !!day.again?.includes(slot) || !!day.frozen?.includes(slot);
+                    const canFreeze = !!dish && !reheat && !!prepOf(dish.id)?.freezes && slot !== 'snack';
+                    const doubled = !!day.double?.includes(slot);
                     return (
                       <View key={slot}>
                       <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12, paddingLeft: 14, paddingRight: 6, paddingVertical: 8, borderTopWidth: 1, borderTopColor: c.line }}>
@@ -225,10 +271,12 @@ export default function PlanScreen() {
                             {dish && day.why?.[slot] ? (
                               <Text numberOfLines={1} style={{ fontFamily: F.body, fontSize: 12, color: c.money }}>{day.why[slot]}</Text>
                             ) : null}
+                            {doubled ? <Text numberOfLines={1} style={{ fontFamily: F.body, fontSize: 12, color: c.link }}>Cooking double: half goes in the freezer</Text> : null}
                           </View>
                         </Pressable>
                         {dish ? (
                           <>
+                            {canFreeze ? <Tool icon="archive" label={doubled ? 'Don\'t cook extra' : 'Double it and freeze half'} on={doubled} onPress={() => setPlan(setDouble(plan, i, slot, !doubled))} /> : null}
                             <Tool icon={locked ? 'lock' : 'unlock'} label={locked ? 'Unlock' : 'Lock this meal'} on={locked} onPress={() => setPlan(setSlot(plan, i, slot, { locked: !locked }))} />
                             <Tool icon="refresh-cw" label="Swap for another" onPress={() => setPlan(swapSlot(plan, i, slot, state.prefs, taste))} />
                             <Tool icon="x" label="Skip this meal" onPress={() => setPlan(setSlot(plan, i, slot, { skipped: true, locked: false }))} />
