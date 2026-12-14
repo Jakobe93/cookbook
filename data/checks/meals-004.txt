@@ -1,0 +1,53 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+
+# philly-cheesesteak-skillet
+src Diethood | https://diethood.com/philly-cheesesteak-skillet
+src Gimme Some Oven | https://www.gimmesomeoven.com/zesty-philly-cheesesteak-skillet
+ok  600 g thin-sliced steak seared fast on high, peppers, onion and mushrooms, provolone melted over under a lid, matches both (1-1 1/2 lb steak, 8 oz mushrooms, 1-2 minutes a side for the steak)
+
+# crustless-spinach-quiche
+src Downshiftology | https://downshiftology.com/recipes/crustless-quiche-spinach-gruyere/
+src The Forked Spoon | https://theforkedspoon.com/crustless-spinach-quiche/
+fix Added the doneness test (knife comes out clean, 74°C for egg dishes per Health Canada) and 30-40 minutes
+ok  8 eggs with 1 cup cream, squeezed spinach and Gruyère at 180°C (350°F) match Downshiftology (6 eggs, 1 cup cream, 350°F 30-35 minutes)
+
+# chicken-thighs-with-toum-and-roasted-cauliflower
+src The Mediterranean Dish | https://www.themediterraneandish.com/toum-garlic-sauce/
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/lebanese-garlic-sauce
+fix Toum oil raised to about 1 cup for a head of garlic and made in a food processor, oil added a little at a time with the lemon and a splash of ice water (The Mediterranean Dish: 1 head to 1 3/4 cups oil; Feel Good Foodie says not to use a blender); the old 10 tbsp was too little oil to hold the emulsion
+ok  "Keeps a week" stays: both say 3-4 weeks, but raw garlic in oil is safest used within a week
+ok  Bone-in thighs roasted at 220°C to 80°C at the bone with cauliflower
+
+# pizza-chicken
+src Natasha's Kitchen | https://natashaskitchen.com/pizza-chicken-recipe/
+src Budget Bytes | https://www.budgetbytes.com/baked-pizza-chicken/
+ok  Seasoned breasts seared, topped with pizza sauce, mozzarella and pepperoni, baked at 200°C (400°F) to 74°C, matches both; ours are pounded thin so bake 12 minutes where Natasha's whole breasts take 25
+
+# taco-stuffed-avocados
+src Averie Cooks | https://averiecooks.com/taco-stuffed-avocados
+src Recipe Girl | https://www.recipegirl.com/taco-stuffed-avocados/
+fix Beef browned until no pink is left
+ok  450 g beef with taco seasoning and 1/4 cup water, spooned into widened avocado halves with cheese, tomato and the scooped flesh, matches Averie Cooks (1 lb beef, a packet, 1/4 cup water)
+
+# thai-coconut-curry-chicken-over-greens
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/thai-red-curry-chicken.html
+src RecipeTin Eats | https://www.recipetineats.com/thai-red-curry-with-chicken/
+fix Chicken simmered to 74°C
+ok  Curry paste fried in oil, then a 400 ml can of coconut milk, fish sauce and sliced chicken simmered until cooked (5-10 minutes), matches both; 3 tbsp paste sits between Once Upon a Chef (2 tbsp) and RecipeTin Eats (5-6 tbsp)
+
+# ribeye-with-herb-butter-and-broccolini
+src Downshiftology | https://downshiftology.com/recipes/pan-seared-ribeye-steak/
+src Health Canada: safe cooking temperatures | https://www.canada.ca/en/health-canada/services/general-food-safety-tips/safe-internal-cooking-temperatures.html
+fix Doneness was 52°C; now pulled at 60°C to rest up to Health Canada's 63°C for medium-rare
+ok  Steaks rested at room temperature, seared in a very hot cast-iron pan 3-4 minutes a side and rested under herb butter, matches Downshiftology exactly
+
+# mozzarella-stuffed-meatballs-in-marinara
+src The Mediterranean Dish | https://www.themediterraneandish.com/wprm_print/mozzarella-stuffed-meatballs
+src The Recipe Critic | https://therecipecritic.com/wprm_print/mozzarella-stuffed-meatballs
+ok  600 g beef with breadcrumbs, egg and parmesan wrapped around bocconcini and cooked through in marinara (to 71°C), matches The Mediterranean Dish (1 lb meat, 20 bocconcini, a 25 oz jar of sauce)
+
+# chicken-caesar-salad-with-parmesan-crisps
+src Downshiftology | https://downshiftology.com/recipes/parmesan-crisps/
+src Diet Doctor | https://dietdoctor.com/?p=645577
+fix Crisps bake 3-5 minutes, watched closely, not 6 (Downshiftology: 400°F, 3-5 minutes)
+ok  Mayo-based Caesar dressing with lemon, garlic, anchovy, Dijon and parmesan matches Diet Doctor
