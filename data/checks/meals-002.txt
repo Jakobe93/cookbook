@@ -28,3 +28,47 @@ src Spend With Pennies | https://spendwithpennies.com/broccoli-rice-casserole-sc
 src Budget Bytes | https://www.budgetbytes.com/broccoli-cheddar-casserole/
 ok  Sauce of 3 tbsp each butter and flour, 2 cups milk and about 2 cups cheddar matches both exactly; 1 cup raw rice (about 3 cups cooked) is between their 2 and 4 cups
 ok  Ours bakes 20 minutes at 190°C because everything goes in hot; both bake 35 minutes at 350°F from assembled
+
+# ramen-noodle-stir-fry
+src Spend With Pennies | https://www.spendwithpennies.com/easy-ramen-stir-fry/
+src Noshing With the Nolands | https://noshingwiththenolands.com/easy-ramen-stir-fry/
+ok  One ramen block per person, boiled briefly (2-3 minutes) and drained, seasoning packets discarded, cabbage stir-fried hot, as both do
+ok  Hoisin and soy sauce with sesame oil and a little heat match both (1/4 cup hoisin and 1-2 tbsp soy for 2 blocks; ours 2 tbsp hoisin + 3 tbsp soy for 4)
+
+# split-pea-soup-with-ham
+src RecipeTin Eats | https://www.recipetineats.com/wprm_print/pea-and-ham-soup-slow-cooker-or-stove
+src Gimme Some Oven | https://www.gimmesomeoven.com/split-pea-soup-with-ham
+ok  450 g split peas, a ham hock and 2 litres of liquid match both (500 g / 1 lb, 2 litres / 8 cups); diced ham stirred in as Gimme Some Oven does
+ok  75 minutes matches Gimme Some Oven (60-75); RecipeTin Eats goes 2 1/2 hours for a large raw-weight hock, so the hock meat will be firmer at 75 minutes (it's already cooked, so safe)
+
+# bean-and-cheese-enchiladas
+src What's Gaby Cooking | https://whatsgabycooking.com/bean-and-cheese-enchiladas/
+src Budget Bytes | https://www.budgetbytes.com/weeknight-enchiladas/
+ok  8 small flour tortillas, about 2 cups red enchilada sauce, Monterey Jack and refried beans match What's Gaby Cooking; 190°C (375°F) until bubbling also matches (they bake 10-15 minutes; ours 20 with a fuller filling)
+
+# kielbasa-cabbage-skillet
+src Salt & Lavender | https://www.saltandlavender.com/sauteed-cabbage-kielbasa/
+src Budget Bytes | https://www.budgetbytes.com/kielbasa-cabbage-skillet/
+ok  450 g kielbasa to half a cabbage and an onion, browned first, cabbage cooked until tender and browned in spots (10-15 minutes), as both do; grainy mustard and vinegar as Budget Bytes
+
+# pierogi-with-onions-and-sour-cream
+src The Recipe Rebel | https://www.thereciperebel.com/perogies-recipe-with-bacon
+src Polonist | https://www.polonist.com/how-to-cook-pierogi/
+fix Frozen pierogi boiled until they float and then 2 minutes more (Polonist: float, then about 4; The Recipe Rebel: about 3 in all), then fried
+ok  Fried in butter until golden on both sides with bacon and onions, as both do
+
+# spaghetti-aglio-e-olio
+src RecipeTin Eats | https://www.recipetineats.com/wprm_print/aglio-e-olio-spaghetti-with-garlic-olive-oil
+src Gimme Some Oven | https://www.gimmesomeoven.com/spaghetti-aglio-e-olio
+ok  450 g spaghetti, 1/2 cup olive oil, 8 cloves thinly sliced garlic and 1/2 tsp chili flakes match both; garlic cooked gently to pale golden, pasta finished with 1/2 cup pasta water, as both do
+
+# dal-tadka-with-rice
+src Indian Healthy Recipes | https://indianhealthyrecipes.com/dal-tadka
+src Cook With Manali | https://www.cookwithmanali.com/dal-tadka/
+ok  1 cup toor dal simmered about 25 minutes with turmeric in about 4 cups water matches both (3-3 1/2 cups, 20-30 minutes on the stove)
+ok  Onion, garlic, ginger and tomato masala, then a hot tadka of cumin, mustard seeds and dried chilies, as both do (they also use hing and ghee; oil keeps ours vegan)
+
+# chicken-thigh-fried-rice
+src Omnivore's Cookbook | https://omnivorescookbook.com/chicken-fried-rice/
+src Well Plated | https://www.wellplated.com/chicken-fried-rice/
+ok  4 cups day-old rice, 3 tbsp soy and 1 tbsp oyster sauce match Omnivore's Cookbook exactly; diced thighs cooked first on high and set aside, as both do
