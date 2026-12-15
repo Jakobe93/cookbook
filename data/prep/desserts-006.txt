@@ -16,3 +16,13 @@ peanut-butter-fudge | keeps 14 ; freezes
 marble-bundt-cake | keeps 4 ; freezes 3
 
 hot-fudge-pudding-cake | keeps 3
+
+pecan-pie-bars | keeps 4 ; freezes
+
+honey-glazed-french-crullers | keeps 0
+
+fresh-blackberry-pie | keeps 3 ; freezes ; window 4-24h @1-5: Bake the pie and let it cool
+
+orange-creamsicle-pops | keeps 0 ; freezes ; window 5-720h @1-3: Make and freeze the pops
+
+zabaglione-with-berries | keeps 0
