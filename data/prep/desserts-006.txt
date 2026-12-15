@@ -78,3 +78,19 @@ mochi-ice-cream | keeps 0 ; freezes ; window 4-168h @1-6: Make and freeze the mo
 malva-pudding | keeps 3 ; freezes 3
 
 indian-pudding | keeps 3
+
+anzac-biscuits | keeps 7 ; freezes
+
+hamantaschen | keeps 4 ; freezes ; window 0.5-24h @1-2: Make the dough and chill
+
+spritz-cookies | keeps 7 ; freezes 3 ; ahead 3 @1: Make the dough, wrap and chill, then let it warm up before pressing
+
+italian-ricotta-cookies | keeps 4 ; freezes 1
+
+banana-bars | keeps 4 ; freezes 2
+
+gooey-butter-bars | keeps 3 ; freezes
+
+mars-bar-squares | keeps 5 ; freezes 2
+
+cherry-pie-bars | keeps 7 ; freezes 3

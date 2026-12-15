@@ -237,3 +237,51 @@ src Yankee Magazine | https://newengland.com/food/indian-pudding-1978
 src Food.com | https://www.food.com/amp/recipe/new-england-indian-pudding-143163
 ok  Amounts and method follow Yankee (3 cups scalded milk with 1/4 cup molasses and 3 tbsp cornmeal, 1 egg, 1/2 cup sugar, ginger and cinnamon; 1 quart dish at 325°F for 30 minutes, then 1/2 cup cold milk and 2 1/2 tbsp butter added and about 1 hour more; serves 8 small portions)
 ok  Food.com uses the same 325°F oven with a bigger, egg-free batch (1 1/2 quarts milk, 1/2 cup cornmeal, 3/4 cup molasses) baked 1 hour, then more milk stirred in and 1 1/2 hours more; the egg in ours bakes about 1 1/2 hours, well past set
+
+# anzac-biscuits
+src RecipeTin Eats | https://www.recipetineats.com/anzac-biscuits/
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/anzac-biscuits-recipe
+ok  Amounts follow RecipeTin Eats (1 cup each flour, oats and coconut, 3/4 cup sugar, 150 g butter, 4 tbsp golden syrup, 1 tsp baking soda; tablespoon balls flattened, 180°C for 12 minutes chewy or 15 crisp; 16-18 biscuits); King Arthur uses 1 1/3 cups flour, 3/4 cup coconut, 1/2 cup butter and 2 tbsp syrup with the soda dissolved in boiling water, baked at 175°C for 13-15 minutes until deep brown
+ok  RecipeTin spaces them 2.5 cm apart and King Arthur about 4 cm because they spread; we used 4 cm. Both keep them about a week airtight
+
+# hamantaschen
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/apricot-hamantaschen.html
+src My Jewish Learning | https://www.myjewishlearning.com/the-nosher/best-hamantaschen-recipe/
+ok  Amounts and method follow Once Upon a Chef (1 cup icing sugar, 2 1/4 cups flour, 1 cup cold butter, 3 yolks, 1-2 tbsp ice water; 7.5 cm rounds 3 mm thick, 1 tsp jam each, chilled 20 minutes, 190°C for 12-15 minutes; 30 cookies)
+ok  My Jewish Learning uses a creamed dough (1/2 cup butter, 3/4 cup sugar, 1 egg, 1 1/2 cups flour) chilled at least 1 hour and up to 24, the same 7.5 cm cutter, 1/2 tsp filling, a 10-minute chill after shaping and 200°C for 7-9 minutes
+
+# spritz-cookies
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/spritz-cookies.html
+src Taste of Home | https://www.tasteofhome.com/recipes/spritz-cookies
+ok  Amounts follow Once Upon a Chef (1 cup butter, 3/4 cup sugar, 1 egg, 1 tsp vanilla, 1/2 tsp almond, 2 1/4 cups flour; pressed onto cool unlined sheets, 175°C for 8-10 minutes; 84 cookies); Taste of Home uses 1 1/4 cups icing sugar and 2 1/2 cups flour, chills soft dough 30 minutes and bakes at 190°C for 6-8 minutes
+ok  Once Upon a Chef keeps them 3 days and Taste of Home about 2 weeks airtight; we said a week. Both keep the dough 3 days in the fridge and freeze baked cookies up to 3 months or more
+
+# italian-ricotta-cookies
+src Cookies & Cups | https://cookiesandcups.com/italian-ricotta-cookies/
+src The Petite Cook | https://www.thepetitecook.com/italian-ricotta-cookies/
+ok  Amounts follow Cookies & Cups (1 cup butter, 1 3/4 cups sugar, 2 eggs, 15 oz ricotta, 4 cups flour, 1 tsp each baking powder and soda; 2-tablespoon scoops at 175°C for 8-10 minutes; glaze 1 1/2 cups icing sugar, 1/2 tsp almond, 3-4 tbsp milk; 36 cookies)
+ok  The Petite Cook uses 250 g ricotta, 1 egg, 250 g flour and lemon zest in smaller 24 g balls at 170°C for 17 minutes; we went to 10-12 minutes for the larger scoop. Both keep them 3-5 days airtight and freeze them unglazed
+
+# banana-bars
+src Taste of Home | https://www.tasteofhome.com/recipes/banana-bars-with-cream-cheese-frosting
+src Spend With Pennies | https://www.spendwithpennies.com/banana-bars-with-cream-cheese-frosting/
+ok  Amounts follow Taste of Home (1/2 cup butter, 1 1/2 cups sugar, 2 eggs, 1 cup sour cream, 2 cups flour, 2 bananas; 15 x 10 inch pan at 175°C for 20-25 minutes; frosting of 8 oz cream cheese, 1/2 cup butter, 2 tsp vanilla, 3 3/4-4 cups icing sugar); we used a 250 g Canadian brick of cream cheese
+ok  Spend With Pennies makes a smaller batch (1 1/2 cups flour, 1 cup sugar, milk instead of sour cream, half the frosting) in a 9 x 13 inch pan at the same 175°C for 20-25 minutes; both keep them 4 days in the fridge
+
+# gooey-butter-bars
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/11272-gooey-butter-cake-bars
+src Crazy for Crust | https://www.crazyforcrust.com/ooey-gooey-butter-cake-recipe
+ok  Amounts and method follow America's Test Kitchen (crust 2 1/2 cups flour, 3/4 cup icing sugar, 12 tbsp melted butter, baked 20 minutes; filling 8 oz cream cheese, 8 tbsp butter, 4 cups icing sugar, 2 eggs plus 2 yolks, 2 tbsp vanilla; 9 x 13 inch pan at 175°C for about 30 minutes until golden and cracked with a slight jiggle; cooled 3 hours); we used a 250 g brick of cream cheese and cut 24 smaller bars instead of 12
+ok  Crazy for Crust uses a cake mix crust and a filling of 8 oz cream cheese, 2 eggs and 3 1/2 cups icing sugar in the same pan at 175°C for 40-50 minutes, golden at the edges with a slight jiggle in the centre; 24 bars
+
+# mars-bar-squares
+src The Kitchen Magpie | https://www.thekitchenmagpie.com/wprm_print/mars-bars-squares
+src Lord Byron's Kitchen | https://www.lordbyronskitchen.com/mars-bar-holiday-squares
+ok  Amounts follow The Kitchen Magpie (4 Mars bars melted with 1/2 cup salted butter, 3 cups Rice Krispies; topping 1 cup semi-sweet chips with 1/4 cup butter; 20 or 23 cm pan, 16 squares, chilled to set); Lord Byron's Kitchen uses the same base with milk chocolate chips, sets 1 hour at room temperature then 1 hour in the fridge and rests 15-20 minutes before cutting
+ok  The Kitchen Magpie keeps them 4 days at room temperature and Lord Byron's Kitchen 7-10 days in the fridge; we said 5
+
+# cherry-pie-bars
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/cherry-pie-bars
+src Taste of Home | https://www.tasteofhome.com/recipes/cherry-bars
+ok  Amounts and method follow Sally's (1 1/2 cups flour, 1 cup plus 2 tbsp oats, 1/2 cup brown sugar, 10 tbsp melted butter; 3 1/2 cups frozen sour cherries cooked with 1/2 cup sugar and 1 1/2 tbsp cornstarch; 23 cm pan, crust baked 10 minutes then 40-50 minutes at 175°C; almond icing; 16 bars, 1 week in the fridge)
+ok  Taste of Home spreads two cans of cherry pie filling over a buttery sugar-cookie dough in a 15 x 10 inch pan and bakes at the same 175°C for 35-40 minutes until golden, with an almond glaze; both cool the bars completely before glazing

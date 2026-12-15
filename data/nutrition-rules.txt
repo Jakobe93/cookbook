@@ -173,6 +173,7 @@ cocoa powder|cocoa$|cacao powder | 4223
 chocolate baton|bar piece | 501893 | each=5
 dark chocolate|bittersweet|70% | 501893 | ml=0.6
 chocolate kiss|hershey | 4373 | each=4.5
+mars bar|caramel bar|candy bar | 4373 | each=52
 butterscotch chip|semi-sweet|semisweet|chocolate chip|milk chocolate|white chocolate|chocolate$|baking chocolate|chocolate bar|melting wafer|candy melt | 4373
 marshmallow | 4183
 sweetened shredded coconut|sweetened coconut|flaked coconut|coconut flake|shredded coconut|desiccated coconut|toasted coconut | 2560
