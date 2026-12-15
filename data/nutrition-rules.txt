@@ -487,3 +487,7 @@ cream of coconut | 2564
 tonkatsu sauce|okonomiyaki sauce | 1133 | use=1.6
 fine sev|^sev$ | 4886 | use=1.4
 yuca|cassava|manioc | 2045 | each=500
+veggie stick|vegetable stick|crudit | 2380 | use=0.6
+gochugaru|korean chili flake | 177
+dried kelp|kelp | 0
+fish cake|eomuk|odeng | 3074 | each=40

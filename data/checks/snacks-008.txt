@@ -109,3 +109,51 @@ src The Wanderlust Kitchen | https://thewanderlustkitchen.com/curry-roasted-cash
 ok  Amounts, 165°C (325°F), a 5-minute pre-toast and 8-12 minutes of roasting follow Minimalist Baker (2 cups cashews, 1 1/2 tbsp oil, 1 tbsp each maple syrup and green curry paste, 1 tsp curry powder, cumin, ginger and turmeric; keeps 2-3 weeks, freezes 1 month)
 ok  The Wanderlust Kitchen is a simpler version (1 lb cashews, 1 tbsp curry powder, oil, salt, 205°C (400°F) for 7-9 minutes, 2 weeks airtight); it agrees that cashews are roasted until golden and tossed in spiced oil, and its 2-week keeping time is the one we use
 fix Salt set at 1/2 tsp, a rounding up of Minimalist Baker's "just under 1/2 tsp"; Wanderlust Kitchen uses about the same per cup. Dairy-free only: some green curry pastes contain shrimp paste or gluten, so no vegetarian or gluten-free tag
+
+# smoked-whitefish-dip
+src Foodland Ontario | https://www.ontario.ca/foodland/recipes/smoked-lake-whitefish-dip
+src Smitten Kitchen | https://smittenkitchen.com/2014/11/smoked-whitefish-dip-with-horseradish/
+ok  Base is Foodland Ontario: 1 1/2 blocks (375 g) cream cheese, 3 tbsp mayo, 1 tsp cider vinegar, 1/4 cup red onion, 1 tbsp dill, 2 green onions, 1 1/2 cups flaked smoked whitefish, chilled 1 hour. Smitten Kitchen uses a mayo and sour cream dressing with about 1 lb (450 g) fish, so ours is richer and thicker but has the same fish-to-creamy-base idea
+ok  Both sources use fully cooked hot-smoked fish that is only flaked, no further cooking needed. Storage time is not given by either source; 3 days in the fridge is my own conservative figure
+
+# peach-salsa
+src Well Plated | https://www.wellplated.com/peach-salsa/
+src Love and Lemons | https://loveandlemons.com/peach-salsa
+ok  Base is Well Plated: about 2 cups diced peaches, 1 small red pepper, 1 small tomato, 1 jalapeño, 1/4 cup each red onion and cilantro, zest and juice of 1 lime, 1/4 tsp salt, chilled about 30 minutes, keeps up to 2 days. Love and Lemons uses 2 to 3 peaches, 1/2 pepper, 1/2 jalapeño and 1/4 tsp salt, with garlic added, which I left out
+ok  Both sources advise against freezing, so no freezes tag
+
+# jalapeno-cilantro-hummus
+src Preppy Kitchen | https://preppykitchen.com/jalapeno-hummus/
+src Berly's Kitchen | https://www.berlyskitchen.com/jalapeno-cilantro-hummus/
+ok  Base is Preppy Kitchen: one can of chickpeas, 1/4 cup tahini, 2 cloves garlic, 1/4 cup olive oil, 1 to 3 seeded jalapeños, a bunch of cilantro, juice of 2 lemons. Berly's Kitchen scales to about 4 cans with 1/2 cup tahini, 1/4 cup lemon juice, 2 roasted jalapeños, 1/4 cup cilantro, 1/3 to 1/2 cup oil, so per can that is far less lemon, cilantro and oil
+fix  Took the middle on the ones that differ most for one can: 3 tbsp lemon juice (Preppy about 6, Berly about 1), 1/2 cup cilantro (Preppy a whole bunch, Berly about 1 tbsp), 3 tbsp oil, 2 raw seeded jalapeños, plus 2 tbsp water to loosen. Berly's storage of up to 5 days in the fridge is used
+
+# green-goddess-dip
+src Penn State Extension | https://extension.psu.edu/green-goddess-dip-recipe
+src Health Plan of Nevada | https://healthplanofnevada.com/member/healthy-recipes/snacks/green-goddess-dip
+ok  Base is Penn State Extension, halved: 1 cup mayo and 3/4 cup Greek yogurt with 1/3 cup each parsley and tarragon, 1/4 cup chives, 2 tbsp lemon juice, 1 tbsp rice vinegar, 1 garlic clove and 1/4 tsp salt makes 16 two-tablespoon servings. I halved those and rounded the herbs (full-fat mayo and yogurt rather than low-fat)
+ok  Health Plan of Nevada is an all-yogurt version with 1 cup yogurt and about 2 cups herbs that keeps 5 days in the fridge; I kept mayonnaise as in the base and allow 4 days. Tarragon can be swapped for basil or dill as that source does
+
+# lumpia-shanghai
+src Hungry Huy | https://www.hungryhuy.com/filipino-lumpia-shanghai/
+src Panlasang Pinoy | https://panlasangpinoy.com/how-to-cook-lumpiang-shanghai-lumpia-knr-pc/
+ok  Base is Hungry Huy: 1 lb ground pork, 10 wrappers cut into thirds for about 30 pieces, about 3 tbsp filling per wrapper, 190°C (375°F) oil for 3 to 4 minutes, uncooked rolls freeze about 1 month. Panlasang Pinoy uses 2 1/2 lb pork and 50 wrappers with about 1 to 1 1/2 tbsp filling each, so the pork to wrapper ratio is similar
+fix  Garlic is much less than Hungry Huy's 3 tbsp (Panlasang Pinoy uses only a little garlic powder for 2 1/2 lb): I used 4 cloves and 1/2 tsp salt (Hungry Huy 1 tsp) since soy sauce adds salt; carrot and onion are 1/4 cup each, between the two. Cooked to 71°C, Health Canada's temperature for ground pork, instead of Hungry Huy's 74°C. Freezing: wrap and freeze the uncooked rolls and fry straight from frozen
+
+# moo-ping-thai-grilled-pork-skewers
+src Hot Thai Kitchen | https://hot-thai-kitchen.com/bbq-pork-skewers
+src Hungry in Thailand | https://hungryinthailand.com/moo-ping/
+ok  Base is Hot Thai Kitchen: 1 1/2 lb thinly sliced pork shoulder, 5 garlic cloves, 3 tbsp palm sugar, 2 tbsp oyster sauce, 2 tbsp each light and dark soy sauce, 1/4 cup coconut milk, 3 tbsp water, 1 tbsp oil, 3 tbsp cornstarch added after marinating, about 24 skewers, 1 1/2 to 2 minutes per side on medium-high heat
+fix  Neither source gives an internal temperature, so I added pork cooked to 71°C, Health Canada's figure for pork, and used 2 to 3 minutes per side (Hungry in Thailand says 2 to 3 minutes on medium). Marinating at least 4 hours matches Hungry in Thailand (Hot Thai Kitchen says at least 3), in the fridge. Hot Thai Kitchen uses cilantro roots or stems; Hungry in Thailand uses coriander roots. White pepper is 1/2 tsp, a middle between 1/4 tsp white and 1/4 tsp black and Hungry in Thailand's 1 tsp
+
+# tteokbokki-spicy-korean-rice-cakes
+src Maangchi | https://www.maangchi.com/recipe/tteokbokki
+src Korean Bapsang | https://www.koreanbapsang.com/tteokbokki/
+ok  Base is Maangchi: 450 g rice cakes, 4 cups water boiled 15 minutes with 7 anchovies and a piece of kelp, 2 1/2 cups stock left, rice cakes simmered 10 to 15 minutes, 3 green onions, 225 g fish cakes, 2 hard-boiled eggs. Korean Bapsang uses a 3 cup broth with 1 lb rice cakes and a similar anchovy and kelp stock, boiling the rice cakes 8 to 10 minutes, then fish cake and cabbage 4 to 6 more
+fix  Sauce amounts are between the two for 450 g of rice cakes: gochujang 1/4 cup (Maangchi 1/3 cup, Korean Bapsang 3 tbsp), sugar 1 1/2 tbsp (1 tbsp and 2 tbsp), 1 tbsp gochugaru (Maangchi; Korean Bapsang 1 to 3 tsp), and 1 tbsp soy sauce (from Korean Bapsang; Maangchi has none). Eggs are hard-boiled 10 minutes so the yolks are fully set; Maangchi gives no time
+
+# spinach-and-feta-stuffed-mushrooms
+src Hungry Happens | https://hungryhappens.net/spinach-and-feta-stuffed-mushrooms/
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/feta-and-spinach-stuffed-mushrooms-5481873
+ok  Base is Hungry Happens: 450 g mushrooms, 1 tbsp oil, 2 cloves garlic, 2 cups packed spinach, 3 tbsp dill, 115 g each cream cheese and feta, 3/4 cup mozzarella, 220°C (425°F) for 20 minutes. Food Network Kitchen also bakes at 220°C (425°F) for about 15 minutes with 3/4 cup feta and 2 cups spinach for 24 mushrooms, and cooks the chopped stems with the spinach, which I added
+ok  Chopped stems added to the filling as in Food Network Kitchen (Hungry Happens discards them); Food Network's bread crumb binder is left out in favour of cream cheese

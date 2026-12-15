@@ -32,3 +32,19 @@ yuca-chips | keeps 7
 everything-bagel-almonds | keeps 14
 
 curry-roasted-cashews | keeps 14 ; freezes 1
+
+smoked-whitefish-dip | keeps 3 ; window 1-48h @3: Chill the dip
+
+peach-salsa | keeps 2 ; window 0-6h @3: Chill the salsa
+
+jalapeno-cilantro-hummus | keeps 5
+
+green-goddess-dip | keeps 4 ; window 0-48h @1-2: Make the dip and chill
+
+lumpia-shanghai | keeps 3 ; freezes 1
+
+moo-ping-thai-grilled-pork-skewers | keeps 3 ; window 4-24h @1-2: Make the marinade and marinate the pork
+
+tteokbokki-spicy-korean-rice-cakes | keeps 2
+
+spinach-and-feta-stuffed-mushrooms | keeps 2 ; ahead 1 @1-3: Fill the mushrooms and keep covered in the fridge
