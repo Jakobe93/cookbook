@@ -101,3 +101,51 @@ src Fifteen Spatulas | https://www.fifteenspatulas.com/strawberry-fool/
 src Tastes of Lizzy T | https://www.tastesoflizzyt.com/strawberry-fool/
 ok  Amounts and method follow Fifteen Spatulas (1 lb strawberries macerated 10 minutes with 1/4 cup sugar, 1/2 tsp vanilla and 1 tsp lemon juice, pulsed; 1 1/2 cups cream whipped to soft peaks with 1/3 cup sugar, about 3/4 cup fruit folded in, 10 crushed cookies; serves 4, best eaten right away)
 ok  Tastes of Lizzy T (2 cups strawberries, 1 cup cream plus 1 cup yogurt, 1/2 cup cookies) sweetens only the fruit and leaves the cream plain, so we cut the sugar in the cream to 1/4 cup
+
+# cookies-and-cream-cheesecake-bars
+src Sugar Spun Run | https://sugarspunrun.com/oreo-cheesecake-bars
+src RecipeGirl | https://www.recipegirl.com/cookies-and-cream-cheesecake-bars/
+ok  Amounts follow Sugar Spun Run (40 cookies, 25 in an unbaked crust with 4 tbsp butter and 1/4 tsp salt; 910 g cream cheese, 1 cup sugar, 3/4 cup sour cream, 4 eggs; 23 x 33 cm pan at 160°C for 40 minutes; chilled at least 6 hours); 900 g is about 3 1/2 of the 250 g bricks
+ok  RecipeGirl matches the method with 28 cookies in a crust pre-baked 10 minutes, three 8 oz bricks, 3/4 cup each sugar and sour cream and 3 eggs, 160°C for 40 minutes and at least 3 hours in the fridge
+
+# turtle-cheesecake-bars
+src Bigger Bolder Baking | https://www.biggerbolderbaking.com/turtle-cheesecake-bars/
+src I Am Baker | https://iambaker.net/turtle-cheesecake-bars/
+ok  Filling, caramel and ganache follow Bigger Bolder Baking (907 g cream cheese, 1 cup sugar, 4 eggs, 1/2 cup sour cream, 2 tsp vanilla; caramel of 1 cup sugar, 1/4 cup water, 1/2 cup butter, 1/2 cup cream; ganache of 170 g bittersweet chocolate and 1 cup cream; 23 x 33 cm pan at 165°C for 40-45 minutes, chilled at least 6 hours)
+ok  Bigger Bolder Baking uses about 383 g crumbs with 3/4 cup butter and 2 cups pecans; I Am Baker uses 2 cups crumbs with 6 tbsp butter and 1/2 cup pecans with store-bought caramel and fudge (5 eggs, 175°C for 60-70 minutes), so we took the middle: 2 1/2 cups crumbs, 1/2 cup butter and 1 1/2 cups pecans
+
+# rhubarb-oat-bars
+src Getty Stewart | https://www.gettystewart.com/rhubarb-oat-bars/
+src Taste of Home | https://www.tasteofhome.com/recipes/rhubarb-oat-bars/print/
+ok  Amounts follow Getty Stewart (3 cups rhubarb, 1/2 cup sugar, 2 tbsp cornstarch; 1 cup each whole wheat and all-purpose flour, 1 1/2 cups large-flake oats, 2/3 cup brown sugar, 1 cup melted butter; two-thirds pressed in a 23 x 33 cm pan; 180°C for 35-40 minutes, set 2 hours before cutting)
+ok  Taste of Home uses the same cooked-and-thickened filling and press-half, scatter-half oat crumble at about half the size (1 1/2 cups rhubarb, 1/3 cup melted butter, 20 cm pan, 175°C for 25-30 minutes), with coconut in the crumble and no glaze
+
+# cranberry-oatmeal-bars
+src Averie Cooks | https://averiecooks.com/cranberry-oatmeal-crumble-bars
+src Bigger Bolder Baking | https://www.biggerbolderbaking.com/cranberry-oatmeal-bars/
+ok  Amounts follow Averie Cooks (2 cups cranberries, 1/4 cup orange juice, 2 tsp zest, 3/4 cup sugar, 2 tsp cornstarch simmered 15 minutes; 1/2 cup melted butter, 1/2 cup sugar, 1/4 cup brown sugar, 1 cup flour, 3/4 cup oats; 20 cm pan at 175°C for 30-35 minutes, cooled 2 hours)
+ok  Bigger Bolder Baking uses a can of whole-berry cranberry sauce between the same kind of oat crumble (2 cups each oats and flour, 1 cup butter), three-quarters pressed as the base, in a 23 x 33 cm pan at 180°C for 25-30 minutes and cooled before cutting
+
+# blueberry-scones
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/blueberry-scones.html/comment-page-5
+src Natasha's Kitchen | https://natashaskitchen.com/blueberry-scones-recipe/
+ok  Amounts follow Once Upon a Chef (2 cups flour, 1 tbsp baking powder, 1/2 cup sugar, 6 tbsp cold butter, a heaping cup of blueberries, 2/3 cup cream plus a little more, 1 egg, egg wash; 8 wedges at 200°C for 17-20 minutes; lemon glaze of 1 cup icing sugar, zest and 2 tbsp juice); we left out the teaspoon of melted butter in its glaze, as Natasha's lemon glaze has none
+ok  Natasha's Kitchen matches the method (2 cups flour, 1 tbsp baking powder, 1/2 cup butter, 1 egg, 1/2 cup cream, 1 cup blueberries, 8 wedges at 200°C) with only 3 tbsp sugar and a 20-23 minute bake
+
+# baked-pumpkin-doughnuts
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/cakey-pumpkin-doughnuts-recipe
+src Taste of Home | https://www.tasteofhome.com/recipes/baked-pumpkin-doughnuts/
+ok  Amounts follow King Arthur (1/2 cup oil, 3 eggs, 1 to 1 1/2 cups sugar, 1 1/2 cups pumpkin, 1 1/2 tsp each pumpkin pie spice and baking powder, 224 g flour; 12 doughnuts at 175°C for 15-18 minutes, coated warm in cinnamon sugar); we used 1 cup sugar in the batter, King Arthur's lower amount and the same as Taste of Home
+ok  King Arthur uses 1 1/2 tsp salt and Taste of Home 1/2 tsp (with 2 cups flour, 2 tsp baking powder, 12-15 minutes, 18 doughnuts), so we used the middle, 1 tsp; the 1/4 cup sugar and 1 tsp cinnamon coating sits between King Arthur's 3 tbsp and Taste of Home's 1/2 cup
+
+# cherry-turnovers
+src Insanely Good Recipes | https://insanelygoodrecipes.com/cherry-turnovers/
+src Averie Cooks | https://www.averiecooks.com/wprm_print/puff-pastry-cherry-turnovers
+ok  Follows Insanely Good Recipes (2 puff pastry sheets cut into 8 squares, a 21 oz can of cherry pie filling, egg wash and coarse sugar, frozen 15-20 minutes, 200°C for 18-22 minutes; glaze of 1 cup icing sugar, 2-3 tbsp milk and 1/2 tsp vanilla or almond); 540 ml is the Canadian can size
+ok  Averie Cooks matches the folded, fork-crimped, egg-washed and sugared triangles at 200°C for 15-19 minutes, filled with cherry preserves over a little cream cheese
+
+# cheese-danishes
+src Preppy Kitchen | https://preppykitchen.com/cheese-danish/
+src Natasha's Kitchen | https://natashaskitchen.com/cream-cheese-danish-recipe/
+ok  Follows Preppy Kitchen (6 oz cream cheese, 3 tbsp sugar, 1 egg yolk, 2 tsp lemon juice, 1 tsp vanilla; a box of puff pastry cut into 8 squares with the corners folded in and brushed with egg white; 190°C for about 30 minutes; glaze of 1 cup icing sugar, 2 tbsp milk, 1/4 tsp vanilla)
+ok  Natasha's Kitchen uses a similar filling (8 oz cream cheese, 1/4 cup sugar, an egg yolk, vanilla and lemon zest) in 12 twisted-strip pastries topped with berries, baked at 200°C for 18-20 minutes, so the egg yolk filling is baked until set in both

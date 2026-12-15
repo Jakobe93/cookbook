@@ -134,3 +134,106 @@ src Yellow Bliss Road | https://www.yellowblissroad.com/cream-cheese-shrimp-dip/
 src Amanda's Cookin' | https://amandascookin.com/shrimp-dip/
 ok  Amounts follow Yellow Bliss Road (8 oz cream cheese, 1/4 cup mayonnaise, about 12 oz cooked shrimp, 1/2 cup green onion, 1 tbsp lemon juice, 1 tsp each soy sauce and cocktail sauce, 1/2 tsp hot sauce; 30 minutes chilling suggested; keeps 3 days, up to a day ahead)
 ok  Amanda's Cookin' uses the same 8 oz cream cheese with 6 oz shrimp, 1/2 cup mayonnaise, parmesan, Old Bay, chili garlic sauce and 1 tbsp lemon juice, chilled 1 hour; keeps 3 days
+
+# sigara-boregi-turkish-cheese-cigars
+src Give Recipe | https://www.giverecipe.com/cigarette-borek
+src The Mediterranean Dish | https://www.themediterraneandish.com/sigara-boregi-turkish-cheese-rolls/
+ok  Filling and rolling follow Give Recipe (200 g each feta and mozzarella, 1/4 cup parsley, 8 phyllo sheets cut in 4 strips for 32 rolls, sealed with water, shallow-fried in 1/2 cup oil until golden); The Mediterranean Dish rolls the same quarter-sheet strips with about 1 1/2 tbsp of a feta and Parmesan filling and pan-fries them in 1/4 cup oil, turning often
+ok  Neither gives a fry time; 2 to 3 minutes until golden is ours. Make-ahead uses The Mediterranean Dish's 2 days in the fridge (Give Recipe says a week) and its 1 to 2 months frozen, cooked from frozen without thawing (Give Recipe says up to 6 months)
+
+# blinis-with-smoked-salmon
+src RecipeTin Eats | https://www.recipetineats.com/blinis-with-smoked-salmon/
+src Bigger Bolder Baking | https://www.biggerbolderbaking.com/blinis-with-creme-fraiche-and-smoked-salmon-recipe/
+ok  Amounts and method follow RecipeTin Eats (1/3 cup each plain and buckwheat flour, 1/2 tsp yeast, 1/3 cup milk, 2 tbsp butter, 1 egg; rise 1 1/2 to 2 hours; 45-60 seconds then 30 seconds a side; about 35 blinis with 125 g cream cheese, 3/4 cup crème fraîche and 300 g salmon); Bigger Bolder Baking doubles the flours (2/3 cup each) with 1 1/2 cups milk and 3 eggs for 45 blinis, rises 1 1/2 hours and tops them with crème fraîche and salmon
+ok  RecipeTin Eats pipes 2.5 cm rounds that spread to about 4 cm; we drop level teaspoons to the same size instead (Bigger Bolder Baking spoons a scant tablespoon for larger blinis). Both cool the blinis fully before topping
+
+# pastizzi-maltese-ricotta-pastries
+src No Frills Kitchen | https://nofrillskitchen.com/pastizzi-recipe/
+src The Australian Women's Weekly | https://www.womensweeklyfood.com.au/recipe/baking/pastizzi-tar-rikotta-cheese-cakes-3384/
+ok  Pastry, shaping and oven follow the Women's Weekly (puff pastry squares brushed with egg on two opposite sides, 2 level tbsp ricotta in the centre, edges pinched together, 220°C for about 30 minutes; 1 kg pastry and 500 g ricotta for 24, halved here); the filling follows No Frills Kitchen (ricotta mixed with an egg, salt and pepper, 220°C until deep golden)
+ok  Bake time is 20 to 25 minutes, between No Frills Kitchen's 10 minutes (thin phyllo) and the Women's Weekly's 30 (puff pastry), checking for deep golden pastry and set filling. Freezing unbaked for 3 months and 2 days in the fridge are from No Frills Kitchen
+
+# sambousek-lebanese-meat-pastries
+src Hilda's Kitchen Blog | https://hildaskitchenblog.com/recipe/sambousek-lebanese-meat-filled-savory-pies/
+src The Matbakh | https://thematbakh.com/sambousek-meat-pastries-sambousek-lahme/
+ok  Dough, filling and frying follow Hilda's Kitchen (2 1/2 cups flour, 2 tsp baking powder, 2 tbsp butter, 3/4 cup water, 30-minute rest; 3/4 lb beef with onion, parsley, 1 tbsp sumac and allspice, cinnamon, paprika; 10 cm circles, heaping tablespoon filling; fried at 375°F about 5 minutes; 28 pies)
+ok  The Matbakh uses a yeasted dough with 1 lb beef spiced with cinnamon and allspice, adds optional pine nuts (used here, optional) and fries until golden brown; it also says not to overfill. Both freeze the shaped, uncooked pastries (3 to 4 months)
+
+# fried-kibbeh-lebanese-stuffed-bulgur-croquettes
+src The Mediterranean Dish | https://www.themediterraneandish.com/kibbeh-recipe
+src Feel Good Foodie | https://www.feelgoodfoodie.net/recipe/kibbeh/
+ok  Shell, filling, shaping and frying follow The Mediterranean Dish (2 1/2 cups fine bulgur soaked 15 minutes; 1 1/2 lb beef processed with onion, allspice, coriander, cinnamon and pepper; 1 lb beef filling with onion, 1/3 cup pine nuts, allspice and cinnamon; 2 tbsp shell to 1 tbsp filling; chilled 1 hour; fried at 350°F about 5 minutes; 24-30 pieces)
+ok  The Mediterranean Dish seasons with only a pinch of salt in each part; we use 1 1/2 tsp in all, nearer Feel Good Foodie, which salts its 2 lb of beef with well over a tablespoon. Feel Good Foodie also soaks fine bulgur about 10 minutes, browns its filling with onion, spice and pine nuts, and fries the footballs until golden, 2 to 3 minutes a side, as ours does
+
+# bitterballen-dutch-beef-croquette-bites
+src Jo Cooks | https://www.jocooks.com/recipes/dutch-meatballs-bitterballen/
+src Olivia's Cuisine | https://www.oliviascuisine.com/wprm_print/bitterballen-dutch-beef-croquettes
+ok  Ragout, breading and frying follow Jo Cooks (1 stick butter, 1 cup flour, 3 cups broth, 1 lb ground beef, small onion, 2 tbsp parsley, nutmeg; chilled until solid, 3 to 4 hours or overnight; 1/2 cup flour, 3 eggs, 1 cup fine panko; fried at 375°F about 6 at a time for 4 to 5 minutes; about 60 balls); Olivia's Cuisine uses the same butter, flour and broth with 2 cups cooked beef, chills 2 hours and serves with grainy mustard
+fix Jo Cooks stirs the raw beef into the hot gravy; we brown it with the onion until no pink is left (71°C) first, as Olivia's Cuisine does with cooked beef, so the filling is fully cooked before it chills
+
+# olive-all-ascolana-fried-stuffed-olives
+src Great Italian Chefs | https://greatitalianchefs.com/recipes/olive-ascolane-recipe-deep-fried-olives
+src Food52 | https://food52.com/recipes/33775-olive-all-ascolana-deep-fried-stuffed-olives
+ok  Amounts and method follow Great Italian Chefs (soffritto of 1/2 small carrot, onion and celery in butter and oil; 75 g each pork and beef browned 10 minutes then simmered covered 20; bread soaked in 40 ml milk, 1 egg and 30 g Parmesan in the filling; 40 olives halved and stuffed; fried at 180°C about 5 minutes); Food52 uses the same soffritto with pork, beef and chicken, an egg yolk and Parmesan, and fries olives double-crumbed about 1 minute
+ok  Both sources cook the meat in dry white wine; we use chicken broth instead since the filling works without it. The 4 to 5 minute fry (Great Italian Chefs) is kept so the egg-bound filling heats right through; Food52 says to make the filling a day or two ahead and serve the olives at once
+
+# goat-cheese-stuffed-piquillo-peppers
+src Show Me the Yummy | https://showmetheyummy.com/goat-cheese-stuffed-piquillo-peppers/
+src Food Network | https://www.foodnetwork.com/recipes/goat-cheese-stuffed-piquillo-peppers-3370503.amp
+ok  Filling, baking and toasts follow Show Me the Yummy (8 oz goat cheese, 1/2 cup shredded Manchego, 1/2 tsp smoked paprika, 1/4-1/2 tsp thyme, 1/4 tsp salt; a 10 oz jar of piquillos; 12 ciabatta slices drizzled with oil; 375°F about 10 minutes)
+ok  Food Network fills 12 piquillos with 8 oz goat cheese beaten with olive oil and herbs, piped about three-quarters full and served cold; its finish of olive oil, sherry vinegar and herbs is used here
+
+# dill-pickle-popcorn
+src Fork in the Kitchen | https://forkinthekitchen.com/dill-pickle-popcorn/
+src Food Network | https://www.foodnetwork.com/recipes/trisha-yearwood/dill-pickle-popcorn-1-13594731
+ok  Amounts and method follow Fork in the Kitchen (1/2 cup kernels popped in 3 tbsp oil with the 3-kernel test, 3 tbsp butter with 1 tbsp pickle juice, 2 tsp dried dill, 1 tsp each garlic powder and salt, pepper to taste; about 16 cups)
+ok  Trisha Yearwood's Food Network version uses the same 2 tsp dill and 1 tsp garlic powder, but on only 4 cups of popped corn with crushed sour cream and onion chips; we kept Fork in the Kitchen's milder ratio and left the chips out
+ok  Best the day it is made; Fork in the Kitchen recrisps leftovers in a 120°C (250°F) oven
+
+# chili-lime-popcorn
+src Food Network | https://www.foodnetwork.com/recipes/marcela-valladolid/chile-lime-popcorn-2651383
+src The Bake School | https://bakeschool.com/chili-lime-popcorn/
+ok  Popcorn and seeds follow Marcela Valladolid's Food Network recipe (1/2 cup kernels popped in 3 tbsp sunflower oil with 1/2 tsp salt over medium-high heat, seasoned with 2 tbsp chile-lime powder like Tajín; pepitas tossed with the powder and olive oil and toasted about 3 minutes); her 1 cup of seeds is scaled to the 1/3 cup she stirs into the popcorn
+ok  The Bake School tosses popped corn with melted butter, chili powder and lime zest and juice; we added 2 tbsp butter and a lime's zest from it so the seasoning sticks and tastes fresh
+
+# crispy-roasted-white-beans
+src My Vegan Minimalist | https://myveganminimalist.com/roasted-cannellini-beans/
+src My Quiet Kitchen | https://myquietkitchen.com/crispy-roasted-white-beans
+ok  Seasoning and method follow My Vegan Minimalist (2 cans cannellini beans patted dry and rested 10 minutes, tossed with 1 tbsp olive oil, 4 tsp cornstarch and 1 tsp each paprika, garlic powder and onion powder, roasted 25-35 minutes stirring halfway)
+ok  My Quiet Kitchen uses 1 tbsp oil and 2 tsp spice blend per can at 215°C (420°F) for 30-35 minutes; we used its oil amount (2 tbsp for 2 cans) and set the oven between the two (My Vegan Minimalist bakes at 180°C) at 200°C (400°F) for 30-35 minutes
+ok  They soften as they sit: My Vegan Minimalist keeps them 2 days at room temperature, My Quiet Kitchen up to 5 in the fridge and recrisps them in the oven; we say 2 days
+
+# sourdough-discard-crackers
+src King Arthur Baking | https://kingarthurbaking.com/recipes/easiest-sourdough-discard-crackers-recipe
+src Natasha's Kitchen | https://natashaskitchen.com/sourdough-discard-crackers
+ok  Amounts and method follow King Arthur (1 cup unfed discard, 4 tbsp melted butter, 1/2 tsp salt, 1/2-3 tsp seasoning, 2-3 tsp seeds on top; spread about 11 x 15 inches, 325°F for 15 minutes, scored, then 35-45 minutes more until the middle is golden; about 5 dozen crackers)
+ok  Natasha's Kitchen uses 200 g discard with 2 tbsp butter and 1/4 tsp salt at 350°F, 10 minutes then scored and baked 15-20 minutes more, cooled on the pan, as ours are
+ok  King Arthur keeps them several weeks airtight at room temperature; we say 2 weeks
+
+# bacon-cheddar-muffins
+src Juggling Act Mama | https://www.jugglingactmama.com/cheddar-bacon-muffins/
+src Taste of Home | https://www.tasteofhome.com/recipes/bacon-cheddar-muffins/
+ok  Batter and method follow Juggling Act Mama (1 1/2 cups flour, 1 tbsp baking powder, 1/2 tbsp sugar, 1 cup sharp cheddar, 1 cup milk, 1 egg, 1/4 cup oil, 1/4 cup sour cream; some cheese and bacon saved for the tops; 375°F for 18-20 minutes; keeps 4 days in the fridge, freezes 3 months)
+ok  Juggling Act Mama uses a full pound of bacon; we used 8 strips (about 225 g), as Taste of Home does for 12 muffins
+ok  Taste of Home (baking mix, 2/3 cup milk, 1/4 cup oil, 1 egg, 1 cup cheddar) also bakes at 375°F for about 20 minutes until a toothpick comes out clean and says to refrigerate leftovers
+
+# soft-garlic-breadsticks
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/homemade-breadsticks
+src Taste of Home | https://www.tasteofhome.com/recipes/soft-garlic-breadsticks
+ok  Amounts and method follow Sally's (1 1/4 cups warm water, 2 1/4 tsp yeast, 2 tbsp sugar, 3 tbsp melted butter, 1 1/2 tsp salt, 3 1/3 cups bread flour, optional 1/2 tsp garlic powder; kneaded 8-10 minutes, risen 1 1/2-2 hours, 14 logs of 8 inches risen 20 minutes, 400°F for 18-19 minutes, brushed with 2 tbsp butter, 1/4 tsp salt and 1/4 tsp garlic powder)
+ok  Taste of Home uses 3 cups bread flour, 1 cup plus 2 tbsp water and 2 tbsp sugar, shapes 20 ropes risen 40 minutes, bakes at 350°F for 18-22 minutes until golden and brushes them with butter after baking, close to ours
+ok  Sally's keeps them 1 day at room temperature or 5 in the fridge and freezes them 3 months; we say 3 days
+
+# chicken-pot-pie-hand-pies
+src Food Network | https://www.foodnetwork.com/recipes/chicken-pot-hand-pies-13692218.amp
+src Spoon Fork Bacon | https://www.spoonforkbacon.com/chicken-pot-pie-hand-pies/
+ok  Amounts and method follow Mary Berg's recipe on Food Network (8 oz chicken breast poached in 4 cups broth 5 minutes then 15 covered off the heat; 2 tbsp butter, leek, celery, carrot, garlic, 2 tbsp flour, 1 cup broth, 1/2 cup peas, parsley, 1/4 cup Parmesan, 2 tbsp sour cream; 14-16 oz puff pastry cut into 12 squares, folded, egg-washed, slit and baked 20 minutes at 425°F on the lowest rack; filling keeps 2 days ahead)
+ok  Spoon Fork Bacon uses a similar butter, flour, stock and milk filling with chicken and peas in cream cheese pastry, cooled before filling and baked at 425°F for 18-22 minutes, and freezes the pies; we say 3 months
+fix Poached chicken checked at 74°C, Health Canada's temperature for poultry, since neither source gives one
+
+# pretzel-dogs
+src Brown Eyed Baker | https://www.browneyedbaker.com/?p=19253
+src JoyFoodSunshine | https://joyfoodsunshine.com/homemade-pretzel-dogs
+ok  Amounts and method follow Brown Eyed Baker (1 1/2 cups warm water, 1 tbsp sugar, 2 tsp kosher salt, 2 1/4 tsp yeast, 4 1/2 cups flour, 1/4 cup butter; risen 1 hour; 10 cups water with 2/3 cup baking soda, boiled 30 seconds, brushed with 2 tbsp butter and salted, 450°F for 12-14 minutes; 8 pretzel dogs)
+ok  JoyFoodSunshine uses a smaller 3-cup dough and a 4-quart bath with 1/2 cup baking soda, boils 60-90 seconds a side and bakes at 400°F for 22-25 minutes until deep brown; same 8 dogs
+fix Hot dogs checked steaming hot (74°C), Health Canada's reheating temperature for hot dogs, since neither source gives one

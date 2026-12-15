@@ -42,3 +42,35 @@ green-tomato-chow-chow | keeps 30 ; ahead 7 @1-5: Make the chow chow and chill
 bacon-cheddar-ranch-dip | keeps 4 ; window 0.5-48h @1-3: Make the dip and chill
 
 cream-cheese-shrimp-dip | keeps 3 ; window 0.5-24h @1-4: Make the dip and chill
+
+sigara-boregi-turkish-cheese-cigars | keeps 1 ; freezes 2 ; ahead 2 @1-3: Roll the cigars and chill them, covered, in one layer
+
+blinis-with-smoked-salmon | keeps 1 ; ahead 1 @1-3: Make the batter, let it rise, then chill it overnight ; ahead 1 @3: Make the dill cream and chill
+
+pastizzi-maltese-ricotta-pastries | keeps 2 ; freezes 3 ; ahead 1 @1: Make the ricotta filling and chill
+
+sambousek-lebanese-meat-pastries | keeps 3 ; freezes 3 ; ahead 1 @2: Make the filling and chill
+
+fried-kibbeh-lebanese-stuffed-bulgur-croquettes | keeps 3 ; freezes 3 ; window 1-24h @1-5: Shape the kibbeh and chill
+
+bitterballen-dutch-beef-croquette-bites | keeps 3 ; freezes 3 ; window 4-48h @1-3: Make the ragout and chill until firm
+
+olive-all-ascolana-fried-stuffed-olives | keeps 0 ; ahead 2 @1-3: Make the filling and chill
+
+goat-cheese-stuffed-piquillo-peppers | keeps 3 ; ahead 2 @1: Make the cheese filling and chill (soften it before stuffing)
+
+dill-pickle-popcorn | keeps 1
+
+chili-lime-popcorn | keeps 1
+
+crispy-roasted-white-beans | keeps 2
+
+sourdough-discard-crackers | keeps 14 ; ahead 7 @1-5: Bake the crackers and store airtight
+
+bacon-cheddar-muffins | keeps 4 ; freezes 3
+
+soft-garlic-breadsticks | keeps 3 ; freezes 3
+
+chicken-pot-pie-hand-pies | keeps 3 ; freezes 3 ; ahead 2 @1-3: Make the filling and refrigerate
+
+pretzel-dogs | keeps 3 ; freezes 2

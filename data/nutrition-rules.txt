@@ -302,7 +302,7 @@ sun-dried tomato | 2260
 carrot | 2380
 celery | 2386
 mini sweet pepper | 2484 | each=35
-red bell pepper|yellow bell pepper|orange bell pepper|sweet pepper|roasted red pepper | 2484 | each=120
+red bell pepper|yellow bell pepper|orange bell pepper|sweet pepper|roasted red pepper|piquillo pepper | 2484 | each=120
 green bell pepper|bell pepper|^pepper$|poblano|anaheim|cubanelle | 2413 | each=120
 tomatillo | 2255 | each=35
 jalapeño|jalapeno|serrano|thai chil|bird's eye|green chil|red chil|chili pepper|hot pepper|fresno|habanero|scotch bonnet|shishito | 4860
@@ -465,4 +465,4 @@ açaí|acai purée|acai puree | 1705 | each=100
 dragon fruit|pitaya | 1585
 caramel sauce|caramel topping|salted caramel sauce|dulce caramel | 4143 | use=0.8
 roasted barley tea|barley tea grain|chrysanthemum flower|dried hawthorn|smoked plum|wumei | 0
-ice-cold water|cold water|aniseed|anise seed | 0
+ice-cold water|cold water|water for|aniseed|anise seed | 0

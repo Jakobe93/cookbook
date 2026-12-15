@@ -31,3 +31,19 @@ peach-brown-betty | Caramelized summer peaches baked under buttery cinnamon-suga
 rhubarb-crisp | Tart spring rhubarb baked under a crunchy oat, walnut and brown sugar topping with a hint of orange.
 
 strawberry-fool | Softly whipped cream swirled with fresh strawberry purée, an old English summer dessert ready in 20 minutes.
+
+cookies-and-cream-cheesecake-bars | Creamy vanilla cheesecake loaded with chocolate cookie chunks on a crushed-cookie crust, cut into easy party squares.
+
+turtle-cheesecake-bars | Rich baked cheesecake on a graham crust, finished with toasted pecans, homemade caramel and a chocolate ganache drizzle, like the classic turtle candy.
+
+rhubarb-oat-bars | Tart, jammy rhubarb between two layers of buttery cinnamon oat crumble, with a light glaze drizzled over. A spring garden favourite.
+
+cranberry-oatmeal-bars | A buttery oat shortbread base and crumble top around a tangy homemade cranberry-orange filling. Festive on a holiday cookie tray.
+
+blueberry-scones | Tender, buttery cream scones bursting with blueberries under a tangy lemon glaze. A bakery-style brunch treat.
+
+baked-pumpkin-doughnuts | Soft, cakey pumpkin spice doughnuts baked in a doughnut pan and tossed in cinnamon sugar while warm. No frying needed.
+
+cherry-turnovers | Flaky puff pastry triangles filled with sweet cherry pie filling, sugared and finished with a vanilla glaze. Quick enough for a weekend brunch.
+
+cheese-danishes | Flaky puff pastry squares with the corners folded in around a lemony sweetened cream cheese centre, drizzled with vanilla glaze.

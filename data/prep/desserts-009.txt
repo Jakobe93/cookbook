@@ -32,3 +32,19 @@ peach-brown-betty | keeps 3
 rhubarb-crisp | keeps 3 ; freezes
 
 strawberry-fool | keeps 0
+
+cookies-and-cream-cheesecake-bars | keeps 5 ; freezes ; window 6-48h @1-5: Bake the bars and chill
+
+turtle-cheesecake-bars | keeps 4 ; window 6-48h @1-6: Make the bars and chill
+
+rhubarb-oat-bars | keeps 4 ; freezes ; window 2-24h @1-6: Bake the bars and let them set
+
+cranberry-oatmeal-bars | keeps 4 ; freezes ; ahead 3 @1: Make the cranberry filling and chill
+
+blueberry-scones | keeps 2 ; freezes
+
+baked-pumpkin-doughnuts | keeps 2 ; freezes
+
+cherry-turnovers | keeps 2 ; freezes
+
+cheese-danishes | keeps 2 ; freezes

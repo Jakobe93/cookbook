@@ -41,3 +41,35 @@ green-tomato-chow-chow | A sweet-and-tangy green tomato relish, the end-of-garde
 bacon-cheddar-ranch-dip | A thick, creamy ranch dip loaded with crispy bacon, sharp cheddar and green onions. The dip that disappears first on game day.
 
 cream-cheese-shrimp-dip | A cool, creamy retro party dip packed with chopped shrimp, green onion and a little lemon, cocktail sauce and hot sauce. Serve it with crackers or celery.
+
+sigara-boregi-turkish-cheese-cigars | Turkey's favourite tea-time bite: thin phyllo rolled tight around salty feta, melting mozzarella and parsley, then pan-fried until shatteringly crisp.
+
+blinis-with-smoked-salmon | Little buckwheat yeast pancakes, nutty and soft, topped with dill cream and curls of smoked salmon. A classic holiday canapé.
+
+pastizzi-maltese-ricotta-pastries | Malta's beloved street pastry: flaky, golden pastry pinched around a peppery ricotta filling. Best warm from the oven.
+
+sambousek-lebanese-meat-pastries | Crisp little half-moon pastries filled with beef, onion, parsley and tangy sumac, warmly spiced with allspice and cinnamon. A Lebanese mezze favourite.
+
+fried-kibbeh-lebanese-stuffed-bulgur-croquettes | Lebanon's famous football-shaped croquettes: a crisp shell of bulgur and spiced beef wrapped around a juicy filling of beef, onion and toasted pine nuts.
+
+bitterballen-dutch-beef-croquette-bites | The Netherlands' favourite pub snack: crisp little crumbed balls with a molten, savoury beef ragout inside, served piping hot with grainy mustard.
+
+olive-all-ascolana-fried-stuffed-olives | A specialty of Ascoli Piceno in Italy: big green olives stuffed with a savoury pork, beef and Parmesan filling, crumbed and fried until golden.
+
+goat-cheese-stuffed-piquillo-peppers | A Spanish tapas bar classic: sweet, smoky piquillo peppers filled with tangy goat cheese and Manchego, warmed through and served on crisp ciabatta toasts.
+
+dill-pickle-popcorn | Fresh stovetop popcorn tossed with pickle-juice butter, dill and garlic: the favourite Canadian chip flavour in a big bowl of popcorn.
+
+chili-lime-popcorn | Stovetop popcorn tossed with butter, lime zest and tangy chili-lime seasoning, with toasted pumpkin seeds for extra crunch.
+
+crispy-roasted-white-beans | Canned white beans roasted with smoky paprika, garlic and onion until crunchy outside and creamy inside. A cheap, high-protein snack.
+
+sourdough-discard-crackers | Thin, crackly herbed crackers made from the starter you would otherwise throw out, with only a few pantry ingredients and no rolling pin.
+
+bacon-cheddar-muffins | Tender, savoury muffins loaded with crispy bacon and old cheddar, with more on top. Great warm with soup or packed for a snack.
+
+soft-garlic-breadsticks | Soft, fluffy restaurant-style breadsticks brushed with garlic butter straight out of the oven. Perfect for dunking in pasta sauce or soup.
+
+chicken-pot-pie-hand-pies | Flaky puff pastry triangles filled with creamy chicken, vegetables and peas: all of chicken pot pie in a handheld snack.
+
+pretzel-dogs | Hot dogs wrapped in soft, chewy pretzel dough, dipped in a baking soda bath for that dark, salty pretzel crust. A game-day favourite.
