@@ -1,0 +1,18 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# raspberry-sorbet
+src A Couple Cooks | https://www.acouplecooks.com/raspberry-sorbet/
+src Salt and Baker | https://saltandbaker.com/raspberry-sorbet
+ok  450 g raspberries, 3/4 cup sugar, lemon and a pinch of salt, blended and sieved, follow A Couple Cooks; Salt and Baker uses less sugar (1/2 cup plus 2 tbsp for 4 3/4 cups berries) with corn syrup and pectin for scoopability
+ok  Churned 20 to 25 minutes, then frozen to firm, matches both (Salt and Baker churns 15-20 and freezes 2-3 hours)
+
+# lemon-pudding-cake
+src RecipeTin Eats | https://www.recipetineats.com/lemon-delicious-pudding/
+src Olive Magazine | https://olivemagazine.com/recipes/baking-and-desserts/lemon-self-saucing-pudding-lemon-surprise-pudding
+ok  Amounts follow RecipeTin Eats (60 g butter, 1 cup sugar, 1/2 cup lemon juice, 3 eggs, 1 1/2 cups milk, 1/3 cup flour); Olive matches with 50 g butter, 200 g sugar, 100 ml juice, 3 eggs, 50 g flour and 250 ml milk
+ok  Whites folded in last and baked in a hot water bath at 180°C matches both (RecipeTin 35 minutes, Olive 45-50)
+
+# caramel-pecan-sticky-buns
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/sticky-buns.html
+src Mel's Kitchen Cafe | https://melskitchencafe.com/caramel-pecan-sticky-buns/
+ok  Dough, honey caramel and timing follow Once Upon a Chef (8 buns in a 23 cm pan, 2-hour rise, 3+ hours chilled, 40-45 minutes at 175°C); Mel's Kitchen Cafe uses a milk dough and a brown sugar, corn syrup and cream caramel for 12 buns
+ok  Caramel and pecans in the pan, buns rolled with brown sugar and pecans, proofed until puffy and flipped hot, matches both

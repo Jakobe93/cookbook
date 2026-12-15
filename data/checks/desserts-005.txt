@@ -34,3 +34,21 @@ src Sugar Spun Run | https://sugarspunrun.com/black-and-white-cookies-recipe
 src Saveur | https://www.saveur.com/article/recipes/black-and-white-cookies
 ok  Cake-flour batter with buttermilk and the corn-syrup icing follow Sugar Spun Run (18 cookies); Saveur's batter uses the same cake flour, butter, eggs and milk at four times the size, with a chocolate half made from the white glaze
 ok  Iced on the flat bottoms, white first and chocolate over half, matches both
+
+# lunch-lady-peanut-butter-bars
+src Chelsea's Messy Apron | https://www.chelseasmessyapron.com/lunch-lady-peanut-butter-bars
+src Six Sisters' Stuff | https://www.sixsistersstuff.com/recipe/lunch-lady-peanut-butter-bars/
+ok  Bar, peanut butter layer and frosting follow Chelsea's Messy Apron (1 cup butter, 2 cups brown sugar, 2 cups oats and flour, 1 cup peanut butter in the dough, 1 1/2 cups on top); Six Sisters matches with the same amounts but half white sugar
+ok  Half-sheet pan at 175°C for about 15 minutes, peanut butter spread while warm, matches both
+
+# classic-pound-cake
+src Brown Eyed Baker | https://www.browneyedbaker.com/classic-pound-cake-recipe/
+src Spend With Pennies | https://www.spendwithpennies.com/pound-cake-recipe/
+ok  Amounts and method follow Brown Eyed Baker (1 cup butter, 3 eggs plus 3 yolks, 1 1/4 cups sugar, 1 3/4 cups cake flour, long creaming); Spend With Pennies matches with 1 cup each butter and sugar, 4 eggs and 1 2/3 cups flour
+ok  160°C for 70 to 80 minutes in a loaf pan matches both (Spend With Pennies 60-70 minutes in a smaller pan)
+
+# new-orleans-pralines
+src Saveur | https://www.saveur.com/story/recipes/new-orleans-style-pralines
+src Cooks with Soul | https://cookswithsoul.com/new-orleans-pralines/
+ok  Sugar, half-and-half, a little butter and 2 cups pecans with a quick caramel stirred in follow Saveur (30 pralines); Cooks with Soul uses evaporated milk and 4 tbsp butter
+ok  Cooked to the soft-ball stage at 115°C (235°F), then stirred off the heat until thick before scooping, matches both (Cooks with Soul 110-115°C)

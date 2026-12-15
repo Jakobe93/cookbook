@@ -63,3 +63,9 @@ soft-amaretti | keeps 5 ; freezes
 oatmeal-cream-pies | keeps 4 ; freezes
 
 black-and-white-cookies | keeps 3
+
+lunch-lady-peanut-butter-bars | keeps 5 ; freezes
+
+classic-pound-cake | keeps 4 ; freezes 3
+
+new-orleans-pralines | keeps 7

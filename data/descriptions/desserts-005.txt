@@ -9,3 +9,9 @@ soft-amaretti | Chewy Italian almond cookies with crackled, sugar-dusted tops. N
 oatmeal-cream-pies | Soft, spiced oatmeal cookies sandwiched with fluffy vanilla cream. The lunchbox snack cake, made at home.
 
 black-and-white-cookies | Soft, cakey vanilla cookies iced half in vanilla and half in chocolate. A New York deli classic.
+
+lunch-lady-peanut-butter-bars | Soft peanut butter oat bars under a layer of peanut butter and chocolate frosting, the school-cafeteria favourite.
+
+classic-pound-cake | A dense, buttery, fine-crumbed loaf cake with a golden crust. Perfect plain, toasted or with berries and cream.
+
+new-orleans-pralines | Creamy, fudge-like pecan candies with a caramel flavour, scooped onto parchment to set. A New Orleans sweet.
