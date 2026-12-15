@@ -5,3 +5,58 @@ src Veg Recipes of India | https://vegrecipesofindia.com/coconut-chutney-recipe-
 ok  Follows Indian Healthy Recipes (3/4 cup coconut, 1 1/2-2 tbsp fried gram, garlic or ginger, 1-2 green chilies, 1/3 tsp salt, cumin, 1/4-1/3 cup water; tempered with 1 tsp oil, mustard seeds, urad dal, dried red chili, curry leaves and hing), scaled up to 1 cup coconut; we leave out its cumin seeds, as Veg Recipes of India does in the ground chutney
 ok  Veg Recipes of India grinds 1/2 cup coconut with 2 tbsp roasted chana dal, 1-2 green chilies, 1/2 inch ginger and 3-4 tbsp water, and tempers 1/2 tsp each mustard seeds and urad dal with curry leaves, red chili and hing in 1/2 tbsp oil, as ours does
 ok  Storage: Indian Healthy Recipes says up to 2 days in the fridge, Veg Recipes of India within a day; we say eat it within 1 day
+
+# onion-bhaji
+src Kitchen Sanctuary | https://www.kitchensanctuary.com/onion-bhaji/
+src Swasthi's Recipes | https://www.indianhealthyrecipes.com/onion-bhaji/
+ok  Amounts follow Kitchen Sanctuary (2 large onions, 130 g gram flour, 1 tbsp cornflour, 1/2 tsp bicarbonate of soda, 1 tbsp ginger, 1 chili, 1 tsp each cumin, coriander and chili flakes, up to 135 ml water, tablespoon portions fried 3 to 4 minutes, warm oven 130°C)
+ok  Swasthi's Recipes uses 200 g onion to 85 g besan plus rice flour and about 2 tbsp water after salting the onions; the same batter consistency and a medium-oil sizzle test, fried about 3 minutes
+fix Left out the ground fenugreek and dried coriander leaf that Kitchen Sanctuary lists and swapped its garlic salt for garlic powder (with the salt raised to 1 tsp), since those are hard to find; named 175°C (350°F) as the oil temperature since neither source gives a number and the sizzle test is the same; water cut to 120 ml because the onions release liquid
+
+# aloo-chaat
+src Veg Recipes of India | https://www.vegrecipesofindia.com/aloo-chaat-recipe/
+src Swasthi's Recipes | https://indianhealthyrecipes.com/aloo-chaat-recipe/
+ok  Spices, herbs and tamarind chutney follow Veg Recipes of India per 250 g potatoes (1/4 tsp pepper, 1/2 tsp each chili powder, cumin, amchur and chaat masala, 1 tbsp mint, 2 tbsp coriander, 1 tbsp tamarind chutney, 1 to 2 tsp lemon juice), doubled for 500 g
+ok  Veg Recipes of India fries raw cubes in 4 tbsp oil until a fork goes in easily; Swasthi's boils the cubes until al dente before sauteing until golden, so I parboil 5 minutes for even cooking; lemon is 1 tbsp for 500 g (Veg Recipes of India uses 1 to 2 tsp per 250 g, Swasthi's about 1/2 tsp per 2 potatoes)
+fix Swasthi's Recipes lists only 1/8 tsp salt for 2 large potatoes; I used 1/2 tsp for 500 g since the base source says to salt to taste and the cubes boil in salted water; also cut the cube size to 1.5 cm (Swasthi's uses 2.5 cm, the base source "small bite-sized cubes")
+
+# nasu-dengaku-miso-glazed-eggplant
+src Love and Lemons | https://www.loveandlemons.com/nasu-dengaku-miso-broiled-eggplant/
+src No Recipes | https://norecipes.com/miso-glazed-eggplant-nasu-dengaku/
+ok  Roast then broil method and the miso, mirin and sugar glaze follow Love and Lemons (4 small eggplants, 1/4 cup each miso, mirin and sugar but only about half used; pre-roast at 175°C for about 8 minutes, then broil 5 to 8 minutes)
+ok  No Recipes roasts one large eggplant at 260°C for 15 to 20 minutes then glazes and bakes 5 to 7 minutes (2 tbsp miso, 3 tbsp mirin, 1 tbsp sugar); I took a middle oven temperature of 220°C and halved the Love and Lemons glaze to 3 tbsp miso, 3 tbsp mirin and 2 tbsp sugar
+fix Kept the mirin because the glaze is simmered and broiled and it is essential for the flavour of the dish; glaze simmered 2 minutes as in Love and Lemons
+
+# cheeseburger-egg-rolls
+src Eating on a Dime | https://www.eatingonadime.com/cheeseburger-egg-rolls
+src Like Mother, Like Daughter | https://lmld.org/cheeseburger-egg-rolls/
+ok  Filling, special sauce, 3 tbsp of filling per wrapper and frying at 175°C (350°F) for 2 to 3 minutes follow Eating on a Dime (1 lb ground beef, 1 small onion, 2 garlic cloves, 1 tbsp Worcestershire, 1 tsp mustard powder, 1 cup cheddar, 1/4 cup chopped pickles, 12 wrappers)
+ok  The second source adds bacon bits and uses 2 to 3 tbsp of filling per wrapper, frying at 175°C (350°F) for 2 to 3 minutes per side (it also bakes at 220°C (425°F) for 15 to 20 minutes); I fry 2 to 3 minutes turning once, until golden
+
+# chili-cheese-fries
+src Spend With Pennies | https://www.spendwithpennies.com/chili-cheese-fries/
+src Well Plated | https://www.wellplated.com/chili-cheese-fries/
+ok  Chili follows Spend With Pennies (1 lb ground beef, 1 onion, 1/2 green pepper, 15 oz kidney beans, 8 oz tomato sauce, 1 cup beef stock, 3 tbsp tomato paste, 1 tbsp chili powder, 2 tsp Worcestershire, 1 tsp garlic powder, 1/4 tsp red pepper flakes, simmered about 20 minutes, about 32 oz frozen fries)
+ok  Well Plated also uses 1 lb beef, onion, bell pepper, 28 oz of fries cooked to the package directions, and a chili of crushed tomatoes, 1 cup broth and black beans simmered at least 10 minutes; so a chili simmered 20 minutes on 1 cup broth and 1 lb of beef is in line
+fix Neither source gives a fry oven temperature, so I wrote the usual 220°C (425°F) package setting; used 300 g (3 cups) of cheddar where Spend With Pennies uses 4 cups, since neither source's amount is critical; beef cooked to 71°C, Health Canada's temperature for ground meat; left out the beer Well Plated uses
+
+# chana-chaat-chickpea-chaat
+src Veg Recipes of India | https://www.vegrecipesofindia.com/chana-chaat-recipe-chana-chaat
+src Swasthi's Recipes | https://www.indianhealthyrecipes.com/chana-chaat-recipe/
+ok  Spices and quantities follow Veg Recipes of India (serves 4: 2 1/2 to 3 cups canned chickpeas, 1 onion, 1 tomato, 1 tsp each cumin and chili powder and chaat masala, 1/2 tsp amchur, 1 to 2 tsp lemon juice, 2 to 3 tbsp coriander, 1/4 cup sev)
+ok  Swasthi's Recipes uses 1 to 2 tbsp of tamarind chutney or lemon juice with 1/2 tsp chaat masala for 2 servings, and the same chopped vegetables and cool chickpeas; I added 1 tbsp tamarind chutney as a middle point
+fix Used canned chickpeas (400 g drained) only and left out the optional boiled potato and crushed papdi; both sources say chaat is best eaten fresh
+
+# tebasaki-nagoya-style-sticky-chicken-wings
+src No Recipes | https://norecipes.com/tebasaki-japanese-chicken-recipe/
+src RecipeTin Japan | https://japan.recipetineats.com/nagoya-style-fried-chicken-wings/
+ok  Method follows No Recipes (800 g wings, 1/4 cup sugar, 3 tbsp soy sauce, 1 tsp ginger, a clove of garlic, 1 tbsp black vinegar, 1 tbsp potato starch, 160°C (320°F) for 10 minutes then a hotter second fry for 2 to 3 minutes, tossed in the glaze with sesame seeds and pepper)
+ok  RecipeTin Japan fries wingettes at 160°C for about 5 minutes, rests 10 to 15 minutes, then 180°C (356°F) for 3 to 4 minutes, and brushes with a soy, mirin, garlic and ginger sauce; I used 180°C (a middle point between 180°C and No Recipes' 190°C) for 3 minutes
+fix Left out the sake both sources use (No Recipes has 1/3 cup, RecipeTin Japan 1 tbsp plus mirin) and put in water so the glaze has no alcohol; used grated ginger rather than squeezed ginger juice; wings cooked to 74°C, Health Canada's poultry temperature, neither source gives one
+
+# korokke-japanese-beef-and-potato-croquettes
+src Just One Cookbook | https://www.justonecookbook.com/korokke/
+src No Recipes | https://norecipes.com/korokke-potato-croquettes/
+ok  Amounts and method follow Just One Cookbook (2 lb russet potatoes, 1 onion, 1 lb ground beef, 1 tbsp butter, 1/2 cup flour, 3 eggs, 2 cups panko; 16 croquettes shaped 7.5 cm long, fried at 170 to 180°C for 2 to 3 minutes a side)
+ok  No Recipes uses 320 g pork, 500 g potatoes, oyster sauce and a starch-stock paste, chilled at least 2 hours and fried at 160°C for about 6 minutes total; I used 170°C and about 5 minutes total so the beef and potato filling is hot all the way through, and chilled only 15 to 30 minutes as Just One Cookbook does
+fix Just One Cookbook uses 1/2 tsp each for the meat and the potatoes in Diamond Crystal kosher salt, which it says is half the volume in table salt; I wrote 3/4 tsp table salt in total (1/2 tsp in the meat, 1/4 tsp in the potatoes)

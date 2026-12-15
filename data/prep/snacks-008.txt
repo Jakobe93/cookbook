@@ -1,2 +1,18 @@
 // Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
 coconut-chutney | keeps 1
+
+onion-bhaji | keeps 2
+
+aloo-chaat | keeps 1
+
+nasu-dengaku-miso-glazed-eggplant | keeps 2
+
+cheeseburger-egg-rolls | keeps 3 ; freezes
+
+chili-cheese-fries | keeps 2
+
+chana-chaat-chickpea-chaat | keeps 1
+
+tebasaki-nagoya-style-sticky-chicken-wings | keeps 2 ; ahead 3 @2: Make the glaze and keep it covered in the fridge
+
+korokke-japanese-beef-and-potato-croquettes | keeps 3 ; freezes 1 ; window 0-24h @3: Shape the croquettes and refrigerate before breading
