@@ -146,12 +146,6 @@ src Hungry in Thailand | https://hungryinthailand.com/moo-ping/
 ok  Base is Hot Thai Kitchen: 1 1/2 lb thinly sliced pork shoulder, 5 garlic cloves, 3 tbsp palm sugar, 2 tbsp oyster sauce, 2 tbsp each light and dark soy sauce, 1/4 cup coconut milk, 3 tbsp water, 1 tbsp oil, 3 tbsp cornstarch added after marinating, about 24 skewers, 1 1/2 to 2 minutes per side on medium-high heat
 fix  Neither source gives an internal temperature, so I added pork cooked to 71°C, Health Canada's figure for pork, and used 2 to 3 minutes per side (Hungry in Thailand says 2 to 3 minutes on medium). Marinating at least 4 hours matches Hungry in Thailand (Hot Thai Kitchen says at least 3), in the fridge. Hot Thai Kitchen uses cilantro roots or stems; Hungry in Thailand uses coriander roots. White pepper is 1/2 tsp, a middle between 1/4 tsp white and 1/4 tsp black and Hungry in Thailand's 1 tsp
 
-# tteokbokki-spicy-korean-rice-cakes
-src Maangchi | https://www.maangchi.com/recipe/tteokbokki
-src Korean Bapsang | https://www.koreanbapsang.com/tteokbokki/
-ok  Base is Maangchi: 450 g rice cakes, 4 cups water boiled 15 minutes with 7 anchovies and a piece of kelp, 2 1/2 cups stock left, rice cakes simmered 10 to 15 minutes, 3 green onions, 225 g fish cakes, 2 hard-boiled eggs. Korean Bapsang uses a 3 cup broth with 1 lb rice cakes and a similar anchovy and kelp stock, boiling the rice cakes 8 to 10 minutes, then fish cake and cabbage 4 to 6 more
-fix  Sauce amounts are between the two for 450 g of rice cakes: gochujang 1/4 cup (Maangchi 1/3 cup, Korean Bapsang 3 tbsp), sugar 1 1/2 tbsp (1 tbsp and 2 tbsp), 1 tbsp gochugaru (Maangchi; Korean Bapsang 1 to 3 tsp), and 1 tbsp soy sauce (from Korean Bapsang; Maangchi has none). Eggs are hard-boiled 10 minutes so the yolks are fully set; Maangchi gives no time
-
 # spinach-and-feta-stuffed-mushrooms
 src Hungry Happens | https://hungryhappens.net/spinach-and-feta-stuffed-mushrooms/
 src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/feta-and-spinach-stuffed-mushrooms-5481873
