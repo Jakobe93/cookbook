@@ -17,3 +17,19 @@ hong-kong-milk-tea | Strong, dark black tea simmered until bold, then made silky
 moroccan-mint-tea | Sweet, refreshing green tea steeped with a big handful of fresh mint and poured from a height so it froths. Morocco's everyday welcome drink.
 
 brown-sugar-bubble-tea | Cold black milk tea poured over chewy homemade tapioca pearls simmered in dark brown sugar syrup, with caramel streaks down the glass.
+
+agua-de-tamarindo | Mexico's sweet-sour tamarind cooler: the sticky pulp of tamarind pods soaked, pressed and stirred into cold water with a little sugar. Brown, tangy and very refreshing over ice.
+
+frozen-mint-lemonade-limonana | The bright green frozen mint lemonade sold all over Israel and the Levant: fresh lemon, a big handful of mint, sugar and ice blended into a tart, icy slush.
+
+hong-kong-iced-lemon-tea | The cha chaan teng classic: strong, lightly sweet black tea poured over ice and a stack of fresh lemon slices you press with a spoon as you drink. Brisk, tart and not too sweet.
+
+fresh-ginger-lemonade | Classic lemonade sweetened with a syrup steeped with fresh ginger and lemon zest, so it has a warm, peppery bite behind the tart lemon.
+
+virgin-bellini | Smooth sweet peach purée topped with chilled sparkling grape juice: all the peachy fizz of the Venetian brunch classic, with no prosecco.
+
+virgin-cosmopolitan | Tart cranberry, sweet tangerine and fresh lime shaken ice-cold and served in a chilled martini glass with a lime twist. The pink party classic with no vodka or orange liqueur.
+
+virgin-mint-julep | The Kentucky Derby classic without the bourbon: a cold mint syrup and ginger ale poured over a glass packed with crushed ice and finished with a big sprig of mint.
+
+sunrise-mocktail | Fresh orange, pineapple and lime poured over ice with grenadine sinking to the bottom for a red-to-gold sunrise. Fruity, tart and pretty, with no tequila.

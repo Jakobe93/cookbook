@@ -398,3 +398,4 @@ gummy worm|gummy bear|gummies | 4174 | each=4
 applesauce | 1700
 chocolate syrup|fudge sauce|chocolate sauce | 2866
 matcha | 2910
+jicama | 2285 | each=400

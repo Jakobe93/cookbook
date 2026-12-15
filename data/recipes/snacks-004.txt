@@ -214,7 +214,7 @@ Butter | 1 tbsp | D
 Mayonnaise | 2 tbsp | P
 Sour cream or Mexican crema | 2 tbsp | D
 Cotija or feta, crumbled | 50 g | D
-Chili powder or Tajín | 1 tsp | P
+Chili powder or chili-lime seasoning | 1 tsp | P
 Lime | 1 | V
 Fresh cilantro | 2 tbsp | V
 Salt | taste | S
@@ -774,14 +774,14 @@ Mangoes | 2 | V
 English cucumber | 1/2 | V
 Jicama (optional) | 1/4 | V
 Limes | 2 | V
-Tajín or chili-lime seasoning | 2 tsp | P
+Chili-lime seasoning | 2 tsp | P
 Salt | pinch | S
 - Cut | | Cut the mangoes, cucumber and jicama into spears or chunks.
-- Season | | Pack into cups, squeeze over lime juice and sprinkle with Tajín and a pinch of salt.
+- Season | | Pack into cups, squeeze over lime juice and sprinkle with chili-lime seasoning and a pinch of salt.
 
-# jicama-sticks-with-tajin | 4 | Easy
+# jicama-sticks-with-chili-lime-seasoning | 4 | Easy
 Jicama | 1 | V
 Limes | 2 | V
-Tajín or chili-lime seasoning | 2 tsp | P
+Chili-lime seasoning | 2 tsp | P
 - Cut | | Peel the jicama and cut into sticks.
-- Season | | Toss with lime juice and sprinkle with Tajín. Serve cold.
+- Season | | Toss with lime juice and sprinkle with chili-lime seasoning. Serve cold.

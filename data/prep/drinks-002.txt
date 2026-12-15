@@ -18,3 +18,19 @@ hong-kong-milk-tea | keeps 2
 moroccan-mint-tea | keeps 0
 
 brown-sugar-bubble-tea | keeps 0 ; ahead 1 @1: Make the milk tea and keep it in the fridge
+
+agua-de-tamarindo | keeps 3 ; ahead 2 @1-4: Make the agua and chill
+
+frozen-mint-lemonade-limonana | keeps 0
+
+hong-kong-iced-lemon-tea | keeps 3 ; ahead 2 @1-3: Brew the tea and chill
+
+fresh-ginger-lemonade | keeps 3 ; ahead 2 @1-4: Make the lemonade and chill
+
+virgin-bellini | keeps 0 ; ahead 1 @1-2: Make the peach purée and chill
+
+virgin-cosmopolitan | keeps 0 ; ahead 1 @2: Squeeze the juices and chill
+
+virgin-mint-julep | keeps 0 ; ahead 7 @1-3: Make the mint syrup and chill
+
+sunrise-mocktail | keeps 1 ; ahead 1 @1: Squeeze and mix the juices and chill

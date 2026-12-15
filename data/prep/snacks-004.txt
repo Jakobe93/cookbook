@@ -53,4 +53,4 @@ oat-and-date-bites | keeps 7 ; freezes 3
 sweet-potato-toast-bites | keeps 2 ; ahead 3 @1: Roast the sweet potato rounds and refrigerate
 watermelon-feta-mint-skewers | keeps 1 ; window 0-6h @1-2: Cut and skewer the watermelon and feta, then refrigerate
 mango-chili-lime-cups | keeps 1
-jicama-sticks-with-tajin | keeps 3 ; ahead 3: Peel and cut the jicama into sticks
+jicama-sticks-with-chili-lime-seasoning | keeps 3 ; ahead 3: Peel and cut the jicama into sticks

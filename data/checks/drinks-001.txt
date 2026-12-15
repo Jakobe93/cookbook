@@ -134,7 +134,7 @@ ok  The lime amounts disagree, so we use the middle, 2 tbsp per drink; both say 
 # virgin-paloma
 src A Couple Cooks | https://www.acouplecooks.com/paloma-mocktail/
 src Inspired Taste | https://inspiredtaste.net/55577/grapefruit-mocktail
-ok  Follows A Couple Cooks (per drink 2 oz grapefruit juice, 1 oz lime juice, honey, 1/4 tsp pickle brine and 3 oz tonic water over ice, salt and Tajín rim)
+ok  Follows A Couple Cooks (per drink 2 oz grapefruit juice, 1 oz lime juice, honey, 1/4 tsp pickle brine and 3 oz tonic water over ice, salt and chili-lime seasoning rim)
 ok  A Couple Cooks gives 1/4 tsp honey per drink but 1/4 cup for its 8-drink pitcher, and Inspired Taste uses 1/2 oz maple syrup with the same 2 oz grapefruit and 1 oz lime, so we use the middle, 1 1/2 tsp per drink
 
 # non-alcoholic-sangria

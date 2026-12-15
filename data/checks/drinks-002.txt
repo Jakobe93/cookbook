@@ -57,3 +57,54 @@ src Food52 | https://food52.com/recipes/81063-brown-sugar-boba-bubble-tea
 src A Beautiful Mess | https://abeautifulmess.com/brown-sugar-boba/
 ok  Follows Food52 (6 cups milk steeped with 2 tbsp black tea and 3 tbsp light brown sugar 15-20 minutes; pearls from 7/8 cup tapioca starch with 1/4 cup each water and dark brown sugar, boiled 20 minutes and braised in 1 cup water with 1/2 cup dark brown sugar 20-25 minutes; serves 4)
 ok  A Beautiful Mess assembles the same way, with brown sugar syrup down the inside of the glass, pearls, ice and cold black milk tea (1 cup milk and 1/3 cup pearls per glass)
+
+# agua-de-tamarindo
+src Mexico in My Kitchen | https://www.mexicoinmykitchen.com/agua-de-tamarindo/
+src Hola Jalapeño | https://www.holajalapeno.com/tamarind-agua-fresca/
+ok  Follows Mexico in My Kitchen (about 8 oz peeled pods boiled 2 minutes in 4 cups water, soaked about 2 hours, pressed through a sieve, then 1/2 cup sugar and 4 more cups water; serves 6)
+ok  Hola Jalapeño uses 12 oz pods, 8 cups water and 1 cup sugar with 1/4 cup lime juice, simmers 10 minutes and soaks at least 2 hours, so the soak and water match; we keep the base's lighter sugar and offer lime as a garnish
+ok  Neither source gives a fridge life; we say 3 days
+
+# frozen-mint-lemonade-limonana
+src Cookie and Kate | https://cookieandkate.com/frozen-mint-lemonade-recipe/
+src Little Spice Jar | https://littlespicejar.com/frozen-mint-lemonade/
+ok  Follows Cookie and Kate (1/2 cup lemon juice from about 4 lemons, 3/4 cup cold water, 1/4 cup lightly packed mint, 1/4 cup sugar, 4 cups ice; serves 4, served at once)
+ok  Little Spice Jar uses the same 1/2 cup lemon juice and 4 cups ice with 2/3 cup water, 1/2 cup mint and 1/3 to 1/2 cup sugar, so we take the middle on mint (1/3 cup) and keep the base's 1/4 cup sugar with a tip to add a little more
+
+# hong-kong-iced-lemon-tea
+src Sift and Simmer | https://www.siftandsimmer.com/wprm_print/hong-kong-style-iced-lemon-tea
+src The Hong Kong Cookery | https://www.thehongkongcookery.com/2014/06/hong-kong-style-iced-lemon-tea.html
+ok  Follows Sift and Simmer (2 tbsp Ceylon black tea per 2 cups boiling water, steeped 5 to 7 minutes, sweetened with 1 to 2 tbsp sugar while warm, chilled, then poured over ice, 1 tsp lemon juice and 3 to 4 lemon slices per glass)
+ok  The Hong Kong Cookery uses 7 to 10 tea bags in 4 1/4 cups boiling water steeped 10 to 15 minutes with 4 tbsp sugar, so we use 10 bags for 4 cups, the middle steep of 8 minutes and 1/4 cup sugar, which sits at the top of the base's range
+
+# fresh-ginger-lemonade
+src David Lebovitz | https://www.davidlebovitz.com/fresh-ginger-lemonade-recipe
+src A Couple Cooks | https://www.acouplecooks.com/ginger-lemonade/print/128619/
+ok  Follows David Lebovitz (55 to 85 g sliced unpeeled ginger and zest of 2 lemons boiled with 3 cups water and 1/2 cup sugar, steeped 30 minutes to 1 hour, strained into 1 cup lemon juice and chilled; makes 1 L, about 4 servings)
+ok  A Couple Cooks blends 3 to 4 oz unpeeled ginger with sugar and boiling water and uses 1 cup lemon juice, 3/4 cup sugar and 4 1/2 cups water for 8 drinks, so its ginger and sugar per cup of lemon juice are close to ours
+
+# virgin-bellini
+src Homemade Food Junkie | https://homemadefoodjunkie.com/sparkling-peach-bellini-mocktail
+src Mindful Mocktail | https://mindfulmocktail.com/peach-bellini-mocktail/
+ok  Follows Homemade Food Junkie (fresh peach blended with 1/2 oz simple syrup per drink, lemon juice when the purée is made ahead, topped with 4 oz sparkling cider or alcohol-free prosecco); we make the syrup in the blender with sugar and water
+ok  Mindful Mocktail uses 1/4 cup purée (1/3 to 1/2 peach) and 1/2 cup sparkling grape juice or alcohol-free prosecco per drink; Homemade Food Junkie uses 1 oz purée, so we use the middle, 3 tbsp, under the same 1/2 cup of fizz
+ok  We use sparkling white grape juice, listed by Mindful Mocktail, rather than alcohol-free prosecco (which can hold a trace of alcohol) or "sparkling cider" (alcoholic in Canada)
+
+# virgin-cosmopolitan
+src Williams Sonoma | https://williams-sonoma.com/recipe/virgin-cosmopolitans.html
+src Mindful Mocktail | https://mindfulmocktail.com/virgin-cosmopolitan/
+ok  Follows Williams Sonoma (serves 4: 1 cup cranberry juice, 1 cup fresh tangerine juice, 1/4 cup fresh lime juice shaken hard 10 seconds with ice, strained into martini glasses chilled 30 minutes, lime twist)
+ok  Mindful Mocktail uses 90 ml cranberry juice, 30 ml lime juice and 30 ml orange juice per drink with a splash of sparkling water, so its cranberry and lime are close to ours; it adds less citrus sweetness, so we keep the base's tangerine
+
+# virgin-mint-julep
+src Mindful Mocktail | https://mindfulmocktail.com/mint-julep-mocktail/
+src Feast and West | https://feastandwest.com/virgin-mint-julep/
+ok  Mint syrup follows Mindful Mocktail (1 cup water, 1/2 cup sugar and 1 cup mint simmered covered 10 minutes and cooled), and its drink is ginger ale over crushed ice with mint syrup and a mint sprig
+ok  Mindful Mocktail pours 1/4 cup syrup with 1/2 cup ginger ale and says to cut it to 1 tbsp with 3/4 cup if too sweet; Feast and West uses 3/4 oz (1 1/2 tbsp) mint syrup per drink, so we use 2 tbsp with 2/3 cup ginger ale; the leftover syrup keeps a week, as Feast and West says
+ok  Both sources suggest an alcohol-free whiskey or bourbon alternative; we leave it out entirely and use ginger ale, Mindful Mocktail's main option
+
+# sunrise-mocktail
+src The Yummy Bowl | https://theyummybowl.com/tequila-sunrise-mocktail/
+src Feast and West | https://feastandwest.com/sunrise-mocktail/
+ok  Follows The Yummy Bowl (for 2: 1 cup fresh orange juice, 1/3 cup pineapple juice, 1/4 cup lime juice over ice, 2 tbsp grenadine poured slowly to sink; juices keep 1 to 2 days in the fridge), doubled for 4
+ok  Feast and West uses 1/2 oz (1 tbsp) grenadine per drink as we do, poured last so it sinks, over orange juice with a splash of lemonade; we leave out its alcohol-free tequila, as it says you can, and do not stir in the grenadine
