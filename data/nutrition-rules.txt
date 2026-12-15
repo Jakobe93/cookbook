@@ -122,7 +122,10 @@ egg noodle|lo mein|chow mein noodle|wheat noodle|soba | 4512
 egg roll wrapper|spring roll wrapper | 4001 | each=30
 wonton wrapper|dumpling wrapper|gyoza wrapper|rice paper | 4001 | each=9
 gnocchi | 501830
-tortellini|ravioli|pierogi|perogie|dumpling | 5455
+tortellini | 5455 | each=6
+ravioli | 5455 | each=12
+pierogi|perogie | 5455 | each=45
+dumpling | 5455 | each=25
 jumbo pasta shell | 4515 | each=12
 lasagna noodle | 4515 | each=20
 spaghetti|linguine|fettuccine|penne|rigatoni|rotini|macaroni|pasta|orzo|ziti|bucatini|pappardelle|tagliatelle|orecchiette|farfalle|fusilli|ditalini|cavatappi|tonnarelli|fideo|pasta shell|^shell | 4515 | ml=0.42 each=10
@@ -329,7 +332,7 @@ mushroom|cremini|shiitake|oyster mushroom|enoki|chanterelle|porcini|morel | 4974
 bean sprout | 2008
 avocado|guacamole | 1511
 okra | 2370
-artichoke | 2370
+artichoke | 2370 | each=20
 jackfruit | 2225
 olive$|kalamata|green olive|black olive | 1613
 dill pickle|pickle|gherkin|cornichon | 2495

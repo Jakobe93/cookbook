@@ -4,10 +4,16 @@
 import { readFileSync } from 'node:fs';
 
 const recipes = JSON.parse(readFileSync(new URL('../src/data/recipes.json', import.meta.url)));
+const nutrition = JSON.parse(readFileSync(new URL('../src/data/nutrition.json', import.meta.url)));
+const kinds = Object.fromEntries(JSON.parse(readFileSync(new URL('../src/data/library.json', import.meta.url))).map((d) => [d.id, d.kind]));
+// Calories per serving above this usually mean an ingredient matched the wrong food (36 chocolate bars, not kisses).
+const KCAL_MAX = { meal: 1300, side: 700, snack: 600, dessert: 900, drink: 700 };
 const out = [];
 // Looked at and fine: soups, pasta salads and bites use less pasta; cornbread's flour is half cornmeal;
 // Beatty's chocolate cake really uses 2 tsp soda; fruit leather dries at a low oven.
-const REVIEWED = new Set(['chickpea-noodle-soup', 'taco-pasta-salad', 'sopa-de-fideo', 'spaghetti-pie', 'mac-and-cheese-bites', 'italian-pasta-salad', 'macaroni-salad', 'corn-dog-muffins', 'mini-corn-muffins', 'classic-chocolate-layer-cake', 'black-forest-cake', 'cornbread', 'homemade-fruit-leather']);
+const REVIEWED = new Set(['chickpea-noodle-soup', 'taco-pasta-salad', 'sopa-de-fideo', 'spaghetti-pie', 'mac-and-cheese-bites', 'italian-pasta-salad', 'macaroni-salad', 'corn-dog-muffins', 'mini-corn-muffins', 'classic-chocolate-layer-cake', 'black-forest-cake', 'cornbread', 'homemade-fruit-leather',
+  // Rich but right: coconut curry with peanuts and potatoes, fried curds, wings, poutine, full sushi rolls, cheesy quesadillas.
+  'massaman-beef-curry', 'fried-cheese-curds', 'cheesy-quesadilla-triangles', 'hot-wing-platter', 'homemade-maki-platter', 'poutine-bar']);
 const flag = (id, kind, msg) => REVIEWED.has(id) || out.push({ id, kind, msg });
 
 const toCups = (a, u) => ({ cup: a, ml: a / 250, l: a * 4, tbsp: a / 16, tsp: a / 48, g: a / 200 }[u]);
@@ -50,6 +56,9 @@ for (const [id, r] of Object.entries(recipes)) {
   // Salt per serving (measured salt only).
   const salt = ing(/^(kosher |sea |fine )?salt$/i).reduce((t, i) => t + (toTsp(i.amount, i.unit) ?? 0), 0);
   if (salt / r.serves > 1) flag(id, 'salt', `${salt} tsp salt for ${r.serves} servings`);
+
+  const kcal = nutrition[id]?.[0];
+  if (kcal && kcal > KCAL_MAX[kinds[id]]) flag(id, 'calories', `${kcal} kcal per serving`);
 
   // Oven temperatures outside the usual range.
   for (const m of text.matchAll(/(\d{2,3})°C \((\d{3})°F\)/g)) {
