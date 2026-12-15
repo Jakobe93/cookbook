@@ -38,3 +38,19 @@ divinity | keeps 14
 no-churn-chocolate-peanut-butter-ice-cream | keeps 0 ; freezes ; window 7-336h @1-5: Make and freeze the ice cream
 
 pina-colada-popsicles | keeps 0 ; freezes 3 ; window 7-720h @1-3: Make and freeze the pops
+
+eggnog-cheesecake-bars | keeps 4 ; freezes ; window 3-48h @1-5: Bake the bars and chill until firm
+
+gingerbread-cookie-bars | keeps 5 ; freezes 3
+
+peppermint-bark-shortbread-bars | keeps 7 ; freezes 3
+
+toffee-pecan-shortbread-bars | keeps 5 ; freezes 3
+
+raspberry-almond-rugelach | keeps 3 ; freezes 2 ; window 3-48h @1-2: Make the dough and chill
+
+chocolate-cream-puffs | keeps 1 ; window 3-24h @1: Make the pastry cream and chill
+
+cardamom-buns-kardemummabullar | keeps 3 ; freezes 3
+
+chelsea-buns | keeps 3 ; freezes 1

@@ -122,3 +122,55 @@ src Food Network | https://www.foodnetwork.com/fnk/recipes/virgin-pia-colada-ice
 src Tasty Oven | https://tastyoven.com/pina-colada-popsicle/
 ok  Base is Food Network Kitchen's Virgin Piña Colada Ice Pops (2 cups diced fresh pineapple, 1 cup pineapple juice, 2/3 cup cream of coconut, juice of 2 limes, 2 tsp vanilla, 1/4 tsp salt; makes 10, freeze at least 6 hours)
 ok  Tasty Oven (2 1/2 cups pineapple, 1/4 cup juice, 1/2 cup cream of coconut, 1 cup coconut yogurt, 10 pops, freeze 6 to 8 hours) confirms the ratio of about 2 cups of fruit to 1/2 to 2/3 cup cream of coconut and the 6 hour minimum. Its optional rum is left out, and the popsicles are alcohol-free
+
+# eggnog-cheesecake-bars
+src Brown Eyed Baker | https://www.browneyedbaker.com/eggnog-cheesecake-bars/comment-page-2/
+src Cookie Madness | https://www.cookiemadness.net/2008/12/23/eggnog-flavored-cheesecake-bars
+ok  Brown Eyed Baker uses 12 graham crackers (1 1/2 cups crumbs), 3/4 cup plus 3 tbsp sugar, 4 tbsp butter, 16 oz cream cheese, 2 eggs plus 1 yolk, 3/4 cup eggnog, 1 tsp vanilla, 4 1/2 tsp flour and 1/2 tsp nutmeg in a water bath at 175°C (350°F), 40-45 minutes; Cookie Madness uses 1/2 cup eggnog, 16 oz cream cheese, 3 eggs and 1 tbsp flour at the same temperature, baked 28-33 minutes without a water bath, which is why we chose the water bath times
+fix Left out the optional 4 tsp brandy (the page says it can be omitted), and listed pasteurized store-bought eggnog; the nutmeg is 1/2 tsp in the filling per the base source plus about 1/2 tsp to dust the tops
+
+# gingerbread-cookie-bars
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/gingerbread-cookie-bars/
+src Preppy Kitchen | https://preppykitchen.com/gingerbread-bars/
+ok  Amounts follow Sally's: 2 1/4 cups flour, 1 1/2 tsp baking soda, 3/4 cup melted butter, 1/2 cup each brown and white sugar, 1/3 cup molasses, 1 egg, 175°C (350°F) for 23-26 minutes in a 9x13 pan; frosting 6 oz cream cheese, 2 tbsp butter, 1 1/2 cups icing sugar
+ok  Preppy Kitchen scales up (3 cups flour, 1 cup butter, 2 eggs, 30-32 minutes, bigger frosting) but uses the same pan, oven temperature, molasses ratio and toothpick test; its page says 25-28 minutes in the text, so we kept Sally's shorter window
+
+# peppermint-bark-shortbread-bars
+src Land O'Lakes | https://www.landolakes.com/recipe/9012/peppermint-bark-shortbread-bars/
+src Food.com | https://www.food.com/amp/recipe/chocolate-peppermint-shortbread-492285
+ok  Follows Land O'Lakes: 2 cups flour, 1 cup butter, 1/3 cup sugar, 1/2 tsp peppermint extract, 1 cup bittersweet chips, 1/3 cup chopped peppermint candies, 175°C (350°F) for 19-21 minutes in a 13x9 pan, makes 56 triangles
+ok  Food.com's chocolate peppermint shortbread uses the same 1 cup butter to about 2 1/4 cups flour with 1/2 cup sugar and 1/2 tsp peppermint extract, baked 22-24 minutes at 160°C (325°F), so the dough ratio matches
+
+# toffee-pecan-shortbread-bars
+src Taste of Home | https://www.tasteofhome.com/recipes/toffee-pecan-bars
+src Taste of Lizzy T | https://www.tastesoflizzyt.com/toffee-pecan-shortbread-bars/
+ok  Follows Taste of Home: 2 cups flour, 1/2 cup icing sugar, 1 cup cold butter, 1 egg, 14 oz can condensed milk, 1 tsp vanilla, 10 oz toffee bits, 1 cup pecans, 13x9 pan, crust 15 minutes then 24-26 minutes at 175°C (350°F)
+ok  Taste of Lizzy T uses the same flour, butter, pecans, vanilla and can of condensed milk and the same 175°C (350°F) with a 20 and 20 minute bake in an 8x8 pan, but 8 oz toffee bits and no egg; we took 250 g toffee bits as the middle of 8 oz and 10 oz
+
+# raspberry-almond-rugelach
+src Food Network (Ron Ben-Israel) | https://www.foodnetwork.com/recipes/ron-ben-israel/rons-raspberry-rugelach-3414427
+src The Little Epicurean | https://www.thelittleepicurean.com/raspberry-rugelach/
+ok  Follows Ron Ben-Israel: 2 sticks butter, 8 oz cream cheese, 2 cups flour, three discs rolled to 10-inch circles, 1/2 cup sugar, 1 tsp cinnamon, 3/4 cup almonds, 3/4 cup raisins, 1/2 cup raspberry preserves, 12 wedges per disc (36), 350°F for 15-20 minutes
+ok  The Little Epicurean (Dorie Greenspan) uses the same equal weights of butter, cream cheese and flour, chills 2 hours, and bakes slices of a rolled log at 190°C (375°F) for 15-18 minutes; we kept the wedge shape and 180°C (350°F) because the base source does
+fix Butter is listed as the total (1 cup in the dough plus 3 tbsp melted for brushing); 8 oz cream cheese is 225 g, so use a 250 g block if easier. Little Epicurean's page says 4 dozen from 1 cup flour, which is double the yield per flour, so we kept the base source's 36
+
+# chocolate-cream-puffs
+src Emma Duckworth Bakes | https://emmaduckworthbakes.com/chocolate-cream-puffs/
+src Tasting Table | https://www.tastingtable.com/767192/chocolate-cream-puffs-recipe/
+ok  Follows Emma Duckworth Bakes: 540 ml milk, 5 yolks, 100 g sugar, 50 g cornflour, 15 g cocoa, 80 g chocolate and 50 g butter for the pastry cream; 120 ml each water and milk, 120 g butter, 130 g flour, about 4 eggs for the choux; 100 ml cream, 100 g chocolate and 15 g butter for the ganache; 200°C dropping to 180°C for 25-30 minutes
+ok  Tasting Table uses 1/2 cup each water and milk, 8 tbsp butter, 1 cup flour and 3-4 eggs, baked at 175°C (350°F) for 20 minutes and filled with cocoa whipped cream, so the choux ratios match; we used 1 cup flour (130 g in the base)
+fix Pastry cream is cooked until thick and bubbling so the yolks are fully cooked; the 1/2 cup + 1 tbsp sugar is 100 g for the cream plus 15 g for the choux, and the 4 whole eggs (about 220 g) leave one egg for the wash
+
+# cardamom-buns-kardemummabullar
+src The View from Great Island | https://theviewfromgreatisland.com/swedish-cardamom-buns-kardemummabullar-recipe/
+src True North Kitchen | https://true-north-kitchen.com/traditional-swedish-cardamom-buns-kardemummabullar/comment-page-1/
+ok  Follows The View from Great Island (from The Nordic Baking Book): 10 tbsp butter and 2 1/8 cups milk in the dough, 2 packets (4 1/2 tsp) instant yeast, 1/2 cup sugar, 5 3/4 cups flour, 10 tbsp butter, 1/2 cup sugar and 1 1/2 tbsp cardamom in the filling, 16 buns, 1 hour rises, sugar-water glaze
+fix The View from Great Island bakes at 220°C (425°F) for 15 minutes; True North Kitchen uses 205°C (400°F) for 12-16 minutes, so we used 205°C (400°F) for 13-16 minutes. The page gave US measures only (metric were converted by hand)
+ok  True North Kitchen (12 buns) uses a similar proportion: about 20% butter to flour, 1/4 cup sugar per 3 cups flour, 2 tsp yeast and 2 tsp cardamom in the filling
+
+# chelsea-buns
+src Delicious. magazine | https://www.deliciousmagazine.co.uk/recipes/chelsea-buns/
+src BBC Good Food Middle East | https://www.bbcgoodfoodme.com/recipes/chelsea-buns
+ok  Follows Delicious. magazine: 500 g bread flour (4 cups), 30 g sugar, 1 tsp salt, 7 g fast-action yeast, 300 ml milk, 75 g butter, 1 lemon's zest, 2 tsp mixed spice, 1 egg; filling 100 g butter, 200 g light brown sugar, 100 g sultanas; 12 buns, 180°C (350°F) for 25-30 minutes, milk and sugar glaze, demerara on top
+ok  BBC Good Food Middle East (9 buns) uses the same flour-to-yeast, sugar and butter proportions with about 100 g currants per 450 g flour, 200°C dropping to 180°C for 20 minutes in a smaller tin, and a plain sugar glaze
+fix Delicious. says to roll the dough to 40 x 50 cm, which is far too thin for 500 g flour (BBC rolls 450 g flour to 20 x 30 cm); we used about 30 x 40 cm. Mixed spice is hard to find in Canada, so pumpkin pie spice is offered as a substitute. Dough is risen in a warm spot, not a heated oven

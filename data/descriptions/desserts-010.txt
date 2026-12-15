@@ -37,3 +37,19 @@ divinity | A fluffy, melt-in-the-mouth old-fashioned Southern candy of whipped e
 no-churn-chocolate-peanut-butter-ice-cream | A creamy no-churn ice cream with ribbons of chocolate sauce and peanut butter and a scatter of salted peanuts. No ice cream machine needed.
 
 pina-colada-popsicles | Tropical, creamy pineapple and coconut pops with a squeeze of lime, tasting like a piña colada without any alcohol. Great on a hot day.
+
+eggnog-cheesecake-bars | Creamy cheesecake bars flavoured with eggnog and nutmeg on a graham cracker crust. A make-ahead holiday treat.
+
+gingerbread-cookie-bars | Soft, chewy gingerbread bars with molasses and warm spices under a tangy cream cheese frosting.
+
+peppermint-bark-shortbread-bars | Buttery shortbread topped with melted dark chocolate and crushed peppermint candies. Cut into small triangles for holiday cookie trays.
+
+toffee-pecan-shortbread-bars | A crumbly shortbread crust under a chewy layer of toffee bits and pecans baked in sweetened condensed milk.
+
+raspberry-almond-rugelach | Flaky cream cheese pastry rolled around raspberry jam, almonds and raisins. A holiday cookie tray favourite.
+
+chocolate-cream-puffs | Crisp choux shells filled with chocolate pastry cream and dipped in dark chocolate ganache. Best eaten the day they are filled.
+
+cardamom-buns-kardemummabullar | Soft Swedish buns twisted around a buttery cardamom-sugar filling and brushed with a sugar glaze. A fika classic.
+
+chelsea-buns | Classic British spiral buns packed with brown sugar, sultanas and mixed spice, baked tightly together and glazed with a sweet milk syrup.
