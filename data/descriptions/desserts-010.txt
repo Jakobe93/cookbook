@@ -53,3 +53,19 @@ chocolate-cream-puffs | Crisp choux shells filled with chocolate pastry cream an
 cardamom-buns-kardemummabullar | Soft Swedish buns twisted around a buttery cardamom-sugar filling and brushed with a sugar glaze. A fika classic.
 
 chelsea-buns | Classic British spiral buns packed with brown sugar, sultanas and mixed spice, baked tightly together and glazed with a sweet milk syrup.
+
+bibingka-filipino-coconut-rice-cake | A soft, lightly sweet Filipino rice-flour cake made with coconut milk and topped with melted cheese and coconut. A Christmas morning classic, traditionally baked on banana leaves.
+
+turon-filipino-fried-banana-rolls | Crisp spring roll wrappers around sweet banana, rolled in brown sugar and fried, then glazed in glassy caramel. A popular Filipino street snack.
+
+hotteok-korean-sweet-filled-pancakes | Chewy yeasted pancakes stuffed with brown sugar, cinnamon and walnuts that melt into a syrup as they fry. A beloved Korean winter street snack.
+
+quindim-brazilian-coconut-custards | Glossy golden coconut custards baked in a water bath and flipped so the coconut forms a chewy base. A bright yellow Brazilian classic.
+
+chin-chin-nigerian-fried-dough-bites | Crunchy little squares of lightly sweet, nutmeg-scented dough, fried until golden. A West African party snack that disappears by the handful.
+
+faloodeh-persian-rose-and-lime-granita-with-noodles | A crunchy-icy Persian dessert of rose-scented lime granita tangled with thin rice noodles. A summer refresher in Iran.
+
+che-chuoi-vietnamese-banana-tapioca-pudding | Sweet banana and chewy tapioca pearls simmered in coconut cream and scented with pandan, finished with salty crushed peanuts and sesame. A comforting Vietnamese dessert soup.
+
+palacsinta-hungarian-crepes-with-apricot-jam | Thin, delicate Hungarian crepes spread with apricot jam and rolled up. Also made with walnuts, cottage cheese or cinnamon sugar.

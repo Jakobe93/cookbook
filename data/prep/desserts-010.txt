@@ -54,3 +54,19 @@ chocolate-cream-puffs | keeps 1 ; window 3-24h @1: Make the pastry cream and chi
 cardamom-buns-kardemummabullar | keeps 3 ; freezes 3
 
 chelsea-buns | keeps 3 ; freezes 1
+
+bibingka-filipino-coconut-rice-cake | keeps 2
+
+turon-filipino-fried-banana-rolls | keeps 1
+
+hotteok-korean-sweet-filled-pancakes | keeps 2 ; freezes 2
+
+quindim-brazilian-coconut-custards | keeps 3 ; window 1-72h @1-5: Make the quindim and chill
+
+chin-chin-nigerian-fried-dough-bites | keeps 14
+
+faloodeh-persian-rose-and-lime-granita-with-noodles | keeps 0 ; freezes 3 ; window 6-48h @1-4: Make the granita and freeze
+
+che-chuoi-vietnamese-banana-tapioca-pudding | keeps 3 ; ahead 2 @1: Soak the tapioca and chill the sugared bananas
+
+palacsinta-hungarian-crepes-with-apricot-jam | keeps 2 ; freezes 2

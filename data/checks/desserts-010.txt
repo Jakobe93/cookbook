@@ -174,3 +174,52 @@ src BBC Good Food Middle East | https://www.bbcgoodfoodme.com/recipes/chelsea-bu
 ok  Follows Delicious. magazine: 500 g bread flour (4 cups), 30 g sugar, 1 tsp salt, 7 g fast-action yeast, 300 ml milk, 75 g butter, 1 lemon's zest, 2 tsp mixed spice, 1 egg; filling 100 g butter, 200 g light brown sugar, 100 g sultanas; 12 buns, 180°C (350°F) for 25-30 minutes, milk and sugar glaze, demerara on top
 ok  BBC Good Food Middle East (9 buns) uses the same flour-to-yeast, sugar and butter proportions with about 100 g currants per 450 g flour, 200°C dropping to 180°C for 20 minutes in a smaller tin, and a plain sugar glaze
 fix Delicious. says to roll the dough to 40 x 50 cm, which is far too thin for 500 g flour (BBC rolls 450 g flour to 20 x 30 cm); we used about 30 x 40 cm. Mixed spice is hard to find in Canada, so pumpkin pie spice is offered as a substitute. Dough is risen in a warm spot, not a heated oven
+
+# bibingka-filipino-coconut-rice-cake
+src Panlasang Pinoy | https://panlasangpinoy.com/rice-cake-bibingka-recipe/
+src Hungry Huy | https://www.hungryhuy.com/bibingka/
+fix  Banana leaf lining replaced with parchment (both sources use leaves; hard to find in Thunder Bay), and the optional salted duck egg left out. Both sources also mention leaf flavour, so the cake tastes slightly less smoky.
+ok  Base is Panlasang Pinoy (1 cup rice flour, 1/2 cup sugar, 3 eggs, 3 tbsp butter, 1 cup coconut milk, 1/4 cup milk, 190°C/375°F, 15 minutes then cheese and 15-20 more, brushed with butter and topped with coconut). Hungry Huy has no eggs, a thinner batter and bakes 24 minutes at 205°C (400°F) in small molds.
+fix  Baking powder disagrees widely between sources: Panlasang Pinoy uses 2 1/2 tsp per cup of rice flour, Hungry Huy about 2/3 tsp per cup, and The Little Epicurean prints 24 g (2 tbsp) for about 1 1/2 cups of flour. Used 2 tsp per cup as a sensible middle; this should be taste-tested.
+
+# turon-filipino-fried-banana-rolls
+src Hungry Huy | https://www.hungryhuy.com/turon-recipe/
+src The Little Epicurean | https://www.thelittleepicurean.com/turon-filipino-fried-banana-rolls/
+fix  Saba bananas are hard to find in Thunder Bay, so ripe plantains cut into strips are used instead (not in either source); the optional jackfruit in both sources is left out. Fried until golden rather than a fixed count since strips are thicker than sliced saba.
+ok  Base is Hungry Huy (12 wrappers, 1/2 cup brown sugar to coat, 1/2 cup white sugar for caramel, oil at 175°C/350°F, about 1 minute per side). The Little Epicurean fries 1 1/2 to 2 minutes per side at the same temperature, so 1 1/2 to 2 minutes was used for the thicker plantain.
+
+# hotteok-korean-sweet-filled-pancakes
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/hotteok-korean-sweet-pancakes-recipe
+src Korean Bapsang | https://www.koreanbapsang.com/hotteok-sweet-korean-pancakes
+ok  Base is King Arthur (1 cup warm milk, 2 1/4 tsp instant yeast, 1 3/4 cups flour, 1/2 cup sweet rice flour, rise 1 hour then 20 minutes, 8 pieces, 2-3 minutes per side). Filling uses King Arthur's own homemade substitute for its cinnamon mix (1/3 cup dark brown sugar, 3 tbsp sugar, 3/4 tsp cinnamon, 1/4 tsp salt) plus 1/2 cup walnuts. Korean Bapsang uses 2 cups flour, 1/2 cup sweet rice flour, 1 1/4 cups milk, 1/2 cup brown sugar and 1 tsp cinnamon, rises the same, and cooks about 1 minute per side.
+ok  Sweet rice flour and the two rises match both sources; cooking time of 2-3 minutes per side follows King Arthur since a pressed 10 cm pancake needs it to cook through.
+
+# quindim-brazilian-coconut-custards
+src Easy and Delish | https://www.easyanddelish.com/quindim-quindao/comment-page-2
+src Global Kitchen Travels | https://globalkitchentravels.com/quindim-brazilian-coconut-custard/
+ok  Base is Easy and Delish (12 yolks, 1 cup sugar, 50 g shredded coconut, 200 ml coconut milk, 12-cup muffin tin, 175°C/350°F water bath 25-30 minutes, unmold warm, coconut crust ends up on the bottom, keeps 3-4 days chilled). Its page prints "180 °F" next to 350°F, which is a typo; 350°F (175°C) is used, matching Global Kitchen Travels.
+ok  Global Kitchen Travels uses 6 yolks, 6 tbsp sugar and 6 tbsp coconut with no coconut milk, 30 minutes at 175°C in ramekins; sugar per yolk is slightly lower there (1 tbsp versus about 1 1/3 tbsp). Easy and Delish's optional orange liqueur was left out and vanilla used instead.
+
+# chin-chin-nigerian-fried-dough-bites
+src African Bites | https://www.africanbites.com/?p=104
+src Food52 | https://food52.com/recipes/39403-chin-chin
+ok  Base is African Bites (3 1/2 cups flour, 3/4 cup sugar, 1/2 tsp salt, 1/4 tsp baking powder, 1/4 cup butter, 1 egg, 3/4 cup milk, 1 tsp lime zest, rolled thin and fried, keeps airtight). Frying at 190°C (375°F) there and 182°C (360°F) in Food52; 185°C (365°F) used, with Food52's 1 to 2 minutes since African Bites gives no time.
+fix  African Bites uses 1 tsp grated nutmeg for 3 1/2 cups of flour, which is high next to Food52's 1/4 tsp for 2 cups; used 1/2 tsp as a middle. African Bites cuts roughly 1/6 inch thick; 4 mm used. Yield is a rough guess (about 12 handfuls); neither source states a count.
+
+# faloodeh-persian-rose-and-lime-granita-with-noodles
+src The Mediterranean Dish | https://www.themediterraneandish.com/faloodeh
+src The Kitchn | https://www.thekitchn.com/recipe-faloodeh-persian-rose-w-94267
+ok  Base is The Mediterranean Dish (1 1/2 cups sugar, 4 1/2 cups water, pinch of salt, 1 lime juiced, 2 tbsp rose water, 4 oz rice vermicelli; freezes about 5 1/2 hours with scraping; keeps 3 months in the freezer). Syrup is simmered 5 minutes; let it sit about 10 minutes at room temperature and rescrape before serving.
+ok  The Kitchn uses a much stronger syrup (1 cup sugar to 1 cup water) with 1 oz noodles and 1 tbsp rose water, and rakes every hour for 3 to 5 hours total; the weaker 1:3 syrup of the Mediterranean Dish was kept since it freezes to a lighter granita.
+
+# che-chuoi-vietnamese-banana-tapioca-pudding
+src Hungry Huy | https://www.hungryhuy.com/vietnamese-banana-coconut-tapioca-dessert-che-chuoi/
+src Eat, Little Bird | https://eatlittlebird.com/banana-and-coconut-tapioca-pudding/
+ok  Base is Hungry Huy (3 tbsp small tapioca pearls, 1 lb bananas, 4 oz sugar, 2 cups water, pandan, half a can of coconut cream, 1/4 tsp salt, peanut and sesame topping, simmered 15 to 20 minutes). Pandan is optional here since it is hard to find; both sources otherwise cook until the pearls are clear and the bananas soft.
+ok  Eat, Little Bird makes a thicker pudding with 120 g tapioca, 2 cups coconut milk and 1/4 to 1/2 cup sugar for 6, and adds sliced banana at serving; Hungry Huy's lighter, soupy chè with the sugar-marinated bananas was kept, and the cooked-until-clear pearls were taken from Eat, Little Bird. Chilled leftovers thicken; stir and warm a portion.
+
+# palacsinta-hungarian-crepes-with-apricot-jam
+src My Jewish Learning (The Nosher) | https://www.myjewishlearning.com/the-nosher/palascinta-hungarian-crepes/
+src Offbeat Budapest | https://www.offbeatbudapest.com/hungarian-food-recipes/hungarian-crepes-palacsinta/
+ok  Base is The Nosher (2 eggs, 1 cup milk, 1 cup flour, 1/4 tsp salt, 1/4 tsp vanilla, 30 minute rest, splash of seltzer to loosen, 12 crepes, 3-4 tbsp batter each, second side about 10 seconds, apricot jam among fillings).
+ok  Offbeat Budapest uses the same 1 cup flour and 2 eggs but 3/4 cup milk plus 3/4 cup water, 1 tbsp sugar and 3 tbsp melted butter in the batter for thinner crepes; a middle was used (1 cup milk plus 1/4 cup sparkling water, 1 tbsp sugar, 1 tbsp butter in the batter). Offbeat Budapest cooks about 1 minute then 30 seconds.
