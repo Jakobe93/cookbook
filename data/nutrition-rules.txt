@@ -485,4 +485,4 @@ orgeat | 4318 | use=0.8
 blue cura[cç]ao|flavoured syrup|flavored syrup | 4318 | use=0.8
 cream of coconut | 2564
 tonkatsu sauce|okonomiyaki sauce | 1133 | use=1.6
-fine sev|^sev$|sev \(| 4886 | use=1.4
+fine sev|^sev$ | 4886 | use=1.4
