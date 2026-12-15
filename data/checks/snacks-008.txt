@@ -151,3 +151,52 @@ src Hungry Happens | https://hungryhappens.net/spinach-and-feta-stuffed-mushroom
 src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/feta-and-spinach-stuffed-mushrooms-5481873
 ok  Base is Hungry Happens: 450 g mushrooms, 1 tbsp oil, 2 cloves garlic, 2 cups packed spinach, 3 tbsp dill, 115 g each cream cheese and feta, 3/4 cup mozzarella, 220°C (425°F) for 20 minutes. Food Network Kitchen also bakes at 220°C (425°F) for about 15 minutes with 3/4 cup feta and 2 cups spinach for 24 mushrooms, and cooks the chopped stems with the spinach, which I added
 ok  Chopped stems added to the filling as in Food Network Kitchen (Hungry Happens discards them); Food Network's bread crumb binder is left out in favour of cream cheese
+
+# baked-french-toast-sticks
+src Cooking Classy | https://www.cookingclassy.com/baked-french-toast-sticks/comment-page-7/
+src Just a Taste | https://www.justataste.com/baked-french-toast-sticks-recipe/
+fix Baked until the egg is cooked through (74°C, Health Canada's temperature for egg dishes), since both sources only say "cooked through"
+ok  Follows Cooking Classy (8 slices Texas toast cut into 3 sticks, 4 eggs, 1 cup milk, 1 tsp vanilla, cinnamon sugar and melted butter brushed on, 350°F, 13 minutes then flip and 13 to 18 minutes more, 6 servings); Just a Taste uses 3 eggs and 1 1/2 cups milk with the cinnamon and sugar in the custard and bakes 12 minutes then 12 to 15 minutes at 350°F, which agrees on temperature and time
+ok  Freezing: Just a Taste gives 2 or 3 months, Cooking Classy gives no limit, so 2 months is used
+
+# mashed-potato-puffs
+src Baked by Bree | https://bakedbree.com/potato-puffs
+src Buns In My Oven | https://www.bunsinmyoven.com/mashed-potato-puffs/comment-page-1/
+ok  Follows Baked by Bree (2 cups mashed potato, 1 cup Monterey Jack, 3 eggs, 2 tbsp grated onion, 1 garlic clove, 3 tbsp chives, 400°F, about 30 minutes in a mini muffin tin); the optional bacon is left out, and the mashed potatoes are made from scratch (about 500 g raw potato for 2 cups mashed), which Baked by Bree suggests
+ok  Buns In My Oven uses 2 1/2 cups cold mashed potato bound with 1/4 cup flour, one egg and 1 cup cheddar, baked at 400°F for 25 minutes for 24 puffs, which agrees on temperature and roughly on time; flour is left out so these stay gluten-free
+
+# fruit-gelatin-jigglers
+src Food Network (Ina Garten) | https://www.foodnetwork.com/recipes/ina-garten/fruit-juice-shapes-recipe-1914425.amp
+src Laura Fuentes | https://www.laurafuentes.com/homemade-jello-jigglers-recipe
+ok  Follows Ina Garten (4 cups clear juice, 4 envelopes unflavoured gelatin, 9 x 9 inch pan, chilled about 3 hours, 20 pieces); Laura Fuentes uses the same four envelopes with 4 cups of liquid (half juice, half water) in a 9 x 13 inch pan for 10 cutouts, and keeps them refrigerated 7 to 10 days
+ok  Used the firm ratio of one envelope per cup of liquid from both sources, not the 1 tablespoon per 2 cups in a softer set-style recipe I also read (Little House Living), which makes a spoonable gel rather than finger food
+
+# mini-banana-chocolate-chip-muffins
+src Six Sisters' Stuff | https://www.sixsistersstuff.com/recipe/mini-banana-chocolate-chip-muffins-recipe/
+src Taste of Home | https://www.tasteofhome.com/recipes/banana-muffins-with-mini-chocolate-chips
+ok  Batter and method follow Six Sisters' Stuff (1/2 cup butter, 2 eggs, 1 cup mashed banana, 1/4 cup milk, 1 tsp lemon juice, 2 cups flour, 1 1/2 tsp baking powder, 1/2 tsp baking soda, 1/4 tsp salt, 350°F, 12 to 15 minutes in a mini muffin tin); one batch fills about 36 mini cups, so a standard 24-cup tin needs a second round
+ok  Sugar is lowered from Six Sisters' 1 cup to 3/4 cup and chips from their 2 cups to 1 cup (their reviewers said 2 cups was very rich); Taste of Home uses only 1/4 cup sugar with applesauce and 1 cup mini chips, so 3/4 cup sits in between. Taste of Home bakes full-size muffins at 400°F for 20 minutes, which fits their larger size
+
+# baked-camembert-with-garlic-and-rosemary
+src Williams Sonoma (Deb Perelman) | https://www.williams-sonoma.com/m/recipe/deb-perelman-herb-and-garlic-baked-camembert.html
+src Lovefood | https://lovefood.com/recipes/56850/whole-camembert-baked-with-garlic-and-rosemary-recipe
+ok  Follows Deb Perelman (250 to 280 g wheel, 1 garlic clove, 1 tbsp olive oil, 1 tsp each thyme and rosemary, 1/4 tsp each salt and pepper, scored grid, 350°F, 15 to 20 minutes); Lovefood uses garlic and rosemary pushed into slits with no oil or thyme at 190°C for about 15 minutes, until puffed and molten
+ok  Oven set to 180°C (350°F) with 15 to 20 minutes, between the two; the wooden-box-or-parchment-dish line is added for wheels that do not come in a box
+
+# spinach-artichoke-puff-pastry-wreath
+src Yummy Mummy Kitchen | https://www.yummymummykitchen.com/?p=163
+src Vitacost | https://www.vitacost.com/blog/wprm_print/spinach-artichoke-puff-pastry-wreath
+ok  Follows Yummy Mummy Kitchen (14 oz can artichokes, 2/3 cup spinach, 1 cup mozzarella, 1/3 cup cream cheese, 2 tbsp capers, 1/4 cup sun-dried tomatoes, 3 tbsp pesto, one puff pastry sheet cut on a 10 1/2 inch plate, 425°F, serves 6 to 8); the egg wash comes from Vitacost
+ok  Bake time is 25 to 30 minutes, between the two: Yummy Mummy bakes about 20 minutes, while Vitacost uses a wetter filling with a larger pesto and cream cheese layer at 425°F for 40 to 45 minutes; I could not confirm the original blog's exact timing because the page I fetched summarises it
+
+# caramelized-onion-and-goat-cheese-tartlets
+src Sur La Table | https://www.surlatable.com/recipe/mini-caramelized-onion-goat-cheese-tarts/REC-514200
+src Food Network (Sandra Lee) | https://www.foodnetwork.com/recipes/sandra-lee/caramelized-onion-and-goat-cheese-tarts-recipe-2095619.amp
+ok  Follows Sur La Table (1 large onion with 1/2 tsp salt, 1/2 tsp sugar, 1 tsp balsamic, 35 to 40 minutes; one puff pastry sheet cut into 1 1/2 inch squares, 400°F, 12 to 15 minutes; 1/3 cup fig jam, 4 oz goat cheese, thyme), serves 8
+ok  Sandra Lee also uses 4 oz goat cheese but caramelizes 1 1/2 cups thawed frozen onions with 1 tbsp sugar for only 10 to 15 minutes, and bakes the goat cheese in a pie crust shell with egg and cream at 375°F for 15 to 20 minutes; the fresh onion timing was kept because the onions are cooked from raw
+
+# baked-feta-with-honey-and-thyme
+src Savory Simple | https://www.savorysimple.net/wprm_print/baked-feta-with-honey-and-thyme
+src Fountain Avenue Kitchen | https://fountainavenuekitchen.com/print/roasted-feta-with-honey
+ok  Follows Savory Simple (8 oz feta, 400°F for about 10 minutes, then honey brushed on and broiled 3 to 7 minutes, with more honey, thyme and toasted pita); Fountain Avenue uses 1 tbsp each oil and honey, bakes 8 minutes and broils only a couple of minutes, so I used about 2 tbsp honey in total and the broil time from the first source
+ok  Toasting the pita in the oven for the last 5 minutes of baking is my own addition; both sources only say to serve with toasted bread
