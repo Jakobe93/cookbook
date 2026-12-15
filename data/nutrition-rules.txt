@@ -108,7 +108,7 @@ almond flour|ground almond|almond meal | 2535
 chickpea flour|gram flour|besan | 4886
 cornstarch|corn starch|potato starch|tapioca starch|tapioca flour|arrowroot | 4419
 cornmeal|polenta|grits|masa harina|semolina | 4418
-rolled oats|quick oats|old-fashioned oats|large-flake oats|quick-cooking oats|steel-cut oats|^oats$|oat flour | 1413 | ml=0.36
+rolled oats|quick oats|old-fashioned oats|large-flake oats|quick-cooking oats|steel-cut oats|^oats$|oat flour|scottish oatmeal|pinhead oats | 1413 | ml=0.36
 cooked (jasmine |basmati |white |long-grain |short-grain |brown )?rice|day-old rice|leftover rice|^rice, cooked | 4523
 brown rice | 4496
 wild rice | 4450

@@ -2,3 +2,19 @@
 raspberry-lime-rickey | keeps 7 ; ahead 7 @1-4: Make the raspberry-lime syrup and keep it in a sealed jar in the fridge
 
 homemade-strawberry-soda | keeps 14 ; ahead 7 @1-3: Make the strawberry syrup and keep it in a sealed jar in the fridge
+
+champurrado | keeps 3
+
+italian-hot-chocolate | keeps 2
+
+sahlab | keeps 0
+
+vanilla-steamer | keeps 0 ; ahead 7 @1-2: Make the vanilla syrup and keep it in the fridge
+
+turkish-coffee | keeps 0
+
+hong-kong-milk-tea | keeps 2
+
+moroccan-mint-tea | keeps 0
+
+brown-sugar-bubble-tea | keeps 0 ; ahead 1 @1: Make the milk tea and keep it in the fridge

@@ -10,3 +10,50 @@ src Berly's Kitchen | https://www.berlyskitchen.com/strawberry-soda/
 src A Couple Cooks | https://www.acouplecooks.com/strawberry-soda
 ok  Syrup and drink follow Berly's Kitchen (2 cups hulled strawberries, 1/2 cup sugar and 1/4 cup water cooked on low 15-20 minutes with mashing, simmered 5-10 more, strained and cooled; 1 oz syrup to 6 oz club soda over ice; syrup keeps 2 weeks in the fridge)
 ok  A Couple Cooks uses the same 1 oz strawberry syrup to 6 oz soda water and adds a squeeze of lemon, which we took; both say to mix the soda only just before serving
+
+# champurrado
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/champurrado-recipe
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/100449-champurrado-mexican-hot-chocolate-with-masa
+ok  Amounts follow King Arthur (3 1/2 cups water or water and milk, 60 g piloncillo, 1 cinnamon stick, one 38 g disk of Mexican chocolate, 6 tbsp masa harina whisked in on low and cooked 12-15 minutes; keeps 3 days); America's Test Kitchen makes a bigger, slightly thicker pot (8 1/2 cups water, 1 1/4 cups masa harina, 200 g piloncillo, 71 g Mexican chocolate, cinnamon and whole spices) cooked at a low simmer 10-15 minutes, stirring constantly, as ours is
+
+# italian-hot-chocolate
+src The Mediterranean Dish | https://www.themediterraneandish.com/italian-hot-chocolate-cioccolato-caldo/
+src Brown Eyed Baker | https://www.browneyedbaker.com/?p=34575
+ok  Amounts follow The Mediterranean Dish (6 oz 70% chocolate, 4 tbsp cocoa, 2 tsp sugar, 1 tbsp cornstarch, 2 cups 2% milk on medium-low; 4 minutes to melt, 1 minute to thicken, 5 minutes rest; 6 small cups)
+ok  Brown Eyed Baker uses the same method with 1 cup milk plus 1 cup cream, 4 tbsp sugar, 1 1/2 tsp cornstarch and 4 1/2 oz dark chocolate, whisked about 5 minutes on medium-low until it coats a spoon; ours is the less rich, less sweet of the two
+
+# sahlab
+src Little Sunny Kitchen | https://littlesunnykitchen.com/sahlab-middle-eastern-milk-pudding/
+src My Jewish Learning | https://www.myjewishlearning.com/the-nosher/warm-up-with-israeli-sachlav-this-winter/
+ok  Amounts follow Little Sunny Kitchen (4 cups whole milk, 3 1/2 tbsp cornstarch, 2 tbsp sugar, 1 tsp vanilla, cinnamon, coconut, 1/4 cup nuts and raisins on top; 8-10 minutes on medium then 1-2 minutes on low)
+ok  My Jewish Learning uses 4 cups milk with 1/4 cup cornstarch and 3 tbsp sugar, whisked 3-5 minutes until it coats a spoon, and adds 1/2 tsp rose or orange blossom water off the heat, which we include as optional
+
+# vanilla-steamer
+src Comfortably Domestic | https://comfortablydomestic.com/2015/01/vanilla-steamer/
+src Premeditated Leftovers | https://premeditatedleftovers.com/recipes-cooking-tips/homemade-vanilla-steamer/
+ok  Method follows Comfortably Domestic (syrup of 1 cup water, 1 1/2 cups sugar and 1 vanilla bean boiled about 5 minutes; 1 1/2 tbsp syrup per 2 cups 2% milk heated to tiny bubbles and whisked to froth); we doubled the milk to serve 4 and halved the syrup batch, keeping the whole bean, since only 3 tbsp is used and the rest keeps a week in the fridge
+ok  Premeditated Leftovers uses 1 tsp vanilla extract and 1 tsp sugar per cup of milk, heated without boiling, which we give as the no-bean option
+
+# turkish-coffee
+src Food Network | https://www.foodnetwork.com/recipes/turkish-coffee-recipe-1969668
+src Little Sunny Kitchen | https://littlesunnykitchen.com/how-to-make-turkish-coffee/
+ok  Amounts follow Food Network (3/4 cup cold water, 1 1/2 tsp sugar, 3 tbsp ground coffee for 2 demitasse cups; very low heat, foam rises in about 3 minutes, taken off before it boils, foam spooned into cups first)
+ok  Little Sunny Kitchen also uses 6 oz water for 2 cups with powder-fine coffee and optional 1/8 tsp cardamom, but only 2 heaping tsp coffee on medium-high heat, taken off before a full boil; we kept Food Network's stronger, more traditional amount and its gentler heat so it cannot boil over
+
+# hong-kong-milk-tea
+src The Woks of Life | https://thewoksoflife.com/hong-kong-milk-tea/
+src China Sichuan Food | https://chinasichuanfood.com/hong-kong-milk-tea
+ok  Amounts follow The Woks of Life (6 cups water, 10 tbsp black tea, boiled then simmered 15 minutes, strained through cheesecloth; about 1 cup tea, 1/3 cup evaporated milk and 1 tsp condensed milk per serving, serves 4)
+ok  China Sichuan Food simmers 2 tbsp tea (about 4 bags) in 1 1/2 cups water for 10 minutes and pulls it between two vessels, then adds 1/2 cup evaporated and 2 tbsp condensed milk per cup; we took the pouring tip and the tea-bag count (about 2 bags per tbsp) but kept the less sweet Woks of Life ratio
+
+# moroccan-mint-tea
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/15572-moroccan-mint-tea
+src Live Eat Learn | https://www.liveeatlearn.com/moroccan-mint-tea/
+ok  Amounts follow America's Test Kitchen (4 1/4 cups boiling water with 1/4 cup used to rinse 4 tsp gunpowder green tea, 1/2 cup mint, 1/4 cup sugar, steeped 5 minutes covered, poured from a height; 6-8 servings)
+ok  Live Eat Learn uses the same 4 tsp tea, rinse and 5-minute steep with 5 cups water and 4 sprigs mint but only 4 tsp sugar; we kept the traditional sweeter amount, which can be cut back to taste
+
+# brown-sugar-bubble-tea
+src Food52 | https://food52.com/recipes/81063-brown-sugar-boba-bubble-tea
+src A Beautiful Mess | https://abeautifulmess.com/brown-sugar-boba/
+ok  Follows Food52 (6 cups milk steeped with 2 tbsp black tea and 3 tbsp light brown sugar 15-20 minutes; pearls from 7/8 cup tapioca starch with 1/4 cup each water and dark brown sugar, boiled 20 minutes and braised in 1 cup water with 1/2 cup dark brown sugar 20-25 minutes; serves 4)
+ok  A Beautiful Mess assembles the same way, with brown sugar syrup down the inside of the glass, pearls, ice and cold black milk tea (1 cup milk and 1/3 cup pearls per glass)

@@ -1,3 +1,19 @@
 raspberry-lime-rickey | A New England soda fountain favourite: a sweet-tart raspberry and lime syrup topped with club soda over ice. Bright pink, very fizzy and not too sweet.
 
 homemade-strawberry-soda | Fresh strawberries simmered into a bright pink syrup and topped up with club soda and a squeeze of lemon. Real fruit flavour, lightly sweet and very fizzy.
+
+champurrado | A thick, velvety Mexican hot chocolate thickened with masa harina and sweetened with piloncillo and cinnamon. Warming and filling on a cold morning.
+
+italian-hot-chocolate | Thick, dark, spoonable Italian-style hot chocolate made with real chocolate and cocoa, served in small cups like a café treat.
+
+sahlab | A warm, silky Middle Eastern milk drink thickened with cornstarch and topped with cinnamon, coconut and pistachios. Like a pourable pudding in a mug.
+
+vanilla-steamer | Sweet, frothy steamed milk with homemade vanilla bean syrup. A cozy café drink with no coffee, so kids can have one too.
+
+turkish-coffee | Strong, unfiltered coffee brewed with sugar in a small pot until it foams, then poured into tiny cups with the foam on top. Sip it slowly.
+
+hong-kong-milk-tea | Strong, dark black tea simmered until bold, then made silky with evaporated milk and a little condensed milk, the way Hong Kong cafés serve it.
+
+moroccan-mint-tea | Sweet, refreshing green tea steeped with a big handful of fresh mint and poured from a height so it froths. Morocco's everyday welcome drink.
+
+brown-sugar-bubble-tea | Cold black milk tea poured over chewy homemade tapioca pearls simmered in dark brown sugar syrup, with caramel streaks down the glass.
