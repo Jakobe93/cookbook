@@ -73,3 +73,35 @@ soft-garlic-breadsticks | Soft, fluffy restaurant-style breadsticks brushed with
 chicken-pot-pie-hand-pies | Flaky puff pastry triangles filled with creamy chicken, vegetables and peas: all of chicken pot pie in a handheld snack.
 
 pretzel-dogs | Hot dogs wrapped in soft, chewy pretzel dough, dipped in a baking soda bath for that dark, salty pretzel crust. A game-day favourite.
+
+carrot-cake-energy-bites | Soft no-bake bites that taste like carrot cake, with oats, raisins, walnuts, cinnamon and maple syrup. A grab-and-go snack straight from the fridge.
+
+sweet-potato-fritters | Crisp-edged little sweet potato pancakes with Parmesan, chives and a hint of paprika, pan-fried in a spoonful of oil. Good warm or packed cold.
+
+brussels-sprout-chips | Thin-sliced Brussels sprouts roasted until crisp and browned at the edges, with garlic and a little Parmesan. Like kale chips, but nuttier.
+
+yogurt-granola-cups | Crunchy honey-oat granola baked into little cups in a muffin tin, then filled with creamy yogurt and fresh berries. A breakfast parfait you can hold.
+
+homemade-smiley-fries | Little potato faces with straw-poked eyes and spoon smiles, baked until golden. Kids love making them as much as eating them.
+
+pancake-cereal | Dozens of tiny fluffy pancakes, piped into dots, piled in a bowl with warm maple syrup and berries and eaten with a spoon.
+
+peanut-butter-and-jam-oat-bars | A soft peanut butter oat crust and crumble with a layer of jam baked in the middle. A PB&J sandwich in bar form for lunchboxes.
+
+sandwich-kabobs | Lunchbox sandwiches on a stick, with cookie-cutter bread and cheese shapes, rolled turkey or ham, lettuce and cherry tomatoes. Ranch on the side for dipping.
+
+bacon-wrapped-water-chestnuts | A retro holiday party classic: crunchy water chestnuts wrapped in crisp bacon and baked in a sticky sweet ketchup and brown sugar glaze.
+
+gambas-al-ajillo-spanish-garlic-shrimp | A Spanish tapas bar favourite: shrimp sizzled in plenty of garlicky olive oil with paprika and chili, served in the pan with bread to mop up the oil.
+
+pesto-puff-pastry-christmas-tree | A showstopping pull-apart Christmas tree of flaky puff pastry layered with pesto and melty cheese, twisted into branches and baked golden.
+
+olive-cheese-balls | A retro cocktail-party bite: briny stuffed olives baked inside a crumbly, cheesy cheddar pastry. Make a big batch ahead and bake from the freezer.
+
+fatayer-lebanese-spinach-pies | Soft triangle pies filled with lemony spinach, onion and tangy sumac. A Lebanese mezze staple that feeds a crowd and travels well.
+
+paneer-tikka-skewers | Cubes of paneer in a smoky spiced yogurt marinade, baked on skewers with onion and pepper until charred at the edges. A vegetarian party favourite.
+
+marinated-cheese | A Southern holiday party staple: alternating slices of sharp cheddar and cream cheese soaked overnight in a tangy herb, garlic and red pepper vinaigrette.
+
+chinese-tea-eggs | Hard-cooked eggs steeped in soy sauce, black tea and warm spices until the whites are marbled like porcelain. A savoury Lunar New Year snack.

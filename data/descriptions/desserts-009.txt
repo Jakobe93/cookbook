@@ -63,3 +63,19 @@ iced-oatmeal-cookies | Soft, chewy cinnamon and nutmeg oatmeal cookies dipped in
 pinwheel-cookies | Buttery vanilla and chocolate dough rolled into a spiral and sliced, so every cookie is a swirl. A classic icebox cookie for the holiday tin.
 
 raisin-filled-cookies | Soft, cakey brown sugar cookies sealed around a thick, jammy raisin filling. An old church-supper and farmhouse favourite.
+
+black-forest-trifle | Layers of chocolate cake, cherry filling, silky chocolate mousse and whipped cream with shaved chocolate on top. All the flavour of a Black Forest cake, spooned from a glass bowl.
+
+pumpkin-bread-pudding | Cubes of soft bread baked in a spiced pumpkin custard until puffed and golden. A cozy fall dessert for Thanksgiving or any cold night.
+
+risalamande-danish-rice-pudding | The Danish Christmas Eve dessert: cold vanilla rice pudding folded with whipped cream and chopped almonds, under a warm cherry sauce. One whole almond hides inside for a lucky finder.
+
+salted-caramel-pots-de-creme | Silky baked caramel custards with a deep, slightly bitter burnt-sugar flavour and a pinch of flaky salt on top. Make them the day before.
+
+peanut-caramel-nougat-bars | A homemade candy bar in four layers: chocolate, a peanut-packed nougat, soft caramel and more chocolate. Cut into 32 rich little bars.
+
+chocolate-coconut-bars | Sweet, chewy coconut centres dipped in dark chocolate, like the coconut candy bar from the corner store. Only four main ingredients.
+
+torrone-italian-honey-nougat | Chewy Italian Christmas nougat made from honey and whipped egg whites, packed with almonds and sandwiched between edible wafer paper.
+
+butterscotch-candies | Old-fashioned golden hard candies with a rich buttery, toasty flavour. Wrap them in wax paper for gift tins.

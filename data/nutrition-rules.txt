@@ -303,7 +303,7 @@ carrot | 2380
 celery | 2386
 mini sweet pepper | 2484 | each=35
 red bell pepper|yellow bell pepper|orange bell pepper|sweet pepper|roasted red pepper|piquillo pepper | 2484 | each=120
-green bell pepper|bell pepper|^pepper$|poblano|anaheim|cubanelle | 2413 | each=120
+green bell pepper|bell pepper|green pepper|red pepper$|^pepper$|poblano|anaheim|cubanelle | 2413 | each=120
 tomatillo | 2255 | each=35
 jalapeño|jalapeno|serrano|thai chil|bird's eye|green chil|red chil|chili pepper|hot pepper|fresno|habanero|scotch bonnet|shishito | 4860
 zucchini|courgette|yellow squash|summer squash | 2225
@@ -467,3 +467,6 @@ caramel sauce|caramel topping|salted caramel sauce|dulce caramel | 4143 | use=0.
 roasted barley tea|barley tea grain|chrysanthemum flower|dried hawthorn|smoked plum|wumei | 0
 ice-cold water|cold water|water for|aniseed|anise seed | 0
 lemonade concentrate|limeade concentrate | 2892
+chocolate cake mix|devil's food cake mix | 3757
+wafer paper|rice paper sheet | 0
+water chestnut | 2275 | each=12

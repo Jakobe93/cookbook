@@ -201,3 +201,53 @@ src Dinner, then Dessert | https://dinnerthendessert.com/raisin-filled-cookies/
 ok  Amounts follow Taste of Home (1 cup each brown sugar, white sugar and butter, 3 eggs, 5 cups flour, 1 tsp each baking powder and soda, 3 tbsp buttermilk; filling 1 tbsp cornstarch, 3 tbsp flour, 1 cup brown sugar, 2 cups boiling water, 1 1/2 cups raisins; 1/8-inch dough, 3-inch rounds, 10-13 minutes at 175°C (350°F), about 3 1/2 dozen)
 ok  Brown Eyed Baker chills its dough 30-60 minutes and bakes at 200°C (400°F) for about 15 minutes with a cornstarch-thickened raisin filling; Dinner, then Dessert chills 3 hours and bakes 8 minutes at 175°C (350°F) with 3-inch rounds 1/8 inch thick. We chill an hour, in the middle
 fix Vanilla cut to 2 tsp: Taste of Home prints 2 tablespoons, but Brown Eyed Baker uses 2 tsp for 6 cups of flour and Dinner, then Dessert 1 tsp for 3 1/2 cups, so the tablespoons look like a misprint
+
+# black-forest-trifle
+src The Kitchen Magpie | https://www.thekitchenmagpie.com/wprm_print/black-forest-cake-trifle
+src Spend With Pennies | https://www.spendwithpennies.com/black-forest-chocolate-trifle/
+ok  Layers and mousse follow The Kitchen Magpie (a boxed chocolate cake mix, one can of cherry pie filling in thirds; mousse of 8 oz chocolate, about 1/3 cup cream, 2 yolks and 1 1/2 cups whipped cream; 1 1/2 cups cream whipped with 1 tbsp sugar and 1/2 tsp vanilla; chilled overnight); Spend With Pennies layers a cake mix, 30 oz cherry filling, instant chocolate pudding and whipped topping and chills at least 4 hours
+ok  Spend With Pennies offers kirsch as an optional drizzle; left out, the trifle works without it
+fix The Kitchen Magpie cooks the yolk mousse base "until thickened"; we added cooking it to 74°C, Health Canada's temperature for egg dishes
+
+# pumpkin-bread-pudding
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/pumpkin-bread-pudding-recipe
+src The Recipe Critic | https://therecipecritic.com/pumpkin-bread-pudding/
+ok  Amounts follow King Arthur (425 g pumpkin, 6 eggs, 2 cups light cream or half-and-half, 1 cup milk, 3/4 cup sugar and 1/3 cup brown sugar, 8 cups bread, 30 minute soak or up to 24 hours chilled; 175°C for 40-50 minutes until set; keeps 5 days chilled); The Recipe Critic uses 15 oz pumpkin, 5 eggs, 1 1/2 cups milk and 1 cup cream with 6 cups brioche, baked at 175°C for 40 minutes covered and 20 uncovered until a knife comes out clean
+ok  King Arthur's optional 1/4 cup rum is left out; the pudding works without it
+
+# risalamande-danish-rice-pudding
+src The Daring Gourmet | https://www.daringgourmet.com/wprm_print/risalamande-danish-rice-pudding
+src Fab Food 4 All | https://www.fabfood4all.co.uk/risalamande-cherry-sauce/
+ok  Pudding follows The Daring Gourmet (1 cup arborio boiled 3 minutes in 1 1/4 cups water with lemon zest and 2 tbsp sugar, then 4 cups milk simmered covered 30-35 minutes; 4 oz chopped almonds; 2 cups cream whipped with 1/4 cup sugar, 2 tsp vanilla, 1/2 tsp almond extract; chilled several hours); Fab Food 4 All uses 100 g rice in 1 L milk with 250 ml cream, chilled overnight
+ok  The Daring Gourmet's cherry sauce is on a separate page, so the sauce follows Fab Food 4 All (350 g frozen sweet cherries, 400 ml water, 80 g sugar simmered 10 minutes, thickened with 1 1/2 tbsp cornflour); its 2 tbsp blackcurrant cordial is left out
+ok  Fab Food 4 All adds 2 tbsp sherry to the rice; left out, since The Daring Gourmet's version has none and the dish works without it
+
+# salted-caramel-pots-de-creme
+src Cooking Classy | https://www.cookingclassy.com/salted-caramel-pots-de-creme/
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/salted-caramel-pots-de-creme-2269287
+ok  Amounts follow Cooking Classy (1 1/4 cups sugar, 1/3 cup water, 1/4 tsp salt, 1 1/2 cups cream, 1/2 cup milk, 6 yolks; seven 4 oz jars in a water bath at 165°C for about 40 minutes; chilled 4 hours); Food Network uses 1 cup sugar, 2 cups cream, 1/2 cup milk and 6 yolks in six 6 oz ramekins, foil-covered at 165°C for 45-50 minutes and chilled at least 2 hours
+fix Both bake until the edges are set and the centres jiggle; we added checking the centre reads at least 74°C, Health Canada's temperature for egg dishes
+
+# peanut-caramel-nougat-bars
+src Brown Eyed Baker | https://www.browneyedbaker.com/?p=20259
+src Completely Delicious | https://www.completelydelicious.com/wprm_print/homemade-snickers-bars
+ok  Amounts follow Brown Eyed Baker (each chocolate layer 1 1/4 cups milk chocolate chips with 1/4 cup peanut butter; nougat of 4 tbsp butter, 1 cup sugar, 1/4 cup evaporated milk boiled 5 minutes, 1 1/2 cups marshmallow fluff, 1/4 cup peanut butter, 1 1/2 cups peanuts, 1 tsp vanilla; 14 oz caramels with 1/4 cup cream; 23 x 33 cm pan, about 30 minutes chilling per layer, 32 bars)
+ok  Completely Delicious has identical layer amounts, cooks the nougat 5 minutes by time too, and cuts 24 bars; it says they go soft at room temperature, so we keep them chilled
+
+# chocolate-coconut-bars
+src Jo Cooks | https://www.jocooks.com/recipes/homemade-bounty-bars/
+src Amanda's Cookin' | https://amandascookin.com/homemade-bounty-bars/
+ok  Amounts follow Jo Cooks (3 cups sweetened shredded coconut, 2/3 cup condensed milk, 1/2 cup optional icing sugar, 12 oz dark chocolate; chilled 1 hour before dipping and 30 minutes after; keeps 5 days, freezes well); Amanda's Cookin' uses 3 cups desiccated coconut with 1 cup condensed milk and chills 1 hour, or 30 minutes in the freezer
+ok  The vanilla and pinch of salt come from Amanda's Cookin' (1 tsp vanilla, 1/4 tsp salt); its freezer time of 2 months is used for freezing
+
+# torrone-italian-honey-nougat
+src Brown Eyed Baker | https://www.browneyedbaker.com/homemade-torrone-recipe/
+src The Slow Roasted Italian | https://www.theslowroasteditalian.com/torrone-italian-nougat/
+ok  Amounts follow Brown Eyed Baker (3 whites, 1/4 tsp cream of tartar, 1/2 cup honey, 2 cups sugar, 1/8 tsp salt cooked to 160°C, beaten 10-12 minutes; 3 cups warm blanched almonds, 1 tsp vanilla; 20 cm pan, 1 hour cooling and 2 hours chilling; keeps 2 weeks); The Slow Roasted Italian uses 1 cup each honey and sugar with 2 whites, cooked together over low heat about 45 minutes, with almonds and pistachios, and keeps 2 weeks
+fix Brown Eyed Baker cooks the whites only with the 160°C syrup; we added that the meringue should read over 74°C once the syrup is in, Health Canada's temperature for egg dishes
+
+# butterscotch-candies
+src Taste of Home | https://www.tasteofhome.com/recipes/butterscotch-hard-candy/print
+src Pastry Chef Online | https://pastrychefonline.com/butterscotch-hard-candy
+ok  Amounts follow Taste of Home (1 cup butter, 2 1/2 cups sugar, 3/4 cup water, 1/2 cup corn syrup boiled covered then cooked to 132°C; honey, 1/2 tsp salt and butter added and cooked to 149°C; poured into a 25 x 38 cm pan and scored after 1-2 minutes); Pastry Chef Online uses butter, white and brown sugar, corn syrup and cream cooked to 146-147°C in a 20 cm pan, keeping about a week to 2-3 weeks airtight
+ok  Taste of Home flavours it with 1/2 tsp rum extract; we use vanilla extract instead so there is no rum, and the candy works the same

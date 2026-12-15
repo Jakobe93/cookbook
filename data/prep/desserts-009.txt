@@ -64,3 +64,19 @@ iced-oatmeal-cookies | keeps 5 ; freezes ; ahead 4 @1-3: Make the dough and chil
 pinwheel-cookies | keeps 5 ; freezes ; ahead 4 @1-4: Make the logs and chill
 
 raisin-filled-cookies | keeps 5 ; freezes ; ahead 2 @3: Make the filling and refrigerate
+
+black-forest-trifle | keeps 2 ; window 4-24h @1-6: Make the trifle and chill
+
+pumpkin-bread-pudding | keeps 5 ; window 0.5-24h @1-2: Soak the bread in the custard (in the fridge if longer than 30 minutes)
+
+risalamande-danish-rice-pudding | keeps 2 ; window 4-48h @1-3: Cook the rice and chill
+
+salted-caramel-pots-de-creme | keeps 3 ; window 4-48h @1-6: Bake the custards and chill
+
+peanut-caramel-nougat-bars | keeps 7 ; ahead 3 @1-5: Make the bars and keep them chilled
+
+chocolate-coconut-bars | keeps 5 ; freezes 2
+
+torrone-italian-honey-nougat | keeps 14
+
+butterscotch-candies | keeps 14

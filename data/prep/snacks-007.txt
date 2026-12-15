@@ -74,3 +74,35 @@ soft-garlic-breadsticks | keeps 3 ; freezes 3
 chicken-pot-pie-hand-pies | keeps 3 ; freezes 3 ; ahead 2 @1-3: Make the filling and refrigerate
 
 pretzel-dogs | keeps 3 ; freezes 2
+
+carrot-cake-energy-bites | keeps 7 ; freezes 3
+
+sweet-potato-fritters | keeps 4 ; freezes 3
+
+brussels-sprout-chips | keeps 1 ; ahead 1 @2: Slice the sprouts and chill them
+
+yogurt-granola-cups | keeps 0 ; ahead 7 @1-5: Bake the cups and keep them in an airtight container
+
+homemade-smiley-fries | keeps 4 ; freezes 3
+
+pancake-cereal | keeps 0
+
+peanut-butter-and-jam-oat-bars | keeps 5 ; freezes 3
+
+sandwich-kabobs | keeps 1 ; ahead 1 @1: Cut the bread and cheese shapes
+
+bacon-wrapped-water-chestnuts | keeps 3 ; ahead 1 @1: Wrap the chestnuts in bacon, cover and chill
+
+gambas-al-ajillo-spanish-garlic-shrimp | keeps 1
+
+pesto-puff-pastry-christmas-tree | keeps 2
+
+olive-cheese-balls | keeps 2 ; freezes ; ahead 1 @1-2: Shape the balls, cover and chill
+
+fatayer-lebanese-spinach-pies | keeps 3 ; freezes 3 ; ahead 1 @2: Mix the filling and chill
+
+paneer-tikka-skewers | keeps 2 ; window 1-24h @1-3: Marinate the paneer in the fridge
+
+marinated-cheese | keeps 3 ; window 8-48h @1-3: Assemble the cheese and marinate in the fridge
+
+chinese-tea-eggs | keeps 4 ; window 24-72h @1-5: Cook the eggs and steep them in the fridge

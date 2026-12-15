@@ -237,3 +237,104 @@ src JoyFoodSunshine | https://joyfoodsunshine.com/homemade-pretzel-dogs
 ok  Amounts and method follow Brown Eyed Baker (1 1/2 cups warm water, 1 tbsp sugar, 2 tsp kosher salt, 2 1/4 tsp yeast, 4 1/2 cups flour, 1/4 cup butter; risen 1 hour; 10 cups water with 2/3 cup baking soda, boiled 30 seconds, brushed with 2 tbsp butter and salted, 450°F for 12-14 minutes; 8 pretzel dogs)
 ok  JoyFoodSunshine uses a smaller 3-cup dough and a 4-quart bath with 1/2 cup baking soda, boils 60-90 seconds a side and bakes at 400°F for 22-25 minutes until deep brown; same 8 dogs
 fix Hot dogs checked steaming hot (74°C), Health Canada's reheating temperature for hot dogs, since neither source gives one
+
+# carrot-cake-energy-bites
+src Chef Savvy | https://chefsavvy.com/carrot-cake-energy-balls/
+src What Molly Made | https://whatmollymade.com/wprm_print/carrot-cake-energy-bites
+ok  Amounts follow Chef Savvy (1 cup oats, 1 cup shredded carrots, 1/4 cup each raisins and walnuts, 1 tsp cinnamon, 1/2 cup nut butter, 1 tsp vanilla, 3 tbsp maple syrup; chilled 30 minutes; about 12 balls; 1 week in the fridge, 3 months frozen)
+ok  What Molly Made also chills 30 minutes before rolling and keeps them a week in the fridge; it uses 1 1/2 cups carrots with oats, oat flour, dates and 2 tbsp maple syrup, rolled in unsweetened coconut, which is where our optional coconut coating comes from
+
+# sweet-potato-fritters
+src Ahead of Thyme | https://www.aheadofthyme.com/sweet-potato-fritters
+src Yummy Toddler Food | https://www.yummytoddlerfood.com/sweet-potato-fritters/
+ok  Amounts and method follow Ahead of Thyme (1 medium sweet potato, about 2 cups grated, salted and drained 10 minutes; 1/3 cup Parmesan, 1/4 cup flour, 1 egg, chives, garlic powder, paprika; 2-3 tbsp per fritter in 2 tbsp oil over medium heat, about 2 minutes a side; 7 fritters; freezes 2-3 months)
+ok  Yummy Toddler Food also squeezes the grated potato dry and pan-fries 2-3 minutes a side, using 3 cups sweet potato with 2 eggs, mozzarella and 1/4 cup breadcrumbs or flour; it keeps them 5 days in the fridge, and we say 4 since Ahead of Thyme gives no number
+
+# brussels-sprout-chips
+src Well Plated | https://www.wellplated.com/brussels-sprouts-chips
+src Healthy Little Foodies | https://www.healthylittlefoodies.com/brussels-sprout-chips/
+ok  Amounts and method follow Well Plated (1/2 lb sprouts, 1 tbsp olive oil, 1/2 tsp garlic powder, 1/2 tsp salt, 1/4 tsp pepper, 1 tbsp Parmesan; 200°C in the upper third for 10 minutes, flipped, then about 5 more; slicing can be done a day ahead)
+ok  Healthy Little Foodies peels the sprouts into whole leaves and bakes them at 175°C for 10-15 minutes until lightly browned and crisp, and also warns to watch them closely
+ok  Storage differs (Well Plated: fridge up to 4 days; Healthy Little Foodies: room temperature 1-2 days, never chilled, since they go limp); we say eat within a day
+
+# yogurt-granola-cups
+src Food Network | https://www.foodnetwork.com/fnk/recipes/muffin-tin-granola-cups-8244197
+src Emily Bites | https://emilybites.com/wprm_print/granola-cups-with-yogurt
+ok  Cups follow Food Network (1/2 cup honey, 1 1/2 cups oats, 1/4 cup chia, 1/2 cup unsweetened coconut, 2 tbsp oil, 1 tsp cinnamon, 1/2 tsp kosher salt; 175°C for 12-15 minutes, cooled 30 minutes in the tin; empty cups keep a week airtight)
+ok  Emily Bites presses a honey, molasses and oat granola into a 12-cup tin and bakes it at 165°C for 15-17 minutes, cools it completely in the tin until firm, then fills each cup with about 3 tbsp vanilla yogurt and berries, which is where our yogurt amount comes from
+ok  Filled cups go soft, so we fill them just before eating
+
+# homemade-smiley-fries
+src Taste of Home | https://www.tasteofhome.com/recipes/homemade-smiley-fries/
+src The Decorated Cookie | https://thedecoratedcookie.com/homemade-smiley-fries/
+ok  Dough follows Taste of Home (2 cups plain mashed potatoes, 1/2 cup bread crumbs, 2 tbsp cornstarch, 1/2 tsp each salt, garlic and onion powder; chilled 20-30 minutes if sticky; rolled 1/4 inch, cut with a 2-inch cutter, straw eyes and spoon mouth; 8 servings; 4 days in the fridge, 3 months frozen, reheated from frozen at 200°C)
+ok  We use Taste of Home's oven method (brushed with oil, 220°C for 20-30 minutes) instead of its fry in 1/2 inch of oil at 175°C, so kids can help without hot oil; The Decorated Cookie also bakes them at 220°C, rolled 3/8 inch with egg and Parmesan in the dough, for 10-15 minutes
+ok  Taste of Home starts from ready-made mashed potatoes; boiling 500 g russets gives the 2 cups (The Decorated Cookie cooks its potato in the microwave)
+
+# pancake-cereal
+src Cafe Delites | https://cafedelites.com/mini-pancakes-cereal/
+src Julie's Eats & Treats | https://www.julieseatsandtreats.com/mini-pancake-cereal/
+ok  Batter and method follow Cafe Delites (1 cup flour, 2 tbsp sugar, 2 tsp baking powder, 1/2 tsp salt, 3/4 cup milk, 2 tbsp melted butter, 1 tsp vanilla, 1 egg; piped from a squeeze bottle or bag, 1-2 minutes a side; 2 servings); its tips favour medium heat over medium-high, which we use
+ok  Julie's Eats & Treats uses the same batter with 1 1/2 tbsp sugar, pipes 1/2-inch (1 cm) dots and cooks them 1-2 minutes a side, re-greasing between batches, served with maple syrup and fruit
+ok  Neither source says how long they keep, so we say eat them fresh
+
+# peanut-butter-and-jam-oat-bars
+src Budget Bytes | https://www.budgetbytes.com/2016/09/peanut-butter-jelly-bars/
+src Little Spice Jar | https://littlespicejar.com/peanut-butter-and-jelly-oat-bars/
+ok  Amounts follow Budget Bytes (1 1/4 cups flour, 1 cup oats, 1/4 tsp baking soda, 1/2 cup butter, 1/2 cup brown sugar, 1 egg, 1/2 cup peanut butter, 3/4 cup jam, optional 1/4 cup peanuts; 20 cm pan at 175°C for 35-40 minutes; 12 bars; 4-5 days airtight, freezes for a few months)
+ok  Little Spice Jar layers the same way (two thirds of an oat and peanut butter crumb pressed in, jam, the rest crumbled on top) at 175°C until golden, a larger 24-bar batch in a 23x33 cm pan baked 40-45 minutes and cooled before cutting
+
+# sandwich-kabobs
+src I Wash You Dry | https://iwashyoudry.com/sandwich-kabobs
+src House of Yumm | https://houseofyumm.com/wprm_print/10650
+ok  Ingredients follow I Wash You Dry (2 slices whole grain bread, 1 cup Colby Jack in a block, 1 cup sliced turkey or ham, cherry tomatoes, romaine and green pepper, ranch for dipping; serves 4; bread and cheese cut with cookie cutters, can be cut the night before; skip the sticks for young children)
+ok  House of Yumm threads bread squares, cheddar, turkey, lettuce and grape tomatoes in that order, twice, on 15 cm (6-inch) skewers and snips off sharp tips, which is the order and skewer size we suggest
+
+# bacon-wrapped-water-chestnuts
+src Taste of Home | https://www.tasteofhome.com/recipes/bacon-wrapped-water-chestnuts/print
+src Dinner at the Zoo | https://www.dinneratthezoo.com/bacon-wrapped-water-chestnuts/
+ok  Amounts and method follow Taste of Home (1 lb bacon cut in thirds, two 8 oz cans whole water chestnuts, 1 cup ketchup and 3/4 cup brown sugar; 375°F for 25 minutes, dipped in sauce, then 10 minutes more; about 5 dozen)
+ok  Dinner at the Zoo matches the bacon-in-thirds wrap and ketchup and brown sugar glaze (3/4 cup ketchup, 1/2 cup brown sugar, Worcestershire), with a soy marinade first, at 400°F for 25 minutes plus 20 glazed; we kept Taste of Home's simpler version
+
+# gambas-al-ajillo-spanish-garlic-shrimp
+src The Mediterranean Dish | https://www.themediterraneandish.com/gambas-al-ajillo-spanish-shrimp/
+src Gimme Some Oven | https://www.gimmesomeoven.com/gambas-al-ajillo-spanish-garlic-shrimp
+ok  Amounts and method follow The Mediterranean Dish (1 lb shrimp, 1/2 cup olive oil, 10 garlic cloves, 1 tsp sweet Spanish paprika, juice of 1/2 lemon, 1/2 cup parsley; garlic 30 to 60 seconds, shrimp about 3 minutes; serves 6); Gimme Some Oven uses 1 lb shrimp in 1 cup oil with 12 garlic cloves and cooks the shrimp 1 to 2 minutes
+ok  Both finish with 2 tbsp dry sherry or white wine off the heat; it is left out as the dish works without it, and 1 tbsp sherry vinegar stands in, as The Mediterranean Dish suggests (Gimme Some Oven suggests lemon). Pepper flakes are 1/2 tsp, between the 1 tsp and 1/4 tsp the two use
+
+# pesto-puff-pastry-christmas-tree
+src At the Immigrant's Table | https://immigrantstable.com/pesto-and-cheese-puff-pastry-christmas-tree/
+src Alphafoodie | https://www.alphafoodie.com/puff-pastry-christmas-tree-appetizer/
+ok  Method follows At the Immigrant's Table (2 sheets puff pastry, 1/2 cup pesto, cheese blend, egg wash; branches cut toward a centre strip and twisted; 400°F for 15 to 20 minutes, tented with foil if needed; keeps 2 to 3 days in the fridge)
+ok  Alphafoodie uses 75 g pesto, 45 g mozzarella and melted butter, with branches 4 to 5 cm apart, the top 5 cm left uncut, at 200°C for 15 to 18 minutes; we used 115 g cheese, between its 45 g and the other's 170 g, so the branches stay crisp
+
+# olive-cheese-balls
+src Food Network | https://www.foodnetwork.com/recipes/olive-cheese-balls-recipe-1957950
+src Simply Stacie | https://www.simplystacie.net/olive-cheese-balls-recipe/
+ok  Amounts and method follow Food Network (1 cup shredded cheddar, 2 tbsp butter, 1/2 cup flour, dash of cayenne, 24 stuffed olives dried well, a tablespoon of dough each, dusted with paprika; 400°F for 15 minutes)
+ok  Simply Stacie uses twice the dough for 24 olives (2 cups cheddar, 6 tbsp butter, 1 cup flour, water to bind, Worcestershire) at 400°F for 14 minutes, and freezes the shaped balls to bake from frozen for about 20 minutes; we kept the water to bind and left out the Worcestershire, which usually has anchovies, so the dish stays vegetarian
+
+# fatayer-lebanese-spinach-pies
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/spinach-pies
+src Maureen Abood | https://maureenabood.com/wprm_print/lebanese-spinach-pies-fatayer
+ok  Amounts and method follow Feel Good Foodie (3 cups flour, 1 1/4 cups water, instant yeast, 1/4 cup oil in the dough; 16 oz spinach, onion, parsley, lemon juice, sumac; 90 minute rise, 30 balls risen 30 minutes, 2 tbsp filling each, 425°F for 15 to 20 minutes; filling can be made a day ahead)
+ok  Maureen Abood's filling is also spinach, onion and lemon juice (with allspice and pine nuts) folded into a pinched triangle, risen about 90 minutes and baked at 375°F for 18 to 20 minutes; we kept the base's hotter oven
+
+# paneer-tikka-skewers
+src My Food Story | https://myfoodstory.com/tandoori-paneer-tikka/
+src Dassana's Veg Recipes | https://www.vegrecipesofindia.com/paneer-tikka-recipe-paneer-tikka/
+ok  Amounts and method follow My Food Story (400 g paneer, 1/4 cup toasted besan, 1/2 cup hung curd or Greek yogurt, 3 tbsp mustard oil, 1/2 tbsp ginger garlic paste, 2 tsp Kashmiri chili, 1 tbsp coriander, chaat masala, garam masala, kasuri methi; marinated 30 minutes to 2 hours; 220°C for 15 minutes turning once, then broiled 2 to 3 minutes). We use vegetable oil in place of mustard oil and skip the optional coal smoking
+ok  Dassana's version marinates 200-250 g paneer in 200 g yogurt with similar spices at least 2 hours (or overnight), grills at 230-240°C on the top element for 15 to 20 minutes, and finishes with chaat masala and lemon juice, as ours does
+
+# marinated-cheese
+src Taste of Home | https://www.tasteofhome.com/recipes/marinated-cheese/print/
+src Belly Full | https://bellyfull.net/wprm_print/marinated-cheese
+ok  Amounts and method follow Taste of Home (two 8 oz blocks cheddar and two 8 oz packages cream cheese sliced 1/4 inch and stacked in a 13x9 dish; 3/4 cup roasted red peppers, 1/2 cup olive oil, 1/4 cup each white wine and balsamic vinegar, green onion, parsley, basil, 1 tbsp sugar, 3 garlic cloves; chilled overnight, turned once; about 2 lb). Canadian cream cheese comes in 250 g bricks, so two make 500 g
+ok  Belly Full alternates 1/4-inch squares of 8 oz each cheddar and cream cheese under 1/2 cup olive oil, 1/4 cup white wine vinegar, sun-dried tomatoes, garlic and fresh herbs, chilled at least 6 hours or overnight; we chill at least 8 hours. The vinegars are not alcoholic
+
+# chinese-tea-eggs
+src Omnivore's Cookbook | https://omnivorescookbook.com/chinese-tea-eggs/
+src Red House Spice | https://redhousespice.com/tea-eggs/
+ok  Amounts and method follow Omnivore's Cookbook (12 eggs; 4 tbsp light and 2 tbsp dark soy sauce, 2 bay leaves, 1 tsp Sichuan peppercorns, star anise, cinnamon, 2 tsp sugar, 1 tsp salt, 2 tea bags, 2 1/2 cups water simmered 10 minutes and cooled; 10 minutes for hard-boiled plus 1 for fridge-cold eggs; cracked and marinated about 24 hours; keeps 4 to 5 days in the fridge)
+ok  Red House Spice uses the same spices with 2 tbsp dark and 1 tbsp light soy sauce for 8 eggs, simmers the marinade 3 minutes and steeps cracked eggs 12 to 24 hours; its optional teaspoon of Shaoxing wine is left out, as the dish works without it
+fix Eggs are hard-cooked and steeped only in the fridge, per Health Canada; Omnivore's Cookbook also offers soft and medium yolks, and Red House Spice cooks 7 to 8 minutes and allows up to 12 hours' steeping at room temperature
