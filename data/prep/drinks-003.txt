@@ -86,3 +86,19 @@ banana-bread-smoothie | keeps 0 ; ahead 7 @1: Slice and freeze the bananas
 vanilla-malted-milkshake | keeps 0
 
 frozen-hot-chocolate | keeps 0 ; ahead 2 @1-2: Make the chocolate base and chill it
+
+blackberry-italian-soda | keeps 5 ; ahead 5 @1-2: Make the blackberry syrup and keep it in the fridge
+
+homemade-pineapple-soda | keeps 14 ; freezes 3 ; ahead 7 @1-2: Make the pineapple syrup and keep it in the fridge
+
+homemade-peach-soda | keeps 7 ; ahead 5 @1-3: Make and chill the peach syrup
+
+cranberry-soda | keeps 7 ; freezes 3 ; ahead 5 @1-2: Make and chill the cranberry syrup
+
+iced-brown-sugar-oat-milk-shaken-espresso | keeps 0
+
+vanilla-sweet-cream-cold-foam-cold-brew | keeps 5 ; ahead 5 @1-2: Make the vanilla syrup and keep it in the fridge
+
+vietnamese-coconut-coffee | keeps 0 ; ahead 1 @1: Brew and chill the coffee
+
+iced-spanish-latte | keeps 0

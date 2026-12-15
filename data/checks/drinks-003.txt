@@ -273,3 +273,54 @@ src Brown Eyed Baker | https://www.browneyedbaker.com/frozen-hot-chocolate-recip
 src Mel's Kitchen Cafe | https://www.melskitchencafe.com/frozen-hot-chocolate/
 ok  Brown Eyed Baker (base) uses 3 oz (85 g) chocolate, 4 1/2 tsp sugar, 2 tsp hot chocolate mix, 1 1/2 cups milk (1/2 cup in the base, 1 cup in the blender) and 3 cups ice. It does not give a serving count; I made it 2 large glasses.
 ok  Mel's Kitchen Cafe uses 4 oz chocolate, 1 1/2 tbsp sugar, 2 tsp hot chocolate powder, the same 1 1/2 cups milk and 3 cups ice and calls it 4 small (8 oz) servings. Same method; I used the base's lower chocolate amount and sized for 2 generous glasses.
+
+# blackberry-italian-soda
+src The Endless Meal | https://theendlessmeal.com/blackberry-lavender-soda/
+src Today's Parent | https://www.todaysparent.com/recipe/vegetarian/blackberry-soda-syrup-recipe/
+ok  Follows The Endless Meal (2 cups blackberries, 1 cup water, 1/2 cup sugar, simmered 5 minutes, mashed, simmered 5 more, strained; 1/4 cup syrup per 1 cup soda water, makes 1 cup syrup for 4 drinks). Today's Parent simmers 5 cups berries with 1 cup each sugar and water for 25-30 minutes into about 1 cup of syrup, so it is far more concentrated; ours keeps the Endless Meal ratio
+ok  Left out the dried lavender from the Endless Meal so it is a plain blackberry soda. The Endless Meal gives the syrup 5 days in the fridge (its intro says up to a week); we say 5
+
+# homemade-pineapple-soda
+src Flour On My Face | https://flouronmyface.com/homemade-pineapple-syrup-recipe/
+src Soda Sense | https://sodasense.com/blogs/recipes/pineapple-soda
+ok  Syrup follows Flour On My Face (equal parts pineapple, water and sugar, 5 minutes at a boil then 10 at a simmer, strained; refrigerated syrup keeps about 2 weeks and can be frozen in ice cube trays) but halved, since its full batch makes about 48 tablespoons. That page gives no soda ratio
+ok  Soda Sense uses nearly equal weights of sugar and water with pineapple, simmered up to 15 minutes, and serves 2 to 3 oz syrup per 6 oz sparkling water; 1/4 cup (2 oz) syrup with about 3/4 cup (6 oz) soda sits at the lower end of that
+
+# homemade-peach-soda
+src Crowded Kitchen | https://www.crowdedkitchen.com/?p=47190
+src Eat Like No One Else | https://www.eatlikenoone.com/homemade-peach-soda-pop.htm
+ok  Follows Crowded Kitchen (2 cups diced peaches with skin, zest and juice of 1 lemon, 3/4 cup sugar, 1 cup water, 1 1/4 tsp vanilla bean paste, simmered 15-20 minutes while mashing, strained, chilled; 2 to 4 tbsp syrup per cup of sparkling water, 8 servings). It says the syrup keeps about a month; we say 7 days to be safe with fresh fruit
+ok  Eat Like No One Else purees 3 peaches with 1 cup each water and sugar into a thicker syrup and adds syrup to taste; its sugar-to-fruit ratio is a little higher, so we use 3/4 cup sugar and 2-3 tbsp syrup per glass, in the middle of both. Vanilla paste cut to 1 tsp from 1 1/4 tsp for easier measuring
+
+# cranberry-soda
+src Soda Sense | https://sodasense.com/blogs/recipes/cranberry-soda-recipe
+src Good Cheap Eats | https://goodcheapeats.com/homemade-cranberry-soda
+ok  Follows Soda Sense (88 g water, 29 g cranberries, 37.5 g sugar, 1 tsp each lemon and orange juice simmered 15-20 minutes, strained; about 3 oz syrup with 6 oz sparkling water) multiplied by four. Soda Sense gives no yield and says its syrup keeps a month; we say 7 days
+ok  Good Cheap Eats mixes 1 cup unsweetened cranberry juice with 1 cup honey syrup and 4 to 5 cups club soda for 4, so it is a juicier, less syrupy drink; we kept the Soda Sense method but its 3 oz syrup to 6 oz soda ratio is about what that page works out to as well (roughly 1/2 cup liquid per 1 to 1 1/4 cups soda)
+fix Amounts were multiplied by four and rounded (117 g cranberries to 120 g, 4 tsp of each juice); the syrup yield after simmering is an estimate, so we say to taste and pour more if needed
+
+# iced-brown-sugar-oat-milk-shaken-espresso
+src Feast and West | https://feastandwest.com/iced-brown-sugar-oat-milk-shaken-espresso/
+src CopyKat Recipes | https://copykat.com/starbucks-iced-brown-sugar-oat-milk-shaken-espresso/
+ok  Follows Feast and West (brown sugar syrup is equal parts light brown sugar and water, stirred without boiling and cooled; 2 shots espresso shaken with syrup and ice, strained over ice, topped with oat milk and cinnamon). It uses 1/2 oz syrup and 6 oz oat milk per drink
+ok  CopyKat uses 2 tbsp syrup and 1/4 cup oat milk per drink with 2 shots espresso (and cinnamon-vanilla in its syrup). We use 1 tbsp syrup and 1/2 cup oat milk per drink, between the two. Each drink has about 60 ml espresso, matching 2 shots
+
+# vanilla-sweet-cream-cold-foam-cold-brew
+src Seasons and Suppers | https://www.seasonsandsuppers.ca/vanilla-sweet-cream-cold-brew-coffee/
+src The Speckled Palate | https://www.thespeckledpalate.com/vanilla-sweet-cream-cold-brew/
+ok  Follows Seasons and Suppers (1:1 sugar and water syrup boiled 1 to 2 minutes with vanilla stirred in; 3 to 4 tbsp half-and-half or half cream, half milk frothed with 1 tbsp syrup for 1 to 2 minutes; 1 tbsp syrup stirred into the cold brew, foam on top). Ours is scaled to 2 drinks and uses a little whipping cream with 10% cream, which the page says froths better when cold
+ok  The Speckled Palate uses 3/4 cup half-and-half and 1/4 cup heavy cream with 3 tbsp syrup (about 2 tbsp per drink), 6-7 oz cold brew and 1 tbsp syrup per drink, matching ours (about 3 tbsp of cream mixture per drink, 6 oz cold brew)
+fix Syrup vanilla is extract (1 1/2 tsp for 1/4 cup sugar, the same proportion as Seasons and Suppers' 2 tbsp for 1 cup sugar) because the other source uses a vanilla bean; the cream foam keeps well chilled but should be eaten the same day
+
+# vietnamese-coconut-coffee
+src Vicky Pham | https://vickypham.com/blog/vietnamese-iced-coconut-milk-coffee-ca-phe-dua/
+src Fifteen Spatulas | https://www.fifteen.net/recipes/ca-phe-cot-dua
+ok  Follows Vicky Pham (blend 2 cups ice with 2 tbsp condensed milk and 1/3 cup coconut cream into a slush, spoon over 1 cup strong coffee per glass, over 2 cups ice, for 2 tall glasses)
+ok  Fifteen Spatulas blends 80 ml coconut milk, 250 g crushed ice and 50 ml condensed milk per serving and tops only about 50 ml strong coffee, so it is much sweeter and creamier. We use 3 tbsp condensed milk and 1/2 cup coconut cream for two, between the two pages, and 1 cup coffee each as Vicky Pham does
+fix Vicky Pham uses a bottled coffee concentrate; we use double-strength brewed coffee instead, since concentrate is hard to find locally. Neither source's ice-to-coffee ratio is exact, so taste and add coffee if it seems too sweet
+
+# iced-spanish-latte
+src Bright-Eyed Baker | https://www.brighteyedbaker.com/easy-iced-spanish-latte/
+src My Ginger Garlic Kitchen | https://mygingergarlickitchen.com/iced-spanish-latte
+ok  Bright-Eyed Baker uses 5 fl oz milk, 1 1/2 to 2 tbsp condensed milk and 4 oz espresso for one 16 oz latte; My Ginger Garlic Kitchen uses 100 ml milk, 2 tbsp condensed milk and 60 ml espresso. Per drink we use 150 ml milk, 2 tbsp condensed milk and 90 ml espresso, a sensible middle of the two
+ok  Whisking milk with condensed milk (Bright-Eyed Baker) and then pouring the espresso over ice (both pages) is followed

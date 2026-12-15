@@ -85,3 +85,19 @@ banana-bread-smoothie | A thick breakfast smoothie that tastes like a slice of b
 vanilla-malted-milkshake | An old-fashioned soda-fountain malt: vanilla ice cream blended with malted milk powder for that toasty, nutty sweetness.
 
 frozen-hot-chocolate | A thick, icy, chocolate-packed slush, made famous by a New York dessert cafe. Rich enough to eat with a spoon.
+
+blackberry-italian-soda | A deep purple fruit-syrup soda: fresh blackberry syrup poured over ice and topped with sparkling water. Fizzy, tart and not too sweet.
+
+homemade-pineapple-soda | A homemade pineapple syrup stirred into sparkling water over ice for a sweet, tropical soda. The extra syrup keeps in the fridge for more fizz later.
+
+homemade-peach-soda | A fruity peach syrup with lemon and vanilla that turns plain sparkling water into a summer soda. The syrup makes enough for eight tall glasses.
+
+cranberry-soda | A ruby-red, tart-sweet soda made from a quick fresh cranberry syrup brightened with lemon and orange. A pretty fizzy drink for the holidays.
+
+iced-brown-sugar-oat-milk-shaken-espresso | A frothy, cinnamon-dusted coffee shop favourite made at home: espresso shaken with brown sugar syrup over ice, then topped with creamy oat milk.
+
+vanilla-sweet-cream-cold-foam-cold-brew | Cold brew with a cloud of sweet vanilla cream foam on top, just like the coffee shop version. Make the vanilla syrup once and keep it for a week.
+
+vietnamese-coconut-coffee | A Vietnamese street-cafe drink of strong coffee topped with a thick, icy coconut and condensed milk slush. Creamy, sweet and tropical.
+
+iced-spanish-latte | A creamy iced latte sweetened with condensed milk instead of sugar, with espresso poured over ice for a smooth, caramel-like coffee.
