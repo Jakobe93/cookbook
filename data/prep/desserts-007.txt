@@ -116,3 +116,7 @@ boston-cream-doughnuts | keeps 2 ; ahead 3 @1: Make the pastry cream
 mandazi-east-african-doughnuts | keeps 4 ; freezes 2
 
 jalebi | keeps 0 ; window 10-24h @1-2: Make the batter and let it ferment
+
+homemade-lollipops | keeps 14
+
+tahini-halva | keeps 21 ; freezes

@@ -361,3 +361,15 @@ src Cook with Manali | https://cookwithmanali.com/crispy-homemade-jalebi
 src Swasthi's Recipes (Indian Healthy Recipes) | https://www.indianhealthyrecipes.com/jalebi-recipe/
 ok  Amounts and method follow Cook with Manali (1 cup flour, 1 tbsp besan, 1/4 tsp baking powder, a pinch of baking soda, 3 tbsp yogurt, about 1/2 cup plus 2-3 tbsp water fermented 10-12 hours; syrup of 1 cup sugar and 1/2 cup water to one-string with cardamom, saffron and lemon; piped into low oil then fried on medium-high and dipped a few seconds)
 ok  Swasthi's uses the same flour and yogurt batter (besan when fermenting overnight), a 1 1/2 cup sugar syrup, oil hot enough that batter rises without browning, about 2 minutes then 1 minute of frying and a 2-minute soak for softer, juicier jalebi; neither gives an oil temperature, so we describe the test both use
+
+# homemade-lollipops
+src Taste of Home | https://www.tasteofhome.com/recipes/old-fashioned-lollipops/print
+src LorAnn Oils | https://www.lorannoils.com/blogs/recipe/hard-candy-and-lollipops
+ok  Amounts and method follow Taste of Home (1 cup corn syrup, 2/3 cup sugar, 1 1/2 tsp flavouring, 1/8 tsp colouring; boiled covered 3 minutes, then uncovered without stirring to 300°F; makes 12 on greased foil-lined sheets 3 inches apart)
+ok  LorAnn uses 2 cups sugar, 2/3 cup corn syrup and 3/4 cup water with 1 tsp super-strength oil, also cooked to 300°F (149°C), flavour stirred in once bubbling settles; it says to store airtight in a cool dry place, not the fridge, so we kept it to 2 weeks in a tin
+
+# tahini-halva
+src The Mediterranean Dish | https://www.themediterraneandish.com/halva-recipe/
+src Unicorns in the Kitchen | https://www.unicornsinthekitchen.com/tahini-halva-recipe/
+ok  Amounts and method follow The Mediterranean Dish (1 1/2 cups tahini, 1 1/4 cups sugar, 1/3 cup water, vanilla and salt; syrup to 250°F, stirred into the tahini under a minute, chilled about 3 hours in a 20 cm pan; keeps 3 weeks in the fridge)
+ok  Unicorns in the Kitchen uses the same tahini and water with 1 1/2 cups sugar cooked to 247°F and pistachios on top, sets it 2 hours at room temperature and 2 in the fridge, and freezes it up to 6 months

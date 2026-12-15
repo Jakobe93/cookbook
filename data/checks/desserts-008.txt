@@ -1,0 +1,37 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# marzipan-candies
+src Elavegan | https://elavegan.com/homemade-marzipan-recipe/
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/homemade-marzipan-recipe
+ok  Amounts double Elavegan (90 g almond flour, 70 g icing sugar, 1 1/2 tbsp water or corn syrup, 1/4-1/2 tsp almond extract, 1/2 tsp rose water; pulsed, kneaded 30 seconds and chilled; 2-3 weeks in the fridge with a liquid sweetener, 3 months frozen)
+ok  King Arthur cooks a sugar syrup to 240°F and stirs in 264 g almond flour and an egg white heated to 161°F, then kneads in icing sugar, making about 1 lb; we kept Elavegan's no-cook, egg-free method; the chocolate dip is our optional finish
+
+# pineapple-whip
+src Bigger Bolder Baking | https://www.biggerbolderbaking.com/homemade-disneyland-dole-whip/
+src I Heart Naptime | https://www.iheartnaptime.net/dole-whip/
+ok  Amounts and method follow Bigger Bolder Baking (4 cups / 450 g frozen pineapple and 1 cup coconut milk, blended about 3 minutes and served at once; frozen leftovers thawed 5 minutes and re-blended)
+ok  I Heart Naptime blends 2 cups frozen pineapple with 1/2 cup vanilla ice cream and 4 oz pineapple juice (coconut milk as the dairy-free option), adds juice to thin, and freezes 30-40 minutes before piping a swirl
+
+# salted-caramel-ice-cream
+src Brown Eyed Baker | https://www.browneyedbaker.com/salted-caramel-ice-cream-recipe/
+src David Lebovitz | https://www.davidlebovitz.com/salted-butter-c
+ok  Amounts follow Brown Eyed Baker (1/2 cup sugar and 3/4 tsp flaky salt for the praline; 1 1/2 cups sugar, 1/4 cup salted butter, 1/2 tsp salt, 1 cup cream, 2 cups milk, 5 yolks, 3/4 tsp vanilla; chilled at least 8 hours, praline added in the last minute of churning, frozen at least 2 hours)
+ok  David Lebovitz uses the same praline, milk, cream, yolks and vanilla with 1 1/4 cups sugar and 4 tbsp butter, the same ice-bath method and an 8-hour chill
+fix Custard cooked to 77°C (170°F), Brown Eyed Baker's figure; Lebovitz allows 160-170°F, and Health Canada asks for at least 74°C for egg dishes
+
+# matcha-ice-cream
+src Just One Cookbook | https://www.justonecookbook.com/green-tea-ice-cream/
+src The Endless Meal | https://www.theendlessmeal.com/matcha-ice-cream/
+ok  Base and method follow Just One Cookbook (2 1/4 cups whole milk, 3/4 cup cream, 3/4 cup sugar, pinch of salt; matcha made into a paste with the warm milk, strained, chilled at least 4 hours, churned about 25 minutes, frozen at least 4 hours; best within 2 weeks)
+ok  Just One Cookbook uses 5 tbsp matcha and notes many readers found it very strong; The Endless Meal uses 5 tsp in a 3-yolk custard with 1 1/2 cups each milk and cream, so we chose the middle at 3 tbsp and kept the egg-free base
+
+# pumpkin-custard
+src The Feathered Nester | https://thefeatherednester.com/pumpkin-custard
+src Attainable Sustainable | https://www.attainable-sustainable.net/custard/
+ok  Amounts and method follow The Feathered Nester (1 cup pumpkin, 3 eggs, a 14 oz can of condensed milk, 1 1/3 cups milk, 2 tsp pumpkin spice, vanilla, salt; 8 ramekins in a water bath at 350°F for 35 minutes until set with a slight jiggle and a knife comes out clean; keeps 3 days)
+ok  Attainable Sustainable makes 6 cups with 6 yolks, cream, milk, 2/3 cup pumpkin and maple syrup, baked in a water bath at 300°F for 45-50 minutes until the centres barely jiggle; both bake the custard until set, which cooks the eggs through
+
+# semolina-pudding
+src Recipes From Europe | https://www.recipesfromeurope.com/?p=5597
+src Kitchen Stories | https://www.kitchenstories.com/en/recipes/semolina-pudding-3ebd
+ok  Amounts double Recipes From Europe (2 cups milk, 2 tbsp sugar, 1/2 tsp vanilla, pinch of salt, 1/3 cup semolina for 2; boiled, semolina whisked in off the heat, boiled again, covered 5 minutes; keeps 3 days); we left out its optional whipped raw egg white
+ok  Kitchen Stories uses 667 ml milk, 60 g semolina and 33 g sugar for 2, cooked about 15 minutes while stirring, a slightly looser pudding; both suggest cinnamon on top
