@@ -15,3 +15,19 @@ no-bake-cheesecake | A creamy, tangy cheesecake set with whipped cream instead o
 mini-cheesecakes | Little single-serving cheesecakes on a vanilla wafer base, baked in a muffin pan and topped with cherries or berries. Easy to make ahead for a crowd.
 
 lemon-cake-roll | A light lemon sponge rolled around clouds of lemon curd whipped cream. Bright, fresh and pretty on a brunch or holiday table.
+
+orange-sherbet | Bright, tangy sherbet made with fresh-squeezed orange juice and a little milk for creaminess. Needs an ice cream maker.
+
+cookie-dough-ice-cream | Creamy no-churn vanilla ice cream loaded with chunks of egg-free chocolate chip cookie dough. No ice cream maker needed.
+
+ice-cream-sandwich-cake | Store-bought ice cream sandwiches layered with caramel and hot fudge under a cloud of whipped topping. No baking, just stacking and freezing.
+
+no-churn-coffee-ice-cream | Smooth, rich coffee ice cream from just cream, condensed milk and instant espresso. No ice cream maker needed.
+
+blueberry-clafoutis | A French baked custard-pancake studded with blueberries, puffed and golden from the oven. Lovely warm for dessert or brunch.
+
+peach-brown-betty | Caramelized summer peaches baked under buttery cinnamon-sugar bread crumbs. Thawed, drained frozen peaches (1.4 kg) work too.
+
+rhubarb-crisp | Tart spring rhubarb baked under a crunchy oat, walnut and brown sugar topping with a hint of orange.
+
+strawberry-fool | Softly whipped cream swirled with fresh strawberry purée, an old English summer dessert ready in 20 minutes.

@@ -16,3 +16,19 @@ no-bake-cheesecake | keeps 5 ; freezes 3 ; window 8-48h @1-5: Make the cheesecak
 mini-cheesecakes | keeps 4 ; freezes 1 ; window 1-72h @1-4: Bake the cheesecakes and chill
 
 lemon-cake-roll | keeps 3 ; window 1-24h @1-5: Make the roll and chill
+
+orange-sherbet | keeps 0 ; freezes 1 ; window 5-168h @1-4: Make and freeze the sherbet
+
+cookie-dough-ice-cream | keeps 0 ; freezes 1 ; window 7-168h @1-5: Make and freeze the ice cream
+
+ice-cream-sandwich-cake | keeps 0 ; freezes ; window 4-168h @1-4: Assemble and freeze the cake
+
+no-churn-coffee-ice-cream | keeps 0 ; freezes 2 ; window 7-168h @1-4: Make and freeze the ice cream
+
+blueberry-clafoutis | keeps 2
+
+peach-brown-betty | keeps 3
+
+rhubarb-crisp | keeps 3 ; freezes
+
+strawberry-fool | keeps 0
