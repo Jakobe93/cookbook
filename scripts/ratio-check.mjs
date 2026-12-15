@@ -17,7 +17,9 @@ const REVIEWED = new Set(['chickpea-noodle-soup', 'taco-pasta-salad', 'sopa-de-f
   // A real milkshake: 1 1/2 cups ice cream and cookies per glass.
   'cookies-and-cream-milkshake',
   // 46°C is the warm milk for the yeast, not the oven.
-  'grissini-italian-breadsticks']);
+  'grissini-italian-breadsticks',
+  // Salt for the glass rim, mostly left on the plate.
+  'virgin-margarita']);
 const flag = (id, kind, msg) => REVIEWED.has(id) || out.push({ id, kind, msg });
 
 const toCups = (a, u) => ({ cup: a, ml: a / 250, l: a * 4, tbsp: a / 16, tsp: a / 48, g: a / 200 }[u]);
@@ -68,7 +70,8 @@ for (const [id, r] of Object.entries(recipes)) {
   for (const m of text.matchAll(/(\d{2,3})°C \((\d{3})°F\)/g)) {
     const c = +m[1], f = +m[2];
     if (Math.abs(c * 9 / 5 + 32 - f) > 15) flag(id, 'oven', `${c}°C does not match ${f}°F`);
-    if (/oven|bake|roast/i.test(text) && (c < 90 || c > 260)) flag(id, 'oven', `${c}°C`);
+    const before = text.slice(Math.max(0, m.index - 40), m.index);
+    if (/oven|bake at|roast at/i.test(before) && (c < 90 || c > 260)) flag(id, 'oven', `${c}°C`);
   }
 }
 

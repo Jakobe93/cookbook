@@ -29,3 +29,19 @@ chocolate-milkshake | A thick, extra-chocolatey diner milkshake of chocolate ice
 vietnamese-iced-coffee | Strong dark-roast coffee dripped slowly through a phin filter onto sweetened condensed milk, stirred and poured over ice. Rich, sweet and very strong.
 
 cafe-de-olla | Mexican pot coffee simmered with piloncillo, cinnamon, clove and star anise. Sweet, warmly spiced and lovely on a cold morning.
+
+lavender-lemonade | Classic tart lemonade sweetened with a lavender-steeped syrup, so every sip tastes faintly floral. Pretty in a pitcher at a summer party or brunch.
+
+arnold-palmer | Half iced tea, half lemonade, named after the golfer who ordered it. Cold-brewed black tea keeps it smooth and never bitter.
+
+brazilian-lemonade | A creamy, frothy limeade made by blitzing whole limes with condensed milk and sugar. Sweet, tangy and gone in minutes on a hot day.
+
+raspberry-iced-tea | Sweetened black iced tea mixed with a simmered raspberry infusion for a ruby-red, fruity summer pitcher.
+
+virgin-margarita | A tart, salt-rimmed lime and lemon sipper with a splash of soda. Everything you like about a margarita, with no tequila or orange liqueur.
+
+virgin-moscow-mule | Spicy ginger beer, fresh lime and a little mint over lots of ice, served in a copper mug if you have one. Crisp, fizzy and alcohol-free.
+
+virgin-paloma | Fresh grapefruit and lime over ice with a salt and Tajín rim, topped with bitter tonic. A tart, salty-sweet mocktail with no tequila.
+
+non-alcoholic-sangria | Grape, apple and orange juices soaked with sliced fruit, then topped with ginger ale for a fruity, family-friendly party pitcher.

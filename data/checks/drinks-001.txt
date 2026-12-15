@@ -94,3 +94,51 @@ src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/cafe
 src Isabel Eats | https://www.isabeleats.com/cafe-de-olla/
 ok  Amounts follow Food Network Kitchen (4 cups water, 2/3 cup or 4 oz piloncillo, 2 cinnamon sticks, 1 clove, 1 star anise, 6 tbsp dark-roast coffee; spices 5 minutes at a gentle boil, coffee steeped 7 minutes covered, strained through cheesecloth; 3-4 cups)
 ok  Isabel Eats uses twice the water with 4 oz piloncillo or 1/2 cup dark brown sugar, 2 cloves and 9 tbsp coffee, steeped 6-8 minutes; we took her brown sugar swap since piloncillo can be hard to find
+
+# lavender-lemonade
+src Well Plated | https://www.wellplated.com/lavender-lemonade/
+src Downshiftology | https://downshiftology.com/recipes/lavender-lemonade/
+ok  Amounts and method follow Well Plated (1 tbsp dried lavender rubbed into 1 cup sugar, boiled with 1 cup water, steeped 30 minutes to 2 hours, then 1 1/2 cups lemon juice and 4 more cups water; makes 6 cups, keeps 4 days)
+ok  Downshiftology also steeps 1 tbsp dried lavender for 30 minutes, with 1 cup honey in 2 cups water plus 1 cup lemon juice and 2 cups more water, so its strength matches ours
+
+# arnold-palmer
+src The Recipe Critic | https://therecipecritic.com/arnold-palmer-recipe/
+src Oh, How Civilized | https://www.ohhowcivilized.com/arnold-palmer-iced-tea-lemonade/
+ok  The Recipe Critic stirs 1 1/2 cups sugar into 2 cups lemon juice and adds 4 cups unsweetened black tea (its cold-brew option steeps 2-3 bags in 3 cups water overnight; keeps 5 days); Oh, How Civilized cold-brews 1 tbsp tea in 2 cups water for 12 to 24 hours and makes a much lighter lemonade (1/3 cup juice, 2 1/2 tbsp sugar, 1 2/3 cups water)
+ok  The sources disagree on strength, so we take the middle: 4 cups cold-brewed tea to a lemonade of 1 cup juice, 3/4 cup sugar and 2 cups water, steeped 12 hours as Oh, How Civilized does
+
+# brazilian-lemonade
+src The Recipe Critic | https://therecipecritic.com/brazilian-lemonade/
+src Alphafoodie | https://www.alphafoodie.com/easy-brazilian-lemonade/
+ok  Amounts follow The Recipe Critic (3 whole limes quartered, 1 cup sweetened condensed milk, 1/4 cup sugar and 4 cups cold water, blended, strained and served over ice right away; serves 4)
+ok  Alphafoodie's whole-lime version blends only 10 to 15 seconds and says to drink it at once because it turns bitter, so we blend briefly and keep none; its juiced version uses 1/4 cup condensed milk with 1/2 cup syrup
+
+# raspberry-iced-tea
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/raspberry-iced-tea/
+src Taste of Home | https://www.tasteofhome.com/recipes/iced-raspberry-tea/
+ok  Amounts and method follow Feel Good Foodie (4 cups boiling water with 1/2 cup sugar and 4 black tea bags steeped 5 minutes; 2 pints raspberries simmered 10 minutes in 2 cups water and strained; keeps 5 days)
+ok  Taste of Home steeps 12 oz frozen raspberries with 10 tea bags and 1 1/2 cups sugar in 4 quarts water for 3 minutes, strains and chills until cold, a lighter berry ratio than ours but the same idea
+
+# virgin-margarita
+src Taste of Home | https://www.tasteofhome.com/recipes/virgin-margaritas/
+src A Beautiful Mess | https://abeautifulmess.com/virgin-margarita/
+ok  Amounts and method follow Taste of Home (1/2 cup each lime and lemon juice with 1/4 cup superfine sugar, salt rim, crushed ice, 2 tbsp club soda per glass; serves 2; juice mix keeps 4 days in a sealed jar)
+ok  A Beautiful Mess uses 1 1/2 oz lime, 1 oz orange and 1/2 oz lemon juice with 1/2 oz agave per drink, shaken and topped with 2 oz soda, the same tart-sweet balance with a little more fizz
+
+# virgin-moscow-mule
+src Texanerin Baking | https://www.texanerin.com/virgin-moscow-mule/
+src Feast + West | https://feastandwest.com/virgin-moscow-mule/
+ok  Follows Texanerin (per drink 4 muddled mint leaves, 1 cup ginger beer, 1/4 cup sparkling water, 1 1/2 tsp maple syrup, with 3 tbsp lime juice); Feast + West uses 1/2 oz lime juice with 4 to 6 oz ginger beer and optional 1/2 oz syrup
+ok  The lime amounts disagree, so we use the middle, 2 tbsp per drink; both say to use non-alcoholic ginger beer
+
+# virgin-paloma
+src A Couple Cooks | https://www.acouplecooks.com/paloma-mocktail/
+src Inspired Taste | https://inspiredtaste.net/55577/grapefruit-mocktail
+ok  Follows A Couple Cooks (per drink 2 oz grapefruit juice, 1 oz lime juice, honey, 1/4 tsp pickle brine and 3 oz tonic water over ice, salt and Tajín rim)
+ok  A Couple Cooks gives 1/4 tsp honey per drink but 1/4 cup for its 8-drink pitcher, and Inspired Taste uses 1/2 oz maple syrup with the same 2 oz grapefruit and 1 oz lime, so we use the middle, 1 1/2 tsp per drink
+
+# non-alcoholic-sangria
+src Salt & Baker | https://saltandbaker.com/non-alcoholic-sangria
+src I Heart Naptime | https://www.iheartnaptime.net/family-friendly-sangria
+ok  Amounts and method follow Salt & Baker (apple, orange, pear and lemon sliced into 3 1/2 cups grape juice, 1 cup each apple and orange juice, chilled 2 to 4 hours, 4 cups ginger ale added at serving; keeps 2 to 3 days)
+ok  I Heart Naptime uses 3 cups grape juice with 3/4 cup each apple and orange juice and sliced citrus and apple, chilled at least an hour, topped with 2 to 3 cups sparkling water just before serving, as ours is

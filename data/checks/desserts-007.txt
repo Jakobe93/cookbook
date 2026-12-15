@@ -16,3 +16,55 @@ src Joy of Baking | https://joyofbaking.com/LinzerTorte.html
 src Smitten Kitchen | https://smittenkitchen.com/2013/12/linzer-torte/
 ok  Amounts follow Joy of Baking (2 cups frozen raspberries cooked with 1/4 cup sugar "to taste"; 1 cup almonds, 1/2 cup hazelnuts, 1 1/2 cups flour, 2/3 cup sugar, 14 tbsp butter, 2 yolks; 23-25 cm pan at 175°C for 30-35 minutes; keeps about a week in the fridge); we used 1/3 cup sugar in the jam
 ok  Smitten Kitchen makes a bigger walnut version with 2 cups store-bought raspberry jam, pre-bakes the shell at 200°C for 15 minutes and bakes 45-60 minutes at 175°C; both rest it overnight before serving
+
+# candied-orange-peel
+src Preppy Kitchen | https://preppykitchen.com/candied-orange-peel/
+src The Mediterranean Dish | https://www.themediterraneandish.com/candied-orange-peel/
+ok  Amounts and method follow Preppy Kitchen (4 navel oranges, 3 cups sugar and 2 cups water for the syrup, 1 cup sugar to coat; blanched twice for 10 minutes, simmered gently 40-45 minutes, dried 30 minutes then about a day; keeps 1-2 months airtight)
+ok  The Mediterranean Dish uses 3 oranges in 2 cups each sugar and water, blanches 15 minutes one to three times, simmers about 45 minutes to 113-118°C and dries 12-24 hours; it keeps a month at room temperature or 3 months frozen, which is where our 30 days and freezing come from
+
+# coconut-ice
+src Kitchen Sanctuary | https://www.kitchensanctuary.com/easy-coconut-ice/
+src Wandercooks | https://www.wandercooks.com/coconut-ice/
+ok  Amounts follow Kitchen Sanctuary (a 397 g tin of condensed milk, 400 g icing sugar, 320 g desiccated coconut, half tinted pink; two layers about 2 cm thick, set 3-10 hours, cut into 48; keeps 2-3 weeks airtight)
+ok  Wandercooks uses a 400 g tin with 300 g coconut but only 200 g icing sugar, pressed in two layers into a lined square tin and chilled 1-2 hours; it keeps 3-4 weeks and freezes up to 3 months. We pressed it into a pan like Wandercooks, which is easier than shaping slabs by hand
+
+# saltwater-taffy
+src Our Best Bites | https://ourbestbites.com/saltwater-taffy-recipe/
+src Tasty | https://tasty.co/recipe/saltwater-taffy
+ok  Amounts and method follow Our Best Bites (1 cup sugar, 2/3 cup corn syrup, 1/2 cup water, 1 tbsp butter, 1/2 tsp salt, 1 tsp glycerin; boiled to 255°F, cooled until handleable, pulled about 10 minutes, cut and rested 30 minutes, wrapped in wax paper)
+ok  Tasty uses the same sugar, corn syrup, water and butter with 1 tsp salt and 1 tsp vanilla plus 1/2 tsp extract, cooks to 250°F and pulls 10-15 minutes; cornstarch is 1 1/2 tsp in Our Best Bites and 1 tbsp in Tasty, so we used 2 tsp and gave the 121-124°C range between them
+ok  Neither source gives storage; we kept it to a conservative week in a tin
+
+# pistachio-ice-cream
+src Preppy Kitchen | https://preppykitchen.com/pistachio-ice-cream/
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/pistachio-ice-cream/
+ok  Base follows Preppy Kitchen (1 cup raw pistachios ground with 3/4 cup sugar, 4 yolks, 2 cups cream, 1 cup milk, 1/2 tsp salt, 1 tsp vanilla, 1/2 tsp almond; custard to 170°F, strained, chilled at least 1 hour, frozen 4-6 hours; keeps a month)
+ok  Tastes Better From Scratch makes the same ground-pistachio custard with evaporated milk for the milk and twice the extracts, strains it, chills several hours and stirs in 1/2 cup chopped pistachios after churning, which we added; it freezes at least 3 hours and is best within 1-2 weeks
+fix Custard cooked to 77°C (170°F) per Preppy Kitchen, above Health Canada's 74°C for egg dishes; Tastes Better From Scratch gives no temperature
+
+# lemon-semifreddo
+src Bigger Bolder Baking | https://www.biggerbolderbaking.com/lemon-semifreddo-recipe/
+src Leite's Culinaria | https://leitesculinaria.com/17612/recipes-lemon-semifreddo.html
+ok  Amounts follow Bigger Bolder Baking (8 yolks, 2/3 cup lemon juice, 1 1/3 cups sugar, 2 tbsp zest, 1/4 tsp salt, 2 cups cream; curd cooled over ice, folded into soft-peak cream, frozen in a 9 x 5 loaf pan at least 8 hours; keeps 2 weeks frozen)
+ok  Leite's Culinaria folds a richer curd (1 cup juice, 2 cups sugar, 2 eggs, 8 yolks, butter) into 1 1/2 cups whipped cream, freezes it at least 4 hours in ramekins and says it holds about 2 weeks
+fix Curd cooked to 74°C (165°F), Health Canada's temperature for egg dishes; Bigger Bolder Baking only says to coat a spoon, and Leite's brings its curd to a boil
+
+# tembleque-coconut-pudding
+src Laylita's Recipes | https://www.laylita.com/recipes/tembleque-puerto-rican-coconut-pudding/
+src Taste of Home | https://www.tasteofhome.com/recipes/puerto-rican-coconut-pudding/
+ok  Amounts and method follow Laylita (600 ml coconut milk, 1/2 cup coconut cream, 1 cup water, 1 cup sugar, 3/4 cup cornstarch, vanilla and a strip of lime peel, whisked constantly until thick; moulded and chilled at least 6 hours or overnight; up to 3 days in the fridge)
+ok  Taste of Home cooks two cans of coconut milk with 2/3 cup sugar and 1/2 cup cornstarch, brings it to a boil and stirs 1-2 minutes more, then chills it in dishes 2 hours and dusts with cinnamon; we used its boil-then-1-2-minutes cue since Laylita gives no doneness test
+
+# steamed-syrup-sponge-pudding
+src olive magazine | https://www.olivemagazine.com/recipes/baking-and-desserts/steamed-syrup-pudding
+src Nigella Lawson | https://www.nigella.com/recipes/steamed-syrup-sponge?auth=true
+ok  Amounts and method follow olive (150 g each soft brown sugar, butter and self-raising flour, 3 eggs, lemon zest, 8 tbsp golden syrup split 3 in the batter, 3 in the basin and 2 warmed to pour over; 1.1 litre basin under pleated parchment and foil, steamed 2 hours)
+ok  Nigella uses 175 g each butter, flour and caster sugar with 3 eggs, lemon and milk over 250 g golden syrup in a 1.75 litre basin, steamed at least 2 hours, and says to eat it warm; neither gives a doneness test, so we added the usual skewer check
+
+# queen-of-puddings
+src delicious. magazine | https://www.deliciousmagazine.co.uk/recipes/queen-of-puddings/
+src The Happy Foodie | https://thehappyfoodie.co.uk/recipes/queen-of-puddings/
+ok  Amounts and method follow delicious. (600 ml milk, 25 g butter, 150 g sugar split 50 g custard and 100 g meringue, 3 yolks, 2 whites, 130 g fresh breadcrumbs, lemon and vanilla; jam of 150 g raspberries boiled 5 minutes with 100 g sugar; 1.3 litre dish at 150°C, 35 minutes then 20-25 with the meringue)
+ok  The Happy Foodie uses the same 600 ml milk with 180 g crumbs, 60 g butter, 4 eggs and 100 g bought jam in a 1.1 litre dish at 180°C, 20-30 minutes for the base and about 10 for the meringue
+fix Meringue whites heated with the sugar to 74°C (165°F) over simmering water before whipping (Swiss method), since both sources bake a raw meringue only 10-25 minutes and leave its middle soft

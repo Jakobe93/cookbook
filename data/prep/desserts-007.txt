@@ -4,3 +4,19 @@ fresh-strawberry-pie | keeps 2 ; ahead 1 @1: Blind-bake the crust and keep it in
 treacle-tart | keeps 3 ; freezes
 
 linzer-torte | keeps 7 ; freezes ; ahead 2 @1-6: Bake the torte so the flavours meld
+
+candied-orange-peel | keeps 30 ; freezes 3
+
+coconut-ice | keeps 14 ; freezes 3
+
+saltwater-taffy | keeps 7
+
+pistachio-ice-cream | keeps 0 ; freezes ; window 7-336h @1-6: Make and freeze the ice cream
+
+lemon-semifreddo | keeps 0 ; freezes ; window 8-336h @1-5: Make and freeze the semifreddo
+
+tembleque-coconut-pudding | keeps 3 ; window 6-24h @1-4: Make the tembleque and chill
+
+steamed-syrup-sponge-pudding | keeps 2
+
+queen-of-puddings | keeps 1
