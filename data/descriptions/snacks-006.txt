@@ -67,3 +67,19 @@ doughnut-muffins | Tender nutmeg-scented muffins dipped in butter and rolled in 
 rock-cakes | Old-fashioned British tea-time buns: craggy, crisp outside and soft inside, studded with dried fruit and warm spice. Quick to rub together by hand.
 
 rhubarb-streusel-muffins | Soft sour cream muffins packed with tart rhubarb under a crunchy pecan cinnamon streusel. A spring garden favourite.
+
+turkish-ezme-spicy-tomato-pepper-dip | A bright, spicy Turkish chopped dip of tomato, hot pepper, onion and herbs bound with pepper paste, lemon and olive oil, finished with walnuts.
+
+skordalia-greek-garlic-potato-dip | A silky, punchy Greek dip of mashed potato beaten with olive oil, lemon and a garlic-almond paste. Classic with fried fish, pita or raw vegetables.
+
+tamarind-date-chutney-khajur-imli | The sweet-sour brown chutney served with samosas, pakoras and chaat: tamarind and dates simmered with jaggery and warm spices, then puréed smooth.
+
+liptauer-paprika-cheese-spread | A soft, rosy Austrian and Hungarian spread of cream cheese and butter seasoned with paprika, caraway, mustard, capers and onion. Made for dark bread.
+
+ajvar-roasted-pepper-and-eggplant-spread | A smoky Balkan spread of charred red peppers and eggplant blended with garlic, olive oil and vinegar, then simmered thick. Great on bread, with grilled sausages or feta.
+
+korean-corn-cheese-dip | The sweet, creamy corn and bubbling mozzarella from Korean barbecue restaurants, baked in a skillet as a scoopable party dip.
+
+queso-fundido-with-chorizo | A skillet of molten, stretchy cheese topped with crumbled spicy chorizo and cilantro, scooped up hot with tortillas or chips.
+
+chili-cheese-dip | Three layers, one dish: cream cheese, hearty chili and sharp cheddar baked until bubbling. A game-day dip that takes ten minutes to put together.

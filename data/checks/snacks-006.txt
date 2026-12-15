@@ -212,3 +212,54 @@ src Taste of Home | https://www.tasteofhome.com/recipes/rhubarb-streusel-muffins
 src A Couple Cooks | https://www.acouplecooks.com/rhubarb-muffins/
 ok  Amounts follow Taste of Home (1/2 cup butter, 1 cup brown and 1/2 cup white sugar, 1 egg, 2 cups flour, 1 tsp baking powder, 1/2 tsp baking soda, 1 cup sour cream, 3 cups rhubarb; pecan, brown sugar and cinnamon streusel; 175°C for 22-25 minutes, about 18 muffins)
 ok  A Couple Cooks folds 1 1/2 cups rhubarb into a buttermilk batter under a flour and cinnamon streusel, 190°C for 20-26 minutes for 12 muffins; it keeps them up to a week in the fridge and freezes them 3 months
+
+# turkish-ezme-spicy-tomato-pepper-dip
+src The Mediterranean Dish | https://www.themediterraneandish.com/ezme-recipe
+src Give Recipe | https://www.giverecipe.com/turkish-spicy-ezme-salad/
+ok  Follows The Mediterranean Dish (1 small onion kneaded with 1 tbsp each red pepper paste and tomato paste, 4 tomatoes, 2-3 hot green peppers, 1/4 cup parsley, 1 tbsp mint, 2 tbsp olive oil, juice of 1/2 lemon, walnuts on top, about 1 hour in the fridge, keeps 3 days)
+ok  Give Recipe matches closely: 4 tomatoes, 1 onion, 1/4 cup parsley, 1 tbsp tomato paste plus pepper paste, 2 tbsp oil, 1 1/2 tbsp lemon juice, 1/2 tsp salt, an hour's rest, keeps 3-4 days; it adds garlic, pomegranate molasses and sumac, left out here
+
+# skordalia-greek-garlic-potato-dip
+src The Mediterranean Dish | https://www.themediterraneandish.com/skordalia
+src The Greek Foodie | https://thegreekfoodie.com/skordalia-greek-potato-garlic-dip
+ok  Follows The Mediterranean Dish (1 lb gold potatoes simmered 10-15 minutes, 3 oz blanched almonds, about 6 garlic cloves, 1/4 cup plus 2 tbsp lemon juice, 3/4 cup olive oil beaten in by hand, mashed by masher not processor, can be made a day ahead)
+ok  The Greek Foodie uses more potato (2 lb russets boiled 15 minutes), 1/2 cup oil, the juice of a lemon and roasted garlic or 4-5 raw cloves, no nuts, and keeps it 3 days in the fridge, which is the keep time used here
+
+# tamarind-date-chutney-khajur-imli
+src Hebbar's Kitchen | https://hebbarskitchen.com/imli-chutney-tamarind-chutney-recipe/
+src Veg Recipes of India | https://www.vegrecipesofindia.com/tamarind-date-chutney-recipe-sweet-chutney-for-chaat/
+ok  Follows Hebbar's Kitchen (1/2 cup each seedless tamarind, seedless dates and jaggery boiled about 10 minutes in 2 cups water, then 1/2 tsp fennel, 1 tsp coriander, 1/2 tsp cumin, 1 tsp Kashmiri chili, 1/2 tsp dry ginger and salt, simmered 2 minutes, cooled, blended and strained; keeps about a month in the fridge)
+ok  Veg Recipes of India uses the same 1/2 cup tamarind and 1/2 cup jaggery in about 1 3/4 cups water with dry ginger and chili, simmered 4-5 minutes to thicken; it keeps a month in the fridge and a few months frozen, which is where the freezer time comes from
+ok  Salt is "to taste" in both; 1/2 tsp is our starting amount
+
+# liptauer-paprika-cheese-spread
+src Mission Food Adventure | https://mission-food.com/liptauer-austrian-slovakian-cheese-spread/
+src Tara's Multicultural Table | https://tarasmulticulturaltable.com/liptauer-austrian-paprika-and-herb-cheese-spread/
+ok  Follows Mission Food Adventure (8 oz cream cheese and 4 tbsp butter beaten smooth with 1 garlic clove, 1 tbsp onion, 2 tsp sweet paprika, 1 1/2 tsp each Dijon and capers, 1 tsp caraway, 1/2 tsp salt; chilled 2-3 hours, keeps about a week); 250 g is the Canadian cream cheese brick
+ok  Tara's Multicultural Table uses quark and 8 tbsp butter with 3 tbsp onion, 1 tbsp chopped cornichon, 1 tsp capers, 1 tbsp paprika, 1 tsp caraway and mustard, chilled at least 3 hours, and keeps it 2 days; the cornichons are borrowed from it, and keeps 5 is between the two
+
+# ajvar-roasted-pepper-and-eggplant-spread
+src Live Eat Learn | https://www.liveeatlearn.com/ajvar-recipe/
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/ajvar
+ok  Follows Live Eat Learn (4 red peppers and 1 eggplant broiled until blistered, steamed 15 minutes, peeled, blended with 4 garlic cloves, 2 tbsp each olive oil and white vinegar, 1/2 tsp each salt and pepper, optional 20-minute simmer to thicken, keeps 5 days)
+ok  Chili Pepper Madness uses the same 4-5 peppers, 1 eggplant and 4 garlic cloves, grilled about 30 minutes, with 1/4 cup oil, 1 tbsp each vinegar and lemon juice and optional chili flakes, simmered 20-30 minutes; it keeps about a week and freezes 2-3 months. Oil is set at 3 tbsp, between the two
+ok  Live Eat Learn's broil is about 10 minutes; we allow 15-20 so the eggplant softens all through, closer to the second source's longer grill time
+
+# korean-corn-cheese-dip
+src Damn Delicious | https://damndelicious.net/2022/03/01/korean-cheese-corn/
+src Maangchi | https://www.maangchi.com/recipe/corn-cheese
+ok  Follows Damn Delicious (about 3 cups corn from 2 drained cans, 1/2 cup Japanese mayo, 2 tsp sriracha, 3/4 tsp salt, 2 cups mozzarella split between the mix and the top, baked 15 minutes at 200°C then broiled 2-3 minutes; keeps 2-3 days, can be assembled a day ahead); salt cut to 1/2 tsp because canned corn is already salted
+ok  Sugar: Damn Delicious uses 1 1/2 tsp but says to skip it with canned corn, while Maangchi adds 1 tbsp to one can of corn with 1/4 cup mayo; we kept 1 1/2 tsp for 3 cups as the middle. Maangchi finishes hers under the broiler too
+
+# queso-fundido-with-chorizo
+src The Recipe Critic | https://therecipecritic.com/queso-fundido/
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/queso-fundido-with-chorizo-3363507.amp
+ok  Method follows The Recipe Critic (cheese baked in a greased oven-safe skillet at 175°C for 10-15 minutes until bubbling, topped with cooked chorizo and cilantro, served with tortillas, not for making ahead); its 3 cups each Chihuahua and Oaxaca for 8 is cut to 450 g of Monterey Jack and mozzarella, easier to find here, for 6
+ok  Food Network uses 8 oz fresh chorizo cooked with scallions and 2 cups cheddar for 6-8, matching our chorizo amount; its 1/2 cup lager is left out, since the baked version works without it
+fix Chorizo cooked until no pink is left (71°C), Health Canada's temperature for ground pork; The Recipe Critic just says "cooked chorizo" and Food Network says "cooked through"
+
+# chili-cheese-dip
+src Brown Eyed Baker | https://www.browneyedbaker.com/cheesy-chili-dip/
+src The Kitchen Magpie | https://www.thekitchenmagpie.com/chili-cheese-dip/
+ok  Follows Brown Eyed Baker (8 oz cream cheese spread in a 9-inch pie plate, one 15 oz can chili with beans, 8 oz sharp cheddar, baked at 190°C about 15 minutes until bubbling); 250 g is the Canadian cream cheese brick
+ok  The Kitchen Magpie uses the same cream cheese and can of chili with 2 cups Tex-Mex cheese, baked covered 20-25 minutes then 5 uncovered at 175°C, keeps 4 days and does not freeze; our 15-20 minutes sits between the two

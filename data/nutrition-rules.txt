@@ -19,7 +19,7 @@ grape lea | 2395 | each=3
 mini bagel | 3671 | each=26
 cocktail sausage | 1185 | each=12
 almonds or manchego | 2534 | each=1.2
-whole almond|raw almond|toasted almond|sliced almond|slivered almond|^almonds?$ | 2534
+whole almond|raw almond|toasted almond|sliced almond|slivered almond|blanched almond|^almonds?$ | 2534
 hazelnut|filbert | 2567
 pound cake|sponge cake | 3777
 potato chip|ridged potato chip|kettle chip | 4360
@@ -53,7 +53,7 @@ coffee|espresso|tea bag|^tea$|black tea|green tea | 0
 
 // Fats and oils
 oil for frying|for deep frying | 451 | use=0.04
-^(extra-virgin )?olive oil|^light olive oil | 422
+^(extra[- ]virgin )?olive oil|^light olive oil | 422
 vegetable oil|canola oil|neutral oil|avocado oil|grapeseed oil|sunflower oil|peanut oil|^oil$ | 451
 coconut oil | 420
 sesame oil | 451
@@ -288,7 +288,7 @@ red onion|yellow onion|white onion|sweet onion|^onion|pearl onion|cipollini | 24
 shallot | 2326 | each=30
 leek | 2396
 garlic | 2394 | each=45
-yukon gold|russet|baby potato|red potato|new potato|fingerling|^potato|hash brown|tater tot|frozen fry|fries | 2505
+yukon gold|russet|baby potato|red potato|new potato|fingerling|yellow-fleshed potato|yellow potato|^potato|hash brown|tater tot|frozen fry|fries | 2505
 sweet potato|yam | 2240
 cherry tomato|grape tomato | 2460 | each=17
 plum tomato|roma tomato|^tomato$|^tomatoes|ripe tomato|heirloom tomato|beefsteak | 2460 | each=120
@@ -385,7 +385,7 @@ soy sauce|tamari|coconut aminos|shoyu | 3329
 teriyaki | 997
 worcestershire | 1133
 mustard|dijon | 4970
-sweet chili sauce|chili sauce|sriracha|hot sauce|gochujang|sambal|chili garlic | 5364
+sweet chili sauce|chili sauce|sriracha|hot sauce|gochujang|pepper paste|sambal|chili garlic | 5364
 enchilada sauce | 4735
 soft caramel|caramel candy|caramels | 4143 | each=10
 tea biscuit|marie biscuit|arrowroot biscuit|arrowroot cookie | 3803 | each=7
@@ -399,3 +399,4 @@ applesauce | 1700
 chocolate syrup|fudge sauce|chocolate sauce | 2866
 matcha | 2910
 jicama | 2285 | each=400
+canned chili|chili with bean|chili con carne | 4963

@@ -68,3 +68,19 @@ doughnut-muffins | keeps 1 ; freezes 3
 rock-cakes | keeps 3 ; freezes 3
 
 rhubarb-streusel-muffins | keeps 3 ; freezes 3
+
+turkish-ezme-spicy-tomato-pepper-dip | keeps 3 ; window 1-24h @1-3: Make the ezme and chill
+
+skordalia-greek-garlic-potato-dip | keeps 3 ; ahead 1 @1-4: Make the skordalia and chill, garnish just before serving
+
+tamarind-date-chutney-khajur-imli | keeps 30 ; freezes 3
+
+liptauer-paprika-cheese-spread | keeps 5 ; window 2-48h @1-3: Make the spread and chill
+
+ajvar-roasted-pepper-and-eggplant-spread | keeps 5 ; freezes 2
+
+korean-corn-cheese-dip | keeps 2 ; ahead 1 @1-2: Mix the dip in its skillet, cover and chill, bake when needed
+
+queso-fundido-with-chorizo | keeps 0
+
+chili-cheese-dip | keeps 4 ; ahead 1 @1-2: Layer the dip, cover and chill, then bake with about 10 extra minutes from cold
