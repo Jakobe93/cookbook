@@ -6,3 +6,19 @@ homemade-ginger-beer | keeps 21 ; freezes 3 ; ahead 7 @1-3: Make the ginger conc
 homemade-cola | keeps 7 ; freezes ; ahead 7 @1-4: Make the cola syrup and refrigerate
 
 raspberry-thyme-shrub-soda | keeps 30 ; window 168-336h @1-4: Make the shrub and let it rest in the fridge
+
+frozen-strawberry-lemonade | keeps 0
+
+mango-iced-tea | keeps 2 ; window 1-24h @1-3: Make the tea and chill it
+
+green-tea-lemonade | keeps 1
+
+blackberry-iced-tea | keeps 3 ; window 2-24h @1-4: Make the tea and chill it
+
+iced-caramel-macchiato | keeps 0
+
+mocha-frappe | keeps 0
+
+dirty-chai-latte | keeps 0
+
+lemon-ginger-tea | keeps 1

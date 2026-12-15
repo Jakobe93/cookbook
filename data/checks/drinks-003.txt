@@ -24,3 +24,51 @@ src Tasting Table | https://www.tastingtable.com/687307/how-to-make-raspberry-th
 src Mother Earth News | https://www.motherearthnews.com/real-food/raspberry-shrub-recipe-zbcz1412/
 ok  Follows Tasting Table (2 cups raspberries crushed with 1 cup sugar and macerated 2 hours to 2 days, 8 thyme sprigs steeped in 1 cup apple cider vinegar for the same time, both strained, combined and refrigerated a week; makes 2 cups); we leave out its gin cocktail serving
 ok  Mother Earth News heats 3 cups red wine vinegar with 1 cup sugar, pours it over 3 cups raspberries and infuses 1 to 2 weeks, then serves 1 shot of shrub topped with sparkling water; our 3 tbsp per glass is that shot, and our 1-week rest matches its shortest time
+
+# frozen-strawberry-lemonade
+src Eating on a Dime | https://www.eatingonadime.com/frozen-strawberry-lemonade-recipe/
+src Lil Luna | https://lilluna.com/frozen-strawberry-lemonade
+ok  Amounts and layering follow Eating on a Dime (3/4 cup lemon juice, 1/2 cup sugar, 2 1/2 cups ice, 1 1/2 cups frozen strawberries for 4; strawberries blended with 1/2 cup of the ice, up to 1/4 cup water if thick, lemon slush poured over a spoon on top); we leave out its optional 2 drops of yellow food colouring
+ok  Lil Luna blends 12 oz frozen lemonade concentrate, 3 cups water, 5 cups ice, a pint of strawberries and 1/4 cup pineapple juice together for 4 and also serves it at once, so the ratio of fruit to lemon to ice is in the same range
+
+# mango-iced-tea
+src Whisk Affair | https://www.whiskaffair.com/mango-mint-iced-tea/
+src Oh How Civilized | https://www.ohhowcivilized.com/mango-iced-tea/
+ok  Base is Whisk Affair (4 cups water, 4 tsp sugar, 1 cup fresh mango purée, 6 tsp lime juice, 15-20 mint leaves, chilled 1-2 hours, for 4); its purée keeps 2-3 days in the fridge
+ok  The sources disagree on strength: Whisk Affair steeps only 2 tea bags (or 3 tsp loose) for 1-2 minutes in 4 cups, while Oh How Civilized steeps 2 bags per glass in 1/4 cup water for 5 minutes and tops it with 3/4 cup mango juice. We use the middle, 4 bags for 3 minutes
+
+# green-tea-lemonade
+src Add a Pinch | https://addapinch.com/green-tea-lemonade-recipe/
+src Oh How Civilized | https://www.ohhowcivilized.com/starbucks-iced-green-tea-lemonade-copycat/
+ok  Base is Add a Pinch, doubled for 2 (per glass: 1 green tea bag and 2 tbsp sugar steeped 3 minutes in 1/2 cup hot water, then 1/4 cup lemon juice, 2 tbsp zest and 1 cup cold water over ice); we use half its zest, about 1 tbsp per glass, since Oh How Civilized uses none
+ok  Add a Pinch uses boiling water; Oh How Civilized warns boiling water turns green tea bitter and steeps 2 bags 3 minutes at 175°F (about 80°C), then shakes the tea with 1/2 cup lemonade and ice 10 times. We follow its cooler water and give its shake as the frothy option
+
+# blackberry-iced-tea
+src Cooking for My Soul | https://cookingformysoul.com/blackberry-iced-tea/
+src Cookin Canuck | https://www.cookincanuck.com/wprm_print/blackberry-iced-tea-recipe
+ok  Amounts follow Cooking for My Soul (3 cups blackberries mashed raw with 4 tbsp sugar, 6 black tea bags in 4 cups boiling water, 4 more cups cold water and a sliced lemon, about 6 servings, keeps 3 days in the fridge); Cookin Canuck uses 12 oz puréed and strained raw blackberries, 5 tea bags in 6 cups water and 1/4 cup maple syrup, chilled 1-2 hours
+ok  Cooking for My Soul steeps the tea 20 minutes and leaves the berry tea 2-3 hours on the counter to cool; we steep 10 minutes as Cookin Canuck does so the tea is less bitter, and move it to the fridge after 30 minutes so the fresh fruit is not left out for hours
+
+# iced-caramel-macchiato
+src The Cookie Rookie | https://www.thecookierookie.com/iced-caramel-macchiato-recipe/
+src Baking Mischief | https://bakingmischief.com/iced-caramel-macchiato/
+ok  Base is The Cookie Rookie, doubled for 2 (per glass: 1/2 cup milk over ice, 2 espresso shots mixed with 1 tsp vanilla syrup poured on top, 1 tbsp caramel sauce drizzled over, hot coffee cooled in the fridge 5-10 minutes first)
+ok  Baking Mischief uses 1 cup cold strong coffee over 1 1/2 cups ice with 1 tbsp homemade caramel, 1 tbsp sugar and 1 tbsp cream per drink; the same tablespoon of caramel per glass as ours, with store-bought sauce here
+
+# mocha-frappe
+src A Couple Cooks | https://www.acouplecooks.com/mocha-frappe/
+src A Beautiful Mess | https://abeautifulmess.com/mocha-frappe/
+ok  Base is A Couple Cooks, doubled for 2 (per glass: 3/4 cup milk, 1 1/2 tbsp sugar, 1 tbsp each instant espresso powder and cocoa, 1 cup ice, whipped cream and chocolate drizzle optional)
+ok  A Beautiful Mess blends 2 shots of espresso frozen into cubes with 1/2 cup milk, 1 tbsp sugar and 1 tbsp chocolate syrup per glass, with a chocolate drizzle and whipped cream on top as ours has
+
+# dirty-chai-latte
+src Oh How Civilized | https://www.ohhowcivilized.com/dirty-chai-latte/
+src A Couple Cooks | https://www.acouplecooks.com/dirty-chai-latte/
+ok  Base is Oh How Civilized (3 chai tea bags steeped 5 minutes in 1/3 cup water near boiling, 1 tbsp sugar, 1 1/2 cups frothed whole milk, 1 shot espresso, one 16 oz drink)
+ok  A Couple Cooks brews 1 black tea bag with 1 tsp chai spice in 1 cup water, adds 4 oz espresso and 1/2 cup milk heated to 150°F with 1 tbsp maple syrup. We use a double shot (1/4 cup), between the two sources' 1 shot and 4 oz, and its 150°F milk temperature
+
+# lemon-ginger-tea
+src The Mediterranean Dish | https://www.themediterraneandish.com/lemon-ginger-tea/
+src Love and Lemons | https://www.loveandlemons.com/ginger-tea-recipe/
+ok  Base is The Mediterranean Dish (1 cup boiling water, 1 heaping tbsp grated ginger, juice of 1 large lemon, a pinch of turmeric and honey from 1 tbsp, steeped 10 minutes off the heat, strained). Its card says 2 servings for 1 cup of water, so we double the water and ginger for 2 full mugs and keep 1 lemon's juice
+ok  Love and Lemons simmers a 1-inch piece of sliced ginger in 1 cup water per mug for 5 minutes (our stronger option) and sweetens with honey after straining, which is when we add it; The Mediterranean Dish stirs the honey in before steeping

@@ -5,3 +5,19 @@ homemade-ginger-beer | Fiery fresh-ginger concentrate with lime, topped with clu
 homemade-cola | A caffeine-free homemade cola: citrus peel, ginger and warm spices simmered into a dark brown sugar syrup and topped with sparkling water. Not a copy of store cola, but close in spirit and much fresher.
 
 raspberry-thyme-shrub-soda | A sweet-tart raspberry drinking vinegar with a whisper of thyme, rested a week in the fridge, then splashed over ice with sparkling water. Fresh or frozen berries both work.
+
+frozen-strawberry-lemonade | A two-layer slush: thick blended strawberries on the bottom and an icy sweet-tart lemon slush on top. Pretty in the glass and gone in minutes on a hot day.
+
+mango-iced-tea | Black tea brewed hot, then chilled with fresh mango purée, a squeeze of lime and mint. Fruity, lightly sweet and thicker than a plain iced tea.
+
+green-tea-lemonade | Lightly sweetened green tea stirred into fresh lemonade and served over ice. Like the coffee-shop favourite, but made from real lemons.
+
+blackberry-iced-tea | Black tea steeped with mashed fresh blackberries, strained and chilled with lemon slices. Deep purple, fruity and not too sweet.
+
+iced-caramel-macchiato | Cold milk over ice, topped with vanilla-sweetened espresso and a drizzle of caramel. The coffee-shop layered drink, made at home for two.
+
+mocha-frappe | An icy blended coffee-shop mocha made from instant espresso, cocoa and milk. No brewing or chilling needed, so it is ready in five minutes.
+
+dirty-chai-latte | A spiced chai latte with a double shot of espresso stirred in. Creamy and warming, with more of a kick than a plain chai.
+
+lemon-ginger-tea | Fresh grated ginger and lemon steeped in just-boiled water and sweetened with honey. A soothing caffeine-free cup for cold days.
