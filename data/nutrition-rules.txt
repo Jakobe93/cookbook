@@ -468,7 +468,7 @@ açaí|acai purée|acai puree | 1705 | each=100
 dragon fruit|pitaya | 1585
 caramel sauce|caramel topping|salted caramel sauce|dulce caramel | 4143 | use=0.8
 roasted barley tea|barley tea grain|chrysanthemum flower|dried hawthorn|smoked plum|wumei | 0
-ice-cold water|cold water|water for|aniseed|anise seed | 0
+ice-cold water|cold water|lukewarm water|warm water|hot water|water for|aniseed|anise seed | 0
 lemonade concentrate|limeade concentrate | 2892
 chocolate cake mix|devil's food cake mix | 3757
 wafer paper|rice paper sheet | 0
