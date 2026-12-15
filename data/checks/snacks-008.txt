@@ -60,3 +60,52 @@ src No Recipes | https://norecipes.com/korokke-potato-croquettes/
 ok  Amounts and method follow Just One Cookbook (2 lb russet potatoes, 1 onion, 1 lb ground beef, 1 tbsp butter, 1/2 cup flour, 3 eggs, 2 cups panko; 16 croquettes shaped 7.5 cm long, fried at 170 to 180°C for 2 to 3 minutes a side)
 ok  No Recipes uses 320 g pork, 500 g potatoes, oyster sauce and a starch-stock paste, chilled at least 2 hours and fried at 160°C for about 6 minutes total; I used 170°C and about 5 minutes total so the beef and potato filling is hot all the way through, and chilled only 15 to 30 minutes as Just One Cookbook does
 fix Just One Cookbook uses 1/2 tsp each for the meat and the potatoes in Diamond Crystal kosher salt, which it says is half the volume in table salt; I wrote 3/4 tsp table salt in total (1/2 tsp in the meat, 1/4 tsp in the potatoes)
+
+# savoury-granola
+src Bakerita | https://www.bakerita.com/savory-granola/
+src Foodal | https://foodal.com/recipes/snacks/savory-granola/
+ok  Amounts, 150°C (300°F) and 30 minutes follow Bakerita (2 cups oats, 1 cup nuts, 1/2 cup seeds, 4 tbsp tahini, 2 tbsp maple syrup, 1 tbsp tamari; makes 4 cups); Foodal is a different savoury granola (1 1/2 cups oats, 1/4 cup oil, egg white, 175°C for 25-30 minutes) but has the same oat, nut and seed base and the same cool-then-break-into-clusters finish
+ok  Spice mix and nutritional yeast follow Bakerita; Foodal uses sumac, herbes de Provence and red pepper flakes. Nuts and seeds can be swapped as both sources allow
+
+# baked-carrot-chips
+src A Spicy Perspective | https://www.aspicyperspective.com/healthy-baked-carrot-chips/
+src Running to the Kitchen | https://www.runningtothekitchen.com/crispy-baked-carrot-chips-2-ways/
+ok  Method follows A Spicy Perspective (2 lb carrots sliced paper-thin on the diagonal, 1 tsp each cumin and cinnamon, 220°C (425°F), 12-15 minutes then flip and 5-8 minutes more); Running to the Kitchen also bakes at 425°F, for 10-12 minutes with no flip, using thinner slices and less oil
+fix Oil cut from the 1/4 cup in A Spicy Perspective to 3 tbsp: Running to the Kitchen uses about 1/2 tbsp per two carrots, so 1/4 cup for 900 g would make soggy chips. Salt cut from 1 tbsp to 1 1/2 tsp, because the base recipe's own comments call 1 tbsp too salty and Running to the Kitchen uses a pinch
+
+# baked-banana-chips
+src Diethood | https://diethood.com/homemade-baked-banana-chips-recipe
+src The Big Man's World | https://thebigmansworld.com/banana-chips/
+ok  Method follows Diethood (100°C (200°F), 6 mm slices, lemon juice, 1 hour then flip and 1 hour more, cooled on a rack); The Big Man's World bakes the same slices at 100°C for 1 1/2 to 2 hours with a flip halfway, and uses parchment, which we also use
+fix Bananas scaled from Diethood's 10 to 6 (it says the recipe can be halved) so a batch fits one sheet pan, with the lemon juice cut to 2 tbsp. The optional cinnamon is ours (neither source uses it) and is there only so the ingredient list is not just two items. Stored for 14 days, shorter than the 3 weeks both sources give, since homemade chips go soft sooner in a humid kitchen
+
+# chickpea-cookie-dough-bites
+src Nourished by Nic | https://nourishedbynic.com/wprm_print/chickpea-no-bake-cookie-dough-bites
+src Eating Bird Food | https://www.eatingbirdfood.com/chickpea-cookie-dough
+ok  Amounts follow Nourished by Nic (540 ml can chickpeas, 1/2 cup nut butter, 1/3 cup maple syrup, 1 1/4 cup oat flour, 1/4 cup protein powder, 1/3 cup each coconut and chocolate chips; makes 24); Eating Bird Food is the same idea with no oat flour and far less sweetener (1 can, 1/4 cup protein powder, 2 tbsp nut butter), so we kept Nourished by Nic's oat flour to make a rollable dough
+ok  Processing the chickpeas smooth before adding dry ingredients follows Eating Bird Food. Keeping time of 4 days sits between its recipe card (3-4 days) and post (5 days); freezing up to 3 months is from Eating Bird Food. Neither source chills the dough; the optional 10-minute chill is ours
+
+# candied-walnuts
+src Two Peas & Their Pod | https://www.twopeasandtheirpod.com/easy-candied-walnuts/
+src Taste of Home | https://www.tasteofhome.com/recipes/candied-walnuts
+ok  Amounts and method follow Two Peas & Their Pod (1 cup walnuts, 1/4 cup sugar, 1 tbsp butter, 1/4 tsp salt, 3-5 minutes over medium heat, cool on parchment; keeps 3 weeks, freezes 2 months); Taste of Home uses the same ratio of nuts to sugar (2 cups walnuts to 1/2 cup brown sugar) with oil and balsamic instead of butter, cooking 2-4 minutes after the sugar goes in
+ok  Both sources say cook over medium heat only until the sugar melts, so the coating sets crisp rather than sticky
+
+# yuca-chips
+src A Sassy Spoon | https://asassyspoon.com/yuca-chips-cassava-chips/
+src The Seasoned Skillet | https://seasonedskilletblog.com/cassava-chips-yuca-chips/
+ok  Method follows A Sassy Spoon (1 lb yuca, 1/8 inch slices dried well, 2.5-5 cm (1-2 in) of oil at 175°C (350°F), 2-3 minutes a batch, salted at once); The Seasoned Skillet fries the same 1/8 inch slices 2-3 minutes a side, with no stated oil temperature, and also lists a 175°C (350°F) oven option that we did not use
+ok  Both sources cook the yuca fully before eating; both say 2 weeks airtight, but we list 7 days because fried chips lose crunch (A Sassy Spoon says best eaten soon)
+
+# everything-bagel-almonds
+src Cookie Madness | https://www.cookiemadness.net/wprm_print/everything-spiced-almonds
+src Whole Foods Market | https://www.wholefoodsmarket.com/recipes/everything-bagel-nut-and-seed-mix
+ok  Amounts and temperature follow Cookie Madness (1 lb almonds, 1 egg white, 1 tbsp each oil, Worcestershire and sugar, 1 1/2 tsp garlic powder, 1 tsp onion powder, 3/4 tsp Morton kosher salt, 350°F for about 15 minutes, up to 2 weeks airtight); Whole Foods Market's nut and seed mix uses the same egg-white coating (1 white to 3 cups nuts) at 325°F for 30 minutes with stirring
+ok  The egg white is baked until dry and set, so no raw egg remains. Everything bagel seasoning is 1 tbsp plus 2 tbsp added after baking (Cookie Madness says 1 tbsp up to 3 more). With Diamond Crystal kosher salt, use 1 1/4 tsp. Worcestershire contains anchovy, so no vegetarian tag
+
+# curry-roasted-cashews
+src Minimalist Baker | https://minimalistbaker.com/wprm_print/curry-spiced-cashews
+src The Wanderlust Kitchen | https://thewanderlustkitchen.com/curry-roasted-cashews/
+ok  Amounts, 165°C (325°F), a 5-minute pre-toast and 8-12 minutes of roasting follow Minimalist Baker (2 cups cashews, 1 1/2 tbsp oil, 1 tbsp each maple syrup and green curry paste, 1 tsp curry powder, cumin, ginger and turmeric; keeps 2-3 weeks, freezes 1 month)
+ok  The Wanderlust Kitchen is a simpler version (1 lb cashews, 1 tbsp curry powder, oil, salt, 205°C (400°F) for 7-9 minutes, 2 weeks airtight); it agrees that cashews are roasted until golden and tossed in spiced oil, and its 2-week keeping time is the one we use
+fix Salt set at 1/2 tsp, a rounding up of Minimalist Baker's "just under 1/2 tsp"; Wanderlust Kitchen uses about the same per cup. Dairy-free only: some green curry pastes contain shrimp paste or gluten, so no vegetarian or gluten-free tag

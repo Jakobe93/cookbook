@@ -16,3 +16,19 @@ chana-chaat-chickpea-chaat | keeps 1
 tebasaki-nagoya-style-sticky-chicken-wings | keeps 2 ; ahead 3 @2: Make the glaze and keep it covered in the fridge
 
 korokke-japanese-beef-and-potato-croquettes | keeps 3 ; freezes 1 ; window 0-24h @3: Shape the croquettes and refrigerate before breading
+
+savoury-granola | keeps 14 ; freezes 6
+
+baked-carrot-chips | keeps 7
+
+baked-banana-chips | keeps 14
+
+chickpea-cookie-dough-bites | keeps 4 ; freezes 3
+
+candied-walnuts | keeps 21 ; freezes 2
+
+yuca-chips | keeps 7
+
+everything-bagel-almonds | keeps 14
+
+curry-roasted-cashews | keeps 14 ; freezes 1
