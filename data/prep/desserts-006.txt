@@ -26,3 +26,15 @@ fresh-blackberry-pie | keeps 3 ; freezes ; window 4-24h @1-5: Bake the pie and l
 orange-creamsicle-pops | keeps 0 ; freezes ; window 5-720h @1-3: Make and freeze the pops
 
 zabaglione-with-berries | keeps 0
+
+kitchen-sink-cookies | keeps 5 ; freezes
+
+texas-sheet-cake | keeps 4 ; freezes 3
+
+chocolate-peanut-clusters | keeps 30 ; freezes
+
+cherry-cobbler | keeps 3
+
+baked-apple-cider-doughnuts | keeps 2 ; freezes
+
+hong-kong-mango-pudding | keeps 4 ; window 4-72h @1-4: Make the puddings and chill until set

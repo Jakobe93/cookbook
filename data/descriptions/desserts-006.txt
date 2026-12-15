@@ -25,3 +25,15 @@ fresh-blackberry-pie | A juicy, deep-purple blackberry filling under a golden la
 orange-creamsicle-pops | Swirled orange and vanilla-cream ice pops that taste like the classic creamsicle. Kids love making these.
 
 zabaglione-with-berries | A warm, airy Italian custard of whisked egg yolks, sugar and Marsala spooned over fresh berries.
+
+kitchen-sink-cookies | Sweet-and-salty cookies packed with pretzels, potato chips, oats, chocolate chips and candies. Everything but the kitchen sink.
+
+texas-sheet-cake | A thin, moist chocolate sheet cake under a fudgy poured frosting with pecans. Feeds a crowd.
+
+chocolate-peanut-clusters | Two-ingredient clusters of salty peanuts in semi-sweet chocolate. Ready in half an hour.
+
+cherry-cobbler | Jammy almond-scented cherries baked under golden, sugar-topped buttermilk biscuits.
+
+baked-apple-cider-doughnuts | Tender, spiced baked doughnuts made with apple cider and grated apple, rolled in cinnamon sugar.
+
+hong-kong-mango-pudding | Silky, creamy mango pudding set with gelatin and finished with a splash of evaporated milk. A dim sum favourite.

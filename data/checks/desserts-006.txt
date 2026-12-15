@@ -81,3 +81,39 @@ src Food Network (Gale Gand) | https://www.foodnetwork.com/recipes/zabaglione-wi
 src Williams Sonoma | https://www.williams-sonoma.com/m/recipe/mixed-berries-with-zabaglione.amp.html
 ok  Yolks, sugar and Marsala whisked over simmering water until thick and pale and poured over berries follows Gale Gand (8 yolks, 1/2 cup sugar, 1 cup Marsala for 4); Williams Sonoma uses 4 yolks, 1/3 cup sugar and 1/2 cup white wine, whisked 10-15 minutes until tripled
 fix Cooked to 74°C, Health Canada's temperature for egg dishes, since neither source gives one
+
+# kitchen-sink-cookies
+src Two Peas and Their Pod | https://www.twopeasandtheirpod.com/kitchen-sink-cookies/
+src Rachel Cooks | https://www.rachelcooks.com/wprm_print/kitchen-sink-cookies
+ok  Dough and mix-ins follow Two Peas and Their Pod (2 1/2 cups flour, 1 cup butter, 1 cup each sugar, 1 cup each pretzels, chips, oats, chocolate chips and candies; 28 cookies); Rachel Cooks uses the same flour and butter with 1 1/2 cups chocolate chips, pretzels, chips and toffee
+ok  175°C for 10 to 12 minutes until golden at the edges, flaky salt on top, matches both
+
+# texas-sheet-cake
+src Brown Eyed Baker | https://www.browneyedbaker.com/texas-sheet-cake-recipe/
+src Preppy Kitchen | https://preppykitchen.com/texas-sheet-cake
+ok  Cake and frosting follow Brown Eyed Baker (1 cup butter, 1 cup water, 2 cups each flour and sugar, sour cream and 2 eggs in a 25 x 38 cm pan; frosting of 1/2 cup butter, 6 tbsp milk and 4 cups icing sugar); Preppy Kitchen uses the same amounts with 1/4 cup cocoa in each part and a larger pan
+ok  Cocoa boiled with the butter, frosting poured over the hot cake, matches both (Brown Eyed Baker uses 4-5 tbsp cocoa in each part; ours uses 1/4 cup)
+
+# chocolate-peanut-clusters
+src I Am Baker | https://iambaker.net/chocolate-peanut-clusters/
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/wprm_print/peanut-clusters
+ok  227 g chocolate chips and 1 1/2 cups salted peanuts, microwaved in 20-second bursts and chilled 20 minutes, follow I Am Baker (15 clusters); Tastes Better From Scratch adds peanut butter chips, butter, peanut butter and pretzels, chilled about 30 minutes
+ok  Both keep them airtight in the fridge for up to a month
+
+# cherry-cobbler
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/the-best-cherry-cobbler-17030997
+src Beyond the Chicken Coop | https://www.beyondthechickencoop.com/wprm_print/cherry-cobbler
+ok  Filling and biscuit topping follow Food Network Kitchen (3 lb cherries, 2/3 cup sugar, 1/4 cup cornstarch, vanilla and almond; 2 cups flour, 1/2 cup butter, buttermilk and an egg; 190°C for 50-55 minutes); Beyond the Chicken Coop uses 6 cups sour cherries with 3/4 cup sugar and a milk biscuit baked 30 minutes at 190°C
+ok  Biscuit dropped over the fruit and baked until browned and bubbling matches both
+
+# baked-apple-cider-doughnuts
+src An Edible Mosaic | https://www.anediblemosaic.com/wprm_print/baked-apple-cider-doughnuts-recipe-with-glaze-or-cinnamon-sugar
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/apple-cider-baked-doughnuts-with-maple-glaze-recipe
+ok  Batter and cinnamon-sugar coat follow An Edible Mosaic (1/2 cup fresh cider, a grated apple, 150 g flour, warm spices; 175°C for 8-12 minutes; about 10 doughnuts); King Arthur makes 12 with applesauce and boiled cider, 2 cups flour, at 175°C for 15-18 minutes
+ok  Tossed in cinnamon sugar while warm matches both
+
+# hong-kong-mango-pudding
+src Teak & Thyme | https://teakandthyme.com/wprm_print/mango-pudding-hong-kong-style
+src What To Cook Today | https://whattocooktoday.com/mango-pudding.html
+ok  Amounts follow Teak & Thyme (450 g mango, 350 g evaporated milk, 100 g sugar, 2 tbsp gelatin bloomed in 100 g water; 4 servings); What To Cook Today uses 250 g mango, evaporated and whole milk and 15 g gelatin dissolved in hot water
+ok  Not boiled once the gelatin is in, chilled at least 4 hours and topped with evaporated milk, matches both
