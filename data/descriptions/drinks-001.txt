@@ -1,0 +1,15 @@
+peach-smoothie | A thick, creamy smoothie of frozen peaches, banana and Greek yogurt with a warm hint of cinnamon, vanilla and ginger. Tastes like peach pie in a glass.
+
+cookies-and-cream-milkshake | A thick vanilla milkshake blended with crushed chocolate sandwich cookies, in a chocolate-striped glass under whipped cream.
+
+dalgona-coffee | Korean whipped coffee: instant coffee, sugar and hot water beaten into a thick caramel-coloured foam and spooned over cold or warm milk.
+
+iced-matcha-latte | Bright green whisked matcha poured over cold milk and ice, lightly sweetened. Earthy, creamy and refreshing.
+
+blueberry-lemonade | Tart homemade lemonade sweetened with a deep purple blueberry syrup. A summer cooler that is just as good with frozen berries in winter.
+
+hibiscus-iced-tea | Tart, ruby-red tea of dried hibiscus flowers, lightly sweetened and served over ice with mint. Known in Mexico as agua de jamaica. Hibiscus stains, so mind the counters.
+
+virgin-pina-colada | A frosty blend of frozen pineapple and creamy coconut milk, lightly sweetened. All the beach-bar flavour of a piña colada with no alcohol and no ice to water it down.
+
+virgin-strawberry-daiquiri | A frosty, sweet-tart blend of strawberries and fresh lime, the classic daiquiri with the rum left out. Great for poolside parties and kids alike.

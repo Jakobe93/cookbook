@@ -30,3 +30,19 @@ virgin-caesar | keeps 1
 shirley-temple | keeps 1
 cucumber-mint-cooler | keeps 1
 sparkling-apple-cider-punch | keeps 1 ; window 1-24h @1: Mix the cider base and chill
+
+peach-smoothie | keeps 1 ; freezes 3
+
+cookies-and-cream-milkshake | keeps 0
+
+dalgona-coffee | keeps 0
+
+iced-matcha-latte | keeps 0
+
+blueberry-lemonade | keeps 4 ; ahead 2 @1-5: Make the lemonade and chill
+
+hibiscus-iced-tea | keeps 5 ; ahead 3 @1-4: Make the tea and chill
+
+virgin-pina-colada | keeps 0
+
+virgin-strawberry-daiquiri | keeps 0 ; ahead 7 @1-2: Make the syrup and chill
