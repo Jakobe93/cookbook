@@ -1,2 +1,18 @@
 // Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
 galette-des-rois | keeps 2 ; ahead 3 @1-2: Make the frangipane and refrigerate it
+
+cookies-and-cream-cupcakes | keeps 3 ; freezes 3
+
+salted-caramel-cupcakes | keeps 5 ; freezes 3
+
+raspberry-cream-cheese-coffee-cake | keeps 3
+
+strawberry-poke-cake | keeps 3 ; window 3-48h @1-4: Bake, soak and chill the cake
+
+cranberry-upside-down-cake | keeps 2
+
+no-bake-cheesecake | keeps 5 ; freezes 3 ; window 8-48h @1-5: Make the cheesecake and chill
+
+mini-cheesecakes | keeps 4 ; freezes 1 ; window 1-72h @1-4: Bake the cheesecakes and chill
+
+lemon-cake-roll | keeps 3 ; window 1-24h @1-5: Make the roll and chill

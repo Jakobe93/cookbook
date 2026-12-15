@@ -95,3 +95,19 @@ iced-chrysanthemum-tea | A pale gold, gently floral tea of dried chrysanthemum f
 sour-plum-drink-suan-mei-tang | A tangy, smoky-sweet Chinese summer drink of smoked plums and hawthorn simmered with rock sugar, served icy cold. Look for the dried plums (wumei) and hawthorn at Asian grocery stores.
 
 strawberry-mint-infused-water | Cold water infused in the fridge with sliced strawberries and fresh mint, for a pink, barely sweet drink with no added sugar. An easy way to make plain water more appealing.
+
+kinderpunsch | Germany's Christmas market punch for kids: apple, orange and cherry juice simmered with cinnamon, cloves and star anise, then steeped with hibiscus tea for a ruby colour.
+
+peruvian-hot-chocolate | Peru's Christmas chocolatada: chocolate melted into cinnamon and clove water, then made creamy with evaporated milk, vanilla and a little nutmeg.
+
+salted-caramel-hot-chocolate | Real caramel cooked in the pan, melted into milk with milk and dark chocolate and finished with a pinch of salt. Rich, sweet and salty, like a café treat.
+
+dutch-anise-milk-anijsmelk | The Netherlands' winter warm-up, sipped after skating: hot milk steeped with aniseed and sweetened, with a soft licorice flavour.
+
+cuban-coffee-cafe-cubano | Strong, sweet Cuban espresso topped with espumita, a foam made by whipping the first drops of coffee with sugar. Served in tiny cups to share.
+
+teh-tarik-malaysian-pulled-tea | Malaysia's favourite tea: strong black tea sweetened with condensed milk and poured back and forth between jugs until it has a thick, frothy top.
+
+kashmiri-pink-chai-noon-chai | Kashmir's pink tea: green tea boiled with a pinch of baking soda and cardamom until deep red, then turned soft pink with milk. Lightly salty-sweet and topped with nuts.
+
+hojicha-latte | A cozy Japanese latte made with hojicha, green tea roasted until toasty and nutty. Mellow, low in caffeine and good in the evening.

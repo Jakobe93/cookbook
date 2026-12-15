@@ -297,3 +297,52 @@ src 2 Cookin Mamas | https://2cookinmamas.com/strawberry-mint-spa-water/
 src Pickled Plum | https://pickledplum.com/strawberry-detox-water/
 ok  Amounts and method follow 2 Cookin Mamas (12 sliced strawberries and 1/4 cup mint in a half gallon of filtered water, covered and refrigerated at least 3 to 4 hours, topped up with water for 2 to 3 days)
 ok  Pickled Plum uses 5 strawberries, half an orange and 6 torn mint leaves in 1.5 litres, infused in the fridge 2 to 4 hours or overnight, keeps 2 days with the fruit in; we added its optional orange and kept to 2 days
+
+# kinderpunsch
+src The Daring Gourmet | https://www.daringgourmet.com/kinderpunsch-german-non-alcoholic-spiced-punch/
+src Dinner at the Zoo | https://www.dinneratthezoo.com/kinderpunsch
+ok  Amounts and method follow The Daring Gourmet (2 cups each apple juice, orange juice and water, 1/2 cup cherry juice, 2 cinnamon sticks, 10 cloves, 2 star anise; boiled, covered and simmered 15 minutes, then 5 hibiscus tea bags steeped 10 minutes; honey to taste; serves 6)
+ok  Dinner at the Zoo uses the same spices and hibiscus tea, simmered 15 minutes and steeped 10, with more cherry juice and 1/2 cup sugar for 10 servings; we gave a set 3 tbsp of honey or sugar (between "to taste" and their ratio) and took its 5-day fridge life
+
+# peruvian-hot-chocolate
+src Peru Delights | https://perudelights.com/christmas-hot-chocolate/
+src Eat Peru | https://www.eatperu.com/peruvian-hot-chocolate/
+ok  Follows Peru Delights (3 cups water simmered 10 minutes with 2 cinnamon sticks and 4 cloves, 4 oz semi-sweet chocolate melted in, 1 can evaporated milk, sugar to taste, 2 tsp vanilla, 1/2 tsp nutmeg; serves 4); we used a Canadian 370 ml can and gave 2 tbsp sugar as a starting amount
+ok  Eat Peru also simmers cinnamon and cloves in water at least 10 minutes and adds evaporated milk with only a pinch of nutmeg, so we cut the nutmeg to 1/4 tsp; it also says not to let it boil
+
+# salted-caramel-hot-chocolate
+src SugarHero | https://www.sugarhero.com/salted-caramel-hot-chocolate
+src Bigger Bolder Baking | https://www.biggerbolderbaking.com/salted-caramel-hot-chocolate/
+ok  Halved from SugarHero (1 1/2 cups sugar rubbed with 1/4 tsp lemon juice, cooked dry to medium amber, 4 1/2 cups room-temperature milk poured in slowly and heated to a simmer without boiling, 8 oz milk chocolate, 2 oz dark chocolate, a big pinch of salt; 8 servings, keeps a week in the fridge)
+ok  Bigger Bolder Baking melts 4 oz bittersweet chocolate and 2 tbsp salted caramel sauce into 1 cup milk per mug and brings it just to a simmer, a richer cup with the same method of heating to a simmer only
+ok  Added the warning to stand back when the milk goes in, since hot caramel spits
+
+# dutch-anise-milk-anijsmelk
+src The Dutch Table | https://www.thedutchtable.com/2012/01/anijsmelk.html
+src Food.com | https://www.food.com/recipe/anise-milk-anijsmelk-159203
+ok  Method follows The Dutch Table (1 cup milk with 1 heaping tsp aniseed, brought to a slow boil, simmered about 5 minutes, strained and sweetened to taste)
+ok  Food.com uses only 1 tsp crushed aniseed and 1 tbsp sugar per quart of milk, heated just to boiling; we went between the two at 1 tbsp aniseed and 2 tbsp sugar for 4 cups, and took its tip to crush the seeds
+
+# cuban-coffee-cafe-cubano
+src Homegrounds | https://www.homegrounds.co/how-to-make-cuban-coffee/
+src A Sassy Spoon | https://asassyspoon.com/how-to-make-cuban-coffee/
+ok  Follows Homegrounds (25 g fine dark-roast coffee in a 6-cup moka pot filled to just below the valve, medium-low heat, off at the gurgle; 1/4 cup sugar beaten with about 1 tbsp of the first coffee into espuma; 4 small servings)
+ok  A Sassy Spoon matches: 4 tbsp sugar for a 6-cup moka pot, the first strong drops beaten into a thick pale foam, the rest stirred in and served in espresso cups right away
+
+# teh-tarik-malaysian-pulled-tea
+src Authentic Food Quest | https://authenticfoodquest.com/teh-tarik-recipe-malaysian-pulled-tea/
+src Wandercooks | https://www.wandercooks.com/ridiculously-fun-malaysian-teh-tarik/
+ok  Method follows Authentic Food Quest (3 tsp Ceylon tea per cup of boiling water steeped about 3 minutes, condensed milk stirred in, poured between two mugs 3 to 4 times, raising the height, finished with a pinch of salt)
+ok  The two disagree on sweetness: Authentic Food Quest uses 2 tsp condensed milk per cup, Wandercooks 2 tbsp per 250 ml with half the tea; we went between at 1 1/2 tbsp per cup with Authentic Food Quest's stronger tea
+
+# kashmiri-pink-chai-noon-chai
+src My Ginger Garlic Kitchen | https://www.mygingergarlickitchen.com/kashmiri-pink-chai-noon-chai-video-recipe/
+src Archana's Kitchen | https://archanaskitchen.com/kashmiri-noon-chai-recipe-pink-tea
+ok  Method doubled from My Ginger Garlic Kitchen (1 cup water with the tea, cardamom and 1/8 tsp baking soda boiled with ladling and reduced by half, 1 cup ice-cold water added and aerated 30 seconds, boiled 3-4 minutes, sugar and salt boiled 5 minutes, 1 cup milk boiled 3-4 minutes; serves 2; the base keeps 2 days before the milk goes in)
+ok  Archana's Kitchen uses 2 tsp green tea, 1/3 tsp baking soda, 1/2 tsp salt and 2 cups each water and milk for 4; we used 2 tbsp tea (less than My Ginger Garlic Kitchen's 3 tbsp for 4) and 1/4 tsp salt, between the two
+
+# hojicha-latte
+src Just One Cookbook | https://www.justonecookbook.com/hojicha-latte/
+src Wandercooks | https://www.wandercooks.com/hojicha-latte/
+ok  Doubled from Just One Cookbook (1 1/2 tsp hojicha powder and optional 1/2 tsp sugar whisked with 2 tbsp 80°C water, 3/4 cup milk heated to about 65°C and frothed, poured over the tea, per serving)
+ok  Wandercooks uses 1 tsp powder (or 2 tsp leaves) with 1/4 cup water and 3/4 cup warm milk and also recommends 80°C water to avoid bitterness, so our stronger cup follows Just One Cookbook

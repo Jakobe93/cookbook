@@ -398,7 +398,7 @@ seaweed sheet|nori sheet|roasted seaweed|^nori | 2499 | each=3
 gummy worm|gummy bear|gummies | 4174 | each=4
 applesauce | 1700
 chocolate syrup|fudge sauce|chocolate sauce | 2866
-matcha | 2910
+matcha|hojicha | 2910
 jicama | 2285 | each=400
 canned chili|chili with bean|chili con carne | 4963
 amaretti | 3822 | each=8
@@ -465,3 +465,4 @@ açaí|acai purée|acai puree | 1705 | each=100
 dragon fruit|pitaya | 1585
 caramel sauce|caramel topping|salted caramel sauce|dulce caramel | 4143 | use=0.8
 roasted barley tea|barley tea grain|chrysanthemum flower|dried hawthorn|smoked plum|wumei | 0
+ice-cold water|cold water|aniseed|anise seed | 0

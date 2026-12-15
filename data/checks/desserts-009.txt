@@ -4,3 +4,51 @@ src Ricardo | https://ricardocuisine.com/en/recipes/8947-galette-des-rois-the-be
 src Pardon Your French | https://www.pardonyourfrench.com/galette-des-rois/
 ok  Follows Ricardo (2 tbsp cornstarch, 1/2 cup sugar split, 1 egg, 1/2 cup milk, 1 tsp vanilla boiled 1 minute; 1/2 cup butter and 3/4 cup ground almonds; two 25 cm circles 5 mm thick, frozen 30 minutes; 190°C on the bottom rack for 45 minutes, cooled 1 hour). Ricardo's 2 tbsp dark rum is left out; the frangipane works without it
 ok  Ricardo calls for 1 kg pastry; two 25 cm circles at 5 mm use about 800 g, the size of two grocery boxes. Pardon Your French also bakes at 190°C (30 minutes, smaller 24 cm rounds), uses a whole almond as the fève and keeps its frangipane up to 3 days
+
+# cookies-and-cream-cupcakes
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/cookies-cream-oreo-cupcakes/
+src Taste of Home | https://www.tasteofhome.com/recipes/oreo-cupcakes-with-cookies-and-cream-frosting/
+ok  Cupcakes follow Sally's (1 3/4 cups cake flour, 3/4 tsp baking powder, 1/4 tsp soda, 1/2 cup butter, 1 cup sugar, 3 egg whites, 1/2 cup each sour cream and milk, 12 chopped Oreos; 16-17 cupcakes at 175°C for 19-22 minutes, 20 minutes in the pan); Taste of Home's are similar with whole eggs and 20 crushed Oreos for 24, 20-22 minutes at 175°C
+ok  Frosting is Taste of Home's cookies-and-cream buttercream (1 cup butter, 3 cups icing sugar, 2 tbsp milk, 1 tsp vanilla, 1 1/2 cups fine crumbs) instead of Sally's two-tone vanilla and chocolate swirl; Sally's says to keep them in the fridge up to 3 days
+
+# salted-caramel-cupcakes
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/triple-salted-caramel-cupcakes/
+src Taste of Home | https://www.tasteofhome.com/recipes/salted-caramel-cupcakes
+ok  Amounts follow Sally's (1 1/2 cups flour, 3/4 tsp baking powder, 1 cup dark brown and 1/2 cup white sugar, 1/2 cup butter, 2 eggs, 1/2 cup milk; 12 cupcakes at 175°C for 22-23 minutes; frosting of 1/2 cup butter and 1 cup brown sugar boiled with 3 tbsp cream to 110°C, then 2 cups icing sugar and 2 tbsp more cream)
+ok  Taste of Home's brown sugar cupcake is nearly the same (1 1/4 cups flour, 3/4 tsp baking powder, 1/2 cup butter, 3/4 cup sugars, 2 eggs, 1/2 cup milk; 10 cupcakes at 175°C for 18-22 minutes) but tops it with caramel whipped cream; we keep Sally's caramel frosting, which holds at room temperature for a day and in the fridge up to 5
+
+# raspberry-cream-cheese-coffee-cake
+src Taste of Home | https://www.tasteofhome.com/recipes/raspberry-cream-cheese-coffee-cake
+src Melissa's Southern Style Kitchen | https://www.melissassouthernstylekitchen.com/raspberry-cream-cheese-coffee-cake/
+ok  Amounts follow Taste of Home (2 1/2 cups flour, 3/4 cup sugar, 3/4 cup cold butter, 1 cup crumbs reserved; 1/2 tsp each baking powder and soda, 3/4 cup sour cream, 1 egg, 1 tsp almond extract; 8 oz cream cheese, 1/4 cup sugar, 1 egg; 1/2 cup jam and 1/2 cup sliced almonds; 23 cm springform at 175°C for 55-60 minutes, 15 minutes before unmoulding)
+ok  Melissa's is the same cake with 2 1/4 cups flour in a 24-25 cm pan, 45-55 minutes at 175°C until set when shaken; we use a 250 g Canadian brick of cream cheese for the 8 oz (227 g) and keep it in the fridge as both say
+
+# strawberry-poke-cake
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/3709-strawberry-poke-cake
+src Beyond Frosting | https://beyondfrosting.com/strawberry-jello-poke-cake/
+ok  Amounts follow America's Test Kitchen (12 tbsp butter, 2 1/4 cups flour, 4 tsp baking powder, 1 tsp salt, 1 cup milk, 6 egg whites, 1 3/4 cups sugar; 23 x 33 cm at 175°C about 35 minutes; 4 cups frozen berries, 3 simmered 10 minutes with 2 tbsp sugar, orange juice and 1/2 cup water, 2 tbsp strawberry gelatin, 50 holes, chilled 3 hours to 2 days, 2 cups cream)
+ok  Beyond Frosting bakes a scratch white cake in the same pan at 175°C for 28-32 minutes, pours over a 3 oz box of strawberry Jell-O in 3/4 cup hot water, chills until set and tops with 1 1/2 cups whipped cream; keeps 3 days in the fridge. Not tagged Vegetarian because jelly powder contains gelatin
+
+# cranberry-upside-down-cake
+src Brown Eyed Baker | https://www.browneyedbaker.com/cranberry-upside-down-cake-recipe/
+src David Lebovitz | https://www.davidlebovitz.com/cranberry-upside-down-cake-recipe/
+ok  Amounts follow Brown Eyed Baker (1 1/4 cups flour, 1 1/2 tsp baking powder, 1/4 tsp salt, 8 tbsp butter with 2 for the pan, 1 cup sugar split between topping and batter, 1/2 tsp cinnamon and 1/4 tsp allspice, 1 3/4 cups/175 g cranberries, 1 egg, 1/2 cup milk; 20 cm pan at 175°C for 30-35 minutes, 20 minutes before turning out; stored at room temperature)
+ok  David Lebovitz bakes a bigger version in a 23-25 cm skillet (3 cups cranberries over melted butter and brown sugar, 2 eggs, cornmeal in the batter) at 175°C for about 50 minutes, resting 10 minutes before flipping, and says it is best the day it is made
+
+# no-bake-cheesecake
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/no-bake-cheesecake/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/no-bake-cheesecake.html
+ok  Amounts follow Sally's (2 cups graham crumbs, 1/3 cup brown sugar, 1/2 cup butter, frozen 10-20 minutes; 1 1/4 cups cream whipped stiff, 24 oz/680 g cream cheese, 1/2 cup sugar, 2 tbsp icing sugar, 1/4 cup sour cream, 2 tsp lemon juice, 1 tsp vanilla; chilled 6-8 hours or overnight, up to 2 days; keeps 5 days, freezes 3 months)
+ok  Once Upon a Chef uses the same method with a Biscoff crust, 1 1/4 cups cream, 16 oz cream cheese, 3/4 cup sugar and 1 tbsp lemon juice in a 23 cm springform, chilled at least 6 hours; we list the full 8 hours as Sally's recommends for clean slices
+
+# mini-cheesecakes
+src I Heart Naptime | https://www.iheartnaptime.net/mini-cheesecakes
+src Spend With Pennies | https://www.spendwithpennies.com/mini-cheesecakes/
+ok  Amounts follow I Heart Naptime (16 oz cream cheese, 3/4 cup sugar, 2 eggs, 1 tsp vanilla, optional lemon juice, 24 Nilla wafers, 2 per cup; 12 cups at 190°C for 15-18 minutes until a toothpick comes out clean, cooled, then chilled at least 30 minutes; keeps 3-5 days, freezes about a month); we use 450 g, a little less than two 250 g Canadian bricks
+ok  Spend With Pennies makes 18 minis from 8 oz cream cheese, 1/3 cup icing sugar, 2 tsp lemon juice and 1 egg on a wafer-crumb base at 175°C for about 15 minutes until set, topped with pie filling or berries; keeps 4 days in the fridge
+
+# lemon-cake-roll
+src Crazy for Crust | https://www.crazyforcrust.com/lemon-cake-roll/
+src Salt & Baker | https://saltandbaker.com/lemon-swiss-roll
+ok  Amounts follow Crazy for Crust (3 eggs, 3/4 cup sugar, 2 tbsp lemon juice and zest, 1/4 tsp salt, 1 tsp baking powder, 3/4 cup flour; 25 x 38 cm pan at 175°C for 9-11 minutes, rolled hot in a sugared towel and cooled an hour; 1 cup cream, 3 tbsp icing sugar, 1/2 cup lemon curd; chilled at least an hour)
+ok  Salt & Baker uses 4 eggs, 2/3 cup sugar and 3/4 cup cake flour in the same pan at 175°C for 10-12 minutes, rolls it hot in a towel, fills with mascarpone cream and 1/2 cup lemon curd and chills 30-60 minutes; keeps 3 days. Both link to a separate curd recipe, so we use store-bought (already cooked) lemon curd
