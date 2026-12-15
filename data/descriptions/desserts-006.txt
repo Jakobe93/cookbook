@@ -3,3 +3,15 @@ raspberry-sorbet | A bright, intensely fruity raspberry sorbet, strained silky-s
 lemon-pudding-cake | A light lemon sponge that bakes over its own silky lemon sauce. Also called lemon delicious.
 
 caramel-pecan-sticky-buns | Soft, rich buns rolled with brown sugar and pecans, baked over honey caramel and flipped so it drips down the sides.
+
+buttermilk-pie | A silky, tangy custard pie with a lightly caramelized top. A simple Southern classic.
+
+apple-brown-betty | Tender spiced apples layered with a buttery brown sugar crumb and baked until golden. An old-fashioned cousin of apple crisp.
+
+cookies-and-cream-ice-cream-no-churn | Creamy no-churn vanilla ice cream loaded with chunks of chocolate sandwich cookies. No machine needed.
+
+peanut-butter-fudge | Smooth, rich old-fashioned fudge with a big peanut butter flavour, made on the stove in minutes.
+
+marble-bundt-cake | A tall, tender vanilla Bundt swirled with rich chocolate and soaked with a buttery glaze.
+
+hot-fudge-pudding-cake | A fudgy chocolate cake that bakes over its own hot fudge sauce. Pour water on top, and the oven does the magic.

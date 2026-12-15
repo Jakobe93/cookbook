@@ -16,3 +16,39 @@ src Once Upon a Chef | https://www.onceuponachef.com/recipes/sticky-buns.html
 src Mel's Kitchen Cafe | https://melskitchencafe.com/caramel-pecan-sticky-buns/
 ok  Dough, honey caramel and timing follow Once Upon a Chef (8 buns in a 23 cm pan, 2-hour rise, 3+ hours chilled, 40-45 minutes at 175°C); Mel's Kitchen Cafe uses a milk dough and a brown sugar, corn syrup and cream caramel for 12 buns
 ok  Caramel and pecans in the pan, buns rolled with brown sugar and pecans, proofed until puffy and flipped hot, matches both
+
+# buttermilk-pie
+src Preppy Kitchen | https://preppykitchen.com/buttermilk-pie/
+src Live Well Bake Often | https://www.livewellbakeoften.com/buttermilk-pie/
+ok  Filling follows Preppy Kitchen (1 1/3 cups sugar, 3 eggs, 3 tbsp flour, 1 cup buttermilk, 1/2 cup butter, lemon and vanilla); Live Well Bake Often matches with 1 1/2 cups sugar and 2 tbsp flour
+ok  175°C for 40 to 50 minutes until just a slight jiggle, then cooled completely, matches both (Live Well Bake Often blind-bakes the crust first)
+
+# apple-brown-betty
+src The Recipe Critic | https://therecipecritic.com/apple-brown-betty/
+src A Spicy Perspective | https://www.aspicyperspective.com/apple-brown-betty-old-fashioned-crumble/
+ok  Layered apples and spiced flour-sugar-butter crumb follow The Recipe Critic (4 cups apples, 1 cup flour, 1 cup sugar, 3/4 cup butter, 190°C for 40-50 minutes); A Spicy Perspective makes a 9 x 13 version with 14 cups apples and 1 cup butter baked 60 minutes at 175°C
+ok  Covering with foil if the top browns before the apples are tender comes from A Spicy Perspective
+
+# cookies-and-cream-ice-cream-no-churn
+src Sugar Spun Run | https://sugarspunrun.com/wprm_print/cookies-and-cream-ice-cream-no-eggs-no-churn
+src Bigger Bolder Baking | https://www.biggerbolderbaking.com/cookies-cream-ice-cream-no-machine/
+ok  A can of condensed milk folded into 2 1/4 cups whipped cream with 18 cookies follows Sugar Spun Run; Bigger Bolder Baking uses the same can with 2 cups cream
+ok  Freezing at least 6 hours, ideally overnight, matches both
+
+# peanut-butter-fudge
+src Beyond Frosting | https://beyondfrosting.com/classic-peanut-butter-fudge/
+src The View from Great Island | https://theviewfromgreatisland.com/perfect-peanut-butter-fudge/
+ok  Sugar, evaporated milk and butter boiled 5 minutes, then peanut butter and vanilla stirred in, follows Beyond Frosting (2 cups sugar, 2/3 cup milk, 1 1/4 cups peanut butter, 23 cm pan); The View from Great Island makes a no-boil version with butter, 1 cup peanut butter and icing sugar
+ok  Both say to use regular peanut butter rather than natural, and to set at least 2 hours before cutting
+
+# marble-bundt-cake
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/marble-cake.html
+src Taste of Home | https://www.tasteofhome.com/recipes/marvelous-marble-cake/
+ok  Batter, chocolate mixture and glaze follow Once Upon a Chef (3 cups flour, 2 cups sugar, 1 cup butter, 4 eggs, buttermilk; 165°C for 60-70 minutes); Taste of Home makes a marble layer cake with sour cream and 2 1/4 cups flour
+ok  Plain batter divided, part mixed with melted chocolate and spooned back in for the swirl, matches both (Taste of Home sets aside 2 cups batter for chocolate)
+
+# hot-fudge-pudding-cake
+src Hershey's | https://www.hersheyland.com/recipes/hot-fudge-pudding-cake.html
+src Brown Eyed Baker | https://www.browneyedbaker.com/hot-fudge-pudding-cake-recipe/
+ok  Batter follows Hershey's (1 cup flour, 3/4 cup sugar, 2 tsp baking powder, milk and melted butter) with Brown Eyed Baker's 2 tbsp cocoa in the batter and 1/4 cup in the topping (Hershey's uses 1/4 cup in each)
+ok  Brown sugar and cocoa over the batter, 1 1/4 to 1 1/2 cups hot water poured on unstirred, baked about 40 minutes at 175°C, matches both
