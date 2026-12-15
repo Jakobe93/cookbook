@@ -203,10 +203,10 @@ peanut | 3362
 pine nut|hazelnut|macadamia | 2582
 sesame seed | 2521
 pumpkin seed|pepita | 2516
-sunflower seed | 2526
+sunflower seed | 2526 | ml=0.59
 chia seed|^chia | 2511
 flaxseed|ground flax|flax seed | 4528
-hemp heart|hemp seed | 2526
+hemp heart|hemp seed | 2526 | ml=0.59
 // Beans, lentils, soy
 ^chickpea|garbanzo | 3279 | can=0.95
 black bean | 502451 | can=0.95
@@ -470,3 +470,4 @@ lemonade concentrate|limeade concentrate | 2892
 chocolate cake mix|devil's food cake mix | 3757
 wafer paper|rice paper sheet | 0
 water chestnut | 2275 | each=12
+grated coconut|fresh coconut|frozen grated coconut | 2558 | ml=0.45

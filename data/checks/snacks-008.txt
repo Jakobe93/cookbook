@@ -1,0 +1,7 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# coconut-chutney
+src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/?p=7868
+src Veg Recipes of India | https://vegrecipesofindia.com/coconut-chutney-recipe-coconut-chutney
+ok  Follows Indian Healthy Recipes (3/4 cup coconut, 1 1/2-2 tbsp fried gram, garlic or ginger, 1-2 green chilies, 1/3 tsp salt, cumin, 1/4-1/3 cup water; tempered with 1 tsp oil, mustard seeds, urad dal, dried red chili, curry leaves and hing), scaled up to 1 cup coconut; we leave out its cumin seeds, as Veg Recipes of India does in the ground chutney
+ok  Veg Recipes of India grinds 1/2 cup coconut with 2 tbsp roasted chana dal, 1-2 green chilies, 1/2 inch ginger and 3-4 tbsp water, and tempers 1/2 tsp each mustard seeds and urad dal with curry leaves, red chili and hing in 1/2 tbsp oil, as ours does
+ok  Storage: Indian Healthy Recipes says up to 2 days in the fridge, Veg Recipes of India within a day; we say eat it within 1 day

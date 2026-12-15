@@ -106,3 +106,17 @@ paneer-tikka-skewers | keeps 2 ; window 1-24h @1-3: Marinate the paneer in the f
 marinated-cheese | keeps 3 ; window 8-48h @1-3: Assemble the cheese and marinate in the fridge
 
 chinese-tea-eggs | keeps 4 ; window 24-72h @1-5: Cook the eggs and steep them in the fridge
+
+chili-crisp | keeps 30 ; freezes 3 ; ahead 7 @1-5: Make the chili crisp, which tastes best after a day
+
+sambal-oelek-indonesian-chili-paste | keeps 14 ; freezes 6 ; ahead 7 @1-3: Make the sambal
+
+dukkah-with-bread-and-olive-oil | keeps 14 ; freezes 6 ; ahead 7 @1-4: Make the dukkah and keep it in a sealed jar
+
+shito-ghanaian-hot-pepper-sauce | keeps 30 ; ahead 7 @1-5: Make the shito
+
+sunflower-seed-butter | keeps 42 ; freezes 3 ; ahead 7 @1-4: Make the seed butter
+
+cinnamon-honey-butter | keeps 14 ; freezes 3 ; ahead 7 @1-4: Make the butter and refrigerate
+
+tomato-jam | keeps 10 ; freezes 6 ; ahead 7 @1-4: Make the jam

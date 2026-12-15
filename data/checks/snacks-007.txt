@@ -338,3 +338,50 @@ src Red House Spice | https://redhousespice.com/tea-eggs/
 ok  Amounts and method follow Omnivore's Cookbook (12 eggs; 4 tbsp light and 2 tbsp dark soy sauce, 2 bay leaves, 1 tsp Sichuan peppercorns, star anise, cinnamon, 2 tsp sugar, 1 tsp salt, 2 tea bags, 2 1/2 cups water simmered 10 minutes and cooled; 10 minutes for hard-boiled plus 1 for fridge-cold eggs; cracked and marinated about 24 hours; keeps 4 to 5 days in the fridge)
 ok  Red House Spice uses the same spices with 2 tbsp dark and 1 tbsp light soy sauce for 8 eggs, simmers the marinade 3 minutes and steeps cracked eggs 12 to 24 hours; its optional teaspoon of Shaoxing wine is left out, as the dish works without it
 fix Eggs are hard-cooked and steeped only in the fridge, per Health Canada; Omnivore's Cookbook also offers soft and medium yolks, and Red House Spice cooks 7 to 8 minutes and allows up to 12 hours' steeping at room temperature
+
+# chili-crisp
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/chili-crisp
+src RecipeTin Eats | https://www.recipetineats.com/our-easy-chilli-crisp-recipe/
+ok  Method follows Chili Pepper Madness (1 1/2 cups oil, 1 shallot, 10 garlic cloves, 2 serranos, 1 tsp peppercorns and optional cinnamon and star anise fried on medium-low 20-30 minutes, strained over 1/4 cup chili flakes, 1 tbsp smoked paprika, 1 tbsp soy sauce and 1 tsp sugar, crispy bits stirred back in); RecipeTin Eats also strains spiced oil over chili flakes, smoked paprika, sesame seeds and soy sauce and uses Sichuan pepper, star anise and cinnamon, as ours does
+ok  Pouring temperature: Chili Pepper Madness's card cools the oil 2-3 minutes, though its notes suggest 175-190°C (350-375°F); RecipeTin Eats says not to go over 160°C (320°F) or the sesame and flakes scorch, so we follow the card and RecipeTin and pour at about 160°C
+fix Kept 1 month in the fridge rather than Chili Pepper Madness's 2-3 months (RecipeTin Eats, which uses store-bought fried garlic and shallots, says 6-8 weeks), to be cautious with fresh garlic fried at home and stored in oil; always keep it refrigerated
+
+# sambal-oelek-indonesian-chili-paste
+src Chili Pepper Madness | https://www.chilipeppermadness.com/chili-pepper-recipes/sauces/sambal-oelek-recipe
+src Leite's Culinaria | https://leitesculinaria.com/288574/recipes-sambal-oelek-indonesian-chile-paste.html
+ok  Chili Pepper Madness grinds 1 lb red chilies with 2 tbsp rice vinegar, 1 tbsp salt and optional garlic and lime juice to a coarse paste; ours is half that batch with both vinegar and lime. Leite's Culinaria uses 2 1/2 oz chilies with only 1/8 tsp salt, 1 tbsp lime juice and a pinch of sugar, so we use 1 tsp salt, between the two, and taste
+ok  Storage: Chili Pepper Madness says 2-3 months in the fridge and 6 months frozen, Leite's says up to 1 week; we say 2 weeks in the fridge, freeze for longer
+
+# dukkah-with-bread-and-olive-oil
+src RecipeTin Eats | https://www.recipetineats.com/dukkah/
+src The Mediterranean Dish | https://www.themediterraneandish.com/dukkah-recipe
+ok  Method follows RecipeTin Eats (nuts roasted 5 minutes at 180°C (350°F), seeds added for 3 minutes more, cooled 15 minutes, pulsed coarse with cumin, coriander, cayenne and salt); its batch is 1/4 cup hazelnuts, 1 1/2 tbsp almonds, 2 tbsp each pistachios and sesame, 1 1/2 tsp fennel and 1/2 tsp each cumin and coriander, which we double
+ok  The Mediterranean Dish uses almost the same doubled amounts (1/2 cup hazelnuts, 3 tbsp almonds and pistachios, 4 tbsp sesame, 1 tbsp fennel, 1 tsp cumin and coriander, 1/2 tsp cayenne), toasted in a dry pan, and serves it with olive oil and bread the same way
+ok  Both say about 2 weeks in a sealed jar; RecipeTin Eats says 2 months in the fridge and 6 months frozen
+
+# shito-ghanaian-hot-pepper-sauce
+src The Splendid Table | https://www.splendidtable.org/recipes/shito-hot-pepper-sauce
+src Afrifood Network | https://afrifoodnetwork.com/recipes/soup-stew-recipes/shito-black-pepper-sauce/
+ok  Amounts and method follow The Splendid Table (Zoe Adjonyoh): 500 ml oil, 3 red onions, 3 garlic cloves, grated ginger, 5-6 tbsp tomato paste, 100 ml chicken stock, 125 g chili powder, 50 g each shrimp and smoked fish powder, cooked low 30-40 minutes until very dark brown with the oil on top; we use her 2 tbsp chili flake option in place of fresh kpakpo shito chilies and leave out her optional ground guinea peppers and thyme
+ok  Afrifood Network makes the same sauce from onion and ginger fried in oil, powdered pepper, ground smoked herring and smoked shrimp and a stock cube, cooked until it darkens and the oil separates, as ours does
+ok  Kept 1 month in the fridge under a layer of oil, per The Splendid Table (Afrifood Network keeps it at room temperature; we keep it cold)
+
+# sunflower-seed-butter
+src Alphafoodie | https://www.alphafoodie.com/homemade-sunflower-seed-butter/
+src Oh She Glows | https://ohsheglows.com/back-to-school-luxurious-homemade-sunflower-seed-butter/
+ok  Method follows Alphafoodie (seeds roasted at 165°C (330°F) about 8 minutes, cooled, blended 12-15 minutes in 2-3 minute bursts, about 1 tbsp oil only if it stalls, flavourings added last); we use 3 cups seeds like Oh She Glows, which roasts at 163°C (325°F) for 9-12 minutes and processes 8-15 minutes with 2 tbsp coconut oil
+ok  Sweetener: Oh She Glows adds 1/4 cup powdered coconut sugar, Alphafoodie leaves it optional; we use an optional 1 tbsp. Both warn that water or liquid sweetener makes it seize
+ok  Storage: Alphafoodie says 6 weeks in the fridge and 3-4 months frozen, Oh She Glows about 2 months; we say 6 weeks
+
+# cinnamon-honey-butter
+src Taste of Home | https://www.tasteofhome.com/recipes/honey-cinnamon-butter/print
+src Add a Pinch | https://addapinch.com/cinnamon-honey-butter-recipe/
+ok  Taste of Home beats 1 cup softened butter with 1/2 cup honey and 1 tsp cinnamon; Add a Pinch creams 1/2 cup salted butter with 2 tbsp honey and 1/2 tsp cinnamon (1/4 cup honey per cup of butter). We use Taste of Home's butter and cinnamon with 1/3 cup honey, between the two
+ok  Both keep it covered in the fridge and Add a Pinch freezes it rolled in a log; neither gives a time, so we say 2 weeks in the fridge and 3 months frozen
+
+# tomato-jam
+src Spend With Pennies | https://www.spendwithpennies.com/tomato-jam/
+src Food in Jars | https://foodinjars.com/recipe/tomato-jam/
+ok  Follows Spend With Pennies (1 1/2 lb tomatoes, 1/3 cup sugar or honey, 2 tbsp cider vinegar, 1/3 cup water, optional jalapeño, 1/2 tsp salt, 1/4 tsp cinnamon, 1/8 tsp cumin, boiled then simmered 60-70 minutes)
+ok  Food in Jars cooks 5 lb tomatoes with 3 1/2 cups sugar, lime juice, ginger, cinnamon, cloves and chili flakes for 1-1 1/2 hours to a thick jam (about 1 cup sugar for our amount of tomatoes); we add its ginger and use 1/2 cup sugar, between the two
+ok  Fridge 10 days and freezer 6 months, per Spend With Pennies; not canned, since Food in Jars's water-bath version relies on far more sugar and acid
