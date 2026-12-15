@@ -94,3 +94,29 @@ gooey-butter-bars | keeps 3 ; freezes
 mars-bar-squares | keeps 5 ; freezes 2
 
 cherry-pie-bars | keeps 7 ; freezes 3
+
+blueberry-grunt | keeps 3
+
+summer-pudding | keeps 3 ; freezes 3 ; window 8-24h @1-4: Make the pudding and chill overnight
+
+peach-melba | keeps 0 ; ahead 2 @1-4: Poach the peaches and make the sauce, then keep them covered in the fridge
+
+apple-pandowdy | keeps 3 ; freezes
+
+kolaches | keeps 2 ; freezes 1 ; ahead 3 @1: Make the jam and keep it in the fridge
+
+old-fashioned-sour-cream-doughnuts | keeps 2
+
+eccles-cakes | keeps 2
+
+ricotta-zeppole | keeps 3 ; freezes 3
+
+kentucky-butter-cake | keeps 4 ; freezes 3 ; ahead 1 @1-5: Bake and glaze the cake
+
+jewish-apple-cake | keeps 4 ; freezes 3
+
+hot-milk-cake | keeps 4
+
+strawberry-cupcakes | keeps 3 ; freezes 3 ; ahead 1 @1-4: Bake the cupcakes and keep them covered
+
+banoffee-pie | keeps 3 ; ahead 7 @1: Make the dulce de leche and keep it in the fridge ; window 2-24h @3-5: Assemble the pie and chill

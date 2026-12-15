@@ -1,0 +1,18 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# fresh-strawberry-pie
+src Inspired Taste | https://inspiredtaste.net/22855/simple-strawberry-pie-recipe
+src Seasons and Suppers | https://www.seasonsandsuppers.ca/fresh-strawberry-glaze-pie/
+ok  Filling follows Inspired Taste (1 1/2 lb strawberries, 2 cups mashed and cooked about 5 minutes with 2/3-3/4 cup sugar, 1/4 cup cornstarch, vanilla, almond, lemon juice and salt; the rest folded in; shell blind-baked at 200°C until golden; chilled at least 2 hours); we used a store-bought shell, which Seasons and Suppers allows, and skipped Inspired Taste's egg wash
+ok  Seasons and Suppers cooks 1 cup crushed berries with 2/3 cup sugar, 3 tbsp cornstarch and 3/4 cup water, pours it over 1 quart whole berries and chills 1-2 hours; both say it is best the day it is made
+
+# treacle-tart
+src delicious. magazine | https://www.deliciousmagazine.co.uk/recipes/classic-treacle-tart/
+src National Trust | https://www.nationaltrust.org.uk/discover/food/recipes/cakes-bakes-desserts/treacle-tart
+ok  Amounts follow delicious. (225 g flour with 65 g each butter and lard; 175 g breadcrumbs, 725 g golden syrup, lemon zest and 1 1/2 tbsp juice, 2 eggs, 3 tbsp double cream; 23 cm tin blind-baked at 200°C, filled and baked 45-50 minutes at 170°C until just set)
+ok  The National Trust uses a sweet wholemeal pastry and 300 g crumbs to 375 g golden syrup and 50 g black treacle with 1 egg, orange and stem ginger, baked 20 minutes at 160°C until set; the eggs in both are baked until the filling sets
+
+# linzer-torte
+src Joy of Baking | https://joyofbaking.com/LinzerTorte.html
+src Smitten Kitchen | https://smittenkitchen.com/2013/12/linzer-torte/
+ok  Amounts follow Joy of Baking (2 cups frozen raspberries cooked with 1/4 cup sugar "to taste"; 1 cup almonds, 1/2 cup hazelnuts, 1 1/2 cups flour, 2/3 cup sugar, 14 tbsp butter, 2 yolks; 23-25 cm pan at 175°C for 30-35 minutes; keeps about a week in the fridge); we used 1/3 cup sugar in the jam
+ok  Smitten Kitchen makes a bigger walnut version with 2 cups store-bought raspberry jam, pre-bakes the shell at 200°C for 15 minutes and bakes 45-60 minutes at 175°C; both rest it overnight before serving

@@ -285,3 +285,82 @@ src Sally's Baking Addiction | https://sallysbakingaddiction.com/cherry-pie-bars
 src Taste of Home | https://www.tasteofhome.com/recipes/cherry-bars
 ok  Amounts and method follow Sally's (1 1/2 cups flour, 1 cup plus 2 tbsp oats, 1/2 cup brown sugar, 10 tbsp melted butter; 3 1/2 cups frozen sour cherries cooked with 1/2 cup sugar and 1 1/2 tbsp cornstarch; 23 cm pan, crust baked 10 minutes then 40-50 minutes at 175°C; almond icing; 16 bars, 1 week in the fridge)
 ok  Taste of Home spreads two cans of cherry pie filling over a buttery sugar-cookie dough in a 15 x 10 inch pan and bakes at the same 175°C for 35-40 minutes until golden, with an almond glaze; both cool the bars completely before glazing
+
+# blueberry-grunt
+src Kelly Neil | https://www.kellyneil.com/nova-scotia-blueberry-grunt/
+src Flavour Network | https://www.flavournetwork.ca/recipe/east-coast-blueberry-grunt/
+ok  Amounts follow Kelly Neil (4 cups wild blueberries, 1/2 cup each water and sugar, 2 tbsp butter; 2 cups flour, 1 tbsp baking powder, 1 tbsp sugar, 1/3 cup butter, 1 cup milk; covered under parchment on low for 15 minutes; keeps 3 days)
+ok  Flavour Network also cooks it on the stovetop with 4 cups wild blueberries and 1/2 cup sugar, simmered 10 minutes, under an egg-enriched biscuit dough covered 15 to 20 minutes until set
+
+# summer-pudding
+src delicious. magazine | https://www.deliciousmagazine.co.uk/recipes/summer-pudding/
+src Tesco Real Food | https://realfood.tesco.com/recipes/british-berry-summer-pudding.html
+ok  Amounts follow delicious. (900 g redcurrants, blackcurrants and raspberries simmered 3-4 minutes with 3-5 tbsp sugar; 7-8 crustless slices of white bread in a 1 litre basin; weighted and chilled overnight; served with cream)
+ok  Tesco uses 1.05 kg mixed berries with 125 g sugar and 8 slices in a 1 litre bowl lined with plastic wrap, chilled overnight; it keeps 3 days in the fridge and freezes up to 3 months, which our prep line follows
+
+# peach-melba
+src Nigella Lawson | https://www.nigella.com/recipes/peach-melba
+src Taste of Home | https://www.tasteofhome.com/recipes/peach-melba/
+ok  Method follows Nigella (8 peaches poached 2-3 minutes a side in 750 ml water with sugar, lemon and a vanilla pod, boiled 5 minutes first; 375 g raspberries blended with 25 g icing sugar and half a lemon, sieved; peaches and sauce keep 2 days covered in the fridge)
+ok  Nigella's syrup uses 700 g sugar, Taste of Home's a light 1/2 cup sugar to 2 cups water with lemon and vanilla (halves poached 5-8 minutes); we used the middle, 1 1/2 cups sugar to 3 cups water
+
+# apple-pandowdy
+src Preppy Kitchen | https://preppykitchen.com/apple-pandowdy/
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/apple-pan-dowdy-recipe
+ok  Amounts follow Preppy Kitchen (a single crust cut in 5 cm squares; 2 1/2 lb apples cooked in 1/4 cup butter in a 25 cm skillet with 1/3 cup brown sugar, lemon and cinnamon, thickened with 3/4 cup juice and 4 tsp cornstarch; 200°C for 15 minutes, pressed down, 15 more, cooled 15)
+ok  King Arthur uses a double crust over 8 cups apples with boiled cider or maple at 220°C then 165°C, breaks the crust into the juices and cools it until just warm; it keeps 5 days in the fridge or can be frozen
+
+# kolaches
+src Seasons and Suppers | https://www.seasonsandsuppers.ca/czech-kolaches/
+src House of Yumm | https://houseofyumm.com/fruit-kolaches/
+ok  Amounts follow Seasons and Suppers (2 cups flour, 1/2 cup milk, 1 tsp yeast, an egg plus a yolk, 1/3 cup butter; 180 g fruit cooked with 1/3 cup sugar; 120 g cream cheese filling and brown sugar crumble; 8 buns, risen 1 1/2 hours and 1 hour, 175°C for 20-22 minutes; best the day made, keeps 2-3 days, freezes 1 month)
+ok  House of Yumm makes 12 from a richer 3 1/2-cup bread flour dough with store jam, cream cheese and crumb topping, risen 1 1/2-2 hours and 45 minutes and baked at 190°C for 20-23 minutes
+
+# old-fashioned-sour-cream-doughnuts
+src Handle the Heat | https://handletheheat.com/old-fashioned-sour-cream-doughnuts/
+src House of Nash Eats | https://houseofnasheats.com/old-fashioned-doughnuts/
+ok  Dough and frying follow Handle the Heat (2 1/4 cups cake flour, 1/2 cup sugar, 2 tbsp butter, 2 yolks, 1/2 cup sour cream; chilled 1 hour, rolled 1/2 inch, fried at 165°C about 2 minutes a side; corn syrup glaze set 20 minutes); its author suggests 1/4 tsp nutmeg if 1/2 tsp is too strong, which we used
+ok  House of Nash Eats matches with 2 1/2 cups cake flour, a 3-inch cutter and 165-175°C oil; its 3 cups icing sugar glaze fits the 1/3 cup hot water better than Handle the Heat's listing, so we used 3 cups
+
+# eccles-cakes
+src Tesco Real Food | https://realfood.tesco.com/recipes/eccles-cakes.html
+src Doves Farm | https://www.dovesfarm.co.uk/recipes/eccles-cakes
+ok  Amounts follow Tesco (300 g flour and 175 g frozen grated butter in a rough puff with two folds and a 30-minute chill; 25 g butter, 75 g brown sugar, 150 g currants, 50 g peel, cinnamon, allspice, nutmeg, lemon and orange; 16 rounds at 220°C for 15-20 minutes; keeps 2 days)
+ok  Doves Farm makes 6 from a smaller rough puff (100 g flour, 75 g butter, three folds) with 100 g currants, peel, cinnamon and nutmeg, sealed, slashed, brushed with egg white and sugar and baked at 220°C for 18-22 minutes
+
+# ricotta-zeppole
+src Brown Eyed Baker | https://www.browneyedbaker.com/?p=24802
+src Dinner then Dessert | https://dinnerthendessert.com/zeppole-italian-ricotta-donuts/
+ok  Amounts follow Brown Eyed Baker (1 cup flour, 1/4 cup sugar, 2 1/4 tsp baking soda, 1 cup ricotta, 2 eggs, vanilla; tablespoons fried at 190°C about 5 minutes; rolled in icing sugar or cinnamon sugar; keeps 3 days in the fridge, freezes 3 months)
+ok  Ask Chef Dennis uses the same batter with a pinch of salt and lemon zest, fried at 180-190°C for 4-5 minutes and rolled half in icing sugar and half in cinnamon sugar
+fix Leavening is 2 1/4 tsp baking powder, not baking soda: Brown Eyed Baker and Ask Chef Dennis both print baking soda, but that much soda with no acid tastes soapy, and Dinner then Dessert uses the same ratio as baking powder (1 1/2 tbsp for 2 cups flour)
+
+# kentucky-butter-cake
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/kentucky-butter-cake.html
+src Brown Eyed Baker | https://www.browneyedbaker.com/kentucky-bourbon-butter-cake/
+ok  Cake and glaze follow Once Upon a Chef (3 cups flour, 2 cups sugar, 1 cup butter, 4 eggs, 1 cup buttermilk; glaze of 5 tbsp butter, 3/4 cup sugar, 1/4 cup water, 2 tsp vanilla; 165°C for about 1 hour, half the glaze in the pan, the rest after turning out); Brown Eyed Baker uses the same cake amounts at 165°C for 45-55 minutes, creamed rather than mixed reverse-style, with a slightly bigger glaze poured over in the pan
+ok  Brown Eyed Baker's bourbon is optional (it replaces the water); we kept the water version so it is alcohol-free
+
+# jewish-apple-cake
+src Brown Eyed Baker | https://www.browneyedbaker.com/jewish-apple-cake/
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/jewish-apple-cake-24661228
+ok  Amounts follow Brown Eyed Baker (6 Granny Smith apples with 5 tbsp sugar and 1 tbsp cinnamon; 2 3/4 cups flour, 1 tbsp baking powder, 2 cups sugar, 1 cup oil, 1/4 cup orange juice, 4 eggs; 10-inch tube pan at 175°C for about 1 1/2 hours, 20 minutes in the pan); we rounded the apple sugar to 1/3 cup
+ok  Food Network Kitchen matches closely with 5 apples, 3 cups flour, 1 3/4 cups mixed sugars, 1 cup oil, 1/3 cup orange juice and 3 eggs, layered in thirds and baked 1 hour 35-45 minutes at 175°C
+
+# hot-milk-cake
+src Preppy Kitchen | https://preppykitchen.com/hot-milk-cake/
+src Sugar Spun Run | https://sugarspunrun.com/hot-milk-cake/
+ok  Amounts and method follow Preppy Kitchen (1 cup milk, 1/2 cup butter, 2 cups each flour and sugar, 2 tsp baking powder, 4 eggs; 9x13 pan at 175°C for 28-32 minutes, cooled in the pan, dusted with icing sugar)
+ok  Sugar Spun Run uses the same amounts with 3/4 tsp salt, beats the eggs for less time and bakes the 9x13 for 25-30 minutes, then adds an optional fudge frosting; we kept Preppy Kitchen's plain dusted top
+
+# strawberry-cupcakes
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/fresh-strawberry-cupcakes/
+src Live Well Bake Often | https://www.livewellbakeoften.com/strawberry-cupcakes/
+ok  Amounts follow Sally's (200 g chopped strawberries, part puréed; 2 1/3 cups cake flour, 3/4 cup butter, 1 1/2 cups sugar, 1 egg plus 2 whites, 1/2 cup each sour cream and milk; about 20 cupcakes at 175°C for 21-24 minutes; frosting of 1 cup butter, 3 1/2 cups icing sugar, 1 cup freeze-dried strawberries, 1/4 cup cream or milk)
+ok  Live Well Bake Often reduces a strawberry purée to 1/3 cup instead, with 1 1/2 cups cake flour, 1/2 cup butter and 2 eggs for 15 cupcakes at 175°C for 16-20 minutes, and uses the same freeze-dried strawberry buttercream
+
+# banoffee-pie
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/banoffee-pie
+src Natasha's Kitchen | https://natashaskitchen.com/banoffee-pie-recipe/
+ok  Amounts follow Sally's (1 1/2 cups graham crumbs, 1/4 cup sugar, 6 tbsp butter baked 15 minutes at 175°C; a 14 oz can of condensed milk baked in a water bath about 2 hours; 2 large bananas; 2 cups cream whipped with 1/4 cup sugar and vanilla; chilled 2 hours to a day)
+ok  Natasha's Kitchen uses a no-bake chocolate cookie crust with 1 cup store-bought dulce de leche, 2 bananas and 1 1/2 cups whipped cream with chocolate curls, chilled 2 hours, matching the layering

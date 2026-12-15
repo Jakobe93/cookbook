@@ -1,0 +1,6 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+fresh-strawberry-pie | keeps 2 ; ahead 1 @1: Blind-bake the crust and keep it in a bag on the counter ; window 2-8h @4-5: Fill the pie and chill
+
+treacle-tart | keeps 3 ; freezes
+
+linzer-torte | keeps 7 ; freezes ; ahead 2 @1-6: Bake the torte so the flavours meld

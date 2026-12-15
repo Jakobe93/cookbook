@@ -19,6 +19,11 @@ grape lea | 2395 | each=3
 mini bagel | 3671 | each=26
 cocktail sausage | 1185 | each=12
 almonds or manchego | 2534 | each=1.2
+whole almond|raw almond|toasted almond|sliced almond|slivered almond|^almonds?$ | 2534
+hazelnut|filbert | 2567
+pound cake|sponge cake | 3777
+potato chip|ridged potato chip|kettle chip | 4360
+pickle juice|pickle brine | 0
 cookies or granola bite|granola bite | 1222 | each=15
 cornish hen | 560 | each=450 use=0.65
 fresh egg noodle|fresh noodle|fresh pasta|fresh ramen | 4512 | use=0.75

@@ -1,0 +1,96 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# dill-pickle-dip
+src Taste of Home | https://www.tasteofhome.com/recipes/dill-pickle-dip/print/
+src Spend With Pennies | https://www.spendwithpennies.com/dill-pickle-dip/
+ok  Amounts follow Taste of Home (8 oz cream cheese, 1 cup sour cream, 1/4 cup pickle juice, 1 cup chopped pickles, 1 tsp garlic pepper; about 3 cups); Spend With Pennies uses the same 8 oz cream cheese and 1/4 cup pickle juice with 1/4 cup pickles and 1 tbsp fresh dill, which we added
+ok  Chilled at least 30 minutes and made up to 2 days ahead follows Spend With Pennies; Taste of Home serves it right away or chilled
+
+# romesco-dip
+src Cookie and Kate | https://cookieandkate.com/easy-romesco-sauce-recipe/
+src The Mediterranean Dish | https://themediterraneandish.com/romesco-sauce-recipe
+ok  Amounts follow Cookie and Kate (16 oz jar of peppers, 1/2 cup almonds, 1/4 cup sun-dried tomatoes, 2 garlic cloves, 1 tbsp sherry vinegar, 1 tsp smoked paprika, 1/2 cup olive oil; about 2 1/2 cups); The Mediterranean Dish uses 12 oz peppers with fire-roasted tomatoes, 3/4 cup toasted almonds and 1/4 cup oil, and we toast the almonds as it does
+ok  Cookie and Kate keeps it 7 to 10 days and The Mediterranean Dish 4 days, so we say 5; The Mediterranean Dish freezes it up to 6 months
+
+# sausage-cream-cheese-dip
+src Salt & Lavender | https://saltandlavender.com/sausage-dip
+src Restless Chipotle | https://www.restlesschipotle.com/rotel-sausage-dip/
+ok  Amounts and method follow Salt & Lavender (1 lb pork sausage, 1/2 onion, 1/2 tsp garlic powder, a 10 oz can of tomatoes with green chilies, 8 oz cream cheese, 1 cup cheddar; browned, then baked 10 minutes at 200°C); Restless Chipotle uses 1 lb hot sausage, the same can and 16 oz cream cheese, stirred on the stove with no bake
+ok  Both cook the sausage until no pink is left; we added Health Canada's 71°C for pork. Keeps 3 days and freezes 3 months per Restless Chipotle
+
+# crab-rangoon
+src The Kitchn | https://www.thekitchn.com/crab-rangoon-recipe-23625269
+src Jo Cooks | https://www.jocooks.com/recipes/crab-rangoon/
+ok  Filling follows The Kitchn (8 oz cream cheese, 8 to 9 oz imitation crab, 2 garlic cloves, 2 scallions, 2 tsp soy, 1 tsp each sugar and sesame oil, 1/2 tsp garlic powder, white pepper; fried at 175°C about 2 minutes a side); Jo Cooks uses 9 oz crab and 8 oz cream cheese with Worcestershire, fried at 175°C for 3 to 5 minutes
+ok  Single wrappers with 2 tsp filling, about 35, follow Jo Cooks; The Kitchn double-stacks wrappers with 1 tbsp to make 25. Both freeze them unfried and fry from frozen
+
+# shrimp-toast
+src Omnivore's Cookbook | https://omnivorescookbook.com/shrimp-toast/
+src Red House Spice | https://redhousespice.com/shrimp-toast/
+ok  Amounts and method follow Omnivore's Cookbook (1 lb shrimp, 1 egg white, 2 tsp ginger, 1 tsp garlic, 1 tsp soy and sugar, 8 slices white bread, 6 tbsp oil; pan-fried shrimp side down 2 to 3 minutes until opaque, then 1 minute on the bread); Red House Spice uses 1/2 lb shrimp on 6 slices pressed into 6 tbsp sesame seeds, pan-fried over medium
+ok  Pressing the paste into the seeds and making the paste ahead (spread only before cooking so the bread stays crisp) follow Red House Spice; the shrimp is cooked until pink and opaque all the way through, which also cooks the egg white
+
+# hush-puppies
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/hush-puppies-recipe
+src Preppy Kitchen | https://preppykitchen.com/hush-puppies/
+ok  Amounts follow King Arthur (1 cup each cornmeal and flour, 3 tbsp sugar, 1 tsp each baking powder and soda, 3/4 cup buttermilk, 1 egg, 3 tbsp grated onion, 2 tbsp oil; tablespoon portions fried 3 to 4 minutes; about 24); Preppy Kitchen uses 3/4 cup flour, 2 tbsp sugar and 1 1/2 tsp baking powder, also fried 3 to 4 minutes for 24
+ok  King Arthur fries at 185°C (365°F) and Preppy Kitchen at 175°C (350°F), so we use the middle, 180°C; King Arthur's cooked-through centre (82 to 93°C) also cooks the egg. Freezes 3 months per Preppy Kitchen
+
+# taco-crescent-ring
+src Pillsbury | https://www.pillsbury.com/recipes/taco-crescent-ring/
+src Spend With Pennies | https://spendwithpennies.com/taco-ring/
+ok  Amounts follow Pillsbury (1 lb beef, a packet of taco seasoning, 1/2 cup water, 2 cans of crescent dough in 16 triangles around a 13 cm centre; 190°C for 20 to 25 minutes; 8 servings); Spend With Pennies adds 1/2 onion and 1 1/2 cups cheddar, part on top, with a 10 cm centre and the same time and temperature
+ok  Both cook the beef until no pink remains; we added Health Canada's 71°C. Leftovers keep 3 days (Spend With Pennies says up to 4)
+
+# chocolate-fondue-platter
+src Well Plated | https://www.wellplated.com/chocolate-fondue/
+src Dinner at the Zoo | https://www.dinneratthezoo.com/chocolate-fondue
+ok  Fondue follows Well Plated (about 2/3 cup half-and-half plus a little more, 6 oz semi-sweet and 4 oz bittersweet chocolate, 1/2 tsp espresso powder and vanilla; strawberries, bananas, pineapple, pound cake and pretzels to dip); Dinner at the Zoo melts 12 oz semi-sweet in 1 cup hot cream with 1/4 tsp vanilla
+ok  Well Plated's optional liqueur is left out. Its storage (3 to 4 days in the fridge, 1 month frozen, rewarmed gently) is for the fondue, not the cut fruit
+
+# grissini-italian-breadsticks
+src 101 Cookbooks | https://www.101cookbooks.com/grissini/
+src Pretty Simple Sweet | https://prettysimplesweet.com/wprm_print/crispy-italian-breadsticks-grissini-recipe
+ok  Amounts and method follow 101 Cookbooks (2 1/2 cups bread flour, 1/2 cup whole wheat, 1 1/2 tsp salt, 1 packet instant yeast, 1/3 cup olive oil, 3/4 cup milk warmed to 115°F; rests of 15 and 30 minutes, about an hour chilled; 7 g pieces rolled pencil-thin, 175°C for 13-15 minutes; about 7 dozen)
+ok  Pretty Simple Sweet uses 380 g bread flour, water, olive oil and butter with a 1 hour rise, rolls 24 thicker sticks and bakes them at 190°C for 20-25 minutes; it keeps them airtight up to 5 days, which we used since 101 Cookbooks gives no storage time
+
+# strawberry-bread
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/glazed-strawberry-bread/
+src Spend With Pennies | https://www.spendwithpennies.com/strawberry-bread/
+ok  Amounts follow Sally's (2 cups flour, 1 egg, 3/4 cup sugar and 1/4 cup brown sugar, 3/4 cup buttermilk, 1/3 cup oil, 1 1/2 cups/230 g strawberries tossed in flour; 21 x 11 cm pan at 177°C for 55-70 minutes, tented halfway; cooled 1 hour in the pan; keeps a week in the fridge, freezes 3 months unglazed); Sally's tosses the berries in an extra tablespoon of flour, we take it from the 2 cups
+ok  Spend With Pennies creams butter with 1 1/2 cups flour, 2 eggs, half-and-half and 1 1/4 cups strawberries in a 20 x 10 cm pan, baked at 175°C for 60-70 minutes until a toothpick comes out clean, so the oven and timing agree
+
+# homemade-wheat-thins
+src Smitten Kitchen | https://smittenkitchen.com/?p=9084
+src Two Peas & Their Pod | https://www.twopeasandtheirpod.com/wprm_print/homemade-wheat-thins
+ok  Amounts and method follow Smitten Kitchen (1 1/4 cups whole wheat flour, 1 1/2 tbsp sugar, 1/2 tsp salt plus more on top, 1/4 tsp paprika, 4 tbsp butter, 1/4 cup cold water; rolled very thin, 1 1/2-inch squares pricked, 200°C for 5-7 minutes; about 3 dozen; a week airtight, freezes a couple of months)
+ok  Two Peas & Their Pod uses the same dough with 1/4 tsp vanilla, rolled to 1/16 inch and cut 1-1 1/2 inch, baked at 200°C for 5-10 minutes one sheet at a time
+
+# seed-crackers
+src Downshiftology | https://downshiftology.com/recipes/ultimate-seed-crackers/
+src Minimalist Baker | https://minimalistbaker.com/wprm_print/easy-seed-crackers-with-everything-bagel-seasoning
+ok  Amounts and method follow Downshiftology (1/2 cup pumpkin seeds pulsed, 1 cup ground flax, 1/3 cup sesame, 1/4 cup chia, 1 tsp salt, 1 1/4 cups water, optional garlic powder and thyme; rolled between parchment and scored, 100°C for 2 1/2-3 hours, rotated halfway; keeps 2 weeks)
+ok  Minimalist Baker uses sunflower, pumpkin, hemp and chia seeds with flax and boiling water, soaked 15 minutes, and bakes at 175°C for 35-45 minutes; we added a 10 minute rest from it so the mix gels before rolling, and kept Downshiftology's low, slow bake so the crackers dry without scorching
+
+# zucchini-pizza-bites
+src Spend With Pennies | https://www.spendwithpennies.com/zucchini-pizza-bites/
+src Skinnytaste | https://www.skinnytaste.com/zucchini-pizza-bites
+ok  Amounts follow Spend With Pennies (1 lb zucchini in 1/4-inch rounds, 1/2 cup pizza sauce, 1 tsp oregano, 2 cups mozzarella, 1/4 cup Parmesan, 1/2 cup mini pepperoni; 230°C for 5 minutes then broiled about 5 minutes until bubbly and golden; 8 servings)
+ok  Skinnytaste uses 1/4-inch slices seasoned with salt and pepper and part-skim mozzarella, broils the zucchini about 2 minutes a side first, then tops and broils 1-2 minutes more; we took its seasoning and lighter cheese and kept the faster bake-then-broil from Spend With Pennies
+
+# banana-oat-cookies
+src Skinnytaste | https://www.skinnytaste.com/healthy-cookies
+src Well Plated | https://www.wellplated.com/oatmeal-banana-cookies/
+ok  Amounts follow Skinnytaste (2 medium ripe bananas, 1 cup quick oats, 1/4 cup walnuts; tablespoon mounds baked at 175°C for 15 minutes; 16 cookies, freeze wrapped)
+ok  Well Plated adds flour, egg, coconut oil, brown sugar and chocolate chips to 1 cup quick oats and a mashed banana, with cinnamon, and bakes at 175°C for 10-13 minutes until set; it keeps them 4 days and freezes them 2 months, which we used; the optional cinnamon comes from it
+
+# homemade-uncrustables
+src Eating Bird Food | https://www.eatingbirdfood.com/homemade-uncrustables/
+src Weelicious | https://weelicious.com/uncrustables/
+ok  Method follows Eating Bird Food (1-2 tbsp peanut butter on one slice and 1 tbsp jam, cut with a sealer, cookie cutter or glass and crimped with a fork; 2 days in the fridge, frozen flat on a tray then bagged for up to 1 month, thawed by lunchtime in a lunchbox)
+ok  Weelicious uses 1 tbsp each of peanut butter and preserves per sandwich, jam spread on the peanut butter, fork-sealed edges, and freezes them on a sheet for an hour then bags them for up to 2 months; it also suggests sun butter, as we do
+
+# homemade-dunkaroos
+src Budget Bytes | https://www.budgetbytes.com/dunkaroos/
+src Tasting Table | https://www.tastingtable.com/686669/homemade-dunkaroos-recipe-easy-dunkaroo-dip-cookie-recipes/?mode=print
+ok  Amounts follow Budget Bytes (1/2 cup salted butter, 1/4 cup brown and 1 cup white sugar, 1 egg, 1 cup graham flour and 1 cup flour with cinnamon; rolled 1/4 inch, 2-inch cutters, 175°C for 8-10 minutes; dip of 1/2 cup butter, 2 cups icing sugar, 2 tbsp milk and sprinkles; cookies keep 3-5 days, dip a week chilled)
+ok  Tasting Table uses a plain cinnamon dough chilled 2 hours, rolled 1/8 inch and baked at 175°C for 5-7 minutes, with the same butter and icing sugar dip; we kept Budget Bytes' no-chill dough and added a short chill only if it gets soft

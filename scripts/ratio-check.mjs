@@ -15,7 +15,9 @@ const REVIEWED = new Set(['chickpea-noodle-soup', 'taco-pasta-salad', 'sopa-de-f
   // Rich but right: coconut curry with peanuts and potatoes, fried curds, wings, poutine, full sushi rolls, cheesy quesadillas.
   'massaman-beef-curry', 'fried-cheese-curds', 'cheesy-quesadilla-triangles', 'hot-wing-platter', 'homemade-maki-platter', 'poutine-bar',
   // A real milkshake: 1 1/2 cups ice cream and cookies per glass.
-  'cookies-and-cream-milkshake']);
+  'cookies-and-cream-milkshake',
+  // 46°C is the warm milk for the yeast, not the oven.
+  'grissini-italian-breadsticks']);
 const flag = (id, kind, msg) => REVIEWED.has(id) || out.push({ id, kind, msg });
 
 const toCups = (a, u) => ({ cup: a, ml: a / 250, l: a * 4, tbsp: a / 16, tsp: a / 48, g: a / 200 }[u]);

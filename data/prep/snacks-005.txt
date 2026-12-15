@@ -39,3 +39,35 @@ chocolate-chip-cookies | keeps 7 ; freezes 3 ; ahead 3 @1-2: Make the dough and 
 oatmeal-raisin-cookies | keeps 7 ; freezes 3 ; ahead 3 @1-2: Make the dough and refrigerate
 peanut-butter-cookies | keeps 7 ; freezes 3 ; ahead 3 @1-2: Make the dough and refrigerate
 keto-peanut-butter-cookies | keeps 7 ; freezes 3
+
+dill-pickle-dip | keeps 5 ; window 0.5-48h @1-3: Make the dip and chill
+
+romesco-dip | keeps 5 ; freezes 3 ; ahead 5 @1-3: Make the dip and refrigerate
+
+sausage-cream-cheese-dip | keeps 3 ; freezes 3
+
+crab-rangoon | keeps 2 ; freezes 2
+
+shrimp-toast | keeps 1 ; ahead 1 @1: Make the shrimp paste and refrigerate
+
+hush-puppies | keeps 2 ; freezes 3
+
+taco-crescent-ring | keeps 3
+
+chocolate-fondue-platter | keeps 3 ; freezes 1
+
+grissini-italian-breadsticks | keeps 5 ; ahead 3 @1-5: Bake the breadsticks and keep them airtight
+
+strawberry-bread | keeps 7 ; freezes 3
+
+homemade-wheat-thins | keeps 7 ; freezes 2
+
+seed-crackers | keeps 14 ; ahead 7 @1-5: Bake the crackers and keep them airtight
+
+zucchini-pizza-bites | keeps 0
+
+banana-oat-cookies | keeps 4 ; freezes 2
+
+homemade-uncrustables | keeps 2 ; freezes 1
+
+homemade-dunkaroos | keeps 4 ; ahead 3 @1-3: Bake the cookies and keep them airtight ; ahead 7 @4: Make the dip and chill, then let it soften 15 minutes

@@ -93,3 +93,29 @@ gooey-butter-bars | St. Louis-style bars: a buttery shortbread crust under a swe
 mars-bar-squares | A Canadian bake sale classic: chewy, crispy squares of melted Mars bars and rice cereal under a smooth chocolate top. No oven needed.
 
 cherry-pie-bars | Tart cherry pie filling between a buttery brown sugar oat crust and crumble, finished with an almond icing drizzle. All the flavour of cherry pie, easier to make and to share.
+
+blueberry-grunt | A Nova Scotia classic: fluffy steamed dumplings cooked right on top of bubbling wild blueberries in a covered pot. No oven needed.
+
+summer-pudding | An English classic: a dome of bread soaked deep purple with lightly cooked summer berries, set overnight and turned out. Serve with cream.
+
+peach-melba | Escoffier's classic: tender vanilla-poached peaches with vanilla ice cream and a bright, seedless raspberry sauce.
+
+apple-pandowdy | An old New England dessert: spiced skillet apples under a patchwork of pastry squares that get pressed into the bubbling juices halfway through baking.
+
+kolaches | Soft, buttery Czech yeast buns with a hollow filled with sweet cream cheese and fruit jam under a brown sugar crumble.
+
+old-fashioned-sour-cream-doughnuts | Craggy, cakey old-fashioned doughnuts with a tender sour cream crumb and a crackly vanilla glaze, like the coffee-shop kind.
+
+eccles-cakes | Flaky, sugar-crusted English pastries packed with spiced currants, candied peel and citrus zest. Lovely warm with a slice of cheese or a cup of tea.
+
+ricotta-zeppole | Light, fluffy Italian ricotta doughnut puffs, fried golden and rolled in icing sugar or cinnamon sugar. Ready in about half an hour.
+
+kentucky-butter-cake | A tender, buttery vanilla Bundt cake soaked through with a warm butter and sugar glaze that sets into a sweet, crackly crust.
+
+jewish-apple-cake | A tall, moist oil-based cake layered with cinnamon apples and a hint of orange. Dairy-free, so it suits any holiday table.
+
+hot-milk-cake | An old-fashioned, light and springy vanilla sponge made with hot milk and butter. Lovely plain, with berries and cream, or frosted.
+
+strawberry-cupcakes | Soft pink vanilla cupcakes studded with fresh strawberries, piled with a fluffy buttercream flavoured with freeze-dried berries.
+
+banoffee-pie | Layers of golden dulce de leche and sliced bananas in a buttery graham crust, under a cloud of whipped cream and chocolate shavings.
