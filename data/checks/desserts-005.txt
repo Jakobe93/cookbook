@@ -1,0 +1,36 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# peanut-butter-blossoms
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/peanut-butter-blossoms.html
+src Budget Bytes | https://www.budgetbytes.com/peanut-butter-blossoms/
+ok  Amounts follow Once Upon a Chef (1 1/2 cups flour, 1 cup peanut butter, 1/2 cup butter, 36 cookies); Budget Bytes uses the same flour with 1/2 cup each of butter and peanut butter
+ok  Kiss pressed in after the first bake: Once Upon a Chef bakes 8-9 minutes, adds the kiss and bakes 2 more; Budget Bytes presses frozen kisses into the hot cookies, which is why ours go in the freezer
+
+# crispy-gingersnaps
+src Handle the Heat | https://handletheheat.com/wprm_print/crispy-gingersnaps
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/gingersnaps-recipe
+ok  Butter, sugars, 1/3 cup molasses, 2 tsp baking soda, spices and 2 1/4 cups flour follow Handle the Heat; King Arthur matches with shortening, 1/3 cup molasses, 2 tsp soda and 2 1/3 cups flour
+ok  15 minutes at 175°C for crisp-through cookies follows Handle the Heat; King Arthur gives 11 minutes for chewy centres and 13 for crunchy at 190°C
+
+# rugelach
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/rugelach.html
+src Smitten Kitchen | https://smittenkitchen.com/2015/12/unfussy-rugelach/
+ok  Dough and filling follow Once Upon a Chef (2 1/2 cups flour, 1 cup butter, 8 oz cream cheese, a yolk; walnut, raisin and cinnamon-sugar filling); Smitten Kitchen uses the same butter-and-cream-cheese dough with 2 cups flour
+ok  Chilled about 2 hours and baked at 175°C until golden matches both (Once Upon a Chef 25-30 minutes; Smitten Kitchen 20-25 for sliced logs)
+
+# soft-amaretti
+src Love and Olive Oil | https://www.loveandoliveoil.com/wprm_print/soft-amaretti-cookies
+src King Arthur Baking | https://kingarthurbaking.com/recipes/amaretti-recipe
+ok  Almond flour, sugar, 2 egg whites, almond extract and an icing-sugar coat follow Love and Olive Oil (200 g almond flour, 200 g sugar); King Arthur matches with more almond flour (288 g) and part icing sugar
+ok  Baked low until cracked and just golden underneath: Love and Olive Oil 30-35 minutes at 150°C; King Arthur 25-30 at 165°C
+
+# oatmeal-cream-pies
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/homemade-little-debbie-oatmeal-creme-pies/
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/oatmeal-creme-pies/
+ok  Cookie and filling amounts follow Sally's (1 1/4 cups butter, 1 2/3 cups flour, 3 cups quick oats, a spoon of molasses; 3/4 cup butter and 3 cups icing sugar in the filling); Tastes Better From Scratch matches closely (1 cup butter, 1 3/4 cups flour, 3 cups quick oats)
+ok  Quick oats, a soft-centred bake and cooling fully before filling match both (Sally's 10-13 minutes at 190°C; Tastes Better about 10 at 175°C)
+
+# black-and-white-cookies
+src Sugar Spun Run | https://sugarspunrun.com/black-and-white-cookies-recipe
+src Saveur | https://www.saveur.com/article/recipes/black-and-white-cookies
+ok  Cake-flour batter with buttermilk and the corn-syrup icing follow Sugar Spun Run (18 cookies); Saveur's batter uses the same cake flour, butter, eggs and milk at four times the size, with a chocolate half made from the white glaze
+ok  Iced on the flat bottoms, white first and chocolate over half, matches both

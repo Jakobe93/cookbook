@@ -51,3 +51,15 @@ malasadas | keeps 1
 sufganiyot-jelly-doughnuts | keeps 1 ; ahead 1 @1: Make the dough and let it rise slowly in the fridge overnight
 pumpkin-cheesecake | keeps 5 ; freezes 2 ; window 9-72h @1-4: Bake the cheesecake and chill overnight
 raspberry-white-chocolate-blondies | keeps 4 ; freezes 3
+
+peanut-butter-blossoms | keeps 5 ; freezes
+
+crispy-gingersnaps | keeps 7 ; freezes
+
+rugelach | keeps 5 ; freezes ; ahead 2 @1-2: Make the dough and chill
+
+soft-amaretti | keeps 5 ; freezes
+
+oatmeal-cream-pies | keeps 4 ; freezes
+
+black-and-white-cookies | keeps 3
