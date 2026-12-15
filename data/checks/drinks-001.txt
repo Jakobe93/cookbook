@@ -46,3 +46,51 @@ src Salt and Baker | https://saltandbaker.com/virgin-strawberry-daiquiri
 src Unicorns in the Kitchen | https://www.unicornsinthekitchen.com/virgin-strawberry-daiquiri-recipe/
 ok  Amounts follow Salt and Baker (2 cups frozen and 1 cup fresh strawberries, 3 tbsp lime juice and 1/3 cup chilled simple syrup; one large or two small drinks); its card lists 1/4 cup each sugar and water but its method says 1/3 cup, so we use 1/4 cup, which gives about the 1/3 cup the drink needs
 ok  Unicorns in the Kitchen blends 2 cups frozen strawberries with strawberry syrup, the juice of a lime, ice and tonic water for 2, in freezer-chilled glasses as we do
+
+# white-hot-chocolate
+src Gimme Some Oven | https://www.gimmesomeoven.com/homemade-white-hot-chocolate
+src Cooking Classy | https://www.cookingclassy.com/?p=66246
+ok  Amounts follow Gimme Some Oven (4 cups milk, 8 oz white chocolate, 1 tsp vanilla, heated on medium-low to a simmer without boiling, about 5 cups); Cooking Classy also uses 4 cups milk with 6 oz white chocolate, a pinch of salt and vanilla, thickened with 4 tsp cornstarch, which we leave out
+ok  Gimme Some Oven heats the chocolate with the milk; we whisk it in off the heat as Cooking Classy does, so it cannot scorch on the bottom of the pan
+
+# hot-mulled-cranberry-punch
+src Taste of Home | https://www.tasteofhome.com/recipes/hot-cranberry-punch
+src Supergolden Bakes | https://www.supergoldenbakes.com/virgin-mulled-cranberry-punch-recipe/
+ok  Half of Taste of Home's recipe (64 oz cranberry juice, 4 cups water, 3 1/2 cups pineapple juice, 1/4 cup brown sugar, 2 cinnamon sticks, 1 tbsp each whole cloves and allspice; 18-22 servings)
+ok  Taste of Home brews it through one percolator cycle; we mull it on the stove as Supergolden Bakes does (cranberry juice, orange, cinnamon, star anise and cloves held at a very gentle simmer 5-7 minutes), giving 15 minutes so the whole spices infuse without a percolator; Supergolden also says to refrigerate leftovers and reheat
+
+# homemade-ginger-ale
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/15634-ginger-ale
+src Joy the Baker | https://joythebaker.com/2011/06/homemade-ginger-syrup-for-ginger-ale/
+ok  Syrup and drink follow America's Test Kitchen (4 oz unpeeled sliced ginger, 1 1/2 cups water, 1/2 cup each sugar and honey, pinch of salt, simmered 15 minutes, 1/4 cup lime juice, cooled 30 minutes and strained; 1/4 cup syrup to 3/4 cup seltzer; keeps 1 week chilled)
+ok  Joy the Baker makes a stronger syrup (2 cups ginger and 2 cups sugar in 6 cups water reduced to 2 cups over 1-1 1/2 hours) and uses 3 tbsp per cup of club soda with lime, the same idea at a similar ratio
+
+# italian-cream-soda
+src Salt & Baker | https://saltandbaker.com/italian-cream-soda
+src Together as Family | https://togetherasfamily.com/italian-cream-soda-recipe/
+ok  Salt & Baker uses 1/2 cup club soda, 1/4 cup syrup and 2 tbsp heavy cream per drink over half a glass of ice; Together as Family uses 8 oz sparkling water, 1 oz (2 tbsp) syrup and 1 oz cream poured on top
+ok  Both use 2 tbsp cream per drink, as we do; we took the middle for the rest, 3 tbsp syrup to 3/4 cup soda, so it is less syrupy than Salt & Baker and sweeter than Together as Family
+
+# frothy-orange-cream-shake
+src My Baking Addiction | https://www.mybakingaddiction.com/homemade-orange-julius/
+src House of Nash Eats | https://houseofnasheats.com/orange-julius-recipe/
+ok  Amounts follow My Baking Addiction (6 oz frozen concentrate, 1 cup whole milk, 1/3 cup powdered sugar, 1 1/2 tsp vanilla, 1 cup ice; serves 2); House of Nash Eats uses the same concentrate, milk and ice with 1/4 cup powdered sugar, 1 tsp vanilla and 1 cup water to serve 4, which is our thinner option
+ok  Both leave out the raw egg of the original, as we do
+
+# chocolate-milkshake
+src Insanely Good Recipes | https://insanelygoodrecipes.com/chocolate-milkshake/
+src A Beautiful Mess | https://abeautifulmess.com/how-to-make-a-milkshake/
+ok  Amounts follow Insanely Good Recipes (2 cups chocolate ice cream, 1/2 cup whole milk, 3 tbsp chocolate syrup, 1 tbsp cocoa, 1 tsp vanilla, blended just until smooth; serves 2)
+ok  A Beautiful Mess uses the same 2 cups chocolate ice cream to 1/2 cup milk (for one big shake), softens the ice cream 5-10 minutes, blends on low, adds no ice and chills the glass, as we do
+
+# vietnamese-iced-coffee
+src The Woks of Life | https://thewoksoflife.com/how-to-make-vietnamese-coffee/
+src Saveur | https://www.saveur.com/vietnamese-iced-coffee-ca-phe-sua-da-recipe
+ok  Amounts follow The Woks of Life (3 tbsp Vietnamese or French roast coffee, 1-3 tbsp condensed milk, 6-8 oz near-boiling water, a short bloom with 2 tbsp water, about 5 minutes to drip; French press if no phin)
+ok  Saveur uses 2 tbsp coffee, 1 tbsp condensed milk and about 1/3 cup boiling water with a 60-second bloom and 5-minute drip; we bloom 30 seconds, between Saveur's 60 and The Woks of Life's few seconds
+
+# cafe-de-olla
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/cafe-de-olla-22117335
+src Isabel Eats | https://www.isabeleats.com/cafe-de-olla/
+ok  Amounts follow Food Network Kitchen (4 cups water, 2/3 cup or 4 oz piloncillo, 2 cinnamon sticks, 1 clove, 1 star anise, 6 tbsp dark-roast coffee; spices 5 minutes at a gentle boil, coffee steeped 7 minutes covered, strained through cheesecloth; 3-4 cups)
+ok  Isabel Eats uses twice the water with 4 oz piloncillo or 1/2 cup dark brown sugar, 2 cloves and 9 tbsp coffee, steeped 6-8 minutes; we took her brown sugar swap since piloncillo can be hard to find

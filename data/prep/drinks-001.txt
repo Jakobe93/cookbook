@@ -46,3 +46,19 @@ hibiscus-iced-tea | keeps 5 ; ahead 3 @1-4: Make the tea and chill
 virgin-pina-colada | keeps 0
 
 virgin-strawberry-daiquiri | keeps 0 ; ahead 7 @1-2: Make the syrup and chill
+
+white-hot-chocolate | keeps 2
+
+hot-mulled-cranberry-punch | keeps 5 ; ahead 3 @1-3: Make the punch, chill and reheat to serve
+
+homemade-ginger-ale | keeps 7 ; ahead 7 @1-4: Make the ginger syrup and keep it in a sealed jar in the fridge
+
+italian-cream-soda | keeps 0
+
+frothy-orange-cream-shake | keeps 0
+
+chocolate-milkshake | keeps 0
+
+vietnamese-iced-coffee | keeps 0
+
+cafe-de-olla | keeps 0
