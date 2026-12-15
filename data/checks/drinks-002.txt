@@ -159,3 +159,51 @@ src Veg Recipes of India | https://www.vegrecipesofindia.com/wprm_print/masala-m
 src Whisk Affair | https://www.whiskaffair.com/masala-milk
 ok  Veg Recipes of India grinds 10 almonds, 10 cashews, 15 pistachios, 10 to 12 saffron strands and 4 cardamom pods (2 cloves optional, left out) to a semi-coarse powder, boils 3 cups milk, adds the powder, a pinch of nutmeg and 3 to 4 tbsp sugar and simmers 4 to 5 minutes
 ok  Whisk Affair uses 1/4 cup each of cashews, almonds and pistachios with 1/2 cup sugar for 8 cups milk (about the same per cup as ours), adds turmeric, pepper and rose and simmers 5 to 6 minutes; it says the finished milk keeps 2 to 3 days and the powder about a month in the fridge
+
+# strawberry-lassi
+src Dassana's Veg Recipes | https://www.vegrecipesofindia.com/wprm_print/137596
+src Whisk Affair | https://www.whiskaffair.com/wprm_print/strawberry-lassi-recipe
+ok  Follows Dassana's Veg Recipes for 2 (325 to 350 g strawberries blended with the sugar first, then 1 to 1 1/2 cups chilled full-fat yogurt, 2 to 3 tbsp cream and 1 to 2 tsp rose water pulsed in, served at once); we use the top of the yogurt range and the bottom of the cream and rose water ranges
+ok  Dassana uses 6 to 7 tbsp sugar while Whisk Affair (300 g strawberries, 2 cups yogurt, 1/4 cup milk, 2 tbsp sugar, cardamom or rose water) uses 2 tbsp, so we take the middle at 1/4 cup and say to taste and adjust
+
+# cuban-papaya-batido
+src A Sassy Spoon | https://asassyspoon.com/wprm_print/cuban-papaya-milkshake-batido-de-fruta-bomba
+src My Dominican Kitchen | https://mydominicankitchen.com/wprm_print/5736
+ok  Doubles A Sassy Spoon's single shake (1 cup papaya, 1 cup whole milk, 3 tbsp condensed milk, a pinch of salt and 1/2 cup crushed ice, blended on high 1 to 2 minutes and served at once); a 600 g papaya gives about 2 cups once seeded and peeled
+ok  A Sassy Spoon adds up to 3 tbsp sugar per shake on top of the condensed milk; My Dominican Kitchen's papaya batido uses 4 tbsp sugar for 4 servings with unsweetened evaporated milk, so we start lower at 1 tbsp per shake (2 tbsp in all) and say to taste
+
+# oatmeal-breakfast-smoothie
+src Well Plated | https://www.wellplated.com/oatmeal-smoothie-recipe/
+src A Couple Cooks | https://www.acouplecooks.com/oatmeal-smoothie
+ok  Doubles Well Plated's single smoothie (1/4 cup oats ground first, 1 frozen banana, 1/2 cup unsweetened almond milk, 1 tbsp peanut butter, 1/2 tbsp maple syrup, 1/2 tsp each vanilla and cinnamon, 1/8 tsp kosher salt); we keep 1/8 tsp salt in all because table salt is saltier than kosher
+ok  A Couple Cooks uses 3/4 cup oats, 1 tbsp peanut butter, 1 1/2 bananas, cinnamon, 1/8 tsp salt and ice with yogurt, milk and pineapple; both say it keeps 1 day in the fridge and that steel-cut oats will not blend, so we use rolled oats
+
+# strawberry-protein-shake
+src Fit Foodie Finds | https://fitfoodiefinds.com/wprm_print/31780
+src Healthy Fitness Meals | https://healthyfitnessmeals.com/strawberry-protein-shake/
+ok  Follows Fit Foodie Finds for 2 (1 1/2 cups frozen strawberries, 1/2 cup frozen banana, 1/4 cup vanilla protein powder, 1/3 cup nonfat Greek yogurt, 1 cup unsweetened almond milk, blended smooth and topped with crushed graham crackers)
+ok  Healthy Fitness Meals makes 2 with the same ingredients in larger amounts (2 cups strawberries, 1 frozen banana, 2 scoops vanilla protein powder, 1/2 cup Greek yogurt, 2 cups almond milk), blended 1 to 2 minutes, so the ratios match; pouring the milk in first is our addition to help the blender
+
+# watermelon-lemonade
+src Spend With Pennies | https://www.spendwithpennies.com/watermelon-lemonade/
+src Cooking Classy | https://cookingclassy.com/watermelon-lemonade
+ok  Follows Spend With Pennies for 8 (4 cups cubed watermelon blended and strained, juice of 3 lemons, a syrup of 1/2 cup sugar boiled with 1/2 cup water and cooled, 3 cups cold water, poured over a half-full 2-quart pitcher of ice, stirred before serving); 4 cups cubed watermelon is about 600 g
+ok  Cooking Classy is a bit stronger for 6 (6 cups watermelon, 3/4 cup lemon juice, 2/3 cup sugar stirred into 4 cups water) and says to keep it in the fridge; the watermelon to water to sugar ratios are close to ours
+
+# mango-lemonade
+src Jo Cooks | https://www.jocooks.com/recipes/mango-lemonade/
+src The Endless Meal | https://www.theendlessmeal.com/mango-lemonade/
+ok  Follows Jo Cooks for 8 (3/4 cup sugar simmered with 1 cup water and cooled, 2 large mangoes blended with 3 cups water and strained, 6 tbsp lemon juice and 3 more cups water, served over ice in the glass; keeps 5 to 7 days covered in the fridge, stir before serving)
+ok  The Endless Meal uses 3 cups mango blended and optionally strained, 1/2 cup honey dissolved in 1 cup hot water, 1/2 cup lemon juice and 5 more cups water, which is close to ours; we keep Jo Cooks' sugar syrup instead of honey
+
+# ginger-lemongrass-iced-green-tea
+src Kitchen Treaty | https://www.kitchentreaty.com/wprm_print/ginger-lemongrass-iced-green-tea
+src Sunset | https://sunset.com/recipe/lemon-grass-ginger-iced-tea-10000001611618/
+ok  Follows Kitchen Treaty for 6 (8 cups water boiled with 1 crushed lemongrass stalk, a two-thumb piece of sliced ginger and 1/3 cup sugar, 10 green tea bags steeped about 1 minute off the heat, cooled 30 minutes, strained and chilled a couple of hours, served over ice with mint)
+ok  Sunset boils 5 cups water with 1 lemongrass stalk, 7 ginger slices and 1/2 cup sugar, steeps 5 green tea bags about 4 minutes, cools 30 minutes, chills at least 2 hours and keeps it 2 days; we steep 1 to 2 minutes, between the two, and use Sunset's 2 days for keeping
+
+# spiced-orange-rooibos-iced-tea
+src Jamie Oliver | https://www.jamieoliver.com/recipes/drinks/iced-rooibos-tea-with-orange-cloves-and-cinnamon
+src Food.com | https://www.food.com/recipe/south-african-rooibos-redbush-iced-tea-132183
+ok  Follows Jamie Oliver for 4 (2 tbsp sugar, 4 cloves and a 5 cm cinnamon stick boiled in 3 cups water, 4 rooibos tea bags steeped off the heat until cool, strained, 1 cup orange juice stirred in, poured over ice and orange slices)
+ok  Food.com's South African rooibos iced tea steeps 8 rooibos bags with orange and lemon slices, ginger and mint for 30 minutes in boiling water, strains and tops up to 2 L with cold water, so it is weaker per litre but uses the same steep-then-strain method with citrus; neither source gives a keeping time, so 2 days in the fridge is our call

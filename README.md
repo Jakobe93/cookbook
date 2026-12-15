@@ -132,3 +132,11 @@ Rules, adapted from the nxt-md guides, for everything we add:
 - **Cook once, eat twice**: dishes that keep three days or more can come back two nights later (Settings).
 - **Freezer stash**: "Double it" on a plan cooks twice as much and freezes half; busy nights use the stash first,
   else a dish ready in 25 minutes or less.
+
+## Brand names and search aliases
+
+Dish names stay generic ("Homemade Chocolate Sandwich Cookies"). Ingredients name the generic product
+first, then the brand most shoppers know as a hint: `Chili-lime seasoning (like Tajín)`. Every brand in a
+`(like …)` hint, plus the lines in `data/aka.txt` (`id | Oreo, Oreos`), goes into `src/data/aka.json`,
+which Browse search reads. Search ignores accents, so "tajin" finds Tajín.
+

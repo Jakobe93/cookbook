@@ -7,9 +7,14 @@ import { Chip, Label, Screen, Title } from '@/components/ui';
 import { PROTEIN_CHIPS, SUB_ORDER, proteinChip, subcategories } from '@/lib/subcategories';
 import { DIETS, fitsDiet, fitsPrefs, KINDS, library, type Kind } from '@/lib/library';
 import { useApp, useTheme } from '@/lib/store';
+import aka from '@/data/aka.json';
 import { F } from '@/lib/theme';
 
 type Sort = 'az' | 'quick' | 'cheap';
+
+// Lowercase and drop accents, so "tajin" matches Tajín and "creme brulee" matches Crème Brûlée.
+const fold = (t: string) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const AKA = aka as Record<string, string>;
 const SORTS: { id: Sort; label: string }[] = [
   { id: 'az', label: 'A–Z' },
   { id: 'quick', label: 'Quickest' },
@@ -50,7 +55,7 @@ export default function Browse() {
   }, [kind, state.custom]);
 
   const results = useMemo(() => {
-    const q = query.trim().toLowerCase();
+    const q = fold(query.trim());
     const list = library.filter((d) => {
       if (savedOnly ? !state.saved.includes(d.id) : d.kind !== kind) return false;
       if (group && d.group !== group) return false;
@@ -60,7 +65,7 @@ export default function Browse() {
       if (quick && d.minutes > 30) return false;
       if (!fitsDiet(d, diets)) return false;
       if (mine && !fitsPrefs(d, state.prefs)) return false;
-      if (q && !`${d.name} ${d.cuisine} ${d.protein} ${d.group} ${subcategories(d).join(' ')}`.toLowerCase().includes(q)) return false;
+      if (q && !fold(`${d.name} ${d.cuisine} ${d.protein} ${d.group} ${subcategories(d).join(' ')} ${AKA[d.id] ?? ''}`).includes(q)) return false;
       return true;
     });
     const by = { az: (a: typeof list[0], b: typeof list[0]) => a.name.localeCompare(b.name), quick: (a: typeof list[0], b: typeof list[0]) => a.minutes - b.minutes, cheap: (a: typeof list[0], b: typeof list[0]) => a.cost - b.cost }[sort];

@@ -308,6 +308,25 @@ const prepOrdered = Object.fromEntries(library.filter((d) => prep[d.id]).map((d)
 writeFileSync(join(root, 'src/data/prep.json'), JSON.stringify(prepOrdered) + '\n');
 const checksOrdered = Object.fromEntries(library.filter((d) => checks[d.id]).map((d) => [d.id, checks[d.id].sources]));
 writeFileSync(join(root, 'src/data/checks.json'), JSON.stringify(checksOrdered) + '\n');
+// Search aliases (src/data/aka.json): brands named as shopping hints in ingredients, e.g.
+// "Chili-lime seasoning (like Tajín)", plus data/aka.txt lines "id | Ritz, butter crackers".
+// Lowercased and accent-free, so "tajin" finds Tajín.
+const fold = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const aka = {};
+const addAka = (id, words) => { if (!recipes[id]) return; const cur = new Set((aka[id] ?? '').split(' | ').filter(Boolean)); for (const w of words) cur.add(fold(w.trim())); aka[id] = [...cur].filter(Boolean).join(' | '); };
+for (const [id, r] of Object.entries(recipes)) {
+  for (const i of r.ingredients) for (const m of i.name.matchAll(/\(like ([^)]+)\)/g)) addAka(id, m[1].split(/ or |, /));
+}
+for (const line of readFileSync(join(root, 'data/aka.txt'), 'utf8').split('\n')) {
+  if (!line.trim() || line.startsWith('//')) continue;
+  const [id, words] = line.split('|').map((x) => x.trim());
+  if (!recipes[id]) errors.push(`data/aka.txt: "${id}" has no recipe`);
+  else addAka(id, words.split(','));
+}
+const akaOrdered = Object.fromEntries(library.filter((d) => aka[d.id]).map((d) => [d.id, aka[d.id]]));
+writeFileSync(join(root, 'src/data/aka.json'), JSON.stringify(akaOrdered) + '\n');
+if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
+
 const byKind = {};
 for (const d of missing) byKind[d.kind] = (byKind[d.kind] ?? 0) + 1;
 console.log(`Wrote ${Object.keys(ordered).length} recipes to src/data/recipes.json (${sectioned} with ingredient sections, ${described} described, ${Object.keys(perServing).length} with nutrition, ${Object.keys(prepOrdered).length} with prep tags, ${Object.keys(checksOrdered).length} checked against published recipes)`);

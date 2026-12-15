@@ -1,0 +1,11 @@
+// Other names people search for: "id | name, name". Brands welcome here as search hints;
+// dish names themselves stay generic. Brands written as "(like X)" in ingredients are added automatically.
+homemade-chocolate-sandwich-cookies | Oreo, Oreos
+homemade-fruit-filled-cereal-bars | Nutri-Grain
+homemade-butter-crackers | Ritz
+homemade-toaster-pastries | Pop-Tarts, Pop Tarts
+pineapple-whip | Dole Whip
+frothy-orange-cream-shake | Orange Julius
+m-and-m-cookies | Smarties cookies
+homemade-vanilla-wafers | Nilla wafers
+chocolate-orange-brownies | Terry's Chocolate Orange

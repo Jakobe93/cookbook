@@ -363,7 +363,7 @@ Eggs | 3 | D
 
 # chocolate-orange-brownies | 16 | Medium
 Dark chocolate (70%), chopped | 150 g | P
-Orange-flavoured milk chocolate | 450 g | P
+Orange-flavoured milk chocolate (like Terry's Chocolate Orange) | 450 g | P
 Butter | 14 tbsp | D
 Eggs | 3 | D
 Sugar | 1 1/3 cup | P
@@ -654,7 +654,7 @@ Seedless watermelon, cubed | 600 g | V
 Sugar | 3 tbsp | P
 Lime | 1 | V
 Salt | pinch | S
-Chili-lime seasoning (optional) | 1 tsp | P
+Chili-lime seasoning (like Tajín), optional | 1 tsp | P
 - Blend | 5 | Blend the watermelon, sugar, the juice of half the lime and the salt until smooth. Taste and add more sugar or lime if it needs it.
 - Strain | 3 | For smoother pops, press it through a fine sieve. Stir in the chili-lime seasoning, or sprinkle a little into the moulds, if using.
 - Fill | 5 | Pour into 8 ice pop moulds and add the sticks.
