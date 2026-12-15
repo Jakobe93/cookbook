@@ -79,3 +79,19 @@ zapiekanka-polish-baguette-pizza | keeps 1
 pasteis-de-bacalhau-portuguese-salt-cod-fritters | keeps 2 ; freezes ; ahead 1 @2-3: Make the fritter mixture and keep it covered in the fridge ; window 24-48h @1: Soak the salt cod in the fridge
 
 pampushky-ukrainian-garlic-rolls | keeps 1 ; freezes 2
+
+pepperoni-rolls | keeps 3 ; freezes
+
+cheese-bourekas | keeps 3 ; freezes
+
+sweet-potato-biscuits | keeps 3 ; freezes
+
+hungarian-cheese-pogacsa | keeps 4 ; freezes 1 ; window 1-24h @1-2: Make the dough and chill
+
+bacon-wrapped-jalapeno-poppers | keeps 3 ; ahead 1 @1-3: Fill, wrap and refrigerate covered
+
+pastel-de-queijo-brazilian-cheese-pastries | keeps 1 ; window 1-24h @1-2: Make the dough and chill
+
+pan-fried-kimchi-mandu-korean-dumplings | keeps 2 ; freezes
+
+cha-gio-vietnamese-fried-spring-rolls | keeps 2 ; window 1-24h @1-3: Make and wrap the rolls, then refrigerate

@@ -252,3 +252,52 @@ src Chef's Pencil | https://www.chefspencil.com/garlic-rolls-ukrainian-pampushki
 ok  Dough follows The Nosher (1 cup milk, 2 1/4 tsp yeast, 2 tbsp sugar, 2 tbsp oil, 380 g flour, rise 1 to 1 1/2 hours, second rise about 30 minutes, egg wash, bake at 350°F, garlic oil of 3 tbsp oil with 3 to 4 cloves, dill and parsley brushed on hot); it makes 8 large rolls, I cut 12 smaller ones and bake 25 to 28 minutes
 ok  Chef's Pencil agrees (450 g flour, 300 ml warm milk and water, 12 to 14 balls, egg wash, garlic oil with dill or parsley) but bakes at 190°C (380°F) for 30 to 35 minutes
 fix  Salt is 1 1/2 tsp, between The Nosher's 2 tsp and Chef's Pencil's pinch for similar flour; both oil amounts are the sources', combined as 5 tbsp in the list
+
+# pepperoni-rolls
+src A Spicy Perspective | https://www.aspicyperspective.com/west-virginia-pepperoni-rolls-recipe
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/pepperoni-rolls-3757690
+ok  Dough, filling and shaping follow A Spicy Perspective (1 cup water, 4 cups flour, 3 eggs, 8 oz pepperoni and 16 oz mozzarella for 20 rolls, 375°F, 15-20 minutes, 2 hour rise and a 30 minute rest, brushed with 1/2 cup melted butter); Food Network makes 8 larger rolls with stick pepperoni at 350°F for 30-35 minutes, so we kept the small-roll temperature and time
+fix  A Spicy Perspective lists 2 packets (4 1/2 tsp) yeast, double what Food Network uses (1 packet) for a similar amount of flour, so we used 1 packet (2 1/4 tsp) with the same 2 hour rise; sugar is 1/4 cup (middle of 1/2 cup and Food Network's 2 tbsp) and salt 1 1/2 tsp (middle of 1 tsp and 2 tsp); the oven-with-light-on proofing tip was changed to a warm, draft-free spot
+
+# cheese-bourekas
+src Well Seasoned Studio | https://www.wellseasonedstudio.com/israeli-cheese-bourekas/
+src Tori Avey | https://toriavey.com/cheese-bourekas/
+ok  Amounts follow Well Seasoned Studio (250 g ricotta, 200 g feta, 110 g mozzarella, 2 tbsp dill, 1 yolk, 1 garlic clove, 12 squares, 190°C, 20-22 minutes, turned halfway); Tori Avey uses feta, kashkaval and ricotta with a whole egg, cuts 18 smaller squares with about 1 tbsp filling and bakes at 175°C (350°F) for about 30 minutes, same triangle shape and egg wash
+fix  Well Seasoned Studio's method mentions lemon zest that is missing from its ingredient list, so it was left out; its egg wash uses a whole egg, so we use 2 eggs in total (1 yolk in the filling, the rest in the wash)
+
+# sweet-potato-biscuits
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/sweet-potato-biscuits.html
+src The Real Food Dietitians | https://therealfooddietitians.com/sweet-potato-biscuits/
+ok  Follows Once Upon a Chef (1 cup mashed sweet potato, 1/2 cup milk, 1 2/3 cups flour, 2 tbsp cornstarch, 2 1/2 tbsp sugar, 1 tbsp baking powder, 1/2 cup cold butter, fold-and-stack twice, 12 squares, 425°F for 13-15 minutes); The Real Food Dietitians uses 3/4 cup mashed sweet potato and 1/2 cup buttermilk with 6 tbsp butter for 8 biscuits at the same 425°F for 13-15 minutes
+fix  Once Upon a Chef uses 1 1/4 tsp salt and The Real Food Dietitians 1/2 tsp, so we used 1 tsp as the middle; its page says 10 biscuits but cuts 12 squares, so we kept 12
+
+# hungarian-cheese-pogacsa
+src Dobbernation Loves | https://dobbernationloves.com/wprm_print/pogacsa-hungarian-cheese-biscuits
+src Food.com | https://www.food.com/recipe/pogacsa-hungarian-cheese-biscuits-510722
+ok  Follows Dobbernation Loves (300 g flour and 175 g semolina, 2 tsp baking powder, 1 cup each butter and sour cream, 1 cup grated Gruyère or Edam, egg wash, salt and caraway on top, dough chilled 1 hour, rolled 1/2 inch thick); Food.com is a yeast version with 4 cups flour, 14 tbsp butter, 1/2 cup sour cream, 2 eggs and Gruyère in the dough and on top, baked at 400°F for about 25 minutes
+fix  Dobbernation Loves cuts 4 inch rounds (12 biscuits) at 350°F for 15-20 minutes; for snack size we cut 5 cm (2 inch) rounds (about 30) and baked at 190°C (375°F), between its 175°C and Food.com's 205°C, for 15-20 minutes; its dough salt is a pinch and Food.com's is 1 tbsp for 4 cups flour, so we used 1 tsp in the dough plus salt on top
+
+# bacon-wrapped-jalapeno-poppers
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/jalapeno-poppers.html
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/bacon-wrapped-cheesy-stuffed-jalapenos/
+ok  Follows Once Upon a Chef (12 jalapeños, 4 oz cream cheese, 8 oz Mexican blend, 2 scallions, 3 tbsp cilantro, 2 tsp lime, 24 thin bacon slices, 400°F, 25 minutes then broiled about 2 minutes); Sally's uses 8 oz cream cheese and 1 cup cheddar with garlic and smoked paprika, half slices of bacon held with toothpicks, 400°F for 25-28 minutes
+ok  Assembling a day ahead and baking from cold with a few extra minutes is Once Upon a Chef's make-ahead tip; both sources say a day
+
+# pastel-de-queijo-brazilian-cheese-pastries
+src Tara's Multicultural Table | https://tarasmulticulturaltable.com/pastel-de-queijo-brazilian/
+src Great British Chefs | https://greatbritishchefs.com/recipes/pastel-de-queijo-recipe
+ok  Follows Tara's Multicultural Table (3 cups flour, 2 tsp salt, 3 tbsp oil, 1 tbsp vinegar, 1 cup cold water, 6 oz mozzarella and 2 oz Parmesan, rolled 1/16 inch, 10-15 cm rounds, fried about 3 minutes at 180°C); Great British Chefs makes a milk-based dough with baking powder and butter, rolls 2-3 mm, uses small cheddar-mozzarella balls and fries 2-3 minutes at 150-160°C
+fix  Both sources add 1 tbsp of cachaça or 50 ml of cachaça to the dough; we left it out (it is only there for crispness) and used 1 extra tbsp of cold water; frying temperature is 170°C, the middle of 150-160°C and 180°C
+
+# pan-fried-kimchi-mandu-korean-dumplings
+src PBS Food | https://www.pbs.org/food/recipes/mandu-pot-stickers
+src Korean Bapsang | https://www.koreanbapsang.com/wprm_print/kimchi-mandu-kimchi-dumplings
+ok  Follows PBS Food (1 lb ground pork, 1 cup kimchi, 1 cup napa cabbage, 1/2 cup mushrooms, 1/2 cup scallions, 4 garlic cloves, 2 inch ginger, 1 egg, sesame oil, soy, gochugaru, chili oil, gochujang, 14-16 oz wrappers, fried 4-6 minutes then steamed with 1/3 cup water for 4-5 minutes); Korean Bapsang makes about 40 kimchi mandu with 8 oz pork or beef, tofu, bean sprouts and noodles, steamed about 10 minutes (12 from frozen), also with 1 tbsp or less of filling per wrapper
+fix  Neither source gives a pork doneness for the pan-fried version, so we say until no pink is left (71°C) for the test patty and the dumplings; PBS names no wrapper count, so we assume 40 wrappers from a 14-16 oz package; freezing the raw dumplings on a tray first comes from Korean Bapsang
+
+# cha-gio-vietnamese-fried-spring-rolls
+src The Woks of Life | https://thewoksoflife.com/cha-gio-vietnamese-fried-spring-rolls/
+src Delightful Plate | https://delightfulplate.com/vietnamese-fried-spring-rolls/
+ok  Filling, wrapping and double fry follow The Woks of Life (20 rolls, 450 g ground pork, 50 g mung bean noodles, 2 carrots, wood ear, shallot, egg white, fish sauce, 40 g filling per roll, chilled at least 1 hour, fried 5-6 minutes at 170°C then 1 1/2-2 minutes at 175°C); Delightful Plate adds shrimp, bean sprouts and whole eggs, makes 16-18 rolls and fries 4-5 minutes then 2-3 minutes
+ok  The nuoc cham amounts (1 cup warm water, 1 tbsp sugar, 3 tbsp fish sauce, 2 tbsp lime juice, garlic) come from Delightful Plate because The Woks of Life links to a separate recipe; the sugar in the wrapper dip is The Woks of Life's optional 2 tsp
+fix  Neither source gives a pork doneness for the fried rolls, so we say cooked through (71°C) after the first fry; the wood ear amount (10 g dried for about 1/3 cup rehydrated) is our estimate

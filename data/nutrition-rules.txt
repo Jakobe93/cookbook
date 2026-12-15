@@ -88,7 +88,7 @@ bocconcini | 110 | each=15
 fresh mozzarella|burrata | 110 | each=200
 mozzarella|string cheese|pizza cheese | 111
 parmesan|pecorino|grana padano|asiago | 40
-cheddar|colby|cheese curd|brick cheese | 119
+cheddar|colby|mexican-blend cheese|mexican blend cheese|tex-mex cheese|cheese curd|brick cheese | 119
 monterey jack|pepper jack|jack cheese|queso fresco|queso blanco|oaxaca | 34
 ^feta|cotija | 108
 goat cheese|chèvre|chevre | 98
@@ -121,7 +121,7 @@ cooked quinoa | 5917
 couscous | 4420
 bulgur | 4414
 pearl barley|^barley | 4411
-rice noodle|rice vermicelli|vermicelli|rice stick|pad thai noodle|wide fresh rice noodle|flat rice noodle|glass noodle|sweet potato noodle|cellophane | 4888 | ml=0.4
+rice noodle|rice vermicelli|vermicelli|rice stick|pad thai noodle|wide fresh rice noodle|flat rice noodle|glass noodle|sweet potato noodle|cellophane|mung bean noodle|bean thread | 4888 | ml=0.4
 instant ramen|ramen noodle|ramen$ | 4512 | each=85
 udon|yakisoba|fresh ramen | 4512 | each=200
 egg noodle|lo mein|chow mein noodle|wheat noodle|soba | 4512

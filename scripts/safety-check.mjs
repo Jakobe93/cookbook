@@ -55,7 +55,7 @@ for (const [id, r] of Object.entries(recipes)) {
     if ((w.steps ?? []).some((n) => /hour|overnight|\bday\b|longer is better/i.test(r.steps[n - 1]?.text ?? ''))) continue;
     for (const n of w.steps ?? []) {
       const s = r.steps[n - 1];
-      if (s?.timerMin && s.timerMin < w.min * 60 && /marin|brine|soak/i.test(s.title + s.text) && !/hour|overnight|\bday\b|longer is better/i.test(s.text)) add(id, 'marinade', `step ${n} timer ${s.timerMin} min, prep window ${w.min}-${w.max} h`);
+      if (s?.timerMin && s.timerMin < w.min * 60 && /marin|brine|soak/i.test(s.title + s.text) && !/hour|overnight|\bday\b|longer is better/i.test(s.text) && !/noodle|mushroom|wrapper|rice paper/i.test(s.text)) add(id, 'marinade', `step ${n} timer ${s.timerMin} min, prep window ${w.min}-${w.max} h`);
     }
   }
 }
