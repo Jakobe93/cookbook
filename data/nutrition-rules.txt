@@ -150,6 +150,7 @@ brioche|challah|egg bread | 3695 | ml=0.15 each=70
 bun$|slider bun|hamburger bun|dog bun|hot dog bun|kaiser|dinner roll|sub roll|hoagie|ciabatta|bolillo | 3985
 rye bread|pumpernickel | 4065
 crouton | 4063 | ml=0.12
+sandwich bread|white bread|soft white bread|whole wheat bread|whole-wheat bread|multigrain bread | 4066 | ml=0.15 each=28
 baguette|french bread|sourdough|crusty bread|italian loaf|italian bread|day-old bread|bread$|bread slice|toast$ | 4063 | ml=0.15 each=60
 pizza dough|pizza crust|naan dough | 3700
 puff pastry | 3973
@@ -178,6 +179,7 @@ cocoa powder|cocoa$|cacao powder | 4223
 chocolate baton|bar piece | 501893 | each=5
 dark chocolate|bittersweet|70% | 501893 | ml=0.6
 chocolate kiss|hershey | 4373 | each=4.5
+m&m|candy-coated chocolate|smarties | 4373
 mars bar|caramel bar|candy bar | 4373 | each=52
 butterscotch chip|semi-sweet|semisweet|chocolate chip|milk chocolate|white chocolate|chocolate$|baking chocolate|chocolate bar|melting wafer|candy melt | 4373
 marshmallow | 4183
@@ -385,3 +387,13 @@ worcestershire | 1133
 mustard|dijon | 4970
 sweet chili sauce|chili sauce|sriracha|hot sauce|gochujang|sambal|chili garlic | 5364
 enchilada sauce | 4735
+soft caramel|caramel candy|caramels | 4143 | each=10
+tea biscuit|marie biscuit|arrowroot biscuit|arrowroot cookie | 3803 | each=7
+chicken liver | 5335
+brandy|whisky|cognac | 0
+green tomato | 2255
+poha|flattened rice | 4476
+seaweed sheet|nori sheet|roasted seaweed|^nori | 2499 | each=3
+gummy worm|gummy bear|gummies | 4174 | each=4
+applesauce | 1700
+chocolate syrup|fudge sauce|chocolate sauce | 2866

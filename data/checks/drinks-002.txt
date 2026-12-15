@@ -1,0 +1,12 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# raspberry-lime-rickey
+src Mel's Kitchen Cafe | https://www.melskitchencafe.com/raspberry-lime-rickey/
+src A Couple Cooks | https://www.acouplecooks.com/raspberry-lime-rickey/
+ok  Syrup and drink follow Mel's Kitchen Cafe, halved (its full batch is 12 oz frozen raspberries, 2 cups sugar, 1/2 cup water, zest of 4 limes and 1/2 cup lime juice, heated 5 minutes, mashed and simmered 5 more, strained to about 2 1/2 cups, chilled 30 minutes; 3 tbsp syrup to 3/4 cup club soda per glass; syrup keeps about a week)
+ok  A Couple Cooks makes each drink from 2 tbsp lime juice and 1/2 oz raspberry syrup topped with 1/2 cup soda water over ice (its optional cocktail version left out); the same lime, raspberry and soda drink, with the lime in the glass rather than the syrup
+
+# homemade-strawberry-soda
+src Berly's Kitchen | https://www.berlyskitchen.com/strawberry-soda/
+src A Couple Cooks | https://www.acouplecooks.com/strawberry-soda
+ok  Syrup and drink follow Berly's Kitchen (2 cups hulled strawberries, 1/2 cup sugar and 1/4 cup water cooked on low 15-20 minutes with mashing, simmered 5-10 more, strained and cooled; 1 oz syrup to 6 oz club soda over ice; syrup keeps 2 weeks in the fridge)
+ok  A Couple Cooks uses the same 1 oz strawberry syrup to 6 oz soda water and adds a squeeze of lemon, which we took; both say to mix the soda only just before serving

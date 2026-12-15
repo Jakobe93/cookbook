@@ -20,3 +20,99 @@ tembleque-coconut-pudding | keeps 3 ; window 6-24h @1-4: Make the tembleque and 
 steamed-syrup-sponge-pudding | keeps 2
 
 queen-of-puddings | keeps 1
+
+florentines | keeps 3
+
+m-and-m-cookies | keeps 7 ; freezes 3 ; ahead 5 @1-2: Make the dough and chill
+
+chinese-almond-cookies | keeps 5 ; freezes
+
+oatmeal-scotchies | keeps 7 ; freezes 3 ; ahead 4 @1-2: Make the dough and chill
+
+white-chocolate-cranberry-cookies | keeps 7 ; freezes 3 ; ahead 3 @1-2: Make the dough and chill
+
+melting-moments | keeps 5 ; ahead 2 @1-4: Bake the cookies and store airtight
+
+butter-pecan-cookies | keeps 7 ; freezes 3 ; ahead 3 @1-3: Make the dough and chill
+
+biscochitos | keeps 7 ; freezes 2 ; ahead 3 @1-2: Make the dough and chill
+
+carmelitas | keeps 7 ; freezes 3
+
+mint-chocolate-brownies | keeps 5 ; freezes 3 ; window 5-24h @1-5: Bake, layer and chill the brownies
+
+coconut-dream-bars | keeps 5 ; freezes 3
+
+cranberry-bliss-bars | keeps 7 ; freezes 2
+
+snickerdoodle-bars | keeps 5 ; freezes 2 ; ahead 1 @1-2: Spread the dough in the pan, cover and chill
+
+sugar-cookie-bars | keeps 5 ; freezes 3 ; ahead 1 @1-3: Bake the bars and keep covered at room temperature
+
+blueberry-crumb-bars | keeps 7 ; freezes 3
+
+hedgehog-slice | keeps 5 ; freezes 3 ; window 3-48h @1-4: Make the slice and chill
+
+lemon-cupcakes | keeps 4 ; freezes
+
+italian-cream-cake | keeps 4 ; freezes ; ahead 1 @1-5: Bake the layers, cool and wrap them
+
+orange-chiffon-cake | keeps 3 ; freezes
+
+swedish-visiting-cake | keeps 5 ; freezes 2
+
+lamingtons | keeps 4 ; freezes ; ahead 2 @1-3: Bake the sponge and wrap it
+
+basbousa | keeps 4
+
+lemon-ricotta-cake | keeps 3 ; freezes
+
+kladdkaka-swedish-sticky-chocolate-cake | keeps 4 ; freezes
+
+chess-pie | keeps 3 ; freezes 2
+
+sour-cream-raisin-pie | keeps 2 ; window 3-24h @1-5: Make the pie and chill
+
+flapper-pie | keeps 2 ; window 4-24h @1-5: Make the pie and chill
+
+bumbleberry-pie | keeps 3 ; freezes
+
+s-mores-pie | keeps 3 ; window 2-48h @1-4: Bake the chocolate pie and chill
+
+cranberry-curd-tart | keeps 3 ; freezes 3 ; window 6-48h @1-4: Make the tart and chill, adding the cream shortly before serving
+
+concord-grape-pie | keeps 3 ; freezes
+
+butterscotch-pie | keeps 3 ; freezes 3 ; window 6-48h @1-5: Make the pie and chill, whipping the topping on the day
+
+strawberry-pretzel-salad | keeps 3 ; window 4-24h @1-6: Make the layers and chill until set
+
+plum-crumble | keeps 3 ; ahead 1 @1: Make the crumble topping and chill it
+
+mango-float | keeps 2 ; freezes ; window 6-24h @1-4: Assemble and chill
+
+cranachan | keeps 1 ; window 1-3h @4-5: Assemble the glasses and chill
+
+blackberry-cobbler | keeps 3
+
+southern-fried-apples | keeps 4 ; freezes 2
+
+cherry-crisp | keeps 3 ; freezes
+
+banana-fritters | keeps 0
+
+butter-croissants | keeps 3 ; freezes 3 ; ahead 1 @1-3: Make and laminate the dough
+
+almond-bear-claws | keeps 7 ; freezes 2 ; window 4-24h @1-3: Make and chill the dough
+
+loukoumades-greek-honey-doughnuts | keeps 0 ; ahead 7 @2: Make the honey syrup
+
+paris-brest | keeps 1 ; ahead 3 @3: Make the pastry cream and chill it
+
+orange-morning-buns | keeps 2 ; window 4-24h @1-4: Shape the buns and chill them
+
+boston-cream-doughnuts | keeps 2 ; ahead 3 @1: Make the pastry cream
+
+mandazi-east-african-doughnuts | keeps 4 ; freezes 2
+
+jalebi | keeps 0 ; window 10-24h @1-2: Make the batter and let it ferment

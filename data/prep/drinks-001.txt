@@ -78,3 +78,15 @@ virgin-moscow-mule | keeps 0
 virgin-paloma | keeps 0 ; ahead 1 @1: Mix the juices and chill
 
 non-alcoholic-sangria | keeps 2 ; window 2-4h @1-3: Mix the juices with the fruit and chill
+
+date-shake | keeps 0
+
+pumpkin-pie-smoothie | keeps 0
+
+mint-chocolate-chip-milkshake | keeps 0
+
+avocado-smoothie | keeps 0
+
+new-york-egg-cream | keeps 0
+
+sparkling-cherry-limeade | keeps 3 ; ahead 3 @1-3: Make the cherry-lime base and keep it covered in the fridge, then add the soda just before serving

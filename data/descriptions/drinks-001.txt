@@ -45,3 +45,15 @@ virgin-moscow-mule | Spicy ginger beer, fresh lime and a little mint over lots o
 virgin-paloma | Fresh grapefruit and lime over ice with a salt and Tajín rim, topped with bitter tonic. A tart, salty-sweet mocktail with no tequila.
 
 non-alcoholic-sangria | Grape, apple and orange juices soaked with sliced fruit, then topped with ginger ale for a fruity, family-friendly party pitcher.
+
+date-shake | The California desert classic: sticky Medjool dates blended into vanilla ice cream for a thick shake that tastes like caramel and brown sugar, with a whisper of nutmeg.
+
+pumpkin-pie-smoothie | Pumpkin, banana, Greek yogurt and maple syrup blended with warm spices into a thick, creamy smoothie that tastes like a slice of pumpkin pie.
+
+mint-chocolate-chip-milkshake | A cool, minty vanilla shake flecked with dark chocolate, like a scoop of mint chip ice cream in a glass. Green food colouring is up to you.
+
+avocado-smoothie | A thick, creamy green smoothie: ripe avocado and frozen banana blended with pineapple, spinach, coconut milk and plenty of lime. No dairy, and the avocado makes it silky.
+
+new-york-egg-cream | The old Brooklyn soda fountain drink: chocolate syrup, cold milk and seltzer stirred into a frothy, fizzy chocolate soda with a white foam cap. No egg and no cream, despite the name.
+
+sparkling-cherry-limeade | Pure cherry juice and fresh lime juice sweetened with simple syrup and topped with club soda. A fizzy, ruby-red cooler for hot days.

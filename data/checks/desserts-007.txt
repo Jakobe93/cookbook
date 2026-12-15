@@ -68,3 +68,296 @@ src The Happy Foodie | https://thehappyfoodie.co.uk/recipes/queen-of-puddings/
 ok  Amounts and method follow delicious. (600 ml milk, 25 g butter, 150 g sugar split 50 g custard and 100 g meringue, 3 yolks, 2 whites, 130 g fresh breadcrumbs, lemon and vanilla; jam of 150 g raspberries boiled 5 minutes with 100 g sugar; 1.3 litre dish at 150°C, 35 minutes then 20-25 with the meringue)
 ok  The Happy Foodie uses the same 600 ml milk with 180 g crumbs, 60 g butter, 4 eggs and 100 g bought jam in a 1.1 litre dish at 180°C, 20-30 minutes for the base and about 10 for the meringue
 fix Meringue whites heated with the sugar to 74°C (165°F) over simmering water before whipping (Swiss method), since both sources bake a raw meringue only 10-25 minutes and leave its middle soft
+
+# florentines
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/florentines-italy-recipe-1953714
+src The Bake School | https://bakeschool.com/florentine-cookies/
+ok  Amounts follow Food Network Kitchen (1 3/4 cups sliced almonds, 3 tbsp flour, zest of 1 orange, 3/4 cup sugar, 2 tbsp each cream and corn syrup, 5 tbsp butter boiled 1 minute; 175°C for 10-11 minutes one sheet at a time; 5 dozen 3-inch cookies; keeps 3 days airtight between parchment)
+ok  The Bake School bakes a similar almond, cream, sugar, honey and butter mix at 165°C for about 15 minutes, with the syrup first cooked to 114°C; both bake until evenly caramel-golden and let the cookies firm up before handling
+
+# m-and-m-cookies
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/rainbow-mm-cookies/comment-page-3/
+src Brown Eyed Baker | https://www.browneyedbaker.com/mm-cookie-recipe/
+ok  Amounts follow Sally's (2 cups + 2 tbsp flour, 1 tsp cornstarch, 1 tsp baking soda, 3/4 cup butter, 3/4 cup brown and 1/2 cup white sugar, 1 egg + 1 yolk, 1 cup mini M&Ms plus 2 tbsp for the tops; chilled 2 hours; 175°C for 11-12 minutes; 30 cookies; dough keeps 5 days)
+ok  Brown Eyed Baker uses 1 3/4 cups flour, 1/2 tsp baking soda, 1/2 cup butter, 3/4 cup brown and 1/4 cup white sugar, 1 egg and 1 1/2 cups regular M&Ms with no chill, baked 12-14 minutes at 175°C until the edges set; both keep a week and freeze 3 months
+
+# chinese-almond-cookies
+src Omnivore's Cookbook | https://omnivorescookbook.com/chinese-almond-cookies/
+src The Woks of Life | https://thewoksoflife.com/almond-cookies-chinese/
+ok  Amounts follow Omnivore's Cookbook (3/4 cup flour, 1/2 cup sugar, 6 tbsp almond flour, 1/2 tsp baking soda, 1/2 cup cold butter, 1 egg, 1/2 tsp almond extract; chilled 1 hour; egg yolk and sugar wash; 175°C for 12-15 minutes; 28 cookies; keeps 4-5 days)
+ok  The Woks of Life uses toasted almond flour with lard and salted butter, 1 1/4 tsp almond extract and a whole-egg wash, baked 13-15 minutes at 175°C until lightly golden; both flatten the balls and press a whole almond into each
+
+# oatmeal-scotchies
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/oatmeal-scotchies/
+src Preppy Kitchen | https://preppykitchen.com/oatmeal-scotchies/
+ok  Amounts follow Sally's (2 cups flour, 1/2 tsp cinnamon, 1 tsp baking soda, 1 cup butter, 1 cup brown and 1/3 cup white sugar, 2 eggs, 1 tbsp molasses, 3 cups old-fashioned oats, 1 1/2 cups butterscotch morsels; chilled 2 hours; 175°C for 13-15 minutes; 32-36 cookies)
+ok  Preppy Kitchen uses 1 1/2 cups flour, 1 cup butter, 1 cup brown and 1/2 cup white sugar, 2 eggs, 2 1/2 cups oats and an 11 oz bag of butterscotch chips with no molasses, chilled 1 hour and baked 10-12 minutes at 190°C until the edges are golden; both keep a week
+
+# white-chocolate-cranberry-cookies
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/soft-baked-white-chocolate-chip-cranberry-cookies/
+src Taste of Home | https://www.tasteofhome.com/recipes/white-chocolate-cranberry-cookies/
+ok  Amounts follow Sally's (3/4 cup butter, 3/4 cup brown and 1/4 cup white sugar, 1 egg, 2 tsp vanilla, 2 cups flour, 2 tsp cornstarch, 1 tsp baking soda, 3/4 cup white chocolate chips, 1 cup dried cranberries; chilled 1 hour; 175°C for 11-12 minutes; 24 cookies)
+ok  Taste of Home makes a smaller batch (1/3 cup butter, 1 1/2 cups flour, 3/4 cup cranberries, 1/2 cup white chips) with no chill, baked 8-10 minutes at 190°C until lightly browned; both keep a week and freeze 3 months
+
+# melting-moments
+src RecipeTin Eats | https://www.recipetineats.com/melting-moments/comment-page-3/
+src Joy of Baking | https://www.joyofbaking.com/MeltingMoments.html
+ok  Amounts follow RecipeTin Eats (250 g butter, 1/2 cup icing sugar, 1 1/2 cups flour, 1/2 cup cornflour; tablespoon balls flattened with a fork, 180°C for 15 minutes until very pale golden; lemon icing of 100 g butter, 2 cups icing sugar, 2 tsp zest, 1 tsp juice; chilled about 1 hour; about 14 sandwiches; keeps 4-5 days)
+ok  Joy of Baking's dough matches closely (225 g butter, 1 1/2 cups flour, 1/2 cup cornstarch, 1/4 cup icing sugar; 1-tbsp balls baked 12-16 minutes at 175°C) but rolls them in icing sugar instead of filling them
+
+# butter-pecan-cookies
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/butter-pecan-cookies
+src Preppy Kitchen | https://preppykitchen.com/butter-pecan-cookies/
+ok  Amounts follow Sally's (1 1/2 cups pecans toasted 15 minutes at 150°C, 1 cup butter, 1/2 cup white and 1 cup brown sugar, 2 eggs, 2 1/2 cups flour, 1 tsp each cornstarch and baking soda; chilled at least 3 hours; 175°C for 11-12 minutes; 30 cookies)
+ok  Preppy Kitchen toasts the pecans in butter and browns the rest of the butter, with 1 1/2 cups flour and 1 egg for 18 cookies, chilled 1 hour and baked 8-10 minutes at 175°C until the edges are lightly golden
+
+# biscochitos
+src House of Nash Eats | https://houseofnasheats.com/biscochitos/
+src Bigger Bolder Baking | https://www.biggerbolderbaking.com/biscochitos-new-mexican-cookies/
+ok  Amounts follow House of Nash Eats (1 cup each sugar and shortening, lard traditional; 3 tsp crushed anise, 1 egg, 2 tbsp juice or brandy, 3 cups flour, 1 1/2 tsp baking powder; rolled 6 mm thick under 1/2 cup sugar and 1 tsp cinnamon; 175°C for 13-15 minutes; 36 cookies; keeps 5-7 days, freezes 2-3 months)
+ok  Bigger Bolder Baking uses 1 1/4 cups lard, 3/4 cup sugar, 1 tbsp ground anise with orange zest and the same flour and baking powder, chilled 30 minutes and baked 10-12 minutes until pale golden, then dipped warm in cinnamon sugar
+ok  The 1-hour chill and 12-14 minute bake are the middle of the two (House of Nash Eats chills 2 hours); apple juice used instead of brandy
+
+# carmelitas
+src Preppy Kitchen | https://preppykitchen.com/carmelitas/
+src Crazy for Crust | https://www.crazyforcrust.com/wprm_print/recipe/64178
+ok  Amounts follow Preppy Kitchen (3/4 cup each melted butter and brown sugar, 1 cup each flour and oats, 1 tsp baking soda; 36 caramels (220 g) melted with 1/2 cup cream; 3/4 cup chocolate; 20 cm pan, 10 minutes then about 20 more at 175°C); Crazy for Crust makes a 23x33 cm batch with eggs and quick oats, pre-baked 10 minutes and baked 24-28 more at 175°C
+ok  Both say to cool completely before cutting so the caramel sets
+
+# mint-chocolate-brownies
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/classic-mint-chocolate-brownies
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/melting-mint-brownies-recipe
+ok  Amounts follow Sally's (1 cup butter melted with 8 oz chocolate, 1 1/2 cups sugar and 1/2 cup brown sugar, 4 eggs, 1/2 cup + 3 tbsp flour rounded to 2/3 cup, 1/4 cup cocoa; 23x33 cm at 175°C for 35-36 minutes; mint layer of 1/2 cup butter, 2 cups icing sugar, 2 tbsp milk, 1 1/4 tsp peppermint; topping of 1/2 cup butter and a heaping cup of chips; chilled 1 hour after each layer)
+ok  King Arthur bakes a cocoa brownie in the same pan at 175°C for 20-25 minutes under a thinner mint icing (3 cups icing sugar, 6 tbsp butter) and a chocolate drizzle, left to set several hours
+
+# coconut-dream-bars
+src Food52 | https://food52.com/recipes/34519-coconut-dream-bars
+src Taste of Home | https://www.tasteofhome.com/recipes/dream-bars/print/
+ok  Amounts follow Food52 (crust of 1/2 cup butter, 1 cup flour, 1/2 cup brown sugar baked 15 minutes; topping of 2 eggs, 1/2 cup brown sugar, 1/4 cup flour, 1 1/2 cups coconut, 1 cup walnuts; 20 cm pan at 175°C); Taste of Home uses the same crust in a 23x33 cm pan with 1 cup brown sugar in the topping, baked 10 then 20-25 minutes at 175°C
+ok  Food52 bakes the topping 20 minutes and reviewers found it underdone, so we give 20-25 minutes until golden as Taste of Home does
+
+# cranberry-bliss-bars
+src Preppy Kitchen | https://preppykitchen.com/cranberry-bliss-bars/
+src 40 Aprons | https://40aprons.com/cranberry-bliss-bars
+ok  Amounts follow Preppy Kitchen (2 1/2 cups flour, 2 tsp baking powder, 1 1/2 cups brown sugar, 3/4 cup melted butter, 2 eggs, orange zest and ginger; 23x33 cm at 175°C for 20 minutes; frosting of 8 oz cream cheese, 1 cup icing sugar and melted white chocolate; chilled 10-20 minutes); 40 Aprons uses 2 1/4 cups flour, 1 cup butter, an extra yolk and a cream cheese and butter frosting with 3 cups icing sugar, baked 20-30 minutes at 175°C
+ok  Freezing: Preppy Kitchen says 6 weeks, 40 Aprons 3 months; we say 2
+
+# snickerdoodle-bars
+src Preppy Kitchen | https://preppykitchen.com/snickerdoodle-bars/
+src Shugary Sweets | https://www.shugarysweets.com/snickerdoodle-cookie-bars/
+ok  Amounts follow Preppy Kitchen (1 cup butter, 1 cup sugar and 1/4 cup brown sugar, 2 eggs, 2 1/2 cups flour, 1 tsp each baking soda and cream of tartar, 1 1/2 tsp cinnamon in the dough; 1/4 cup sugar and 1 tsp cinnamon on top; 23x33 cm at 175°C for 22-25 minutes)
+ok  Shugary Sweets uses 1 1/2 cups sugar, 2 3/4 cups flour, 2 tsp cream of tartar and 1 tsp baking soda in the same pan at 175°C for 22-26 minutes
+
+# sugar-cookie-bars
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/frosted-sugar-cookie-bars/
+src Preppy Kitchen | https://preppykitchen.com/sugar-cookie-bars/
+ok  Amounts follow Sally's (1 1/2 cups flour, 1 tsp baking powder, 1/4 tsp baking soda, 1/2 cup butter, 3/4 cup sugar, egg plus a yolk, 6 tbsp sprinkles; 23 cm square pan at 175°C for 25-26 minutes; buttercream of 3/4 cup butter, 2 1/4 cups icing sugar, 3 tbsp cream)
+ok  Preppy Kitchen makes a bigger 23x33 cm batch (3 3/4 cups flour, 3 eggs) baked 20-25 minutes at 175°C until the edges are lightly golden, under a similar buttercream
+
+# blueberry-crumb-bars
+src Smitten Kitchen | https://smittenkitchen.com/2008/07/blueberry-crumb-bars/
+src Cooking Classy | https://cookingclassy.com/blueberry-crumb-bars
+ok  Amounts follow Smitten Kitchen (3 cups flour, 1 cup sugar, 1 cup cold butter, 1 egg, 1 tsp baking powder, 1 tsp salt per her 2025 update, lemon zest; 4 cups blueberries with 1/2 cup sugar, 4 tsp cornstarch and the lemon's juice; 23x33 cm at 190°C for 45 minutes); Cooking Classy uses the same crumb with half brown sugar and 1/4 tsp salt, 1 tbsp cornstarch, baked 38-42 minutes at 190°C
+ok  Frozen berries thawed and drained follows Cooking Classy; both keep the bars in the fridge
+
+# hedgehog-slice
+src Bake Play Smile | https://bakeplaysmile.com/hedgehog-slice/
+src Wandercooks | https://www.wandercooks.com/hedgehog-slice/
+ok  Amounts follow Bake Play Smile (100 g butter, a 395 g tin of condensed milk and 150 g dark chocolate melted for the base, 250 g crushed plain biscuits, 1/2 cup each coconut and walnuts, 2 tbsp cocoa; 290 g dark chocolate and 2 tbsp oil on top; 18x28 cm tin, chilled at least 3 hours, 20 pieces)
+ok  Wandercooks makes the same no-bake base with 250 g arrowroot biscuits, 170 g butter, half a tin of condensed milk and mixed nuts under 180 g milk chocolate, chilled 1-2 hours
+
+# lemon-cupcakes
+src Preppy Kitchen | https://preppykitchen.com/lemon-cupcakes/
+src Taste of Home | https://www.tasteofhome.com/recipes/lemon-cupcakes
+ok  Cupcakes and frosting follow Preppy Kitchen (1 3/4 cups flour, 1 cup sugar rubbed with 2 tbsp zest, 3/4 cup melted butter, 2 eggs, 1/2 cup sour cream, 1/4 cup each milk and lemon juice; 1 cup butter and 4 1/2 cups icing sugar with zest and 2-4 tbsp juice; 12 cupcakes, 5 minutes at 190°C then 10-12 at 175°C)
+ok  Taste of Home makes 12 from a creamed batter of 1 1/2 cups flour, 1/2 cup butter, 1 cup sugar and 3 eggs with lemon zest, baked at 165°C for 15-22 minutes until a toothpick comes out clean
+
+# italian-cream-cake
+src Preppy Kitchen | https://preppykitchen.com/italian-cream-cake
+src Sugar Spun Run | https://sugarspunrun.com/italian-cream-cake
+ok  Cake follows Preppy Kitchen (2 1/3 cups flour, 2/3 cup butter and 1/2 cup shortening, 2 cups sugar, 6 separated eggs with the whites whipped and folded in, 1 cup buttermilk, 1 cup each coconut and pecans; three 20 cm pans at 175°C for 30-35 minutes)
+ok  Frosting is the middle of the two: Preppy Kitchen uses 2 blocks cream cheese, 1 1/2 cups butter and 7 cups icing sugar; Sugar Spun Run uses 16 oz cream cheese, 1 cup butter and 8 cups icing sugar; we use two 250 g blocks, 1 cup butter and 7 cups
+ok  Sugar Spun Run mixes a reverse-creamed batter with 2 whole eggs and the same nuts and coconut, baked in three 20 cm pans at 175°C for about 30 minutes
+
+# orange-chiffon-cake
+src Taste of Home | https://www.tasteofhome.com/recipes/orange-chiffon-cake/
+src Joy of Baking | https://joyofbaking.com/OrangeChiffonCake.html
+ok  Amounts follow Taste of Home (6 eggs, 2 cups flour, 1 1/2 cups sugar, 1/2 tsp baking soda, 3/4 cup orange juice, 1/2 cup oil, 2 tbsp zest; ungreased 25 cm tube pan at 175°C for 45-50 minutes, cooled upside down; glaze of 1/2 cup butter and 2 cups icing sugar)
+ok  Joy of Baking uses cake flour, 7 yolks and 8 whites, baking powder and 1/2 cup juice in the same ungreased 25 cm tube pan at 165°C for 55-60 minutes, also cooled upside down about 1 1/2 hours
+
+# swedish-visiting-cake
+src New England Today | https://newengland.com/food/desserts/dorie-greenspan-swedish-visiting-cake/
+src The View from Great Island | https://theviewfromgreatisland.com/swedish-visiting-cake
+ok  Follows Dorie Greenspan's recipe on New England Today (1 cup sugar rubbed with lemon zest, 2 eggs, 1 cup flour, 1/2 cup melted butter, vanilla and almond extract, 1/4 cup sliced almonds and sugar on top; 23 cm skillet or pan at 175°C for 25-30 minutes)
+ok  The View from Great Island uses the same base with 3/4 cup sugar and 1/2 tsp salt under an egg-white and almond meringue topping, baked at 175°C for 28-32 minutes
+
+# lamingtons
+src RecipeTin Eats | https://www.recipetineats.com/classic-lamingtons/
+src Preppy Kitchen | https://preppykitchen.com/lamingtons/
+ok  Amounts follow RecipeTin Eats (125 g butter, 1 cup sugar, 3 eggs, 1 3/4 cups flour with 3 1/2 tsp baking powder, 1/2 cup milk; 20 x 30 cm pan at 180°C for 25 minutes; icing of 4 cups icing sugar, 1/3 cup cocoa, 1 tbsp butter and 150 ml boiling water; squares frozen 1-1 1/2 hours, set 1-2 hours)
+ok  Preppy Kitchen uses nearly the same sponge (1 3/4 cups flour, 1 tbsp baking powder, 1/2 cup butter, 3 eggs) and the same icing with 1/2 cup boiling water, baked 18-20 minutes in a 20 x 30 cm pan and cut into 24, with freezing optional
+
+# basbousa
+src The Mediterranean Dish | https://www.themediterraneandish.com/basbousa-almond-coconut-semolina-cake/
+src Tasting Table | https://www.tastingtable.com/686173/semolina-cake-recipe-basbousa/?mode=print
+ok  Follows The Mediterranean Dish (1 cup each fine and coarse semolina, 1 cup sugar, 1 cup yogurt, 1/3 cup milk, 1/2 cup butter, 1 tsp baking powder; 23 cm pan at 175°C for 40-45 minutes; cooled syrup of 1 1/2 cups sugar and 1 3/4 cups water with cinnamon poured over the hot cake and soaked about an hour)
+ok  Tasting Table bakes a larger semolina, coconut and flour version with eggs in a 23 x 33 cm dish at 175°C for 20-25 minutes, broils it 3-4 minutes and soaks it in a sugar and lemon syrup
+
+# lemon-ricotta-cake
+src The Mediterranean Dish | https://themediterraneandish.com/lemon-ricotta-cake
+src Bigger Bolder Baking | https://www.biggerbolderbaking.com/lemon-ricotta-cake/
+ok  Follows The Mediterranean Dish (2 cups flour, 2 tsp baking powder and 1/2 tsp baking soda, 1/2 cup butter and 1/4 cup olive oil, 1 1/2 cups sugar, 3 eggs, 1 1/2 cups ricotta, 1/4 cup lemon juice; 23 cm springform at 175°C for 50-55 minutes)
+ok  Bigger Bolder Baking uses 1 1/2 cups flour, 3/4 cup butter, 1 1/2 cups sugar, 3 eggs and 2 cups ricotta in the same 23 cm springform at 180°C for 45-55 minutes, until a toothpick comes out clean, and keeps leftovers in the fridge up to 3 days
+
+# kladdkaka-swedish-sticky-chocolate-cake
+src Caroline's Cooking | https://carolinescooking.com/kladdkaka-swedish-sticky-chocolate-cake
+src Saveur | https://www.saveur.com/swedish-gooey-chocolate-cake-recipe
+ok  Amounts follow Caroline's Cooking (1/2 cup melted butter, 1 cup sugar, 2 eggs, 2/3 cup flour, 1/4 cup cocoa, 1/4 tsp salt, vanilla; 18-20 cm springform at 200°C for 10-15 minutes; serves 6)
+ok  Saveur uses 10 tbsp butter, 1 cup sugar, 7 tbsp cocoa, 2 eggs and 1 cup cake flour in a 23 cm springform at 200°C for about 10 minutes, cooled and chilled an hour
+fix Both sources pull the cake while the centre is still wet and wobbly; we bake a few minutes longer until the centre reaches 74°C, Health Canada's temperature for egg dishes, so it is fudgy but not raw
+
+# chess-pie
+src Well Plated | https://www.wellplated.com/chess-pie/
+src Preppy Kitchen | https://preppykitchen.com/chess-pie/
+ok  Amounts follow Well Plated (1 1/4 cups sugar, 3 tbsp cornmeal, 1 tbsp flour, 1/2 cup butter, 1/3 cup milk, 1 tbsp lemon juice, 4 eggs; 10 minutes at 220°C, then 30-40 at 175°C until the centre barely jiggles; cooled 2 hours)
+ok  Preppy Kitchen uses 1 1/2 cups sugar, 1/4 cup milk and vinegar instead of lemon in a blind-baked crust, baked 45 minutes at 175°C until it no longer wobbles; both bake the eggs until set
+
+# sour-cream-raisin-pie
+src The Kitchen Magpie | https://www.thekitchenmagpie.com/sour-cream-raisin-pie/
+src Taste of Home | https://www.tasteofhome.com/recipes/grandma-s-sour-cream-raisin-pie/print
+ok  Amounts follow The Kitchen Magpie (1 cup raisins, 2/3 cup sugar, 3 tbsp cornstarch, cinnamon, cloves and nutmeg, 1 cup sour cream, 1/2 cup cream, 3 yolks; 4-white brown sugar meringue baked 15 minutes at 175°C; cooled 1 hour and chilled 2)
+ok  Taste of Home matches the filling with 2% milk plus raisin liquid instead of cream and a 3-white meringue with 6 tbsp sugar, same 15 minutes at 175°C, 1 hour cool and 1-2 hours chill
+ok  Both boil the filling 2 minutes after the yolks go in, so the yolks are fully cooked, and bake the meringue until golden
+
+# flapper-pie
+src Food Bloggers of Canada | https://www.foodbloggersofcanada.com/easyrecipe-print/24300-0/
+src Mashed | https://www.mashed.com/1555042/classic-canadian-flapper-pie-recipe
+ok  Amounts follow Food Bloggers of Canada (1 1/2 cups crumbs, 6 tbsp butter, 1/2 cup sugar and cinnamon, crust baked 10 minutes at 175°C; custard of 2 1/2 cups milk, 3 yolks, 1/2 cup sugar, 1/4 cup cornstarch boiled until thick; 3-white meringue with 1/4 cup sugar baked 8-10 minutes; chilled several hours)
+ok  Mashed uses 2 cups crumbs, the same 2 1/2 cups milk with 4 yolks, 3 1/2 tbsp cornstarch and butter, and a 4-white meringue browned under the broiler; both cook the custard to a boil
+
+# bumbleberry-pie
+src Taste of Home | https://www.tasteofhome.com/recipes/bumbleberry-pie/
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/bumbleberry-pie-recipe
+ok  Filling follows Taste of Home, halved from its two pies (per pie 1 cup each blueberries, raspberries, sliced strawberries and rhubarb, 2 cups chopped apples, 1 cup sugar, 1/3 cup flour, 1 tbsp lemon juice; yolk wash; 175°C for 50-60 minutes until golden)
+ok  King Arthur uses blueberries, raspberries and blackberries with cornstarch, baked 15 minutes at 220°C then 50-55 at 175°C until bubbling vigorously and cooled several hours; we took its hot start, doneness cue and cooling for the same total bake time
+
+# s-mores-pie
+src Preppy Kitchen | https://preppykitchen.com/smores-pie/
+src Lil' Luna | https://lilluna.com/smores-pie/
+ok  Amounts follow Preppy Kitchen (2 cups crumbs, 1/2 cup butter, 1/4 cup sugar in an unbaked crust; 8 oz chocolate chips, 1 cup cream, 2 eggs, 2 tsp vanilla; 175°C for 25-30 minutes; chilled 2 hours; 2 cups mini marshmallows broiled 1-2 minutes just before serving)
+ok  Lil' Luna uses 1 1/2 cups crumbs, 1/3 cup butter, 10 oz chocolate, 1 1/4 cups cream and 2 eggs at 165°C for 25-30 minutes, chilled 4 hours, with marshmallows broiled just before serving
+fix Baked until the centre reaches 74°C, Health Canada's temperature for egg dishes, since neither source gives one; left off Vegetarian because marshmallows contain gelatin
+
+# cranberry-curd-tart
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/cranberry-curd-tart/
+src Food52 | https://food52.com/recipes/84033-best-cranberry-curd-tart-recipe
+ok  Amounts follow Sally's (1 1/4 cups crumbs, 3 tbsp sugar, 4 tbsp butter, crust baked 10 minutes at 175°C; 1 lb cranberries, 1 cup orange juice, 1 cup sugar, 1 egg plus 2 yolks, 2 tbsp cornstarch, 3 tbsp butter, boiled then simmered 5-7 minutes to about 93°C; chilled at least 6 hours; frozen without cream up to 3 months)
+ok  Food52 uses a cinnamon shortbread crust and 12 oz cranberries, 1 cup sugar, an orange, 2 eggs plus 2 yolks and 1/2 cup butter, brought to a simmer and then baked 10 minutes at 175°C in the crust; Sally's stovetop curd reaches 93°C, well past 74°C, so no bake is needed
+
+# concord-grape-pie
+src Taste of Home | https://www.tasteofhome.com/recipes/concord-grape-pie/
+src Baking Sense | https://baking-sense.com/2019/08/29/concord-grape-pie
+ok  Amounts follow Taste of Home (4 1/2 cups, about 2 lb, grapes slipped from their skins, pulp boiled 1 minute and seeded; 1 cup sugar, 1/4 cup flour, 2 tsp lemon juice; oat crumble of 1/2 cup each oats and brown sugar, 1/4 cup flour and butter; 220°C for 15 minutes with foil, then 20 more until golden)
+ok  Baking Sense uses 2 1/2 lb grapes and 1 1/4 cups sugar thickened with cornstarch on the stove under a double crust at 175°C for about 55 minutes until bubbling; its 2-hour cool is used here since Taste of Home gives none
+
+# butterscotch-pie
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/butterscotch-pie/
+src Taste of Home | https://www.tasteofhome.com/recipes/butterscotch-pie
+ok  Amounts follow Sally's (3/4 cup brown sugar, 3 tbsp cornstarch, 1 1/4 cups milk, 4 yolks; caramel of 1/3 cup sugar and 3 tbsp water with 1 cup cream; cooked to 91-93°C; 2 tbsp butter, 1/2 tsp salt; chilled at least 6 hours; whipped cream of 1 cup cream and 2 tbsp brown sugar); her optional 1 tsp bourbon, scotch or rum is swapped for the extra vanilla she offers
+ok  Taste of Home makes a butter, flour and 1 1/2 cup brown sugar base with 2 cups milk and 3 yolks boiled 2 minutes, topped with meringue baked at 175°C and chilled 3 hours; both cook the yolks well past 74°C
+
+# strawberry-pretzel-salad
+src Taste of Home | https://www.tasteofhome.com/recipes/strawberry-pretzel-dessert
+src Spend With Pennies | https://www.spendwithpennies.com/strawberry-pretzel-salad/
+ok  Follows Taste of Home (2 cups pretzels, 3/4 cup butter, 3 tbsp sugar; 8 oz cream cheese, 2 cups whipped topping, 1 cup sugar; two 3 oz boxes strawberry jelly in 2 cups boiling water with 2 lb frozen strawberries; 9 x 13 pan, crust baked 10 minutes at 175°C, set 4-6 hours); Spend With Pennies matches the crust and jelly but bakes at 190°C and uses 3/4 cup sugar in the filling
+ok  Filling sugar sits between the two (about 13 tbsp, the rest of the cup after the crust)
+
+# plum-crumble
+src Caroline's Cooking | https://www.carolinescooking.com/plum-crumble/
+src Entertaining with Beth | https://entertainingwithbeth.com/easy-plum-crumble/
+ok  Caroline's Cooking doubled (1 lb plums with 2 tbsp sugar, warm spices, 1 tsp cornstarch and lemon; topping of 1/2 cup flour, 1/4 cup almond flour, 3 tbsp each brown sugar and butter; 190°C for 35-45 minutes until lightly browned)
+ok  Entertaining with Beth also bakes at 190°C until golden and bubbling (25-30 minutes with a pecan crumb) and says the crumble can be made ahead and chilled
+
+# mango-float
+src Tasty | https://tasty.co/recipe/mango-float
+src Kitchen Confidante | https://kitchenconfidante.com/mango-float-crema-de-mangga
+ok  Follows Tasty (5 mangoes, 4 cups cream whipped with a can of condensed milk, 2 tsp vanilla and 1/2 tsp kosher salt, about 1/4 tsp table salt; 21 graham crackers in three layers in a 7 x 11 dish; chilled 4-6 hours or frozen overnight)
+ok  Kitchen Confidante also uses 5 mangoes in a 9 x 13 dish with 2 cups cream, half a can of condensed milk and ladyfingers with graham crumbs, chilled at least 8 hours; we chill at least 6 hours, between the two
+
+# cranachan
+src Bigger Bolder Baking | https://www.biggerbolderbaking.com/wprm_print/best-cranachan-recipe
+src olive magazine | https://www.olivemagazine.com/recipes/entertain/cranachan/
+ok  Follows Bigger Bolder Baking (2/3 cup oats toasted in a dry pan about 3 minutes, 2 cups cream whipped to medium peaks with honey and the oats, 1 1/4 cups crushed raspberries plus 1/4 cup to garnish, chilled 1-3 hours); olive magazine uses 75 g oats, 500 ml cream with icing sugar, 400 g raspberries and 2 tbsp honey
+ok  Both add whisky (3 and 5 tbsp); we leave it out to keep the dessert alcohol-free and use a little more honey instead
+
+# blackberry-cobbler
+src Love and Lemons | https://www.loveandlemons.com/BLACKBERRY-COBBLER
+src Preppy Kitchen | https://preppykitchen.com/blackberry-cobbler/
+ok  Batter follows Love and Lemons (1 cup flour, 3/4 cup sugar, 1 1/2 tsp baking powder, 1 cup milk, 4 tbsp butter; berries on top with a sugar sprinkle; 20 cm dish at 175°C for 50-65 minutes); Preppy Kitchen uses the same pan and temperature for about an hour with 1 1/2 cups self-raising flour and 1 cup sugar in the batter
+ok  Berries and sugar on top sit between the two: a heaping 2 cups with a sprinkle in Love and Lemons, 3 cups tossed with 1/2 cup sugar in Preppy Kitchen; Love and Lemons serves 4 and Preppy Kitchen 8 from this pan, so we say 6
+
+# southern-fried-apples
+src Budget Bytes | https://www.budgetbytes.com/fried-apples/
+src Southern Bite | https://southernbite.com/southern-fried-apples/
+ok  Follows Budget Bytes (1/2 cup butter, 5 Granny Smith apples in wedges, 1/2 cup sugar, 2 tsp cinnamon, 1/4 tsp each nutmeg and salt, 25-30 minutes over medium; keeps 3-4 days, freezes 2 months)
+ok  Southern Bite uses 4 Granny Smiths with 1/4 cup butter, 1/2 cup brown sugar and 1 tsp cinnamon, cooked over medium then medium-low until tender, about 20 minutes
+
+# cherry-crisp
+src A Couple Cooks | https://www.acouplecooks.com/cherry-crisp-recipe/
+src Brown Eyed Baker | https://www.browneyedbaker.com/cherry-crisp-recipe/
+ok  Follows A Couple Cooks (5 cups cherries with 1/2 cup sugar, 2 tbsp cornstarch, lemon zest and 2 tsp vanilla; 3/4 cup each oats and flour, 1/2 cup brown sugar, 8 tbsp butter; 175°C for 45-50 minutes, cooled 30-60 minutes)
+ok  Brown Eyed Baker uses 6 cups cherries with 2 tbsp sugar and 1 tbsp cornstarch under a pecan crumble in a similar 8 x 8 dish, baked 40 minutes at 190°C and 5 at 205°C until bubbling and deep golden
+
+# banana-fritters
+src Jo Cooks | https://www.jocooks.com/recipes/banana-fritters/
+src African Bites | https://www.africanbites.com/caribbean-banana-fritters/
+ok  Follows Jo Cooks (4 mashed bananas, 1/4 cup milk, 1 cup flour, 1 tbsp sugar, 1 tsp baking powder, 1/2 tsp baking soda, 1/2 tsp salt; spoonfuls fried in 2.5 cm of oil at 175°C about 5 minutes, turning once; makes 12)
+ok  African Bites also fries mashed-banana batter about 5 minutes, turning once, in shallower oil at 180-190°C, with brown sugar, nutmeg and vanilla in the batter
+
+# butter-croissants
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/homemade-croissants/
+src Preppy Kitchen | https://preppykitchen.com/croissants/
+ok  Amounts and method follow Sally's (4 cups flour, 1/4 cup sugar, 2 tsp salt, 1 tbsp yeast, 1 1/2 cups cold milk and 4 tbsp butter in the dough; 1 1/2 cups butter beaten with 2 tbsp flour for the butter layer; three letter folds, 4-hour chills, 16 croissants, 1 hour at room temperature and 1 hour chilled, 200°C about 20 minutes with egg and milk wash)
+ok  Preppy Kitchen matches closely with 4 cups flour, 2 1/2 tsp salt and 1 1/4 cups butter in the block, four letter folds with 30-minute chills and an overnight rest, 14 croissants proofed 2 1/2-3 hours and baked at 220°C dropped to 190°C for 15-20 minutes
+
+# almond-bear-claws
+src Taste of Home | https://www.tasteofhome.com/recipes/almond-bear-claws
+src House of Nash Eats | https://houseofnasheats.com/wprm_print/almond-bear-claw-pastry-recipe
+ok  Amounts and method follow Taste of Home (1 1/2 cups cold butter tossed with 3 of the 5 cups flour, 1 1/4 cups half-and-half heated to 49-54°C, two roll-and-folds, chilled 4-24 hours; egg white, 3/4 cup icing sugar and 1/2 cup almond paste filling; 1 hour rise, 190°C about 15 minutes, 18 claws, keeps a week in the fridge or 2 months frozen)
+ok  House of Nash Eats shapes them the same way (12-inch squares cut into 12 x 4-inch strips, filled, cut in 3 and slit) from a similar cold-butter dough folded three times, rises them 1 hour and bakes at 190°C for 16-20 minutes; its richer filling adds butter and almond flour, and we kept the simpler one
+
+# loukoumades-greek-honey-doughnuts
+src The Mediterranean Dish | https://www.themediterraneandish.com/loukoumades/
+src Dimitra's Dishes | https://www.dimitrasdishes.com/loukoumades-greek-doughnuts-in-a-honey-syrup/
+ok  Amounts follow The Mediterranean Dish (1 cup water, 2 tbsp sugar, 2 tbsp yeast, 3 cups flour, 2 tbsp cornstarch, 1 cup milk, 3 tbsp olive oil, risen 1 hour; syrup of 1 cup each water, honey and sugar simmered 20 minutes and cooled; fried 2-3 minutes and dipped hot in cool syrup)
+ok  Dimitra's Dishes uses a looser batter (4 cups flour, 3 cups liquid, 2 packets yeast, 1 hour of rising) and a sugar-honey-cinnamon syrup, fried about 3 minutes at 175-190°C; The Mediterranean Dish fries at 165°C, so we used 175°C, between the two
+
+# paris-brest
+src Joy of Baking | https://joyofbaking.com/printpages/IndividualParisBrestprint.html
+src Food52 | https://food52.com/recipes/39848-paris-brest
+ok  Amounts and method follow Joy of Baking (choux of 55 g butter, 1/4 cup each milk and water, 1/2 cup flour and 2 eggs, piped into seven 9 cm rings and baked at 180°C for 20 minutes then 165°C for 25-30; pastry cream of 1 1/4 cups milk, 4 yolks, 1/3 cup sugar and 2 1/2 tbsp cornstarch boiled 2 minutes; 300 g pastry cream beaten with 85 g butter and 75 g praline paste)
+ok  Food52 makes one large ring with the same choux method (paste dried in the pan, eggs beaten in, oven opened as little as possible, baked at 200°C) and fills it with the same kind of boiled pastry cream beaten with butter and praliné
+
+# orange-morning-buns
+src Brown Eyed Baker | https://www.browneyedbaker.com/?p=32081
+src The Little Epicurean | https://www.thelittleepicurean.com/wprm_print/morning-buns
+ok  Amounts and method follow Brown Eyed Baker (3 cups flour, 1 1/2 cups butter flaked in a bag, 1 cup sour cream, 1/4 cup orange juice, 3 tbsp ice water and a yolk; filling of 1/2 cup each white and brown sugar, 1 tbsp zest, 2 tsp cinnamon and vanilla; 12 buns chilled 4-24 hours, risen in a warmed oven, baked 5 minutes at 220°C then 40-50 at 165°C)
+ok  The Little Epicurean makes a fully laminated dough but the same orange, cinnamon and two-sugar filling rolled up, cut into 12 and baked in muffin cups until deep golden (190°C, 25-30 minutes in giant tins)
+
+# boston-cream-doughnuts
+src Baker by Nature | https://bakerbynature.com/wprm_print/boston-cream-donuts
+src Sugar Spun Run | https://sugarspunrun.com/wprm_print/homemade-boston-cream-donuts
+ok  Amounts and method follow Baker by Nature (dough of 2 packets yeast, 3/4 cup milk, 5 tbsp butter, 1/3 cup sugar, 1 egg and 1 yolk, 3 3/4 cups flour, risen 1 hour and 45 minutes, 6 cm rounds fried at 180°C for 1-2 minutes a side; pastry cream of 8 yolks, 1 cup sugar, 1/2 cup cornstarch and 2 3/4 cups milk boiled 2 minutes and chilled 2 hours; glaze of 170 g chocolate and 2/3 cup cream; keeps 48 hours in the fridge)
+ok  Sugar Spun Run matches with 3 1/2 cups flour, 1/3 cup sugar, 2 eggs and 6 tbsp butter, 2 cm thick 7.5 cm rounds, two rises, 175°C oil, pastry cream piped through the side and a chocolate-cream dip glaze, refrigerated up to 48 hours
+
+# mandazi-east-african-doughnuts
+src African Bites | https://www.africanbites.com/mandazi-east-african-doughnuts/
+src Jo Cooks | https://www.jocooks.com/recipes/mandazi-african-donuts/
+ok  Amounts follow African Bites (1/4 cup water, 1/2 cup coconut milk, 2 tsp yeast, 1/4-1/2 cup sugar so we used 1/3, 1 tsp salt, 1 egg, 3 cups flour, 3 tbsp coconut, 1 tsp cardamom; risen 1-2 hours, 4 balls cut into 6 triangles each, rested 15 minutes)
+ok  Jo Cooks uses the same 3 cups flour, 1/2 cup coconut milk, egg, cardamom and 1/2 cup sugar, rolled 1 cm thick and cut in triangles; African Bites fries at 190°C and Jo Cooks at 175°C, so we used 180°C, and Jo Cooks gives the 4 days in the fridge and freezing
+
+# jalebi
+src Cook with Manali | https://cookwithmanali.com/crispy-homemade-jalebi
+src Swasthi's Recipes (Indian Healthy Recipes) | https://www.indianhealthyrecipes.com/jalebi-recipe/
+ok  Amounts and method follow Cook with Manali (1 cup flour, 1 tbsp besan, 1/4 tsp baking powder, a pinch of baking soda, 3 tbsp yogurt, about 1/2 cup plus 2-3 tbsp water fermented 10-12 hours; syrup of 1 cup sugar and 1/2 cup water to one-string with cardamom, saffron and lemon; piped into low oil then fried on medium-high and dipped a few seconds)
+ok  Swasthi's uses the same flour and yogurt batter (besan when fermenting overnight), a 1 1/2 cup sugar syrup, oil hot enough that batter rises without browning, about 2 minutes then 1 minute of frying and a 2-minute soak for softer, juicier jalebi; neither gives an oil temperature, so we describe the test both use

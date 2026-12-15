@@ -94,3 +94,34 @@ src Budget Bytes | https://www.budgetbytes.com/dunkaroos/
 src Tasting Table | https://www.tastingtable.com/686669/homemade-dunkaroos-recipe-easy-dunkaroo-dip-cookie-recipes/?mode=print
 ok  Amounts follow Budget Bytes (1/2 cup salted butter, 1/4 cup brown and 1 cup white sugar, 1 egg, 1 cup graham flour and 1 cup flour with cinnamon; rolled 1/4 inch, 2-inch cutters, 175°C for 8-10 minutes; dip of 1/2 cup butter, 2 cups icing sugar, 2 tbsp milk and sprinkles; cookies keep 3-5 days, dip a week chilled)
 ok  Tasting Table uses a plain cinnamon dough chilled 2 hours, rolled 1/8 inch and baked at 175°C for 5-7 minutes, with the same butter and icing sugar dip; we kept Budget Bytes' no-chill dough and added a short chill only if it gets soft
+
+# toum-lebanese-garlic-sauce
+src The Mediterranean Dish | https://www.themediterraneandish.com/toum-garlic-sauce/
+src The Woks of Life | https://thewoksoflife.com/toum-recipe-lebanese-garlic-sauce/
+ok  Amounts follow The Mediterranean Dish (1 head garlic, 1 tsp salt, juice of 1 lemon, 1 3/4 cups neutral oil, 4-6 tbsp ice water added 1 tbsp after each 1/4 cup oil, about 10 minutes in a food processor); The Woks of Life blends 6-8 cloves with 2/3 cup oil and 3 tbsp lemon juice plus a raw egg white in a bullet blender, which we left out
+fix Kept 7 days in the fridge rather than The Mediterranean Dish's 4 weeks (The Woks of Life says 1-2 weeks), since homemade raw garlic in oil should be refrigerated and used within a week
+
+# roasted-tomatillo-salsa-verde
+src Love and Lemons | https://www.loveandlemons.com/roasted-tomatillo-salsa/
+src Inspired Taste | https://inspiredtaste.net/901/roasted-tomatillo-salsa-salsa-verde
+ok  Amounts follow Love and Lemons (9 medium tomatillos, 1 small onion, 1-2 serranos or jalapeños, 4 unpeeled garlic cloves, 2 tbsp oil, 2 tbsp lime juice, 1/2 cup cilantro, 1 1/4 tsp salt; roasted at 230°C for 15-20 minutes); Inspired Taste broils 1 lb tomatillos with a jalapeño, a serrano and 2 garlic cloves for 10-12 minutes and blends them with 1/2 cup broth, 1 tbsp lime and 1/2 tsp salt
+ok  Keeps 5 days per Love and Lemons (Inspired Taste says about a week); freezing up to 3 months is from Inspired Taste
+
+# chicken-liver-pate
+src The Daring Gourmet | https://www.daringgourmet.com/chicken-liver-pate/
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/5357-chicken-liver-pate
+ok  Amounts follow The Daring Gourmet (1 lb livers, 8 tbsp butter with 2 for sautéing and 6 blended in, 2 shallots, 2 garlic, 1 1/2 tsp thyme, 1/2 tsp nutmeg, 2 tbsp optional brandy, 3 tbsp cream, 3/4 tsp salt; chilled 4 hours or overnight); America's Test Kitchen also uses 1 lb livers and 8 tbsp butter, with 3 shallots, thyme, 3/4 cup vermouth and 2 tsp brandy, chilled about 6 hours
+fix Livers cooked until no pink is left (74°C), Health Canada's temperature for poultry; both sources stop while the livers are still pink inside, so this pâté is slightly firmer
+ok  Kept 3 days per America's Test Kitchen (The Daring Gourmet says a week); freezing up to 3 months is from The Daring Gourmet
+
+# bacon-jam
+src Brown Eyed Baker | https://www.browneyedbaker.com/bacon-jam-recipe/
+src Rachel Cooks | https://www.rachelcooks.com/bacon-jam/
+ok  Amounts follow Brown Eyed Baker (1 lb thick-cut bacon, 1 onion, 1 shallot, 5 garlic cloves, 3/4 cup coffee, 1/2 cup water, 1/3 cup each cider vinegar and maple syrup, 2 tbsp brown sugar, 1 tbsp honey; simmered 1-1 1/2 hours); Rachel Cooks uses 1 lb bacon with 1/4 cup each cider vinegar, coffee, balsamic, maple syrup, brown sugar and bourbon, simmered about 30 minutes
+ok  Keeps 2 weeks in the fridge and 3 months frozen per Brown Eyed Baker (Rachel Cooks says up to 4 weeks); Brown Eyed Baker warns it is not safe to can at home, so it is fridge or freezer only
+
+# hot-reuben-dip
+src Brown Eyed Baker | https://www.browneyedbaker.com/hot-reuben-dip/
+src Taste of Home | https://www.tasteofhome.com/recipes/hot-reuben-dip
+ok  Amounts follow Brown Eyed Baker (8 oz cream cheese, 6 oz Swiss with a third on top, 4 oz corned beef, 1/2 cup Thousand Island, 1/2 cup squeezed sauerkraut; 200°C about 15 minutes until bubbly at the edges); Taste of Home uses 1/2 lb corned beef and 1 cup sauerkraut with sour cream and ketchup instead of dressing, covered at 190°C 30 minutes then 5 uncovered
+fix Heated until steaming hot in the centre (74°C), Health Canada's reheating temperature for deli meats, since neither source gives one

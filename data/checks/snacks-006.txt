@@ -1,0 +1,165 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# whipped-ricotta-with-hot-honey
+src Every Last Bite | https://www.everylastbite.com/whipped-ricotta-cheese-dip-with-hot-honey/
+src Erin Lives Whole | https://www.erinliveswhole.com/hot-honey-whipped-ricotta-recipe/
+ok  Amounts follow Every Last Bite (12 oz ricotta, 1/2 tsp salt, 1/4 tsp pepper, 1 tsp lemon juice, 1 tbsp olive oil, blended 2-3 minutes, topped with 2 tbsp hot honey, thyme and 2 tsp lemon zest); Erin Lives Whole whips 16 oz ricotta with 2 tbsp olive oil and 1/2 tsp salt under 1/4 cup hot honey and a sweet potato topping
+ok  Keeps 2-3 days per Every Last Bite and up to 3 per Erin Lives Whole, who says not to freeze it as the ricotta turns grainy
+
+# cannoli-dip
+src Brown Eyed Baker | https://www.browneyedbaker.com/wprm_print/cannoli-dip
+src Spend With Pennies | https://www.spendwithpennies.com/cannoli-dip/
+ok  Amounts follow Brown Eyed Baker (24 oz drained ricotta, 3/4 cup icing sugar, 3 tbsp mascarpone, 1 1/2 tsp vanilla, mini chips on top); Spend With Pennies uses 1 1/2 cups ricotta with 8 oz cream cheese, 1 cup icing sugar and 3/4 cup mini chips
+ok  Draining 15 minutes and chilling 30 follow Spend With Pennies (10 and 30) since Brown Eyed Baker gives no times; kept 3 days, though Spend With Pennies says up to 5
+
+# s-mores-dip
+src Budget Bytes | https://www.budgetbytes.com/smores-dip/
+src Spend With Pennies | https://www.spendwithpennies.com/hot-smores-dip/
+ok  Amounts follow Budget Bytes (1 1/2 cups semi-sweet and 1/2 cup white chocolate chips under 1 cup mini marshmallows; 175°C about 8 minutes, then broiled about 2 minutes, with a warning that it can catch fire); Spend With Pennies melts 1 cup milk chocolate with 2 tbsp milk and 1 1/2 cups marshmallows on the stove, tops it with 1/2 cup more and broils about 1 minute
+ok  Leftovers keep 3-4 days per Budget Bytes and about 3 per Spend With Pennies; reheat in the microwave until melty
+
+# toasted-ravioli
+src Taste of Home | https://www.tasteofhome.com/recipes/toasted-ravioli/print/
+src Chew Out Loud | https://www.chewoutloud.com/crispy-toasted-ravioli-recipe/
+ok  Coating and frying follow Taste of Home (1 cup seasoned crumbs, 1/4 cup Parmesan, 2 tsp basil, 1 cup flour, 2 eggs for a 9 oz package of ravioli; 1 cm of oil at 190°C, 1 to 2 minutes a side), which uses beef ravioli; we use cheese ravioli as Chew Out Loud does
+ok  Chew Out Loud dips 16 oz fresh cheese ravioli in egg and seasoned panko and bakes them at 220°C for 15 to 20 minutes instead of frying
+
+# fried-green-tomatoes
+src Budget Bytes | https://www.budgetbytes.com/fried-green-tomatoes/
+src Belly Full | https://bellyfull.net/fried-green-tomatoes/
+ok  Amounts follow Budget Bytes (4 large green tomatoes in 1/3-inch slices; 1/2 cup flour split between plain and the cornmeal mix, 1/2 cup cornmeal, 1/2 cup buttermilk, 2 eggs, 1 1/3 cups oil halfway up the slices, 2 to 3 minutes a side), with smoked paprika in place of its optional BBQ rub
+ok  Budget Bytes gives no oil temperature; we use Belly Full's 175°C (350°F). Belly Full uses buttermilk, egg white, panko and cornmeal and fries 3 to 5 minutes a side, so we chose about 3
+
+# corn-fritters
+src Preppy Kitchen | https://preppykitchen.com/corn-fritters/
+src Spend With Pennies | https://www.spendwithpennies.com/easy-corn-fritters/
+ok  Amounts follow Preppy Kitchen (1 cup flour, 2 tsp sugar, 1 1/2 tsp baking powder, 3 cups corn, 2 eggs, 1/2 cup milk; 1/4-cup mounds pressed 1 cm thick, oil at 185°C, 2 to 3 minutes a side)
+ok  Spend With Pennies uses 1/3 cup flour with 1/4 cup cornmeal, 1 egg, 2 cups corn and Monterey Jack, cooked over medium heat 3 to 4 minutes a side; its 3-day fridge and 3-month freezer storage is what we list
+
+# siu-mai-pork-and-shrimp-dumplings
+src RecipeTin Eats | https://www.recipetineats.com/wprm_print/siu-mai-shumai-chinese-steamed-dumplings
+src The Woks of Life | https://thewoksoflife.com/shumai/
+ok  Filling follows RecipeTin Eats (350 g fatty pork, 150 g prawns, 3 dried shiitake, 3/4 tsp salt, 2 1/2 tsp sugar, 1 tsp soy, 1 1/2 tbsp Shaoxing; 20 to 24 dumplings, steamed 8 minutes to 75°C inside)
+ok  The Woks of Life uses 280 g pork and 225 g shrimp with ginger and oyster sauce and steams 12 minutes, so we use the middle, about 10 minutes, checked to Health Canada's 71°C for pork
+
+# prosciutto-wrapped-asparagus
+src Wholesome Yum | https://www.wholesomeyum.com/prosciutto-wrapped-asparagus/
+src Evolving Table | https://www.evolvingtable.com/prosciutto-wrapped-asparagus/
+ok  Follows Wholesome Yum (24 spears, 12 slices or about 115 g prosciutto halved lengthwise, 1 tbsp oil, 1/4 tsp each salt and pepper; 200°C for 5 minutes, turned, then 3 to 5 more, optional 2-minute broil)
+ok  Evolving Table wraps bundles of 2 or 3 spears in whole slices (1 lb asparagus, 1/2 lb prosciutto) and roasts them on a rack at 220°C for 12 to 15 minutes until bright green and tender
+
+# coxinhas-brazilian-chicken-croquettes
+src Olivia's Cuisine | https://www.oliviascuisine.com/?p=649
+src Easy and Delish | https://easyanddelish.com/coxinha-de-frango-chicken-fritters
+ok  Amounts follow Olivia's Cuisine (1.5 lb chicken breast and a potato poached in bouillon; 2 onions, 3 garlic cloves, poultry seasoning, parsley and 8 oz cream cheese in the filling; 2 1/2 cups broth, 2 tbsp butter and 2 1/2 cups flour in the dough; about 30 small coxinhas, fried 2 to 5 minutes a batch, frozen unfried or made a day ahead)
+ok  Olivia's Cuisine gives no oil temperature; we use Easy and Delish's 180°C (350°F). Easy and Delish uses 3 cups cooked chicken with a broth and flour dough and a flour, egg white and crumb coating
+fix Chicken poached to 74°C, Health Canada's temperature for poultry, since neither source gives one
+
+# aloo-tikki-indian-potato-patties
+src Swasthi's Recipes | https://indianhealthyrecipes.com/aloo-tikki-recipe/
+src Dassana's Veg Recipes | https://www.vegrecipesofindia.com/aloo-tikki-aloo-pattice-recipe-made-from-leftover-potatoes
+ok  Follows Swasthi's plain tikki (550 to 600 g potatoes, 1 tbsp ginger, 3/4 tsp garam masala, 1/2 tsp chaat masala, 1/2 to 3/4 tsp chili powder, 3/4 tsp salt, 2 tbsp cornflour, 4 tbsp crumbs; 8 to 9 patties shallow-fried in 4 to 6 tbsp oil over medium heat, 2 to 3 minutes before flipping), without the optional ghee so it stays vegan
+ok  Dassana's uses 500 g potatoes with 1/4 cup each breadcrumbs and arrowroot and shallow-fries in about 2 tbsp oil a batch until golden; both pressure-cook the potatoes, so we boil them in a pot until fork-tender instead
+
+# crispy-polenta-fries
+src The Mediterranean Dish | https://www.themediterraneandish.com/crispy-baked-polenta-fries/
+src Preppy Kitchen | https://preppykitchen.com/polenta-fries/
+ok  Follows The Mediterranean Dish (2 1/2 cups liquid, 1 cup coarse polenta, 1 tsp salt, garlic and Italian seasoning; set in a 20 cm dish at least 1 hour; 2 tbsp oil, 220°C for 25 to 35 minutes, turned at 15)
+ok  Preppy Kitchen uses the same 2 1/2 cups water to 1 cup polenta with Parmesan and butter, chills 1 hour or overnight and bakes 1 cm planks at 220°C for 25 to 30 minutes; The Mediterranean Dish cuts thinner sticks, so we chose 1 cm
+
+# alabama-fire-crackers
+src Lana's Cooking | https://www.lanascooking.com/alabama-fire-crackers/
+src Spicy Southern Kitchen | https://spicysouthernkitchen.com/alabama-fire-crackers/
+ok  Amounts follow Lana's Cooking (1 cup butter, a 1 oz ranch packet, 2 tbsp red pepper flakes, 1/2 tsp garlic powder, 1 tsp hot sauce, 1 lb saltines; soaked 1 hour turning every 10 minutes, baked at 150°C for 15 minutes, keeps a week airtight)
+ok  Spicy Southern Kitchen uses 1 2/3 cups oil with 2 ranch packets and 2-3 tbsp pepper flakes on the same 1 lb box, soaked overnight and baked at 120°C for 15 minutes
+
+# poha-chivda
+src Cook With Manali | https://www.cookwithmanali.com/roasted-poha-chivda/
+src Veg Recipes of India | https://www.vegrecipesofindia.com/poha-chivda-recipe/
+ok  Amounts and method follow Cook With Manali (200 g thin poha roasted 15 minutes at 180°C, 50 g each peanuts and cashews roasted 11-13 minutes, 2.5 tbsp oil for the curry leaves, hing, 1/2 tsp turmeric, 3/8 tsp chili, 1/2-3/4 tsp salt, 2 tsp powdered sugar)
+ok  Veg Recipes of India's roasted version dry-roasts 2 cups thin poha in a pan for 3-4 minutes, fries the nuts, and seasons with the same 2 tsp powdered sugar, turmeric, hing and 1-1.5 tsp salt; it keeps about a week airtight, as we say
+ok  Gluten-free only with gluten-free hing, as Cook With Manali notes; we name it in the ingredient
+
+# toasted-coconut-chips
+src Cupcake Project | https://www.cupcakeproject.com/how-to-make-toasted-coconut-chips-with-sea-salt-and-caramel/
+src Mind Over Munch | https://mindovermunch.com/recipes/toasted-coconut-chips/
+ok  Amounts follow Cupcake Project (1 1/3 cups unsweetened flakes, 2 tbsp sugar, 2 tsp water, 1/8 tsp sea salt; 165°C for 5-10 minutes, checking often; 6 servings)
+ok  Mind Over Munch toasts plain large flakes at 180°C for 3-4 minutes and warns they burn quickly, as both do; it keeps them 5 days and Cupcake Project several weeks, so we say 2 weeks
+
+# crispy-roasted-green-peas
+src Healthy Little Foodies | https://www.healthylittlefoodies.com/roasted-peas/
+src Melanie Cooks | https://www.melaniecooks.com/roasted-green-peas/12712
+ok  Amounts and method follow Healthy Little Foodies (250 g frozen peas thawed and patted dry, 1 tsp olive oil, 1 tsp sumac; 175°C for 40 minutes shaking every 10 minutes; keeps about 3 days)
+ok  Melanie Cooks uses the same 2 cups peas and 1 tsp oil at 190°C for 45 minutes, plus 10 if needed, and salts them while warm, as we do
+
+# korean-roasted-seaweed-gim
+src Maangchi | https://www.maangchi.com/recipe/gim-gui
+src My Korean Kitchen | https://mykoreankitchen.com/roasted-seaweed-recipe
+ok  Amounts and stacking method follow Maangchi (20 sheets, 2 tbsp cooking oil and 2 tsp sesame oil, 1 tsp kosher salt; low heat about 15 seconds a sheet; crisp 3-4 days, frozen a month or more)
+ok  My Korean Kitchen brushes 10 sheets with 1 tbsp each sesame and perilla oil and under 1/4 tsp salt, toasting each 15-20 seconds a side on medium-low, with the same 3-4 day and 1 month storage
+
+# cottage-cheese-chips
+src Belly Full | https://bellyfull.net/cottage-cheese-chips/
+src The Big Man's World | https://thebigmansworld.com/cottage-cheese-chips/
+ok  Method follows Belly Full (full-fat small curd cottage cheese in 2-tsp mounds flattened thin, 3 tsp seasoning per 1/2 cup, 175°C for 20-25 minutes plus 5 if soft); we doubled it to 1 cup with 2 tbsp seasoning
+ok  The Big Man's World drains 1 cup (240 g) first and bakes 1-tbsp mounds at 180°C for 30 minutes (up to 35); both say they are best eaten fresh and go soft in the fridge, so we say eat them the same day
+
+# chocolate-dipped-clementines
+src Food Network | https://www.foodnetwork.com/recipes/chocolate-dipped-clementines-recipe-1960706
+src How Sweet Eats | https://www.howsweeteats.com/wprm_print/chocolate-dipped-clementines
+ok  Amounts follow Food Network (7-8 clementines, a 4 oz bar of 60-70% dark chocolate, a few grains of sea salt each; chilled about 10 minutes to set; about 54 pieces)
+ok  How Sweet Eats dips 6 clementines in 1 cup semi-sweet chips melted with 1 tbsp coconut oil at half power in 30-second bursts, half-dips each segment, adds flaked salt and chills 10 minutes; it says they keep in the fridge without giving days, so we say 2
+
+# banana-baked-oatmeal-cups
+src Live Well Bake Often | https://www.livewellbakeoften.com/banana-baked-oatmeal-cups/
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/banana-oatmeal-cups/
+ok  Amounts follow Live Well Bake Often (2 1/4 cups rolled oats, 1 tsp baking powder, 1/2 tsp cinnamon, 1 cup mashed banana, 3/4 cup milk, 1/4 cup honey, 1 egg; 12 cups at 175°C for 20-25 minutes; fridge a week, freezer 3 months)
+ok  Feel Good Foodie uses 3 cups oats, 1 1/2 cups milk, maple syrup and flaxseed instead of egg, baked 25-30 minutes at 175°C, keeping 5 days in the fridge and 3 months frozen; we say 5 days
+
+# dirt-cups
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/dirt-pudding-recipe
+src Spend With Pennies | https://www.spendwithpennies.com/oreo-dirt-cups/
+ok  Pudding and layering follow Sally's (1 1/3 cups sugar, 1/2 cup cocoa, 1/3 cup cornstarch, 4 1/2 cups whole milk, 3 tbsp butter, 2 tsp vanilla, boiled 1 minute; 24-30 Oreos and 24 worms for 8 cups; chilled 1 hour, then 3 hours after layering, up to 48)
+ok  Spend With Pennies uses a box of instant chocolate pudding with 2 cups milk and 8 crushed Oreos for 4 cups, topped with gummies; same pudding, crumb and worm layers
+
+# monkey-bread-muffins
+src Bless This Mess | https://www.blessthismessplease.com/monkey-bread-muffins/
+src Inside BruCrew Life | https://insidebrucrewlife.com/monkey-bread-muffins
+ok  Amounts follow Bless This Mess (2 cups plus 2 tbsp flour, 3 tbsp sugar in the dough and 1/2 cup for rolling, 1 tbsp baking powder, 1/2 cup buttermilk, 1/3 cup milk, 1/3 cup butter; 6 tbsp butter, 3/4 cup brown sugar and 2 tsp cinnamon on top; 12 muffins at 175°C for 18-22 minutes); 1 tbsp baking powder is about 1 1/2 tsp per cup of flour, within normal range
+ok  Inside BruCrew Life uses a yeast dough instead, with pieces dipped in butter and cinnamon sugar, 4 per cup, baked at 190°C for 13-14 minutes under the same icing sugar and milk glaze
+
+# homemade-fig-newtons
+src Girl Versus Dough | https://www.girlversusdough.com/homemade-fig-newtons/
+src Broma Bakery | https://bromabakery.com/homemade-fig-newtons-recipe/
+ok  Amounts follow Girl Versus Dough (2 1/2 cups figs blended with 1/2 cup applesauce and 2 tbsp orange juice; 1/2 cup butter, 1/2 cup each white and brown sugar, 2 eggs, 2 1/2 cups flour; chilled 1 hour, 14 x 9 inch rectangles cut into 3 strips, 175°C for 15-17 minutes, cut warm); it says about 60 cookies, and 9 per strip gives 54
+ok  Broma Bakery simmers the figs with water and orange before blending and uses 1 egg and 1 1/2 cups flour, with the same chill, 3-strip fold and cut, baked at 165°C for 20 minutes; both keep a week sealed, and Broma freezes them 3 months
+
+# homemade-vanilla-wafers
+src Sugar Spun Run | https://sugarspunrun.com/homemade-vanilla-wafers-recipe
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/vanilla-wafers-recipe
+ok  Amounts follow Sugar Spun Run (1/2 cup butter, 2/3 cup sugar, 1 egg, 4 tsp vanilla, 1 1/2 cups flour, 3/4 tsp baking powder, 1/2 tsp salt, 1 tbsp milk; 2-teaspoon scoops at 175°C for 12-14 minutes; about 55, keeps 3-5 days)
+ok  King Arthur uses melted butter, 2 egg whites and 1 2/3 cups flour with 2/3 cup sugar, piped as 2.5 cm mounds and baked at 175°C for 15-20 minutes until lightly browned at the edges; same oven and doneness
+
+# homemade-chocolate-sandwich-cookies
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/homemade-oreos
+src Brown Eyed Baker | https://www.browneyedbaker.com/chocolate-sandwich-cookies-homemade-oreos
+ok  Amounts follow Sally's (1 1/4 cups flour, 1/2 cup Dutch-process cocoa, 1 tsp baking soda, 1/2 cup butter, 3/4 cup white and 1/4 cup brown sugar, 1 egg; filling of 1/4 cup each butter and shortening with 1 3/4 cups icing sugar; 2-teaspoon discs chilled 10 minutes, 175°C for 8-10 minutes; 20-21 sandwiches)
+ok  Brown Eyed Baker rolls and cuts a 2 cups flour, 1/2 cup cocoa, 1 cup butter and egg yolk dough, baked at 175°C for 10-12 minutes, with a near-identical filling (1/4 cup each butter and shortening, 2 cups icing sugar); both keep a week sealed and freeze 3 months
+
+# homemade-fruit-filled-cereal-bars
+src Half Baked Harvest | https://www.halfbakedharvest.com/wprm_print/26560
+src Baker's Table | https://bakerstable.net/homemade-strawberry-nutri-grain-bars
+ok  Amounts follow Half Baked Harvest (1 cup whole wheat flour, 3/4 cup oats, 6 tbsp grated cold butter, 2 yolks, 2 tbsp Greek yogurt, 2 tbsp honey, 2 tsp vanilla, cold water as needed, 1 cup jam, buttermilk to brush; rolled 3 mm, frozen 10-15 minutes, 175°C for 15-20 minutes; 10 bars, packed warm, keep 3 days)
+ok  Baker's Table rolls an oil, oat and flour dough 3 mm thick and sandwiches 1 1/2 tsp cooked strawberry jam per bar, baked at the same 175°C for 12-15 minutes until just starting to brown
+
+# french-toast-roll-ups
+src The BakerMama | https://thebakermama.com/recipes/french-toast-roll-ups/
+src Spend With Pennies | https://www.spendwithpennies.com/french-toast-roll-ups/
+ok  Amounts follow The BakerMama (8 slices; 3 tbsp butter with 3 tbsp sugar, 2 tbsp brown sugar and 1 tbsp cinnamon for the filling; 2 eggs and 1/4 cup milk; 2 tbsp sugar and 2 tsp cinnamon to coat; 3 tbsp butter in the pan over medium, 1-2 minutes per side; keeps 3 days, freezes 2 months)
+ok  Spend With Pennies makes 16 with 2 eggs, 4 tbsp milk and 1/3 cup sugar with 1 tsp cinnamon to coat, filled with cream cheese, jam or Nutella and browned on all sides over low-medium heat; keeps 3-4 days
+fix Cooked until the egg coating is fully set with no wet spots, so no egg is left undercooked, since both sources only say golden
+
+# applesauce-muffins
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/applesauce-muffins/print/103300/
+src Taste of Home | https://www.tasteofhome.com/recipes/applesauce-muffins
+ok  Amounts follow Sally's (2 cups whole wheat flour, 2/3 cup oats, 3/4 tsp baking soda, 1 tsp baking powder, 1 1/3 cups applesauce, 2 eggs, 1/3 cup each oil, maple syrup and milk, 3/4 cup raisins; 5 minutes at 220°C then 15-16 at 175°C; 12 muffins, a week in the fridge, 3 months frozen)
+ok  Taste of Home makes a richer butter-and-sugar version (2 cups applesauce, 4 cups flour, 1 tsp baking soda, 24 muffins) baked at 175°C for 20-25 minutes until a toothpick comes out clean, the same total bake as ours

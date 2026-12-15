@@ -142,3 +142,39 @@ src Salt & Baker | https://saltandbaker.com/non-alcoholic-sangria
 src I Heart Naptime | https://www.iheartnaptime.net/family-friendly-sangria
 ok  Amounts and method follow Salt & Baker (apple, orange, pear and lemon sliced into 3 1/2 cups grape juice, 1 cup each apple and orange juice, chilled 2 to 4 hours, 4 cups ginger ale added at serving; keeps 2 to 3 days)
 ok  I Heart Naptime uses 3 cups grape juice with 3/4 cup each apple and orange juice and sliced citrus and apple, chilled at least an hour, topped with 2 to 3 cups sparkling water just before serving, as ours is
+
+# date-shake
+src A Couple Cooks | https://www.acouplecooks.com/date-shake/
+src Taste of Home | https://www.tasteofhome.com/recipes/date-shake/
+ok  Amounts and method follow A Couple Cooks (1/2 cup pitted Medjool dates soaked 10 minutes in 1/4 cup of the milk, blended to a paste, then 1/4 cup more milk, 1 1/2 cups vanilla ice cream and 1/8 tsp nutmeg or cinnamon; 1 large or 2 small, served at once)
+ok  Taste of Home softens 2/3 cup dates in 1/4 cup water in the microwave, purées them, then blends in 3 cups ice cream and 1 cup milk for 4; the same ice cream to milk ratio as ours, with a few less dates, and both soften the dates first so the shake is not gritty
+
+# pumpkin-pie-smoothie
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/pumpkin-pie-protein-smoothie/
+src JoyFoodSunshine | https://joyfoodsunshine.com/pumpkin-smoothie/
+ok  Amounts follow Sally's (1 frozen banana, 1/2 cup vanilla Greek yogurt, 1/4 tsp each cinnamon and pumpkin pie spice, 1/2 cup milk, 2 tbsp maple syrup, 2/3 cup pumpkin purée, 1 cup ice; 2 small servings, blended on high up to 3 minutes)
+ok  JoyFoodSunshine uses 1/2 cup each pumpkin and vanilla yogurt, 1 cup milk, 4 tbsp maple syrup, 1/2 tsp each spice and cinnamon, 1 frozen banana and 1/2 cup ice, blended 30 to 60 seconds; we give 1 to 3 minutes to cover both. It says to drink leftovers within 12 hours, so we serve it right away
+
+# mint-chocolate-chip-milkshake
+src She Wears Many Hats | https://shewearsmanyhats.com/mint-chocolate-chip-milkshake/
+src 12 Tomatoes | https://12tomatoes.com/dessert-drink-recipe-extra-minty-mint-chocolate-chip-milkshake/
+ok  Amounts follow She Wears Many Hats (2 1/2 cups vanilla ice cream, 1 cup milk, 1/4 cup dark chocolate chips, 1/2 tsp peppermint extract, optional drops of green colouring, serves 2, all blended until smooth)
+ok  12 Tomatoes blends 2 cups mint chip ice cream with 1 cup whole milk and 1/2 cup mint leaves for 2, pulses in the chocolate last and tops with whipped cream; we took its pulse-the-chocolate-last step and optional whipped cream
+
+# avocado-smoothie
+src Love and Lemons | https://www.loveandlemons.com/creamy-avocado-smoothie
+src Budget Bytes | https://www.budgetbytes.com/avocado-smoothie/
+ok  Amounts follow Love and Lemons (1/2 cup frozen pineapple, 2 cups packed spinach, 1 ripe avocado, 1 frozen banana, 3/4 cup light coconut milk, 3 tbsp lime juice, 1/2 tsp zest, 1 tsp maple syrup, pinch of salt, 8 ice cubes; serves 2 to 3; optional protein powder left out)
+ok  Budget Bytes makes one drink from 1/2 cup frozen avocado, 1/2 frozen banana, 1/2 cup orange juice, 1 tbsp lime juice and 1 tbsp agave; the same avocado, frozen banana and lime base, with fruit juice where Love and Lemons uses pineapple
+
+# new-york-egg-cream
+src The Kitchn | https://www.thekitchn.com/diner-style-egg-cream-recipe-23156949
+src My Jewish Learning | https://www.myjewishlearning.com/the-nosher/how-to-make-an-egg-cream/
+ok  Amounts and method follow The Kitchn, doubled from its single drink (3 1/2 tbsp chocolate syrup and 1/2 cup whole milk in a 12 oz glass, 1/2 cup cold seltzer stirred in vigorously until frothy, then 1/2 cup more poured over the back of the spoon for the foam; served at once)
+ok  My Jewish Learning uses 1 1/2 oz (3 tbsp) chocolate syrup, 3 oz milk and 6 oz chilled seltzer per glass, layered in the same order: syrup, milk, then seltzer
+
+# sparkling-cherry-limeade
+src She Wears Many Hats | https://shewearsmanyhats.com/cherry-limeade/
+src The Pretty Bee | https://theprettybee.com/sparkling-cherry-limeade/
+ok  Amounts and method follow She Wears Many Hats (2/3 cup each sugar and water made into a cooled simple syrup, 1/2 cup lime juice from about 4 1/2 limes, 1 1/2 cups unsweetened cherry juice, 2 cups club soda added just before serving, over crushed ice; 4 servings)
+ok  The Pretty Bee blends 2 cups pitted cherries with 2/3 cup lime juice and 1/2 cup sugar for 4 glasses topped with 36 oz sparkling water; a similar lime to sugar balance, and both say to add the soda at the last minute
