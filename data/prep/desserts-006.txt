@@ -62,3 +62,19 @@ white-chocolate-cranberry-fudge | keeps 14 ; freezes
 strawberry-crisp | keeps 3
 
 chocolate-raspberry-mousse-cake | keeps 3 ; window 2-24h @1-5: Make the cake through the mousse and chill
+
+peppermint-patties | keeps 7 ; freezes 3
+
+turkish-delight | keeps 14 ; ahead 2 @1-6: Make the Turkish delight
+
+cream-cheese-mints | keeps 14 ; freezes 3 ; ahead 7 @1-5: Make the mints and refrigerate
+
+butter-pecan-ice-cream | keeps 0 ; freezes ; window 7-336h @1-5: Make and freeze the ice cream
+
+chocolate-pudding-pops | keeps 0 ; freezes 3 ; window 5-720h @1-5: Make and freeze the pops
+
+mochi-ice-cream | keeps 0 ; freezes ; window 4-168h @1-6: Make and freeze the mochi
+
+malva-pudding | keeps 3 ; freezes 3
+
+indian-pudding | keeps 3

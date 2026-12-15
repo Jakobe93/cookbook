@@ -188,3 +188,52 @@ src Food52 | https://food52.com/recipes/87118-best-chocolate-mousse-cake-recipe
 src Always Eat Dessert | https://alwayseatdessert.com/chocolate-mousse-cake/
 ok  Brownie base, egg-free mousse with raspberries and whipped cream top follow Food52 (3/4 cup cocoa, 6 tbsp flour, 1 1/3 cups brown sugar, 2 eggs; 8 oz chocolate and 1 3/4 cups cream in the mousse; 165°C for about 35 minutes; chilled 2-24 hours)
 ok  Always Eat Dessert layers a chocolate cake, an egg mousse (yolks cooked to 71°C, whites raw) and ganache in the same 23 cm springform; we kept Food52's mousse so nothing is raw
+
+# peppermint-patties
+src Preppy Kitchen | https://preppykitchen.com/peppermint-patties/
+src A Spicy Perspective | https://www.aspicyperspective.com/homemade-peppermint-patties/
+ok  Amounts follow Preppy Kitchen (1 cup condensed milk, 1 1/2 tsp peppermint, 5-5 1/2 cups icing sugar, 3 1/2 cups chips with 1 tbsp shortening; rolled 1/4 inch, cut 1 1/2 inch, frozen 30 minutes; 72 patties, fridge up to a week)
+ok  A Spicy Perspective uses the same 1 cup condensed milk and 1 1/2 tsp peppermint with 5 1/2-6 cups sugar and 24 oz chips with oil, cuts 1 inch rounds, freezes 1 hour and freezes finished patties up to 3 months
+
+# turkish-delight
+src Unicorns in the Kitchen | https://www.unicornsinthekitchen.com/turkish-delight-recipe-lokum
+src The Big Man's World | https://thebigmansworld.com/turkish-delight/
+ok  Amounts and method follow Unicorns in the Kitchen (3 1/2 cups water, 3 cups sugar, 1 cup cornstarch cooked to a thick gel then 10 minutes more; 23 cm pan; set at least 4 hours or overnight; 2.5 cm cubes in icing sugar and cornstarch; up to 2 weeks at room temperature, never chilled)
+ok  The Big Man's World makes a cornstarch-only lokum the same way with 1 tsp lemon juice and 2 tsp rose water, cooks it longer (40-45 minutes) until yellowish and sets it overnight; we took its lemon and rose water amounts, as Unicorns lists no rose water amount
+
+# cream-cheese-mints
+src Sugar Spun Run | https://sugarspunrun.com/cream-cheese-mints/
+src Natasha's Kitchen | https://natashaskitchen.com/cream-cheese-mints-recipe/
+ok  Amounts follow Sugar Spun Run (4 oz brick cream cheese, 1 tbsp butter, 4 cups icing sugar, 1/2 tsp peppermint, 1/8 tsp vanilla; about 50 mints dried several hours; fridge up to 2 weeks, freezes)
+ok  Natasha's Kitchen doubles it (8 oz cream cheese, 2 tbsp butter, 8 cups sugar, 1 1/2 tsp peppermint; about 95 mints dried at least 2 hours) and says not to leave them out more than a couple of hours, so ours go in the fridge once dry
+
+# butter-pecan-ice-cream
+src House of Nash Eats | https://houseofnasheats.com/butter-pecan-ice-cream/
+src Live Love Make Do (LMLD) | https://lmld.org/butter-pecan-ice-cream/
+ok  Amounts follow House of Nash Eats (2 cups cream, 1 cup milk, 4 yolks, 3/4 cup brown sugar, 1/4 cup salted butter, 1 cup pecans; custard to 170°F, churned 20-30 minutes, frozen at least 4 hours; best within 2 weeks)
+ok  LMLD uses the same cream, milk, yolks and pecans with 1/3 cup each white and brown sugar, chills the custard 2 hours, churns about 30 minutes and freezes 6 hours or overnight
+fix Custard cooked to 77°C (170°F) per House of Nash Eats, above Health Canada's 74°C for egg dishes; LMLD gives no temperature
+
+# chocolate-pudding-pops
+src Baking Mischief | https://bakingmischief.com/homemade-pudding-pops/
+src The Recipe Critic | https://therecipecritic.com/pudding-pops/
+ok  Amounts and method follow Baking Mischief (1/2 cup sugar, 1/4 cup cornstarch, 3 cups milk, 1 cup chopped semi-sweet chocolate, 1 tsp vanilla; cooked over medium-low 10-15 minutes, strained, frozen at least 4 hours; 10 pops)
+ok  The Recipe Critic makes 6-8 pops from boxed instant pudding, evaporated milk and whipped topping, freezes them at least 6 hours and keeps them up to 3 months
+
+# mochi-ice-cream
+src Just One Cookbook | https://www.justonecookbook.com/wprm_print/mochi-ice-cream
+src Bigger Bolder Baking | https://www.biggerbolderbaking.com/homemade-mochi-ice-cream/
+ok  Amounts and method follow Just One Cookbook (3/4 cup shiratamako, 3/4 cup water, 1/4 cup sugar; microwaved 1 + 1 + 1/2 minute at 1000 W, rolled 3 mm, chilled 15 minutes, 9 cm rounds, 12 pieces frozen 2-3 hours)
+ok  Bigger Bolder Baking uses 1 cup rice flour and 1 cup water with the same 1/4 cup sugar and 2 tbsp ice cream balls, the same microwave timing at 1200 W, a 30 minute chill and 9.5 cm rounds, frozen at least 2 hours and kept up to a week
+
+# malva-pudding
+src Bigger Bolder Baking | https://www.biggerbolderbaking.com/wprm_print/south-african-malva-pudding-recipe
+src The Cinnamon Jar | https://thecinnamonjar.com/easy-malva-pudding-recipe/
+ok  Amounts follow Bigger Bolder Baking (3/4 cup milk, 1/2 cup dark brown sugar, 2 eggs, 3 tbsp apricot jam, 2 tbsp butter, 1 tsp vinegar, 1 1/2 cups flour; sauce of 1/2 cup each cream, milk, butter and sugar; 20 cm dish at 180°C for 30-40 minutes, rested 30 minutes; fridge 3 days)
+ok  The Cinnamon Jar bakes a richer batter (90 g butter, 100 g jam, 120 g flour) at the same 180°C for 25-30 minutes, uses evaporated milk with brown and white sugar in the sauce, soaks 10-15 minutes and freezes portions up to 3 months
+
+# indian-pudding
+src Yankee Magazine | https://newengland.com/food/indian-pudding-1978
+src Food.com | https://www.food.com/amp/recipe/new-england-indian-pudding-143163
+ok  Amounts and method follow Yankee (3 cups scalded milk with 1/4 cup molasses and 3 tbsp cornmeal, 1 egg, 1/2 cup sugar, ginger and cinnamon; 1 quart dish at 325°F for 30 minutes, then 1/2 cup cold milk and 2 1/2 tbsp butter added and about 1 hour more; serves 8 small portions)
+ok  Food.com uses the same 325°F oven with a bigger, egg-free batch (1 1/2 quarts milk, 1/2 cup cornmeal, 3/4 cup molasses) baked 1 hour, then more milk stirred in and 1 1/2 hours more; the egg in ours bakes about 1 1/2 hours, well past set
