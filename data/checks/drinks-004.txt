@@ -1,0 +1,42 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# mango-batido
+src A Sassy Spoon | https://asassyspoon.com/batido-de-mango/
+src The Ginger Whisk | https://thegingeredwhisk.com/wprm_print/cuban-mango-milkshake-batido
+ok  Amounts follow A Sassy Spoon for 2 servings (2 cups full-fat coconut milk, 3 tbsp condensed milk, 2 cups frozen mango, 1 banana, 1 tbsp coconut in the blender and more on top, optional 1/2 cup water to thin).
+ok  The Ginger Whisk uses 4 cups mango, 2 bananas, 6 tbsp condensed milk and 2 tbsp coconut with 3 cups regular milk for 4 servings, the same fruit and sweetener ratios as ours; only the milk differs (it uses dairy milk, ours uses coconut milk like the base).
+
+# salabat-filipino-ginger-tea
+src Kitchen Confidante | https://kitchenconfidante.com/homemade-fresh-ginger-tea
+src Food Network | https://www.foodnetwork.com/recipes/salabat-recipe-1955668.amp
+ok  Kitchen Confidante simmers 4 oz (115 g) ginger in 6 cups water with 1/4 cup honey for 10 to 15 minutes, covered; Food Network simmers 3 inches of ginger in 4 to 5 cups water for 15 to 20 minutes. Ours is 100 g ginger in 5 cups water, simmered 15 minutes.
+fix Sweetener is a middle between Kitchen Confidante's 1/4 cup honey per 6 cups and Food Network's 1 cup brown sugar per 4 to 5 cups, which is syrupy. Used 1/3 cup brown sugar (the traditional Filipino sweetener, and it keeps the tea vegan); honey works too.
+
+# hot-aguapanela-con-limon
+src The Bittman Project | https://bittmanproject.com/recipe/aguapanela-con-limon/
+src My Colombian Recipes | https://www.mycolombianrecipes.com/aguapanela-sugar-cane-drink/comment-page-2
+ok  Hot method follows The Bittman Project (simmer water, dissolve the chopped panela, then off the heat add the lime juice and mint and steep a few minutes); it uses 150 g panela and the juice of 2 to 3 limes for 6 cups.
+fix The sources disagree on sweetness: Bittman 150 g panela per 6 cups, My Colombian Recipes 2 cups panela per 5 cups (and a third page, 1/2 lb per 7 cups). Used 180 g for 5 cups as a middle, and dissolved it 15 minutes of simmering as My Colombian Recipes (20 min) and the third source (15 min) do. Taste and add water if too sweet.
+
+# karak-chai
+src Foodess | https://foodess.com/karak-chai/comment-page-1/
+src Munaty Cooking | https://www.munatycooking.com/karak-chai-recipe/
+ok  Milk ratio follows Foodess (1/2 cup evaporated milk per 1 cup water, cardamom pods, 5 minutes of low-heat steeping, strained, sugar to taste); Munaty Cooking uses 4 tea bags in 2 1/2 cups water with 1-inch ginger slices and 4 tsp sugar for 3 cups, which gives similar strength per cup.
+fix Foodess uses 2 tbsp loose tea per cup (about 4 bags per cup) and Munaty only 6 tbsp evaporated milk for 2 1/2 cups water. Used 4 bags for 2 cups of water and the Foodess milk ratio. Sugar is a middle between Foodess (1 tbsp per cup) and Munaty (about 1 tsp per cup); taste and adjust.
+
+# south-indian-filter-coffee-filter-kaapi
+src Veg Recipes of India | https://www.vegrecipesofindia.com/filter-coffee-recipe/
+src Cook with Manali | https://www.cookwithmanali.com/south-indian-filter-coffee/
+ok  Method follows Veg Recipes of India (decoction dripped through the filter in about 10 to 12 minutes, 3/4 cup milk for 2 glasses, 2 tsp sugar per glass, 1/4 to 1/3 cup each of milk and decoction); Cook with Manali drips the decoction 20 to 30 minutes and uses 1/2 cup decoction and 1/3 cup milk per cup.
+fix Coffee quantity differs 2x between sources (Veg Recipes 3 tsp per cup of water, Cook with Manali 2 tbsp with no stated water). Used 1 1/2 tbsp per cup of water and 15 minutes of drip as a middle. I also added the French press or moka pot option, which neither source gives, for cooks without a South Indian filter; the result is a little different. Level Medium because the filter takes practice.
+
+# passion-fruit-soda
+src The Hong Kong Cookery | https://www.thehongkongcookery.com/2024/05/passion-fruit-soda.html
+src Simply Delicious | https://simply-delicious-food.com/passion-fruit-syrup/
+ok  Drink assembly follows The Hong Kong Cookery (3 to 4 tbsp passion fruit syrup and 1 1/2 cups sparkling water over a couple of ice cubes, stirred) and Simply Delicious's syrup (passion fruit pulp, sugar and water simmered 10 minutes, strained, cooled, kept in the fridge, served 1/4 to 1/3 cup per glass).
+fix Simply Delicious makes 16 servings from 2 cups pulp, 1 cup sugar and 6 cups water; this is a 1/2-size batch with the water cut to 1 1/2 cups (instead of 3) so the syrup is stronger, and 1/4 cup syrup per glass with 1 cup sparkling water as a middle between the two pages' amounts. Taste and add syrup if you want it sweeter. The Hong Kong Cookery's own syrup page was not fetched.
+
+# lychee-soda
+src Nyonya Cooking | https://www.nyonyacooking.com/recipes/lychee-soda~r1tlOwiDf9Wm
+src Sift and Simmer | https://www.siftandsimmer.com/lychee-soda
+ok  Follows Nyonya Cooking (3 tbsp sugar melted in 100 ml water and cooled, about 5 lychees per glass, a quarter glass of the can liquid, mint, cold carbonated water to top, sweeten with the syrup to taste); its serves is blank so 4 is inferred from 20 lychees at 5 per drink.
+fix Nyonya lists only 350 ml sparkling water for about 4 drinks, which would not fill the glasses. Used 750 ml, a middle between that and Sift and Simmer's drink, which is 1 cup lychee nectar to just 1/2 cup sparkling water (a stronger lychee flavour than ours).

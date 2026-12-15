@@ -380,3 +380,10 @@ src Food Network | https://www.foodnetwork.com/recipes/cranberry-thyme-spritzers
 ok  Rachel Cooks makes a syrup of 1/2 cup each water and sugar with 4 thyme sprigs, steeped 15 minutes, and per glass uses 1/4 cup unsweetened cranberry juice, 2 tbsp orange juice, 1 tbsp syrup and 1/4 cup sparkling water; ours scales that to 4 glasses but tops up the sparkling water (see the next line)
 ok  Food Network uses 3/4 cup unsweetened cranberry juice, 3 tbsp agave syrup infused with thyme and 2 to 3 cups seltzer for 4 to 6 glasses, so it is more fizzy and less juicy; ours takes the middle at 1 cup cranberry juice, 1/2 cup orange juice, 1/4 cup syrup and 1 1/2 cups sparkling water
 ok  Rachel Cooks says the syrup keeps up to 1 week in the fridge
+
+# jamaican-peanut-punch
+src Seasoned Skillet | https://seasonedskilletblog.com/peanut-punch/
+src Jamaican Foods and Recipes | https://jamaicanfoodsandrecipes.com/peanut-punch-recipe/
+ok  Base is Seasoned Skillet for 3 servings (1 cup raw peanuts, 1/2 cup oats, 1/4 cup condensed milk, 1/4 tsp nutmeg, 1/2 tsp cinnamon, blended and strained, chilled before serving); cinnamon cut to 1/4 tsp and vanilla set at 2 tsp as a middle between its 1 tbsp vanilla and the other source's 1/2 tsp.
+ok  Jamaican Foods and Recipes blends a much smaller 35 g of peanuts into 250 ml milk for 2 servings, strains through cheesecloth and serves cold, not over ice, and keeps it up to 3 days in the fridge, matching our strain, chill and keeps 3.
+fix Both sources add stout (131 ml Guinness there, 1/2 cup here). Left it out entirely and replaced it with 1/2 cup extra milk, which both pages give as their non-alcoholic version.

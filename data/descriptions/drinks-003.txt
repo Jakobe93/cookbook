@@ -117,3 +117,5 @@ cranberry-pineapple-punch | A sparkling red punch of pineapple juice, cranberry 
 lemon-basil-spritzer | A sparkling lemon and basil spritzer lightly sweetened with maple syrup. Herby, tart and fizzy, and very quick to make.
 
 cranberry-orange-thyme-spritzer | A ruby cranberry and orange spritzer sweetened with a thyme-scented syrup and topped with bubbles. Herby, tart and pretty for holiday parties.
+
+jamaican-peanut-punch | A thick, creamy Jamaican drink of blended peanuts, oats and milk sweetened with condensed milk and spiced with nutmeg and cinnamon. Served well chilled.
