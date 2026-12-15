@@ -492,4 +492,4 @@ gochugaru|korean chili flake | 177
 dried kelp|kelp | 0
 fish cake|eomuk|odeng | 3074 | each=40
 yellow cake mix|white cake mix|vanilla cake mix|cake mix | 3750
-powdered milk|milk powder|dry milk | 
+powdered milk|milk powder|dry milk | 66
