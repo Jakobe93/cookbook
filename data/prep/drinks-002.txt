@@ -82,3 +82,17 @@ chocolate-chip-cookie-milkshake | keeps 0
 peanut-butter-and-jelly-smoothie | keeps 0 ; ahead 1 @1: Put the milk, strawberries, peanut butter and syrup in the blender jar and refrigerate overnight, then add the frozen blueberries and ice in the morning
 
 chocolate-cherry-smoothie | keeps 0
+
+agua-de-pepino | keeps 3 ; ahead 2 @1-4: Make the agua fresca and chill
+
+agua-de-pina | keeps 2 ; freezes ; ahead 1 @1-4: Make the agua fresca and chill
+
+agua-de-avena-oat-horchata | keeps 3 ; window 0.5-12h @1: Soak the oats ; ahead 2 @1-4: Make the drink and chill
+
+korean-barley-tea-boricha | keeps 4 ; ahead 3 @1-5: Brew the tea and chill
+
+iced-chrysanthemum-tea | keeps 4 ; ahead 3 @1-4: Brew the tea and chill
+
+sour-plum-drink-suan-mei-tang | keeps 3 ; ahead 2 @1-4: Make the drink and chill
+
+strawberry-mint-infused-water | keeps 2 ; window 3-24h @1-2: Infuse in the fridge

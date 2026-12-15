@@ -255,3 +255,45 @@ src Eating Bird Food | https://www.eatingbirdfood.com/wprm_print/chocolate-cherr
 src Today's Parent | https://www.todaysparent.com/recipe/dessert/chocolate-cherry-smoothie-recipe/
 ok  Amounts follow Eating Bird Food (2 cups frozen cherries, 1/2 frozen banana, 1 cup baby greens, 1 cup water, 2 tbsp cocoa, 1 tbsp almond butter, 1/4 tsp vanilla); it calls this one large smoothie and we split it into 2 glasses of about 1 1/2 cups
 ok  Today's Parent uses the same 2 cups frozen cherries and 2 tbsp cocoa with 2 cups almond milk, half an avocado and 2 tbsp maple syrup for 4; we take its almond milk as an option and a little of its maple syrup to taste
+
+# agua-de-pepino
+src Maricruz Avalos | https://www.maricruzavalos.com/?p=24224
+src Muy Bueno | https://muybuenoblog.com/agua-fresca-de-pepino-cucumber-lime-cooler
+ok  Amounts and method follow Maricruz Avalos (2 medium cucumbers blended with 1/4 cup lime juice and 2 of the 6 cups water, strained, 1/3 cup sugar, then the rest of the water; serves 4, chilled 1-2 hours, keeps 3 days)
+ok  Muy Bueno uses the same 2 cucumbers and 6 cups water with a bit more lime (1/3 cup) and twice the sugar (2/3 cup), strained, keeps 3 days; we kept the base's lighter sugar and say to add more to taste
+
+# agua-de-pina
+src Rachel Cooks | https://www.rachelcooks.com/pineapple-water
+src Muy Bueno | https://muybuenoblog.com/agua-de-pina-pineapple-cooler/
+ok  Amounts and method follow Rachel Cooks (5 cups diced pineapple, 5 1/2 cups water, juice of 1 lime, 1/4 cup honey, blended, strained and chilled; serves 5, keeps 2-3 days); 5 cups pineapple is about 825 g
+ok  Muy Bueno uses the same ratio at double size (2 pineapples to 10 cups water), sweetened with up to 1 cup of simple syrup to taste and no lime, keeps 3 days; both say leftovers freeze well as ice pops or ice cubes
+
+# agua-de-avena-oat-horchata
+src Maricruz Avalos | https://www.maricruzavalos.com/agua-de-avena/
+src Mama Maggie's Kitchen | https://inmamamaggieskitchen.com/agua-de-avena-oat-water/
+ok  Method follows Maricruz Avalos (1 cup rolled oats soaked with a cinnamon stick in 2 cups water at least 30 minutes or overnight, blended, strained, 1 tsp vanilla and 1/2 cup brown sugar, then 8 more cups water; serves 6, keeps 3 days)
+ok  Mama Maggie's soaks the same 1 cup oats overnight but blends them with only 3 1/2 cups water, 1 tsp vanilla and 1 tsp ground cinnamon and doesn't strain, keeps 3 days; we used the middle, 6 more cups of water instead of 8, for a creamier strained drink
+
+# korean-barley-tea-boricha
+src My Korean Kitchen | https://mykoreankitchen.com/korean-barley-tea-boricha
+src Beyond Kimchee | https://www.beyondkimchee.com/barley-tea
+ok  Method follows My Korean Kitchen (3 tbsp roasted barley added to 2 litres of boiling water, simmered on low 5 minutes, strained, cooled and refrigerated, or one 10 g barley tea bag steeped 10 minutes)
+ok  Beyond Kimchee uses a stronger 2 tbsp per 4 cups, brought to a boil and steeped off the heat 5 to 10 minutes, served over ice, keeps 3-4 days in the fridge; we used the middle, 1/4 cup for 8 cups, simmered 5 minutes then steeped 5
+
+# iced-chrysanthemum-tea
+src Rachel Cooks Thai | https://rachelcooksthai.com/chrysanthemum-drink
+src The Woks of Life | https://thewoksoflife.com/chrysanthemum-tea/
+ok  Amounts and method follow Rachel Cooks Thai, doubled (3 tbsp dried flowers to 3 cups water just off the boil, steeped 10 to 30 minutes, strained, sweetened while warm with 2 to 4 tbsp sugar, chilled several hours and served over crushed ice)
+ok  The Woks of Life uses about 5 g of flowers to 3 cups boiling water, steeped 3 to 5 minutes, sugar or honey optional, served over ice in summer; a similar strength with a shorter steep
+
+# sour-plum-drink-suan-mei-tang
+src Greedy Girl Gourmet | https://www.greedygirlgourmet.com/dried-chinese-sour-plum-tea-drink-with-ice-suanmeitang/
+src The Woks of Life | https://thewoksoflife.com/sour-plum-drink-suan-mei-tang/
+ok  Amounts and method follow Greedy Girl Gourmet (3 to 5 large wumei, 1 cup dried hawthorn, 4 cups water, simmered gently uncovered 40 minutes, 3 tbsp sugar stirred in at 30-40 minutes, cooled with the fruit in, strained and chilled; osmanthus to garnish; keeps 2-3 days, discard if cloudy)
+ok  The Woks of Life uses the same plums and hawthorn with about the same sugar for the volume (100 g rock sugar in 2.5 litres), simmered covered 45 minutes after an optional 1-hour soak, plus tangerine peel, licorice and hibiscus; keeps 3-4 days. We left out the licorice, which Greedy Girl Gourmet notes can have side effects in pregnancy
+
+# strawberry-mint-infused-water
+src 2 Cookin Mamas | https://2cookinmamas.com/strawberry-mint-spa-water/
+src Pickled Plum | https://pickledplum.com/strawberry-detox-water/
+ok  Amounts and method follow 2 Cookin Mamas (12 sliced strawberries and 1/4 cup mint in a half gallon of filtered water, covered and refrigerated at least 3 to 4 hours, topped up with water for 2 to 3 days)
+ok  Pickled Plum uses 5 strawberries, half an orange and 6 torn mint leaves in 1.5 litres, infused in the fridge 2 to 4 hours or overnight, keeps 2 days with the fruit in; we added its optional orange and kept to 2 days
