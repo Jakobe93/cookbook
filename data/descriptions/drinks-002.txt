@@ -65,3 +65,19 @@ mango-lemonade | A sunny golden lemonade made with fresh blended mango, lemon ju
 ginger-lemongrass-iced-green-tea | Lightly sweet iced green tea infused with crushed lemongrass and fresh ginger, with a clean citrusy flavour and a gentle warmth. Served over ice with fresh mint.
 
 spiced-orange-rooibos-iced-tea | Caffeine-free South African red bush tea steeped with cinnamon and cloves, mixed with orange juice and poured over ice and orange slices. Warmly spiced but cool and refreshing.
+
+green-monster-smoothie | A bright green smoothie that tastes like a peanut butter and banana shake. The spinach adds colour, not flavour, which makes it an easy way to sneak greens into kids.
+
+acai-smoothie | A thick, deep purple smoothie of frozen açaí, pineapple, mango and banana with a squeeze of lime. All the flavour of an açaí bowl, in a glass.
+
+dragon-fruit-smoothie | A thick tropical smoothie of dragon fruit, mango and banana. Pink dragon fruit turns it a vivid magenta; white makes it a soft pastel.
+
+apple-pie-milkshake | Vanilla ice cream blended with a cinnamon apple pie filling you cook from one apple. Topped with whipped cream and caramel, it tastes like pie à la mode through a straw.
+
+key-lime-pie-milkshake | A tangy, creamy lime milkshake in a graham-cracker-rimmed glass under a cloud of whipped cream. It tastes just like a slice of key lime pie.
+
+chocolate-chip-cookie-milkshake | A thick vanilla milkshake blended with soft chocolate chip cookies and chocolate chips, topped with whipped cream and half a cookie.
+
+peanut-butter-and-jelly-smoothie | A purple berry smoothie with a spoonful of peanut butter that tastes just like a PB&J sandwich. Use honey instead of maple syrup if it doesn't need to be vegan.
+
+chocolate-cherry-smoothie | A thick chocolate smoothie with frozen cherries and a spoonful of almond butter, like a chocolate-covered cherry in a glass. The handful of spinach disappears under the cocoa.

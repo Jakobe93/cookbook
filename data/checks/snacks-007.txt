@@ -83,3 +83,54 @@ src The Seasoned Mom | https://www.theseasonedmom.com/homemade-applesauce/
 src Averie Cooks | https://www.averiecooks.com/stovetop-applesauce/
 ok  Follows The Seasoned Mom (1.8 kg apples, 1 cup water, 1/4 cup brown sugar, 1 tbsp lemon juice, 3/4 tsp cinnamon, pinch of salt; covered over medium-low about 30 minutes, then mashed or blended; about 4 cups; 7-10 days in the fridge, 3 months frozen)
 ok  Averie Cooks matches the method and time: 1.1 kg apples, 1/2 cup water, 1/4 cup each white and brown sugar, 2 tsp lemon juice, a cinnamon stick and 1/2 tsp salt, simmered covered about 30 minutes for about 4 cups; 10-14 days in the fridge, 3 months frozen
+
+# clam-dip
+src Spend With Pennies | https://www.spendwithpennies.com/clam-dip-recipe/
+src FoodieCrush | https://www.foodiecrush.com/best-clam-dip-recipe/
+ok  Amounts follow Spend With Pennies (8 oz cream cheese, one 6.5 oz can minced clams with juice added by the tablespoon, 3 tbsp mayonnaise, 2 tsp lemon juice, 1 1/2 tsp Worcestershire, 1/4 tsp garlic powder; chilled 30 minutes; keeps 2 days); FoodieCrush matches with 8 oz cream cheese, one can of clams, 1 tsp Worcestershire, the juice of half a lemon, green onions and Tabasco, which we added
+ok  Canadian cans of minced clams are usually 142 g rather than 184 g; either size works, since the clam juice adjusts the texture
+
+# chocolate-chip-cheese-ball
+src Taste of Home | https://www.tasteofhome.com/recipes/chocolate-chip-cheese-ball/
+src Mel's Kitchen Cafe | https://www.melskitchencafe.com/chocolate-chip-cheeseball/
+ok  Amounts follow Taste of Home (8 oz cream cheese, 1/2 cup butter, 1/4 tsp vanilla, 3/4 cup icing sugar, 2 tbsp brown sugar, 3/4 cup mini chips, 3/4 cup pecans; chilled about 2 hours, shaped, then at least 1 hour more; keeps a week, freezes a month without the nuts)
+ok  Mel's Kitchen Cafe uses 12 oz cream cheese with no butter, 1/2 cup icing sugar, 1/4 cup brown sugar and the same 3/4 cup mini chips, chilled 1 to 2 hours and rolled in crushed chocolate cookies instead of pecans
+
+# cream-cheese-fruit-dip
+src Brown Eyed Baker | https://www.browneyedbaker.com/wprm_print/cream-cheese-fruit-dip
+src The Recipe Critic | https://therecipecritic.com/wprm_print/103101
+ok  The dip follows Brown Eyed Baker (8 oz cream cheese and one 7 oz jar marshmallow creme beaten smooth; serves 8 to 10; keeps a week in the fridge or a month frozen); The Recipe Critic uses the same 8 oz cream cheese and 7 oz marshmallow creme, whisked with 1 cup strawberry yogurt for a lighter dip
+ok  The fruit amounts are ours; neither source gives amounts for the fruit served alongside
+
+# hot-refried-bean-dip
+src Mel's Kitchen Cafe | https://www.melskitchencafe.com/hot-bean-dip/
+src Spend With Pennies | https://www.spendwithpennies.com/easy-bean-dip/
+ok  Amounts follow Mel's Kitchen Cafe (4 oz cream cheese, 1/2 cup sour cream, 2 tsp chili powder and small amounts of cumin, paprika, garlic and onion powder and oregano, one 16 oz can refried beans, 1 cup each cheddar and Jack, half stirred in; 20 cm dish at 175°C for 20-25 minutes; can be assembled 2 days ahead)
+ok  Spend With Pennies uses the same can of beans, 4 oz cream cheese and 1/2 cup sour cream with taco seasoning, green chiles and 3 cups cheddar, baked at 190°C for 20-25 minutes
+ok  Many traditional canned refried beans contain lard, so the ingredient names the vegetarian style to keep the dish vegetarian
+
+# restaurant-style-salsa
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/salsa-restaurant-style.html
+src Averie Cooks | https://averiecooks.com/easy-restaurant-style-blender-salsa/
+ok  Amounts follow Once Upon a Chef (one 28 oz can whole tomatoes, 1 cup cilantro, 1 cup diced white onion, 2 tbsp red wine vinegar, 2 garlic cloves, 1 tbsp red pepper flakes with less for mild, 2 tsp salt, 1 tsp each Mexican oregano and smoked paprika, 1/4 tsp each cumin and sugar; chilled at least 30 minutes; keeps a week)
+ok  Averie Cooks uses the same 28 oz can of tomatoes blended with a small onion, 3 garlic cloves, jalapeño, 1 1/2 tsp each cumin and salt, cilantro and lime juice, and says it keeps about a week and tastes best after a day in the fridge
+
+# green-tomato-chow-chow
+src Saveur | https://www.saveur.com/green-tomato-chow-chow-recipe
+src Harrowsmith | https://harrowsmithmag.com/46480/faiths-green-tomato-chow
+ok  Amounts and method follow Saveur (1 1/4 lb green tomatoes, 5 oz onion, 1/4 cup bell pepper, 1 tbsp kosher salt for 6-12 hours, drained; 2/3 cup white vinegar, 3 tbsp sugar, 2 tbsp brown sugar; simmered 40-50 minutes until dry; about 2 cups; keeps a month in the fridge)
+ok  Saveur ties ten whole spices (coriander, mustard seed, allspice, peppercorns, bay, clove, cinnamon, pinches of cardamom and ginger) in cheesecloth; we use 1 tbsp ready-made pickling spice, the same blend Harrowsmith's Nova Scotia-style chow uses (1/2 cup for 16 cups tomatoes, salted 12 hours, simmered about 3 hours with much more sugar)
+fix Salted in a cool spot or the fridge rather than plain room temperature, and kept in the fridge only, since neither source gives a tested canning time for this batch
+
+# bacon-cheddar-ranch-dip
+src Dinner then Dessert | https://dinnerthendessert.com/bacon-cheddar-ranch-dip/
+src Taste of Home | https://www.tasteofhome.com/recipes/bacon-cheddar-dip/print/
+ok  Amounts follow Dinner then Dessert (1 cup sour cream, 8 oz cream cheese, one 1 oz packet ranch mix, 6 slices bacon, 1 cup cheddar, 1/2 cup green onions; chilled at least 20 minutes; keeps 4 days)
+ok  Taste of Home uses 2 cups sour cream with no cream cheese, 1 cup cheddar, one envelope ranch mix and 2-4 strips bacon, chilled at least 1 hour; we chill 30 minutes, between the two
+ok  Both sources only say "cooked" bacon; we cook it until crisp and cool it before it goes in
+
+# cream-cheese-shrimp-dip
+src Yellow Bliss Road | https://www.yellowblissroad.com/cream-cheese-shrimp-dip/
+src Amanda's Cookin' | https://amandascookin.com/shrimp-dip/
+ok  Amounts follow Yellow Bliss Road (8 oz cream cheese, 1/4 cup mayonnaise, about 12 oz cooked shrimp, 1/2 cup green onion, 1 tbsp lemon juice, 1 tsp each soy sauce and cocktail sauce, 1/2 tsp hot sauce; 30 minutes chilling suggested; keeps 3 days, up to a day ahead)
+ok  Amanda's Cookin' uses the same 8 oz cream cheese with 6 oz shrimp, 1/2 cup mayonnaise, parmesan, Old Bay, chili garlic sauce and 1 tbsp lemon juice, chilled 1 hour; keeps 3 days
