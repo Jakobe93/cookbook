@@ -152,3 +152,39 @@ src What's Cooking America | https://whatscookingamerica.net/wprm_print/wet-bott
 src Preppy Kitchen | https://preppykitchen.com/shoofly-pie/
 ok  Crumb and molasses filling follow What's Cooking America (1 1/2 cups flour, 2/3 cup brown sugar, 3 tbsp butter; 1 cup molasses, 1 cup hot water, 1 tsp soda and an egg; 200°C 10 minutes then 175°C 35-40); Preppy Kitchen uses the same flour with 1/2 cup butter and spices and no egg, baked 15 minutes at 220°C then 20-25 at 175°C
 ok  Both bake until the centre is set and cool before slicing (Preppy Kitchen about 2 hours)
+
+# no-bake-peanut-butter-pie
+src The Recipe Critic | https://therecipecritic.com/no-bake-cream-cheese-peanut-butter-pie/
+src Brown Eyed Baker | https://www.browneyedbaker.com/no-bake-peanut-butter-lovers-pie/
+ok  Graham crust and cream cheese, peanut butter and icing sugar filling follow The Recipe Critic (1 1/2 cups crumbs, 6 tbsp butter; 8 oz cream cheese, 1/2 cup each peanut butter and icing sugar, folded with whipped topping); Brown Eyed Baker uses 3/4 cup each peanut butter and icing sugar folded with whipped cream under a whipped cream top, as ours does
+ok  Chilled at least 2 hours, matches both
+
+# brownie-cookies
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/brownie-cookies
+src Live Well Bake Often | https://www.livewellbakeoften.com/brownie-cookies/
+ok  Amounts follow Sally's (8 oz melted chocolate, 3/4 cup flour, 1/4 cup cocoa, 5 tbsp butter, 3/4 cup brown and 1/4 cup white sugar, 2 eggs; 24 cookies, 12-13 minutes at 175°C); Live Well Bake Often matches with 1 cup flour, 6 tbsp butter and 1/2 cup white sugar, chilled an hour and baked 9-11 minutes
+ok  Melted chocolate beaten into the dough and a short chill before baking matches both
+
+# raspberry-swirl-cheesecake-bars
+src Smitten Kitchen | https://smittenkitchen.com/2026/05/raspberry-swirl-cheesecake-bars/
+src On My Kid's Plate | https://onmykidsplate.com/wprm_print/raspberry-swirl-cheesecake-bars
+ok  Amounts follow Smitten Kitchen (1 cup crumbs, 3 tbsp butter; 1 lb cream cheese, 2/3 cup sugar, 3 eggs and lemon; 170 g raspberries puréed with 2 tbsp sugar; 20 cm pan at 165°C for 40-50 minutes); On My Kid's Plate uses 16 oz cream cheese with 2 eggs and sour cream and a cooked raspberry sauce, baked 35-40 minutes
+ok  Chilled at least 6 hours before slicing follows On My Kid's Plate; Smitten Kitchen chills until fully cold
+
+# white-chocolate-cranberry-fudge
+src The Recipe Rebel | https://www.thereciperebel.com/cranberry-white-chocolate-fudge/
+src House of Nash Eats | https://houseofnasheats.com/white-chocolate-cranberry-fudge/
+ok  Amounts follow The Recipe Rebel (3 cups white chocolate, a can of condensed milk, 2 tbsp butter, 1 cup cranberries, 1/2 cup pistachios; 20 cm pan, about 3 hours to set); House of Nash Eats uses 3 1/2 cups white chocolate with toasted pecans and sets at least 4 hours
+ok  Both warn that sweetened condensed milk, not evaporated, is what makes it set
+
+# strawberry-crisp
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/strawberry-vanilla-crisp
+src Well Plated | https://www.wellplated.com/strawberry-crisp/
+ok  Filling and topping follow Sally's (6 cups strawberries, 1/3 cup flour, 1/2 cup sugar, vanilla; 2/3 cup each flour, brown sugar and oats with 6 tbsp butter; 175°C for 40-45 minutes); Well Plated uses 2 lb strawberries with cornstarch and honey under an oat and whole wheat topping at 190°C for 40-50
+ok  Baked until golden on top and bubbling at the edges matches both
+
+# chocolate-raspberry-mousse-cake
+src Food52 | https://food52.com/recipes/87118-best-chocolate-mousse-cake-recipe
+src Always Eat Dessert | https://alwayseatdessert.com/chocolate-mousse-cake/
+ok  Brownie base, egg-free mousse with raspberries and whipped cream top follow Food52 (3/4 cup cocoa, 6 tbsp flour, 1 1/3 cups brown sugar, 2 eggs; 8 oz chocolate and 1 3/4 cups cream in the mousse; 165°C for about 35 minutes; chilled 2-24 hours)
+ok  Always Eat Dessert layers a chocolate cake, an egg mousse (yolks cooked to 71°C, whites raw) and ganache in the same 23 cm springform; we kept Food52's mousse so nothing is raw

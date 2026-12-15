@@ -49,3 +49,15 @@ no-churn-strawberry-ice-cream | Creamy pink strawberry ice cream made with roast
 peach-crisp | Juicy summer peaches baked under a crunchy brown sugar, oat and pecan crumble.
 
 shoofly-pie | A Pennsylvania Dutch pie with a gooey molasses bottom and a cakey brown sugar crumb on top.
+
+no-bake-peanut-butter-pie | A fluffy peanut butter and cream cheese filling in a graham crust under whipped cream. No oven needed.
+
+brownie-cookies | Fudgy, chewy chocolate cookies with shiny crackled tops, like the corner piece of a brownie.
+
+raspberry-swirl-cheesecake-bars | Creamy lemony cheesecake on a graham crust, swirled with tart raspberry purée and cut into squares.
+
+white-chocolate-cranberry-fudge | Creamy no-fail white chocolate fudge studded with tart cranberries and green pistachios. A festive gift tin favourite.
+
+strawberry-crisp | Sweet, jammy strawberries under a crunchy brown sugar oat crumble. Summer in a baking dish.
+
+chocolate-raspberry-mousse-cake | A fudgy brownie base under a light chocolate mousse full of raspberries, topped with whipped cream. The mousse has no raw eggs.

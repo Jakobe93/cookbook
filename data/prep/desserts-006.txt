@@ -50,3 +50,15 @@ no-churn-strawberry-ice-cream | keeps 0 ; freezes ; window 12-720h @1-4: Make an
 peach-crisp | keeps 3
 
 shoofly-pie | keeps 3
+
+no-bake-peanut-butter-pie | keeps 3 ; window 2-24h @1-4: Make the pie and chill
+
+brownie-cookies | keeps 5 ; freezes
+
+raspberry-swirl-cheesecake-bars | keeps 5 ; freezes ; window 6-48h @1-5: Bake the bars and chill
+
+white-chocolate-cranberry-fudge | keeps 14 ; freezes
+
+strawberry-crisp | keeps 3
+
+chocolate-raspberry-mousse-cake | keeps 3 ; window 2-24h @1-5: Make the cake through the mousse and chill
