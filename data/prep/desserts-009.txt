@@ -48,3 +48,19 @@ baked-pumpkin-doughnuts | keeps 2 ; freezes
 cherry-turnovers | keeps 2 ; freezes
 
 cheese-danishes | keeps 2 ; freezes
+
+whoopie-pies | keeps 4 ; freezes
+
+peanut-butter-sandwich-cookies | keeps 5 ; freezes
+
+chocolate-thumbprint-cookies | keeps 3 ; freezes
+
+bakery-style-chocolate-chip-walnut-cookies | keeps 4 ; freezes
+
+hermits | keeps 5 ; freezes
+
+iced-oatmeal-cookies | keeps 5 ; freezes ; ahead 4 @1-3: Make the dough and chill
+
+pinwheel-cookies | keeps 5 ; freezes ; ahead 4 @1-4: Make the logs and chill
+
+raisin-filled-cookies | keeps 5 ; freezes ; ahead 2 @3: Make the filling and refrigerate

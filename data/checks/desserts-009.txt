@@ -149,3 +149,55 @@ src Preppy Kitchen | https://preppykitchen.com/cheese-danish/
 src Natasha's Kitchen | https://natashaskitchen.com/cream-cheese-danish-recipe/
 ok  Follows Preppy Kitchen (6 oz cream cheese, 3 tbsp sugar, 1 egg yolk, 2 tsp lemon juice, 1 tsp vanilla; a box of puff pastry cut into 8 squares with the corners folded in and brushed with egg white; 190°C for about 30 minutes; glaze of 1 cup icing sugar, 2 tbsp milk, 1/4 tsp vanilla)
 ok  Natasha's Kitchen uses a similar filling (8 oz cream cheese, 1/4 cup sugar, an egg yolk, vanilla and lemon zest) in 12 twisted-strip pastries topped with berries, baked at 200°C for 18-20 minutes, so the egg yolk filling is baked until set in both
+
+# whoopie-pies
+src Handle the Heat | https://handletheheat.com/wprm_print/whoopie-pies
+src Tasting Table | https://www.tastingtable.com/1199467/old-fashioned-chocolate-whoopie-pies-recipe/
+ok  Amounts follow Handle the Heat (1 2/3 cups flour, 2/3 cup Dutch cocoa, 1 1/2 tsp baking soda, 113 g butter, 1 cup dark brown sugar, 1 egg, 1 1/4 cups buttermilk; filling 297 g marshmallow creme, 212 g butter, 140 g icing sugar, 1 1/2 tbsp vanilla; 1 1/2-tbsp scoops, about 11 minutes at 190°C (375°F), 18 pies)
+ok  Tasting Table also bakes at 190°C (375°F) for 10 minutes, with 2 cups flour, 1/2 cup cocoa, 1/2 cup butter, 3/4 cup sugar, 1 egg and 1 cup milk, and a lighter filling of 1/3 cup butter, 1 cup icing sugar and 7 oz marshmallow creme
+ok  Handle the Heat keeps them up to 4 days in the fridge and suggests an hour's chill before serving, as we do
+
+# peanut-butter-sandwich-cookies
+src Bless This Mess | https://www.blessthismessplease.com/easy-homemade-nutter-butter-cookies/
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/peanut-butter-cookie-sandwiches/
+ok  Amounts follow Bless This Mess (1 1/2 cups flour, 1 tsp baking soda, 1/2 cup butter, 1 cup brown sugar, 1 egg, 1 cup peanut butter; filling 4 tbsp butter, 1/2 cup peanut butter, 1 1/2 cups icing sugar, 2 tbsp milk; 10-12 minutes at 175°C (350°F), 14 sandwiches). Its "1-inch balls" are too small for 14 sandwiches from this dough, so we portion 28 balls of about 1 1/2 tablespoons
+ok  Sally's also bakes at 175°C (350°F) for 10-11 minutes, with 3/4 cup flour plus 1 cup oats, 1/3 cup butter, 2/3 cup peanut butter and a peanut butter, honey and icing sugar filling; she calls for regular (not natural) peanut butter and keeps them a week in the fridge or 3 months frozen
+
+# chocolate-thumbprint-cookies
+src Live Well Bake Often | https://livewellbakeoften.com/chocolate-thumbprint-cookies
+src Mel's Kitchen Cafe | https://www.melskitchencafe.com/chocolate-thumbprints/
+ok  Amounts follow Live Well Bake Often (3/4 cup butter, 1 cup brown sugar, 1 egg, 2 cups flour, 1/3 cup Dutch cocoa, 1/2 tsp baking powder; ganache 1 cup chips and 1/2 cup cream; 1-tbsp balls chilled 30 minutes, 8-10 minutes at 190°C (375°F), 38 cookies)
+ok  Mel's uses 2 cups flour, 1 cup cocoa, 1 cup butter and 1 1/3 cups sugar, baked about 10 minutes at 175°C (350°F) with a honey ganache, re-pressing the centres after baking as we do; she keeps them covered up to 3 days
+
+# bakery-style-chocolate-chip-walnut-cookies
+src Brown Eyed Baker | https://www.browneyedbaker.com/?p=26541
+src Taste of Home | https://www.tasteofhome.com/recipes/levain-cookie-copycat/
+ok  Amounts follow Brown Eyed Baker (3 cups bread flour, 1 tsp baking powder, 1/4 tsp baking soda, 1 cup cold butter, 3/4 cup plus 4 tsp brown sugar, 1/2 cup white sugar, 2 cold eggs, 1 1/2 cups dark chips, 1 cup toasted walnuts; 12 cookies chilled 30 minutes, 18-24 minutes at 190°C (375°F)). We dropped the extra 4 tsp of brown sugar to keep a plain 3/4 cup; Taste of Home also uses 3/4 cup
+ok  Taste of Home uses 3 1/2 cups all-purpose flour, cold eggs, 156 g balls chilled 6 hours and 20-25 minutes at 175°C (350°F), 6 per pan; we kept Brown Eyed Baker's hotter, shorter bake and took the time to the middle of its range
+ok  Brown Eyed Baker keeps them 4 days at room temperature
+
+# hermits
+src The Cookie Rookie | https://thecookierookie.com/hermit-cookies
+src Leite's Culinaria | https://leitesculinaria.com/374050/recipes-chewy-hermit-bars.html
+ok  Amounts follow The Cookie Rookie (1/2 cup butter, 1 cup sugar, 1/3 cup molasses, 2 eggs, 2 1/2 cups flour, 1 tsp baking powder, cinnamon, nutmeg and cloves, 1 cup raisins; two 12-inch logs flattened to 3/4 inch, 18-20 minutes at 175°C (350°F), 24 bars; glaze of 1 cup icing sugar and 2-4 tbsp water)
+ok  Leite's also bakes at 175°C (350°F), 15-20 minutes in a sheet pan, with molasses, cinnamon, allspice and raisins and a thin milk and icing sugar glaze, and also pulls them while the top is puffed so the centre turns chewy
+
+# iced-oatmeal-cookies
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/iced-oatmeal-cookies/
+src Shugary Sweets | https://www.shugarysweets.com/iced-oatmeal-cookies/
+ok  Amounts follow Sally's (2 cups oats, 2 cups flour, 1 tsp baking soda, 1 1/2 tsp cinnamon, 1/2 tsp nutmeg, 1 cup butter, 1 cup brown and 1/2 cup white sugar, 2 eggs, 1 tbsp molasses; icing 1 1/2 cups icing sugar with about 2 tbsp milk; chilled at least 45 minutes or up to 4 days, 11-12 minutes at 175°C (350°F), 28 cookies)
+ok  Shugary Sweets also bakes at 175°C (350°F), 14-16 minutes for smaller cookies, with pulsed quick oats, 2 cups flour, melted butter, 2 tsp cinnamon, 1 tsp nutmeg and a thicker cream and icing sugar glaze
+
+# pinwheel-cookies
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/pinwheel-cookies/
+src Preppy Kitchen | https://preppykitchen.com/pinwheel-cookies/
+ok  Amounts follow Sally's (2 2/3 cups flour, 3/4 tsp baking powder, 1 cup each butter and sugar, 1 egg plus 1 yolk, 2 tbsp cocoa and 1 tbsp milk in half the dough; rolled 8 x 14 inches, logs chilled 2 hours or up to 4 days, sliced 1/2 inch, 14-15 minutes at 175°C (350°F), 28 cookies)
+ok  Preppy Kitchen uses the same roll-and-chill method with 3 1/3 cups flour, 2 eggs and melted unsweetened chocolate in half, but slices 1/4 inch thin and bakes 7-8 minutes at 190°C (375°F); we kept Sally's thicker slices and lower heat
+
+# raisin-filled-cookies
+src Taste of Home | https://www.tasteofhome.com/recipes/raisin-filled-cookies/
+src Brown Eyed Baker | https://www.browneyedbaker.com/filled-raisin-cookies/
+src Dinner, then Dessert | https://dinnerthendessert.com/raisin-filled-cookies/
+ok  Amounts follow Taste of Home (1 cup each brown sugar, white sugar and butter, 3 eggs, 5 cups flour, 1 tsp each baking powder and soda, 3 tbsp buttermilk; filling 1 tbsp cornstarch, 3 tbsp flour, 1 cup brown sugar, 2 cups boiling water, 1 1/2 cups raisins; 1/8-inch dough, 3-inch rounds, 10-13 minutes at 175°C (350°F), about 3 1/2 dozen)
+ok  Brown Eyed Baker chills its dough 30-60 minutes and bakes at 200°C (400°F) for about 15 minutes with a cornstarch-thickened raisin filling; Dinner, then Dessert chills 3 hours and bakes 8 minutes at 175°C (350°F) with 3-inch rounds 1/8 inch thick. We chill an hour, in the middle
+fix Vanilla cut to 2 tsp: Taste of Home prints 2 tablespoons, but Brown Eyed Baker uses 2 tsp for 6 cups of flour and Dinner, then Dessert 1 tsp for 3 1/2 cups, so the tablespoons look like a misprint

@@ -346,3 +346,29 @@ src Just One Cookbook | https://www.justonecookbook.com/hojicha-latte/
 src Wandercooks | https://www.wandercooks.com/hojicha-latte/
 ok  Doubled from Just One Cookbook (1 1/2 tsp hojicha powder and optional 1/2 tsp sugar whisked with 2 tbsp 80°C water, 3/4 cup milk heated to about 65°C and frothed, poured over the tea, per serving)
 ok  Wandercooks uses 1 tsp powder (or 2 tsp leaves) with 1/4 cup water and 3/4 cup warm milk and also recommends 80°C water to avoid bitterness, so our stronger cup follows Just One Cookbook
+
+# sherbet-punch
+src Taste of Home | https://www.tasteofhome.com/recipes/fruity-sherbet-punch/print
+src Food.com | https://www.food.com/recipe/rainbow-sherbet-punch-532367
+ok  Follows Taste of Home (4 cups each of apple, pineapple and orange juice, 2 L ginger ale, 1 to 2 quarts orange or pineapple sherbet floated on top, served right away, sherbet added in stages); we use a 1.5 L tub, the middle of that range
+ok  Food.com pours 1 L ginger ale with 1 cup each cranberry and pineapple juice over 1/2 gallon rainbow sherbet scooped into balls, so it is far heavier on sherbet; we keep Taste of Home's juice-forward balance and offer rainbow sherbet as the option
+
+# banana-slush-punch
+src Our Best Bites | https://ourbestbites.com/banana-slush-punch/
+src Taste of Home | https://www.tasteofhome.com/recipes/banana-brunch-punch/print
+ok  Half of Our Best Bites (4 bananas, 1 1/2 cups sugar, 6 cups water, 6 cups pineapple juice, two 12-oz cans orange juice concentrate and one of lemonade concentrate, frozen at least 12 hours, 1 L soda poured over each third); we use 1.5 L lemon-lime soda for this half batch
+ok  Taste of Home blends 6 bananas with 12 oz orange juice concentrate, 3/4 cup lemonade concentrate, 3 cups water and 2 cups sugar, freezes it and adds the pineapple juice and soda at serving, so our 355 ml orange and 3/4 cup lemonade concentrate match it
+ok  Softening time: Taste of Home takes the base out 1 hour ahead and Our Best Bites a few minutes; we use the middle, 30 minutes
+
+# grapefruit-rosemary-spritzer
+src Pickup Limes | https://www.pickuplimes.com/recipe/grapefruit-rosemary-spritzer-12
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/13479-grapefruit-rosemary-spritzer
+ok  Follows Pickup Limes (grapefruit zest and juice, 2 cups pineapple, 6 rosemary sprigs, 1/2 cup water and 1/3 cup sugar simmered 10 to 15 minutes, mashed, strained; 1 part syrup, 1 part grapefruit juice, 2 parts sparkling water per glass; syrup keeps 3 days)
+ok  America's Test Kitchen uses 4 oz grapefruit juice, 1/2 oz rosemary syrup and 4 oz seltzer per glass, so it is tarter and less sweet than ours; both use plain chilled grapefruit juice and no alcohol in the base drink
+
+# switchel
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/8484-switchel
+src Food52 | https://food52.com/recipes/37893-switchel/amp
+ok  Follows America's Test Kitchen (6 cups water, 3/4 cup cider vinegar, 1/2 cup pure maple syrup, 1/4 cup rolled oats, 2 tbsp grated ginger, 1 tsp lemon zest, 1/4 tsp salt; brought to a simmer, cooled, chilled 6 to 24 hours, strained, more water to taste)
+ok  Food52 shakes 4 tsp cider vinegar, 4 tbsp maple syrup and sliced ginger with 4 cups water and chills it 12 hours without heating, so it is much milder; we keep the stronger ATK version and say to dilute to taste
+ok  Not tagged gluten-free because of the oats; use certified gluten-free oats if needed

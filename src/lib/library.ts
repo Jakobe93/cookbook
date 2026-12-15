@@ -124,6 +124,8 @@ export function money(n: number) {
 
 export function minutesLabel(m: number) {
   if (m < 60) return `${m} min`;
+  // Multi-day steeps and rests (shrubs, cured snacks) read as days, not "170 h 17 min".
+  if (m >= 1440) { const d = Math.round(m / 1440); return `${d} day${d === 1 ? '' : 's'}`; }
   const h = Math.floor(m / 60);
   const r = m % 60;
   return r ? `${h} h ${r} min` : `${h} h`;

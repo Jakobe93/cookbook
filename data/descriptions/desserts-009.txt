@@ -47,3 +47,19 @@ baked-pumpkin-doughnuts | Soft, cakey pumpkin spice doughnuts baked in a doughnu
 cherry-turnovers | Flaky puff pastry triangles filled with sweet cherry pie filling, sugared and finished with a vanilla glaze. Quick enough for a weekend brunch.
 
 cheese-danishes | Flaky puff pastry squares with the corners folded in around a lemony sweetened cream cheese centre, drizzled with vanilla glaze.
+
+whoopie-pies | Soft, cakey chocolate rounds sandwiched around a fluffy marshmallow buttercream. The New England and Pennsylvania Dutch lunchbox classic.
+
+peanut-butter-sandwich-cookies | Peanut-shaped peanut butter cookies sandwiched with a creamy peanut butter filling. The lunchbox sandwich cookie, made at home.
+
+chocolate-thumbprint-cookies | Soft chocolate cookies rolled in sugar, with a little pool of glossy chocolate ganache in each centre. A double-chocolate twist on the jam thumbprint.
+
+bakery-style-chocolate-chip-walnut-cookies | Giant, thick cookies with crisp edges, a soft, barely set middle and plenty of dark chocolate and toasted walnuts, like the ones from a New York bakery.
+
+hermits | Chewy, old-fashioned New England spice bars full of molasses, cinnamon, cloves and raisins, baked in a log and sliced, with a thin white glaze.
+
+iced-oatmeal-cookies | Soft, chewy cinnamon and nutmeg oatmeal cookies dipped in a thin, crackly vanilla icing, like the old bakery-aisle favourite.
+
+pinwheel-cookies | Buttery vanilla and chocolate dough rolled into a spiral and sliced, so every cookie is a swirl. A classic icebox cookie for the holiday tin.
+
+raisin-filled-cookies | Soft, cakey brown sugar cookies sealed around a thick, jammy raisin filling. An old church-supper and farmhouse favourite.

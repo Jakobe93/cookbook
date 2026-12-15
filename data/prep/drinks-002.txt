@@ -112,3 +112,11 @@ teh-tarik-malaysian-pulled-tea | keeps 0
 kashmiri-pink-chai-noon-chai | keeps 2 ; ahead 2 @1-3: Make the tea base without milk and chill
 
 hojicha-latte | keeps 0
+
+sherbet-punch | keeps 0
+
+banana-slush-punch | keeps 0 ; freezes 1 ; window 12-168h @1-3: Make and freeze the slush base
+
+grapefruit-rosemary-spritzer | keeps 3 ; ahead 3 @1-3: Make the syrup and refrigerate
+
+switchel | keeps 5 ; window 6-24h @1-3: Make the switchel and chill

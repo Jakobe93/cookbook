@@ -1,0 +1,26 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# homemade-vanilla-cream-soda
+src Foodie with Family | https://www.foodiewithfamily.com/wprm_print/mega-vanilla-syrup-and-homemade-cream-soda
+src The View from Great Island | https://theviewfromgreatisland.com/homemade-cream-soda-recipe/
+ok  Follows Foodie with Family (2 split vanilla beans, 1 cup raw sugar, 1 cup water, boiled, covered and cooled, stored with the beans up to a month; 2 to 4 tbsp per glass topped with sparkling water); we use 3 tbsp, the middle
+ok  The View from Great Island uses 3/4 cup each sugar and water with 2 tbsp vanilla extract and 1 tsp lemon juice, 1 1/2 to 2 oz syrup per 8 oz soda water, which matches our 3 tbsp per cup; vanilla extract contains alcohol, so we use only vanilla beans, as Foodie with Family does and as that author suggests for an alcohol-free version
+
+# homemade-ginger-beer
+src Cookie and Kate | https://cookieandkate.com/ginger-beer-concentrate/
+src Food Network | https://www.foodnetwork.com/fnk/recipes/ginger-beer-7151730
+ok  Half of Cookie and Kate (1 1/4 lb peeled ginger blended with 2 cups water in three rounds and strained, then blended with 1 cup lime juice and 1 1/4 to 1 1/2 cups sweetener; about 2 oz per 8 oz club soda; keeps 3 weeks in the fridge or frozen as cubes for months)
+ok  Food Network blends unpeeled ginger with 2 quarts water in 3 to 4 rounds, adds 1/2 cup lime juice and sugar to taste, and tops it with soda water over ice, a weaker base made the same way
+ok  Both are unfermented; yeast or ginger-bug ginger beers make a little alcohol, so we kept to these quick versions
+
+# homemade-cola
+src The Dizzy Cook | https://thedizzycook.com/homemade-cola/
+src Tasting Table | https://www.tastingtable.com/688257/homemade-cola-recipe/?mode=print
+ok  Follows The Dizzy Cook (peels of 1 orange, 1 lemon and 1 lime, 1 cup brown sugar, 3 tbsp ginger, 1/2 cinnamon stick, 1/4 tsp coriander, 1/8 tsp nutmeg, pinch salt, 1 1/4 cups water; simmered 8 minutes, cinnamon out, 7 more minutes, cooled 15 and strained; about 1/4 cup over ice topped with sparkling water; keeps 7 to 10 days, or freeze in cubes)
+ok  Tasting Table caramelizes sugar with allspice and cinnamon, simmers kola nuts with lime zest, lime juice, citric acid and 1/4 tsp vanilla extract, and also serves 1/4 cup syrup with soda water; we follow The Dizzy Cook, which needs no kola nuts or vanilla extract (which contains alcohol)
+ok  The Dizzy Cook gives 16 oz sparkling water for 4 to 6 drinks; we use 3/4 cup per 1/4 cup syrup so it is about as sweet as store cola
+
+# raspberry-thyme-shrub-soda
+src Tasting Table | https://www.tastingtable.com/687307/how-to-make-raspberry-thyme-shrub/?mode=print
+src Mother Earth News | https://www.motherearthnews.com/real-food/raspberry-shrub-recipe-zbcz1412/
+ok  Follows Tasting Table (2 cups raspberries crushed with 1 cup sugar and macerated 2 hours to 2 days, 8 thyme sprigs steeped in 1 cup apple cider vinegar for the same time, both strained, combined and refrigerated a week; makes 2 cups); we leave out its gin cocktail serving
+ok  Mother Earth News heats 3 cups red wine vinegar with 1 cup sugar, pours it over 3 cups raspberries and infuses 1 to 2 weeks, then serves 1 shot of shrub topped with sparkling water; our 3 tbsp per glass is that shot, and our 1-week rest matches its shortest time

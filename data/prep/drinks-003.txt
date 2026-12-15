@@ -1,0 +1,8 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+homemade-vanilla-cream-soda | keeps 30 ; ahead 7 @1-3: Make the vanilla syrup and refrigerate
+
+homemade-ginger-beer | keeps 21 ; freezes 3 ; ahead 7 @1-3: Make the ginger concentrate and refrigerate
+
+homemade-cola | keeps 7 ; freezes ; ahead 7 @1-4: Make the cola syrup and refrigerate
+
+raspberry-thyme-shrub-soda | keeps 30 ; window 168-336h @1-4: Make the shrub and let it rest in the fridge
