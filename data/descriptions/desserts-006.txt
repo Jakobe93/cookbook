@@ -37,3 +37,15 @@ cherry-cobbler | Jammy almond-scented cherries baked under golden, sugar-topped 
 baked-apple-cider-doughnuts | Tender, spiced baked doughnuts made with apple cider and grated apple, rolled in cinnamon sugar.
 
 hong-kong-mango-pudding | Silky, creamy mango pudding set with gelatin and finished with a splash of evaporated milk. A dim sum favourite.
+
+scotcheroos | Chewy peanut butter rice cereal bars under a layer of melted chocolate and butterscotch. A no-bake Midwest classic.
+
+chocolate-cupcakes | Moist, deeply chocolatey cupcakes made with hot coffee. Frost with chocolate or vanilla buttercream.
+
+buckeyes | Peanut butter fudge balls dipped in chocolate with a round of peanut butter peeking out, like the nut of a buckeye tree.
+
+no-churn-strawberry-ice-cream | Creamy pink strawberry ice cream made with roasted berries, so it's full of flavour and never icy. No machine needed.
+
+peach-crisp | Juicy summer peaches baked under a crunchy brown sugar, oat and pecan crumble.
+
+shoofly-pie | A Pennsylvania Dutch pie with a gooey molasses bottom and a cakey brown sugar crumb on top.

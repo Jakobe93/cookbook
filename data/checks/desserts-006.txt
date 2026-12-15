@@ -117,3 +117,38 @@ src Teak & Thyme | https://teakandthyme.com/wprm_print/mango-pudding-hong-kong-s
 src What To Cook Today | https://whattocooktoday.com/mango-pudding.html
 ok  Amounts follow Teak & Thyme (450 g mango, 350 g evaporated milk, 100 g sugar, 2 tbsp gelatin bloomed in 100 g water; 4 servings); What To Cook Today uses 250 g mango, evaporated and whole milk and 15 g gelatin dissolved in hot water
 ok  Not boiled once the gelatin is in, chilled at least 4 hours and topped with evaporated milk, matches both
+
+# scotcheroos
+src Budget Bytes | https://www.budgetbytes.com/scotcheroos/
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/scotcheroos
+ok  Base and topping follow Budget Bytes (1 1/2 cups peanut butter, 1/2 cup each sugar, 1 1/4 cups corn syrup, 6 cups cereal, 1 cup each butterscotch and chocolate chips; 15 squares); Sally's swaps the corn syrup for 1 cup honey with 1 cup peanut butter for 20 squares
+ok  Syrup only warmed or gently simmered, not boiled hard, matches both (Budget Bytes: a full boil makes crunchy bars; Sally's simmers 1 minute)
+
+# chocolate-cupcakes
+src Sugar Spun Run | https://sugarspunrun.com/easy-chocolate-cupcakes/
+src Preppy Kitchen | https://preppykitchen.com/wprm_print/chocolate-cupcake-recipe
+ok  Amounts follow Sugar Spun Run (1 2/3 cups sugar, 1 1/2 cups flour, 2/3 cup cocoa, oil, an egg and a yolk, milk and 1 cup hot coffee; 24 cupcakes, 175°C for 17-19 minutes); Preppy Kitchen makes 12 with 1 1/2 cups flour, 1/4 cup cocoa, buttermilk and oil at 175°C for 20-25
+ok  Liners filled half to two-thirds and cooled fully before frosting matches both
+
+# buckeyes
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/buckeyes.html
+src Spend With Pennies | https://www.spendwithpennies.com/easy-buckeye-recipe/
+ok  Filling and coating follow Once Upon a Chef (1 cup peanut butter, 6 tbsp butter, 2 1/4 cups icing sugar, 8 oz chocolate with a teaspoon of oil; 30 buckeyes); Spend With Pennies scales up to 48 with 1 1/2 cups peanut butter, 1/2 cup butter and 4 cups icing sugar
+ok  Balls chilled before dipping on toothpicks with a peanut butter circle left showing, then chilled to set, matches both; both say not to use natural peanut butter
+
+# no-churn-strawberry-ice-cream
+src RecipeTin Eats | https://www.recipetineats.com/wprm_print/strawberry-ice-cream-no-churn
+src Budget Bytes | https://www.budgetbytes.com/no-churn-strawberry-ice-cream/
+ok  Method and amounts follow RecipeTin Eats (1 kg strawberries roasted at 160°C about an hour, a can of condensed milk, 2 cups cream, frozen 12+ hours); Budget Bytes uses 1 lb berries, half cooked into a syrup and half folded in raw, with the same condensed milk and a pint of cream, frozen 8 hours
+
+# peach-crisp
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/peach-crisp.html
+src Well Plated | https://www.wellplated.com/peach-crisp/
+ok  Filling and topping follow Once Upon a Chef (3 lb peaches, 2/3 cup sugar, 3 tbsp cornstarch; brown sugar, flour, oats, pecans and 1/2 cup butter; 175°C for 40-45 minutes in a 2 litre dish); Well Plated sweetens 2 1/2 lb peaches with honey under an oat and whole wheat topping at 190°C
+ok  Topping golden and filling bubbling before it comes out matches both
+
+# shoofly-pie
+src What's Cooking America | https://whatscookingamerica.net/wprm_print/wet-bottom-shoofly-pie-recipe
+src Preppy Kitchen | https://preppykitchen.com/shoofly-pie/
+ok  Crumb and molasses filling follow What's Cooking America (1 1/2 cups flour, 2/3 cup brown sugar, 3 tbsp butter; 1 cup molasses, 1 cup hot water, 1 tsp soda and an egg; 200°C 10 minutes then 175°C 35-40); Preppy Kitchen uses the same flour with 1/2 cup butter and spices and no egg, baked 15 minutes at 220°C then 20-25 at 175°C
+ok  Both bake until the centre is set and cool before slicing (Preppy Kitchen about 2 hours)

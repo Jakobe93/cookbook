@@ -38,3 +38,15 @@ cherry-cobbler | keeps 3
 baked-apple-cider-doughnuts | keeps 2 ; freezes
 
 hong-kong-mango-pudding | keeps 4 ; window 4-72h @1-4: Make the puddings and chill until set
+
+scotcheroos | keeps 5 ; freezes
+
+chocolate-cupcakes | keeps 3 ; freezes 3
+
+buckeyes | keeps 7 ; freezes
+
+no-churn-strawberry-ice-cream | keeps 0 ; freezes ; window 12-720h @1-4: Make and freeze the ice cream
+
+peach-crisp | keeps 3
+
+shoofly-pie | keeps 3

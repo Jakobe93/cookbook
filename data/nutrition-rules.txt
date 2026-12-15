@@ -152,7 +152,7 @@ phyllo|filo | 3974
 empanada disc | 3970 | each=40
 pie crust|pie dough|pie shell|tart shell|pastry dough | 3970
 granola | 1222
-rice cereal|crispy rice|rice krispie | 1265
+rice cereal|crispy rice|crisp rice|rice krispie | 1265
 corn flakes|cornflakes | 1242
 pretzel | 4394 | ml=0.25 each=10
 cracker|saltine|crispbread | 3862 | ml=0.3 each=4
@@ -173,7 +173,7 @@ cocoa powder|cocoa$|cacao powder | 4223
 chocolate baton|bar piece | 501893 | each=5
 dark chocolate|bittersweet|70% | 501893 | ml=0.6
 chocolate kiss|hershey | 4373 | each=4.5
-semi-sweet|semisweet|chocolate chip|milk chocolate|white chocolate|chocolate$|baking chocolate|chocolate bar|melting wafer|candy melt | 4373
+butterscotch chip|semi-sweet|semisweet|chocolate chip|milk chocolate|white chocolate|chocolate$|baking chocolate|chocolate bar|melting wafer|candy melt | 4373
 marshmallow | 4183
 sweetened shredded coconut|sweetened coconut|flaked coconut|coconut flake|shredded coconut|desiccated coconut|toasted coconut | 2560
 // Salt counts toward sodium (salt "to taste" can't be measured, so it isn't)
