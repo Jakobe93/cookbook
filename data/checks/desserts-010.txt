@@ -223,3 +223,51 @@ src My Jewish Learning (The Nosher) | https://www.myjewishlearning.com/the-noshe
 src Offbeat Budapest | https://www.offbeatbudapest.com/hungarian-food-recipes/hungarian-crepes-palacsinta/
 ok  Base is The Nosher (2 eggs, 1 cup milk, 1 cup flour, 1/4 tsp salt, 1/4 tsp vanilla, 30 minute rest, splash of seltzer to loosen, 12 crepes, 3-4 tbsp batter each, second side about 10 seconds, apricot jam among fillings).
 ok  Offbeat Budapest uses the same 1 cup flour and 2 eggs but 3/4 cup milk plus 3/4 cup water, 1 tbsp sugar and 3 tbsp melted butter in the batter for thinner crepes; a middle was used (1 cup milk plus 1/4 cup sparkling water, 1 tbsp sugar, 1 tbsp butter in the batter). Offbeat Budapest cooks about 1 minute then 30 seconds.
+
+# dorayaki-japanese-red-bean-pancakes
+src Just One Cookbook | https://www.justonecookbook.com/dorayaki-japanese-red-bean-pancake/.
+src RecipeTin Japan | https://japan.recipetineats.com/dorayaki-sweet-red-bean-pancake/
+ok  Batter follows Just One Cookbook (4 eggs, 2/3 cup sugar, 2 tbsp honey, 1 1/3 cups flour, 1 tsp baking powder, 15 to 60 minute rest, 3 tbsp batter per pancake, medium-low heat, flip at bubbles); RecipeTin Japan's ratio per egg (40 g sugar, 45 g flour) matches within a few grams and it rests the batter 30 minutes, which I used
+fix  Red bean paste cut to 50 g per sandwich: Just One Cookbook lists 500 g for 6 (about 83 g each) and RecipeTin Japan uses 30 g per sandwich, so I took a middle amount. Just One Cookbook's card says 6 while its text says 8 to 10; 12 pancakes at 3 tbsp matches 6 sandwiches. Honey is left as is (these are not for babies under 1)
+
+# sernik-polish-cheesecake
+src Chef's Pencil | https://www.chefspencil.com/sernik-traditional-polish-cheesecake/
+src Polana | https://polana.com/blogs/recipes/sernik-classic-polish-cheesecake
+ok  Method follows Chef's Pencil (2 lb farmer's cheese, 6 separated eggs, 1 cup icing sugar, 1 cup cream, 2 tbsp potato flour, 25 cm springform, 165°C for about 1 hour, slow cooling in the oven, chill overnight, yolk and milk glaze); Polana uses 1 kg cheese, 6 eggs, 1 1/3 cups icing sugar, 1/2 cup cream, 4 tbsp potato flour at 168°C (335°F) for 60 minutes
+fix  Took middle amounts where the sources differ: 3/4 cup cream (1 cup vs 1/2 cup), 3 tbsp starch (2 vs 4 tbsp), 1 1/4 cups icing sugar in the batter plus 1/4 cup for dusting. Left out Polana's 250 g butter (Chef's Pencil has none). Added "set with a slight wobble, knife comes out clean" since eggs must be baked through; the 515-minute total counts a 6-hour chill
+
+# sutlac-turkish-baked-rice-pudding
+src Unicorns in the Kitchen | https://www.unicornsinthekitchen.com/turkish-rice-pudding-recipe-sutlac/
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/sutlac-12470164
+ok  Follows Unicorns in the Kitchen (1/2 cup rice, 6 cups milk, 3 tbsp cornstarch in 1/3 cup milk, 3/4 cup sugar, simmer 25 minutes, bake at 200°C (400°F) for 30 to 40 minutes in a water bath, chill 3 hours)
+ok  Food Network Kitchen has the same 1/2 cup rice and 3 tbsp cornstarch but 5 cups milk, 1 cup sugar and 1 1/2 tsp vanilla; I used 1 tsp vanilla as a middle. It browns the tops at 400°F then 475°F, which I did not use because the single 200°C bake also browns them. No eggs in this recipe
+
+# revani-turkish-semolina-cake
+src Unicorns in the Kitchen | https://www.unicornsinthekitchen.com/revani-turkish-semolina-cake/
+src Food52 | https://food52.com/recipes/24960-revani-syrup-soaked-semolina-cake
+ok  Cake follows Unicorns in the Kitchen (3 eggs, 2/3 cup sugar, 1/2 cup oil, 1 cup yogurt, 1 1/4 cups semolina, 1 cup flour, 2 1/4 tsp baking powder, 175°C (350°F) for 30 minutes, cold syrup on the warm cake, rest 1 to 2 hours); Food52 also bakes until a toothpick comes out clean and says to pour the syrup over the cut squares
+fix  Syrup cut to 1 1/2 cups sugar to 2 cups water with a 10-minute simmer: Unicorns uses 2 cups sugar and 15 minutes, Food52 uses 1 cup plus 2 tbsp sugar to 2 cups water and 10 minutes, so this is a middle. Food52's cake is a different (egg and olive oil) version in an 8 inch pan so I did not copy its amounts. Pistachios from Unicorns' optional topping; I left out the coconut
+
+# arroz-doce-portuguese-rice-pudding
+src Leite's Culinaria | https://leitesculinaria.com/7764/recipes-portuguese-rice-pudding-arroz-doce.html
+src Baked by Bree | https://bakedbree.com/portuguese-rice-pudding-arroz-doce
+ok  Follows Leite's Culinaria (3/4 cup rice simmered in 1 1/4 cups water, 3 1/2 cups milk added a ladle at a time with zest and cinnamon stick, 3 yolks tempered in, 4 to 6 tbsp sugar)
+fix  Cooked the yolks to 74°C, Health Canada's temperature for egg dishes, since neither source gives one. Sugar set at 1/2 cup: Leite's uses 4 to 6 tbsp and Baked by Bree 1 cup for 1 cup of rice (so about 3/4 cup for ours), so this is a middle. Baked by Bree uses 4 yolks and 1 cup rice with 4 cups milk and 1 1/2 cups water, similar proportions to ours. Left out Leite's optional cream and pistachios
+
+# pisang-goreng-indonesian-fried-bananas
+src Cinnamon Snail | https://cinnamonsnail.com/pisang-goreng/
+src SBS Food | https://sbs.com.au/food/recipe/deep-fried-banana-pisang-goreng/w7tsua9im
+ok  Follows Cinnamon Snail (1/2 cup rice flour, 1/3 cup tapioca starch, 1/2 tsp baking powder, 3 tsp sugar, 1/4 tsp salt, 2/3 cup ice-cold water, 4 semi-ripe bananas, oil at 177 to 179°C, fry 3 to 4 minutes until golden). SBS Food uses a thinner flour-to-water ratio (about 250 g flour to 300 ml water, roughly the same as ours at 120 g to 160 ml) and also fries in batches until golden and crisp
+ok  Sugar is 1 tbsp (Cinnamon Snail's 3 tsp). Oil temperature rounded to 175°C (350°F); SBS gives no temperature
+
+# syrnyky-ukrainian-farmer-s-cheese-pancakes
+src Natasha's Kitchen | https://natashaskitchen.com/2012/02/16/ukrainian-syrniki-recipe/
+src The Splendid Table | https://www.splendidtable.org/story/2024/09/13/syrnyky-farmer-cheese-pancakes
+ok  Follows Natasha's Kitchen (about 2 cups or 450 g farmer's cheese, 1 egg, 1/2 cup flour plus 1/2 cup to dredge, 2 tbsp sugar, vanilla, salt, baking soda stirred into vinegar, 15 to 20 minute chill, 3 to 4 minutes per side over medium to medium-low). The Splendid Table uses the same 450 g cheese and 1 egg with 3 tbsp sugar and no flour in the dough, coating in flour only, and about 3 minutes per side
+fix  Added "cooked through to 74°C" because the patties contain raw egg; neither source gives a temperature. Left out Natasha's optional raisins.
+
+# atayef-lebanese-stuffed-pancakes
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/qatayef-12470224
+src Unicorns in the Kitchen | https://www.unicornsinthekitchen.com/qatayef-recipe/
+ok  Follows Food Network Kitchen (2 cups flour, 1/2 tsp yeast, 1/2 tsp baking powder, about 1 3/4 cups warm water, 30 minute rest, 2 tbsp batter per pancake cooked one side only, 2 cups sugar to 1 cup water syrup simmered 10 minutes, fried at 350°F about 2 minutes per side). Unicorns in the Kitchen has the same flour, yeast, baking powder, water, syrup and 1 tbsp-per-pancake filling, and fries 3 minutes in total
+fix  Middle amounts where they differ: 1 tbsp powdered milk (1 tbsp vs 2 tsp), 1 tbsp rose water (1 tbsp vs 2 tbsp), 1 tsp batter sugar (1 1/2 tsp vs 1 tsp). Used the walnut filling only: Food Network also adds 1 cup of sweet cheese (not easy to find here) and Unicorns does not. Syrup is cold so the fried pastries stay crisp; both sources toss them in syrup.

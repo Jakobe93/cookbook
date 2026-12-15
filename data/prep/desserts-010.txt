@@ -70,3 +70,19 @@ faloodeh-persian-rose-and-lime-granita-with-noodles | keeps 0 ; freezes 3 ; wind
 che-chuoi-vietnamese-banana-tapioca-pudding | keeps 3 ; ahead 2 @1: Soak the tapioca and chill the sugared bananas
 
 palacsinta-hungarian-crepes-with-apricot-jam | keeps 2 ; freezes 2
+
+dorayaki-japanese-red-bean-pancakes | keeps 2 ; freezes 1
+
+sernik-polish-cheesecake | keeps 4 ; window 8-72h @1-5: Bake, cool and chill the cake
+
+sutlac-turkish-baked-rice-pudding | keeps 3 ; window 4-72h @1-4: Make, bake and chill the puddings
+
+revani-turkish-semolina-cake | keeps 4 ; ahead 2 @1: Make the syrup and keep it covered until the cake is baked
+
+arroz-doce-portuguese-rice-pudding | keeps 3
+
+pisang-goreng-indonesian-fried-bananas | keeps 0
+
+syrnyky-ukrainian-farmer-s-cheese-pancakes | keeps 2
+
+atayef-lebanese-stuffed-pancakes | keeps 2
