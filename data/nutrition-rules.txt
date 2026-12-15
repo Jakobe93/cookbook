@@ -63,7 +63,7 @@ shortening | 446
 ^lard | 464
 // Eggs and dairy
 ^egg yolk | 127 | each=17
-^egg white | 126 | each=33
+^egg white|liquid egg white|pasteurized (liquid )?egg white | 126 | each=33 ml=1.03
 ^(whole )?egg$|^eggs? \(|^(free-range )?egg$ | 125 | each=50
 hard-boiled egg|boiled egg|jammy egg | 130 | each=50
 buttermilk | 5487

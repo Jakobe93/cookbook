@@ -70,3 +70,55 @@ src Taste of Home | https://www.tasteofhome.com/recipes/eggnog-pie
 src Crazy for Crust | https://www.crazyforcrust.com/eggnog-pie/
 ok  Follows Taste of Home (1 tbsp gelatin in 1/4 cup water, 1/3 cup sugar, 2 tbsp cornstarch, 2 cups eggnog boiled 2 minutes, 1 cup cream folded in; crust baked at 220°C with weights 20-25 minutes plus 3-6 without). Crazy for Crust uses 1 2/3 cups eggnog with a pudding mix, a 9-inch crust, 1 cup cream on top and at least 4 hours of chilling
 fix Rum extract left out and replaced with extra vanilla (1 tsp more) since the pie works without it (Tastes Better From Scratch calls it optional). The eggnog is boiled for 2 minutes, which is cooked; use store-bought (pasteurized) eggnog and check the label for alcohol since some brands contain it. Chill time of 4 hours is from Crazy for Crust because Taste of Home gives none
+
+# chocolate-panna-cotta
+src Caroline's Cooking | https://www.carolinescooking.com/chocolate-panna-cotta/
+src Taste of Home | https://www.tasteofhome.com/recipes/dark-chocolate-panna-cotta/
+ok  Base is Caroline's Cooking (1/4 cup milk, 1 tsp gelatin, 3/4 cup cream, 3 tbsp sugar, 2 oz dark chocolate, 1/4 tsp vanilla, serves 2), doubled to serve 4; cream warmed without boiling and gelatin stirred in off the heat as it does
+ok  Taste of Home (dark chocolate, 1 envelope gelatin to 1 cup milk, 1 1/2 cups cream, 1/2 cup sugar, 4 oz chocolate, serves 8) has a similar gelatin-to-liquid ratio; we chill 4 hours, between Caroline's 2 hours and its overnight. Blooming shortened from Caroline's 10 minutes to 5 (Taste of Home uses 1), and a pinch of salt added from Taste of Home
+ok  Left out the raspberry liqueur Taste of Home puts in its cranberry sauce; the panna cotta itself has no alcohol
+
+# spotted-dick
+src Tasting Table | https://www.tastingtable.com/644362/traditional-spotted-dick-pudding-recipe/?mode=print
+src Saveur | https://www.saveur.com/article/Recipes/Spotted-Dick-English-Steamed-Pudding-With-Currants-and-Custard/
+ok  Base is Tasting Table (1 3/4 cups flour, 2 1/2 tsp baking powder, 1/2 cup plus 2 tbsp shortening, 1 cup currants, lemon zest, 2/3 cup milk, steamed about 1 hour 40 minutes, cool 15 minutes then turn out), with the foil and parchment lid and sling method
+ok  Saveur (2 1/4 cups flour, 5 oz suet, 1/2 cup sugar, 1 tbsp baking powder, about 1 1/3 cups cream and milk, steamed 1 1/2 to 2 hours) uses more sugar and more liquid per cup of flour; we took the middle: 1/4 cup sugar (Tasting Table 3 tbsp), 3/4 cup milk (Tasting Table 2/3 cup), 1 hour 45 minutes steaming
+ok  Shortening is 150 g (about 10 tbsp), converted from Tasting Table's 1/2 cup plus 2 tbsp; suet works too. Left out the egg custard both sources serve alongside; serve with store-bought or hot custard or golden syrup
+
+# white-chocolate-mousse
+src Taste of Home | https://www.tasteofhome.com/recipes/elegant-white-chocolate-mousse/
+src The Recipe Critic | https://therecipecritic.com/white-chocolate-mousse/
+ok  Base is Taste of Home (12 oz white chocolate, 2 cups cream with 2/3 cup melted into the chocolate, 1 tbsp icing sugar, 1 tsp vanilla, folded into 2 cups whipped cream, chilled at least 2 hours, serves 8)
+ok  The Recipe Critic is a lighter cream cheese version (1 cup cream, 1/2 cup white chocolate chips, 4 oz cream cheese, about 1 hour chill, 3 days in the fridge); it confirms an egg-free mousse and a chill of 1 to 2 hours. We kept Taste of Home's chocolate-to-cream ratio and 2 hour chill, and the shorter 2 day keeping time
+
+# sugared-cranberries
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/sugared-cranberries
+src Budget Bytes | https://www.budgetbytes.com/sugared-cranberries/
+ok  Base is Sally's Baking Addiction (1 cup berries, 3/4 cup water, 3/4 cup sugar for the syrup and 1/2 cup to coat; steep 15 minutes, dry 1 hour, coat, dry 1 more hour), doubled to 240 g of berries
+ok  Budget Bytes uses 12 oz berries, 1 cup water, 1 cup sugar in the syrup and 1/2 cup to coat, simmers the berries for 1 minute and dries only 10 to 15 minutes. We used Sally's off-heat steep, which keeps the berries from bursting, and its longer drying; both sources keep them about 3 days
+
+# pumpkin-fudge
+src Brown Eyed Baker | https://www.browneyedbaker.com/pumpkin-fudge/
+src Taste of Home | https://www.tasteofhome.com/recipes/pumpkin-fudge/
+ok  Base is Brown Eyed Baker (2 cups sugar, 1 cup light brown sugar, 3/4 cup butter, 2/3 cup evaporated milk, 1/2 cup pumpkin, 2 tsp pumpkin pie spice, 2 cups white chocolate chips, 7 oz marshmallow creme, 1 cup pecans, 1 1/2 tsp vanilla; 64 pieces, 2 hours cooling then chilled)
+ok  Brown Eyed Baker prints a range of 234 to 240°F; Taste of Home says 238°F (soft ball), so we used 114°C (238°F). Taste of Home uses cinnamon chips and separate spices, 3/4 cup brown sugar and keeps it up to 2 weeks in the fridge; we kept the white chocolate and 14 day fridge keeping
+ok  Chill set to at least 4 hours; Brown Eyed Baker says overnight and Taste of Home just says until firm, and neither gives hours. Unsure whether 4 hours is enough to cut cleanly; overnight is safest and the prep window allows it
+
+# divinity
+src Preppy Kitchen | https://preppykitchen.com/divinity-recipe/
+src Taste of Home | https://www.tasteofhome.com/recipes/grandma-s-divinity
+ok  Base is Preppy Kitchen (2 egg whites, 2 1/4 cups sugar, 1/2 cup water, 1/2 cup corn syrup, 1/4 tsp salt, 2 tsp vanilla, 1 1/2 cups pecans, syrup to 255°F, beat 4 to 5 minutes, drop onto sheets, keeps 2 weeks)
+ok  Taste of Home uses 3 cups sugar, 2/3 cup water, 1/2 cup corn syrup, 1 cup pecans, a syrup of 252°F and beats 5 to 6 minutes; we used 123°C (253°F), between the two printed temperatures, with Preppy Kitchen's amounts
+fix  Both sources use two raw egg whites cooked only by the hot syrup. To follow the no-raw-egg rule we use carton pasteurized egg whites (1/4 cup replaces 2 large whites). Some carton whites will not whip, so the ingredient names one sold for whipping; 2 tbsp meringue powder in 1/4 cup water also works
+
+# no-churn-chocolate-peanut-butter-ice-cream
+src Food Network | https://www.foodnetwork.com/recipes/valerie-bertinelli/no-churn-chocolate-peanut-butter-ice-cream-12667983
+src The Roasted Root | https://www.theroastedroot.net/peanut-butter-chocolate-ice-cream/
+ok  Base is Food Network (Valerie Bertinelli): 2 cups chilled cream, 1 tsp vanilla, one 14 oz can sweetened condensed milk; sauce of 1/2 cup sugar, 1/4 cup cocoa, pinch of salt, 1/4 cup water and 1/2 tsp vanilla; 1/2 cup peanut butter and 1/2 cup chopped peanuts; freeze 2 to 3 hours, layer, then 2 to 3 hours more
+ok  The Roasted Root also uses 2 cups cream and one 14 oz can of condensed milk, plus a ganache and 1 cup peanut butter, and freezes at least 6 hours in total. Our 5 to 6 hours of freezing matches it. Condensed milk listed as 300 ml for a Canadian can
+
+# pina-colada-popsicles
+src Food Network | https://www.foodnetwork.com/fnk/recipes/virgin-pia-colada-ice-pops-11404642.amp
+src Tasty Oven | https://tastyoven.com/pina-colada-popsicle/
+ok  Base is Food Network Kitchen's Virgin Piña Colada Ice Pops (2 cups diced fresh pineapple, 1 cup pineapple juice, 2/3 cup cream of coconut, juice of 2 limes, 2 tsp vanilla, 1/4 tsp salt; makes 10, freeze at least 6 hours)
+ok  Tasty Oven (2 1/2 cups pineapple, 1/4 cup juice, 1/2 cup cream of coconut, 1 cup coconut yogurt, 10 pops, freeze 6 to 8 hours) confirms the ratio of about 2 cups of fruit to 1/2 to 2/3 cup cream of coconut and the 6 hour minimum. Its optional rum is left out, and the popsicles are alcohol-free

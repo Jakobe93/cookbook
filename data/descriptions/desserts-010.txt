@@ -21,3 +21,19 @@ chocolate-haupia-pie | A Hawaiian cream pie with a chocolate pudding layer, a si
 maple-walnut-pie | A Canadian-style nut pie with a rich maple custard filling and crunchy toasted walnuts. Think pecan pie with a maple twist.
 
 eggnog-pie | A light, creamy chilled pie made with eggnog, set with gelatin and folded with whipped cream in a crisp crust. A festive, no-fuss December dessert.
+
+chocolate-panna-cotta | A silky dark chocolate panna cotta that sets in the fridge with just a gentle wobble. Serve with whipped cream, berries or grated chocolate.
+
+spotted-dick | A classic British steamed pudding, soft and cakey with currants and a hint of lemon. Serve hot with custard.
+
+white-chocolate-mousse | A light, creamy white chocolate mousse made with just chocolate, cream and vanilla, so there are no raw eggs. Finish with fresh berries.
+
+sugared-cranberries | Tart fresh cranberries with a crisp, sparkling sugar coat that looks like frost. Lovely on cakes, cheese boards or in drinks, or as a sweet-tart snack.
+
+pumpkin-fudge | A creamy, spiced fall fudge with pumpkin, white chocolate and pecans. Cut into small squares and keep cold.
+
+divinity | A fluffy, melt-in-the-mouth old-fashioned Southern candy of whipped egg whites and hot sugar syrup, studded with pecans. It is tricky, so choose a dry day.
+
+no-churn-chocolate-peanut-butter-ice-cream | A creamy no-churn ice cream with ribbons of chocolate sauce and peanut butter and a scatter of salted peanuts. No ice cream machine needed.
+
+pina-colada-popsicles | Tropical, creamy pineapple and coconut pops with a squeeze of lime, tasting like a piña colada without any alcohol. Great on a hot day.
