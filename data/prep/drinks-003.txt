@@ -70,3 +70,19 @@ rosemary-lemonade | keeps 3 ; ahead 2 @1-4: Make the lemonade and chill (without
 cold-brew-iced-tea | keeps 4 ; window 8-24h @1-2: Start the tea
 
 cold-brew-jasmine-green-tea | keeps 3 ; window 8-24h @1-3: Start the tea and steep in the fridge
+
+spanish-hot-chocolate-chocolate-a-la-taza | keeps 2
+
+classic-hot-cocoa | keeps 4
+
+badam-milk-indian-almond-milk | keeps 2
+
+gingerbread-steamer | keeps 0 ; ahead 7 @1: Make the gingerbread syrup
+
+beet-berry-smoothie | keeps 1
+
+banana-bread-smoothie | keeps 0 ; ahead 7 @1: Slice and freeze the bananas
+
+vanilla-malted-milkshake | keeps 0
+
+frozen-hot-chocolate | keeps 0 ; ahead 2 @1-2: Make the chocolate base and chill it

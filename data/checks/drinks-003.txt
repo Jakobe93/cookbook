@@ -223,3 +223,53 @@ src Food.com | https://www.food.com/recipe/cold-brewed-jasmine-iced-tea-400608
 src TeaSenz | https://www.teasenz.com/chinese-tea/cold-brew-jasmine-tea.html
 ok  Food.com steeps 1 oz (about 28 g) of loose jasmine green tea in 3 litres of water with 1 to 2 tbsp honey or sugar and a lemon for 9 to 12 hours; TeaSenz uses 2 g per 250 ml (about 8 g a litre) and steeps whole-leaf jasmine for 5 to 6 hours, up to 1 hour less for broken leaf
 ok  Ours is about 8 g a litre (8 tsp, about 16 g, to 8 cups), which matches both, and 8 hours, between the two sources; Just One Cookbook's cold-brew green tea (6 to 8 hours) agrees. Sweetened after straining so the amount is easy to adjust
+
+# spanish-hot-chocolate-chocolate-a-la-taza
+src The Spanish Chef | https://www.thespanishchef.com/recipes/spanish-hot-chocolate
+src The Ginger Whisk | https://thegingeredwhisk.com/spanish-hot-chocolate/
+ok  The Spanish Chef (base) uses 200 g dark chocolate, 500 ml milk, 2 tbsp cornstarch, 2 tbsp sugar, a cinnamon stick and vanilla, cooked 5 to 7 minutes after the chocolate melts.
+ok  The Ginger Whisk is thinner and much less sweet (about 4 tsp cornstarch, 2 tsp sugar and 170 g chocolate for the same amount of milk). I took the middle: 1 1/2 tbsp cornstarch and 1 tbsp sugar, keeping the base's 200 g chocolate.
+fix Added a gentle simmer to the thickening step because cornstarch needs to bubble briefly to thicken; The Ginger Whisk says not to boil, the base does not say. Cayenne from The Ginger Whisk left out as optional.
+
+# classic-hot-cocoa
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/creamy-hot-cocoa/
+src Mel's Kitchen Cafe | https://www.melskitchencafe.com/homemade-hot-chocolate/
+ok  Tastes Better From Scratch (base) uses 1/3 cup cocoa, 1/3 cup sugar, 1/3 cup boiling water and a dash of salt, simmered 2 minutes, then 3 1/2 cups of 4 cups milk and 3/4 tsp vanilla.
+ok  Mel's Kitchen Cafe uses the same cocoa-syrup method but is sweeter (2/3 cup cocoa and 1 1/3 cups sugar for 6 cups milk, about 3/4 cup sugar per 4 cups milk). I took the middle at 1/2 cup sugar. Leftovers keep up to 4 days in the fridge and reheat gently, as the base says.
+
+# badam-milk-indian-almond-milk
+src Swasthi's Recipes | https://www.indianhealthyrecipes.com/badam-milk/
+src Cook With Manali | https://www.cookwithmanali.com/badam-milk/
+ok  Swasthi's Recipes (base) uses 20 to 24 almonds, 2 cups milk, 2 tsp sugar, a pinch of saffron and 1/8 tsp cardamom, blended with 1/2 cup milk, and keeps for about 2 days in the fridge.
+ok  Cook With Manali uses 35 almonds, 1 litre milk, 50 to 75 g sugar and a longer 15 to 20 minute simmer. I took the middle for sugar (4 tsp; the base's 2 tsp is very light) and simmered 8 to 10 minutes (base says 2 to 3), so the raw almond taste cooks out. Both soak almonds 20 to 30 minutes in hot water. Rose water left out as optional.
+
+# gingerbread-steamer
+src Savor Recipes | https://savorrecipes.com/recipe/gingerbread-steamer/
+src Food & Nutrition Magazine | https://foodandnutrition.org/november-december-2017/gingerbread-steamer/
+ok  Savor Recipes (base) makes the syrup from 1 cup water, 1/3 cup brown sugar, 1/4 cup molasses, vanilla, ginger, cinnamon, allspice and cloves, simmered 5 minutes, then uses 4 tbsp syrup in 6 cups milk.
+ok  Food & Nutrition Magazine uses much more syrup (3 tbsp per 2 cups of coconut milk, from a syrup of 1/2 cup water, 1/2 cup sugar, 1 tbsp molasses, cinnamon stick and ginger). I used 6 tbsp syrup for 6 cups, between the two, with a taste-and-add note.
+fix Left out the optional vanilla vodka in the second source. Froth with a whisk or frother only (not a blender, which can spray hot milk).
+
+# beet-berry-smoothie
+src Well Plated | https://www.wellplated.com/beet-smoothie/
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/red-berry-and-beet-smoothie-3362663.amp
+ok  Well Plated (base) uses 1/2 cup almond milk, 1 cup frozen berries, 1 small peeled beet (about 8 oz / 225 g), 1/4 cup frozen pineapple, 1/4 cup Greek yogurt and optional honey; keeps up to 1 day in the fridge. Makes 2 small smoothies.
+ok  Food Network Kitchen uses 1 small raw beet with 2 cups frozen berries, 1 tbsp lemon juice and 1 tbsp honey, and blends the beet raw. It is a single serving, so ours is similar in beet-to-berry ratio. Microwaving the beet is the base author's tip for ordinary blenders.
+
+# banana-bread-smoothie
+src Gimme Some Oven | https://www.gimmesomeoven.com/banana-bread-smoothie-recipe
+src The Endless Meal | https://www.theendlessmeal.com/banana-bread-smoothie/
+ok  Gimme Some Oven (base) uses 2 frozen bananas, 1 cup almond milk, 1/2 cup oats, 1/2 cup Greek yogurt, 1 tsp vanilla, 1/8 tsp cinnamon, a pinch of nutmeg and salt, and optional 1 tsp maple syrup, for 2 servings.
+ok  The Endless Meal uses the same amounts with 1/4 tsp cinnamon, plain milk, and cooks it as one serving. I used 1/4 tsp cinnamon (the base is faint) and made 2 servings as the base does. Both blend until smooth with no oat soaking.
+
+# vanilla-malted-milkshake
+src Brown Eyed Baker | https://www.browneyedbaker.com/malted-vanilla-milkshake/comment-page-1
+src Belly Full | https://bellyfull.net/vanilla-malt-milkshake/
+ok  Brown Eyed Baker (base) uses 1 cup (about 2 scoops, 130 g) vanilla ice cream, 1/2 cup cold milk, 2 to 3 tbsp malted milk powder and 1/2 tsp vanilla, blended until smooth.
+ok  Belly Full uses 1 cup ice cream, 1/2 cup milk, 2 tbsp malted milk powder and 1/4 tsp vanilla, plus 1 cup of ice to make 2 servings, topped with crushed malted milk balls. I took 3 tbsp of malt powder (base's top end, for a stronger malt flavour) and left out the ice so the shake stays thick.
+
+# frozen-hot-chocolate
+src Brown Eyed Baker | https://www.browneyedbaker.com/frozen-hot-chocolate-recipe/
+src Mel's Kitchen Cafe | https://www.melskitchencafe.com/frozen-hot-chocolate/
+ok  Brown Eyed Baker (base) uses 3 oz (85 g) chocolate, 4 1/2 tsp sugar, 2 tsp hot chocolate mix, 1 1/2 cups milk (1/2 cup in the base, 1 cup in the blender) and 3 cups ice. It does not give a serving count; I made it 2 large glasses.
+ok  Mel's Kitchen Cafe uses 4 oz chocolate, 1 1/2 tbsp sugar, 2 tsp hot chocolate powder, the same 1 1/2 cups milk and 3 cups ice and calls it 4 small (8 oz) servings. Same method; I used the base's lower chocolate amount and sized for 2 generous glasses.

@@ -69,3 +69,19 @@ rosemary-lemonade | A herby, sweet-tart lemonade made with a fresh rosemary syru
 cold-brew-iced-tea | Smooth, never-bitter iced tea made by steeping tea bags in cold water in the fridge. No boiling, no cloudiness and a pitcher keeps for days.
 
 cold-brew-jasmine-green-tea | Delicate, floral jasmine green tea steeped overnight in the fridge. It comes out smooth and lightly sweet with none of the bitterness of hot-brewed green tea.
+
+spanish-hot-chocolate-chocolate-a-la-taza | Thick, dark and not too sweet, the way it is served in Spain with churros for dipping. Sip it from small cups or use it as a dip.
+
+classic-hot-cocoa | Real cocoa-and-milk hot chocolate made on the stove from a quick cocoa syrup. Rich, smooth and better than any packet.
+
+badam-milk-indian-almond-milk | A warm, creamy Indian milk thickened with ground almonds and scented with saffron and cardamom. Comforting hot, and also nice chilled.
+
+gingerbread-steamer | Steamed milk with a homemade gingerbread syrup of molasses, ginger and warm spices. Kid-friendly and no coffee.
+
+beet-berry-smoothie | A deep-ruby breakfast smoothie where the beet adds earthy sweetness and colour but hides behind the berries and pineapple. A good way to eat more vegetables.
+
+banana-bread-smoothie | A thick breakfast smoothie that tastes like a slice of banana bread, made with frozen banana, oats, yogurt and warm spices.
+
+vanilla-malted-milkshake | An old-fashioned soda-fountain malt: vanilla ice cream blended with malted milk powder for that toasty, nutty sweetness.
+
+frozen-hot-chocolate | A thick, icy, chocolate-packed slush, made famous by a New York dessert cafe. Rich enough to eat with a spoon.
