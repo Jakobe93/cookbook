@@ -21,3 +21,35 @@ mocha-frappe | An icy blended coffee-shop mocha made from instant espresso, coco
 dirty-chai-latte | A spiced chai latte with a double shot of espresso stirred in. Creamy and warming, with more of a kick than a plain chai.
 
 lemon-ginger-tea | Fresh grated ginger and lemon steeped in just-boiled water and sweetened with honey. A soothing caffeine-free cup for cold days.
+
+chocolate-malted-milkshake | A thick, old-fashioned soda-fountain malt: vanilla ice cream blended with chocolate syrup and plenty of malted milk powder for that toasty, nutty flavour.
+
+cranberry-orange-smoothie | A bright pink, tangy holiday breakfast smoothie of tart cranberries, sweet orange and frozen banana, lightly sweetened with maple.
+
+carrot-cake-smoothie | All the cozy flavours of carrot cake in a thick breakfast smoothie: carrot, frozen banana, Greek yogurt, maple and warm cinnamon spice.
+
+mango-pineapple-smoothie | A thick, sunny three-ingredient smoothie of frozen mango and pineapple blended with creamy coconut milk. Tastes like a beach holiday before work.
+
+virgin-mimosa | Equal parts chilled orange juice and sparkling apple juice poured into cold flutes: the bubbly brunch classic, with no champagne.
+
+sparkling-blood-orange-mocktail | Ruby-red blood orange juice and lime sweetened with a quick fresh-ginger syrup and topped with club soda. A bright winter brunch and holiday sipper while blood oranges are in season.
+
+virgin-hugo-spritz | Floral elderflower, bruised mint and lime topped with sparkling grape juice and soda over lots of ice: the South Tyrolean summer spritz, with no prosecco.
+
+pomegranate-ginger-spritzer | Pomegranate and orange juice steeped overnight with fresh ginger and lime, then topped with club soda. A ruby-red, gently spicy pitcher drink for holiday parties.
+
+homemade-grape-soda | Real Concord grapes simmered into a deep purple syrup and topped up with sparkling water. It tastes the way grape soda should, with no colouring.
+
+homemade-lemon-lime-soda | Fresh lemon and lime juice with a simple sugar syrup and lots of bubbles. A clean, tangy homemade version of the clear lemon-lime sodas.
+
+cherry-vanilla-soda | Sweet cherries and vanilla cooked into a ruby syrup, then topped with club soda. Fruity like cherry soda and smooth like cream soda.
+
+sparkling-fruit-punch | A rosy punch of cranberry, pineapple and orange juice with a can of ginger ale for sparkle and floating citrus and strawberry slices. Easy to make for a crowd.
+
+wassail | An old English holiday punch of sweet apple cider, orange and lemon simmered with cinnamon, cloves and ginger. Hot, tangy and family-friendly, with no alcohol.
+
+hot-russian-tea | A Southern holiday favourite: black tea with orange, pineapple and lemon juice, warmed with cinnamon and cloves. Sweet, tangy and made from scratch, not from a powdered mix.
+
+hot-butterscotch-cream | Warm, buttery butterscotch milk lifted with cream soda and topped with butterscotch whipped cream. The cozy wizard-world drink, with no alcohol.
+
+moon-milk-cardamom-honey-milk | Warm milk steeped with cracked cardamom and cinnamon and sweetened with honey, a soothing bedtime drink. Not for babies under one year, because of the honey.

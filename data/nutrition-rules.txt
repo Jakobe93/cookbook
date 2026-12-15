@@ -47,7 +47,7 @@ dry white wine|white wine|sake|mirin|shaoxing|marsala|sherry|vermouth | 2852
 red wine|dry red wine|^port$|port wine | 2850
 coconut water | 0
 apple cider$|apple juice|orange juice|cranberry juice|pomegranate juice|pineapple juice|fruit juice|grape juice | 1616 | ml=1
-ginger ale|ginger beer|lemon-lime soda|\bcola\b|root beer|tonic|grenadine | 4318 | ml=0.1
+ginger ale|ginger beer|lemon-lime soda|\bcola\b|root beer|cream soda|tonic|grenadine | 4318 | ml=0.1
 club soda|soda water|seltzer | 0
 coffee|espresso|tea bag|^tea$|black tea|green tea | 0
 
@@ -70,6 +70,7 @@ buttermilk | 5487
 ^whole milk|^homogenized milk | 113
 evaporated milk | 140 | can=1.05
 sweetened condensed milk|condensed milk | 68 | can=1.3
+coconut milk beverage|coconut beverage|carton coconut milk|coconut milk \(carton\) | 502788
 almond (beverage|milk)|almond or oat milk|plant milk|oat or almond milk|oat milk|almond milk | 502442
 soy milk|soy beverage | 5241
 coconut milk|coconut cream | 2565 | can=1
@@ -471,3 +472,9 @@ chocolate cake mix|devil's food cake mix | 3757
 wafer paper|rice paper sheet | 0
 water chestnut | 2275 | each=12
 grated coconut|fresh coconut|frozen grated coconut | 2558 | ml=0.45
+chocolate malt ball|malt ball|malted milk ball | 4373 | each=3
+malted milk powder|malt powder | 2898
+rock sugar | 4318
+elderflower cordial|elderflower syrup | 4318 | use=0.6
+starchy potato | 2505
+butterscotch sauce|butterscotch topping | 4143 | use=0.8

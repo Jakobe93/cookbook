@@ -22,3 +22,35 @@ mocha-frappe | keeps 0
 dirty-chai-latte | keeps 0
 
 lemon-ginger-tea | keeps 1
+
+chocolate-malted-milkshake | keeps 0
+
+cranberry-orange-smoothie | keeps 0
+
+carrot-cake-smoothie | keeps 0 ; ahead 7 @1: Slice and freeze the bananas
+
+mango-pineapple-smoothie | keeps 0
+
+virgin-mimosa | keeps 0
+
+sparkling-blood-orange-mocktail | keeps 0 ; ahead 7 @1-3: Make the ginger syrup and chill
+
+virgin-hugo-spritz | keeps 0
+
+pomegranate-ginger-spritzer | keeps 0 ; window 8-24h @1-2: Steep the juice with ginger and lime in the fridge
+
+homemade-grape-soda | keeps 7 ; ahead 7 @1-3: Make the grape syrup and keep it in a sealed jar in the fridge
+
+homemade-lemon-lime-soda | keeps 0 ; ahead 3 @1-3: Mix the juices and syrup and keep in the fridge, then add the soda when serving
+
+cherry-vanilla-soda | keeps 7 ; ahead 7 @1-4: Make the cherry syrup and keep it in a sealed jar in the fridge
+
+sparkling-fruit-punch | keeps 0 ; ahead 1 @1-2: Mix the juices and slice the fruit, and keep both in the fridge, then add the ginger ale when serving
+
+wassail | keeps 5 ; freezes ; ahead 2 @1-3: Make the wassail, strain out the spices and chill, then reheat on the stove without boiling
+
+hot-russian-tea | keeps 3 ; ahead 2 @1-3: Make the tea, chill it and reheat gently without boiling
+
+hot-butterscotch-cream | keeps 0 ; ahead 1 @2-3: Make the milk and butterscotch base without the soda and chill, then reheat gently and add fresh soda
+
+moon-milk-cardamom-honey-milk | keeps 2

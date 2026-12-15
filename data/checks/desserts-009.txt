@@ -251,3 +251,104 @@ src Taste of Home | https://www.tasteofhome.com/recipes/butterscotch-hard-candy/
 src Pastry Chef Online | https://pastrychefonline.com/butterscotch-hard-candy
 ok  Amounts follow Taste of Home (1 cup butter, 2 1/2 cups sugar, 3/4 cup water, 1/2 cup corn syrup boiled covered then cooked to 132°C; honey, 1/2 tsp salt and butter added and cooked to 149°C; poured into a 25 x 38 cm pan and scored after 1-2 minutes); Pastry Chef Online uses butter, white and brown sugar, corn syrup and cream cooked to 146-147°C in a 20 cm pan, keeping about a week to 2-3 weeks airtight
 ok  Taste of Home flavours it with 1/2 tsp rum extract; we use vanilla extract instead so there is no rum, and the candy works the same
+
+# chinese-spun-sugar-apples-ba-si-ping-guo
+src VICE | https://vice.com/en/article/toffee-apples-basi-pingguo
+src delicious. magazine | https://deliciousmagazine.co.uk/?p=41755
+ok  Follows VICE (1 lb sweet apples in 16 pieces soaked in lemon water; batter of 1/4 cup each cornstarch and flour, 1/4 tsp each salt and baking powder, 1 egg, 1/4 cup ice water; apples dusted in 1/4 cup flour; caramel of 2 tbsp oil, 3/4 cup sugar, 1/4 cup water, 2 tbsp lemon juice, lemon zest and 1 tbsp sesame; fried pieces kept warm at 275°F; served with ice water). We use all-purpose flour for its pastry-flour blend, white sugar for its turbinado, and leave out its optional extract
+ok  VICE gives no oil temperature; delicious. fries at about 170°C for about 2 minutes until golden, as ours does, and makes the same oil-and-sugar caramel with sesame seeds and dips the coated pieces in iced water
+
+# austrian-plum-dumplings-zwetschgenknodel
+src Lil Vienna | https://www.lilvienna.com/plum-dumplings/
+src Kitchen Frau | https://www.kitchenfrau.com/plum-dumplings/
+ok  Follows Lil Vienna (500 g floury potatoes, 1 cup flour, 3 tbsp semolina, 1 tbsp melted butter, 1 egg, 9 pitted plums with 1/2 tsp sugar each; simmered 12-15 minutes; coated in 3 tbsp butter, 1/2 cup each breadcrumbs and ground hazelnuts, 2 tbsp sugar, 1/4 tsp cinnamon; keeps 3 days, freeze uncooked)
+ok  Kitchen Frau makes 20 smaller dumplings from 1 lb potatoes, 2 cups flour and 1 egg, cooks them just below a boil 8-10 minutes until they float, holds shaped dumplings up to a day in the fridge and freezes them uncooked, which matches ours
+
+# turkish-stuffed-apricots
+src The Mediterranean Dish | https://www.themediterraneandish.com/turkish-stuffed-poached-apricots/
+src The Splendid Table | https://www.splendidtable.org/recipes/turkish-stuffed-apricots-with-rose-water-and-pistachios
+ok  Follows The Mediterranean Dish (2/3 cup sugar in 2 scant cups hot water, 1 tbsp lemon juice, 9 oz soft dried apricots poached 20 minutes over medium-low and cooled completely; 4 1/2 oz whole-milk ricotta; 2 tbsp chopped pistachios; 12 servings of about 3; poach 1-2 days ahead)
+ok  The Splendid Table poaches 24 dried apricots in 2 cups water with 1/4 cup sugar and lemon juice for 25-30 minutes, then fills them with sweetened yogurt and dips them in pistachios, the same method with a lighter syrup and filling
+
+# chinese-steamed-pears-with-rock-sugar
+src Red House Spice | https://redhousespice.com/pear-rock-sugar/
+src Anncoo Journal | https://www.anncoojournal.com/steamed-pear-with-rock-sugar/amp/
+ok  Follows Red House Spice's steamed version (2 Asian pears, 1 1/2 tbsp rock sugar, 1 tbsp goji berries, top 1/5 cut off, cored with a teaspoon, steamed on medium about 40 minutes; peeling optional; a little water in the bowl for more juice), doubled to 4 pears
+ok  Anncoo Journal fills each peeled pear with 1 tsp goji berries, 4 pieces of rock sugar, 1 red date and water and steams 40 minutes until a skewer goes in (or 60 for very soft), served warm or chilled; we added its red date as optional and its 60-minute option
+
+# stracciatella-gelato
+src Recipes from Italy | https://www.recipesfromitaly.com/stracciatella-gelato/
+src Taste of Home | https://tasteofhome.com/recipes/stracciatella-gelato
+ok  Follows Recipes from Italy (150 g sugar, 350 ml whole milk, 250 ml cream warmed on low about 5 minutes without boiling, chilled about 30 minutes, churned 30-40 minutes; 100 g dark chocolate melted and poured in slowly near the end; keeps about a week, softened 10-15 minutes before serving)
+ok  Taste of Home uses 1 1/2 cups milk, 3/4 cup sugar and 1/2 cup cream, chills about an hour and adds 3 oz chopped dark chocolate halfway through churning, then freezes 3-4 hours; we kept the base recipe's melted-chocolate drizzle and a 2-hour firm-up between the two
+
+# vanilla-frozen-custard
+src Tastes of Lizzy T | https://www.tastesoflizzyt.com/vanilla-frozen-custard/
+src Food Network | https://www.foodnetwork.com/recipes/ree-drummond/frozen-custard-8044797.amp
+ok  Follows Tastes of Lizzy T (2 cups heavy cream, 1 cup whole milk, 2/3 cup sugar, pinch of salt, 6 yolks tempered with 1/2 cup hot cream, 2 tsp vanilla; cooked until it coats a spoon, strained, chilled 3-4 hours, churned 20-30 minutes and served soft or firmed in the freezer)
+ok  Ree Drummond on Food Network uses 5 yolks, 1 cup sugar, half-and-half and cream with a vanilla bean, cooks the yolks on low until they coat a spoon, chills 2 hours and churns, matching our method
+fix Custard cooked to 74°C (165°F), Health Canada's temperature for egg dishes, since neither source gives a temperature
+
+# strawberries-and-cream-paletas-paletas-de-fresa-con-crema
+src Caroline's Cooking | https://carolinescooking.com/paletas-de-fresa-con-crema-mexican-strawberry-popsicles
+src Saveur | https://www.saveur.com/article/Recipes/Strawberries-and-Cream-Ice-Pops-Paletas-de-Fresas-y-Crema
+ok  Follows Caroline's Cooking (13 oz strawberries macerated with 1/3 cup sugar about 30 minutes, blended with 3/4 cup heavy cream, frozen at least 4 hours or overnight; about 6 pops)
+ok  Saveur uses 1 lb strained strawberry purée, 1/3 cup sugar, 1/4 cup cream and lemon juice for four 3-oz pops, freezing 1 hour until slushy before adding sticks and about 3 hours more, so we used its slushy-stick tip for plain sticks
+
+# frozen-lemonade-pie
+src The Recipe Critic | https://therecipecritic.com/lemonade-pie
+src Food Network | https://www.foodnetwork.com/recipes/patrick-and-gina-neely/frozen-lemonade-pie-recipe-2124648.amp
+ok  Follows The Recipe Critic (1 1/3 cups graham crumbs, 3 tbsp sugar, 5 tbsp butter baked 10 minutes at 350°F; 14 oz condensed milk and 8 oz cream cheese beaten smooth with a 12 oz can of lemonade concentrate; half of an 8 oz tub of whipped topping folded in, the rest on top; frozen at least 6 hours; leftovers keep 4 days in the fridge). We use the Canadian 300 ml condensed milk, 250 g cream cheese and 295 ml lemonade can, and 3 cups whipped topping for the US 8 oz tub
+ok  The Neelys on Food Network bake a graham crust 7-8 minutes at 350°F and fold a 14 oz can of condensed milk, a 12 oz tub of whipped topping and a 6 oz can of lemonade concentrate together, frozen overnight; our 295 ml can sits between their 6 oz and The Recipe Critic's 12 oz
+
+# sachertorte
+src Mary Berry | https://www.maryberry.co.uk/recipes/recipe/sachertorte
+src Vienna Tourist Board (wien.info) | https://www.wien.info/en/dine-drink/viennese-cuisine/recipes/sachertorte-357042
+ok  Cake follows Mary Berry (140 g chocolate, 140 g butter, 115 g sugar, 5 eggs separated, 85 g ground almonds, 55 g flour; 23 cm pan at 180°C for 45-50 minutes; sieved apricot jam, then a chocolate and 200 ml cream icing); Vienna's recipe uses 6 eggs, flour without almonds and 170°C for 55-60 minutes
+ok  Mary Berry's icing chocolate is printed as "40g (5oz)"; 5 oz is 140 g, which matches Vienna's 150 g glaze chocolate, so we used 140 g
+ok  Whites are folded in and fully baked; nothing is raw
+
+# plum-torte
+src Smitten Kitchen | https://smittenkitchen.com/2013/10/purple-plum-torte/
+src The Splendid Table | https://www.splendidtable.org/story/2002/02/09/original-plum-torte
+ok  Amounts follow Smitten Kitchen (1/2 cup butter, 1 cup plus 1-2 tbsp sugar, 2 eggs, 1 cup flour, 1 tsp baking powder, 12 Italian plums, lemon and cinnamon; 23 cm springform at 175°C for 45-50 minutes); The Splendid Table's original uses 3/4 cup sugar in the batter and 40-50 minutes in an ungreased pan
+ok  Plums skin side up follows Smitten Kitchen; the original puts them skin side down. Both say it refrigerates and freezes well
+
+# medovik-russian-honey-cake
+src Smitten Kitchen | https://smittenkitchen.com/2016/10/russian-honey-cake/
+src Natasha's Kitchen | https://natashaskitchen.com/8-layer-honey-cake-recipe-medovik/
+ok  Amounts follow Smitten Kitchen (1/2 cup each honey, sugar and butter, 1 tsp baking soda, 3 eggs, 3 1/2 cups flour; eight 23 cm layers at 175°C for 6-7 minutes; 900 g sour cream with a can of condensed milk; chilled overnight)
+ok  Natasha's Kitchen uses 1/4 cup honey, 3/4 cup sugar, 2 tbsp butter and 3 cups flour, bakes eight 23 cm layers at 175°C for 4-5 minutes and fills with sour cream, icing sugar and whipped cream, also chilled overnight
+ok  The eggs go into the hot honey syrup and the dough is fully baked, so nothing is raw
+
+# yellow-birthday-cake-with-chocolate-frosting
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/yellow-sheet-cake-chocolate-fudge-frosting
+src Brown Eyed Baker | https://www.browneyedbaker.com/yellow-cake-chocolate-frosting/comment-page-1/
+ok  Amounts follow Sally's updated 2026 version (2 1/4 cups cake flour, 2 tsp baking powder, 1/4 tsp soda, 1 cup butter, 1 1/2 cups sugar, 2 eggs, 2/3 cup sour cream, 1 cup milk; 23 x 33 cm at 175°C for 32-38 minutes; frosting of 1 cup butter, 4 1/2 cups icing sugar, 3/4 cup cocoa, 1/2 cup milk)
+ok  Brown Eyed Baker makes two 20 cm layers with all-purpose flour, 3 eggs and buttermilk, 33-38 minutes at 175°C, and says a 23 x 33 cm pan works too; its frosting adds melted chocolate
+
+# christmas-fruitcake
+src Sweetest Menu | https://www.sweetestmenu.com/easy-fruit-cake/
+src Bong Eats | https://bongeats.com/recipe/christmas-fruitcake-without-alcohol
+ok  Amounts follow Sweetest Menu (600 g dried fruit soaked in 160 ml hot apple juice with orange zest for 1 hour; 210 g flour, 180 g brown sugar, 1/2 tsp baking powder, 230 g melted butter, 3 eggs; 20 cm deep pan at 170°C for 1 hour plus 30 minutes under foil; keeps a week in a tin)
+ok  Bong Eats also soaks the fruit in apple juice with no alcohol, then bakes 3 eggs, 150 g butter and 150 g flour in a 25 cm pan at 150°C for 45-50 minutes until a skewer comes out clean
+ok  No alcohol: neither source uses any and the cake does not need it
+
+# cinnamon-roll-mug-cake
+src One Sweet Appetite | https://onesweetappetite.com/cinnamon-roll-mug-cake/
+src Cooking Classy | https://www.cookingclassy.com/wprm_print/29769
+ok  Amounts follow One Sweet Appetite (1/4 cup flour, 2 tbsp sugar, 1/2 tsp baking powder, 1/4 cup milk, 1 1/2 tbsp butter, brown sugar-cinnamon swirl; 45 seconds then 10-second bursts in a 10-12 oz mug; glaze of 1 tbsp cream cheese, 2 tbsp icing sugar, 1 1/2 tsp milk)
+ok  Cooking Classy uses 1/4 cup plus 1 tbsp flour with applesauce, oil and buttermilk, microwaved 1 minute plus 15 seconds, with the same cream cheese icing; we left out the drop of vanilla in the glaze, as Cooking Classy does
+
+# bienenstich-german-bee-sting-cake
+src Smitten Kitchen | https://smittenkitchen.com/2013/04/bee-sting-cake/
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/bienenstich-bee-sting-cake-recipe
+ok  Amounts follow Smitten Kitchen (dough of 2 1/4 tsp yeast, 3/4 cup milk, 1/4 cup sugar, 2 cups flour, 2 eggs, 4 tbsp butter risen 1 hour plus 30 minutes in a 23 cm pan; topping of 6 tbsp butter, 1/3 cup sugar, 3 tbsp honey, 2 tbsp cream, 1 1/2 cups almonds; 175°C for 20-25 minutes; pastry cream of 1 cup milk, 3 yolks, 1/4 cup sugar, 3 tbsp cornstarch, 2 tbsp butter)
+ok  King Arthur uses the same honey-almond topping boiled 3-5 minutes and a similar dough (2 1/4 cups flour, 2 eggs, 4 tbsp butter) in two 20 cm pans at 175°C for 25-28 minutes, filled with an instant pudding and whipped cream filling instead of pastry cream
+ok  The pastry cream is simmered 1-2 minutes after it thickens, as Smitten Kitchen says, which takes the yolks well past Health Canada's 74°C
+
+# rhubarb-sour-cream-cake
+src Seasons and Suppers | https://www.seasonsandsuppers.ca/rhubarb-sour-cream-cake
+src Land O'Lakes | https://www.landolakes.com/recipe/9211/rhubarb-sour-cream-crumb-cake
+ok  Amounts follow Seasons and Suppers (2 1/3 cups flour, 1 tbsp baking powder, 4 tbsp butter, 1 1/2 cups brown sugar, 1 egg, 1 cup sour cream, 4 cups rhubarb; 23-25 cm pan at 175°C for 60-70 minutes; keeps 2-3 days, freezes 3 months)
+ok  Land O'Lakes bakes 3 cups rhubarb in a sour cream batter (3 cups flour, 3/4 cup butter, 3 eggs, 1 cup sour cream) under a cinnamon crumb in a 23 x 33 cm pan at 175°C for 45-55 minutes, tested with a toothpick in the centre

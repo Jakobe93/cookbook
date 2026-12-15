@@ -79,3 +79,35 @@ chocolate-coconut-bars | Sweet, chewy coconut centres dipped in dark chocolate, 
 torrone-italian-honey-nougat | Chewy Italian Christmas nougat made from honey and whipped egg whites, packed with almonds and sandwiched between edible wafer paper.
 
 butterscotch-candies | Old-fashioned golden hard candies with a rich buttery, toasty flavour. Wrap them in wax paper for gift tins.
+
+chinese-spun-sugar-apples-ba-si-ping-guo | Crisp battered apple chunks tossed in hot sesame caramel that pulls into long threads, then dipped in ice water at the table so the coating sets like glass. A showpiece from northern China.
+
+austrian-plum-dumplings-zwetschgenknodel | Soft potato dumplings hiding a whole sugared plum, simmered, then rolled in buttery toasted breadcrumbs and hazelnuts. An Austrian late-summer favourite, eaten as dessert or a sweet supper.
+
+turkish-stuffed-apricots | Dried apricots poached plump in lemony syrup, filled with creamy ricotta and finished with chopped pistachios. A Turkish sweet traditionally stuffed with thick kaymak cream.
+
+chinese-steamed-pears-with-rock-sugar | Whole Asian pears hollowed out, filled with rock sugar, goji berries and red dates, and steamed until tender in their own sweet juice. A gentle, soothing Chinese winter dessert.
+
+stracciatella-gelato | Milky Italian fior di latte gelato streaked with fine flakes of dark chocolate, made by drizzling melted chocolate into the machine as it churns.
+
+vanilla-frozen-custard | Extra-rich vanilla ice cream made on a six-yolk custard base, served dense and soft straight from the churn like the frozen custard stands of the American Midwest.
+
+strawberries-and-cream-paletas-paletas-de-fresa-con-crema | Creamy pink Mexican ice pops of ripe strawberries blended with cream. Three ingredients and no cooking.
+
+frozen-lemonade-pie | A tangy, creamy lemonade filling in a buttery graham crust, frozen until sliceable and topped with whipped cream. The easiest make-ahead summer pie.
+
+sachertorte | Vienna's famous dense chocolate almond cake, brushed with apricot jam and covered in a glossy dark chocolate glaze. Serve with lightly whipped cream.
+
+plum-torte | The famous New York Times plum torte: a buttery cake that rises up around halved purple plums with a cinnamon-sugar top. Even better the next day.
+
+medovik-russian-honey-cake | Eight thin honey-caramel layers stacked with tangy sour cream filling and covered in honey cake crumbs. It rests overnight until it is soft and tender all the way through.
+
+yellow-birthday-cake-with-chocolate-frosting | A soft, buttery yellow sheet cake under thick, fudgy chocolate frosting and sprinkles. The classic birthday cake, made from scratch in one pan.
+
+christmas-fruitcake | A dark, moist Christmas cake packed with plump dried fruit and warm spices. The fruit soaks in hot apple juice instead of brandy, so it is family-friendly and ready the next day.
+
+cinnamon-roll-mug-cake | A one-mug cinnamon cake with a brown sugar swirl and a cream cheese glaze, ready in under 10 minutes. No egg, no oven.
+
+bienenstich-german-bee-sting-cake | A soft, buttery yeast cake with a crackly honey-almond caramel top, split and filled with vanilla pastry cream. A German bakery classic.
+
+rhubarb-sour-cream-cake | A tall, tender brown sugar and sour cream cake loaded with tart rhubarb under a crackly cinnamon-sugar and almond top. Works with frozen rhubarb all winter.

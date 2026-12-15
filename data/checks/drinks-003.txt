@@ -72,3 +72,102 @@ src The Mediterranean Dish | https://www.themediterraneandish.com/lemon-ginger-t
 src Love and Lemons | https://www.loveandlemons.com/ginger-tea-recipe/
 ok  Base is The Mediterranean Dish (1 cup boiling water, 1 heaping tbsp grated ginger, juice of 1 large lemon, a pinch of turmeric and honey from 1 tbsp, steeped 10 minutes off the heat, strained). Its card says 2 servings for 1 cup of water, so we double the water and ginger for 2 full mugs and keep 1 lemon's juice
 ok  Love and Lemons simmers a 1-inch piece of sliced ginger in 1 cup water per mug for 5 minutes (our stronger option) and sweetens with honey after straining, which is when we add it; The Mediterranean Dish stirs the honey in before steeping
+
+# chocolate-malted-milkshake
+src Celebrating Sweets | https://celebratingsweets.com/chocolate-malt/
+src Chelsea's Messy Apron | https://www.chelseasmessyapron.com/malted-milkshake/
+ok  Celebrating Sweets makes 2 malts from 2 generous cups ice cream, 1/2 cup milk, 1/4 cup malted milk powder and 3 tbsp chocolate sauce, all blended at once; Chelsea's Messy Apron uses much more per malt (2 packed cups ice cream, 2 tbsp milk, 1/4 cup malt powder, 1 1/2 tbsp chocolate syrup, a pinch of salt and 1/4 tsp vanilla)
+ok  We take the middle for two: 2 1/2 cups ice cream, 1/3 cup each milk and malt powder, the base's 3 tbsp syrup, plus Chelsea's salt and vanilla and her method of blending the powder into the liquids first, then the ice cream only until just combined
+
+# cranberry-orange-smoothie
+src Downshiftology | https://downshiftology.com/recipes/cranberry-smoothie/
+src Jessica Gavin | https://www.jessicagavin.com/cranberry-orange-smoothie-recipe/
+ok  Follows Downshiftology (serves 2: 1 cup milk, 1 cup fresh or frozen cranberries, 1 frozen banana and 1 peeled orange, with 1 to 2 tbsp maple syrup suggested to sweeten)
+ok  Jessica Gavin uses only 1/2 cup cranberries with 2 oranges, the zest of 2, 1 banana, 2 tbsp maple syrup, cranberry juice, almond milk and 2 cups ice, blended 60 to 90 seconds, so we use the middle, 3/4 cup cranberries, with her orange zest, 2 tbsp maple and blending time, and make the ice optional
+
+# carrot-cake-smoothie
+src Gimme Some Oven | https://www.gimmesomeoven.com/carrot-cake-smoothie-recipe
+src Fit Foodie Finds | https://fitfoodiefinds.com/carrot-cake-smoothie/
+ok  Follows Gimme Some Oven, doubled for two (per smoothie 1 frozen banana, 1 cup diced carrot, 2/3 cup almond milk, 1/2 cup Greek yogurt, 2 tsp maple syrup, 1/4 tsp cinnamon and a pinch each of ginger and nutmeg, blended 30 to 60 seconds)
+ok  Fit Foodie Finds makes two from 2 frozen bananas and 1 large grated carrot with oats and cashew butter; the base's 2 cups of carrot for two is about 260 g, so we use the middle, 200 g, grated as Fit Foodie does and as the base suggests for regular blenders
+
+# mango-pineapple-smoothie
+src Ambitious Kitchen | https://www.ambitiouskitchen.com/pineapple-mango-smoothie/
+src Taste of Home | https://www.tasteofhome.com/recipes/mango-smoothies
+ok  Fruit follows Ambitious Kitchen (per smoothie 1 cup frozen mango, 3/4 cup frozen pineapple, 1 1/4 cups light coconut milk, blended 1 to 2 minutes), doubled for two; we leave out the page's optional rum, tequila or vodka
+ok  Taste of Home makes 2 from 2 cups frozen mango with only 1/2 cup pineapple juice and 1/2 cup yogurt, so we use the middle, 1 1/2 cups coconut milk for two, and say to add more if the blender stalls
+
+# virgin-mimosa
+src Feast and West | https://feastandwest.com/virgin-mimosas/
+src Sugar and Charm | https://sugarandcharm.com/virgin-mimosa
+ok  Follows Feast and West (per flute 3 oz orange juice topped slowly with 3 oz sparkling apple cider, which is non-alcoholic sparkling apple juice), made for six
+ok  Sugar and Charm uses the same 3 oz orange juice to 3 oz fizz, with a sweetened sparkling orange drink instead; non-alcoholic sparkling wine is only an optional idea on that page and we do not use it
+
+# sparkling-blood-orange-mocktail
+src Rachel Cooks | https://www.rachelcooks.com/wprm_print/blood-orange-mocktail
+src A Classic Twist | https://aclassictwist.com/blood-orange-mocktail/
+ok  Follows Rachel Cooks (ginger syrup of 1/2 cup each water and sugar with 2 inches of sliced ginger, steeped 15 minutes; per drink 1/4 cup blood orange juice, 2 tbsp syrup, 1 tbsp lime juice over ice, topped with 1/4 cup club soda; 1 cup juice from about 4 oranges for 4 drinks)
+ok  A Classic Twist uses 1/2 cup blood orange juice, 2 tbsp lime and 2 to 3 tbsp rosemary honey syrup per drink with sparkling water, so we use the middle, 1/3 cup juice per drink, with the base's ginger syrup and lime
+
+# virgin-hugo-spritz
+src Mindful Mocktail | https://mindfulmocktail.com/hugo-spritz-mocktail/
+src A Healthier Michigan | https://ahealthiermichigan.org/stories/food-and-recipes/hugo-spritz-mocktail-recipe
+ok  Follows Mindful Mocktail (per glass 8 mint leaves muddled gently 5 or 6 times with elderflower cordial, starting with 1 oz if using cordial, then ice, 3 oz sparkling and 1 oz soda); it lists sparkling grape juice as the stand-in for alcohol-free prosecco, which is what we use
+ok  A Healthier Michigan builds each glass with muddled mint, 2 oz elderflower tonic, 1 tsp syrup and 4 oz sparkling, and says to use half as much sparkling grape juice topped up with sparkling water, so we use 1/4 cup grape juice and 1/3 cup soda with the middle, 1 1/2 tbsp cordial; lime wheels are the classic Hugo garnish
+
+# pomegranate-ginger-spritzer
+src Taste of Home | https://www.tasteofhome.com/recipes/pomegranate-ginger-spritzer/
+src A Couple Cooks | https://www.acouplecooks.com/pomegranate-mocktail/print/174034/
+ok  Follows Taste of Home (1/2 cup sliced ginger and 1 sliced lime steeped overnight in 3 cups pomegranate juice and 3/4 cup orange juice, strained, topped with 3 cups club soda; 7 one-cup servings)
+ok  A Couple Cooks tops 2 oz pomegranate juice and 1/2 oz lime with 2 oz ginger beer, about the same juice-to-fizz ratio as ours, and garnishes with pomegranate seeds and lime as we do
+
+# homemade-grape-soda
+src Caroline's Cooking | https://www.carolinescooking.com/concord-grape-syrup-soda/
+src The View from Great Island | https://theviewfromgreatisland.com/minimal-monday-homemade-grape-soda/
+ok  Syrup and serving follow Caroline's Cooking (1 lb Concord grapes, 1/2 cup sugar, 1/2 cup water simmered about 15 minutes, strained without pressing hard; 3-4 tbsp syrup per glass at about 1 part syrup to 2 parts sparkling water, 8 servings)
+ok  The View from Great Island also simmers 1 lb Concord or other black grapes in 1/2 cup water (about 20 minutes, unsweetened, with lemon juice), strains and mixes with sparkling water, so the grape amount, water and method match
+ok  Neither source gives a fridge life for the syrup; we use 1 week, the same as the other cooked fruit syrups in the app
+
+# homemade-lemon-lime-soda
+src A Couple Cooks | https://www.acouplecooks.com/lemon-lime-soda/
+src I Am Baker | https://iambaker.net/homemade-lemonlime-soda/
+ok  Amounts follow A Couple Cooks per drink (1 oz each fresh lemon and lime juice, 2 oz 1:1 simple syrup, 8 oz soda water), times four; the juice-and-syrup mix keeps 3 days in the fridge there, soda added at serving
+ok  I Am Baker uses 3/4 cup simple syrup, 1/4 cup lime juice and 2 cups sparkling water for 4 with lemon and lime garnish (and suggests 1/2 cup syrup for less sweet), so ours is the less sweet, more sour end
+
+# cherry-vanilla-soda
+src Salt and Lavender | https://www.saltandlavender.com/wprm_print/cherry-vanilla-soda
+src Tasty | https://tasty.co/recipe/cherry-vanilla-soda
+ok  Method follows Salt and Lavender (cherries, 1/2 cup water, 1/2 cup sugar and 1 tsp vanilla bubbled 5 minutes, mashed, simmered 10 minutes more, cooled 15 minutes and strained; 6 tsp syrup per glass; 6 servings; keeps about a week)
+ok  Salt and Lavender uses only 12 cherries while Tasty purées 1 cup (225 g) cherries with 1/2 cup simple syrup and 2 tsp vanilla (1-2 tbsp syrup per cup of seltzer); we used the middle, 150 g cherries, for more fruit flavour with the same sugar syrup
+ok  The vanilla goes in at the start and simmers 15 minutes with the syrup
+
+# sparkling-fruit-punch
+src A Beautiful Mess | https://abeautifulmess.com/fruit-punch/
+src I Heart Naptime | https://www.iheartnaptime.net/wprm_print/easy-party-punch
+ok  Amounts follow A Beautiful Mess (3 cups cranberry, 2 cups pineapple, 2 cups orange juice, 2 tbsp lime juice and a 12 oz can of ginger ale for 8, garnished with sliced lemon, lime, orange and 4 strawberries; ginger ale added just before serving if not served within the hour)
+ok  I Heart Naptime mixes 64 oz pineapple-orange juice and 60 oz fruit punch with a 2 L bottle of ginger ale for 20, topped with orange slices and berries at serving, so it is fizzier but the same build
+
+# wassail
+src Preppy Kitchen | https://preppykitchen.com/wassail/
+src Taste of Home | https://www.tasteofhome.com/recipes/cider-wassail/
+ok  Amounts follow Preppy Kitchen (2 quarts apple cider, 2 cups orange juice, 1/2 cup lemon juice, 4 cinnamon sticks, 15 cloves, 1 tsp ground ginger, pinch of nutmeg for 8; brought to a boil and simmered about 1 hour; keeps 5 days); its optional brandy or rum is left out, as the brief allows no alcohol
+ok  Taste of Home simmers 2 quarts cider, 1 1/2 cups orange juice and 3/4 cup pineapple juice with cinnamon and cloves for 20-30 minutes covered and says it freezes; we simmer about 45 minutes, between the two
+
+# hot-russian-tea
+src Tastes of Lizzy T | https://www.tastesoflizzyt.com/russian-tea/
+src Tasting Table | https://www.tastingtable.com/1479504/from-scratch-russian-tea-recipe/?mode=print
+ok  Juices, tea and spices follow Tastes of Lizzy T (1 1/4 cups pineapple, 1 cup orange, 1/4 cup lemon juice, 5 black tea bags, 12 cloves and 2 cinnamon sticks steeped 5 minutes in 2 cups boiling water, plus 2 quarts hot water and 2 more cinnamon sticks, 12 servings; heated in a slow cooker or Dutch oven)
+ok  Lizzy T uses 2 cups sugar while Tasting Table uses 1/4 cup sugar per 4 cups water (with orange juice and zest, lemon, cinnamon, cloves and 4 tea bags steeped 5 minutes); we used the middle, 1 cup, with more to taste
+ok  Neither source gives a fridge life; we use 3 days
+
+# hot-butterscotch-cream
+src One Sweet Appetite | https://onesweetappetite.com/hot-butterbeer-recipe/
+src Ashlee Marie | https://ashleemarie.com/hot-butterbeer-recipe-video/
+ok  Amounts follow One Sweet Appetite (1 cup milk, 1 tbsp butter, 2 tbsp brown sugar heated about 5 minutes, 1-2 tbsp butterscotch topping, 1 cup cream soda stirred in off the heat; 1/2 cup cream whipped with 1-2 tsp butterscotch; serves 2; base keeps 1 day without the soda)
+ok  Ashlee Marie also heats milk and brown sugar (with cream) without boiling, stirs in butterscotch, adds cream soda last and tops with cream; her homemade syrup uses rum extract, which we leave out
+
+# moon-milk-cardamom-honey-milk
+src Striped Spatula | https://stripedspatula.com/cardamom-honey-milk
+src Florida Milk | https://www.floridamilk.com/in-the-kitchen/recipes/beverages/cardamom-cinnamon-and-honey-moon-milk.stml
+ok  Method follows Striped Spatula (4 cups milk, 1 cinnamon stick, 4-8 lightly crushed cardamom pods and 2-3 tbsp honey warmed to bubbles at the edge without boiling, steeped 10-30 minutes and strained; serves 4; keeps 2-3 days)
+ok  Florida Milk heats 1 cup milk with 1/4 tsp each ground cardamom and cinnamon until steaming and stirs in 1 tbsp honey per serving, so our 3 tbsp for 4 cups sits just under it
