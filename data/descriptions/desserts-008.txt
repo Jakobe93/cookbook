@@ -9,3 +9,113 @@ matcha-ice-cream | Creamy, bright green ice cream with the grassy, slightly bitt
 pumpkin-custard | Silky little pumpkin pie custards without the crust, sweetened with condensed milk and warmly spiced. Naturally gluten-free.
 
 semolina-pudding | Creamy, comforting German milk pudding (Grießbrei) thickened with semolina, topped with cinnamon sugar and fresh berries. Ready in 20 minutes.
+
+scottish-tablet | Scotland's crumbly, melt-in-the-mouth cousin of fudge: sugar, butter and condensed milk boiled until golden and beaten until it sets with a fine sugary grain.
+
+kaju-katli | India's thin, silky cashew fudge diamonds, made from ground cashews cooked in a light sugar syrup, the classic Diwali sweet.
+
+pasteli-greek-sesame-honey-bars | Greece's oldest sweet: toasted sesame seeds bound in boiled honey and cut into crisp, nutty little bars.
+
+chocolate-salami | An Italian no-bake log of dark chocolate and broken biscuits, rolled in icing sugar so the slices look just like salami.
+
+peach-slump | Soft, sweet dumplings steamed right on top of simmering peaches on the stovetop, the cozy New England cousin of cobbler.
+
+stuffed-baked-peaches-pesche-ripiene | A Piedmont summer classic: ripe peach halves filled with crushed almond amaretti, dark chocolate and peach pulp, baked until soft and jammy.
+
+honey-roasted-plums | Plum halves roasted with honey until soft and jammy, topped with cool Greek yogurt, walnuts and another drizzle of honey.
+
+dried-fruit-compote | A jewel-coloured winter dessert of dried apricots, apples, pears and berries simmered in a light citrus and cinnamon syrup.
+
+conchas-mexican-sweet-bread | Soft, lightly sweet Mexican yeast buns under a crackly sugar-cookie crust scored like a seashell. The panadería favourite to dunk in coffee or hot chocolate.
+
+semlor-swedish-cream-buns | Soft cardamom buns filled with almond paste and a tall swirl of whipped cream under a little lid dusted with icing sugar. Sweden's treat for the weeks before Lent.
+
+lussekatter-swedish-saffron-buns | Golden, saffron-scented S-shaped buns with a raisin in each curl, baked for St. Lucia's Day on December 13 and all through the Swedish Advent season.
+
+chrusciki-polish-angel-wings | Paper-thin twists of sour cream dough fried until blistered and crisp, then buried in icing sugar. Made in Polish homes for Fat Thursday and at Christmas.
+
+oliebollen-dutch-doughnuts | Light, yeasty balls of fried dough scented with lemon and nutmeg, with or without raisins, and showered in icing sugar. The Dutch eat them on New Year's Eve.
+
+cream-horns | Flaky, golden spirals of puff pastry baked on cone moulds and piped full of fluffy cream cheese whipped cream, vanilla or chocolate. A bakery-window classic.
+
+portuguese-sweet-bread-massa-sovada | A tall, golden, faintly lemony Portuguese egg bread with a glossy mahogany crust and a soft, cottony crumb. Traditional at Easter and wonderful toasted with butter.
+
+mexican-bunuelos | Thin, crackly-crisp rounds of fried dough showered with cinnamon sugar, a Mexican Christmas and New Year's favourite. Drizzle with piloncillo syrup if you like.
+
+flapjacks | Britain's favourite oat traybake: rolled oats baked in butter, brown sugar and golden syrup until chewy in the middle and golden at the edges.
+
+fifteens | A Northern Irish no-bake traybake named for its 15 digestives, 15 cherries and 15 marshmallows, bound with condensed milk, rolled in coconut and sliced.
+
+peanut-butter-swirl-brownies | Fudgy chocolate brownies marbled with a sweet, creamy peanut butter swirl.
+
+chocolate-orange-brownies | Rich, fudgy dark chocolate brownies with fresh orange zest and chunks of orange chocolate folded through.
+
+maple-pecan-blondies | Chewy brown sugar blondies sweetened with real maple syrup and packed with toasted pecans.
+
+peach-crumb-bars | A buttery oat crumb crust and topping around a juicy, lightly spiced fresh peach filling, finished with a vanilla drizzle.
+
+raspberry-coconut-squares | A Canadian bake-sale classic: tender shortbread, a layer of raspberry jam and a chewy golden coconut macaroon top.
+
+lemon-coconut-slice | A no-bake slice from Down Under: a chewy lemon and coconut biscuit base under a tangy lemon icing.
+
+wacky-cake-depression-cake | The no-egg, no-butter, no-milk chocolate cake from the 1930s, mixed right in the pan with vinegar and baking soda for lift. Moist, light and accidentally vegan.
+
+lazy-daisy-oatmeal-cake | A moist, cinnamon-spiced oatmeal snack cake under a bubbly broiled coconut and brown sugar crust. An old prairie church-basement favourite.
+
+tarta-de-santiago-spanish-almond-cake | The pilgrims' cake of Galicia: just almonds, eggs, sugar, lemon and cinnamon, baked into a moist, tender round and dusted with a sugar cross. Naturally flourless.
+
+torta-caprese-chocolate-almond-cake | Capri's famous flourless chocolate cake: a crackly, crisp-edged top over a dense, fudgy almond middle. Rich enough for a small slice.
+
+castella-japanese-honey-sponge-cake | A bouncy, fine-crumbed honey sponge from Nagasaki with a sticky dark top. Only six ingredients, but it needs a night wrapped up to get its famous moist texture.
+
+madeira-cake | A plain, buttery British loaf cake with a firm, close crumb, a hint of lemon and a sugary crackled top. Made for a cup of tea.
+
+brazilian-carrot-cake-bolo-de-cenoura | Brazil's favourite snack cake: carrots blended right into the batter for a fluffy, bright orange sheet cake, under a glossy chocolate fudge glaze. No grating, no spices.
+
+chocolate-bundt-cake | A tall, moist, deep-chocolate Bundt made tender with sour cream and finished with a pour of glossy chocolate ganache.
+
+muhallebi-rose-water-milk-pudding | A silky, softly set milk pudding scented with rose water, topped with juicy strawberries and crushed pistachios. Served all over the Middle East and Turkey.
+
+colombian-natilla | Colombia's Christmas pudding: milk sweetened with panela and simmered with cinnamon, thickened until it sets firm enough to cut into squares. Traditionally served with buñuelos.
+
+black-sesame-pudding | Kuro goma purin: a smooth, nutty Japanese pudding of ground toasted black sesame, milk and cream, softly set with gelatin.
+
+eve-s-pudding | A classic British pudding of soft cinnamon apples baked under a light vanilla sponge. Best warm, with custard poured over.
+
+coffee-granita | Sicily's summer coffee ice: sweet espresso frozen and raked into fluffy crystals, served under a cap of softly whipped cream.
+
+watermelon-paletas | Mexican-style ice pops of fresh blended watermelon brightened with lime, with an optional kick of chili-lime seasoning.
+
+chocolate-semifreddo | A rich, mousse-like frozen chocolate loaf that slices cleanly straight from the freezer. No ice cream maker needed.
+
+peach-frozen-yogurt | Tangy Greek frozen yogurt churned with jammy cooked peaches. Lighter than ice cream and best in late summer when Ontario peaches are in.
+
+pizzelle | Thin, crisp Italian waffle cookies pressed in a patterned iron and scented with vanilla and anise. You need a pizzelle iron.
+
+cuccidati-sicilian-fig-cookies | Sicilian Christmas cookies: tender lemony pastry rolled around a spiced filling of figs, dates, walnuts and orange, dipped in lemon glaze and sprinkles.
+
+lebkuchen | Soft, chewy German Christmas spice cookies full of ground almonds and hazelnuts, honey and candied citrus peel, brushed with lemon glaze or dipped in chocolate. Better still after a few days in a tin.
+
+zimtsterne-german-cinnamon-stars | Chewy German Christmas stars made from ground almonds, cinnamon and meringue, with a crisp white meringue glaze. No flour, so they are naturally gluten-free.
+
+maamoul | Middle Eastern Eid and Easter cookies: a crumbly ghee and semolina shortbread scented with orange blossom water, wrapped round a sweet date filling, patterned and dusted with icing sugar.
+
+melomakarona-greek-honey-cookies | Greek Christmas cookies made with olive oil and orange juice, spiced with cinnamon and cloves, dipped in warm honey syrup and coated in walnuts and sesame.
+
+nankhatai | Crumbly, melt-in-the-mouth Indian shortbread made with ghee and chickpea flour and scented with cardamom and nutmeg, a Diwali favourite. No eggs.
+
+chokladsnittar-swedish-chocolate-slices | Crisp-edged, chewy Swedish chocolate cookies baked in long strips, topped with pearl sugar and sliced while warm. A fika classic.
+
+apple-hand-pies | Little sealed pies with a flaky sour cream crust around a cinnamon and allspice apple filling. Easy to pack in a lunch or carry around a party.
+
+peach-galette | A free-form French tart: buttery pastry folded around fanned peach slices over a layer of almond flour that soaks up the juice and keeps the base crisp.
+
+torta-della-nonna | Tuscany's grandmother's tart: a soft lemon-scented shortcrust closed over vanilla pastry cream and topped with toasted pine nuts and icing sugar.
+
+jam-crostata-crostata-di-marmellata | The Italian home baker's tart: lemony shortcrust filled with jam under a lattice top. Simple, sturdy and good with coffee at breakfast or after dinner.
+
+english-custard-tart | A crisp sweet pastry case filled with a silky vanilla egg custard baked low and slow, finished with plenty of grated nutmeg. A British bakery classic.
+
+lemon-icebox-pie | A Southern summer pie: tangy lemon and sweetened condensed milk filling, baked briefly and chilled until firm in a graham crust, under lightly sweet whipped cream.
+
+grasshopper-pie | A retro diner pie with a mint-green, marshmallow-whipped-cream filling in a chocolate cookie crust, topped with chocolate whipped cream. This version has no liqueur.

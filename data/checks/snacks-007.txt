@@ -1,0 +1,37 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# papas-rellenas-peruvian-stuffed-potatoes
+src Analida's Ethnic Spoon | https://ethnicspoon.com/papas-rellenas-peruvian-stuffed-potatoes/
+src Searching for Spice | https://searchingforspice.com/papas-rellenas-and-salsa-criolla/
+ok  Dough and method follow Ethnic Spoon (2.5 lb russets boiled about 20 minutes, riced, with 1 egg, 2 tbsp cornstarch and 1/2 tsp salt; garlic, onion, Roma tomato, ground beef and 2 tbsp ají amarillo filling with oregano and pepper; rolled in cornmeal, frozen 10 to 15 minutes, fried at 175°C about 3 minutes). Salsa criolla (red onion, chili, lime, 1/2 tsp vinegar, salt, chilled 30 minutes) is from Searching for Spice
+ok  Ethnic Spoon's 1 lb beef is more filling than its dough can wrap at 1 tbsp a ball; Searching for Spice uses 150 g beef to 2 large potatoes, so we use 340 g beef and 1.2 kg potatoes, between the two. Ethnic Spoon's sofrito, adobo and sazón seasonings are replaced with cumin and paprika (as Searching for Spice uses), oregano and salt
+
+# colombian-bunuelos-cheese-fritters
+src My Colombian Recipes | https://www.mycolombianrecipes.com/bunuelos-colombianos-colombian-bunuelos/
+src Sweety Salado | https://sweetysalado.com/en/colombian-bunuelos/
+ok  Follows My Colombian Recipes (1 3/4 cups cornstarch, 1/4 cup tapioca starch, 1 cup each feta and queso fresco, about 125 g each, 1 egg, 1/2 tsp baking powder, 2 tbsp sugar, pinch of salt, 5 tbsp milk; about 12 balls fried at 150°C to 160°C; dough can be made a day ahead)
+ok  Fry time is the sensible middle: My Colombian Recipes says about 3 to 4 minutes, Sweety Salado (300 g cheese, 2 cups cornstarch, fried at 148°C to 162°C) says 10 to 12 minutes; we say 5 to 8 minutes and to check the middle is cooked
+
+# tequenos-venezuelan-cheese-sticks
+src The Kitchn | https://www.thekitchn.com/venezuelan-cheese-sticks-tequenos-recipe-23411710
+src Laylita's Recipes | https://www.laylita.com/recipes/venezuelan-cheese-tequenos/
+ok  Follows The Kitchn (1 1/2 cups flour, 3/4 tsp salt, 2 tbsp melted butter, 1 egg, 3 tbsp water, rested 20 minutes; 8 oz queso blanco or halloumi in 12 sticks; 30 cm square cut into 12 strips 2.5 cm wide; fried at 175°C for 2 to 3 minutes; guasacaca of avocado, green pepper, onion, garlic, cilantro, parsley, 2 tbsp each red wine vinegar and oil, 1 tbsp water and 1/2 tsp salt; leftovers keep 4 days)
+ok  Laylita's uses the same method at double the batch (3 cups flour, 1/2 cup butter, optional egg), dough rolled 4 mm thick, rested 30 minutes and fried at 175°C
+
+# anticuchos-peruvian-beef-skewers
+src Barbecue Bible | https://barbecuebible.com/recipe/peruvian-beef-kebabs-anticuchos/
+src Caroline's Cooking | https://carolinescooking.com/anticuchos-de-carne
+ok  Follows Barbecue Bible (1 1/2 lb sirloin, 4 garlic cloves, 1 tbsp cumin, 1/4 cup ají panca or 3 tbsp hot paprika, 2 tbsp red wine vinegar, about 2 tbsp oil plus more for basting; pieces 4 by 7 cm and 6 mm thick, 3 to a skewer, marinated 2 to 4 hours, grilled over high heat 3 to 4 minutes a side with a foil shield). We use the garlic raw rather than browning it first, as Caroline's Cooking does
+ok  Caroline's Cooking uses 1 lb sirloin with 3 tbsp ají panca, 3 tbsp oil, 2 tbsp vinegar, garlic, cumin and oregano, marinated a few hours to overnight and grilled over medium-high about 10 minutes
+fix Beef cooked to at least 63°C, Health Canada's temperature for beef steak, and the used marinade discarded, since neither source gives a temperature
+
+# bacalaitos-puerto-rican-cod-fritters
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/bacalaitos-puerto-rican-cod-fritters-25068423
+src Kitchen Gidget | https://www.kitchengidget.com/2023/05/24/bacalaitos/
+ok  Follows Food Network (1 lb salt cod soaked overnight in the fridge and boiled 15 minutes; 1 1/2 cups flour, 1 tsp each baking powder and garlic powder, 1/4 tsp oregano, 1/4 cup cilantro, 2 cups water; fried in 6 mm of oil at 175°C, 2 to 4 minutes then 3 to 4 minutes). We leave out Food Network's 2 tbsp sofrito, as Kitchen Gidget does, since it is hard to find here
+ok  Kitchen Gidget uses 1/2 lb cod with the same 1 1/2 cups flour and 1 tsp baking powder and 1 1/2 cups liquid, 1/4 cup batter per fritter at 175°C; our fritter size follows Kitchen Gidget, smaller than Food Network's 1/2 cup
+
+# ukoy-filipino-shrimp-fritters
+src Recipes by Nora | https://www.recipesbynora.com/ukoy-shrimp-and-vegetable-fritters/
+src Panlasang Pinoy | https://panlasangpinoy.com/ukoy-shrimp-fritters-recipe/
+ok  Follows Recipes by Nora (8 oz shrimp, 1 lb kabocha, a carrot, a small onion, 1 cup cilantro, 1 cup rice flour, 2 tsp baking powder, 1 tbsp fish sauce, 3/4 cup water; 1/2 cup scoops in 2.5 cm of oil, about 2 minutes a side; dip of 1/4 cup vinegar, 1 tsp sugar, 1 tbsp shallot and chilies)
+ok  Panlasang Pinoy uses a cornstarch, flour and egg batter with shrimp and bean sprouts, 2 to 3 tbsp per fritter fried 2 to 3 minutes a side with a spiced vinegar dip. Neither source gives an oil temperature; we use 175°C (350°F)

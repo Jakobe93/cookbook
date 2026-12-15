@@ -108,3 +108,54 @@ src The Yummy Bowl | https://theyummybowl.com/tequila-sunrise-mocktail/
 src Feast and West | https://feastandwest.com/sunrise-mocktail/
 ok  Follows The Yummy Bowl (for 2: 1 cup fresh orange juice, 1/3 cup pineapple juice, 1/4 cup lime juice over ice, 2 tbsp grenadine poured slowly to sink; juices keep 1 to 2 days in the fridge), doubled for 4
 ok  Feast and West uses 1/2 oz (1 tbsp) grenadine per drink as we do, poured last so it sinks, over orange juice with a splash of lemonade; we leave out its alcohol-free tequila, as it says you can, and do not stir in the grenadine
+
+# cold-brew-coffee
+src Cookie and Kate | https://cookieandkate.com/cold-brew-coffee-recipe/
+src Love and Lemons | https://www.loveandlemons.com/cold-brew-coffee/
+ok  Cookie and Kate uses 85 g (1 1/2 cups ground) coarse coffee to 3 cups water, steeped in the fridge 12 to 18 hours, strained through a paper filter or thin cloth, then diluted about 1:1; Love and Lemons uses the same 1 1/2 cups grounds to 3 cups water, steeped 12 to 24 hours at room temperature, served 3/4 cup concentrate to an equal amount of water or milk
+ok  We steep in the fridge as Cookie and Kate does; storage set at 7 days, Love and Lemons' limit, since Cookie and Kate says it is best in the first week (keeps up to 2)
+
+# vanilla-latte
+src Recipe Girl | https://www.recipegirl.com/how-to-make-a-vanilla-latte
+src A Couple Cooks | https://www.acouplecooks.com/vanilla-latte/
+ok  Recipe Girl's syrup is equal parts sugar and water brought to a boil, cooled, then 1 tbsp vanilla per cup of each (our 1 1/2 tsp for 1/2 cup); A Couple Cooks uses 1/2 cup each with 2 tsp vanilla and only warms it until dissolved
+ok  Per drink Recipe Girl uses 2 shots (about 1/3 cup) espresso, 2/3 cup whole milk and 2 tbsp syrup; A Couple Cooks uses a double shot, 1/2 cup milk and 1/2 tbsp syrup. We keep Recipe Girl's coffee and milk and use 1 1/2 tbsp syrup, between the two
+ok  Both say a moka pot or French press works without an espresso machine and froth the milk with a handheld frother, whisk or French press
+
+# cafe-au-lait
+src A Couple Cooks | https://www.acouplecooks.com/?p=110364
+src Laura Fuentes | https://www.laurafuentes.com/how-to-make-cafe-au-lait-like-cafe-du-monde/
+ok  A Couple Cooks uses 1/2 cup strong dark roast coffee (moka pot suggested) to 1/2 cup steamed whole milk per drink; Laura Fuentes also uses equal parts strong coffee and hot whole milk (1 cup each), with no foam, and a French roast and chicory blend of 3/4 cup coffee to 1/4 cup chicory, which is our 3:1 option
+ok  Neither source sweetens it; the sugar is listed as optional, to taste
+
+# blueberry-shrub-soda
+src Baking Bites | https://bakingbites.com/2015/08/blueberry-shrub-recipe/
+src Little Home in the Making | https://littlehomeinthemaking.com/blueberry-shrub/
+ok  Baking Bites crushes 4 oz blueberries with 4.5 oz sugar, adds 4 oz apple cider vinegar and refrigerates 3 to 4 days before straining (ours is doubled: 225 g berries, about 1 1/4 cups sugar, 1 cup vinegar); Little Home in the Making mashes 1 cup berries with 1 cup sweetener and 1 cup apple cider vinegar and steeps in the fridge 24 to 48 hours. We steep 2 days, between the two
+ok  Baking Bites serves 1 1/2 oz shrub to 6 oz soda (our 3 tbsp to 3/4 cup); Little Home in the Making uses 1 to 2 tbsp per cup of sparkling water, so we say to adjust to taste
+ok  Storage: Little Home in the Making says 2 to 6 weeks in the fridge and Baking Bites almost indefinitely; we use 30 days
+
+# rhubarb-soda
+src The View from Great Island | https://theviewfromgreatisland.com/rhubarb-soda/
+src Food in Jars | https://foodinjars.com/recipe/rhubarb-syrup-recipe/
+ok  The View from Great Island simmers 1 lb rhubarb with 1/2 cup sugar and 3 cups water about 8 minutes, cools at least 15 minutes, strains through a fine sieve or cheesecloth, chills, serves 1/3 cup syrup to 2/3 cup sparkling water and says it keeps at least 2 weeks; lemon is its optional fix for too-sweet syrup
+ok  Food in Jars makes a thicker, sweeter syrup (2 1/2 cups rhubarb, 1 1/2 cups sugar, 1 cup water, simmered about 10 minutes and drained through cheesecloth for 15 minutes) and mixes it into sparkling water; we keep the lighter base recipe, whose syrup-to-soda ratio is given
+
+# homemade-orange-soda
+src Crowded Kitchen | https://www.crowdedkitchen.com/homemade-orange-soda/print/45948/
+src Simple Bites | https://simplebites.net/homemade-orange-soda-recipe/
+ok  Crowded Kitchen rubs 1/2 cup sugar into 2 tbsp orange zest, warms it with 1 cup fresh juice to a gentle simmer, steeps at least 20 minutes until cool, strains and keeps it about a month in the fridge, serving 2 to 4 tbsp syrup per iced glass topped with sparkling water
+ok  Simple Bites uses twice the juice and sugar (2 cups juice, 1 cup sugar) plus lime zest, simmers 10 minutes to reduce by a third and serves 1 part syrup to 3 parts sparkling water; our 3 tbsp to 2/3 cup sits inside both ranges
+
+# ponche-navideno
+src Muy Bueno | https://muybuenoblog.com/ponche-navideno
+src Mexico in My Kitchen | https://www.mexicoinmykitchen.com/christmas-punch-recipe
+ok  Halved from Muy Bueno (4 quarts water, 2 cinnamon sticks, 8 cloves, 5 tamarind pods, 1/2 lb tejocotes or crab apples, 6 guavas, 2 apples, 1 pear, 2 sugar cane sticks, 1 cup prunes, 1/2 cup raisins, 1 orange, 1 cup dark brown sugar or piloncillo; tejocotes simmered 5 minutes and seeded, then everything simmered 45 minutes; keeps 3 to 4 days in the fridge)
+ok  Mexico in My Kitchen uses the same fruit with 3 cinnamon sticks and 12 oz piloncillo per gallon, tamarind or hibiscus, and simmers about 1 hour; we keep Muy Bueno's lighter sugar and 45-minute simmer
+ok  Both sources offer optional brandy, tequila or rum added to each cup; left out entirely, as the punch is complete without it
+
+# masala-doodh
+src Veg Recipes of India | https://www.vegrecipesofindia.com/wprm_print/masala-milk-masala-doodh
+src Whisk Affair | https://www.whiskaffair.com/masala-milk
+ok  Veg Recipes of India grinds 10 almonds, 10 cashews, 15 pistachios, 10 to 12 saffron strands and 4 cardamom pods (2 cloves optional, left out) to a semi-coarse powder, boils 3 cups milk, adds the powder, a pinch of nutmeg and 3 to 4 tbsp sugar and simmers 4 to 5 minutes
+ok  Whisk Affair uses 1/4 cup each of cashews, almonds and pistachios with 1/2 cup sugar for 8 cups milk (about the same per cup as ours), adds turmeric, pepper and rose and simmers 5 to 6 minutes; it says the finished milk keeps 2 to 3 days and the powder about a month in the fridge

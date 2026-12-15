@@ -35,3 +35,345 @@ src Recipes From Europe | https://www.recipesfromeurope.com/?p=5597
 src Kitchen Stories | https://www.kitchenstories.com/en/recipes/semolina-pudding-3ebd
 ok  Amounts double Recipes From Europe (2 cups milk, 2 tbsp sugar, 1/2 tsp vanilla, pinch of salt, 1/3 cup semolina for 2; boiled, semolina whisked in off the heat, boiled again, covered 5 minutes; keeps 3 days); we left out its optional whipped raw egg white
 ok  Kitchen Stories uses 667 ml milk, 60 g semolina and 33 g sugar for 2, cooked about 15 minutes while stirring, a slightly looser pudding; both suggest cinnamon on top
+
+# scottish-tablet
+src Great British Chefs | https://greatbritishchefs.com/recipes/tablet-recipe
+src Christina's Cucina | https://www.christinascucina.com/scottish-tablet-authentic-recipe-with-best-tips/
+ok  Amounts and method follow Great British Chefs (80 ml milk, 60 g butter, 450 g caster sugar, 200 g condensed milk; simmered 10-15 minutes stirring until golden, beaten until thick, set in a 20 cm tin); Christina's Cucina uses about the same (2 oz butter, 2 1/4 cups sugar, 7 oz condensed milk, with water and milk) in a 7 x 11 inch pan
+ok  Great British Chefs gives no temperature; the 116°C (240°F) target comes from Christina's Cucina, which also simmers about 20 minutes in all. Christina's whisky is left out; we use the vanilla it offers instead
+ok  Kept 2 weeks in a tin; Christina's Cucina says at least a month, Great British Chefs gives no storage time
+
+# kaju-katli
+src Veg Recipes of India | https://www.vegrecipesofindia.com/kaju-katli-recipe-kaju-katli
+src Cook with Manali | https://www.cookwithmanali.com/kaju-katli/
+ok  Amounts follow Veg Recipes of India (1 cup / 160 g cashews, 1/2 cup sugar, 5 tbsp water, optional ghee and rose water; cooked 7-9 minutes on low to a dough that leaves the pan, rolled 3-5 mm); Cook with Manali uses 150 g cashews, 1/2 cup sugar, 1/4 cup water and 1 tsp ghee, cooked 10-12 minutes, and the same ball test
+ok  Ghee is 2 tsp, between Veg Recipes of India's 1 tbsp and Cook with Manali's 1 tsp. Kept a week in the fridge per Cook with Manali; Veg Recipes of India says 2 weeks at room temperature or a month chilled with ghee
+
+# pasteli-greek-sesame-honey-bars
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/13758-pasteli-greek-sesame-honey-bars
+src The Mediterranean Dish | https://www.themediterraneandish.com/greek-sesame-candy/
+ok  Amounts and method follow America's Test Kitchen (1 3/4 cups sesame, 3/4 cup honey, 1/4 tsp salt; seeds oven-toasted 10-12 minutes at 175°C, honey to 150-155°C, 20 cm pan, cut after about 20 minutes into 32 bars, crisped about 8 hours)
+ok  The Mediterranean Dish uses 1 1/2 cups seeds with the same 3/4 cup honey, toasts in a skillet and boils the honey only to about 120°C, which gives a chewier bar kept in the fridge a week; we follow America's Test Kitchen's crisp version, which keeps a month in a tin
+
+# chocolate-salami
+src The Petite Cook | https://www.thepetitecook.com/traditional-italian-chocolate-salami/
+src Recipes from Italy | https://www.recipesfromitaly.com/?p=9896
+ok  Amounts and method follow The Petite Cook (300 g biscuits, 200 g dark chocolate, 150 g butter, 110 g sugar, 4 tbsp milk, no eggs; chilled at least 2-3 hours; keeps 5-6 days, freezes a month); Recipes from Italy uses 220 g biscuits, 100 g chocolate plus 50 g cocoa, 100 g butter, 60 g sugar and 50 ml milk with 40 g pistachios, also egg-free, chilled at least 4 hours
+ok  Both list rum or Marsala as optional; it is left out because the log sets and tastes right without it. Optional pistachios come from Recipes from Italy
+
+# peach-slump
+src Life's Little Sweets | https://www.lifeslittlesweets.com/?p=94459
+src The Local Palate | https://thelocalpalate.com/recipes/peach-and-cornmeal-slump
+ok  Method and dumplings follow Life's Little Sweets (4 cups peaches simmered with water, vanilla and lemon; 1 cup flour, 1 1/2 tsp baking powder, 1/2 tsp salt, 1/2 cup milk, 1/4 cup melted butter; covered 20-25 minutes); The Local Palate also simmers 4 cups peaches on the stovetop, with 1/2 cup sugar, under cornmeal dumplings covered 10-12 minutes
+ok  Sugar cut from Life's Little Sweets' 1 cup in the fruit and 1/2 cup in the dumplings to 3/4 cup and 1/4 cup, closer to The Local Palate's 1/2 cup and 1/4 cup. Covered time of 18-22 minutes sits between the two
+
+# stuffed-baked-peaches-pesche-ripiene
+src Inside the Rustic Kitchen | https://www.insidetherustickitchen.com/italian-baked-peaches/
+src Honest Cooking | https://honestcooking.com/stuffed-peaches-recipe-emiko-davies/
+ok  Amounts follow Inside the Rustic Kitchen (4 peaches, 100 g amaretti, 85 g 70% chocolate, 1 tbsp sugar, 1 tbsp butter, pinch of salt, no eggs; 25-30 minutes at 180°C fan / 200°C conventional; can be filled 1-2 days ahead); Honest Cooking (Emiko Davies) binds 6 peaches' filling with an egg yolk and bakes about an hour at 175°C
+ok  190°C (375°F) for 25-35 minutes is between the two; no egg, so nothing needs to reach a set temperature. Inside the Rustic Kitchen's optional liqueur is left out, as neither recipe needs it
+
+# honey-roasted-plums
+src Academy of Nutrition and Dietetics | https://www.eatright.org/recipes/desserts/honey-roasted-plums-recipe
+src Fuss Free Flavours | https://fussfreeflavours.com/roasted-plums/
+ok  Amounts and method follow the Academy of Nutrition and Dietetics (4 small plums, 2 tbsp honey split between roasting and serving, 1/4 cup Greek yogurt, 1/4 cup walnuts; 200°C for 10 minutes until tender and browning at the edges)
+ok  Fuss Free Flavours roasts 350 g plums with brown sugar, butter and whole spices at 170°C fan for about 15 minutes until soft and syrupy, and keeps them about 5 days chilled; our 10-15 minutes covers both. Kept 3 days, the plums alone, without the toppings
+
+# dried-fruit-compote
+src Food Network | https://www.foodnetwork.com/recipes/dried-fruit-compote-1911641.amp
+src Whole Foods Market | https://wholefoodsmarket.com/recipe/dried-fruit-compote
+ok  Amounts and method follow Food Network (1/3 cup each dried apples, pears, raisins and cranberries, 2/3 cup apricots, 1/4 cup sugar, 1/2 tbsp each lemon zest, orange zest and lemon juice, 1 cup water; soaked 20 minutes, simmered 10-20; keeps about a week chilled)
+ok  Whole Foods Market soaks 2 cups dried fruit 15 minutes and simmers it 20 minutes with brown sugar, a cinnamon stick and ginger; the cinnamon stick comes from it. Its tablespoon of rum is left out, as the compote does not need it
+
+# conchas-mexican-sweet-bread
+src Preppy Kitchen | https://preppykitchen.com/pan-dulce/
+src Mexico in My Kitchen | https://www.mexicoinmykitchen.com/concha-recipe
+ok  Amounts follow Preppy Kitchen (3/4 cup milk, 2 1/4 tsp yeast, 1/2 cup sugar, 3 eggs, 1 tsp salt, 4 1/2 cups flour, 1/2 cup melted butter; topping of 1/2 cup butter, 1 cup icing sugar, 1 cup plus 2 tbsp flour, 1 tbsp vanilla; 12 buns, risen 1 1/2-2 hours then 30 minutes, 175°C for 18-20 minutes; keeps 3 days, freezes 3 months, dough can rise overnight in the fridge)
+ok  Mexico in My Kitchen uses 500 g flour, 2 eggs and a shortening topping with cocoa in half (the optional cocoa here), makes 16 smaller buns and bakes at 165°C for about 20 minutes after a 1-2 hour second rise, so we prove 30-60 minutes, until the dough shows through the cuts
+
+# semlor-swedish-cream-buns
+src Tara's Multicultural Table | https://tarasmulticulturaltable.com/semla/
+src delicious. magazine | https://www.deliciousmagazine.co.uk/recipes/semlor-buns/
+ok  Amounts follow Tara's Multicultural Table (1 cup milk, 2 1/4 tsp yeast, 3 1/2 cups flour, 1/3 cup sugar, 1 tsp cardamom, 1 egg, 4 tbsp butter; 12 buns risen 1-2 hours and 30 minutes, 190°C about 15 minutes; 200 g almond paste mixed with the crumbs and 1/4 cup milk, 2 cups cream whipped with 2 tbsp icing sugar; unfilled buns keep 1-2 days, filled buns 1 day in the fridge)
+ok  delicious. magazine also makes 12 buns, cuts off the tops and fills them with marzipan softened in milk then whipped cream, but uses 480 g bread flour and 100 g butter and bakes hotter (220°C for about 10 minutes); we kept Tara's 190°C
+
+# lussekatter-swedish-saffron-buns
+src Skandibaking | https://skandibaking.com/lussekatter/
+src Always Use Butter | https://alwaysusebutter.com/wprm_print/lussekatter-swedish-saffron-buns-st-lucia-buns
+ok  Amounts follow Skandibaking (1/2 tsp saffron steeped 1-2 hours in 60 ml warm milk, 340 ml more milk, 2 tsp instant yeast, 90 g sugar, 1 1/2 tsp salt, 1 egg and 2 yolks, 750 g flour, 70 g butter; 16 buns from 30 cm ropes, risen 1 hour and 45-60 minutes, 205°C for 10-12 minutes, with a lower heat advised for hot ovens)
+ok  Always Use Butter bakes at 200°C for about 8 minutes after a 30-minute second rise, so we used 200°C; it steeps the saffron in rum or water, and we kept Skandibaking's milk so there is no alcohol
+ok  Always Use Butter gives 4 days in a bag and 3 months frozen and warns they dry out quickly; we said 3 days
+
+# chrusciki-polish-angel-wings
+src The Polonist | https://www.polonist.com/chrusciki-faworki-polish-angel-wings/
+src Natasha's Kitchen | https://natashaskitchen.com/angel-wing-cookies/
+ok  Amounts follow The Polonist (300 g flour, 1/2 tsp sugar, 1/4 tsp salt, 4 yolks, 1 tbsp vodka or vinegar, 5 heaped tbsp sour cream; optional 45-60 minute chill and beating with a rolling pin; 3-4 by 9-10 cm strips with a 2 cm slit; 180°C for 30-60 seconds a side; about 40; up to a week in a dry place)
+ok  We used the vinegar rather than the vodka, which The Polonist offers as an equal swap
+ok  Natasha's Kitchen uses 6 yolks with cream and butter, 1-inch strips fried at about 188°C for 15 seconds a side, keeps 3 days loosely covered and lets the dough wait overnight in the fridge; we fried at The Polonist's 180°C and said 5 days, between the two
+
+# oliebollen-dutch-doughnuts
+src Nigella Lawson | https://www.nigella.com/recipes/new-year-doughnuts-oliebollen
+src Leite's Culinaria | https://leitesculinaria.com/print/oliebollen-dutch-doughnuts
+ok  Amounts follow Nigella (250 g flour, 25 g sugar, 7 g yeast, 250 ml milk, nutmeg, lemon zest, vanilla, 30 g butter, 1 egg; risen about 1 1/4 hours or overnight in the fridge; tablespoon scoops at 180°C for 2 1/2-3 minutes a side; about 30; keeps 1 day, freezes 3 months, reheat at 180°C)
+ok  Leite's Culinaria uses the same thick batter at a larger scale (4 cups flour, 2 cups milk, 1 egg, 3 tbsp sugar), risen 1-2 hours and fried at 180°C for about 6 minutes, turning halfway
+ok  Nigella soaks the optional fruit in rum or orange juice; we used orange juice
+
+# cream-horns
+src Belly Full | https://bellyfull.net/cream-horns/
+src Natasha's Kitchen | https://natashaskitchen.com/moms-cream-horn-trubochki-recipe/
+ok  Shells and filling follow Belly Full (2 sheets puff pastry cut into 1-inch strips for 16 horns, egg wash, 200°C for 14-16 minutes; 8 oz cream cheese, 3/4 cup icing sugar, 1 tbsp vanilla, 2 cups cream whipped stiff, 1 1/2 tbsp cocoa in half); we used a 250 g Canadian brick of cream cheese
+ok  Natasha's Kitchen bakes narrower strips at 200°C for about 12 minutes and fills them with cream cheese, lemon and whipped topping; it keeps unfilled shells up to 3 days covered and filled horns overnight in the fridge, which gives our 3-day make-ahead and keeps 1
+
+# portuguese-sweet-bread-massa-sovada
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/portuguese-sweet-bread-massa-sovada-recipe
+src The Modern Nonna | https://themodernnonna.com/portuguese-sweet-bread/
+ok  Amounts follow King Arthur (1/2 cup milk, 4 tbsp butter, 1/3 cup sugar, 1 1/4 tsp salt, 3 1/4 cups flour, 1 tbsp instant yeast, lemon zest, 2 eggs and a yolk, 2 tsp vanilla; 23 cm round pan, risen 1 1/2-2 hours and about 2 hours, 175°C for 15 minutes then 20-25 more tented, to 88°C; keeps several days wrapped, freezes)
+ok  The Modern Nonna makes two loaves from a bigger dough (about 6 cups flour, 3 eggs, 3/4 cup sugar, butter and oil) risen 2 hours and 1 hour, baked at 175°C about 45 minutes to the same 88°C and cooled completely before slicing
+
+# mexican-bunuelos
+src Isabel Eats | https://www.isabeleats.com/mexican-bunuelos/
+src Muy Bueno | https://muybuenoblog.com/bunuelos-mexican-fritters/
+ok  Amounts follow Isabel Eats (2 cups flour, 1 1/2 tsp baking powder, 1/2 tsp salt, 3/4 cup warm water, 4 tbsp oil; kneaded 8-10 minutes, rested 30; 8 rounds of 20-25 cm fried at 175°C about 60 seconds; 1/2 cup sugar with 1 tbsp cinnamon; 3 days loosely covered)
+ok  Muy Bueno makes 20 thinner rounds from a richer dough (3 cups flour, milk, butter and 2 eggs), dries each round 5-10 minutes on a towel before frying, which we added, judges the oil by its sizzle and also keeps them 3 days loosely covered, never airtight
+
+# flapjacks
+src Kitchen Sanctuary | https://www.kitchensanctuary.com/wprm_print/flapjack-recipe
+src Smitten Kitchen | https://smittenkitchen.com/2018/09/flapjacks/
+ok  Amounts follow Kitchen Sanctuary (200 g butter, 3/4 cup light brown sugar, 1/2 cup golden syrup, 400 g oats, 1/4 tsp salt in a 20 cm pan, 16 pieces, cooled at least 4 hours); Smitten Kitchen uses the same ratio at about half size (115 g butter, 1/2 cup brown sugar, 1/4 cup golden syrup, 2 1/3 cups oats in an 8-inch pan)
+ok  Kitchen Sanctuary bakes 23-25 minutes at 160°C fan and Smitten Kitchen 20-25 minutes at 163°C for its thinner slab; we use 165°C in a regular oven for 25-30 minutes since our pan is twice as full
+ok  Bringing the butter, sugar and syrup just to a bubble follows Smitten Kitchen; Kitchen Sanctuary stirs the sugar and syrup into the melted butter off the heat
+
+# fifteens
+src Seasons and Suppers | https://www.seasonsandsuppers.ca/fifteens
+src NI Good Food | https://www.nigoodfood.com/recipe/northern-irish-fifteens-traybake/
+ok  Amounts follow Seasons and Suppers (15 digestives, 15 glacé cherries, 15 large marshmallows, about 200 ml condensed milk added gradually, 100 g desiccated coconut, rolled into a 30 cm log, chilled 4-6 hours, sliced 1.5-2 cm; keeps 2 weeks chilled, freezes 3 months); NI Good Food uses the same 15/15/15 with 200 ml condensed milk, rolled in coconut and chilled a few hours
+ok  Fifteens are always shaped as a log and sliced, as both sources do; filed under Bars & Squares because they are a traybake in Northern Ireland. We list 7 days in the fridge, shorter than the source's 2 weeks
+
+# peanut-butter-swirl-brownies
+src Completely Delicious | https://www.completelydelicious.com/wprm_print/peanut-butter-swirl-brownies
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/peanut-butter-swirl-brownies/print/67848/
+ok  Amounts and method follow Completely Delicious (filling of 2 tbsp butter, 1/3 cup icing sugar, 1/2 cup peanut butter, 1/2 tsp vanilla; brownie of 1/2 cup butter, 6 oz chocolate, 2/3 cup flour, 1/2 tsp baking powder, 2/3 cup sugar, 3 eggs, 2 tsp vanilla; 8- or 9-inch pan at 165°C for 35-45 minutes, 16 pieces, keeps 3 days)
+ok  Sally's makes a 9 x 13 batch the same way (peanut butter, melted butter, icing sugar and vanilla dropped and swirled through the batter) at 177°C for 33-36 minutes, tested for a few moist crumbs as ours is
+
+# chocolate-orange-brownies
+src Jane's Patisserie | https://www.janespatisserie.com/wprm_print/chocolate-orange-brownie-recipe
+src Baked by an Introvert | https://www.bakedbyanintrovert.com/wprm_print/chocolate-orange-brownies
+ok  Amounts follow Jane's Patisserie (150 g dark chocolate and 150 g chocolate orange melted with 200 g butter, 3 large eggs whisked with 275 g sugar, 100 g flour, 50 g cocoa, orange zest, 300 g chocolate orange chunks folded in; 23 cm tin, 25-30 minutes until a small wobble, cooled then chilled a couple of hours; 16 pieces)
+ok  Jane's bakes at 180°C (160°C fan); Baked by an Introvert bakes its 3-egg orange-zest brownie at 163°C for 30-35 minutes; we use 175°C for 25-30 minutes, between the two
+ok  The brand-name chocolate orange in Jane's is written as orange-flavoured milk chocolate
+
+# maple-pecan-blondies
+src Gemma's Bigger Bolder Baking | https://www.biggerbolderbaking.com/wprm_print/maple-pecan-blondies
+src House of Nash Eats | https://houseofnasheats.com/wprm_print/maple-pecan-blondies
+ok  Amounts follow Bigger Bolder Baking (3/4 cup melted butter, 1 1/4 cups dark brown sugar, 1/2 cup maple syrup, 1 egg, 2 tsp vanilla, 1 tsp salt, 2 cups flour, 1/4 tsp baking soda, 1 1/4 cups toasted pecans; 20 cm pan at 175°C for 30-35 minutes until just set; keeps 3 days, freezes 2 months)
+ok  House of Nash Eats uses the same 3/4 cup butter, 2 cups flour and 1/2 cup maple syrup with 2 eggs, white and brown sugar, maple extract and 1 1/2 cups pecans in a 23 cm pan, baked 30-35 minutes at 190°C; we kept the 175°C oven from Bigger Bolder Baking. Cut into 16 small squares rather than 9
+
+# peach-crumb-bars
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/peach-pie-crumb-bars/print/76319/
+src Completely Delicious | https://www.completelydelicious.com/wprm_print/peach-crumb-bars
+ok  Amounts and method follow Sally's (crumb of 1 cup flour, 1/2 cup oats, 1/3 cup brown sugar, 1 tsp cinnamon, 10 tbsp butter with 1 cup set aside; filling of 1 egg, 1/2 cup sugar, 1 1/2 tbsp flour, vanilla, 1/4 tsp almond extract, 1/2 tsp lemon zest and 2 1/2 cups peaches; crust 15 minutes at 175°C, then 40-42 minutes at 190°C; cooled 1 hour and chilled 2; keeps 5 days, freezes 3 months)
+ok  We round Sally's 1 1/2 tbsp filling flour to 2 tbsp and leave out her extra tablespoon of oats and optional almonds on top
+ok  Completely Delicious makes a 9 x 13 version with a pressed crumb crust and crumb topping over cinnamon-spiced peaches, baked 45-55 minutes at 190°C until lightly golden, matching our top temperature
+
+# raspberry-coconut-squares
+src Just So Tasty | https://www.justsotasty.com/wprm_print/recipe/14522
+src The Kitchen Magpie | https://www.thekitchenmagpie.com/raspberry-coconut-bars/
+ok  Amounts and method follow Just So Tasty (3/4 cup butter, 1/3 cup sugar, 1 1/2 cups flour, 1 tbsp cornstarch; 3/4 cup jam; 1 egg plus 1 white, 3 tbsp sugar, 1 2/3 cups sweetened coconut; 20 cm pan at 160°C, base about 20 minutes then 30-35 minutes until golden; 12 bars; 3 days in a tin or a week in the fridge)
+ok  The Kitchen Magpie uses a pressed shortbread base, 1 cup raspberry jam and a 2-egg coconut topping, at 175°C (10-12 minutes, then 25-35 until set), and says they freeze very well
+
+# lemon-coconut-slice
+src Bake Play Smile | https://bakeplaysmile.com/lemon-coconut-slice-new-improved/
+src Sugar Salt Magic | https://www.sugarsaltmagic.com/wprm_print/lemon-coconut-slice
+ok  Amounts follow Bake Play Smile (base of 250 g biscuits, 90 g coconut, 80 g melted butter, 250 g condensed milk, zest and juice of 1 lemon; icing of 360 g icing sugar, 90 g butter and 75 ml lemon juice with 20 g coconut on top; 18 x 28 cm tin, 20 pieces, chilled about 4 hours; keeps a week in the fridge)
+ok  Sugar Salt Magic uses the same 250 g crumbs with 230 g condensed milk, 115 g butter, 1 cup coconut and lemon in a 20 cm pan, under a smaller lemon icing with white chocolate, set 1-2 hours; we chill at least 3 hours, between the two
+
+# wacky-cake-depression-cake
+src Simply Stacie | https://www.simplystacie.net/wprm_print/wacky-cake
+src Food52 | https://food52.com/recipes/84486-wacky-cake-aka-depression-cake
+ok  Amounts are Simply Stacie's halved for a 20 cm pan (her 23 x 33 cm cake uses 3 cups flour, 2 cups sugar, 1/2 cup cocoa, 2 tsp baking soda, 1 tsp salt, 1/2 cup oil, 2 tbsp vinegar, 2 cups cold water, mixed in three wells); Food52's 20 cm version is nearly identical (1 1/2 cups flour, 1 cup sugar, 3 tbsp cocoa, 1 tsp soda, 5 tbsp oil, 1 tbsp vinegar, 1 cup water)
+ok  Baked at 175°C for 30-35 minutes following Food52 (about 35 minutes for the 20 cm pan); Simply Stacie bakes her double batch at 165°C for 60 minutes
+
+# lazy-daisy-oatmeal-cake
+src Quaker | https://www.quakeroats.com/cooking-and-recipes/lazy-daisy-oatmeal-cake
+src Brooklyn Farm Girl | https://brooklynfarmgirl.com/lazy-daisy-oatmeal-cake
+ok  Cake and topping follow Quaker (1 1/4 cups boiling water over 1 cup oats; 5 tbsp butter, 1 cup each white and brown sugar, 1 egg, 1 3/4 cups flour, 1 tsp each soda and cinnamon; topping of 1/2 cup each coconut, brown sugar and oats with 3 tbsp milk and 2 tbsp butter; 175°C for 50-60 minutes in a 23 cm pan, broiled 1-2 minutes)
+ok  Brooklyn Farm Girl uses the same water and oats, soaked 20 minutes as we do, with 1/2 cup butter, 2 eggs and 1 1/2 cups flour in a 20 cm pan, baked 55 minutes at 175°C and broiled 2-4 minutes on low
+
+# tarta-de-santiago-spanish-almond-cake
+src Spanish Sabores | https://spanishsabores.com/tarta-de-santiago-recipe-spanish-almond-cake/
+src Food52 | https://food52.com/recipes/22940-tarta-de-santiago-almond-cake
+ok  Amounts and method follow Spanish Sabores (2 cups blanched almonds ground, 1 1/4 cups sugar, 5 whole eggs beaten with the sugar, zest of half a lemon, 1 tsp cinnamon; buttered 25 cm springform at 175°C for 30-40 minutes, cooled in the pan, stencilled cross); Food52 keeps the same roughly equal weights of almonds and sugar (125 g each with 3 eggs, separated) in an 18 cm tin at 175°C for 30-35 minutes
+ok  Spanish Sabores adds 1 tbsp orujo or another liquor, or an extract; we left the alcohol out and used 1 tsp vanilla, since the cake works without it (Food52 uses none)
+
+# torta-caprese-chocolate-almond-cake
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/11241-torta-caprese/print
+src Italy Magazine | https://italymagazine.com/recipe/torta-caprese
+ok  Amounts and method follow America's Test Kitchen (12 tbsp butter, 6 oz bittersweet chocolate, 4 eggs separated with 1/2 cup sugar whipped into each part, 2 cups almond flour, 2 tbsp Dutch cocoa, 1/2 tsp salt; 23 cm springform at 165°C for about 50 minutes, cooled 20 minutes then about 2 hours, keeps 3 days)
+ok  Italy Magazine uses the same 4 separated eggs and 1 cup sugar with 115 g butter, 227 g chocolate and 1 cup almond flour in a 23-24 cm pan at 180°C for 30-35 minutes; its optional coffee or liqueur is left out, as in ATK
+
+# castella-japanese-honey-sponge-cake
+src Pickled Plum | https://pickledplum.com/castella-cake/
+src Just One Cookbook | https://www.justonecookbook.com/castella
+ok  Amounts and method follow Pickled Plum (3 eggs, 100 g bread flour, 90 ml sugar, 60 ml honey with 1 tbsp water and a pinch of salt; 160°C for 35-40 minutes; brushed with honey and water, wrapped hot and rested 12 hours; trimmed sides, keeps 4-5 days)
+ok  Just One Cookbook uses 3 eggs, 100 g bread flour, 100 g sugar and about 60 g honey at 180°C, rests the wrapped cake 8-12 hours and trims the four sides; its 22 x 11 cm parchment-lined pan is used here because a Pickled Plum reader found the 20 x 10 cm pan overflowed
+
+# madeira-cake
+src Sainsbury's Magazine | https://www.sainsburysmagazine.co.uk/recipes/desserts/madeira-cake
+src Olive Magazine | https://www.olivemagazine.com/recipes/baking-and-desserts/madeira-cake
+ok  Amounts and method follow Sainsbury's Magazine (175 g each butter and sugar plus extra sugar on top, lemon zest, 3 eggs, 250 g self-raising flour, 1/2 tsp salt, vanilla, 3-4 tbsp milk; 900 g loaf tin at 170°C for 50-60 minutes, foil after 40 if needed, 15 minutes in the tin; keeps 5 days); Olive uses 175 g each butter and sugar, 3 eggs, 200 g self-raising flour with 75 g ground almonds and lemon, 170°C for 55-60 minutes
+ok  Self-raising flour is hard to find in Canada, so the 250 g is swapped for 2 cups all-purpose flour plus 2 1/2 tsp baking powder
+
+# brazilian-carrot-cake-bolo-de-cenoura
+src Belly Full | https://bellyfull.net/brazilian-carrot-sheet-cake
+src Food52 | https://food52.com/recipes/73731-danielle-noce-s-brazilian-carrot-cake-bolo-de-cenoura
+ok  Amounts and method follow Belly Full (2 cups sliced carrots, 3 eggs and 1 cup oil blended smooth, 1 3/4 cups sugar, 2 cups flour, 1 tbsp baking powder, 1/4 tsp salt; 38 x 25 cm pan at 175°C for 25-30 minutes; glaze of 1 cup chocolate chips, 6 tbsp butter and 2 tbsp honey melted over simmering water; keeps 2-3 days, freezes unglazed 2 months)
+ok  Food52 blends the same 270 g (2 cups) carrots with 3 eggs, 200 ml oil and 360 g sugar, folds in 240 g flour and 1 1/2 tsp baking powder, bakes it as a Bundt at 220 then 200°C for about 35 minutes and glazes with 170 g bittersweet chocolate, 100 g butter and honey
+
+# chocolate-bundt-cake
+src Cooking Classy | https://cookingclassy.com/chocolate-bundt-cake-recipe
+src Mel's Kitchen Cafe | https://www.melskitchencafe.com/chocolate-fudge-sour-cream-bundt-cake/
+ok  Amounts and method follow Cooking Classy (1 3/4 cups flour, 2 cups sugar, 1 tsp baking soda, 1 cup melted butter, 3/4 cup hot water, 2/3 cup natural cocoa, 3/4 cup sour cream, 3 eggs, 2 tsp vanilla; 175°C for 40-50 minutes, 8-10 minutes in the pan; ganache of 4 oz chocolate and 1/2 cup cream); the pan is dusted with cocoa only, not flour and cocoa
+ok  Mel's Kitchen Cafe uses 1 cup butter, 1/3 cup cocoa, 1 cup water, 1 3/4 cups flour, 1 1/2 cups sugar, 1 1/2 tsp soda, 2 eggs and 3/4 cup sour cream, baked 40-45 minutes at 175°C, with a ganache of 1 cup chips and 2/3 cup cream
+
+# muhallebi-rose-water-milk-pudding
+src The Mediterranean Dish | https://www.themediterraneandish.com/mahalabia-milk-pudding
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/muhallabia/
+ok  Amounts and method follow The Mediterranean Dish (4 cups whole milk, 1/2 cup sugar, 1/2 cup cornstarch whisked cold, boiled and whisked about 10 minutes, 1 tsp rose water, chilled 2-3 hours; 1 lb strawberries with 2 tbsp sugar and 1/2 tsp rose water; 2 tbsp pistachios; serves 8)
+ok  Feel Good Foodie matches with 4 cups milk, 1/2 cup sugar and 1 tsp rose water but uses 1/3 cup cornstarch for a softer set, whisks 5-7 minutes and chills at least 1 hour; we kept the base's firmer 1/2 cup
+
+# colombian-natilla
+src My Colombian Recipes | https://www.mycolombianrecipes.com/natilla-tradicional-colombiana-colombian-christmas-sweet-custard/
+src Goya | https://goya.com/en/recipes/colombian-christmas-custard
+ok  Amounts and method follow My Colombian Recipes (5 cups milk divided 4 and 1, 1/2 cup sugar, 1/2 cup panela or brown sugar, 3 cinnamon sticks, 1 1/4 cups cornstarch, 1 tbsp butter, stirred until you see the bottom of the pot, cooled at least an hour; 12 servings)
+ok  Goya uses the same 5 cups milk and 1 1/4 cups cornstarch with a whole pound of panela made into a clove-cinnamon syrup, sets it in an 8-inch dish and chills at least 4 hours before cutting 12 pieces; we took its 8-inch dish and chill until firm, about 2 hours in all
+
+# black-sesame-pudding
+src La Fuji Mama | https://www.lafujimama.com/black-sesame-pudding/print/
+src Onolicious Hawaii | https://onolicioushawaii.com/black-sesame-pudding/
+ok  Amounts and method follow La Fuji Mama (one 1/4 oz packet gelatin in 1 1/2 tbsp water, 1/3 cup toasted black sesame ground with 1 tbsp sugar, 2 1/2 cups milk, 1/2 cup sugar, 1 cup whipping cream, cooled over ice, whipped 5 minutes, chilled at least 4 hours; serves 8)
+ok  Onolicious sets 1 1/2 cups milk and 1/2 cup cream with agar and 3 tbsp black sesame paste, also cools it, whips it about 3 minutes and chills 2 hours; it keeps 2-3 days covered, which we used
+
+# eve-s-pudding
+src Supergolden Bakes | https://www.supergoldenbakes.com/wprm_print/eves-pudding
+src Eat, Little Bird | https://eatlittlebird.com/eves-pudding/
+ok  Amounts and method follow Supergolden Bakes (apples cooked 10 minutes in 2 tbsp butter with 1/3 cup brown sugar and 1 tsp cinnamon; all-in-one sponge of 1 3/4 cups flour, 1 cup sugar, 1 tbsp baking powder, 3/4 cup butter, 3 eggs, 1/4 cup milk, 2 tsp vanilla; 8 x 11 inch dish, 180°C (350°F) 45-50 minutes; keeps 2-3 days, freezes). It prints "1 lb (450 g), about 5 large" apples; we list 5 apples, as Eat, Little Bird also uses 5
+ok  Eat, Little Bird makes a smaller sponge (100 g butter, 2 eggs, 150 g flour, 2 tsp baking powder) over 5 lightly stewed apples in a 23 cm dish and bakes it at 180°C for 30-40 minutes until set in the centre
+
+# coffee-granita
+src Coley Cooks | https://coleycooks.com/coffee-granita/
+src Food Network | https://www.foodnetwork.com/recipes/coffee-granita-recipe-1911462.amp
+ok  Method follows Coley Cooks (3 cups hot strong coffee, sugar and optional vanilla, shallow dish, first scrape at 45 minutes, then every 30-45 minutes for 3-4 hours, whipped cream on top; serves 4)
+ok  Sugar is the middle: Coley Cooks uses 1 cup for 3 cups coffee "to taste" and Food Network (Lidia Bastianich) 1/2 cup for 4 cups, so we use 2/3 cup; Food Network's 9 x 13 pan, cooling before freezing and stirring every 30-60 minutes match, and its 1 cup cream for 10 servings scales to our 1/2 cup for 4
+
+# watermelon-paletas
+src Ale Cooks | https://www.alecooks.com/watermelon-paletas-mexican-watermelon-popsicles/
+src Maricruz Avalos | https://www.maricruzavalos.com/watermelon-paletas/
+ok  Amounts follow Ale Cooks (4 cups cubed watermelon, 2-3 tbsp sugar, juice of 1/2 lime, optional strain and 1-2 tsp chili-lime seasoning, 8 pops, frozen 4-6 hours)
+ok  Maricruz Avalos blends about 1 kg watermelon with the juice of a lime, 1/2 tsp salt, 1/2 cup water and stevia for 10 pops and freezes about 4 hours; we added just a pinch of its salt, and took its 1 month freezer life
+
+# chocolate-semifreddo
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/10913-chocolate-semifreddo
+src Inside the Rustic Kitchen | https://www.insidetherustickitchen.com/wprm_print/chocolate-semifreddo-recipe
+ok  Amounts and method follow America's Test Kitchen (8 oz bittersweet chocolate, 1 tbsp vanilla, 1/2 tsp espresso powder, 3 eggs, 5 tbsp sugar, 1/4 tsp salt, 2 cups cream split 1/2 and 1 1/2, 1/4 cup water; custard strained over the chocolate, folded with soft-peak cream, frozen at least 6 hours in a loaf pan; serves 12; keeps 2 weeks frozen)
+ok  Inside the Rustic Kitchen folds 200 g dark chocolate and 2 cups whipped cream into a 5-yolk zabaglione and freezes it overnight in a loaf tin; its version uses Marsala, which we left out since the dish works without it
+fix Custard cooked to 74°C (165°F), Health Canada's temperature for egg dishes, the top of America's Test Kitchen's 160-165°F range; Inside the Rustic Kitchen gives no temperature
+
+# peach-frozen-yogurt
+src Food Network | https://www.foodnetwork.com/healthyeats/2010/08/5-ingredients-or-less-frozen-yogurt
+src Sunset | https://sunset.com/recipe/peach-frozen-yogurt
+ok  Amounts and method follow Food Network Healthy Eats (5 peaches blanched and diced, simmered 15 minutes with 1/2 cup vanilla sugar; 1 1/2 cups 2% Greek and 1/2 cup plain yogurt churned 10-12 minutes, peaches added for 5-10 more, frozen about an hour; makes 3 cups; keeps a week). We use plain sugar plus 1 tsp vanilla in place of its homemade vanilla sugar
+ok  Sunset uses a similar balance (1 1/2 cups crushed peaches, 2/3 cup sugar, about 2 1/2 cups yogurt for 1 quart), churns until firm and freezes at least 3 hours to scoop, best within a week
+
+# pizzelle
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/pizzelle-italian-christmas-cookies-recipe
+src Brown Eyed Baker | https://www.browneyedbaker.com/?p=2521
+ok  Follows King Arthur (3 eggs, 3/4 cup sugar, 3/8 tsp salt, 1 3/4 cups flour, 2 tsp baking powder, 1/2 cup melted butter, 45 seconds to 2 1/2 minutes per batch, 30-50 pizzelle, 1/4 tsp anise extract to start, 1 week airtight or 1 month frozen); Brown Eyed Baker's is the same batter scaled up (12 eggs, 2 cups each sugar and butter, 5 cups flour, 2 tsp baking powder), a heaping tablespoon per pizzelle for about 1 1/2 minutes
+ok  Brown Eyed Baker's 3 tbsp whiskey left out; King Arthur uses none
+
+# cuccidati-sicilian-fig-cookies
+src The Kitchn | https://www.thekitchn.com/fig-cookies-cucidati-23245908
+src Brown Eyed Baker | https://www.browneyedbaker.com/cucidati-italian-fig-cookies/
+ok  Dough, filling, shaping and bake follow The Kitchn (1/2 cup butter, 2 eggs, 2 1/4 cups flour, 1/3 cup sugar, 1 tsp baking powder; 20 figs, 6 dates, walnuts, almonds, golden raisins, marmalade, honey; 175°C for 12 plus 8-10 minutes; 2 cups icing sugar glaze with lemon juice and milk; 32 cookies, 1 week airtight, 3 months frozen, dough and filling 2 days ahead); Brown Eyed Baker fills a shortening dough with the same fig, date, raisin, walnut, marmalade and honey filling, bakes at 190°C for 12-15 minutes and ices with 2 cups icing sugar and milk
+ok  The Kitchn's 2 tbsp brandy left out and replaced with 2 tbsp orange juice to keep the filling soft; Brown Eyed Baker's filling has no alcohol. The Kitchn's 1 tsp kosher salt (split between dough and filling) is given as 1/2 tsp table salt
+
+# lebkuchen
+src Preppy Kitchen | https://preppykitchen.com/lebkuchen/
+src Supergolden Bakes | https://www.supergoldenbakes.com/lebkuchen-recipe/comment-page-3/
+ok  Follows Preppy Kitchen (1/2 cup each almonds and hazelnuts, 2 1/2 cups flour, 2 tsp each ginger and cinnamon, 3/4 tsp baking powder, 1/2 cup each candied orange and lemon peel, 3/4 cup each brown sugar and honey, 2 eggs; 2-tablespoon discs, 175°C about 20 minutes; 24 cookies, best after 2-3 days, keeps 3 weeks); Supergolden Bakes uses a similar honey, brown sugar, spice and ground almond dough (1/2 cup honey, 1 cup brown sugar, 1 egg, 2 1/2 cups flour, 1 cup ground almonds), rolled 2 cm thick and cut, at 180°C for 12 minutes, and also says they keep 2-3 weeks and improve with age
+ok  Glaze made with warm water rather than Preppy Kitchen's optional rum
+fix Preppy Kitchen rests the dough up to 8 hours and Supergolden Bakes overnight at room temperature; ours rests 1 hour on the counter and goes in the fridge for anything longer, since the dough has raw egg
+
+# zimtsterne-german-cinnamon-stars
+src Preppy Kitchen | https://preppykitchen.com/zimtsterne/
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/cinnamon-stars-zimtsterne-germany-recipe-2009033
+ok  Follows Preppy Kitchen (2 egg whites, 1 3/4 cups icing sugar split 1 1/4 cups into the meringue and 1/2 cup into the nuts, 1/2 cup meringue saved for topping, 290 g skin-on ground almonds, 2 tsp cinnamon, rolled 6 mm, 120°C 25-30 minutes then 10 minutes drying in the open oven, 20-24 cookies); Food Network matches (3 whites, 2 1/4 cups icing sugar, 10 oz almonds ground with cinnamon, 6 mm thick, 120°C about 30 minutes then 10 minutes with the door open, 2 dozen)
+ok  Storage: Preppy Kitchen says 1 month airtight and Food Network 10 days; we say 2 weeks. The meringue topping is baked dry and set, so no raw egg is served
+
+# maamoul
+src The Mediterranean Dish | https://www.themediterraneandish.com/maamoul-date-filled-cookies/
+src Bigger Bolder Baking | https://www.biggerbolderbaking.com/maamoul-cookies-recipe/
+ok  Follows The Mediterranean Dish (3/4 cup ghee, 3 tbsp sugar, 1 egg, 2 tsp orange blossom water, 1 1/4 cups each semolina and flour, 2 tsp mahleb, milk as needed, 20 Medjool dates puréed, 18 cookies of 1 oz, 175°C 15-17 minutes, cool 1 hour, 2 weeks airtight, 2 months frozen); Bigger Bolder Baking makes 20 with 3/4 cup butter, 2 cups flour and rosewater round a cooked date paste, baked at 165°C for 25-30 minutes until just golden, and dusted with icing sugar
+
+# melomakarona-greek-honey-cookies
+src Bigger Bolder Baking | https://www.biggerbolderbaking.com/melomakarona-greek-honey-cookies/
+src The Mediterranean Dish | https://www.themediterraneandish.com/melomakarona-greek-cookies
+ok  Follows Bigger Bolder Baking (3/4 cup olive oil, 6 tbsp orange juice, 1/4 cup sugar, 2 cups flour, 1 1/4 tsp baking powder, 1/2 tsp baking soda, 1-tablespoon ovals, 190°C 10-15 minutes, cooled cookies dipped in 1 1/2 cups honey simmered with 1/4 cup water, walnut and sesame topping, 25 cookies, 5 days in a single layer); The Mediterranean Dish uses the same olive oil and orange juice dough scaled to 60 (7 1/2 cups flour), bigger cookies at 175°C for 20-25 minutes, dropped hot into a cooled honey and sugar syrup and topped with walnuts
+ok  Left out Bigger Bolder Baking's optional 1 1/2 tbsp cognac (and The Mediterranean Dish's brandy); the dough works without it
+
+# nankhatai
+src Veg Recipes of India | https://www.vegrecipesofindia.com/nankhatai-recipe/
+src Swasthi's Recipes | https://www.indianhealthyrecipes.com/nankhatai-recipe
+ok  Follows Veg Recipes of India (1 cup flour, 1/3 cup besan, 2 tbsp semolina, 1 tsp baking powder, 1/4 to 1/2 tsp baking soda, 1/2 tsp cardamom, 1/3 to 1/2 cup ghee, 3/4 cup icing sugar, 1/2 tbsp yogurt, milk if crumbly, 10 large cookies at 180°C for 20-25 minutes, 2 weeks airtight); we use the lower 1/3 cup ghee and 1/4 tsp soda options it gives
+ok  Swasthi's Recipes uses the same mix scaled down (3/4 cup flour, 1/4 cup besan, 1 tbsp semolina, 1/3 cup ghee, 1/2 cup powdered sugar with cardamom) for 12 smaller cookies at 180°C, checked at 10 minutes; ours are bigger, so we keep the longer bake and say to check early
+
+# chokladsnittar-swedish-chocolate-slices
+src True North Kitchen | https://true-north-kitchen.com/swedish-chocolate-cookie-slices-chokladsnittar/
+src ScandiKitchen | https://www.scandikitchen.co.uk/snittar/
+ok  Follows True North Kitchen (2 cups flour, 1/4 cup Dutch cocoa, 3/4 tsp salt, 1 tsp baking powder, 3/4 cup butter, 1 cup sugar, 1 egg, 2 tsp vanilla; 6 logs flattened to 6 mm, egg wash and pearl sugar, sliced warm into 48; 3 days airtight, 3 months frozen); ScandiKitchen's smaller batch (150 g flour, 4 tsp cocoa, 100 g butter, 80 g sugar, golden syrup, no egg) is shaped into 2 strips, baked at 180°C about 10 minutes and cut warm into 24, keeping 1 week
+ok  True North Kitchen bakes at 190°C for about 15 minutes and ScandiKitchen at 180°C for about 10; we use 180°C (350°F) for 12-14 minutes. Storage set at 5 days, between their 3 days and 1 week
+
+# apple-hand-pies
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/apple-hand-pies/
+src Brown Eyed Baker | https://www.browneyedbaker.com/apple-hand-pies/
+ok  Filling, shaping and bake follow Sally's (3 apples, about 300 g, with 1/3 cup sugar, 2 tbsp butter, 1 tsp cinnamon and 1/4 tsp each nutmeg and allspice simmered 2 minutes and cooled 30; 3 1/2-inch circles, 2 tbsp filling each, egg and milk wash, 190°C for 28-32 minutes, 10-12 pies). Sally's links out for her crust, so the pastry is Brown Eyed Baker's printed one: 2 1/2 cups flour, 1/2 tsp salt, 1 cup butter, 1/2 cup sour cream, 4 tsp lemon juice and 1/2 cup ice water, chilled 1 hour
+ok  Brown Eyed Baker also bakes at 190°C until golden (20-40 minutes) with 1/3 cup sugar and cinnamon on 2 apples, cooked until tender
+
+# peach-galette
+src Once Upon a Chef | https://onceuponachef.com/recipes/peach-galette.html
+src Budget Bytes | https://www.budgetbytes.com/peach-galette/
+ok  Follows Once Upon a Chef (1 1/2 cups flour, 2 tbsp sugar, 12 tbsp butter and 1/4 cup water in the crust; 1 lb peaches over 2 tbsp flour, 1/2 cup almond flour and 1/2 cup sugar split in two, 1 tbsp lemon juice; 33 cm circle; chilled 20 minutes and baked at 175°C for 60-70 minutes, optional apricot jam glaze)
+ok  Budget Bytes also uses 1/2 cup sugar on unpeeled sliced peaches with a pleated border, but thickens with cornstarch and bakes hotter and shorter (200°C, 40 minutes); we keep the base recipe's tested 175°C bake, which the almond layer needs to cook through
+
+# torta-della-nonna
+src Recipes from Italy | https://www.recipesfromitaly.com/torta-della-nonna-grandmother-cake/
+src Food52 | https://food52.com/recipes/42032-torta-della-nonna
+ok  Follows Recipes from Italy (250 g flour, 100 g sugar, 120 g butter, 1 egg and 1 yolk, 1/2 tsp baking powder, lemon zest; cream of 4 yolks, 100 g sugar, 40 g flour, 500 ml milk; 80 g pine nuts; 22 cm pan; 170°C for 45 minutes)
+ok  Food52 makes a larger tart in the same 2:1 lidded way (400 g flour, 1 litre milk, 8 yolks, 120 g pine nuts) at 180°C for 45-50 minutes; we bake at 175°C, between the two
+fix Pastry cream is cooked until it bubbles, then 1 minute more, so the yolks are well past 74°C; Recipes from Italy only says to cook until thick
+
+# jam-crostata-crostata-di-marmellata
+src Tara's Multicultural Table | https://tarasmulticulturaltable.com/crostata-di-marmellata-italian-jam-tart/
+src Recipes from Italy | https://www.recipesfromitaly.com/traditional-italian-crostata/
+ok  Follows Tara's (3 cups flour, 1/2 cup sugar, 1 tsp baking powder, 12 tbsp butter, 2 eggs, lemon zest, 1 tsp vanilla, 1 cup jam; 24 cm pan; 180°C for 30-40 minutes, cooled completely)
+ok  Recipes from Italy uses a smaller batch (250 g flour, 100 g sugar, 120 g butter, 1 egg and 1 yolk, 300 g jam) in a 22 cm pan at 180°C for about 30 minutes; Tara's rolls the base 8 mm thick and Recipes from Italy 4-5 mm, so we say about 6 mm
+
+# english-custard-tart
+src Tesco Real Food | https://www.tesco.com/recipes/en-GB/recipe/classic-custard-tart
+src Taste of Home | https://www.tasteofhome.com/article/custard-tart/
+ok  Follows Tesco (150 g flour, 25 g sugar, 100 g butter, 1 tbsp water; 2 eggs and 2 yolks, 50 g sugar, vanilla pod, 300 ml double cream, nutmeg; 20 cm tin blind baked at 180°C 15 + 5 minutes with an egg-white seal, then 140°C about 45 minutes)
+ok  Taste of Home is the same idea (2 eggs and 4 yolks, 1 1/3 cups half-and-half, nutmeg on top, removed with a slight wobble) but bakes hot at 200°C for 20-22 minutes; we keep Tesco's gentle oven for a smoother custard, and Taste of Home's 2-day fridge life
+fix Added the 74°C centre check, Health Canada's temperature for egg dishes; both sources only say "until set"
+
+# lemon-icebox-pie
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/7432-lemon-icebox-pie
+src Life Love and Sugar | https://www.lifeloveandsugar.com/lemon-icebox-pie/
+ok  Follows America's Test Kitchen (9 graham crackers, 3 tbsp sugar, 5 tbsp butter baked at 160°C for 15 minutes; two 14 oz cans condensed milk less 3 tbsp, 3 yolks and 3/4 cup plus 2 tbsp lemon juice baked at 190°C about 15 minutes; cooled 1 hour and chilled at least 3; cream whipped with the reserved condensed milk). Two 300 ml Canadian cans match the US cans
+ok  Life Love and Sugar also bakes the filling (2 cans condensed milk, 1 cup lemon juice, 8 yolks, 160°C for 25-30 minutes) and chills 5-6 hours under whipped cream
+fix Added the 74°C centre check, Health Canada's temperature for egg dishes; both sources only say "edges set, centre jiggles"
+
+# grasshopper-pie
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/grasshopper-pie-3364540.amp
+src Brown Eyed Baker | https://www.browneyedbaker.com/?p=24675
+ok  Follows Food Network Kitchen (24 chocolate wafers, 2 tbsp sugar, 4 tbsp butter baked at 175°C 12-15 minutes; 6 cups mini marshmallows melted with 3 tbsp butter and folded into 1 cup whipped cream, chilled about 4 hours; topping of 1 cup cream, 2 tbsp icing sugar, 2 tsp cocoa and 1/2 tsp peppermint extract). We left off its 9 whole wafers under the topping
+ok  Both sources use crème de menthe; the pie works without it, so it is left out and replaced with peppermint extract and optional green colouring, Brown Eyed Baker's own non-alcoholic swap (1/2 tsp peppermint extract). Brown Eyed Baker's gelatin-and-yolk filling also uses 2 cups cream and chills at least 6 hours
+ok  Not tagged Vegetarian because most mini marshmallows contain gelatin

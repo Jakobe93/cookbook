@@ -1,0 +1,12 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+papas-rellenas-peruvian-stuffed-potatoes | keeps 3
+
+colombian-bunuelos-cheese-fritters | keeps 0 ; ahead 1 @1: Make the dough and refrigerate it, covered
+
+tequenos-venezuelan-cheese-sticks | keeps 4
+
+anticuchos-peruvian-beef-skewers | keeps 3 ; window 2-4h @1-3: Marinate the skewers in the fridge
+
+bacalaitos-puerto-rican-cod-fritters | keeps 0 ; window 8-24h @1: Soak the salt cod in the fridge
+
+ukoy-filipino-shrimp-fritters | keeps 0

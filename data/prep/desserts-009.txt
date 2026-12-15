@@ -1,0 +1,2 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+galette-des-rois | keeps 2 ; ahead 3 @1-2: Make the frangipane and refrigerate it

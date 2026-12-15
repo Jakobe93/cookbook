@@ -19,7 +19,7 @@ grape lea | 2395 | each=3
 mini bagel | 3671 | each=26
 cocktail sausage | 1185 | each=12
 almonds or manchego | 2534 | each=1.2
-whole almond|raw almond|toasted almond|sliced almond|slivered almond|blanched almond|^almonds?$ | 2534
+whole almond|raw almond|toasted almond|sliced almond|slivered almond|blanched almond|^almonds?$ | 2534 | each=1.2
 hazelnut|filbert | 2567
 pound cake|sponge cake | 3777
 potato chip|ridged potato chip|kettle chip | 4360
@@ -135,7 +135,7 @@ jumbo pasta shell | 4515 | each=12
 lasagna noodle | 4515 | each=20
 spaghetti|linguine|fettuccine|penne|rigatoni|rotini|macaroni|pasta|orzo|ziti|bucatini|pappardelle|tagliatelle|orecchiette|farfalle|fusilli|ditalini|cavatappi|tonnarelli|fideo|pasta shell|^shell | 4515 | ml=0.42 each=10
 panko|breadcrumb|bread crumb|cracker crumb | 4069
-graham cracker crumb|graham crumb|digestive crumb|graham cracker|gingersnap|vanilla wafer|ladyfinger|cookie crumb|speculoos | 3826
+graham cracker crumb|graham crumb|digestive crumb|digestive biscuit|graham cracker|gingersnap|vanilla wafer|ladyfinger|cookie crumb|speculoos | 3826
 chocolate cookie crumb|chocolate wafer|chocolate sandwich cookie|oreo | 3819 | ml=0.5
 tortilla chip | 4127
 corn tortilla|taco shell|tostada | 3997 | each=25
@@ -145,7 +145,7 @@ pita|lavash|flatbread | 3708 | each=60
 naan | 501829 | each=90
 bagel | 3671 | ml=0.3
 english muffin | 3900
-croissant | 3882
+croissant|crescent roll dough|crescent dough|crescent roll | 3882
 brioche|challah|egg bread | 3695 | ml=0.15 each=70
 bun$|slider bun|hamburger bun|dog bun|hot dog bun|kaiser|dinner roll|sub roll|hoagie|ciabatta|bolillo | 3985
 rye bread|pumpernickel | 4065
@@ -168,7 +168,7 @@ rice flour|mochiko | 6192 | ml=0.63
 // Sugars and sweet things
 brown sugar|piloncillo|panela|demerara|turbinado|coconut sugar|palm sugar | 4317
 icing sugar|powdered sugar|confectioners | 4319
-cinnamon sugar|^sugar$|granulated sugar|white sugar|caster sugar|superfine|^sugar \(|^sugar or|cane sugar|coarse sugar|pearl sugar|sanding sugar|cinnamon sugar | 4318
+cinnamon sugar|^sugar$|granulated sugar|white sugar|caster sugar|superfine|fine sugar|^sugar \(|^sugar or|cane sugar|coarse sugar|pearl sugar|sanding sugar|cinnamon sugar | 4318
 maple syrup|^maple$|pure maple | 4326
 ^honey | 4294
 corn syrup|golden syrup|glucose | 4323
@@ -187,17 +187,17 @@ sweetened shredded coconut|sweetened coconut|flaked coconut|coconut flake|shredd
 // Salt counts toward sodium (salt "to taste" can't be measured, so it isn't)
 ^salt$|kosher salt|sea salt|flaky salt|table salt|coarse salt|^salt \( | 214
 // Herbs, spices and leaveners: too little to count
-\b(cumin|coriander|paprika|turmeric|cinnamon|nutmeg|clove$|cloves$|whole clove|allspice|cardamom|oregano|thyme|^fresh basil|^basil|basil leaf|thai basil|rosemary|sage|^fresh dill|^dill$|dill weed|parsley|cilantro|^fresh mint|mint leaf|^mint$|chive|tarragon|bay leaf|curry leaf|curry powder|chili powder|cayenne|pepper flake|chili flake|black pepper|white pepper|peppercorn|garam masala|five-spice|seasoning|everything bagel|za'atar|sumac|saffron|vanilla extract|vanilla bean|vanilla paste|almond extract|peppermint extract|maple extract|rum extract|coconut extract|extract$|baking powder|baking soda|cream of tartar|yeast|gelatin|agar|celery salt|msg|bouillon|food colou?ring|sprinkle|lemongrass|galangal|lime leaf|star anise|fennel seed|mustard seed|cumin seed|caraway|celery seed|anise|^fresh ginger|ginger$|ground ginger|garlic powder|onion powder|berbere|ras el hanout|herbes|lemon zest|lime zest|orange zest|zest$|cinnamon stick|whole spice|epazote|pandan|kombu|wakame|bonito|nori|liquid smoke|rose water|orange blossom|vinegar|lemon peel|orange peel|tajín|tajin)\b | 0
+\b(cumin|coriander|paprika|turmeric|cinnamon|nutmeg|clove$|cloves$|whole clove|allspice|cardamom|oregano|thyme|^fresh basil|^basil|basil leaf|thai basil|rosemary|sage|^fresh dill|^dill$|dill weed|parsley|cilantro|^fresh mint|mint leaf|^mint$|chive|tarragon|bay leaf|curry leaf|curry powder|chili powder|cayenne|pepper flake|chili flake|black pepper|white pepper|peppercorn|garam masala|five-spice|seasoning|everything bagel|za'atar|sumac|saffron|vanilla extract|vanilla bean|vanilla paste|almond extract|peppermint extract|maple extract|rum extract|coconut extract|extract$|baking powder|baking soda|cream of tartar|yeast|gelatin|agar|celery salt|msg|bouillon|food colou?ring|sprinkle|nonpareil|lemongrass|galangal|lime leaf|star anise|fennel seed|mustard seed|cumin seed|caraway|celery seed|anise|^fresh ginger|ginger$|ground ginger|garlic powder|onion powder|berbere|ras el hanout|herbes|lemon zest|lime zest|orange zest|zest$|cinnamon stick|whole spice|epazote|pandan|kombu|wakame|bonito|nori|liquid smoke|rose water|orange blossom|vinegar|lemon peel|orange peel|tajín|tajin)\b | 0
 
 // Nuts and seeds
 natural peanut butter|peanut butter|smooth peanut butter | 3399
 almond butter|cashew butter|sunflower seed butter | 2548
 tahini|sesame paste | 2593
 ^almond|sliced almond|slivered almond | 2534 | each=1.2
-cashew | 2546
+cashew | 2546 | each=1.5
 pecan | 2582 | each=2
 walnut | 2590
-pistachio | 2588
+pistachio | 2588 | each=0.7
 peanut | 3362
 pine nut|hazelnut|macadamia | 2582
 sesame seed | 2521
@@ -262,7 +262,7 @@ ground turkey | 815
 sliced roast turkey|deli turkey|turkey breast slice|smoked turkey|sliced turkey | 1172
 whole turkey|turkey leg|turkey thigh|cooked turkey|^turkey | 688
 ground lamb | 3639
-lamb chop|rack of lamb|lamb rib | 3451 | each=60
+lamb chop|rack of lamb|racks of lamb|lamb rib | 3451 | each=60
 lamb leg|lamb shoulder|leg of lamb|lamb shank|^lamb | 3432
 duck | 662 | each=150 use=0.7
 // Fish and seafood
@@ -363,7 +363,7 @@ cranberries, dried|dried cranberr|craisin | 5390
 cranberr | 1538
 blackberr|mixed berr|berry|berries | 1515
 cherr | 1531 | each=8
-raisin|currant|sultana | 1745
+raisin|currant|sultana|dried apricot|dried fig|prune | 1745 | each=0.5
 medjool|date$|dates|pitted date | 5401 | ml=0.6
 watermelon|cantaloupe|honeydew|melon | 1691 | each=2000
 rhubarb | 1748
@@ -400,3 +400,63 @@ chocolate syrup|fudge sauce|chocolate sauce | 2866
 matcha | 2910
 jicama | 2285 | each=400
 canned chili|chili with bean|chili con carne | 4963
+amaretti | 3822 | each=8
+rye flour | 4430
+guava | 1578 | each=55
+sugar cane|sugarcane | 0
+// Backlog: ingredients that left 47 dishes without estimates
+dolmade|stuffed grape lea | 4855 | each=35
+wheat bran | 1431
+tzatziki | 502163
+bruschetta topping | 2460
+toffee bit | 6233
+red bean paste|sweet bean paste | 3243 | use=0.6
+meringue nest | 4318 | each=15
+wheat squares cereal|shreddies | 1279
+shirataki | 0
+seven-layer dip | 3314
+seitan | 501814 | use=0.5
+corn square cereal|rice or corn square | 1242
+cannoli shell | 3968 | each=20
+queso dip | 101
+puffed wheat | 1278
+mincemeat | 3960
+pigs in a blanket | 1147 | each=20
+pancit canton | 4512
+pancake batter | 3931 | use=0.5
+tapenade | 1613
+mortadella | 502380
+mixed nut | 2577
+sub sandwich|mini sub | 4650 | each=120
+mashed potato|cooked potato | 2169
+laksa paste|curry paste|aj[ií] amarillo paste|aj[ií] panca paste|aj[ií] paste | 183 | use=0.5
+^kaya | 502015
+granulated sweetener | 0
+giardiniera | 2337
+lima bean | 2004
+meatball | 5541 | each=30
+acai | 1705
+^frosting|^icing$|store-bought frosting | 4318 | use=0.8
+tofu puff | 501799 | each=10
+french fr | 2505
+fava bean | 2023
+farro | 4441
+eggnog | 55
+dulce de leche | 502015
+dried (kashmiri|guajillo|ancho)|guajillo|ancho chil | 177 | each=5
+crispy fried onion | 2403
+corn flake | 1242
+cooked risotto | 4477
+chocolate shaving | 4373
+chocolate pudding | 4189
+protein powder | 502447
+chipotle | 5364 | each=10
+o cereal|cheerios | 1291
+candy cane | 4175 | each=12
+calamansi | 1587 | each=10
+black pudding | 1178 | each=40
+biscuit or baking mix|baking mix | 3931
+balsamic glaze | 6196
+baked vanilla or chocolate cake | 3793
+baked bean | 3247
+baba ghanoush | 2088 | use=1.3

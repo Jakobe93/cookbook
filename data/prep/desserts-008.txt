@@ -10,3 +10,113 @@ matcha-ice-cream | keeps 0 ; freezes ; window 9-336h @1-5: Make and freeze the i
 pumpkin-custard | keeps 3 ; ahead 1 @2: Fill the ramekins, cover and chill, then let them warm up before baking
 
 semolina-pudding | keeps 3
+
+scottish-tablet | keeps 14
+
+kaju-katli | keeps 7
+
+pasteli-greek-sesame-honey-bars | keeps 30 ; ahead 7 @1-6: Make the bars and store in a tin
+
+chocolate-salami | keeps 6 ; freezes 1 ; window 3-72h @1-5: Make the log and chill
+
+peach-slump | keeps 2
+
+stuffed-baked-peaches-pesche-ripiene | keeps 1 ; ahead 1 @2-3: Fill the peaches and chill
+
+honey-roasted-plums | keeps 3
+
+dried-fruit-compote | keeps 7 ; ahead 5 @1-3: Make the compote and chill
+
+conchas-mexican-sweet-bread | keeps 3 ; freezes 3 ; ahead 1 @1-2: Make the dough and let it rise overnight in the fridge, then let it warm up and finish rising before shaping
+
+semlor-swedish-cream-buns | keeps 1 ; ahead 1 @1-4: Bake the buns and keep them airtight at room temperature, then fill on the day
+
+lussekatter-swedish-saffron-buns | keeps 3 ; freezes 3
+
+chrusciki-polish-angel-wings | keeps 5 ; ahead 1 @1-2: Make the dough, wrap and chill, then let it warm up 1 hour before rolling
+
+oliebollen-dutch-doughnuts | keeps 1 ; freezes 3 ; ahead 1 @1-2: Make the batter and chill it overnight instead of rising, then let it warm up before frying
+
+cream-horns | keeps 1 ; ahead 3 @1-3: Bake the shells and keep them covered in a cool, dry place
+
+portuguese-sweet-bread-massa-sovada | keeps 3 ; freezes
+
+mexican-bunuelos | keeps 3
+
+flapjacks | keeps 5 ; freezes 3
+
+fifteens | keeps 7 ; freezes 3 ; window 4-48h @1-4: Make the log and chill
+
+peanut-butter-swirl-brownies | keeps 3 ; freezes 3
+
+chocolate-orange-brownies | keeps 5 ; freezes 3 ; window 2-48h @1-5: Bake the brownies and chill
+
+maple-pecan-blondies | keeps 3 ; freezes 2
+
+peach-crumb-bars | keeps 5 ; freezes 3 ; window 2-48h @1-5: Bake the bars and chill
+
+raspberry-coconut-squares | keeps 7 ; freezes 3
+
+lemon-coconut-slice | keeps 7 ; freezes 2 ; window 3-48h @1-5: Make the slice and chill
+
+wacky-cake-depression-cake | keeps 4 ; freezes
+
+lazy-daisy-oatmeal-cake | keeps 4 ; freezes
+
+tarta-de-santiago-spanish-almond-cake | keeps 3 ; freezes 3
+
+torta-caprese-chocolate-almond-cake | keeps 3 ; freezes
+
+castella-japanese-honey-sponge-cake | keeps 4 ; freezes ; window 12-36h @1-5: Bake the cake and wrap it to rest
+
+madeira-cake | keeps 5 ; freezes
+
+brazilian-carrot-cake-bolo-de-cenoura | keeps 3 ; freezes 2
+
+chocolate-bundt-cake | keeps 4 ; freezes 3
+
+muhallebi-rose-water-milk-pudding | keeps 2 ; window 2-48h @1-3: Make the puddings and chill
+
+colombian-natilla | keeps 3 ; window 2-24h @1-4: Make the natilla and let it set
+
+black-sesame-pudding | keeps 3 ; window 4-48h @1-6: Make the puddings and chill
+
+eve-s-pudding | keeps 3 ; freezes
+
+coffee-granita | keeps 0 ; window 4-72h @1-4: Make and freeze the granita
+
+watermelon-paletas | keeps 0 ; freezes 1 ; window 6-720h @1-4: Make and freeze the pops
+
+chocolate-semifreddo | keeps 0 ; freezes ; window 6-336h @1-5: Make and freeze the semifreddo
+
+peach-frozen-yogurt | keeps 0 ; window 1-168h @2-6: Make and freeze the frozen yogurt
+
+pizzelle | keeps 7 ; freezes 1
+
+cuccidati-sicilian-fig-cookies | keeps 7 ; freezes 3 ; ahead 2 @1-3: Make the dough and filling and chill
+
+lebkuchen | keeps 21 ; freezes ; ahead 3 @1-6: Bake and glaze, then keep in a tin to soften and mellow for 2 to 3 days
+
+zimtsterne-german-cinnamon-stars | keeps 14 ; freezes 2
+
+maamoul | keeps 14 ; freezes 2
+
+melomakarona-greek-honey-cookies | keeps 5
+
+nankhatai | keeps 14
+
+chokladsnittar-swedish-chocolate-slices | keeps 5 ; freezes 3
+
+apple-hand-pies | keeps 5 ; freezes 3 ; ahead 2 @2: Make the filling and refrigerate it
+
+peach-galette | keeps 2 ; window 0.5-24h @1-4: Assemble the galette and refrigerate it unbaked
+
+torta-della-nonna | keeps 3 ; ahead 2 @2: Make the pastry cream and chill it
+
+jam-crostata-crostata-di-marmellata | keeps 3 ; ahead 1 @1-2: Make the pastry and chill it
+
+english-custard-tart | keeps 2 ; ahead 1 @1: Make the pastry and chill it in the tin
+
+lemon-icebox-pie | keeps 3 ; window 4-24h @1-4: Make the pie and chill it before topping
+
+grasshopper-pie | keeps 3 ; window 4-24h @1-4: Make the pie and chill it before topping

@@ -19,7 +19,7 @@ const REVIEWED = new Set(['chickpea-noodle-soup', 'taco-pasta-salad', 'sopa-de-f
   // 46°C is the warm milk for the yeast, not the oven.
   'grissini-italian-breadsticks',
   // Salt for the glass rim, mostly left on the plate.
-  'virgin-margarita']);
+  'virgin-margarita', 'build-your-own-nacho-bar', 'game-day-snack-stadium']);
 const flag = (id, kind, msg) => REVIEWED.has(id) || out.push({ id, kind, msg });
 
 const toCups = (a, u) => ({ cup: a, ml: a / 250, l: a * 4, tbsp: a / 16, tsp: a / 48, g: a / 200 }[u]);

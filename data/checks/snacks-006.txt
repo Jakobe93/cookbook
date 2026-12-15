@@ -263,3 +263,118 @@ src Brown Eyed Baker | https://www.browneyedbaker.com/cheesy-chili-dip/
 src The Kitchen Magpie | https://www.thekitchenmagpie.com/chili-cheese-dip/
 ok  Follows Brown Eyed Baker (8 oz cream cheese spread in a 9-inch pie plate, one 15 oz can chili with beans, 8 oz sharp cheddar, baked at 190°C about 15 minutes until bubbling); 250 g is the Canadian cream cheese brick
 ok  The Kitchen Magpie uses the same cream cheese and can of chili with 2 cups Tex-Mex cheese, baked covered 20-25 minutes then 5 uncovered at 175°C, keeps 4 days and does not freeze; our 15-20 minutes sits between the two
+
+# southern-cheese-straws
+src Melissa's Southern Style Kitchen | https://www.melissassouthernstylekitchen.com/cheese-straws-recipe/
+src House of Nash Eats | https://houseofnasheats.com/cheese-straws/
+ok  Amounts and method follow Melissa's (3 cups finely grated sharp cheddar brought to room temperature, 3/4 cup butter beaten 10-15 minutes, 2 1/4 cups flour, 1/2 tsp each salt, cayenne, smoked paprika, garlic and onion powder; piped with a star disc, cut 3 inches, 350°F for 10-12 minutes; keeps a week, freezes 2 months)
+ok  House of Nash Eats uses 1 lb cheese, 1 cup salted butter and only 2 cups flour at 350°F for 12-14 minutes, and its reviewers report the straws spreading; we keep Melissa's higher flour ratio for that reason
+
+# swedish-rye-crispbread-knackebrod
+src True North Kitchen | https://true-north-kitchen.com/rye-and-oat-crispbread/
+src Girl Versus Dough | https://www.girlversusdough.com/swedish-knackebrod/
+ok  Amounts and method follow True North Kitchen (1 cup each dark rye and all-purpose flour, 1/2 cup oats, 1/2 tsp salt, 1 tsp sugar, 2 tsp instant yeast, 3/4 cup milk, 2 tbsp melted butter plus more for brushing; risen 1 hour, 6 very thin rounds with a centre hole, 190°C for 12-15 minutes; keeps about 2 weeks)
+ok  Girl Versus Dough uses 2 cups rye and 1/4 cup all-purpose flour with the same 2 tsp yeast and 3/4 cup milk, rested 1 hour, rolled very thin, brushed with butter and flaky salt and baked at 175°C for 12-15 minutes, adding 2-3 minutes if still pale; keeps 2 weeks
+
+# jalapeno-cheddar-scones
+src Smitten Kitchen | https://smittenkitchen.com/2009/10/jalapeo-cheddar-scones/
+src Knead Some Sweets | https://www.kneadsomesweets.com/jalapeno-cheddar-scones/
+ok  Amounts and method follow Smitten Kitchen (2 cups flour, 1 tbsp baking powder, 1 tsp salt, 1 stick butter with 1/2 tbsp used to soften 2 small jalapeños, 1/4 lb diced sharp cheddar, 1/2 cup heavy cream, 2 eggs in the dough and 1 for the wash; 8 wedges at 400°F about 25 minutes; freeze unbaked and bake from frozen)
+ok  Knead Some Sweets uses 2 1/2 cups flour, the same 1 tbsp baking powder, 3/4 cup butter, 1/4 cup raw jalapeños, 1 1/4 cups cheddar, buttermilk and 1 egg, cut in wedges and baked at 400°F for 17-20 minutes; we give 20-25 minutes, between the two
+
+# lavash-crackers
+src Brown Eyed Baker | https://www.browneyedbaker.com/daring-bakers-late-lavash-crackers/
+src Recipe Girl | https://www.recipegirl.com/lavash-crackers/
+ok  Amounts and method follow Brown Eyed Baker (1 1/2 cups bread flour, 1/2 tsp each salt and instant yeast, 1 tbsp each honey and oil, 1/3-1/2 cup water; kneaded 10 minutes, risen 90 minutes or overnight in the fridge, rolled 15 x 12 inches, misted and seeded, 350°F for 15-20 minutes)
+ok  Recipe Girl uses the same flour, yeast, salt and oil with 1 tbsp sugar for the honey and up to 1/2 cup plus 2 tbsp water, same rise and 350°F oven, baked 10-15 minutes
+ok  Neither source gives a storage time; we say a week airtight, as for other crisp crackers
+
+# masala-peanuts
+src Hebbar's Kitchen | https://hebbarskitchen.com/peanut-masala-recipe-masala-groundnut/
+src Veg Recipes of India | https://www.vegrecipesofindia.com/?p=436693
+ok  Amounts and method follow Hebbar's Kitchen (2 cups/350 g skinned peanuts, 1/2 cup besan, 2 tbsp each rice flour and corn flour, 1/4 tsp turmeric, 1 tsp Kashmiri chili, 1/2 tsp ginger garlic paste, 1/2 tsp salt, 2 tsp oil, 3-5 tbsp water, rested 5 minutes then tossed with 1 tsp rice flour, fried on low-medium until the foaming stops; keeps about a month)
+ok  Veg Recipes of India coats 160 g peanuts with 30 g besan and 20 g rice flour plus spices, fries on low to medium-low until golden and the bubbling slows, seasons hot with chaat masala, and keeps 2-3 weeks; neither gives an oil temperature, so we give 160°C to match their low flame and keep their test-peanut check
+ok  Gluten-free only with gluten-free chaat masala (many contain hing cut with wheat), so we name it in the ingredient
+
+# homemade-corn-chips
+src Food52 | https://food52.com/recipes/49652-homemade-corn-chips
+src The Splendid Table | https://splendidtable.org/recipes/corn-chip-strips
+ok  Amounts and method follow Food52 (1 cup masa harina, 2 tbsp oil, 1 tsp salt, 3/4 cup hot water; rolled 1/8 inch between parchment, cut 1/2 x 1 inch, fried a dozen at a time at 350°F and salted generously while hot)
+ok  Food52 fries 30-40 seconds until puffed; The Splendid Table (1 cup masa, 2 tbsp oil, 1/2 cup water, 1/2 tsp salt, rolled just under 1/4 inch) fries at 350°F about 1 minute until light golden, so we give 45-60 seconds for our thinner pieces
+ok  Neither gives a storage time; The Splendid Table re-crisps day-old chips 5 minutes in a 175°C oven, so we say they keep a few days airtight
+
+# gebrannte-mandeln-german-candied-almonds
+src Tara's Multicultural Table | https://tarasmulticulturaltable.com/gebrannte-mandeln-german-candied-almonds/
+src The Daring Gourmet | https://www.daringgourmet.com/gebrannte-mandeln-german-candied-almonds/
+ok  Amounts and method follow Tara's (3/4 cup sugar, 1 tbsp vanilla sugar, 1-1 1/2 tsp cinnamon, 1/4 tsp salt, 1/3 cup water, 8 oz raw almonds on medium until powdery, medium-low until melted, then 1/4 cup more sugar until shiny; cast iron, not non-stick; keeps up to 2 weeks); we use 1 tsp vanilla extract in place of the vanilla sugar, as The Daring Gourmet does
+ok  The Daring Gourmet uses 2 cups sugar, 1 cup water, 2 tsp vanilla, 1 1/2 tsp cinnamon and 1/4 tsp salt for 2 1/2 cups almonds, stirred 20-25 minutes through the same powdery stage, then turned down to medium until the sugar remelts; keeps 2 weeks
+
+# baked-parsnip-chips
+src Detoxinista | https://detoxinista.com/crispy-parsnip-chips
+src It's a Veg World After All | https://itsavegworldafterall.com/baked-parsnip-chips/
+ok  Method follows Detoxinista (1 large parsnip with 1 tbsp olive oil and 1/4 tsp salt, sliced paper-thin, 350°F for 15 minutes, browned pieces removed, flipped, then 5 more minutes or longer; cooled on the pan to crisp); we double it
+ok  It's a Veg World After All uses 4 cups sliced parsnips with 2 tbsp oil at 350°F for 20-25 minutes, pulling small chips as they finish, and keeps them 1-2 days at room temperature, as we say
+
+# garlic-parmesan-wings
+src The Forked Spoon | https://theforkedspoon.com/garlic-parmesan-wings
+src Well Plated | https://www.wellplated.com/garlic-parmesan-wings/
+ok  Amounts follow The Forked Spoon (3 lb wings, 1 tbsp baking powder with garlic powder, onion powder, paprika, salt and pepper; baked on a rack at 400°F 40-50 minutes, turned halfway, then broiled 3-4 minutes; sauce of 5 garlic cloves in 1 tbsp oil, 5 tbsp butter, 1/3 cup Parmesan and 2 tbsp parsley); Well Plated also bakes at 400°F (about 30 minutes for 1 lb) and uses the same ratio of 1/4 cup butter and 1/4 cup Parmesan per pound, without the baking powder
+fix Cooked to 74°C, Health Canada's temperature for chicken pieces; The Forked Spoon gives 175°F, which is above it, so the step says "at least 74°C"
+
+# lemon-pepper-wings
+src Jo Cooks | https://www.jocooks.com/recipes/lemon-pepper-wings/
+src Well Plated | https://www.wellplated.com/lemon-pepper-wings/
+ok  Amounts follow Jo Cooks (4 lb wings, 2 tbsp baking powder and 1/2 tsp salt, 425°F 40-45 minutes turned once, tossed in 6 tbsp melted butter with 2 tbsp lemon pepper); Well Plated uses 3 1/2 tsp lemon pepper and 2 tbsp butter for 2 lb at 450°F, then broiled
+ok  The 2 tbsp of fresh lemon juice in the butter comes from Well Plated (2 tbsp for 2 lb); Jo Cooks only serves lemon wedges
+fix Cooked to 74°C, Health Canada's temperature for chicken pieces, since Jo Cooks gives no temperature
+
+# french-dip-sliders
+src Natasha's Kitchen | https://natashaskitchen.com/french-dip-sliders-recipe/
+src Taste of Home | https://www.tasteofhome.com/recipes/french-dip-sliders/print/
+ok  Sliders follow Natasha's Kitchen (16 rolls, 1/4 cup mayo, 1 lb roast beef, 9 slices provolone, onions browned in oil and 2 tbsp butter with 1/4 tsp sugar, tops brushed with 2 tbsp melted butter and sesame seeds, 350°F 12-15 minutes); Taste of Home also bakes at 350°F, about 20 minutes covered and uncovered
+ok  Natasha's makes the jus from a packet mix and 3 cups water; the jus here is Taste of Home's from-scratch version (shallots and garlic, 3 cups beef broth, reduced by half and strained), simmered in the onion pan to pick up its browned bits
+ok  Taste of Home adds 2 tbsp red wine to its jus; left out, since the reduced broth works without it
+
+# italian-sliders
+src Chelsea's Messy Apron | https://chelseasmessyapron.com/hot-italian-sliders
+src Amanda's Cookin' | https://amandascookin.com/italian-sliders/
+ok  Amounts and method follow Chelsea's Messy Apron (12 rolls, 12 provolone slices split top and bottom, 5 oz ham, 2 oz each salami and pepperoni, 8 oz roasted peppers; 8 tbsp butter with dried onion, garlic powder and herbs; 350°F 10 minutes open, then 20 covered and 5-10 uncovered); Amanda's Cookin' uses the same three meats, provolone and roasted peppers with an Italian-seasoned butter, baked 20 minutes at 350°F
+ok  Amanda's Cookin' also adds sliced pepperoncini; left out to follow the base recipe
+
+# spinach-artichoke-pinwheels
+src Taste of Home | https://www.tasteofhome.com/recipes/artichoke-spinach-pinwheels/
+src Food Network | https://www.foodnetwork.com/recipes/puff-pastry-spinach-artichoke-pinwheels-2529985
+ok  Amounts follow Taste of Home (14 oz artichokes, 10 oz spinach, 1/2 cup each Parmesan and mayonnaise, 1/2 tsp each onion powder, garlic powder and pepper, a 17.3 oz package of puff pastry; frozen 30 minutes, 24 slices baked at 400°F 18-22 minutes, or 20-24 from frozen)
+ok  Food Network uses the same roll, freeze 30-60 minutes and slice method with a much heavier filling (1 1/2 cups mayonnaise, pecorino) on one sheet, baked longer at 350°F; Taste of Home's lighter filling and hotter oven were kept
+
+# mushroom-crostini
+src Inspired Taste | https://inspiredtaste.net/9665/creamy-mushroom-crostini-recipe/itr_print
+src Appetizer Addiction | https://appetizeraddiction.com/wprm_print/mushroom-crostini
+ok  Amounts follow Inspired Taste (8 oz mushrooms browned undisturbed in 1 tbsp oil, then 1 tbsp butter, 1 garlic clove, 2 tsp thyme and 1 tbsp lemon zest, juice of half a lemon; 6 oz mascarpone or cream cheese; bread toasted at 350°F about 5 minutes)
+ok  Appetizer Addiction uses 11 oz mushrooms sautéed about 9 minutes with garlic, butter and dried herbs over goat cheese on 24 toasts baked at 400°F about 10 minutes; the toasting time here is the 5-8 minute middle of the two
+
+# pizza-monkey-bread
+src Brown Eyed Baker | https://www.browneyedbaker.com/?p=33593
+src Spicy Southern Kitchen | https://spicysouthernkitchen.com/?p=12637
+ok  Bread follows Brown Eyed Baker (1 lb dough in 64 balls dipped in 1/4 cup oil and tossed with 8 oz pepperoni, 4 oz each mozzarella and provolone, 3/4 cup Parmesan and 1/2 tsp oregano; risen 45-60 minutes in a warm spot, baked at 400°F about 30 minutes, cooled 5 minutes); Spicy Southern Kitchen builds the same Bundt-pan ring from refrigerated doughs at 350°F for 40 minutes, cooled 10
+ok  Brown Eyed Baker's sauce is halved here (one 398 ml can instead of 28 oz, 1 tbsp butter, 2 tbsp grated onion, 1/4 tsp salt, 1 garlic clove, 1 tbsp basil, 1/2 tbsp oil), simmered about 15 minutes instead of 25-30; its 1/4 tsp oregano was kept whole
+
+# chicken-bacon-ranch-crescent-ring
+src Grits and Pinecones | https://www.gritsandpinecones.com/chicken-bacon-ranch-crescent-ring/
+src Melissa's Southern Style Kitchen | https://www.melissassouthernstylekitchen.com/chicken-bacon-ranch-crescent-ring/
+ok  Amounts follow Grits and Pinecones (3 cups chicken, 8 slices bacon with 6 in the filling, 6 tbsp cream cheese, 2 cups cheddar or Colby Jack split filling and top, 1/2 cup ranch, 1 tsp garlic powder, 2 tbsp green onions, 2 cans crescent dough; 375°F 20-25 minutes, rested 5); Melissa's uses the same ring shape at 350°F for 25-30 minutes and chills its filling ahead, which the make-ahead tag follows
+fix Filling heated to 74°C, Health Canada's temperature for reheating cooked chicken, since neither source gives one
+
+# chicken-yakitori-negima
+src Just One Cookbook | https://www.justonecookbook.com/yakitori
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/yakitori.html
+ok  Follows Just One Cookbook (1 lb chicken thighs, green onion, 1/2 cup each soy sauce and mirin, 1/4 cup water, simmered about 30 minutes to a third; 12 skewers; broiled on high 20 cm from the element for 6, then 3 to 4, then 1 to 2 minutes, basting at each turn). Once Upon a Chef broils 5 minutes a side then 1 to 2 minutes more per side with basting, the same total
+ok  Both sources add sake to the tare; we leave it out and use water in its place (1/2 cup instead of 1/4 cup), with sugar raised from Just One Cookbook's 2 tsp to 1 tbsp to make up its sweetness (Once Upon a Chef uses 6 tbsp). Mirin stays, since the tare needs it and it simmers 30 minutes
+fix Chicken cooked to 74°C, Health Canada's temperature for poultry, and serving tare set aside before basting (as Once Upon a Chef does) so it never touches the brush used on raw chicken
+
+# thai-fish-cakes-tod-mun-pla
+src Hot Thai Kitchen | https://hot-thai-kitchen.com/fish-cakes
+src Rasa Malaysia | https://rasamalaysia.com/thai-fish-cake-tod-mun-pla-recipe/
+ok  Follows Hot Thai Kitchen (350 g fish, 2 to 3 tbsp red curry paste, 1 egg yolk, 1 tsp sugar, 1/2 cup long beans, 1/3 cup basil, 5 lime leaves, fish sauce to taste; pan-fried about 2 minutes a side; sauce of 3 garlic cloves, a large red chili, 1/2 cup sugar, 1/2 tsp salt, 1/3 cup vinegar and 3 tbsp water simmered 3 to 5 minutes, about 18 cakes)
+ok  Rasa Malaysia uses 2 tbsp curry paste and half an egg for 230 g fish paste with snake beans and lime leaves, deep-fried at 175°C; our 2 1/2 tbsp for 350 g sits between the two
+fix Fish cooked to 70°C, Health Canada's temperature for fish, since neither source gives one
