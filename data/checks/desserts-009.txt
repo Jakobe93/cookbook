@@ -352,3 +352,28 @@ src Seasons and Suppers | https://www.seasonsandsuppers.ca/rhubarb-sour-cream-ca
 src Land O'Lakes | https://www.landolakes.com/recipe/9211/rhubarb-sour-cream-crumb-cake
 ok  Amounts follow Seasons and Suppers (2 1/3 cups flour, 1 tbsp baking powder, 4 tbsp butter, 1 1/2 cups brown sugar, 1 egg, 1 cup sour cream, 4 cups rhubarb; 23-25 cm pan at 175°C for 60-70 minutes; keeps 2-3 days, freezes 3 months)
 ok  Land O'Lakes bakes 3 cups rhubarb in a sour cream batter (3 cups flour, 3/4 cup butter, 3 eggs, 1 cup sour cream) under a cinnamon crumb in a 23 x 33 cm pan at 175°C for 45-55 minutes, tested with a toothpick in the centre
+
+# lemon-poppy-seed-icebox-cookies
+src Oh My Sugar High | https://ohmysugarhigh.com/slice-and-bake-lemon-poppy-seed-cookies/
+src Rachel Cooks | https://www.rachelcooks.com/slice-bake-cream-cheese-lemon-poppy-seed-cookies/
+ok  Amounts follow the Oh My Sugar High page (3/4 cup butter, 1 cup sugar, 1 egg, 2 1/2 cups flour, 1/4 cup poppy seeds, 1 tbsp zest, chilled about 3 hours, sliced 1/3 inch, baked 8 to 12 minutes at 175°C/350°F for about 4 dozen)
+ok  Rachel Cooks adds cream cheese (4 cups flour, 2 cups butter, 4 tbsp poppy seeds, also 175°C/350°F) and bakes thinner 1/4 inch slices 16 to 18 minutes; the 10 to 12 minute bake here is for the 1/3 inch slices from the base recipe, so watch for golden edges rather than the clock
+
+# espresso-chocolate-chunk-cookies
+src Tastes of Lizzy T | https://www.tastesoflizzyt.com/wprm_print/mocha-chocolate-chip-cookies
+src The Cookie Rookie | https://www.thecookierookie.com/wprm_print/mocha-cookies-recipe
+fix Salt: Lizzy T uses salted butter plus 1 tsp salt and Cookie Rookie only 1/8 tsp, so this uses unsalted butter with 3/4 tsp salt to avoid an over-salted dough
+ok  Base follows Lizzy T (1 cup butter, 3/4 cup each sugar, 2 eggs, 2 1/2 cups flour, 2 tbsp espresso powder, 1 tsp baking soda, 1/4 tsp cinnamon, 2 cups dark chocolate chunks, chilled 30 minutes, 175°C/350°F for 10 to 11 minutes for 27 cookies); the optional chocolate-covered coffee bean topping is left out
+ok  Cookie Rookie uses liquid espresso, cocoa and 1 hour chill, baking at 200°C (400°F) for 8 to 10 minutes; that oven temperature is hotter than the base recipe and every other source here, so 175°C (350°F) is used
+
+# pistachio-chocolate-chip-cookies
+src Crazy for Crust | https://www.crazyforcrust.com/pistachio-cookies/
+src The Recipe Critic | https://therecipecritic.com/pistachio-cookies/
+ok  Follows Crazy for Crust (1 1/2 cups flour, 1/2 cup butter, 1/2 cup each sugar, 1 egg, 1 1/2 cups pistachios with 1 cup ground to a paste, 1 cup chocolate chips, 175°C/350°F for 10 to 14 minutes, 24 cookies)
+ok  The Recipe Critic is a lighter version (1 cup flour, 1 cup ground pistachios plus 1/2 cup chopped, 1/2 cup sugar, cornstarch and baking powder, 10 to 11 minutes at 175°C/350°F, 18 cookies); oven temperature and bake time match
+
+# chocolate-hazelnut-stuffed-cookies
+src RecipeTin Eats | https://www.recipetineats.com/nutella-stuffed-cookies/
+src King Arthur Baking | https://kingarthurbaking.com/recipes/salty-sweet-nutella-stuffed-cookies-recipe
+ok  Follows RecipeTin Eats (10 heaped tbsp spread frozen into discs, 1 1/3 cups flour, 120 g melted butter, 2/3 cup brown sugar, 1 egg, 1 tsp honey, chilled 1 1/2 hours, baked 12 to 13 minutes at 180°C/350°F, makes 10 large cookies)
+ok  King Arthur uses a different dough (1 cup of the spread, 1 cup flour, 1 egg) but also stuffs frozen balls of the spread and bakes at 175°C/350°F for 8 to 10 minutes for smaller cookies; the freezing and 350°F oven match

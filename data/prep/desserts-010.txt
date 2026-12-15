@@ -1,0 +1,8 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+brown-butter-sugar-cookies | keeps 5 ; freezes 3
+
+cinnamon-roll-cookies | keeps 5 ; freezes 3 ; window 2-48h @1-3: Make the logs and chill
+
+gluten-free-chocolate-chip-cookies | keeps 4 ; freezes 3 ; window 2-48h @1-2: Make the dough and chill
+
+vegan-peanut-butter-cookies | keeps 5 ; freezes 3

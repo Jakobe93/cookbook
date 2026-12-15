@@ -101,7 +101,7 @@ american cheese|processed cheese|cheese sauce|nacho cheese|velveeta | 51
 ice cream|gelato | 4163
 whipped cream|whipped topping|cool whip | 54
 // Grains, flour and bread
-all-purpose flour|^flour$|plain flour|^white flour | 4484
+all-purpose flour|^flour$|plain flour|^white flour|gluten-free (measure-for-measure |all-purpose |1:1 )?flour|gluten-free flour blend | 4484
 bread flour|pizza flour|00 flour|tipo 00 | 4445
 cake flour|pastry flour | 4446
 whole wheat flour|whole-wheat flour|buckwheat flour | 4500
@@ -202,7 +202,7 @@ walnut | 2590
 pistachio | 2588 | each=0.7
 peanut | 3362
 pine nut|hazelnut|macadamia | 2582
-sesame seed | 2521
+sesame seed|poppy seed | 2521
 pumpkin seed|pepita | 2516
 sunflower seed | 2526 | ml=0.59
 chia seed|^chia | 2511

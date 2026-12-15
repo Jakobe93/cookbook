@@ -1,0 +1,24 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# brown-butter-sugar-cookies
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/brown-butter-sugar-cookies/
+src The Recipe Critic | https://therecipecritic.com/browned-butter-sugar-cookies
+ok  Follows Sally's (1 cup butter browned 5 to 8 minutes, 2 cups plus 2 tbsp flour, 1 tsp baking soda, 3/4 cup each sugar, 1 egg, 2 tsp vanilla, 1-tablespoon balls, chilled 30 minutes, 12 to 13 minutes at 175°C/350°F, 36 cookies; 2 1/8 cups is the same as 2 cups plus 2 tbsp)
+ok  The Recipe Critic makes bigger cookies (2 1/2 tbsp each, 24 total) with an extra yolk, cornstarch and baking powder in 2 1/4 cups flour; browning time, 175°C/350°F and 11 to 13 minute bake match
+
+# cinnamon-roll-cookies
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/cinnamon-roll-cookies/
+src Preppy Kitchen | https://preppykitchen.com/cinnamon-roll-cookies/
+ok  Follows Sally's (2 1/4 cups flour, 1/2 tsp baking powder, 3/4 cup butter, 3/4 cup sugar, 1 egg, 2 tsp vanilla; filling 2 tbsp butter, 1/4 cup sugar, 1 tbsp cinnamon; icing 1 cup icing sugar, 3 tbsp milk, 1/2 tsp vanilla; chilled 2 hours, 1/2 inch slices, 10 to 11 minutes at 175°C/350°F, about 36 cookies)
+ok  Preppy Kitchen uses a bigger dough (3 cups flour, 1 cup butter, 2 eggs, brown sugar filling) cut into 24 cookies and baked 10 to 12 minutes at 175°C/350°F; chill time, slice thickness and oven match
+
+# gluten-free-chocolate-chip-cookies
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/gluten-free-chocolate-chip-cookies.html
+src Gluten-Free on a Shoestring | https://glutenfreeonashoestring.com/gluten-free-chocolate-chip-cookies/comment-page-4
+ok  Follows Once Upon a Chef (2 3/4 cups measure-for-measure flour, 1 1/2 tsp baking powder, 1 tsp baking soda, 1 cup butter, 3/4 cup each sugar, 2 eggs, 2 tbsp water, 1 1/3 cups chips, chilled, 175°C/350°F for 13 to 15 minutes); a blend that already has xanthan gum is needed
+ok  Gluten-Free on a Shoestring uses a different blend (2 1/4 cups plus xanthan gum, 1 tsp baking soda, less butter) and bakes 12 minutes at 175°C/350°F, resting the dough; temperature and baking soda amount match. Once Upon a Chef lists 40 cookies; 36 is used here with 35 g balls, about 1 1/2 inches
+
+# vegan-peanut-butter-cookies
+src Love and Lemons | https://www.loveandlemons.com/vegan-peanut-butter-cookies/
+src Taste of Home | https://www.tasteofhome.com/recipes/vegan-peanut-butter-cookies/
+ok  Follows Love and Lemons (1 tbsp ground flax with 3 tbsp water, 1 1/2 cups flour, 1/2 cup coconut oil, 1/2 cup each sugar, 3/4 cup peanut butter, 1 tsp vanilla, chilled 30 minutes, 175°C/350°F for 12 to 13 minutes, 20 cookies)
+ok  Taste of Home uses 1 cup peanut butter, 1 cup flour and almond milk instead of oil and flax, baking tablespoon balls 8 to 10 minutes at 175°C/350°F; the oven temperature, 1/2 tsp baking soda and fork crisscross match; its smaller cookies bake faster
