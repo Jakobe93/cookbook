@@ -171,3 +171,55 @@ src Striped Spatula | https://stripedspatula.com/cardamom-honey-milk
 src Florida Milk | https://www.floridamilk.com/in-the-kitchen/recipes/beverages/cardamom-cinnamon-and-honey-moon-milk.stml
 ok  Method follows Striped Spatula (4 cups milk, 1 cinnamon stick, 4-8 lightly crushed cardamom pods and 2-3 tbsp honey warmed to bubbles at the edge without boiling, steeped 10-30 minutes and strained; serves 4; keeps 2-3 days)
 ok  Florida Milk heats 1 cup milk with 1/4 tsp each ground cardamom and cinnamon until steaming and stirs in 1 tbsp honey per serving, so our 3 tbsp for 4 cups sits just under it
+
+# virgin-mai-tai
+src A Grateful Meal | https://agratefulmeal.com/mai-tai-mocktail/
+src Mindful Mocktail | https://mindfulmocktail.com/virgin-mai-tai-mocktail/
+ok  A Grateful Meal makes 8 with 1 1/2 cups each of orange and pineapple juice, 1/2 cup each of lime juice, orgeat and spiced simple syrup; ours is that batch halved for 4
+ok  Mindful Mocktail uses 3/4 oz orange, 1 oz pineapple, 3/4 oz lime and 1/2 oz orgeat per glass plus 1 1/2 oz non-alcoholic rum, which we leave out entirely, as it is a spirit substitute; its juice ratios are close to ours
+fix Replaced A Grateful Meal's 1/4 cup spiced simple syrup with 2 tbsp sugar and a pinch of cinnamon stirred into the juice (the same sugar as a 1:1 syrup), so nobody has to buy or make a spiced syrup
+
+# blue-hawaiian-mocktail
+src Mindful Mocktail | https://mindfulmocktail.com/blue-hawaii-mocktail/
+src The Social Sipper | https://thesocialsipper.com/blue-hawaiian-mocktail/
+ok  Mindful Mocktail uses per glass 1/2 oz non-alcoholic blue curaçao syrup, 1 oz lime, 2 oz pineapple juice, 2 oz coconut water and 1 tbsp coconut milk or cream of coconut; ours is that scaled to 4 (1/4 cup syrup, 1/4 cup cream of coconut, 1 cup pineapple) with slightly less lime and coconut water
+ok  The Social Sipper uses 1 1/2 oz pineapple, 1 oz orange, 1/2 oz cream of coconut and 3/4 oz lime per glass, topped with sparkling water; we take the sparkling top and the lime amount between the two sources
+fix Left out the optional non-alcoholic rum in Mindful Mocktail. The blue syrup is the non-alcoholic flavoured syrup sold with coffee and drink syrups, not the liqueur; check the label says non-alcoholic
+
+# sparkling-watermelon-cooler
+src Inquiring Chef | https://inquiringchef.com/?p=18584
+src Maebells | https://www.maebells.com/sparkling-watermelon-cucumber-coolers
+ok  Inquiring Chef uses 10 cups seedless watermelon cubes, 2 tbsp lime juice, 2 tbsp sugar, 1/2 cup mint leaves and 3 cups sparkling water for 6, with the cubes frozen about an hour; ours matches
+ok  Maebells uses 2 cups strained watermelon juice (from 4 cups of cubes) per 12 oz can of ginger ale or lemon-lime soda, so its drink is a little thinner and sweeter; ours is the thicker, unstrained purée version from Inquiring Chef
+fix Left out Blue Jean Chef's sparkling watermelon cooler as a source, since it is made with vodka and prosecco
+
+# virgin-hurricane
+src Savor the Flavour | https://savortheflavour.com/hurricane-mocktail/
+src Taste of Home | https://www.tasteofhome.com/recipes/virgin-hurricanes/
+ok  Savor the Flavour makes 8 cups from 3 cups passion fruit juice, 1 1/2 cups each orange and pineapple juice, 3/4 cup each lime juice, simple syrup and grenadine, topped with lemon-lime soda; ours is that scaled to two-thirds (2 cups, 1 cup, 1 cup, 1/2 cup lime, 1/2 cup grenadine)
+ok  Taste of Home uses 2 cups passion fruit, 1 cup each pineapple and orange, 3/4 cup lemon juice and 2 cups carbonated water for 9 servings with no added sweetener; we take the middle on sweetness (3 tbsp sugar in place of 3/4 cup simple syrup) and use 2 cups of soda
+fix Left out the 1 tsp rum extract in Savor the Flavour because it contains alcohol. Passion fruit juice can be hard to find; look for it in the juice or international aisle
+
+# pink-lemonade
+src The Busy Baker | https://thebusybaker.ca/pink-lemonade
+src Sugar Spun Run | https://sugarspunrun.com/pink-lemonade/
+ok  The Busy Baker uses 1 1/2 cups lemon juice, 1 cup simple syrup, 6 cups water and 1 to 2 tsp grenadine for the colour; Sugar Spun Run uses 1 cup lemon juice, 1 cup sugar, 6 cups water and 1/4 cup 100% cranberry juice for the colour
+ok  Ours takes the middle on lemon juice (1 1/4 cups) and sugar (3/4 cup, made into about 1 cup of syrup), with grenadine for colour as in The Busy Baker; both say it keeps about 3 to 5 days chilled, so we say 3
+
+# rosemary-lemonade
+src The View from Great Island | https://theviewfromgreatisland.com/rosemary-lemonade/
+src Life Made Delicious | https://lmld.org/rosemary-lemonade/
+ok  The View from Great Island makes a syrup from 2 cups sugar, 2 cups water and 6 rosemary sprigs (simmered 5 minutes, cooled and strained), then mixes 1 cup lemon juice, 1 quart water and 1/2 to 3/4 cup syrup, chilled; Life Made Delicious uses 1 cup lemon juice, 4 cups water and a syrup of 1 cup sugar, 1 cup water and 3 to 4 sprigs steeped about 30 minutes
+ok  We use a syrup of 3/4 cup sugar, 3/4 cup water and 4 sprigs (3 more for serving) with all of it added, which falls between the two sources in sweetness, and the 4 cups cold water and 1 cup lemon juice that both agree on
+
+# cold-brew-iced-tea
+src Cookie and Kate | https://cookieandkate.com/cold-brew-iced-tea/
+src Oh How Civilized | https://ohhowcivilized.com/make-best-iced-tea-cold-brew
+ok  Cookie and Kate uses 1 tea bag per 6 to 8 oz of water and steeps black tea in the fridge for 8 to 12 hours, keeping up to 5 days; Oh How Civilized uses 1 bag per cup (4 bags per 4 cups) and at least 12 hours, keeping up to 4 days
+ok  We use 8 bags to 8 cups (1 per cup) and 8 to 12 hours, which matches both; A Couple Cooks (12 bags to 8 cups, at least 6 hours) agrees. Kept to 4 days, the shorter of the sources' storage times. Brewed in the fridge, never in the sun
+
+# cold-brew-jasmine-green-tea
+src Food.com | https://www.food.com/recipe/cold-brewed-jasmine-iced-tea-400608
+src TeaSenz | https://www.teasenz.com/chinese-tea/cold-brew-jasmine-tea.html
+ok  Food.com steeps 1 oz (about 28 g) of loose jasmine green tea in 3 litres of water with 1 to 2 tbsp honey or sugar and a lemon for 9 to 12 hours; TeaSenz uses 2 g per 250 ml (about 8 g a litre) and steeps whole-leaf jasmine for 5 to 6 hours, up to 1 hour less for broken leaf
+ok  Ours is about 8 g a litre (8 tsp, about 16 g, to 8 cups), which matches both, and 8 hours, between the two sources; Just One Cookbook's cold-brew green tea (6 to 8 hours) agrees. Sweetened after straining so the amount is easy to adjust

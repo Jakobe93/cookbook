@@ -353,6 +353,7 @@ pear | 1731
 peach|nectarine | 1728
 plum$|^plum | 1728
 mango | 1603
+pineapple wedge|pineapple slice|pineapple ring|pineapple spear | 1734 | each=30
 pineapple | 1734 | each=900
 orange$|mandarin|clementine|^orange|tangerine | 1616
 grapefruit | 1562
@@ -367,6 +368,7 @@ blackberr|mixed berr|berry|berries | 1515
 cherr | 1531 | each=8
 raisin|currant|sultana|dried apricot|dried fig|prune | 1745 | each=0.5
 medjool|date$|dates|pitted date | 5401 | ml=0.6
+watermelon wedge|melon wedge|watermelon slice|watermelon cube | 1691 | each=80
 watermelon|cantaloupe|honeydew|melon | 1691 | each=2000
 rhubarb | 1748
 ^lemon juice|lemon juice | 1589
@@ -478,3 +480,7 @@ rock sugar | 4318
 elderflower cordial|elderflower syrup | 4318 | use=0.6
 starchy potato | 2505
 butterscotch sauce|butterscotch topping | 4143 | use=0.8
+filtered water|cold filtered water | 0
+orgeat | 4318 | use=0.8
+blue cura[cç]ao|flavoured syrup|flavored syrup | 4318 | use=0.8
+cream of coconut | 2564
