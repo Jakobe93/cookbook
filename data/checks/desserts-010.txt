@@ -22,3 +22,51 @@ src Love and Lemons | https://www.loveandlemons.com/vegan-peanut-butter-cookies/
 src Taste of Home | https://www.tasteofhome.com/recipes/vegan-peanut-butter-cookies/
 ok  Follows Love and Lemons (1 tbsp ground flax with 3 tbsp water, 1 1/2 cups flour, 1/2 cup coconut oil, 1/2 cup each sugar, 3/4 cup peanut butter, 1 tsp vanilla, chilled 30 minutes, 175°C/350°F for 12 to 13 minutes, 20 cookies)
 ok  Taste of Home uses 1 cup peanut butter, 1 cup flour and almond milk instead of oil and flax, baking tablespoon balls 8 to 10 minutes at 175°C/350°F; the oven temperature, 1/2 tsp baking soda and fork crisscross match; its smaller cookies bake faster
+
+# pumpkin-cupcakes-with-cream-cheese-frosting
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/pumpkin-cupcakes/
+src Brown Eyed Baker | https://www.browneyedbaker.com/pumpkin-cupcakes-with-cream-cheese-frosting/comment-page-4/
+ok  Batter follows Sally's (1 cup flour, 1/2 cup oil, 2 eggs, 3/4 cup brown sugar, 1 cup pumpkin, 1 1/2 tsp pumpkin pie spice plus 1 tsp cinnamon; 175°C, 20-22 minutes; 12 cupcakes); Brown Eyed Baker uses 1 1/3 cups flour, 3/4 cup pumpkin and 18-22 minutes, with the same 12 cupcakes and two-thirds-full liners
+fix Frosting uses 2 1/2 cups icing sugar, between Sally's 3 cups and Brown Eyed Baker's 2 cups, with 225 g cream cheese and 1/2 cup butter, which both sources use; kept in the fridge because it is a cream cheese frosting (Sally's gives 5 days)
+
+# pistachio-bundt-cake
+src Taste of Home | https://www.tasteofhome.com/recipes/pistachio-bundt-cake/print
+src My Baking Addiction | https://www.mybakingaddiction.com/pistachio-pudding-cake/
+ok  Follows Taste of Home (one regular yellow cake mix, two 3.4 oz instant pistachio pudding mixes, 4 eggs, 3/4 cup oil, 1 cup water; 10-inch tube pan, 175°C; glaze of 1 cup icing sugar, 1 tbsp butter and 2-3 tbsp milk); My Baking Addiction uses one pudding mix with sour cream, 3 eggs and 1/2 cup water in the same kind of pan at 175°C
+fix Bake time is 55 to 65 minutes: Taste of Home says 60-70 and My Baking Addiction (a smaller batter) says 45-50, so this is the middle, with the toothpick test deciding. Eggs, oil and water are tagged "(check the box)" because the box has its own amounts; this recipe's amounts (not the box's) are used since the pudding mix adds extra dry mix
+
+# chocolate-chip-loaf-cake
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/chocolate-chip-loaf-cake/
+src Broken Oven Baking | https://brokenovenbaking.com/chocolate-chip-loaf-cake/
+ok  Follows Sally's (1 3/4 cups flour, 3/4 cup butter and sugar, 2 eggs, 1/4 cup sour cream, 1/2 cup milk, 1 cup mini chips; 9x5 pan at 175°C, 60-75 minutes); Broken Oven Baking uses 2 cups flour, 1 cup sugar, 1/2 cup sour cream and 1/3 cup milk and bakes 60-70 minutes
+ok  Bake time 60 to 70 minutes sits where both sources overlap; I left out Sally's optional chocolate-peanut butter drizzle to keep it simple, and cooling is 45 minutes (Sally's says 1 hour, Broken Oven Baking 20-30)
+
+# pineapple-sheet-cake
+src Taste of Home | https://www.tasteofhome.com/recipes/pineapple-sheet-cake
+src What's Gaby Cooking | https://whatsgabycooking.com/pineapple-sheet-cake/
+ok  Follows Taste of Home (2 cups each flour and sugar, 2 eggs, 2 tsp baking soda, 20 oz can crushed pineapple with juice, 1 cup nuts; 15x10-inch pan at 175°C, about 35 minutes; icing of 8 oz cream cheese, 1/2 cup butter, 3 3/4 cups icing sugar and 1/2 cup nuts on top); What's Gaby Cooking has the same 2 cups flour and sugar, 2 eggs, 2 tsp baking soda and pineapple in a 9x13 pan, also about 35 minutes, with a lighter cream cheese icing (2 cups icing sugar, no butter)
+ok  Baking soda is 1 tsp per cup of flour in both sources, so I kept it; nuts are marked optional because Gaby's has none
+
+# pecan-tassies
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/pecan-tassies-recipe
+src Brown Eyed Baker | https://www.browneyedbaker.com/pecan-tassies-recipe/
+ok  Follows King Arthur (24 tassies: 8 tbsp butter, 3 oz cream cheese, 1 cup flour; filling 3/4 cup brown sugar, 2 tbsp melted butter, 1 egg, 1 tsp vanilla, 1 cup pecans; 175°C, 3-inch rounds in a mini muffin pan). Brown Eyed Baker makes 48 with the same dough ratio (1 cup butter, 6 oz cream cheese, 2 cups flour) and 1 1/2 cups brown sugar, 2 eggs, 1 cup pecans
+fix Bake time 25 to 30 minutes: King Arthur says 30-35 and Brown Eyed Baker says 20-25, so I used the middle. Toasting the pecans and the 15-minute dough chill are from King Arthur
+
+# chocolate-haupia-pie
+src HAWAII Magazine | https://www.hawaiimagazine.com/recipe-how-to-make-hawaii-chocolate-haupia-pie/
+src Sugar Geek Show | https://sugargeekshow.com/haupia-pie/
+ok  Follows HAWAII Magazine (1 cup milk, one 14 oz can coconut milk, 1 cup sugar, 1/2 cup cornstarch dissolved in 1 cup water, pudding split in two with melted chocolate in one half; 1 1/2 cups cream whipped with 1/4 cup sugar; crust baked at 175°C). Sugar Geek Show has the same structure with 14 oz coconut milk, 7 oz sugar, 2 oz cornstarch, 6 oz chocolate and 8 oz each milk/water and water
+fix Chocolate is 170 g (6 oz, from Sugar Geek Show) because HAWAII Magazine gives a vague "7/8 cup". Coconut extract is 2 tsp (Sugar Geek Show) rather than the 1 tbsp in HAWAII Magazine. Crust is baked 15 minutes with weights plus 10-15 without (Sugar Geek Show) at 175°C; Sugar Geek Show's card says 190°C but its method says 175°C, matching HAWAII Magazine. The 15-minute chill between layers is from Sugar Geek Show; I left out its gelatin-stabilised cream
+
+# maple-walnut-pie
+src Dinner, then Dessert | https://dinnerthendessert.com/maple-walnut-pie/
+src New England Today | https://newengland.com/food/maple-walnut-pie/
+ok  Follows Dinner, then Dessert (1/2 cup brown sugar, 2 tbsp flour, 1 1/4 cups maple syrup, 3 tbsp butter, 3 eggs, 1 tsp vanilla; 190°C, 40-45 minutes). New England Today uses 1 cup maple syrup, 5 eggs, 5 tbsp butter and no flour, baked 35-40 minutes at 190°C
+fix Walnuts are 2 cups, between Dinner, then Dessert's 1 1/2 cups and New England Today's 2 1/2 cups. Egg pies are baked until set, with the filling no longer liquid, as both sources say. Neither source gives a doneness temperature
+
+# eggnog-pie
+src Taste of Home | https://www.tasteofhome.com/recipes/eggnog-pie
+src Crazy for Crust | https://www.crazyforcrust.com/eggnog-pie/
+ok  Follows Taste of Home (1 tbsp gelatin in 1/4 cup water, 1/3 cup sugar, 2 tbsp cornstarch, 2 cups eggnog boiled 2 minutes, 1 cup cream folded in; crust baked at 220°C with weights 20-25 minutes plus 3-6 without). Crazy for Crust uses 1 2/3 cups eggnog with a pudding mix, a 9-inch crust, 1 cup cream on top and at least 4 hours of chilling
+fix Rum extract left out and replaced with extra vanilla (1 tsp more) since the pie works without it (Tastes Better From Scratch calls it optional). The eggnog is boiled for 2 minutes, which is cooked; use store-bought (pasteurized) eggnog and check the label for alcohol since some brands contain it. Chill time of 4 hours is from Crazy for Crust because Taste of Home gives none

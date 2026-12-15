@@ -58,7 +58,7 @@ vegetable oil|canola oil|neutral oil|avocado oil|grapeseed oil|sunflower oil|pea
 coconut oil | 420
 sesame oil | 451
 ^ghee | 17
-^(cold |unsalted |salted |vegan )?butter$|^butter \(|^unsalted butter|^butter or | 118
+^(cold |unsalted |salted |vegan )?butter$|^butter \(|^unsalted butter|^butter or |^butter for |^butter, for | 118
 shortening | 446
 ^lard | 464
 // Eggs and dairy
@@ -491,3 +491,4 @@ veggie stick|vegetable stick|crudit | 2380 | use=0.6
 gochugaru|korean chili flake | 177
 dried kelp|kelp | 0
 fish cake|eomuk|odeng | 3074 | each=40
+yellow cake mix|white cake mix|vanilla cake mix|cake mix | 3750

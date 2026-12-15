@@ -324,3 +324,59 @@ src Bright-Eyed Baker | https://www.brighteyedbaker.com/easy-iced-spanish-latte/
 src My Ginger Garlic Kitchen | https://mygingergarlickitchen.com/iced-spanish-latte
 ok  Bright-Eyed Baker uses 5 fl oz milk, 1 1/2 to 2 tbsp condensed milk and 4 oz espresso for one 16 oz latte; My Ginger Garlic Kitchen uses 100 ml milk, 2 tbsp condensed milk and 60 ml espresso. Per drink we use 150 ml milk, 2 tbsp condensed milk and 90 ml espresso, a sensible middle of the two
 ok  Whisking milk with condensed milk (Bright-Eyed Baker) and then pouring the espresso over ice (both pages) is followed
+
+# peach-lemonade
+src The Recipe Critic | https://therecipecritic.com/peach-lemonade/
+src Taste of Home | https://www.tasteofhome.com/recipes/fresh-peach-lemonade/print/
+ok  The Recipe Critic uses 3 to 4 diced peaches, 1 cup sugar and 1/2 cup water cooked about 8 minutes, then blended, with 1 cup lemon juice and 4 cups cold water; ours matches (500 g is my weight for the 3 to 4 peaches)
+ok  Taste of Home simmers 2 chopped peaches with 1 cup sugar in 2 cups water, uses 3/4 cup lemon juice and 4 cups water in all, so it is a lighter, less tart drink; we kept The Recipe Critic's 1 cup of lemon juice and 4 1/2 cups water, which is within the same range
+ok  The Recipe Critic says the mixed lemonade keeps 5 to 7 days and the syrup a week; we say 5 days
+
+# raspberry-lemonade
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/raspberry-lemonade.html
+src A Couple Cooks | https://www.acouplecooks.com/raspberry-lemonade/
+ok  Once Upon a Chef uses 1 3/4 cups lemon juice, 8 oz raspberries, 5 cups water and 1 cup sugar, blended with part of the lemon juice and strained
+ok  A Couple Cooks uses 1 1/2 cups lemon juice, 1 cup raspberries, 1 cup sugar and 6 cups water, so its drink is milder; ours takes the middle at 1 1/2 cups lemon juice, 225 g raspberries and 5 1/2 cups water, with the taste-and-adjust step both recommend
+ok  Once Upon a Chef says it keeps a few days in the fridge, so we say 4
+
+# cherry-lemonade
+src Small Town Woman | https://www.smalltownwoman.com/cherry-lemonade/
+src Divas Can Cook | https://divascancook.com/cherry-lemonade-recipe/
+ok  Small Town Woman uses 1 lb sour cherries, 2 cups sugar, 3 cups water for the syrup, 1 1/2 cups lemon juice and 5 to 6 cups chilled water, with the cherry juice made a day ahead
+ok  Divas Can Cook uses 3 cups pitted dark cherries blended and strained to about 1 cup of juice, 2 cups sugar, 1 to 1 1/2 cups lemon juice and 9 cups water in all, so it has the same sugar and a similar total of water; ours follows Small Town Woman's simmered juice and 1 1/2 cups lemon juice
+fix Both sources use 2 cups of sugar, so we kept it, but we added "pitted" to the cherries and a taste-and-add-water step for sweet cherries, since Small Town Woman uses sour cherries and Divas Can Cook uses sweet dark ones
+ok  Small Town Woman says it keeps up to 7 days and Divas Can Cook says best within 2 to 3 days; we say 4
+
+# strawberry-iced-tea
+src Little Sunny Kitchen | https://littlesunnykitchen.com/iced-strawberry-tea/
+src Five Heart Home | https://www.fivehearthome.com/strawberry-iced-tea-recipe
+ok  Little Sunny Kitchen uses 8 oz (225 g) strawberries blended, 4 black tea bags steeped 5 minutes in 1 cup of boiling water, 3/4 cup sugar, 3 tbsp lemon juice and 6 cups water in all, chilled at least 1 hour; ours matches
+ok  Five Heart Home uses 16 oz strawberries cooked into a syrup with 1 cup sugar, 4 large tea bags and about 6 1/2 cups water, so it is stronger and sweeter; its sugar per cup of drink is close to ours, so we kept the lighter fresh-blended version
+ok  Neither source gives a fridge life for the finished tea; with fresh fruit purée in it we say 3 days
+
+# roy-rogers
+src The Recipe Critic | https://therecipecritic.com/roy-rogers-drink/
+src A Couple Cooks | https://www.acouplecooks.com/roy-rogers-drink/
+ok  The Recipe Critic uses 2 tbsp (1 oz) grenadine over ice with a 12 oz can of cola; A Couple Cooks uses 1/2 oz grenadine to 6 oz cola, which is the same ratio, so we scaled to the full can for one tall glass
+ok  A Couple Cooks adds an optional squeeze of lemon (and a splash of soda water) for a less sweet drink; we kept the lemon as optional
+
+# cranberry-pineapple-punch
+src Natasha's Kitchen | https://natashaskitchen.com/sparkling-cranberry-pineapple-punch/comment-page-1/
+src Taste of Home | https://www.tasteofhome.com/recipes/pineapple-cranberry-punch/print/
+ok  Natasha's Kitchen uses 3 cups pineapple juice, 3 cups cranberry juice cocktail, 4 cups ginger ale, 1/2 cup cranberries and half a sliced lime, all chilled, for about 10 cups; ours matches
+ok  Taste of Home uses more juice to soda (about 14 cups of juice to 1 litre of ginger ale) and floats an ice ring made from cranberry juice and crushed pineapple; ours keeps the fizzier Natasha's Kitchen ratio and plain ice
+ok  Both say to serve at once and keep everything chilled, so we say it does not keep
+
+# lemon-basil-spritzer
+src Plant Based Folk | https://plantbasedfolk.com/easy-sparkling-homemade-basil-lemonade/
+src The Organic Kitchen | https://www.theorganickitchen.org/wprm_print/lemon-basil-spritzer
+ok  Plant Based Folk uses 1 cup lemon juice, 1 cup basil leaves and 1/2 cup maple syrup blended and strained, then 4 cups club soda, for about 6 cups; ours matches
+ok  The Organic Kitchen muddles basil and lemon wedges in each glass with 2 tbsp lemon juice, 2 tbsp simple syrup and 3/4 cup sparkling water; per cup that is a little less lemon and about the same sweetness as ours, so the amounts are in the same range
+ok  The Organic Kitchen lists sparkling water in its ingredients but says tonic water in the last step; we used plain club soda as in the ingredients and in Plant Based Folk
+
+# cranberry-orange-thyme-spritzer
+src Rachel Cooks | https://www.rachelcooks.com/wprm_print/cranberry-thyme-spritzer
+src Food Network | https://www.foodnetwork.com/recipes/cranberry-thyme-spritzers-recipe-2109412.amp
+ok  Rachel Cooks makes a syrup of 1/2 cup each water and sugar with 4 thyme sprigs, steeped 15 minutes, and per glass uses 1/4 cup unsweetened cranberry juice, 2 tbsp orange juice, 1 tbsp syrup and 1/4 cup sparkling water; ours scales that to 4 glasses but tops up the sparkling water (see the next line)
+ok  Food Network uses 3/4 cup unsweetened cranberry juice, 3 tbsp agave syrup infused with thyme and 2 to 3 cups seltzer for 4 to 6 glasses, so it is more fizzy and less juicy; ours takes the middle at 1 cup cranberry juice, 1/2 cup orange juice, 1/4 cup syrup and 1 1/2 cups sparkling water
+ok  Rachel Cooks says the syrup keeps up to 1 week in the fridge

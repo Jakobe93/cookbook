@@ -102,3 +102,19 @@ vanilla-sweet-cream-cold-foam-cold-brew | keeps 5 ; ahead 5 @1-2: Make the vanil
 vietnamese-coconut-coffee | keeps 0 ; ahead 1 @1: Brew and chill the coffee
 
 iced-spanish-latte | keeps 0
+
+peach-lemonade | keeps 5 ; ahead 5 @1-3: Make the peach syrup and chill it
+
+raspberry-lemonade | keeps 4 ; window 1-24h @1-4: Make the lemonade and chill (without ice)
+
+cherry-lemonade | keeps 4 ; ahead 2 @1-2: Make the cherry juice and chill it ; window 1-24h @1-4: Make the lemonade and chill (without ice)
+
+strawberry-iced-tea | keeps 3 ; window 1-24h @1-4: Make the tea and chill (without ice)
+
+roy-rogers | keeps 0
+
+cranberry-pineapple-punch | keeps 0 ; ahead 1 @1: Chill the juices and ginger ale
+
+lemon-basil-spritzer | keeps 0
+
+cranberry-orange-thyme-spritzer | keeps 0 ; ahead 7 @1-3: Make and chill the thyme syrup

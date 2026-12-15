@@ -101,3 +101,19 @@ vanilla-sweet-cream-cold-foam-cold-brew | Cold brew with a cloud of sweet vanill
 vietnamese-coconut-coffee | A Vietnamese street-cafe drink of strong coffee topped with a thick, icy coconut and condensed milk slush. Creamy, sweet and tropical.
 
 iced-spanish-latte | A creamy iced latte sweetened with condensed milk instead of sugar, with espresso poured over ice for a smooth, caramel-like coffee.
+
+peach-lemonade | A pitcher of lemonade blended with cooked fresh peaches, sweet and tart with a pale golden-pink colour. A good way to use soft late-summer peaches.
+
+raspberry-lemonade | Bright pink lemonade made with a fresh raspberry purée, tart and fruity. Strain out the seeds for a smooth pitcher that looks good on any table.
+
+cherry-lemonade | Deep pink-red lemonade made with a simmered fresh cherry juice. Sweet, tart and a good use for a bag of summer or frozen cherries.
+
+strawberry-iced-tea | A pitcher of black iced tea blended with fresh strawberries and a little lemon. Fruity and refreshing, and not too sweet.
+
+roy-rogers | A shirley-temple-style classic made with cola instead of ginger ale: fizzy, cherry-sweet and ready in a minute. A great kids' party drink.
+
+cranberry-pineapple-punch | A sparkling red punch of pineapple juice, cranberry juice and ginger ale with floating cranberries and lime. Easy to make for a crowd at the holidays.
+
+lemon-basil-spritzer | A sparkling lemon and basil spritzer lightly sweetened with maple syrup. Herby, tart and fizzy, and very quick to make.
+
+cranberry-orange-thyme-spritzer | A ruby cranberry and orange spritzer sweetened with a thyme-scented syrup and topped with bubbles. Herby, tart and pretty for holiday parties.
