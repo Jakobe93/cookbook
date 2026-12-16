@@ -75,3 +75,19 @@ blueberry-fritters | Golden, crisp-edged fritters packed with juicy blueberries 
 sata-andagi-okinawan-doughnuts | Okinawan doughnuts: dense, golden balls with a crisp, cracked top and a soft, cakey, brown sugar centre. Simple egg-sugar-flour dough, no yeast.
 
 pineapple-buns-bolo-bao | Soft, milky Hong Kong-style buns capped with a sweet, crackly cookie crust that cracks into a pineapple pattern. There is no pineapple in them.
+
+chocolate-lasagna | Layers of chocolate cookie crust, sweet cream cheese, chocolate pudding and whipped topping, like a lasagna you eat with a fork. No oven needed.
+
+chocolate-icebox-cake | Chocolate graham crackers layered with cream cheese whipped cream and chocolate ganache, chilled until soft like cake. No baking.
+
+no-bake-biscoff-cheesecake | A creamy, spiced caramel cookie cheesecake on a speculoos crust with a glossy cookie butter top. Nothing goes in the oven.
+
+sugar-cookie-fruit-pizza | A big soft sugar cookie crust with sweet cream cheese frosting and a colourful pile of fresh fruit, sliced like a pizza.
+
+microwave-mug-brownie | A single-serving fudgy chocolate brownie cooked in a mug in about a minute. No egg, so there is no raw batter.
+
+cheesecake-stuffed-strawberries | Fresh strawberries piped full of sweet cream cheese filling and dipped in graham cracker crumbs. A no-bake bite-size dessert.
+
+pistachio-layered-dessert | A green layered dessert with a graham crust, cream cheese, pistachio pudding and whipped topping. A potluck classic that needs no oven.
+
+chocolate-pretzel-cranberry-bark | Dark chocolate bark studded with salty pretzels, tart cranberries and toasted coconut. Easy to make and great for gifting.

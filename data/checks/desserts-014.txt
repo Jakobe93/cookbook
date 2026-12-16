@@ -245,3 +245,53 @@ src Not Quite Nigella | https://www.notquitenigella.com/2022/02/28/pineapple-bun
 ok  Base is Omnivore's Cookbook: 16 buns of about 62 g from 300 g bread flour, 225 g all-purpose flour, 180 g milk, 160 g cream, 1 egg, 70 g sugar, 50 g butter, cookie topping of 60 g butter, 140 g sugar, 150 g flour and 1 egg yolk, egg wash of 2 yolks, 15 to 17 minutes
 ok  Not Quite Nigella makes 12 buns from about 515 g flour, 310 ml liquid and 1 egg, with a topping of 55 g butter, 150 g sugar, 1 yolk and 120 g flour, baked 15 to 17 minutes; the doughs and toppings are in the same ratios. Her oven is 190°C and Omnivore's 176°C, so I used 180°C (350°F)
 ok  Both let the dough rise in a warm spot about 1 hour; Omnivore's adds a second rise of 30 to 45 minutes, Not Quite Nigella gives none
+
+# chocolate-lasagna
+src Natasha's Kitchen | https://natashaskitchen.com/chocolate-lasagna
+src Crazy for Crust | https://www.crazyforcrust.com/chocolate-lasagna-recipe
+ok  Layers follow Natasha's Kitchen (400 g cookies, 6 tbsp butter, 12 oz cream cheese, 1/4 cup icing sugar, two 8 oz tubs of whipped topping, two boxes of instant pudding); Crazy for Crust uses 8 oz cream cheese, the same crust and layer order, and chills at least 2 hours, as ours does
+fix  Milk is 3 cups: Natasha's prints 3 1/4 cups and Crazy for Crust 2 1/2 cups for the same two boxes of pudding, so we took the middle for a spreadable but set layer
+ok  Serves 15 from a 9x13 dish (Natasha's says 16, Crazy for Crust 12)
+
+# chocolate-icebox-cake
+src Sugar Spun Run | https://sugarspunrun.com/chocolate-icebox-cake
+src Amanda's Cookin' | https://amandascookin.com/wprm_print/chocolate-icebox-cake
+ok  Filling and ganache follow Sugar Spun Run (14.4 oz chocolate grahams, 2 cups chocolate chips and 3/4 cup cream for the ganache, 16 oz cream cheese, 3 cups cream, 1 3/4 cups icing sugar); Amanda's Cookin' uses pudding, milk and whipped topping instead and 3 cups chips with 1 cup cream, with the same three cracker layers and at least 4 hours of chilling
+ok  Serves 12 from a 9x13 dish; Sugar Spun Run says 9 and Amanda's says 24, so we took a sensible middle
+
+# no-bake-biscoff-cheesecake
+src Supergolden Bakes | https://www.supergoldenbakes.com/biscoff-cheesecake/
+src The Recipe Rebel | https://www.thereciperebel.com/wprm_print/no-bake-biscoff-cheesecake
+ok  Follows Supergolden Bakes (235 g cookies, 6 tbsp butter, 1 cup cookie spread, 500 g cream cheese or mascarpone, 1 cup icing sugar, 1 cup cream, 1/2 cup spread on top); The Recipe Rebel uses 750 g cream cheese, 3/4 cup icing sugar, 3/4 cup cream and 1/3 cup spread for the top, with the same crust and at least 8 hours of chilling
+fix  Used cream cheese only (no mascarpone) and left out the piped cream border to keep it simple; the topping is cooled before pouring so it does not melt into the filling
+ok  Uses a 23 cm springform pan, as both sources do; 12 slices
+
+# sugar-cookie-fruit-pizza
+src Sally's Baking Addiction | https://www.sallysbakingaddiction.com/fruit-pizza/
+src Taste of Home | https://www.tasteofhome.com/recipes/sugar-cookie-fruit-pizzas
+ok  Crust and frosting follow Sally's Baking Addiction (1 1/2 cups flour, 1/2 cup butter, 3/4 cup sugar, 1 egg, 350°F for 17 to 19 minutes; 8 oz cream cheese, 3 tbsp butter, 1 1/4 cups confectioners' sugar); Taste of Home uses 4 oz cream cheese, 1/4 cup sugar and whipped topping on small cookies with a pineapple glaze, so we kept Sally's richer frosting and left out the glaze
+ok  Egg is baked fully in the crust; frosting contains no raw egg. Serves 10 wedges (Sally's says 10 to 12)
+
+# microwave-mug-brownie
+src Celebrating Sweets | https://celebratingsweets.com/brownie-in-a-mug/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/brownie-in-a-mug.html
+ok  Follows Celebrating Sweets (3 tbsp each sugar and flour, 1 1/2 tbsp cocoa, 3 tbsp milk, 1 1/2 tbsp oil, 1 minute on high); Once Upon a Chef uses melted butter and chocolate, brown sugar, 3 tbsp flour and one egg yolk, microwaved 45 to 55 seconds, so amounts of flour and cooking time are similar
+fix  Celebrating Sweets prints 60 seconds on the card but about 90 seconds in the text; we say 60 seconds and add 10 seconds at a time, and the mug is cooked until no wet batter remains because microwaves vary. We use 3 tbsp chips total (2 in, 1 on top) as the base does ("2 tbsp plus extra")
+
+# cheesecake-stuffed-strawberries
+src I Heart Naptime | https://www.iheartnaptime.net/cheesecake-stuffed-strawberries
+src Spend With Pennies | https://www.spendwithpennies.com/cheesecake-stuffed-strawberries/
+ok  Follows I Heart Naptime (1 pint of berries, 8 oz cream cheese, 1/2 cup icing sugar, 1 tsp vanilla, 1 tbsp cream, 3 graham crackers); Spend With Pennies uses 6 oz cream cheese, 1/4 cup sugar, lemon juice and zest and 3 tbsp cream for about 18 berries, with the same hollow-and-pipe method
+fix  I Heart Naptime has no chill time; we added a 10 minute chill so the filling firms up. Filling is made fresh and berries eaten within 2 days. Makes about 20 berries, 2 per serving
+
+# pistachio-layered-dessert
+src The Country Cook | https://www.thecountrycook.net/pistachio-layered-dessert/
+src The Recipe Critic | https://therecipecritic.com/pistachio-dessert
+ok  Follows The Country Cook (3 cups graham crumbs, 1/2 cup butter, 16 oz cream cheese, 1 cup icing sugar, two 3.4 oz boxes instant pistachio pudding, whipped topping, at least 4 hours of chilling); The Recipe Critic uses a baked pecan shortbread crust, 8 oz cream cheese and about 3 cups evaporated milk, and chills at least 3 hours
+fix  Milk is 3 1/4 cups: The Country Cook prints 3 1/2 cups and The Recipe Critic about 3 cups for the same two boxes, so we took the middle. Used one 8 oz tub of topping as The Country Cook does, with chopped pecans from The Recipe Critic
+
+# chocolate-pretzel-cranberry-bark
+src Inspired Taste | https://inspiredtaste.net/9431/pretzel-cranberry-and-toasted-coconut-bark-recipe
+src Food Network | https://www.foodnetwork.com/fnk/recipes/valentines-chocolate-bark-with-pretzels-and-dried-fruit-9843017
+ok  Follows Inspired Taste (12 oz bittersweet chocolate, 1/4 cup coconut, 1/2 cup pretzels, 1/4 cup cranberries, melted in the microwave in 20-second bursts, chilled about 1 hour); Food Network uses 12 oz dark chocolate with 1 1/2 to 2 cups pretzel sticks, melted over simmering water, and chills about 30 minutes
+fix  Pretzels raised to 3/4 cup because Inspired Taste's 1/2 cup is light for 12 oz of chocolate (Food Network uses far more); makes about 12 pieces rather than Inspired Taste's 4 to 6 servings
