@@ -196,3 +196,62 @@ src Feel Good Foodie | https://feelgoodfoodie.net/recipe/dubai-chocolate-bar
 src Not Quite Nigella | https://www.notquitenigella.com/2024/09/16/dubai-chocolate-recipe/
 ok  Not Quite Nigella: 150 g kataifi toasted in 60 g butter, 360 g pistachio cream, 20 g tahini and a pinch of salt filling two bars inside 500 g chocolate. Feel Good Foodie: 8 oz kataifi toasted in 1/4 cup butter, two 7 oz jars pistachio butter, 1/4 cup tahini and 12 oz chocolate, shell frozen 20 minutes, filled and sealed then frozen 20 minutes; keeps 5 to 7 days in the fridge, freezes 3 months
 fix  The two sources differ a lot in filling to chocolate ratio, so I used 400 g chocolate with 150 g kataifi, 60 g butter (4 tbsp), 360 g pistachio cream and 2 tbsp tahini as a middle; the molds are not sized in either source, so I gave a loaf pan option. Kataifi is sold frozen at Middle Eastern grocers and may need ordering in Thunder Bay
+
+# strawberry-icebox-cake
+src Love and Lemons | https://loveandlemons.com/strawberry-icebox-cake
+src Taste of Home | https://www.tasteofhome.com/recipes/strawberry-icebox-cake/
+ok  Cream, icing sugar, lemon zest, both extracts, 14 graham sheets and a 20 cm (8 in) square dish follow Love and Lemons (2 cups cream, 1/3 cup sugar, stiff peaks, three layers, 6 hours chilled, keeps 4 days)
+ok  Taste of Home uses 2 cups cream, 13 1/2 graham sheets, 2/3 cup sugar and soft peaks, chilled at least 4 hours; I used a middle 600 g of berries (Love and Lemons 1 1/2 lb, Taste of Home 1 lb) and kept the lower sugar of Love and Lemons
+fix Keeps listed as 3 days rather than the 4 days Love and Lemons gives, since Taste of Home gives no storage time
+
+# chocolate-eclair-cake
+src Preppy Kitchen | https://preppykitchen.com/eclair-cake/
+src Spend With Pennies | https://www.spendwithpennies.com/eclair-cake/
+ok  Follows Preppy Kitchen: two 96 g boxes of instant French vanilla pudding, 3 cups milk, 8 oz whipped topping, three layers of graham crackers in a 9 x 13 dish, ganache of 1 1/2 cups (270 g) chips, 1 cup cream and 1 tbsp butter, 1 hour then several hours or overnight
+ok  Spend With Pennies uses 3 1/2 cups milk and the same two boxes and 8 oz whipped topping, with a cocoa-and-butter glaze and an overnight chill; I kept Preppy Kitchen's 3 cups (a firmer filling) and ganache and settled on a 6 hour minimum chill
+ok  Graham crackers listed as about 700 g (Preppy Kitchen 726 g box, Spend With Pennies about 800 g) so there is enough for three layers
+
+# apricot-almond-galette
+src Bakes by Brown Sugar | https://bakesbybrownsugar.com/apricot-and-almond-galette/
+src The Daily Meal | https://www.thedailymeal.com/recipes/apricot-frangipane-galette-recipe/
+ok  Crust, almond cream, 800 g apricots, spices, egg wash, turbinado sugar and almonds, oven 200°C (400°F) for 35 minutes follow Bakes by Brown Sugar
+ok  The Daily Meal also bakes apricots over frangipane (1/2 cup almond meal, 1/4 cup sugar, 4 tbsp butter, 1 egg) in a pleated crust, at 230°C (450°F) for 25-30 minutes; I kept the lower oven and added a little time
+fix Bakes by Brown Sugar lists 1 cup (200 g) sugar for the apricots, far more than The Daily Meal (about 1 tbsp for 280 g) or other galette recipes, so I used 100 g; taste the fruit and add a spoonful more if your apricots are very tart
+fix Bakes by Brown Sugar lists no amount for lemon juice and never uses the almond cream sugar in the method, so I set the lemon juice to 1 tbsp and beat the 50 g sugar into the almond cream
+fix Cooling cut from about 3 hours to 1 hour, since The Daily Meal slices after 30 minutes
+
+# apple-dump-cake
+src Budget Bytes | https://www.budgetbytes.com/apple-dump-cake/
+src The Recipe Critic | https://therecipecritic.com/apple-dump-cake/
+ok  Follows Budget Bytes: 6 apples (3 Granny Smith, 3 Honeycrisp), 1/2 cup sugar, 2 tsp cinnamon, 1/8 tsp each nutmeg and salt, one 425 g (15.25 oz) box cake mix, 1 cup melted butter, 180°C (350°F) for 45-50 minutes in a 9 x 13 dish
+ok  The Recipe Critic uses canned apple filling, 2 tsp cinnamon, cubed butter and 50-60 minutes; I used the fresh apples with 50 minutes, the middle of the two, and left out its optional pecans
+ok  Foil for the last 10 minutes is my addition for even browning
+
+# cranberry-orange-bundt-cake
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/cranberry-orange-bundt-cake/
+src Averie Cooks | https://www.averiecooks.com/wprm_print/cranberry-orange-bundt-cake
+ok  Follows Sally's Baking Addiction: 3 cups flour, 2 1/2 tsp baking powder, 1 1/4 tsp salt, 1 1/4 cups butter, 1 cup brown sugar plus 1/2 cup sugar, 2 tbsp zest, 5 eggs, 1/2 cup sour cream, 1/2 cup milk, 1/4 cup orange juice, 1 3/4 cups cranberries, cinnamon sugar swirl, 175°C (350°F) for 55-70 minutes, 3-4 tbsp juice in the glaze
+ok  Averie Cooks is an oil-based batter (2 1/4 cups flour, 2 cups cranberries, 1 tbsp zest, 1/3 cup juice, 50-55 minutes at 350°F, glaze of 2 cups sugar and 1/4 cup juice); it confirms the oven, a toothpick test and the cranberry-to-flour ratio
+ok  Sally's glaze is 3-4 tbsp juice for 1 1/2 cups icing sugar; Averie's is a bit thicker; I used Sally's amounts
+
+# hot-chocolate-cookies
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/marshmallow-surprise-hot-cocoa-cookies/comment-page-3/
+src Preppy Kitchen | https://preppykitchen.com/hot-chocolate-marshmallow-cookies/
+ok  Follows Sally's Baking Addiction: 1/2 cup butter, 1/2 cup each sugar and brown sugar, 1 egg, 1 1/2 cups flour, 1/3 cup natural cocoa, 1/4 cup hot cocoa mix, 1 tsp baking soda, 2 tsp milk, chilled 2 hours, 175°C (350°F), marshmallow added after 10 minutes and baked 2 more
+ok  Preppy Kitchen uses the same butter, sugar and flour amounts with 1/2 cup cocoa mix, baking powder plus 1/2 tsp soda, chocolate chips in the dough, no chill and 190°C (375°F) for 9 + 2 minutes; the matching base amounts confirm Sally's quantities
+ok  Makes about 22 cookies (Sally 20-22, Preppy 24); marshmallows cut in half, 11 large ones for 22 cookies
+
+# kourabiedes
+src Souvlaki for the Soul | https://souvlakiforthesoul.com/kourabiethes-recipe/
+src Taste of Home | https://www.tasteofhome.com/recipes/kourabiedes-greek-butter-cookies/print/
+ok  Follows Souvlaki for the Soul: 100 g almonds, 250 g butter, 120 g icing sugar, 2 egg yolks, 375 g flour, 1 tsp baking powder, 1 tsp vanilla, 30 g cookies, 175°C (350°F) for 18-20 minutes, 300 g icing sugar to coat
+ok  Taste of Home has no nuts, 1 lb butter, 6 cups flour, 1 egg yolk and 3 1/2 cups sugar for 5 dozen, baked at 400°F for 12-15 minutes; its flour to butter ratio (about 1.6 to 1) is close to ours (1.5 to 1)
+fix Left out the 2 tbsp ouzo (alcohol); the dough comes together without it. Rose water goes in the dough as a flavouring instead of a spritz on the baked cookies, and the creaming is cut from 10 + 10 minutes to 5 + 3, since the long beating is not needed for a mixer
+ok  Makes about 25 cookies (Souvlaki for the Soul)
+
+# peppermint-meringue-cookies
+src Like Mother, Like Daughter | https://lmld.org/peppermint-meringue-cookies/
+src Skinnytaste | https://www.skinnytaste.com/peppermint-meringues
+ok  Follows Like Mother, Like Daughter: 4 egg whites, 1 cup sugar, 1/4 tsp cream of tartar, 1/4 tsp peppermint and 1/2 tsp vanilla, piped 1 to 1 1/2 inch, baked 1 hour at 95°C (200°F) then left in the oven to dry 1-2 hours
+ok  Skinnytaste uses 3 egg whites and 3/4 cup sugar (the same 1/4 cup per white), warmed over simmering water, baked at 80°C (175°F) for 1 hour 40 minutes then 30 minutes off, and 1/2 tsp peppermint for 3 whites; I kept the weaker 1/4 tsp since extract strength varies
+fix Egg whites are warmed with the sugar to 74°C (165°F) over simmering water (Skinnytaste only warms them until the sugar dissolves; Like Mother, Like Daughter uses raw whites) so the whites are safe before the long dry bake

@@ -59,3 +59,19 @@ baked-mochi-doughnuts | Chewy, bouncy rice-flour doughnuts baked in a doughnut p
 tahini-chocolate-chip-cookies | Nutty, slightly savoury sesame cookies with pools of dark chocolate and a hint of cinnamon, made with tahini instead of butter.
 
 dubai-chocolate-bars | The viral chocolate bar filled with crunchy toasted kataifi and pistachio cream, finished with tahini for a nutty, slightly salty bite.
+
+strawberry-icebox-cake | Layers of whipped cream, graham crackers and fresh strawberries that soften into a cake in the fridge. No oven needed, perfect for a hot day.
+
+chocolate-eclair-cake | A no-bake layered dessert of graham crackers and vanilla pudding under a glossy chocolate ganache, with all the flavour of a chocolate eclair. Make it a day ahead.
+
+apricot-almond-galette | A free-form tart of juicy summer apricots over a layer of almond cream in a buttery rustic crust. Lovely warm with ice cream.
+
+apple-dump-cake | Tender cinnamon apples under a buttery golden cake-mix topping, made without stirring or mixing. The easiest fall dessert there is.
+
+cranberry-orange-bundt-cake | A tender, buttery Bundt cake with tart cranberries, a cinnamon-sugar swirl and a sweet orange glaze. A pretty centrepiece for the holidays.
+
+hot-chocolate-cookies | Soft chocolate cookies with a melted marshmallow top and a layer of chocolate, like a cup of hot cocoa. A favourite on a holiday cookie tray.
+
+kourabiedes | Greek Christmas butter cookies full of toasted almonds, baked until tender and buried in icing sugar. They melt in your mouth.
+
+peppermint-meringue-cookies | Light, crisp little meringue stars with a cool peppermint flavour, striped with red for the holidays. Gluten-free and perfect for a cookie tray.
