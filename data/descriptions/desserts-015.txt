@@ -33,3 +33,19 @@ cucumber-lime-paletas-paletas-de-pepino-y-limon | Cooling cucumber and lime pops
 grilled-nectarines-with-honey-yogurt | Nectarine halves grilled until charred and juicy, filled with honey-sweetened Greek yogurt and finished with pistachios and mint. Ready in under half an hour.
 
 pink-grapefruit-sorbet | A tart, ruby-pink sorbet made from just fresh grapefruit juice, sugar and a little lemon. Clean and refreshing after a rich meal.
+
+rocky-road-bars | Fudgy chocolate cookie-bar base loaded with pecans, chocolate chips and toasty marshmallows. Chewy, gooey and easy to cut once cooled.
+
+salted-caramel-pretzel-bars | Buttery shortbread crust, chewy salted caramel studded with pretzels and a layer of chocolate on top. Sweet, salty and easy to make ahead.
+
+chocolate-coconut-almond-bars | A shortbread crust topped with chewy toasted coconut, then chocolate and almonds. Tastes like the classic coconut candy bar, cut into small bars.
+
+peanut-butter-cup-stuffed-cookies | Soft peanut butter cookies with a whole peanut butter cup baked inside. Drizzled with chocolate for a double hit of chocolate and peanut butter.
+
+sweet-marie-bars | A classic Canadian no-bake square: chewy peanut butter cereal base, salty peanuts and a glossy chocolate layer. Cut small, they are rich and very kid-friendly.
+
+lemon-meringue-bars | A buttery shortbread crust with a tangy lemon filling under a toasted meringue. All the flavour of lemon meringue pie in a bar.
+
+brown-butter-chocolate-chip-cookies | Nutty, toffee-flavoured chocolate chip cookies with crisp edges and soft centres. Browning the butter and chilling the dough are what make them bakery good.
+
+lemon-cheesecake-bars | A buttery lemon shortbread crust under a dense, creamy cheesecake layer topped with a glossy lemon curd. Chill well for clean slices.

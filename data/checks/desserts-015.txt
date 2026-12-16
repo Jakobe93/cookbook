@@ -110,3 +110,51 @@ src Food.com | https://www.food.com/recipe/pink-grapefruit-sorbet-451818
 src Food Network | https://www.foodnetwork.com/recipes/pink-grapefruit-sorbet-recipe0-1914080
 ok  Amounts follow Food.com (3 cups pink grapefruit juice, 3/4 cup sugar, half a cup of the juice heated with the sugar, churn then firm up 1 hour); Food Network (Anna Thomas) uses 2 1/2 cups juice with a syrup of 1 1/3 cups each sugar and water, plus 4 to 6 tablespoons lemon juice, chilled 2 hours before churning
 fix  Left out the Pernod and grenadine (Food Network) and any Campari or vodka; the sorbet works without alcohol. Lemon is cut to 1 tablespoon because the Food.com version sets the tartness with the grapefruit alone. The no-machine method is mine (neither source gives one)
+
+# rocky-road-bars
+src Mel's Kitchen Cafe | https://www.melskitchencafe.com/rocky-road-chocolate-cookie-bars/
+src Land O'Lakes | https://landolakes.com/recipe/7057/chocolate-rocky-road-bars
+ok  Base follows Mel's Kitchen Cafe (9 x 13 inch pan, 10 tbsp butter, 2 cups chocolate chips, 1 3/4 cups flour, 2 1/2 cups mini marshmallows, 350°F, 22 to 24 minutes)
+ok  Land O'Lakes makes a smaller 8-inch pan with a similar melted-butter-and-chocolate batter at 350°F for 25 to 30 minutes and adds the marshmallows for only the last 3 minutes; I kept Mel's method of baking them on top the whole time, which gives the golden marshmallow top she describes. Contains marshmallows (gelatin), so not tagged Vegetarian
+
+# salted-caramel-pretzel-bars
+src I Am Baker | https://iambaker.net/salted-caramel-pretzel-bars/
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/salted-caramel-pretzel-crunch-bars/
+ok  Base follows I Am Baker (9 x 13 inch pan; crust 1 cup butter, 1/2 cup sugar, 2 cups flour baked about 15 minutes; caramel from condensed milk, 1/2 cup butter, 1/2 cup brown sugar and 2 tbsp corn syrup baked 8 to 10 minutes; 2 cups chocolate chips; chill 2 hours)
+ok  Sally's makes a smaller 8 or 9 inch pan with the same shortbread-style crust (10 tbsp butter, 1 cup + 2 tbsp flour, 20 minute bake) and a separate homemade caramel poured on cold; amounts scale consistently with I Am Baker's larger pan. I Am Baker's crust bake time of 15 minutes is kept for the thinner crust in the large pan
+
+# chocolate-coconut-almond-bars
+src Glorious Treats | https://www.glorioustreats.com/almond-joy-bars//print/
+src The View from Great Island | https://theviewfromgreatisland.com/almond-joy-bars/
+ok  Base follows Glorious Treats (9 x 13 inch pan; 1/2 cup butter, 1/2 cup brown sugar, 1 1/2 cups flour; 14 oz condensed milk and 14 oz coconut; crust 5 to 6 minutes then coconut 20 to 25 minutes at 350°F; 8 oz chocolate; 36 bars)
+ok  The View from Great Island uses the same layers and temperature (crust 5 minutes, coconut layer about 20 minutes, 12 oz chocolate with shortening, chill about 2 hours); I used the lower 8 oz chocolate and 1 hour chill from Glorious Treats
+
+# peanut-butter-cup-stuffed-cookies
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/reeses-stuffed-peanut-butter-cookies/
+src Crazy for Crust | https://www.crazyforcrust.com/wprm_print/ultimate-stuffed-peanut-butter-cup-cookies-recipe
+ok  Base follows Sally's (1 1/4 cups flour, 1/2 cup butter, 3/4 cup peanut butter, 1 egg, 20 mini cups, 2 tbsp of dough per cookie, chill 1 to 2 hours, 350°F for 12 to 13 minutes, chocolate and peanut butter drizzle)
+ok  Crazy for Crust makes 24 larger cookies (4 tbsp dough each, 1 1/2 cups peanut butter to 3 1/2 cups flour, 2 teaspoons baking soda, 350°F for 15 to 18 minutes, no chill, full-size cups); baking soda per cup of flour and the temperature agree, and the longer time is for the bigger cookie. Peanut butter listed as 185 g in the dough plus about 10 g for the drizzle
+
+# sweet-marie-bars
+src Seasons and Suppers | https://www.seasonsandsuppers.ca/sweet-marie-bars/
+src Red Cottage Chronicles | https://redcottagechronicles.com/recipe/all-things-sweet/sweet-marie-bars
+ok  Base follows Seasons and Suppers (8 x 8 inch pan; 1/2 cup each corn syrup, peanut butter and brown sugar, 3 tbsp butter, 2 1/2 cups crispy rice cereal; peanut layer; chocolate topping with 3 tbsp peanut butter; chill at least 30 minutes)
+ok  Red Cottage Chronicles makes a 9 x 13 inch pan with 1 cup each of corn syrup, brown sugar and peanut butter, 4 cups cereal and a chocolate-butterscotch topping, with peanuts mixed in; the corn syrup, peanut butter and sugar are in the same 1:1:1 ratio as in the base recipe and it also says not to boil. Peanuts: source says 1/2 to 3/4 cup, I used 2/3 cup
+
+# lemon-meringue-bars
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/lemon-meringue-bars-recipe
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/lemon-meringue-bars-3663323
+ok  Base follows King Arthur (9 x 13 inch pan; 1 1/2 cups flour, 8 tbsp butter, 1/2 cup sugar, 3 egg yolks; crust 15 minutes at 350°F; 1 can condensed milk with 2 lemons of zest and 1/2 cup juice; meringue from 3 whites and 1/2 cup sugar baked 15 minutes)
+ok  Food Network uses a baked egg-and-sugar lemon custard (3/4 cup juice) and a cooked Swiss meringue broiled briefly; its crust is also 1 1/2 cups flour with 6 oz butter but baked 30 minutes. I kept King Arthur's simpler filling and bake; King Arthur cuts 35 small bars, I cut 24 larger ones. The meringue is baked until golden and firm, which cooks the whites
+
+# brown-butter-chocolate-chip-cookies
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/brown-butter-chocolate-chip-cookies/
+src Love and Lemons | https://loveandlemons.com/brown-butter-chocolate-chip-cookies/
+ok  Base follows Sally's (1 cup butter, 1/2 cup sugar, 1 cup brown sugar, 1 egg and 1 yolk, 2 1/2 cups flour, 1 tsp each cornstarch and baking soda, 2 tbsp milk, 1 1/2 cups chips; chill dough 2 hours or more; 375°F for 12 to 14 minutes)
+ok  Love and Lemons uses 3/4 cup butter for 1 3/4 cups flour with 1 whole egg and 1 yolk and about 1 cup sugar (same ratios), bakes bigger 1/4 cup cookies at 350°F for 10 to 13 minutes and makes chilling optional; Sally's higher heat and smaller cookies suit the 12 to 14 minutes given
+
+# lemon-cheesecake-bars
+src Jo Cooks | https://www.jocooks.com/recipes/lemon-cheesecake-bars/
+src Well Plated | https://www.wellplated.com/lemon-cheesecake-bars/
+ok  Base follows Jo Cooks (9 x 13 inch pan; crust 1 cup flour, 1/4 cup each cornstarch and sugar, 1/2 cup butter, 2 tbsp lemon zest, baked 15 minutes at 350°F; 24 oz cream cheese, 3 eggs, 1 cup sugar, 1/2 cup sour cream; 1 1/2 cups lemon curd; chill at least 3 hours)
+ok  Well Plated bakes an 8 x 8 inch pan with the same 350°F, a crust of 3/4 cup flour to 6 tbsp butter (same 2:1 ratio), a cheesecake baked 28 to 32 minutes until the centre is just set, and chills 4 to 8 hours; the smaller pan bakes sooner. Because Jo Cooks says 45 minutes until lightly browned, I wrote 40 to 45 minutes until the centre barely jiggles, and chill 3 hours or more
