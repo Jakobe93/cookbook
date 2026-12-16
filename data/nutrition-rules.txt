@@ -193,7 +193,7 @@ sweetened shredded coconut|unsweetened dried coconut|dried coconut|sweetened coc
 // Salt counts toward sodium (salt "to taste" can't be measured, so it isn't)
 ^salt$|kosher salt|sea salt|flaky salt|table salt|coarse salt|^salt \( | 214
 // Herbs, spices and leaveners: too little to count
-\b(cumin|coriander|paprika|turmeric|cinnamon|nutmeg|clove$|cloves$|whole clove|allspice|cardamom|oregano|thyme|^fresh basil|^basil|basil leaf|thai basil|rosemary|sage|^fresh dill|^dill$|dill weed|parsley|cilantro|^fresh mint|mint leaf|mint sprig|pickling spice|^mint$|dried mint|sofrito|recaito|fenugreek leaf|kasuri methi|chive|tarragon|bay leaf|curry leaf|curry powder|chili powder|cayenne|pepper flake|chili flake|black pepper|white pepper|peppercorn|garam masala|dabeli masala|chaat masala|pav bhaji masala|five-spice|seasoning|everything bagel|za'atar|sumac|saffron|vanilla extract|vanilla bean|vanilla paste|almond extract|peppermint extract|maple extract|rum extract|coconut extract|extract$|baking powder|baking soda|cream of tartar|yeast|gelatin|agar|celery salt|msg|bouillon|food colou?ring|sprinkle|nonpareil|lemongrass|galangal|lime leaf|star anise|fennel seed|mustard seed|cumin seed|caraway|celery seed|anise|^fresh ginger|ginger$|ground ginger|garlic powder|onion powder|berbere|ras el hanout|herbes|lemon zest|lime zest|orange zest|zest$|cinnamon stick|whole spice|epazote|pandan|kombu|wakame|bonito|nori|liquid smoke|rose water|orange blossom|vinegar|lemon peel|orange peel|tajín|tajin)\b | 0
+\b(cumin|coriander|paprika|turmeric|cinnamon|nutmeg|clove$|cloves$|whole clove|allspice|cardamom|oregano|thyme|^fresh basil|^basil|basil leaf|thai basil|rosemary|sage|^fresh dill|^dill$|dill weed|parsley|cilantro|^fresh mint|mint leaf|mint sprig|pickling spice|^mint$|dried mint|shiso|green chutney|mint chutney|sofrito|recaito|fenugreek leaf|kasuri methi|chive|tarragon|bay leaf|curry leaf|curry powder|chili powder|cayenne|pepper flake|chili flake|black pepper|white pepper|peppercorn|garam masala|dabeli masala|chaat masala|pav bhaji masala|five-spice|seasoning|everything bagel|za'atar|sumac|saffron|vanilla extract|vanilla bean|vanilla paste|almond extract|peppermint extract|maple extract|rum extract|coconut extract|extract$|baking powder|baking soda|cream of tartar|yeast|gelatin|agar|celery salt|msg|bouillon|food colou?ring|sprinkle|nonpareil|lemongrass|galangal|lime leaf|star anise|fennel seed|mustard seed|cumin seed|caraway|celery seed|anise|^fresh ginger|ginger$|ground ginger|garlic powder|onion powder|berbere|ras el hanout|herbes|lemon zest|lime zest|orange zest|zest$|cinnamon stick|whole spice|epazote|pandan|kombu|wakame|bonito|nori|liquid smoke|rose water|orange blossom|vinegar|lemon peel|orange peel|tajín|tajin)\b | 0
 
 // Nuts and seeds
 natural peanut butter|peanut butter|smooth peanut butter | 3399
@@ -220,7 +220,8 @@ pinto bean | 3270 | can=0.6
 navy bean|white bean|cannellini|great northern|white kidney | 3276 | can=0.95
 black-eyed pea|cowpea | 3284 | can=0.95
 refried bean | 3314 | can=1.05
-lentil|urad dal|chana dal|toor dal|moong dal|^dal$ | 3392 | can=0.6 canid=3393
+sprouted|moong sprout|mung sprout|bean sprout | 2008
+lentil|urad dal|chana dal|toor dal|moong dal|mung bean|moong bean|^dal$ | 3392 | can=0.6 canid=3393
 papad|papadum|poppadom | 3392 | each=13
 edamame | 6217
 extra-firm tofu|firm tofu|^tofu|medium tofu | 3418
@@ -345,7 +346,7 @@ rutabaga|turnip | 2444 | each=600
 radish|daikon | 2196
 portobello | 4973 | each=80
 mushroom|cremini|shiitake|oyster mushroom|enoki|chanterelle|porcini|morel | 4974 | each=18
-bean sprout|bamboo shoot | 2008
+bean sprout|bamboo shoot|sprouted|moong sprout|mung sprout | 2008
 avocado|guacamole | 1511
 okra | 2370
 artichoke | 2370 | each=20

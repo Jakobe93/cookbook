@@ -1,0 +1,10 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+chickpea-sundal | keeps 3
+
+panisse-chickpea-fries | keeps 3 ; freezes 3 ; window 2-24h @1-2: Cook the batter and chill the slab
+
+hiyayakko-japanese-chilled-tofu | keeps 1
+
+dubu-buchim-korean-pan-fried-tofu | keeps 4
+
+moong-sprouts-chaat | keeps 1

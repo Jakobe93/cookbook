@@ -1,0 +1,33 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# chickpea-sundal
+src Veg Recipes of India | https://www.vegrecipesofindia.com/chana-sundal/?load_all_comments=1
+src Spice Up The Curry | https://www.spiceupthecurry.com/chana-sundal-recipe/
+ok  Veg Recipes of India tempers 2 tbsp oil with 1 tsp each of mustard seeds and urad dal, 2 dried chilies, 10 to 12 curry leaves and a pinch of hing, then sautes cooked chickpeas 3 to 4 minutes and finishes with 2 to 3 tbsp coconut; ours matches
+ok  Spice Up The Curry uses half the quantity with 1 tbsp oil, 1/2 tsp of each seed, 8 to 10 curry leaves, 3 tbsp coconut and amchur or lemon juice, cooking 2 to 3 minutes; I took the lemon juice from it
+fix  Changed from the sources: used canned chickpeas instead of dried chickpeas that are soaked overnight and pressure-cooked (both sources say canned works), measured as about the same amount as 1 cup dried (roughly 2 1/2 cups cooked); hing is optional and some brands contain wheat, so I did not tag it gluten-free
+
+# panisse-chickpea-fries
+src Cookie and Kate | https://cookieandkate.com/panisse/
+src The Mediterranean Dish | https://www.themediterraneandish.com/panisse-chicpea-fries/
+ok  Cookie and Kate uses 262 g (2 1/4 cups) chickpea flour, 4 cups water, 1 1/2 tsp fine salt, 10 twists of pepper and 2 tsp olive oil, boils then whisks about 10 minutes, sets about 1 hour, cuts strips 3/4 inch wide and fries in 1/4 to 1/2 inch of oil at 175 to 190°C (350 to 375°F) for 5 to 8 minutes a batch; ours follows this
+ok  The Mediterranean Dish uses 4 cups water with 2 teaspoons of salt, whisks about 5 minutes, chills at least 2 hours and says chilling is essential for pan-frying, then fries 2 to 3 minutes per side
+fix  Changed from the sources: whisked 8 minutes and set 30 minutes at room temperature plus at least 1 hour chilled (middle of the two sources); used Cookie and Kate's 260 g flour because the second source's 300 g for 2 cups looks too heavy for the same 4 cups of water
+
+# hiyayakko-japanese-chilled-tofu
+src Just One Cookbook | https://www.justonecookbook.com/japanese-tofu-cold-tofu-hiyayakko
+src RecipeTin Japan | https://japan.recipetineats.com/chilled-tofu-hiyayakko-4-ways/
+ok  Just One Cookbook uses 14 oz (400 g) soft silken tofu, 1 green onion, 1 inch of ginger (about 1/2 tsp grated), 4 shiso leaves and soy sauce at the table, draining the tofu 10 minutes in paper towel without pressing and cutting it into 4 pieces; ours follows this
+ok  RecipeTin Japan uses about 300 g silken tofu in 4 pieces with 4 tbsp scallion and 2 tbsp grated ginger and no draining step; I took a middle ginger amount of about 1 tsp (between 1/2 tsp and 2 tbsp) and left out the bonito flakes both sources list as optional, so it is vegan
+
+# dubu-buchim-korean-pan-fried-tofu
+src Beyond Kimchee | https://www.beyondkimchee.com/pan-fried-tofu
+src Maangchi | https://www.maangchi.com/recipe/dububuchim-yangnyeomjang/comment-page-1
+ok  Beyond Kimchee uses 450 g firm tofu in 1/2 inch slices, 2 tbsp oil, 5 minutes a side, and a sauce of 3 tbsp soy sauce, 2 to 3 tsp gochugaru, 1 garlic clove, 1 tbsp sesame oil, 1 green onion and 2 tsp sesame seeds; ours follows this
+ok  Maangchi uses 400 g tofu in 8 slices about 6 mm thick, 3 tbsp oil, about 5 minutes a side, 2 tbsp soy sauce, 2 tsp gochugaru, 2 green onions, 2 tbsp sesame oil and 1/2 tsp sugar, and says leftovers keep 4 to 5 days in the fridge; I took a middle slice thickness of 1 cm, 2 1/2 tbsp soy sauce and 3 tbsp oil, and kept the first source's 1 tbsp sesame oil (the second's 2 tbsp looked heavy)
+
+# moong-sprouts-chaat
+src Veg Recipes of India | https://www.vegrecipesofindia.com/moong-sprouts-chaat-recipe
+src Whisk Affair | https://www.whiskaffair.com/sprouts-salad-recipe/
+ok  Veg Recipes of India uses 2 cups sprouted moong for 2 to 3 servings with 1 onion, 1 tomato, 1 boiled potato, 1/4 tsp red chili powder, 1/2 to 1 tsp chaat masala, 1 tsp lemon juice, optional chutneys, 3 to 4 tbsp sev and 4 to 6 crushed papdis, served right away; ours follows this
+ok  Whisk Affair uses 1 cup sprouts with 1/4 cup each onion, tomato and cucumber, 1/2 tsp each black salt and chaat masala and 1 tbsp lemon juice, and says it keeps about a day; I took the cucumber from it and a middle lemon amount of 2 tsp
+fix  Changed from the sources: the sprouts are always steamed 12 to 15 minutes (the second source's optional steaming time; the first says steam or boil with no time) because raw sprouts are a food-safety risk; used 250 g sprouts to make four snack-sized bowls

@@ -114,3 +114,9 @@ daigaku-imo-japanese-candied-sweet-potato | keeps 2
 banh-tom-vietnamese-shrimp-and-sweet-potato-fritters | keeps 1
 
 cheese-lumpia-filipino-fried-cheese-rolls | keeps 1 ; freezes 1 ; ahead 1 @1-2: Cut and roll the lumpia, cover and refrigerate
+
+mast-o-khiar-persian-cucumber-yogurt-bowls | keeps 2 ; window 0.5-48h @1-3: Make the yogurt and chill
+
+chilli-paneer | keeps 1
+
+bindaetteok-korean-mung-bean-pancakes | keeps 2 ; freezes 1 ; window 6-24h @1: Soak the mung beans
