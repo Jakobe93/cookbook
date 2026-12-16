@@ -11,7 +11,7 @@ const COOKED = /cooked|smoked|cured|canned|deli|rotisserie|prosciutto|salami|pep
 // Whole cuts of beef and lamb are safe once the outside is seared, so they only need a doneness cue when a token or word asks for one.
 const WHOLE_RED = /steak|sirloin|striploin|ribeye|rib-eye|flank|skirt|short rib|eye of round|tenderloin|brisket|chuck roast|lamb (leg|shoulder|chop|rack)/i;
 const POULTRY = /chicken|turkey|duck|cornish|hen\b|quail/i;
-const GROUND = /ground|mince|sausage|chorizo|meatball|burger|patt/i;
+const GROUND = /ground|mince|sausage|chorizo|meatball|burger|patt(y|ies)/i;
 const FISH = /salmon|trout|cod|halibut|tilapia|haddock|walleye|pickerel|pollock|snapper|bass|mahi|tuna|swordfish|fish|sole|perch|whitefish|arctic char|sablefish/i;
 const SHELL = /shrimp|prawn|scallop|mussel|clam|lobster|crab|calamari|squid|oyster/i;
 const DONE = /°C|no longer pink|until pink|turn pink|pink and|\{(red|redfinal|pork|duck|venison|fish)(:\d+)?\}|no pink|opaque|flakes|cooked through|open\b|until (it'?s )?done|set\b|firm|juices run clear|falls? apart|fall-apart|fork-tender|very tender|tender|shred/i;

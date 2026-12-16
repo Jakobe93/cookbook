@@ -109,7 +109,7 @@ cake flour|pastry flour | 4446
 whole wheat flour|whole-wheat flour|buckwheat flour | 4500
 almond flour|ground almond|almond meal | 2535
 chickpea flour|gram flour|besan | 4886
-cornstarch|corn starch|potato starch|tapioca starch|tapioca flour|sabudana|custard powder|tapioca pearl|arrowroot | 4419
+cornstarch|corn starch|potato starch|tapioca starch|wheat starch|tapioca flour|sabudana|custard powder|tapioca pearl|arrowroot | 4419
 cornmeal|polenta|grits|masa harina|semolina | 4418
 rolled oats|quick oats|old-fashioned oats|large-flake oats|quick-cooking oats|steel-cut oats|^oats$|oat flour|scottish oatmeal|pinhead oats|medium oatmeal|^oatmeal | 1413 | ml=0.36
 cooked (jasmine |basmati |white |long-grain |short-grain |brown )?rice|day-old rice|leftover rice|^rice, cooked | 4523
@@ -233,7 +233,7 @@ short rib|galbi | 502592 | use=0.8
 montreal smoked meat|smoked meat|pastrami | 2790
 brisket|corned beef | 2789
 roast beef | 6062
-pulled pork|roast pork | 1974
+pulled pork|roast pork|char siu|chinese bbq pork|chinese barbecue pork | 1974
 striploin|strip loin|new york|sirloin|porterhouse|t-bone|tenderloin steak|beef tenderloin|filet mignon|picanha|steak | 6107 | each=300
 beef chuck|chuck roast|stewing beef|stew beef|beef shank|beef stew|^beef | 5945
 veal | 3509 | each=120
@@ -341,7 +341,7 @@ rutabaga|turnip | 2444 | each=600
 radish|daikon | 2196
 portobello | 4973 | each=80
 mushroom|cremini|shiitake|oyster mushroom|enoki|chanterelle|porcini|morel | 4974 | each=18
-bean sprout | 2008
+bean sprout|bamboo shoot | 2008
 avocado|guacamole | 1511
 okra | 2370
 artichoke | 2370 | each=20
