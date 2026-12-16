@@ -304,7 +304,7 @@ carrot | 2380
 celery | 2386
 mini sweet pepper | 2484 | each=35
 red bell pepper|yellow bell pepper|orange bell pepper|sweet pepper|roasted red pepper|piquillo pepper | 2484 | each=120
-green bell pepper|bell pepper|green pepper|red pepper$|^pepper$|poblano|anaheim|cubanelle | 2413 | each=120
+green bell pepper|bell pepper|green pepper|padr[oó]n pepper|shishito|red pepper$|^pepper$|poblano|anaheim|cubanelle | 2413 | each=120
 tomatillo | 2255 | each=35
 jalapeño|jalapeno|serrano|thai chil|bird's eye|green chil|red chil|chili pepper|hot pepper|fresno|habanero|scotch bonnet|shishito | 4860
 zucchini|courgette|yellow squash|summer squash | 2225
