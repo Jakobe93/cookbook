@@ -303,3 +303,51 @@ src Mel's Kitchen Cafe | https://www.melskitchencafe.com/easy-lemon-sugar-cookie
 src Life, Love and Sugar | https://www.lifeloveandsugar.com/lemon-sugar-cookies/
 ok  Base is Mel's Kitchen Cafe: 1 cup butter, 1 1/2 cups sugar plus 1/3 cup lemon sugar, 1 egg, 1/4 cup lemon juice, 1 tbsp zest, 1/2 tsp each baking soda and baking powder, 350°F for 9-11 minutes, about 36 cookies. Life, Love and Sugar (1 cup butter, 1 cup + 2 tbsp sugar plus 2 tbsp brown sugar, 1 egg, 3-4 tbsp lemon juice, 2 tbsp zest, 1/2 tsp each soda and powder, 350°F for 7-10 minutes) has the same leavening and temperature
 fix  Mel's Kitchen Cafe prints 2 3/4 cups + 2 tbsp flour but also 409 g, which would be about 3 1/4 cups; Life, Love and Sugar uses 3 cups (390 g). I used 3 cups, in between, which matches the second source. No high-altitude extra flour needed
+
+# flourless-black-bean-brownies
+src Skinnytaste | https://www.skinnytaste.com/amazing-flour-less-brownies/
+src Well Plated | https://www.wellplated.com/black-bean-brownies/
+ok  Amounts follow Skinnytaste (one 14 oz can of beans, 2 eggs, 1/2 cup cocoa, 3/4 cup sugar, 1 cup chips, 175°C for 30-32 minutes in a 23 cm pan, 16 brownies); Well Plated uses two cans of beans with 1 cup cocoa (the same cocoa per can), 1 cup maple syrup and oats, baked at 165°C for 28-30 minutes in a 20 cm pan
+ok  Blending the beans until fully smooth matches both; a can of beans drains to about 1 1/2 cups. Check that the chocolate chips are labelled gluten-free if that matters
+
+# nut-free-sunflower-butter-cookies
+src Kids with Food Allergies | https://kidswithfoodallergies.org/recipes/super-simple-sunbutter-cookies/
+src Food by Maria | https://www.foodbymaria.com/2019/12/13/the-best-chewy-sunbutter-cookies
+ok  Amounts follow Kids with Food Allergies (1/2 cup margarine, 1/2 cup each sugar, 1 cup sunflower seed butter, 1/4 cup applesauce, 1 1/2 cups flour, 175°C for 12 minutes); Food by Maria also uses 1 cup sunflower seed butter and 1 cup total sugar but adds almond flour and milk (not nut-free) and bakes 11-12 minutes at 175°C
+ok  The page gives no yield ("golf ball-sized"); about 2-tablespoon balls make roughly 20 cookies by our estimate. Food by Maria's note that the cookies keep a week at room temperature and freeze 2 months is used for the storage tags
+
+# vegan-cashew-cheesecake
+src Nora Cooks | https://www.noracooks.com/wprm_print/baked-cashew-cheesecake
+src The Full Helping | https://www.thefullhelping.com/classic-vegan-cheesecake/
+ok  Crust and filling follow Nora Cooks (3/4 cup each almonds and oats, 1 1/2 cups cashews, 1 1/2 cups coconut cream, 1/2 cup maple syrup, 3 tbsp lemon juice, 175°C, crust 15 minutes then filling about 50 minutes, chill at least 6 hours); The Full Helping bakes at 175°C for 40 minutes with 1 cup cashews plus vegan cream cheese, 1 tbsp cornstarch and a graham crust, then chills overnight
+ok  Both agree on a jiggly centre when it comes out of the oven and on cooling before chilling. Use certified gluten-free oats for the gluten-free tag; the cheesecake contains almonds and cashews
+
+# whole-orange-almond-cake
+src RecipeTin Eats | https://www.recipetineats.com/wprm_print/whole-orange-cake-flourless
+src Tesco Real Food | https://realfood.tesco.com/recipes/whole-orange-and-almond-cake.html
+ok  Amounts follow RecipeTin Eats (2 medium oranges about 600 g, 6 eggs, 1 1/4 cups sugar, 2 3/4 cups almond meal, 1 1/4 tsp baking powder, 23 cm pan, oranges boiled 40 minutes); Tesco uses 3 small oranges, 225 g sugar and 300 g ground almonds and simmers the oranges for 1 1/2 hours
+ok  The sources disagree on baking: RecipeTin Eats 160°C for about 60 minutes, Tesco 180°C for 75-90 minutes. We took the middle, 170°C for about 70 minutes, with a foil tent if it browns early; the toothpick test decides
+
+# dairy-free-chocolate-sorbet
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/no-churn-chocolate-sorbet-19693584
+src Simply Whisked | https://www.simplywhisked.com/chocolate-sorbet/
+ok  Amounts and the no-churn method follow Food Network Kitchen (1 cup sugar, 1/2 cup Dutch-process cocoa, 1/2 tsp salt, 8 oz dark chocolate, 2 1/2 cups water, boiled 1 minute, chilled and beaten twice in the freezer, about 6 hours); Simply Whisked uses 3/4 cup sugar, 1/2 cup cocoa, 2 1/4 cups water and 6 oz chips, chilled and churned in an ice cream maker
+ok  Simply Whisked offers an optional liqueur, which we left out; the dish works without it. Beat times and freezer times are Food Network's. Check labels: dark chocolate can contain milk traces, so read the label for the dairy-free and vegan tags
+
+# vegan-lemon-layer-cake
+src Nora Cooks | https://noracooks.com/vegan-lemon-cake/comment-page-1
+src Rainbow Plant Life | https://rainbowplantlife.com/vegan-lemon-cake/
+ok  Cake and frosting follow Nora Cooks (1 1/4 cups soy or almond milk soured with 2 tsp vinegar, 1/2 cup each aquafaba, vegan butter and oil, 1 1/2 cups sugar, 3 cups cake flour, 1 tbsp baking powder, two 20 cm pans at 175°C for 30-35 minutes; frosting of 1 cup vegan butter and 4 cups icing sugar); Rainbow Plant Life also uses 1/2 cup each aquafaba, butter and oil but 3 1/2 cups all-purpose flour with baking powder and soda, minced lemon flesh and 33-35 minutes
+ok  Baking powder works out to 1 tsp per cup of flour, which is normal. Both sources whip the aquafaba only to foamy. We used Nora's 1 tbsp lemon extract (RPL uses fresh lemon pulp instead); we left out the optional yellow food colouring
+
+# sweet-potato-brownies
+src Minimalist Baker | https://minimalistbaker.com/?p=49410
+src Well Plated | https://www.wellplated.com/sweet-potato-brownies/
+ok  Amounts follow Minimalist Baker (1 cup sweet potato purée, 2/3 cup maple syrup, 1/2 cup almond butter, 1/2 cup cocoa, 2/3 cup oat flour, 1 tsp baking powder, 175°C for 28-32 minutes, 12 brownies; potato roasted at 190°C for 25-30 minutes); Well Plated uses 2 cups sweet potato with 3/4 cup maple, 1/3 cup cocoa, 1 cup white whole wheat flour and 2 eggs, baked 25-30 minutes at 175°C in a 20 cm pan
+ok  Roasting and steaming the potato gives the same smooth purée as Well Plated's microwaved potato. Sunflower seed butter in place of almond butter follows a Minimalist Baker commenter tip, not the recipe itself, and was not tested by us. Use certified gluten-free oat flour for the gluten-free tag
+
+# japanese-coffee-jelly
+src Just One Cookbook | https://www.justonecookbook.com/wprm_print/58575
+src NoRecipes | https://norecipes.com/easy-coffee-jelly/
+ok  Amounts follow Just One Cookbook (600 ml strong coffee, 4 g or 2 tsp kanten powder, 1/3 cup sugar, simmered 2 minutes, then a drizzle of 3 tbsp each condensed milk and milk); NoRecipes uses 4 cups coffee with the same 4 g agar and 1/4 cup sugar, served with cream and condensed milk, for a softer jelly
+ok  Just One Cookbook chills 4-5 hours; NoRecipes lists about 2 hours total. We chose the middle, about 45 minutes at room temperature plus 3 hours in the fridge. For a dairy-free version NoRecipes suggests sweetened coconut cream instead of the milk drizzle

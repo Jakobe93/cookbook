@@ -505,3 +505,4 @@ apricot | 1498 | each=35
 cocoa mix|hot chocolate mix|hot cocoa mix | 2869
 instant (french )?vanilla pudding mix|pudding mix|instant pudding | 4419 | use=1.1
 milk of choice|milk or non-dairy | 61
+margarine|vegan butter|plant butter|dairy-free butter | 118

@@ -91,3 +91,19 @@ peach-ice-cream | Creamy no-churn ice cream with a real fresh peach flavour and 
 cranberry-orange-cookies | Soft orange-scented cookies studded with tart cranberries and finished with a sweet orange glaze.
 
 lemon-sugar-cookies | Soft, chewy sugar cookies packed with lemon zest and juice and rolled in zesty lemon sugar.
+
+flourless-black-bean-brownies | Fudgy, flourless brownies made with black beans instead of flour, so they are gluten-free and lighter than most. Nobody will guess the secret ingredient.
+
+nut-free-sunflower-butter-cookies | Soft, chewy peanut-butter-style cookies made with sunflower seed butter, with no nuts or peanuts in the recipe, so they suit nut-free lunch boxes and classrooms. Check every label for nut warnings.
+
+vegan-cashew-cheesecake | A rich, creamy baked cheesecake made from cashews and coconut cream on an almond-oat crust. Vegan, dairy-free and egg-free, and no one will miss the cream cheese. Contains tree nuts.
+
+whole-orange-almond-cake | A moist, naturally gluten-free cake made from whole boiled oranges, ground almonds and eggs, with no flour or butter. Bittersweet, citrusy and good with yogurt or a cup of tea.
+
+dairy-free-chocolate-sorbet | A deep, dark chocolate sorbet made with cocoa and dairy-free dark chocolate, with no eggs and no ice cream machine needed. Intensely chocolatey and vegan if your sugar and chocolate are.
+
+vegan-lemon-layer-cake | A tall, tender two-layer lemon cake made without eggs or dairy, with fluffy aquafaba in the batter and a tangy lemon buttercream. Vegan birthday cake territory.
+
+sweet-potato-brownies | Fudgy, dense chocolate brownies sweetened with maple syrup and mashed sweet potato, with no eggs, dairy or wheat. Use sunflower seed butter for a nut-free version.
+
+japanese-coffee-jelly | Cubes of lightly sweet coffee jelly set with agar, served in glasses with a drizzle of sweet milk. A cool Japanese cafe dessert with no eggs or gluten. Contains caffeine; use decaf for kids.
