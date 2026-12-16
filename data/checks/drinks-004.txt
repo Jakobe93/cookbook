@@ -88,3 +88,51 @@ src A Bus on a Dusty Road | https://abusonadustyroad.com/manaw-soda-the-refreshi
 src Food.com | https://www.food.com/recipe/limeade-nam-manao-311706
 ok  Lime base follows A Bus on a Dusty Road (1 1/2 cups lime juice, 1/2 to 1 cup each sugar and water cooked into a syrup, 2 quarts soda water, mint); Food.com's Thai limeade uses 1 cup juice to 4 cups water with 3/4 cup sugar and a pinch of salt, which is sweeter and stronger per glass
 ok  Pinch of salt comes from Food.com (a traditional Thai touch); kaffir lime and the hot-water infusion are left out
+
+# root-beer-float
+src A Beautiful Mess | https://abeautifulmess.com/root-beer-float/
+src Bake It With Love | https://bakeitwithlove.com/root-beer-float
+ok  A Beautiful Mess uses 2 scoops of vanilla ice cream per float with root beer poured over to fill a tall glass (it prints 4 oz, which only fills a small glass); Bake It With Love uses 2 to 3 scoops and a whole bottle or can of root beer per float, poured slowly in stages, so I used 2 scoops and about 300 ml of root beer per glass
+ok  Chilled glass and slow pouring come from Bake It With Love; whipped cream and cherry are the optional garnish both pages mention
+
+# white-chocolate-mocha
+src Baking Mischief | https://bakingmischief.com/white-chocolate-mocha/
+src CopyKat Recipes | https://copykat.com/starbucks-white-chocolate-mocha/
+ok  Amounts follow Baking Mischief doubled for two (3/4 cup milk, 1 tbsp cream, 1 oz white chocolate, 1/2 cup strong coffee and 1 tsp sugar per mug); milk and cream are heated until steaming, then the chocolate is stirred in off the heat
+ok  CopyKat uses 1 cup milk, 3 tbsp white chocolate chips and 1.5 oz espresso per mug with the milk heated to about 65°C (150°F); a bit more chocolate and a little less coffee than Baking Mischief, so I used 55 g chocolate between two mugs and heated the milk to 70°C (160°F) as a middle ground
+
+# fresh-strawberry-milk
+src The View from Great Island | https://theviewfromgreatisland.com/fresh-strawberry-milk/
+src Alphafoodie | https://www.alphafoodie.com/strawberry-milk/
+ok  Base follows The View from Great Island (1 pint of strawberries, 3 cups milk, 1/2 tsp vanilla, a little sugar or honey, 15 to 30 seconds in the blender); it keeps a day or two in the fridge, so I allow 2 days and shake before drinking
+ok  Alphafoodie simmers 425 g strawberries with 1/3 cup sugar and a little water into a syrup and then blends with 4 cups of milk; the strawberry-to-milk ratio is about the same as ours, and I skipped the simmering and used 2 tbsp of sugar for the quick fresh-berry version
+
+# mint-shamrock-milkshake
+src Brown Eyed Baker | https://www.browneyedbaker.com/homemade-shamrock-shake/
+src Spend With Pennies | https://www.spendwithpennies.com/copycat-shamrock-shake/
+ok  Brown Eyed Baker uses 3 cups vanilla ice cream, 1 1/2 cups whole milk, 1/2 tsp mint extract and 6 drops of green food coloring for 2 shakes; Spend With Pennies uses 4 cups ice cream, 1/4 cup milk and 1/2 tsp peppermint extract
+ok  The two differ a lot in how thick the shake is, so I used 3 cups ice cream with 3/4 cup milk as the middle (thick but still sippable). Both use 1/2 tsp of extract; Brown Eyed Baker warns that peppermint extract is stronger than mint extract, so start with 1/4 tsp if you use peppermint
+
+# candy-cane-hot-chocolate
+src PBS Food | https://www.pbs.org/food/recipes/candy-cane-hot-cocoa
+src Joy Food Sunshine | https://joyfoodsunshine.com/wprm_print/peppermint-hot-chocolate-candy-cane-hot-chocolate
+ok  Follows PBS Food for 4 servings: 2/3 cup water, 1/3 cup cocoa, 3 crushed candy canes, 1/2 cup sugar, 1/4 tsp salt, 3 cups milk and 3/4 cup half-and-half, heated until it simmers without boiling
+ok  Joy Food Sunshine also uses 3 candy canes (45 g), 1/4 cup sugar and 2 tbsp cocoa with 6 oz melted chocolate and 2 1/2 cups milk for 6 servings, so the amount of candy cane per batch matches; mine is sweeter and not as thick since it uses no chocolate bar
+
+# cinnamon-syrup-latte
+src The Girl on Bloor | https://thegirlonbloor.com/homemade-cinnamon-dolce-latte/
+src CopyKat Recipes | https://copykat.com/starbucks-cinnamon-dolce-latte/
+ok  Syrup follows The Girl on Bloor in equal parts water and sugar (1 cup each with 4 cinnamon sticks, simmered about 10 minutes), halved here; they use 3 to 4 spoonfuls of syrup per latte and 2 shots of espresso with 1/2 cup milk
+ok  CopyKat uses 2 cups water, 1 1/2 cups sugar, 1/2 cup brown sugar, 5 cinnamon sticks and 1 tbsp vanilla simmered 25 minutes, then 1 tbsp syrup, 2 shots of espresso and 1 cup steamed milk per latte; I chose 2 tbsp of syrup per latte as a middle, and added the vanilla and the cooling step from CopyKat
+
+# homemade-chocolate-milk
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/chocolate-milk/
+src Dinner, then Dessert | https://dinnerthendessert.com/homemade-chocolate-milk/
+ok  Tastes Better From Scratch uses 1/2 cup cocoa, 1/2 cup sugar, 1/2 tsp salt and 1 tsp vanilla for 8 cups of milk, cooked with 1 cup of the milk for 2 to 3 minutes; I halved it to 4 cups and kept the method (I left out its optional cornstarch)
+ok  Dinner, then Dessert uses 1/4 cup cocoa, 1/2 cup sugar and 1/4 cup water for 4 cups of milk and chills 1 to 2 hours; its sugar is higher, so I used 1/3 cup as a middle, and the fridge keeping time (about 5 days) is within its "best in the first few days"
+
+# purple-cow
+src Taste of Home | https://www.tasteofhome.com/recipes/purple-cows
+src MyPlate | https://www.myplate.gov/recipes/purple-cow
+ok  Follows Taste of Home exactly: 1 1/2 cups milk, 3/4 cup thawed grape juice concentrate and 2 cups vanilla ice cream, blended until smooth, serves 4
+ok  MyPlate uses 6 fl oz (3/4 cup) frozen grape juice concentrate with 1 cup each of water and milk-powder milk, vanilla and ice, so the amount of concentrate matches; its version is lighter and has no ice cream
