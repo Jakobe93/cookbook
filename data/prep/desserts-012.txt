@@ -66,3 +66,19 @@ chocolate-chip-pie | keeps 3 ; freezes
 chocolate-hazelnut-truffles | keeps 7 ; freezes 2 ; window 5-48h @1-2: Make the ganache and chill
 
 chocolate-pound-cake | keeps 4 ; freezes
+
+karidopita-greek-walnut-syrup-cake | keeps 5 ; freezes
+
+bolo-de-fuba-brazilian-cornmeal-cake | keeps 3 ; freezes
+
+buckwheat-chocolate-chip-cookies | keeps 5 ; freezes
+
+nussecken-german-hazelnut-triangles | keeps 7 ; freezes ; ahead 2 @1-2: Make the dough and chill it
+
+badam-burfi-almond-fudge | keeps 7
+
+ricciarelli-sienese-almond-cookies | keeps 7 ; freezes ; window 2-24h @1-2: Make the dough and chill
+
+phirni-cardamom-ground-rice-pudding | keeps 3 ; window 4-48h @1-4: Make the phirni and chill
+
+cinnamon-ice-cream | keeps 0 ; freezes ; window 7-336h @1-5: Make and freeze the ice cream

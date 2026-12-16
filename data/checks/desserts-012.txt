@@ -209,3 +209,57 @@ src Baking a Moment | https://bakingamoment.com/chocolate-pound-cake/
 ok  Follows Brown Eyed Baker: 1 cup flour, 3/4 cup Dutch-process cocoa, 55 g milk chocolate, 1/3 cup boiling water, 1 cup butter, 1 cup sugar, 1/4 cup brown sugar, 2 tsp vanilla, 5 eggs, 8 1/2 x 4 1/2 inch loaf pan, 160°C (325°F) for 60-70 minutes, 2 hours cooling
 ok  Baking a Moment is a lighter loaf (3/4 cup butter, 3 eggs, sour cream, 1 1/4 cups cake flour) at 175°C (350°F) for 75-85 minutes; it agrees on a single loaf pan, one cup of sugar, a toothpick or skewer doneness test, and cooling in the pan, but the batters are different, so only the method and bake window were cross-checked
 fix Brown Eyed Baker lists 1 tsp salt and Baking a Moment 1 tsp kosher salt (about 1/2-3/4 tsp table salt); used 3/4 tsp salt to match both
+
+# karidopita-greek-walnut-syrup-cake
+src Jo Cooks | https://www.jocooks.com/recipes/karydopita-greek-walnut-cake/
+src The Greek Foodie | https://thegreekfoodie.com/karidopita-greek-walnut-cake/
+ok  Amounts, 175°C oven, about 35 minutes and cooled syrup over the hot cake follow Jo Cooks (7 eggs, 3/4 cup sugar, 3 cups walnuts, 1 1/2 cups breadcrumbs, 1 tbsp each baking powder and cinnamon; 2 cups each sugar and water for the syrup); The Greek Foodie uses fewer nuts and crumbs per egg, a 200°C oven and hot syrup on a cooled cake, which gives the same soaked result
+fix Left out the 1/4 cup cognac that Jo Cooks puts in the batter and the syrup; The Greek Foodie says it can be omitted, and the cake works without it. Walnuts given as 340 g for Jo Cooks' 3 cups (12-13 oz)
+
+# bolo-de-fuba-brazilian-cornmeal-cake
+src Goya | https://goya.com/en/recipes/Brazilian-Cornmeal-Cake
+src Skinnytaste | https://www.skinnytaste.com/cornmeal-cake-bolo-de-fuba/
+ok  Amounts follow Goya (1 cup each flour, fine cornmeal, sugar and milk, 2 eggs, 1/2 cup oil, 1 tbsp baking powder, 350°F Bundt, about 30 minutes)
+ok  Skinnytaste is a blender cake with no oil and more cornmeal per egg, 350°F for 50 minutes in a 9 x 13 pan; the temperature and the baking powder per cup of dry ingredients (1 tbsp for 2 cups) match. Baking time given as 30 to 35 minutes since Goya prints about 30
+
+# buckwheat-chocolate-chip-cookies
+src The View from Great Island | https://theviewfromgreatisland.com/buckwheat-chocolate-chip-cookies/
+src Bojon Gourmet | https://bojongourmet.com/buckwheat-chocolate-chip-cookies/
+ok  Amounts follow The View from Great Island (1/2 cup butter, 1/4 cup white and 3/4 cup brown sugar, 1 egg, 1 cup buckwheat flour, 3/4 cup other flour, 1 cup chips, 350°F, about 11 minutes); all-purpose flour used in place of white whole wheat
+ok  Bojon Gourmet uses a similar 1 cup of buckwheat flour with melted butter, tapioca flour and 375°F for 8 to 10 minutes, and says a rest gives thicker cookies, which is optional here
+fix Vanilla set at 2 tsp: Great Island prints 1 tbsp and Bojon Gourmet 1/2 tsp for a similar dough, so used a middle amount
+
+# nussecken-german-hazelnut-triangles
+src Taras Multicultural Table | https://tarasmulticulturaltable.com/nussecken-german-nut-corners/
+src Quick German Recipes | https://www.quick-german-recipes.com/nut-corners-recipe.html
+ok  Base, jam layer, 180°C oven and 30 to 35 minute bake follow Taras Multicultural Table (280 g flour, 100 g sugar, 113 g butter, 2 eggs, 150 g apricot jam, 9 x 13 pan, 24 pieces)
+ok  Quick German Recipes uses the same dough proportions and topping method for a larger 11 x 17 pan with almonds or hazelnuts, 182°C for 20 to 25 minutes, and 227 g of chocolate for 60 pieces
+fix Topping set at 350 g hazelnuts and 150 g butter: Taras prints 400 g nuts to 142 g butter, Quick German Recipes 345 g nuts to 171 g butter for a larger pan, so used a middle ratio. Vanilla extract (2 tsp) replaces Taras' vanilla sugar; chocolate reduced to 225 g
+
+# badam-burfi-almond-fudge
+src Cook With Manali | https://www.cookwithmanali.com/easy-badam-burfi/
+src Swasthi's Recipes | https://indianhealthyrecipes.com/badam-burfi-recipe-almond-burfi-no-milk-no-blanch/
+ok  Follow Cook With Manali (1 cup fine almond flour, 1/2 cup + 1 tbsp sugar, 1/4 cup water, 1/4 tsp cardamom, 1 1/4 tsp rose water, 1 tsp ghee; cook about 9 minutes to a non-sticky ball, roll 1/8 inch thick); sugar given as a plain 1/2 cup as in Swasthi's Recipes
+ok  Swasthi's Recipes uses 1 cup almond flour, 1/2 cup sugar, 1/4 cup water, 2 tsp ghee, 9 to 10 minutes of cooking and 1/8 to 1/4 inch thickness, which matches ours
+fix Rolled to 6 mm and cut to 16 pieces: Manali cuts about 20 thinner pieces and Swasthi's about 9 thicker ones
+
+# ricciarelli-sienese-almond-cookies
+src Food Republic | https://www.foodrepublic.com/2217493/ricciarelli-italian-almond-cookies-recipe/
+src Tasting Table | https://www.tastingtable.com/1245022/ricciarelli-tuscan-almond-cookies-recipe/?mode=print
+ok  Follow Food Republic (2 egg whites, 2 cups almond flour, 1/4 cup flour, 1 3/4 cups icing sugar plus dusting, 1/2 tsp baking powder, orange zest, 325°F for 12 to 15 minutes); chilled less than its 12 hours
+ok  Tasting Table uses 2 1/2 cups almond flour, 1 2/3 cups icing sugar, 1 tbsp flour, 325°F for 12 minutes and a rest of at least 2 hours, ideally overnight, which matches our chilling and bake
+fix Icing sugar listed as 2 cups in total (1 1/2 cups in the dough, the rest for rolling and dusting) since Food Republic prints 1 3/4 cups divided plus extra for dusting
+
+# phirni-cardamom-ground-rice-pudding
+src Veg Recipes of India | https://www.vegrecipesofindia.com/phirni-recipe-punjabi-phirni-recipe/
+src Swasthi's Recipes | https://www.indianhealthyrecipes.com/phirni
+ok  Follow Veg Recipes of India (1/4 cup basmati ground coarse, 1 litre milk, 1/2 cup sugar, 10 to 12 each almonds and pistachios, 1/2 tsp cardamom, saffron, 2 tsp rose water; about 25 minutes, then 5 to 6 more, chilled at least 4 hours)
+ok  Swasthi's Recipes uses the same 1/4 cup rice and 4 cups milk with 6 to 8 tbsp sugar and a similar method, which matches ours
+fix Freezing left out: Veg Recipes of India says 1 week frozen, but its own tips say freezing changes the texture
+
+# cinnamon-ice-cream
+src David Lebovitz | https://www.davidlebovitz.com/cinnamon-ice-cream-recipe/
+src Recipe Girl | https://www.recipegirl.com/cinnamon-ice-cream/
+ok  Follow David Lebovitz (1 cup milk, 2 cups cream, 3/4 cup sugar, 5 yolks, 10 cinnamon sticks steeped 1 hour, custard strained into cold cream, chilled then churned)
+ok  Recipe Girl uses 4 yolks, 3 cups cream, 1 cup milk, 3/4 cup sugar and 2 tsp ground cinnamon, cooks the custard until thick and chills it at least 8 hours; ours chills at least 4 hours as a middle
+fix Cooked the custard to 74°C (165°F), the Health Canada temperature for egg dishes, since neither source gives one

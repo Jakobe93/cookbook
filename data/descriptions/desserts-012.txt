@@ -65,3 +65,19 @@ chocolate-chip-pie | The famous cookie-in-a-crust pie: a gooey brown sugar and c
 chocolate-hazelnut-truffles | Silky chocolate and hazelnut ganache centres rolled by hand and dipped in chocolate, with a crunch of toasted nuts. A make-ahead holiday gift.
 
 chocolate-pound-cake | A dense, buttery, deep-chocolate loaf with a fine, tender crumb and a crackly top. Slice thick and serve with whipped cream and fresh berries.
+
+karidopita-greek-walnut-syrup-cake | A Greek walnut cake spiced with cinnamon and clove, soaked in a fragrant syrup while still warm. Moist, nutty and better the next day.
+
+bolo-de-fuba-brazilian-cornmeal-cake | A tender, golden Brazilian cornmeal cake with a fine crumb and a sweet corn flavour. Lovely warm with coffee.
+
+buckwheat-chocolate-chip-cookies | Nutty, slightly earthy chocolate chip cookies made with buckwheat flour, with crisp edges and soft middles.
+
+nussecken-german-hazelnut-triangles | German nut corners: a buttery shortcrust base with apricot jam and a caramelly hazelnut topping, finished with chocolate-dipped corners.
+
+badam-burfi-almond-fudge | Soft, fragrant Indian almond fudge scented with cardamom and rose, cut into diamonds. Only a handful of ingredients.
+
+ricciarelli-sienese-almond-cookies | Soft, chewy Tuscan almond cookies with orange zest, dusted in icing sugar. Naturally nut-forward and traditionally served at Christmas.
+
+phirni-cardamom-ground-rice-pudding | A creamy North Indian pudding of coarsely ground rice cooked in milk with cardamom, saffron and nuts. Served well chilled.
+
+cinnamon-ice-cream | Silky custard ice cream infused with whole cinnamon sticks, warm and mellow in flavour. Wonderful with apple pie or warm brownies.
