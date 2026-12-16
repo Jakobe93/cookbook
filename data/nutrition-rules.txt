@@ -168,9 +168,9 @@ falafel | 3339 | each=17
 popcorn | 4110
 rice flour|mochiko | 6192 | ml=0.63
 // Sugars and sweet things
-brown sugar|piloncillo|jaggery|gur|panela|demerara|turbinado|coconut sugar|palm sugar | 4317
+brown sugar|piloncillo|jaggery|panela|demerara|turbinado|coconut sugar|palm sugar | 4317
 icing sugar|powdered sugar|confectioners | 4319
-cinnamon sugar|^sugar$|granulated sugar|white sugar|caster sugar|superfine|fine sugar|^sugar \(|^sugar or|cane sugar|coarse sugar|pearl sugar|sanding sugar|cinnamon sugar | 4318
+cinnamon sugar|^sugar$|granulated sugar|white sugar|caster sugar|superfine|sugar for |fine sugar|^sugar \(|^sugar or|cane sugar|coarse sugar|pearl sugar|sanding sugar|cinnamon sugar | 4318
 maple syrup|^maple$|pure maple | 4326
 ^honey | 4294
 corn syrup|golden syrup|glucose | 4323
