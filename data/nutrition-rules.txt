@@ -167,10 +167,11 @@ pretzel | 4394 | ml=0.25 each=10
 cracker|saltine|crispbread|oatcake|papdi|flat puri|puri for | 3862 | ml=0.3 each=4
 falafel | 3339 | each=17
 popcorn|makhana|fox nut | 4110
-rice flour|mochiko | 6192 | ml=0.63
+rice flour|mochiko|joshinko|shiratamako|glutinous rice flour|sweet rice flour | 6192 | ml=0.63
 // Sugars and sweet things
 brown sugar|piloncillo|jaggery|panela|demerara|turbinado|coconut sugar|palm sugar | 4317
 icing sugar|powdered sugar|confectioners | 4319
+sugar for the soaking syrup | 4318 | use=0.5
 cinnamon sugar|^sugar$|granulated sugar|white sugar|caster sugar|superfine|sugar for |fine sugar|^sugar \(|^sugar or|cane sugar|coarse sugar|pearl sugar|sanding sugar|cinnamon sugar | 4318
 maple syrup|^maple$|pure maple | 4326
 ^honey|runny honey|liquid honey|raw honey | 4294
@@ -335,7 +336,7 @@ snow pea|snap pea|sugar snap | 2146
 frozen peas and carrot|peas and carrot|mixed vegetable|frozen vegetable|stir-fry vegetable | 2155
 split pea | 3392
 pea$|^peas|green pea|frozen pea | 2151
-corn on the cob|corn kernel|^corn$|sweet corn|frozen corn|creamed corn|cream-style corn|hominy | 2391 | each=90
+corn on the cob|corn kernel|^corn$|sweet corn|frozen corn|whole kernel corn|canned corn|creamed corn|cream-style corn|hominy | 2391 | each=90
 asparagus | 1990
 beet | 2500
 parsnip | 2406
@@ -420,6 +421,8 @@ tzatziki | 502163
 bruschetta topping | 2460
 toffee bit | 6233
 red bean paste|sweet bean paste | 3243 | use=0.6
+sweetened red beans|red beans in syrup|ube halaya|ube jam|macapuno | 3243 | use=0.8
+nata de coco|coconut gel | 4323 | use=0.3
 meringue nest | 4318 | each=15
 wheat squares cereal|shreddies | 1279
 shirataki | 0

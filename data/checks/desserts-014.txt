@@ -141,3 +141,54 @@ src Hot Thai Kitchen | https://hot-thai-kitchen.com/black-sticky-rice-pudding
 fix Used 3/4 cup sugar as a middle: RecipeTin Eats uses 1 cup palm or brown sugar for 1 cup black plus 4 tbsp white rice, Hot Thai Kitchen uses 1/2 cup palm sugar for 1/2 cup plus 2 tbsp rice and says to start low with granulated. Taste and add more. Left out the taro, young coconut and corn extras from Hot Thai Kitchen.
 ok  RecipeTin Eats (base): 1 cup black rice, 4 tbsp white rice, 4 cups water, 2 pandan leaves, soak 4 hours, simmer 30 minutes, 1/2 cup coconut cream with salt, toasted coconut at 180°C (350°F) for 5-8 minutes
 ok  Hot Thai Kitchen uses the same ratio of about 3.2 parts water to rice (2 cups for 1/2 cup black plus 2 tbsp white), soaks 4 hours or overnight and cooks 25-30 minutes
+
+# beijinhos-brazilian-coconut-kisses
+src The Cinnamon Jar | https://thecinnamonjar.com/beijinhos-brazilian-coconut-kisses/
+src Camila Made | https://camilamade.com/beijinho-de-coco/
+ok  Condensed milk, butter, vanilla, 80 g coconut stirred in, cooked until the mixture holds a spatula line, then chilled and rolled in coconut follows The Cinnamon Jar (397 g can, 30 g butter, 80 g coconut, 24 balls, chill 30 minutes then 1 to 2 hours); Camila Made cooks about 20 minutes on low with cream and coconut and shapes 23 pieces, same method
+ok  Can size listed as 385 g to match the Canadian 300 mL can (397 g in the source), difference is small. Rolling coconut set at 60 g since neither source weighs it. Cloves left out (optional in both). Keeps up to 7 days chilled in both; Camila Made says not to freeze, so freezing is not listed.
+
+# rasgulla-bengali-cheese-dumplings-in-syrup
+src Veg Recipes of India | https://www.vegrecipesofindia.com/rasgulla-recipe-how-to-make-rasgullas/
+src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/rasgulla-recipe/
+ok  Chenna from 1 L whole milk and 2 to 3 tbsp lemon juice, 18 balls, cooked covered in syrup, follows Veg Recipes of India (2 cups sugar to 4 cups water, 1 tsp semolina, 7 to 11 minutes cooking); Indian Healthy Recipes uses 1 1/2 cups sugar, 3 cardamom pods and rests the covered pot 20 minutes
+ok  Sugar set at 1 3/4 cups, between the two. Boil time of 10 minutes matches Indian Healthy Recipes, inside Veg Recipes of India's range. Keeps about 5 days refrigerated (source says about a week); not frozen.
+
+# shrikhand-saffron-cardamom-yogurt-dessert
+src Veg Recipes of India | https://www.vegrecipesofindia.com/shrikhand-recipe
+src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/shrikhand-recipe/
+ok  Quick Greek yogurt method follows Veg Recipes of India (400 g Greek yogurt, 1/3 to 1/2 cup sugar, 1/4 tsp cardamom, saffron in warm milk, whisked 6 to 7 minutes, chilled); amounts scaled up to 750 g for 4 servings with 2/3 cup sugar and 1/2 tsp cardamom
+ok  Indian Healthy Recipes uses 1 1/2 cups Greek yogurt with 1/4 cup powdered sugar, 1/4 to 1/2 tsp cardamom and saffron, matching the sugar ratio. Both keep it up to a week in the fridge and freeze 1 to 2 months. Nutmeg skipped (optional in the base source).
+
+# mitarashi-dango-sweet-soy-glazed-rice-dumplings
+src Just One Cookbook | https://www.justonecookbook.com/mitarashi-dango/
+src MasterClass | https://www.masterclass.com/articles/mitarashi-dango-recipe
+ok  Dough and glaze follow Just One Cookbook (2/3 cup joshinko, 3/4 cup shiratamako, 2/3 cup boiling water, 16 pieces of about 20 g, boiled until floating then 1 to 2 minutes, ice bath, 4 tbsp sugar, 2 tbsp soy sauce, 2/3 cup water, 2 tbsp starch); MasterClass uses the same two flours with warm water and a thicker sauce, boiled 1 minute after floating
+ok  Boil after floating set at 2 minutes (top of Just One Cookbook's range) so the centre is cooked. Dough makes 15 balls (3 on each of 5 skewers) rather than 16.
+fix Mirin (2 tbsp in the glaze in both sources) left out because it contains alcohol, and the sugar raised from 4 to 5 tbsp and water to 3/4 cup to make up the sweetness and volume; flavour is slightly less deep but it works without
+ok  Cooked dango go hard in the fridge according to Just One Cookbook, so keeps 0: eat the day they are made
+
+# pan-de-elote-mexican-sweet-corn-cake
+src Muy Bueno | https://muybuenoblog.com/mexican-skillet-corn-cake/
+src M.A. Kitchen (Maricruz Avalos) | https://www.maricruzavalos.com/pan-de-elote/
+ok  Follows Muy Bueno (two 15 oz cans corn, one 14 oz can condensed milk, 1/2 cup butter, 1/3 cup brown and 1/2 cup white sugar, 3 eggs, 1 cup flour, 2 tsp baking powder, 350°F for 45 to 50 minutes, serves 8); the corn is listed as 3 cups drained, which matches Maricruz Avalos
+ok  Maricruz Avalos uses rice flour, 2/3 cup sugar, separated eggs and 350°F (180°C) for 50 to 60 minutes in a 9 in square pan, so the 23 cm square pan and 45 to 50 minute bake used here sit between the two. Muy Bueno uses a cast-iron skillet; a baking dish is more common at home. Keeps 4 days chilled (Muy Bueno 3 days at room temperature, Maricruz Avalos up to 5 days in the fridge), freezes 2 months.
+
+# halo-halo-filipino-shaved-ice-sundae
+src Kawaling Pinoy | https://www.kawalingpinoy.com/halo-halo/
+src The Little Epicurean | https://www.thelittleepicurean.com/2017/06/halo-halo.html
+ok  Add-ins, evaporated milk and ice cream follow Kawaling Pinoy (1/2 cup each of beans, nata de coco and jackfruit, 1/4 cup macapuno, 1/2 cup ube halaya, 1 cup evaporated milk, 4 servings); The Little Epicurean layers red and white beans, coconut gel, macapuno and jackfruit under shaved ice with evaporated milk and ube ice cream, giving 1 tbsp milk per glass (we use more, as Kawaling Pinoy does)
+fix Neither source gives a quantity of ice; about 2 cups shaved ice per glass (8 cups cubes for four) is my estimate. Kaong, saba bananas, gulaman, leche flan and pinipig are left out (optional in both and harder to find in Thunder Bay), and the white beans are folded into one bean measure.
+ok  Most jarred add-ins come from the Asian or Filipino aisle; if jackfruit or macapuno cannot be found, double the beans and nata de coco.
+
+# tangyuan-black-sesame-rice-balls-in-ginger-syrup
+src The Kitchn | https://www.thekitchn.com/tang-yuan-recipe-23625165
+src Omnivore's Cookbook | https://omnivorescookbook.com/black-seseam-sweet-rice-balls
+ok  Follows The Kitchn (1/4 cup roasted black sesame, 2 tbsp butter, 1 tbsp sugar, 1 cup glutinous rice flour, 1/2 cup warm water plus extra, 15 balls, ginger syrup simmered 10 minutes, simmer 8 to 10 minutes); Omnivore's Cookbook uses 24 balls, 200 g flour to 200 mL water, and cooks only 2 minutes after they float
+ok  Cooking after floating set at 3 minutes, between the two. Sesame is measured as 40 g for the Kitchn's 1/4 cup. Omnivore's Cookbook says mochi flour gives poor results while The Kitchn recommends Mochiko; use regular Thai or Chinese glutinous rice flour and add water gradually. Cooked balls keep 2 days in syrup; uncooked balls freeze up to 3 months.
+
+# mango-sago-mango-coconut-tapioca-pudding
+src Hungry Huy | https://www.hungryhuy.com/mango-sago/
+src Chowhound | https://www.chowhound.com/1599788/mango-sago-mango-coconut-tapioca-pudding-recipe
+ok  Follows Hungry Huy (1/2 cup mini tapioca pearls boiled 12 minutes then rested covered 12 minutes, one 13.5 fl oz can coconut milk, 3 tbsp condensed milk, 1/8 tsp salt, 1 1/2 cups mango puree plus 1 1/2 cups diced, chilled at least 30 minutes, 4 servings); Chowhound boils 1/2 cup pearls about 10 minutes, then uses 2 cups coconut milk, 1/4 cup honey and 2 large mangoes for 3 servings
+ok  Mango listed by weight (about 500 g for 3 cups diced); the 400 mL can replaces the 13.5 fl oz can. Hungry Huy says assemble up to a day ahead and Chowhound keeps it up to 3 days, so keeps 2 is chosen. Pearls should not be stored in water.
