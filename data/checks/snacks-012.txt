@@ -245,3 +245,52 @@ src The Recipe Critic | https://therecipecritic.com/stuffed-mushroom-dip/
 src Closet Cooking | https://www.closetcooking.com/hot-cheesy-mushroom-dip/
 ok  The Recipe Critic uses 16 oz chopped mushrooms, 8 oz cream cheese, 1/2 cup sour cream and 1 1/2 cups Parmesan, baked at 375°F for 10 to 12 minutes; Closet Cooking uses 8 oz mushrooms with cream cheese, sour cream, mayonnaise, mozzarella and Parmesan baked at 350°F
 fix  Left out the sausage the Recipe Critic includes so the dip is vegetarian. Its method says a 1- or 2-quart dish while its ingredient list says 2 or 3 quarts, so we used a 2-litre (2-quart) dish. Closet Cooking's white wine was left out
+
+# cranberry-orange-almond-energy-bites
+src Gimme Some Oven | https://www.gimmesomeoven.com/cranberry-orange-almond-energy-bites/print-recipe/81811/
+src Food Faith Fitness | https://www.foodfaithfitness.com/cranberry-orange-energy-bites/
+ok  Gimme Some Oven is the base: 1 cup each Medjool dates and almonds, 2/3 cup each cranberries and oats, 1/2 cup coconut, 2 tbsp flax, 1 tsp vanilla, zest of 1 orange plus 2 tbsp juice, with a coconut and orange zest coating; keeps 1 week in the fridge and 3 months in the freezer
+ok  Food Faith Fitness uses a similar dried fruit and nut base (dates, cranberries, almonds, orange zest) and chills the bites at least 30 minutes; the base recipe has no chill, so I use a shorter 15 minute chill just to firm them
+
+# lemon-coconut-energy-bites
+src The Conscientious Eater | https://theconscientiouseater.com/lemon-coconut-energy-bites/
+src The Endless Meal | https://www.theendlessmeal.com/coconut-lemon-energy-balls/
+ok  The Conscientious Eater is the base: 1 cup oats, 1 cup unsweetened coconut, 1 1/2 cups dates, 1/4 cup lemon juice, 2 tbsp melted coconut oil, 1 tsp optional vanilla and the peel of 1 lemon, making 15 bites
+ok  The Endless Meal is a cashew version but matches the flavour balance (1/4 cup lemon juice, 2 tbsp coconut oil, 1 cup coconut) and chills at least 1 hour; the base has no chill, so I use a 20 minute chill to firm. Fridge life is 5 days from the base, frozen 1 month to be cautious (Endless Meal says 3 months)
+
+# goat-cheese-and-walnut-stuffed-dates
+src The Mediterranean Dish | https://www.themediterraneandish.com/stuffed-dates/
+src Flavour and Savour | https://flavourandsavour.com/goat-cheese-stuffed-dates-with-walnuts-and-mint
+ok  The Mediterranean Dish is the base: 20 Medjool dates, goat cheese, walnuts, honey drizzle and optional pepper flakes, with an optional warm bake at 175°C (350°F) for 5 to 10 minutes; it uses 115 g cheese for 20 dates
+ok  Flavour and Savour uses about 1 tsp (roughly 5 g) of goat cheese per date and toasted walnut halves, and says the dates can be stuffed a day ahead; I use 100 g cheese for 20 dates (in between) and toast the walnuts. I left out its mint leaf, which wilts
+
+# pumpkin-and-sunflower-seed-bars
+src Wholesome Patisserie | https://wholesomepatisserie.com/seed-bars/
+src Feasting at Home | https://www.feastingathome.com/seed-bars
+ok  Wholesome Patisserie is the base: 1 cup coconut, 1/2 cup each pumpkin and sunflower seeds, 1/3 cup each hemp and chia, 1 tsp cinnamon, 1/4 tsp salt, 1/2 cup honey, 22 cm (9 inch) tin, 160°C (320°F) for 20 to 25 minutes, 14 bars, keeps 1 week at room temperature
+ok  Feasting at Home uses a similar total of seeds and coconut with 1/2 cup honey in a smaller 20 cm (8 inch) pan and bakes at 150°C (300F) for 40 to 55 minutes; I kept the base's pan, temperature and time because the layer is thinner in the larger tin
+
+# yogurt-dipped-strawberries
+src Live Eat Learn | https://www.liveeatlearn.com/frozen-yogurt-covered-strawberries/
+src Chatelaine | https://chatelaine.com/recipes/chatelainekitchen/frozen-yogurt-covered-strawberries/
+ok  Live Eat Learn is the base: 12 small to medium strawberries and 1 cup (230 g) Greek yogurt, dipped by the green tops and frozen about 2 hours, with an optional second coat
+fix Added 1/2 tsp vanilla to plain yogurt, since Chatelaine recommends vanilla yogurt and the recipe needs a third ingredient for the app; skip it if you buy vanilla yogurt
+ok  Chatelaine also dips in Greek-style yogurt (vanilla suggested), freezes about 2 hours and adds a second dip for a thicker coat; the fetched page gave no amounts, so amounts come from Live Eat Learn only
+
+# cauliflower-fritters
+src Kitchen Sanctuary | https://www.kitchensanctuary.com/cauliflower-fritters/
+src The Mediterranean Dish | https://www.themediterraneandish.com/cauliflower-fritters-recipe/comment-page-4
+ok  Kitchen Sanctuary is the base: 350 g small florets, 1/2 cup flour, 50 g Parmesan, 1 egg, 1/2 tsp each salt and pepper, lemon zest, herbs, 1 garlic clove, 3 tbsp olive oil, steamed or boiled 6 minutes, fried 3 to 4 minutes per side; makes 8 to 10
+ok  The Mediterranean Dish uses about 3 cups of florets (about 350 g) boiled 4 minutes, 1 cup flour and 2 eggs, with cumin, mint and a spiced batter, fried until golden and keeping 2 to 3 days in the fridge; its flour amount is higher because it has no cheese, so I added a "spoonful more flour if the mix is loose" step
+
+# broccoli-parmesan-fritters
+src Smitten Kitchen | https://smittenkitchen.com/2012/06/broccoli-parmesan-fritters/
+src RecipeTin Eats | https://www.recipetineats.com/broccoli-fritters/comment-page-2/
+ok  Smitten Kitchen is the base: 225 g broccoli, 1 egg, 1/2 cup flour, 1/3 cup Parmesan, 1 garlic clove, 1/2 tsp salt, 2-tablespoon mounds fried in 2 to 3 tbsp oil per batch, 2 to 3 minutes then 1 to 2 minutes more, makes about 9
+ok  RecipeTin Eats (via its comment page) uses about 3 cups of broccoli, 1/2 cup flour, 1/4 cup Parmesan, 1 egg and 2 tbsp milk fried 2 to 3 minutes per side, freezable and reheated in a dry pan; I used the base's amounts. I fry in vegetable oil (sources allow olive or vegetable). The yogurt sauce is scaled from Smitten Kitchen's suggestion (1 cup yogurt, 2 tbsp lemon juice)
+
+# roasted-delicata-squash-half-moons
+src Cookie and Kate | https://cookieandkate.com/roasted-delicata-squash-recipe/
+src Love and Lemons | https://www.loveandlemons.com/roasted-delicata-squash/
+ok  Cookie and Kate is the base: 2 medium delicata (about 900 g), 1 tbsp olive oil, 1/4 tsp salt, 220°C (425°F), 1/2 inch half-moons, roasted 25 to 35 minutes with a flip halfway
+ok  Love and Lemons uses the same 2 squash, 1 tbsp oil and a heaping 1/4 tsp salt with pepper at 220°C (425°F) for 20 to 30 minutes; I used 25 minutes with up to 5 more if needed

@@ -1,0 +1,91 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# old-fashioned-egg-custard-pie
+src Taste of Home | https://www.tasteofhome.com/recipes/old-fashioned-custard-pie/print/
+src Lana's Cooking | https://www.lanascooking.com/egg-custard-pie/
+ok  Follows Taste of Home (4 eggs, 2 1/2 cups milk; blind-baked crust at 200°C, filling baked 25-30 minutes until a knife comes out clean; cooled 1 hour then chilled 3 hours)
+ok  Lana's Cooking uses 3 eggs plus a yolk, 3/4 cup sugar and 1/4 tsp each salt and nutmeg in an unbaked crust for 40-50 minutes; we took the middle on sugar (2/3 cup vs 1/2 and 3/4) and cut the nutmeg to 1/2 tsp (Taste of Home uses 1 tsp, Lana's 1/4 tsp), left out Taste of Home's almond extract, and keep the baked-until-set test so the eggs are fully cooked
+
+# coconut-custard-pie
+src Taste of Home | https://www.tasteofhome.com/recipes/can-t-miss-coconut-custard-pie/
+src Beyond Frosting | https://beyondfrosting.com/old-fashioned-coconut-custard-pie
+ok  Follows Taste of Home (1 cup chopped sweetened coconut, 3 eggs, 2 1/2 cups 2% milk, 2/3 cup sugar, 3 tbsp flour; blind bake 230°C then 175°C for 45-50 minutes until a knife comes out clean; cool 1 hour; keeps 3-4 days)
+ok  Beyond Frosting uses 3 eggs, 1/2 cup sugar, 1 cup each milk and coconut milk, 2 cups coconut and no flour, baked at 230°C 20 minutes then 175°C 20-25; the 2-hour chill is ours, as Beyond Frosting chills 4 hours and Taste of Home only cools 1 hour. Baked until set so the eggs are fully cooked
+
+# cherry-hand-pies
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/simple-cherry-pastry-pies/
+src Taste of Home | https://www.tasteofhome.com/recipes/cherry-hand-pies/
+ok  Follows Sally's Baking Addiction (500 g cherries, 1/2 cup sugar, 1 1/2 tbsp cornstarch, 1 tsp lemon juice, 1 tsp vanilla; 2 sheets puff pastry cut into 6, makes 6 pies; 25 minute chill; 190°C for 30-35 minutes)
+ok  Taste of Home fills 8 pie-dough hand pies at 200°C for 25-30 minutes with a cherry filling thickened with cornstarch and tapioca, plus cherry brandy and an icing; we left out the brandy (no alcohol) and the icing
+
+# peach-hand-pies
+src House of Nash Eats | https://houseofnasheats.com/peach-hand-pies/
+src Saving Dessert | https://www.savingdessert.com/peach-hand-pies
+ok  Follows House of Nash Eats (5 peaches, 1/2 cup sugar, 2 tbsp cornstarch, juice of 1/2 lemon, 1/2 tsp cinnamon, vanilla; macerate 15-20 minutes then simmer the drained juices; 2 pie crusts; 200°C for 20-25 minutes; their glaze is 2 cups icing sugar with 2 tbsp cream, ours is smaller)
+ok  Saving Dessert makes 20 smaller pies from a homemade shortening dough with 1 tbsp filling each, baked at 175°C for 30 minutes with a 1 cup icing sugar glaze; we kept the hotter, shorter bake and its 1 cup glaze. The sources give no clear pie count, so 12 is an estimate from two refrigerated crusts cut into 10 cm rounds, and any extra filling is good over yogurt
+
+# lemon-curd-tartlets
+src A Baking Journey | https://www.abakingjourney.com/lemon-curd-tartlets/
+src Completely Delicious | https://www.completelydelicious.com/wprm_print/mini-lemon-curd-tarts
+ok  Follows A Baking Journey (250 g flour, 50 g icing sugar, 120 g butter, 1 egg; 18 shells chilled 1 hour then 2 hours, baked at 160°C 15 plus 15 minutes with weights; curd of 4 yolks, 100 g sugar, 125 ml juice, 75 g butter cooked to 82°C; chilled 2-3 hours). Their lemon zest is optional; we include 1 lemon's zest
+ok  Completely Delicious makes 36 smaller tarts with a sugar cookie shell baked at 175°C for 9 minutes and a richer curd of 10 yolks, 1 cup each butter, sugar and juice, cooked until a whisk leaves a trail and strained; both cook the curd until thick and neither is raw, and ours reaches 82°C, above Health Canada's 74°C for egg dishes
+
+# apple-slab-pie
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/apple-slab-pie-maple-icing
+src Brown Eyed Baker | https://www.browneyedbaker.com/apple-slab-pie-recipe/
+ok  Follows Sally's Baking Addiction (4 cups flour, 1 3/4 cups butter, 3/4 cup ice water; 10 cups or 1.2 kg chopped apples, 2/3 cup sugar, 1/4 cup flour, spices, 2 tbsp lemon juice; 25 x 38 cm pan, 190°C for 40-45 minutes; maple icing; cool 2-3 hours)
+ok  Brown Eyed Baker uses 3 3/4 cups flour, 1 1/2 cups butter, 1.6-1.8 kg apple chunks thickened with 3 tbsp cornstarch and no icing, same pan and 190°C for 40-45 minutes; we kept the 1.2 kg of apples to match Sally's flour thickener, chilled the dough 90 minutes (Sally's 2 hours, Brown Eyed Baker 1) and cooled 90 minutes (Sally's 2-3 hours, Brown Eyed Baker about 45 minutes)
+
+# ginger-pear-galette
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/pear-galette
+src Budget Bytes | https://www.budgetbytes.com/pear-galette/
+ok  Follows Sally's Baking Addiction (1 1/2 cups flour, 2 tbsp sugar, 1/2 cup butter, 1/4 cup ice water; 4 pears, 1/4 cup sugar, 2 tbsp flour, 2 tbsp crystallized ginger, 1 tsp lemon juice, spices; 12 in circle with 3 in border; 200°C for 30-35 minutes)
+ok  Budget Bytes uses just 2 pears with brown sugar, 2 tbsp lemon juice and ginger on a store-bought crust at 230°C for 15-20 minutes with a caramel sauce; a smaller galette, so we kept Sally's amounts and leave out the caramel
+
+# polvorones
+src Bigger Bolder Baking | https://www.biggerbolderbaking.com/polvorones-spanish-almond-cookies/
+src Spanish Sabores | https://spanishsabores.com/polvorones-recipe/
+ok  Amounts follow Bigger Bolder Baking: 10 tbsp butter, 3/4 cup sugar, 1 1/2 cups flour, 3/4 cup almond flour, 1/2 tsp cinnamon, 180°C (350°F) for 20-25 minutes, 12 mm thick, 5 cm rounds, 25 cookies. Spanish Sabores uses the same flour, almond and sugar quantities with 2/3 cup butter (or lard) and 16 cookies, matching ours
+ok  Spanish Sabores bakes at a much lower 120°C for 25-30 minutes after toasting its own almonds; I kept the 180°C bake from the base recipe, and the icing sugar amount is mine (neither source gives one)
+
+# empire-cookies
+src She's Not Cookin' | https://shesnotcookin.com/empire-cookies/
+src Flavour Network | https://www.flavournetwork.ca/recipe/empire-cookies/
+ok  Base is She's Not Cookin': 2/3 cup butter, 1/2 cup sugar, 1 egg, 2 cups flour, 1 tsp baking powder, 175°C (350°F) for 8-10 minutes, rolled 1/8 inch, 1/2 cup raspberry jam, 1 cup icing sugar with 2-3 tbsp hot water, 18 sandwiches
+ok  Flavour Network uses a richer dough (1/2 cup + 2 tbsp each butter and icing sugar, 1 3/4 cups pastry flour, 2 egg yolks), 163°C (325°F), 10-12 minutes, and 24 cookies; amounts are in the same range. I added a 30 minute chill, taken from Flavour Network's chilled dough, to make the thin dough easy to roll
+fix  Icing dries in about 3 hours per Flavour Network; the timer here is shorter, so allow longer before stacking. Glacé cherries count (6 cut into 3) is mine to give one piece per sandwich
+
+# jan-hagel
+src Nick Malgieri | https://www.nickmalgieri.com/recipes/jan-hagel
+src Food in Jars | https://foodinjars.com/blog/holiday-giving-jan-hagel-cookies
+ok  Base is Nick Malgieri: 2 1/4 cups flour, 1 tsp cinnamon, 1/2 tsp baking powder, 1/2 cup sugar, 12 tbsp cold butter, water brushed on top, 1 cup sliced almonds with 1/4 cup sugar, 175°C (350°F) for 20-25 minutes, 2 inch squares, about 35
+ok  Food in Jars is richer (1 cup butter, 1 cup sugar, 2 cups flour, an egg yolk and almond extract) with an egg-white and cinnamon-sugar topping, 30-35 minutes in a larger pan; the shared points (350°F, press into a pan, cut hot, almond topping) match ours. I used Malgieri's water brush in place of egg white
+
+# pepparkakor
+src Caroline's Cooking | https://carolinescooking.com/pepparkakor-swedish-ginger-thins
+src Cookie Madness | https://www.cookiemadness.net/2009/02/22/swedish-gingersnaps-recipe
+ok  Base is Caroline's Cooking: 3/4 cup sugar, 2 tbsp golden syrup, 2 tbsp water, 7 tbsp butter, 2 tsp cinnamon, 1 tsp each cardamom, cloves and ginger, 1 3/4 cups flour, 1 tsp baking soda, chilled overnight, rolled 1/8 inch, about 36 cookies
+ok  Cookie Madness uses 2 1/2 cups flour, 2 tsp baking soda (the same ratio of soda to flour), brown sugar and molasses instead of syrup, with similar spices and several hours of chilling. Baking times disagree: Caroline's says 200°C (400°F) for 5-6 minutes, Cookie Madness 150°C (300°F) for 15-18 minutes (and Texanerin 175°C for 7-10), so I took a middle of 190°C (375°F) for 6-7 minutes; the thin cookies burn quickly, so check early
+
+# mandelbrot
+src The Nosher (My Jewish Learning) | https://www.myjewishlearning.com/the-nosher/mandelbrot-almond-bread-recipe/
+src Bellyfull | https://bellyfull.net/?p=60686
+ok  Base is The Nosher: 3 eggs, 3 1/2 cups flour, 2 tsp baking powder, 1/2 tsp baking soda, 1 cup sugar, 1/2 cup oil, 1 1/2 tsp vanilla, 2 tsp orange zest, 1 cup toasted almonds, 175°C (350°F) for 35-40 minutes then about 12 minutes after slicing, about 30 cookies
+ok  Bellyfull uses 4 cups flour, 1 1/4 cups sugar, 3/4 cup oil, 3 eggs, orange juice and 4 tsp baking powder with a 25 minute first bake and two 10 minute second bakes; same 350°F and the same bake, slice, rebake method
+
+# ghraybeh
+src Amira's Pantry | https://amiraspantry.com/ghoraybea-eid-eats/
+src Hadia's Lebanese Cuisine | https://hadiaslebanesecuisine.com/blog/ghraybeh/
+ok  Base is Amira's Pantry: 250 g flour, 150 g cold ghee, 85 g icing sugar, 160°C (320°F) for 15 minutes, 11-12 g balls, about 35 cookies
+ok  Hadia's uses 500 g flour, 250 g ghee and 200 g icing sugar (a lower ghee ratio), 150°C (300°F) for 18 minutes and 40 cookies; Little Sunny Kitchen (1 cup ghee, 1 cup sugar, 3 cups flour, 180°C for 10-12 minutes) was consulted for the range. Mine matches Amira's amounts and the shared pale-cookie, no-browning finish
+
+# berlinerkranser
+src North Wild Kitchen | https://northwildkitchen.com/norwegian-berlinerkranser/
+src Food52 | https://food52.com/recipes/90791-berlinerkranser-norwegian-christmas-wreath-cookies
+ok  Base is North Wild Kitchen: 2 hard-boiled yolks, 2 raw yolks, 2/3 cup sugar, 250 g butter, 2 1/2 cups flour, egg-white brush and pearl sugar, 175-180°C (350°F), about 10 minutes, about 50 cookies
+ok  Food52 uses the same yolks, sugar, butter and flour (plus 1 tsp vanilla, which I added) and bakes 10-15 minutes at 175°C; I used 10-12 minutes. Both bake the raw yolks in the dough and the egg-white brush fully until golden, so the eggs are cooked
+
+# date-filled-kahk
+src Cleobuttera | https://cleobuttera.com/?p=4031
+src Munaty Cooking | https://www.munatycooking.com/kahk-eid-cookies/
+fix  Scaled Cleobuttera's batch of about 135 cookies (1 kg flour, 600 g ghee, 65 g icing sugar, 40 g sesame, 6 g baking powder, 160 g milk) down to a quarter for 24 cookies, with the date filling (her agwa) cut to 200 g to suit 8 g per cookie; the filling amount, 20 g dough ball and the 1/8 tsp each cardamom and cinnamon (Munaty's kahk spice substitute) are my own scaling. Yeast was left out (flavour only)
+ok  Cleobuttera bakes at 160°C (320°F) for 18-22 minutes; Munaty at 180°C (350°F) for 18-20 minutes with 31 g balls, 2 1/2 cups flour, about 3/4 cup ghee and 1/4 cup water. Our 170°C (340°F) for 18-20 minutes sits between them. Milk is 3 tbsp, between Cleobuttera's 16% of the flour weight and Munaty's water, and I made Hard because of the ghee dough that cracks if too dry

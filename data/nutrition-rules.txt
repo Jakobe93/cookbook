@@ -173,7 +173,7 @@ brown sugar|piloncillo|jaggery|panela|demerara|turbinado|coconut sugar|palm suga
 icing sugar|powdered sugar|confectioners | 4319
 cinnamon sugar|^sugar$|granulated sugar|white sugar|caster sugar|superfine|sugar for |fine sugar|^sugar \(|^sugar or|cane sugar|coarse sugar|pearl sugar|sanding sugar|cinnamon sugar | 4318
 maple syrup|^maple$|pure maple | 4326
-^honey | 4294
+^honey|runny honey|liquid honey|raw honey | 4294
 corn syrup|golden syrup|glucose | 4323
 molasses | 4299
 agave|simple syrup | 4323
@@ -312,6 +312,7 @@ tomatillo | 2255 | each=35
 chily|hot chil|jalapeño|jalapeno|serrano|thai chil|bird's eye|green chil|red chil|chili pepper|hot pepper|fresno|habanero|scotch bonnet|shishito | 4860
 zucchini|courgette|yellow squash|summer squash | 2225
 pumpkin purée|pumpkin puree|canned pumpkin | 2192 | can=1.05
+delicata | 2451 | each=450
 butternut|acorn squash|squash|pumpkin | 2451 | each=1000
 eggplant|aubergine | 2088 | each=450
 cucumber|kirby | 2363
@@ -370,7 +371,7 @@ cranberr | 1538
 blackberr|mixed berr|berry|berries | 1515
 cherr | 1531 | each=8
 raisin|currant|sultana|mixed dried fruit|dried fruit|dried apricot|dried fig|prune | 1745 | each=0.5
-medjool|date$|dates|pitted date | 5401 | ml=0.6
+medjool|date paste|date$|dates|pitted date | 5401 | ml=0.6
 watermelon wedge|melon wedge|watermelon slice|watermelon cube | 1691 | each=80
 watermelon|cantaloupe|honeydew|melon | 1691 | each=2000
 rhubarb | 1748

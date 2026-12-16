@@ -379,3 +379,9 @@ src Food Fanatic | https://www.foodfanatic.com/2014/09/salted-caramel-truffles/
 ok  Base is Flavor the Moments: 1/2 cup sugar and 2 tbsp water cooked to golden amber, 1/4 cup cream, 2 tbsp butter, 1/2 tsp fleur de sel, 4 oz bittersweet chocolate, chilled 1 to 2 hours, rolled into 16 balls, rolled in cocoa, kept 2 weeks in the fridge.
 ok  Food Fanatic makes a different caramel ganache (3 cups milk chocolate, 2/3 cup cream, 2 tbsp butter and caramel bits) chilled 2 to 3 hours and rolled into balls, kept 2 weeks in the fridge; it confirms the chill time and the storage.
 fix  Neither source gives a caramel temperature; I added about 170°C (340°F) for deep amber. Flavor the Moments adds the cream cold; I warm it first because cold cream in hot caramel spatters violently.
+
+# dutch-apple-pie
+src Natasha's Kitchen | https://natashaskitchen.com/dutch-apple-pie
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/dutch-apple-pie-3364300
+ok  Filling, sauce and crumb follow Natasha's Kitchen (about 2 1/4 lb Granny Smith apples, 8 tbsp butter, 3 tbsp flour, 1 cup sugar, 1/4 cup water; crumb of 1 cup flour, 1/4 cup brown sugar, 2 tbsp sugar, 8 tbsp butter, 1/2 cup pecans; 190°C for 50-60 minutes to 80°C inside, cool 1 hour)
+ok  Food Network uses 3 lb apples cooked down on the stove with 2/3 cup sugar and 4 tbsp butter, a streusel of 1 cup flour, 1/2 cup brown sugar and 6 tbsp butter with walnuts, also 190°C for 50-60 minutes but cooled 3 hours; we kept Natasha's shorter cool. Natasha's page gives no dough recipe, so any single 9-inch pie crust works

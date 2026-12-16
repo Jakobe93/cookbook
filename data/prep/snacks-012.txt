@@ -76,3 +76,19 @@ bagna-cauda | keeps 2
 peanut-butter-yogurt-dip | keeps 5
 
 hot-mushroom-dip | keeps 3 ; ahead 1 @1-3: Make the mushroom and cheese mixture, cover and chill
+
+cranberry-orange-almond-energy-bites | keeps 7 ; freezes 3 ; ahead 5 @1-4: Make and store in the fridge
+
+lemon-coconut-energy-bites | keeps 5 ; freezes 1 ; ahead 3 @1-4: Make and store in the fridge
+
+goat-cheese-and-walnut-stuffed-dates | keeps 1 ; ahead 1 @1-2: Toast the nuts and stuff the dates, then refrigerate
+
+pumpkin-and-sunflower-seed-bars | keeps 7 ; freezes 2
+
+yogurt-dipped-strawberries | keeps 0 ; freezes 1 ; window 2-48h @1-3: Dip and freeze until solid
+
+cauliflower-fritters | keeps 2 ; ahead 1 @1-3: Shape the fritters, cover and refrigerate before frying
+
+broccoli-parmesan-fritters | keeps 2 ; freezes 2
+
+roasted-delicata-squash-half-moons | keeps 3

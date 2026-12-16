@@ -118,3 +118,5 @@ cookies-and-cream-fudge | keeps 14 ; freezes 3 ; window 1-48h @1-4: Make the fud
 raspberry-marshmallows | keeps 14 ; freezes 3 ; window 4-24h @1-4: Make the marshmallows and let set
 
 salted-caramel-truffles | keeps 14 ; window 2-48h @1-4: Make the ganache and chill
+
+dutch-apple-pie | keeps 4 ; freezes

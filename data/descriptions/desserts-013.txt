@@ -117,3 +117,5 @@ cookies-and-cream-fudge | Creamy white chocolate fudge studded with chocolate sa
 raspberry-marshmallows | Pillowy pink homemade marshmallows with a bright berry flavour from freeze-dried raspberries. Lovely in hot chocolate or as a gift.
 
 salted-caramel-truffles | Silky chocolate ganache laced with burnt-sugar caramel and a pinch of sea salt, rolled in cocoa. A small, rich French-style truffle.
+
+dutch-apple-pie | A deep apple pie in a buttery cinnamon sauce under a thick pecan crumb topping instead of a top crust. Best warm with ice cream.
