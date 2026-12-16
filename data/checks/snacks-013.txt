@@ -160,3 +160,55 @@ src Woman & Home | https://www.womanandhome.com/us/recipes/glamorgan-sausages-re
 src Visit Wales | https://www.wales.com/visit/food-and-drink/welsh-recipes/glamorgan-sausages
 fix Neither source gives an internal temperature. I fried then baked until the egg-and-cheese centre is piping hot (74°C), Health Canada's temperature for egg dishes, because the egg is only partly cooked by quick frying.
 ok  Woman & Home: 100 g leek, 275 g breadcrumbs total, 250 g Caerphilly, 2 + 2 eggs, shallow fry. Visit Wales: 2 leeks, 100 g breadcrumbs plus extra for coating, 200 g Caerphilly, 2 eggs, fried and then baked at 190°C. I used 150 g leek, 210 g breadcrumbs, 250 g cheese and 1 1/2 tsp mustard (sources use 1 and 2 tsp), and the 190°C bake from Visit Wales.
+
+# homemade-yogurt-melts
+src My Kids Lick the Bowl | https://mykidslickthebowl.com/baby-yogurt-melts/
+src Baby Foode | https://babyfoode.com/blog/healthy-yogurt-melts-for-baby
+ok  Fruit and yogurt amounts follow My Kids Lick the Bowl (1 cup Greek yogurt in total, 1/4 cup blended with 1/4 cup raspberries and 1/4 of a pear, the rest stirred in); Baby Foode uses 1/2 cup yogurt with 1 to 2 tbsp purée, so ours is slightly fruitier
+ok  Freeze time: My Kids Lick the Bowl says about 1 hour, Baby Foode 4 hours or overnight; I chose at least 2 hours. Storage in the freezer up to 3 months (My Kids Lick the Bowl says 3, Baby Foode 4)
+fix Added the 1 to 2 minute rest before serving (from Baby Foode) and "seated child", because My Kids Lick the Bowl serves them straight from the freezer; left out the honey Baby Foode suggests for toddlers so the recipe is safe from 8 months
+
+# mini-lemon-poppy-seed-muffins
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/lemon-poppy-seed-muffins/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/lemon-poppy-seed-muffins.html
+ok  Batter and glaze follow Sally's Baking Addiction (1 3/4 cups flour, 1 tsp each baking powder and soda, 2 tbsp poppy seeds, 1/2 cup butter, 1/2 cup sugar plus 1/4 cup brown sugar, 2 eggs, 1/2 cup sour cream, 1 1/2 tbsp zest, 3 tbsp juice, 1 1/2 tsp vanilla, 1/4 cup milk); her mini muffins bake at a steady 175°C (350°F) for 12 to 14 minutes and make 36 to 40
+ok  Once Upon a Chef uses a melted-butter batter (2 1/3 cups flour, 1 cup sugar, 2 tsp baking powder, 1/4 tsp soda, 2 tbsp poppy seeds, 2 eggs, 2 tbsp zest, 2 tbsp juice) at 190°C (375°F) for 20 to 23 minutes in regular muffin cups and gives no mini times; the flavour, poppy seed and zest amounts and the 1 cup icing sugar glaze agree
+
+# blueberry-oat-bars
+src Well Plated | https://www.wellplated.com/blueberry-oatmeal-bars/comment-page-1/
+src Taste of Home | https://www.tasteofhome.com/recipes/blueberry-oat-bars/print/
+ok  Amounts follow Well Plated (8 x 8 inch pan, 1 cup oats, 3/4 cup flour, 1/3 cup brown sugar, 6 tbsp butter, 2 cups blueberries, 1 tsp cornstarch, 1 tbsp lemon juice, 375°F for 30 to 40 minutes, 16 bars, keeps 5 days)
+ok  Taste of Home makes a 9 x 13 inch pan with a cooked berry filling (2 cups berries, 2 tbsp cornstarch, 1/2 cup sugar) at 375°F for about 25 minutes; same oven temperature and berry quantity, but a thicker filling and a larger pan, so I kept Well Plated's thinner uncooked filling. Freezing time is not given in either source, so 2 months is my own conservative choice
+
+# chocolate-hummus
+src Well Plated | https://www.wellplated.com/chocolate-hummus/
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/chocolate-hummus/
+ok  Amounts follow Well Plated (1/4 cup tahini, 1/3 cup cocoa, 2 tbsp hot water, 6 tbsp maple syrup, 1 1/2 cups chickpeas, 2 tsp vanilla); she uses 1/2 tsp kosher salt, I used 1/4 tsp table salt (Tastes Better From Scratch also 1/4 tsp)
+ok  Tastes Better From Scratch uses 1/4 cup tahini, 3 tbsp cocoa plus 3 oz melted dark chocolate and 1/3 cup honey, thinned with milk; I kept Well Plated's maple syrup version (no honey, so it is dairy-free and vegan). Storage: Well Plated says 10 days, Tastes Better From Scratch 1 week, another source 4 days; I chose 5 days to be cautious
+fix Left out the optional espresso powder from Well Plated for a kids' snack
+
+# caprese-tortellini-skewers
+src Kitchen Treaty | https://www.kitchentreaty.com/caprese-tortellini-skewers/
+src The Feathered Nester | https://thefeatherednester.com/tortellini-caprese-skewers
+ok  Makes 24 skewers from 1/2 lb (225 g) cheese tortellini as both sources say; Kitchen Treaty uses 8 oz ciliegine and 48 tomatoes and basil leaves, The Feathered Nester 12 oz mozzarella and 1 pint tomatoes with 2 mozzarella balls per skewer, so I used 250 g mozzarella and about 500 g tomatoes for one ball and two tomatoes per skewer
+ok  Tortellini simmered gently, no more than 5 minutes for fresh, then rinsed cold (The Feathered Nester); Kitchen Treaty says skewers can be threaded a day or two ahead, The Feathered Nester says up to 6 hours covered, so I chose the cautious 6 hours for serving and 1 day in the fridge
+fix Added cutting tomatoes and mozzarella balls in half for children under 4 and removing the skewer, since whole cherry tomatoes and mozzarella balls are choking hazards; neither source mentions it. I used store-bought balsamic glaze rather than reducing balsamic vinegar at home
+
+# peanut-butter-banana-quesadillas
+src Make and Takes | https://makeandtakes.com/peanut-butter-banana-quesadillas
+src Budget Bytes | https://budgetbytes.com/peanut-butter-banana-quesadillas/comment-page-1
+ok  Per quesadilla follows Budget Bytes (1 tortilla, 2 tbsp peanut butter, 1/2 banana, 1 tbsp chocolate chips, medium-low heat until golden on both sides), doubled to make two; Make and Takes uses the same 2 tbsp peanut butter and 1/2 banana on a tortilla and optionally honey or chocolate chips, medium heat, with optional butter
+fix Left out the honey Make and Takes suggests (no honey for babies under 12 months) and added the 1 minute cooling note because the melted filling is very hot; the 2 to 3 minutes per side is my estimate, as neither source gives a time
+
+# baked-zucchini-tots
+src Just a Taste | https://www.justataste.com/cheesy-baked-zucchini-tots-recipe
+src A Family Feast | https://www.afamilyfeast.com/baked-zucchini-tots/
+ok  Base follows Just a Taste (2 medium zucchini, 1/3 cup diced onion, 1/4 cup breadcrumbs, 2 eggs, 1/3 cup cheddar, 1/4 tsp each salt and pepper, 24 mini muffin cups at 400°F for 15 to 18 minutes, freezes 2 to 3 months)
+ok  A Family Feast uses 2 lb zucchini with 2 eggs, 1 1/2 cups cheddar and potato flakes and panko for a firmer, shaped tot (400°F, 20 minutes) and keeps them 2 days in the fridge; since its mixture is much more bound, I raised the breadcrumbs to 1/3 cup and the cheese to 1/2 cup for a firmer muffin-pan tot (the middle of the two). Fridge storage of 3 days is my own food-safety choice for egg dishes
+
+# cheeseburger-biscuit-cups
+src Taste of Home | https://www.tasteofhome.com/recipes/cheeseburger-cups/print/
+src My Fearless Kitchen | https://www.myfearlesskitchen.com/cheeseburger-cups/
+ok  Taste of Home: 1 lb beef, 1/2 cup ketchup, 2 tbsp brown sugar, 1 tbsp mustard, 1 1/2 tsp Worcestershire, two 10.5 oz tubes of large biscuits (10 cups), 400°F for 14 to 16 minutes; I used the same and 15 minutes
+ok  My Fearless Kitchen uses the same sauce amounts, one 12 oz tube of regular biscuits and 1 cup shredded cheddar, 400°F for 15 minutes; I used its 1 cup shredded cheddar instead of Taste of Home's 1/2 cup cubed processed cheese
+fix Added "until no pink is left (71°C)" for the ground beef, since neither source gives a temperature, and the fridge and freezer storage times are my own (neither source gives them)
