@@ -192,3 +192,56 @@ src Hungry Huy | https://www.hungryhuy.com/mango-sago/
 src Chowhound | https://www.chowhound.com/1599788/mango-sago-mango-coconut-tapioca-pudding-recipe
 ok  Follows Hungry Huy (1/2 cup mini tapioca pearls boiled 12 minutes then rested covered 12 minutes, one 13.5 fl oz can coconut milk, 3 tbsp condensed milk, 1/8 tsp salt, 1 1/2 cups mango puree plus 1 1/2 cups diced, chilled at least 30 minutes, 4 servings); Chowhound boils 1/2 cup pearls about 10 minutes, then uses 2 cups coconut milk, 1/4 cup honey and 2 large mangoes for 3 servings
 ok  Mango listed by weight (about 500 g for 3 cups diced); the 400 mL can replaces the 13.5 fl oz can. Hungry Huy says assemble up to a day ahead and Chowhound keeps it up to 3 days, so keeps 2 is chosen. Pearls should not be stored in water.
+
+# almond-croissants
+src House of Nash Eats | https://houseofnasheats.com/almond-croissants/
+src Baking a Moment | https://bakingamoment.com/almond-croissant-recipe/
+ok  Base is House of Nash Eats: 8 croissants, 1 cup almond flour, 1/2 cup butter, 1/2 cup brown sugar, 2 eggs, 2 tbsp flour, 1/2 tsp almond extract, 350°F for 14 to 18 minutes; Baking a Moment uses 12 croissants with 1 1/2 cups almond meal, 2/3 cup sugar, 1/2 cup butter, 2 eggs, 350°F for 15 to 20 minutes, and gives the tip of drying fresh croissants in a 275°F oven for 30 minutes, which I included
+ok  Syrup: House of Nash Eats uses 1 cup water and 1/4 cup sugar, Baking a Moment only 1 tbsp sugar in 1/2 cup water; I used 1/2 cup water and 2 tbsp sugar as the middle, enough to dampen 8 croissants
+fix Left out the rum extract that House of Nash Eats puts in the syrup (extracts contain alcohol and the dish works with vanilla alone); frangipane is baked until set, never eaten raw
+
+# chouquettes
+src Pardon Your French | https://www.pardonyourfrench.com/chouquettes-french-sugar-puffs/
+src David Lebovitz | https://www.davidlebovitz.com/les-chouquettes/
+ok  Base is Pardon Your French: 1 cup water, 1 cup flour, 4 eggs, 425°F, 1-inch mounds, egg yolk and milk wash, pearl sugar, makes 24; David Lebovitz also uses 1 cup water, 1 cup flour and 4 eggs at 425°F with the same wash
+ok  Butter and sugar differ (Pardon Your French 1/4 cup butter and 1/4 cup sugar, David Lebovitz 6 tbsp butter and 2 tsp sugar), so I used 5 tbsp butter and 1 tbsp sugar as the middle; bake time is 20 to 25 minutes in one source and 25 to 30 in the other, so 22 to 25 minutes, with David Lebovitz's tip to drop to 375°F if they darken and to poke steam holes after baking
+fix The 15-minute no-peeking rule is general choux advice added by me, not in either source; pearl sugar can be hard to find in Canada, so crushed sugar cubes are listed as the substitute
+
+# koeksisters-south-african-syrup-doughnuts
+src Lovely Greens | https://lovelygreens.com/south-african-koeksisters-recipe/
+src Food & Home | https://www.foodandhome.co.za/recipes/koeksisters-recipe
+ok  Base is Lovely Greens halved: dough of 2 cups flour, 2 tbsp sugar, about 2 tbsp butter, 1 egg, 100 ml milk, 25 ml cream (their 4 cups flour, 2 eggs, 200 ml milk, 50 ml cream makes 36); syrup 2 cups sugar with lemon, 1 1/4 tsp cream of tartar, ginger and cinnamon, simmered 10 minutes and chilled; braided strips, fried then soaked in the cold syrup
+fix Lovely Greens uses self-raising flour plus 5 1/2 tsp baking powder for 4 cups, which is double leavening; I used plain flour with 2 1/2 tsp baking powder for 2 cups (about 1 1/4 tsp per cup, same as Food & Home's 2 tbsp for 600 g flour; Africanbites uses 2 1/2 tsp for about 2 1/2 cups)
+ok  Frying temperature: Lovely Greens gives none, Food & Home 160-170°C, Africanbites 180°C, so 170°C; syrup amount scaled to about 1 cup water per 2 cups sugar (Africanbites ratio, close to Lovely Greens)
+
+# classic-glazed-yeast-doughnuts
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/how-to-make-homemade-glazed-doughnuts/comment-page-1/
+src Food Network | https://www.foodnetwork.com/recipes/basic-yeast-raised-doughnut-recipe-2118033.amp
+ok  Base is Sally's Baking Addiction: 1 cup warm milk, 2 1/4 tsp yeast, 4 cups flour, 2 eggs, 6 tbsp butter, first rise 1 1/2 to 2 hours, 1/2-inch thick, 30 minute rest, oil at 375°F, about 1 minute per side, glaze of 2 cups icing sugar and 1/3 cup milk or cream; makes 12 doughnuts and 12 holes
+ok  Food Network (a professional recipe, noted as untested for home use) uses 1 cup milk, 1 packet yeast, 4 1/2 cups flour, 1 egg, 375°F oil, and also shapes with a doughnut cutter and glazes while warm, which matches; I kept Sally's amounts as the tested home version
+
+# cream-cheese-danish-braid
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/blueberries-n-cream-danish-braid
+src Completely Delicious | https://www.completelydelicious.com/summer-berry-danish-braid/
+ok  Base is Sally's Baking Addiction (2 braids): 2 1/2 cups flour, 14 tbsp cold butter, yeast dough chilled 4 to 48 hours, folded three times, chilled 1 to 24 hours more, 8 oz cream cheese filling with 1 egg yolk, 1/3 cup sugar, lemon and vanilla, 400°F for 18 to 22 minutes, vanilla icing
+ok  Completely Delicious makes the same two braids from a chilled butter dough (3 cups flour, 1/2 cup butter, 3 yolks), folded in thirds three times, filled with cream cheese and berries and baked at 400°F, though for about 30 minutes with a 30 minute rise; I kept Sally's butter-rich dough and her shorter bake, and did not add a rise
+ok  Sally's dough is mixed cold and not kneaded; her blueberries may be frozen without thawing, fresh is listed
+
+# blueberry-fritters
+src I Am Baker | https://iambaker.net/blueberry-fritters/
+src Jo Cooks | https://www.jocooks.com/recipes/blueberry-fritters/
+ok  Base is I Am Baker: 2 cups flour, 1/2 cup sugar, 2 1/4 tsp baking powder, 1 tsp cinnamon, 2 eggs, 3/4 cup milk, 3 tbsp butter, 1 pint blueberries, 375°F oil, 1/4 cup per fritter, makes 10; glaze 1 1/4 cups icing sugar with vanilla and 3 to 6 tsp water
+ok  Jo Cooks has the same eggs, 1/2 cup sugar, 3/4 cup milk, 3 tbsp butter and 375°F oil with 1 tbsp baking powder, 2 to 3 minutes per side and 2 cups of berries for about 24; I used I Am Baker's 2 1/4 tsp and 2 to 3 minutes per side (I Am Baker says 2 to 4); salt reduced from I Am Baker's 1 1/4 tsp kosher to 1 tsp to match Jo Cooks
+
+# sata-andagi-okinawan-doughnuts
+src Just One Cookbook | https://www.justonecookbook.com/sata-andagi
+src No Recipes | https://norecipes.com/sata-andagi-okinawan-donuts/
+ok  Base is Just One Cookbook doubled: 1 egg, 1/3 cup black or dark muscovado sugar, 1 tsp oil, 1 cup cake flour, 1 tsp baking powder, 1/8 tsp salt makes 8 doughnuts, so 2x makes about 16; ratios match No Recipes (225 g cake flour, 100 g egg, 120 g black sugar, 1 1/2 tsp baking powder, 14 doughnuts)
+fix Black sugar (kokutou) is hard to find in Canada, so dark brown sugar is used (Just One Cookbook lists dark muscovado); oil 160°C (325°F) is the end of Just One Cookbook's 150-160°C and below No Recipes' 170°C; fry 6 to 7 minutes between their 7-8 and 5-6, and rest 30 minutes between their 1 hour and 20 minutes
+
+# pineapple-buns-bolo-bao
+src Omnivore's Cookbook | https://omnivorescookbook.com/pineapple-buns/
+src Not Quite Nigella | https://www.notquitenigella.com/2022/02/28/pineapple-buns/
+ok  Base is Omnivore's Cookbook: 16 buns of about 62 g from 300 g bread flour, 225 g all-purpose flour, 180 g milk, 160 g cream, 1 egg, 70 g sugar, 50 g butter, cookie topping of 60 g butter, 140 g sugar, 150 g flour and 1 egg yolk, egg wash of 2 yolks, 15 to 17 minutes
+ok  Not Quite Nigella makes 12 buns from about 515 g flour, 310 ml liquid and 1 egg, with a topping of 55 g butter, 150 g sugar, 1 yolk and 120 g flour, baked 15 to 17 minutes; the doughs and toppings are in the same ratios. Her oven is 190°C and Omnivore's 176°C, so I used 180°C (350°F)
+ok  Both let the dough rise in a warm spot about 1 hour; Omnivore's adds a second rise of 30 to 45 minutes, Not Quite Nigella gives none

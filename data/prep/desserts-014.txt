@@ -60,3 +60,19 @@ halo-halo-filipino-shaved-ice-sundae | keeps 0 ; ahead 1 @1: Drain and portion t
 tangyuan-black-sesame-rice-balls-in-ginger-syrup | keeps 2 ; freezes 3 ; window 1-24h @1-2: Fill and shape the balls and keep them chilled or frozen
 
 mango-sago-mango-coconut-tapioca-pudding | keeps 2 ; window 1-24h @3: Chill the pearls in the purees
+
+almond-croissants | keeps 2
+
+chouquettes | keeps 1
+
+koeksisters-south-african-syrup-doughnuts | keeps 2 ; freezes ; window 3-24h @1-2: Make the syrup and chill, make the dough and rest
+
+classic-glazed-yeast-doughnuts | keeps 1 ; window 1-3h @2-3: Let the dough rise, then cut and rest
+
+cream-cheese-danish-braid | keeps 4 ; freezes 3 ; window 6-72h @1-4: Make the dough, fold it and chill
+
+blueberry-fritters | keeps 1
+
+sata-andagi-okinawan-doughnuts | keeps 2 ; freezes 1
+
+pineapple-buns-bolo-bao | keeps 2 ; window 3-24h @1: Make the topping log and chill
