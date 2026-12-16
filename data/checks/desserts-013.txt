@@ -282,3 +282,100 @@ src Sally's Baking Addiction | https://sallysbakingaddiction.com/peach-cake/
 src Recipe Girl | https://www.recipegirl.com/fresh-peach-cake/
 ok  Follows Sally's (1 1/2 cups flour, 1 tsp baking powder, 1/4 tsp baking soda, 1/2 cup oil, 2/3 cup sugar, 2 eggs, 3/4 cup Greek yogurt, 2 cups sliced peaches, 9-inch springform, 350°F, 50-55 minutes; serves 8-10); peaches given as about 300 g
 ok  Recipe Girl's is a buttermilk and butter cake in a 9x13 pan (1 3/4 cups flour, 1 tsp each baking powder and soda, 2 eggs, 2 medium peaches) at 350°F for 30-35 minutes; the batter proportions are in line, and the longer time here is for the deeper springform pan
+
+# rocky-road-ice-cream
+src Celebrating Sweets | https://celebratingsweets.com/rocky-road-ice-cream
+src The Country Cook | https://www.thecountrycook.net/no-churn-rocky-road-ice-cream/
+ok  Base follows Celebrating Sweets: 1/2 cup chocolate chips melted with condensed milk, 1/3 cup cocoa, 14 oz can condensed milk, 2 cups cream, 1/2 cup almonds, 1 1/2 cups mini marshmallows, 1/4 cup mini chips, frozen in a 9 x 5 loaf pan at least 6 hours
+ok  The Country Cook skips the melted chocolate and uses 1/2 cup cocoa, 2 cups marshmallows and 1 cup almonds, with the same 2 cups cream, 14 oz can and 6 hour freeze; I kept the lighter Celebrating Sweets mix-ins. Marshmallows contain gelatin so the dish is not tagged Vegetarian. Not the same dish as the Rocky Road candy already in the app (it is a candy, this is ice cream).
+
+# chocolate-ice-cream
+src Preppy Kitchen | https://preppykitchen.com/chocolate-ice-cream
+src Life as a Strawberry | https://www.lifeasastrawberry.com/classic-chocolate-ice-cream/
+fix Preppy Kitchen uses 1 cup sugar and 1 cup (100 g) cocoa for 4 cups of cream and milk; Life as a Strawberry uses only 1/4 cup cocoa plus 4 oz chocolate with 3/4 cup sugar for 3 cups of liquid, and Love and Lemons uses 1/4 cup cocoa plus 3 oz chocolate. I took the middle: 3/4 cup sugar, 1/2 cup cocoa and 115 g chopped chocolate (instead of Preppy Kitchen's 1/2 cup chips).
+ok  Preppy Kitchen and Life as a Strawberry both use 5 yolks and cook the custard to 170°F (77°C), which is above Health Canada's 71°C minimum for egg dishes; I kept 77°C.
+
+# cantaloupe-sorbet
+src Taste of Home | https://www.tasteofhome.com/recipes/cantaloupe-sorbet/print
+src Cuisinart | https://www.cuisinart.com/recipes/desserts/cantaloupe-sorbet-recipe.html
+fix Taste of Home uses 1 cup sugar and 1 cup water to 4 cups (about 650 g) of cubed cantaloupe, which is very sweet; Cuisinart uses 3/4 cup sugar and 3/4 cup water for 2 1/2 lb (1.1 kg) of melon. I used 3/4 cup sugar and 1 kg melon (about 6 cups).
+ok  Boiled syrup chilled, melon pureed, 2 hour chill and 20 to 25 minute churn match both sources. Lemon juice is from Taste of Home (2 tbsp) and the corn syrup from Cuisinart (1 tbsp, helps keep it smooth); Cuisinart's orange juice is left out. Firming time 2 hours is Cuisinart's (Taste of Home says about 4 hours).
+
+# blueberry-sorbet
+src A Couple Cooks | https://www.acouplecooks.com/blueberry-sorbet/
+src Familystyle Food | https://familystylefood.com/easy-blueberry-sorbet/
+ok  Follows A Couple Cooks: 3 cups (about 450 g) blueberries, 4 to 5 tbsp maple syrup or honey, 3 to 5 tbsp water, 2 tbsp lemon juice, 1/4 tsp zest, processed until creamy, then served soft or frozen 1 to 2 hours. I used 1/3 cup maple syrup (5 tbsp plus a taste adjustment) and 3 tbsp water.
+fix  Familystyle Food is much sweeter (350 g sugar to 1 kg blueberries, about 160 g to 450 g) and uses an ice cream maker; I did not copy that amount, so this sorbet is tart and berry-forward. Best eaten within a day or two, as A Couple Cooks notes.
+
+# pineapple-sorbet
+src A Couple Cooks | https://www.acouplecooks.com/pineapple-sorbet/print/131155/
+src Add a Pinch | https://addapinch.com/fresh-pineapple-sorbet-recipe/
+ok  Follows A Couple Cooks: 6 cups (2 lb) pineapple, 1 cup sugar, 4 tbsp lime juice, 1 cup ice, pinch of salt, churned 20 to 25 minutes, then frozen about 2 hours.
+fix  Add a Pinch uses just pineapple (about 3 cups for 4 servings, broiled, no sugar) and churns it; since it shows ripe pineapple needs little sweetening I cut the sugar from 1 cup to 3/4 cup and said to taste. Quantity per serving (about 3/4 cup of chopped fruit) matches both.
+
+# cherry-chocolate-chunk-ice-cream
+src Jo Cooks | https://www.jocooks.com/recipes/no-churn-cherry-chocolate-ice-cream/
+src Curly Girl Kitchen | https://curlygirlkitchen.com/no-churn-black-cherry-vanilla-chocolate-chunk-ice-cream/
+ok  Follows Jo Cooks: 2 cups pitted halved cherries, 1/2 cup (about 100 g) chopped chocolate, 2 cups whipping cream, one 14 oz can condensed milk, frozen at least 6 hours. Curly Girl Kitchen uses the same 2 cups cream and 14 oz can with 1 lb cherries cooked into a compote, 2 tsp vanilla and 100 g (3 1/2 oz) chocolate; I took its vanilla (1 tsp) and chocolate weight and kept the simpler raw cherries.
+ok  Curly Girl Kitchen also uses amaretto liqueur and cream cheese; both left out (no alcohol).
+
+# strawberry-cheesecake-ice-cream
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/no-churn-strawberry-cheesecake-ice-cream.html
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/no-churn-strawberry-cheesecake-ice-cream-3738850.amp
+ok  Follows Once Upon a Chef: 1/2 lb strawberries with 1/4 cup sugar, 3/4 cup water, 25 minute simmer; 1 cup graham crumbs, 4 tbsp butter, 1/4 cup brown sugar baked 7 to 8 minutes at 175°C; base of 1 cup cream, 8 oz cream cheese, 1/2 cup sour cream, 1 cup sugar, lemon zest and juice; layered and frozen at least 8 hours. Food Network Kitchen uses the same base method (8 oz cream cheese, 1 cup sugar, 1 cup sour cream and 1 3/4 cups cream, 30 minute sauce, 3 hour minimum freeze).
+ok  Food Network Kitchen's base is looser (more cream) and takes the sauce from 1 lb of berries; I kept the Once Upon a Chef amounts, which are smaller. This is a frozen blended base (not whipped), so it freezes firm and needs a 10 minute rest before scooping. The 8 tsp lemon juice is 2 tsp for the sauce plus 2 tbsp for the base, as in the base recipe.
+
+# dulce-de-leche-ice-cream
+src Crazy for Crust | https://www.crazyforcrust.com/easy-dulce-de-leche-ice-cream/
+src The View from Great Island | https://theviewfromgreatisland.com/no-churn-dulce-de-leche-ice-cream-recipe/
+ok  Follows Crazy for Crust: 2 cups cream, one 13.4 oz (380 g) can dulce de leche, 1 tsp vanilla, 1 tbsp butter, 2 tbsp brown sugar and 1 cup pecans, frozen at least 4 hours. The page says it stays soft like soft-serve, so I used 6 hours.
+fix  The View from Great Island uses 1 pint of cream to two 13.4 oz cans of dulce de leche (a much richer, sweeter ratio) and a 6 hour minimum freeze; I kept the lighter Crazy for Crust ratio and the 6 hour freeze. The pecans are optional in the source but I included them.
+
+# cashew-brittle
+src Intentional Hospitality | https://intentionalhospitality.com/cashew-brittle-recipe/
+src Pinch and Swirl | https://pinchandswirl.com/easy-salted-double-cashew-brittle/
+ok  Base is Intentional Hospitality (1 cup sugar, 1/2 cup corn syrup, 1/4 cup water, 2 tbsp butter, 1 tsp vanilla, 1/2 tsp baking soda, 2 cups cashews, cooked to 300-310°F, cooled 30 minutes). Pinch and Swirl uses the same 1 cup sugar and 300°F but 1/4 cup corn syrup, 4 tbsp butter, 1/4 tsp baking soda and 10 oz (280 g) cashews, with flaky salt on top.
+ok  Where they differ I took the middle: 1/3 cup corn syrup, 3 tbsp butter. Cashews are 280 g (Pinch and Swirl's 10 oz; about 2 cups). Thermometer target 150°C (300°F), the low end both agree on.
+
+# pepita-brittle
+src Smitten Kitchen | https://smittenkitchen.com/2008/11/pepita-brittle/
+src Brown Eyed Baker | https://www.browneyedbaker.com/pumpkin-seed-brittle-recipe/
+ok  Base is Smitten Kitchen: 2 cups sugar, 1 stick (113 g) butter, 1/3 cup corn syrup, about 1/2 cup plus 2 tbsp water (I use 1/2 cup), 1/2 tsp baking soda, 2 tsp coarse salt, 1 1/2 cups raw pepitas, cooked to medium golden for at least 10 minutes. Brown Eyed Baker is a similar boiled sugar, corn syrup and butter brittle with 2 cups roasted pepitas, stirred into the finished syrup.
+fix  Smitten Kitchen gives no temperature (removed because thermometers read inaccurately) and Brown Eyed Baker says 166°C (330°F), which is well past hard crack and risks a bitter, burnt brittle. I used 150°C (300°F) with the medium golden colour, the hard crack temperature the two cashew brittle sources agree on. Water is 1/2 cup rather than the 1/2 cup plus 2 tbsp (the method lists it that way though the ingredient lists differ).
+
+# cranberry-pistachio-bark
+src Brown Eyed Baker | https://www.browneyedbaker.com/pistachio-cranberry-white-chocolate-bark/comment-page-1/
+src Love and Lemons | https://www.loveandlemons.com/cranberry-pistachio-chocolate-bark/
+ok  Base is Brown Eyed Baker: 1 lb (450 g) white chocolate, 1/2 cup pistachios, 1/2 cup dried cranberries, melted over a double boiler or microwave at 50%, chilled at least 30 minutes, stored airtight in the fridge.
+ok  Love and Lemons makes a dark chocolate version (one 5.3 oz bar) with pistachios, pecans and coconut spread 1/4 inch thick and set in the freezer; I used its 1/4 inch (about 6 mm) thickness. Storage time is not given by Brown Eyed Baker, so I set 7 days as a cautious estimate.
+
+# cookies-and-cream-bark
+src Brown Eyed Baker | https://www.browneyedbaker.com/cookies-and-cream-oreo-bark/comment-page-1/
+src Premeditated Leftovers | https://premeditatedleftovers.com/cookies-and-cream-bark/
+ok  Base is Brown Eyed Baker: 16 oz (450 g) white chocolate melted at 50% power, spread into a 9-inch square, topped with 20 chopped Double Stuff cookies, chilled about 30 minutes, kept 2 weeks in the fridge.
+ok  Premeditated Leftovers uses 24 oz white chocolate (plus 2 tbsp shortening) with 1 cup cookie crumbs stirred in, set 30 minutes in the freezer. I used 16 regular cookies, a middle amount (regular cookies are smaller than Double Stuff) and added 1 tbsp shortening (Premeditated Leftovers uses 2 tbsp for 24 oz) to keep the melted chocolate smooth and the bark easy to break; Brown Eyed Baker uses none.
+
+# mint-chocolate-fudge
+src Recipe Girl | https://www.recipegirl.com/mint-fudge/
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/andes-mint-chocolate-chip-fudge/
+ok  Base is Recipe Girl: 16 oz semisweet and 2 oz unsweetened chocolate, 1/2 tsp baking soda, 1/8 tsp salt, one 14 oz can condensed milk, 1 tsp peppermint extract, 1 cup chopped mints, 8 inch pan, set about 2 hours, 36 pieces.
+ok  Sally's Baking Addiction also uses one 14 oz can of condensed milk, 1 tsp peppermint extract, an 8 inch pan lined with parchment and a 2 hour set, with chocolate mint pieces on top, and keeps it 2 weeks in the fridge, which I used for the storage time.
+
+# cookies-and-cream-fudge
+src Taste of Home | https://www.tasteofhome.com/recipes/cookies--n--cream-fudge
+src Shugary Sweets | https://www.shugarysweets.com/cookies-and-cream-fudge/
+ok  Base is Taste of Home: 16 cookies, one 14 oz can condensed milk, 2 tbsp butter, 2 2/3 cups white baking chips (about 450 g), 1 tsp vanilla, 8 inch pan, chilled at least 1 hour, about 3 dozen pieces; keeps 1 week at room temperature, 3 weeks in the fridge and freezes 3 months.
+ok  Shugary Sweets makes a cooked fudge (sugar, cream and butter boiled 5 minutes, then marshmallow fluff and 2 1/2 cups white chips) with 20 crushed cookies in a 9 inch pan, set 4 hours, 2 weeks and freezes 3 months. Its chip and cookie amounts are close to mine; I kept Taste of Home's simpler method and its 1 hour chill. I set 14 days in the fridge as the middle of the two storage times.
+
+# raspberry-marshmallows
+src Goodie Godmother | https://goodiegodmother.com/raspberry-marshmallows-from-scratch/
+src Olives n Thyme | https://olivesnthyme.com/homemade-raspberry-marshmallows/
+ok  Base is Goodie Godmother: 3 packets (21 g) gelatin bloomed in 1/2 cup water, 1 1/2 cups sugar, 1 cup corn syrup, 1/4 tsp salt and 1/2 cup water cooked to 240°F, beaten 10 to 12 minutes with 1/2 cup freeze-dried raspberries added at the end, set 4 hours in a 9 x 13 dish, about 96 pieces.
+ok  Olives n Thyme uses the same three envelopes of gelatin, a 240°F (116°C) syrup (maple instead of corn syrup), 1/3 cup ground freeze-dried raspberries, a 9 x 13 pan and 3 to 4 hours of setting, whipped 8 to 10 minutes. Both agree on temperature, pan and set time; I kept Goodie Godmother's 4 hours. Storage: Goodie Godmother 4 weeks, Olives n Thyme about 2 weeks; I used 14 days. I left out the optional pink gel colouring.
+
+# salted-caramel-truffles
+src Flavor the Moments | https://flavorthemoments.com/salted-caramel-chocolate-truffles/
+src Food Fanatic | https://www.foodfanatic.com/2014/09/salted-caramel-truffles/
+ok  Base is Flavor the Moments: 1/2 cup sugar and 2 tbsp water cooked to golden amber, 1/4 cup cream, 2 tbsp butter, 1/2 tsp fleur de sel, 4 oz bittersweet chocolate, chilled 1 to 2 hours, rolled into 16 balls, rolled in cocoa, kept 2 weeks in the fridge.
+ok  Food Fanatic makes a different caramel ganache (3 cups milk chocolate, 2/3 cup cream, 2 tbsp butter and caramel bits) chilled 2 to 3 hours and rolled into balls, kept 2 weeks in the fridge; it confirms the chill time and the storage.
+fix  Neither source gives a caramel temperature; I added about 170°C (340°F) for deep amber. Flavor the Moments adds the cream cold; I warm it first because cold cream in hot caramel spatters violently.

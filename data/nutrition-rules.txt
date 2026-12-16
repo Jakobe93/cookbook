@@ -20,7 +20,7 @@ mini bagel | 3671 | each=26
 cocktail sausage | 1185 | each=12
 almonds or manchego | 2534 | each=1.2
 peanuts in the shell|in-shell peanut|peanuts in shell | 3362 | use=0.7
-whole almond|raw almond|toasted almond|sliced almond|slivered almond|blanched almond|^almonds?$ | 2534 | each=1.2
+whole almond|raw almond|toasted almond|roasted almond|roasted salted almond|salted almond|sliced almond|slivered almond|blanched almond|^almonds?$ | 2534 | each=1.2
 hazelnut|filbert | 2567
 pound cake|sponge cake | 3777
 potato chip|ridged potato chip|kettle chip | 4360
@@ -185,7 +185,7 @@ chocolate kiss|hershey | 4373 | each=4.5
 m&m|candy-coated chocolate|smarties|mini egg|chocolate egg | 4373 | each=3
 chocolate chip cookie|chocolate-chip cookie | 3813 | each=16
 mars bar|caramel bar|candy bar | 4373 | each=52
-butterscotch chip|semi-sweet|semisweet|chocolate chip|milk chocolate|white chocolate|chocolate$|baking chocolate|chocolate bar|melting wafer|candy melt | 4373
+butterscotch chip|semi-sweet|semisweet|chocolate chip|milk chocolate|white chocolate|chocolate$|baking chocolate|chocolate bar|melting wafer|candy melt|white baking chip|baking chip|chocolate mint candy|chocolate mint candies|mint chocolate candy | 4373
 marshmallow | 4183
 sweetened shredded coconut|unsweetened dried coconut|dried coconut|sweetened coconut|flaked coconut|coconut flake|shredded coconut|desiccated coconut|toasted coconut | 2560
 // Salt counts toward sodium (salt "to taste" can't be measured, so it isn't)

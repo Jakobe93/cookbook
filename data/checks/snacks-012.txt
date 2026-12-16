@@ -46,3 +46,51 @@ src The Matbakh | https://thematbakh.com/authentic-fried-egyptian-falafel-recipe
 ok  Silk Road Recipes uses 125 g each dried chickpeas and fava beans soaked about 8 hours, a quarter red onion, 4 garlic cloves, 20 g parsley, 15 g cilantro, 5 g arugula, 1 tsp each cumin, cardamom and salt, 1 tbsp sesame and 1/2 tsp baking soda, rested 1 hour and fried at 350°F for about 4 minutes
 ok  The Matbakh also soaks equal parts chickpeas and split fava 12 hours, uses a lot of parsley, cilantro, onion, garlic and cumin, and flattens the patties in sesame before frying 2 to 3 minutes per side; I followed Silk Road's walnut-sized balls and temperature
 fix Used split peeled fava beans (as The Matbakh does) because they soften reliably after soaking, and left out The Matbakh's raw egg; Silk Road lists 20 servings with no piece count, so about 20 balls is my estimate from the 1 tbsp-scoop size.
+
+# pan-fried-halloumi-with-hot-honey
+src By The Forkful | https://www.bytheforkful.com/hot-honey-halloumi/
+src RecipeTin Eats | https://www.recipetineats.com/pan-fried-halloumi-with-honey-and-thyme/
+ok  Follows By The Forkful (250 g halloumi cut 1-2 cm thick, 1 tbsp olive oil, 2 tbsp honey, juice of 1/2 lemon, 1/2 tsp each thyme and red pepper flakes, marinated 30 minutes, fried about 2 minutes per side). RecipeTin Eats fries 1 cm slices about 1 1/2 minutes per side in medium-high heat with honey and chilli flakes only on top, so 1 cm slices and 2 minutes per side sits between them. Both say leftovers keep 3 to 4 days but go firmer.
+fix Marinated in the fridge rather than on the counter, as By The Forkful does not say where; the slices are patted dry and lifted out of the marinade before frying so the honey does not burn in the dry pan.
+
+# batata-harra-lebanese-spicy-potatoes
+src Food Network Kitchen | https://www.foodnetwork.com/fnk/recipes/batata-harra-spicy-lebanese-potatoes-8306646.amp
+src Alphafoodie | https://www.alphafoodie.com/lebanese-spicy-potatoes-batata-harra/
+ok  Follows Food Network Kitchen (potatoes boiled until tender, cut into cubes, fried at 175°C (350°F) for 5 to 7 minutes, then tossed in a mortar-made dressing of garlic and salt paste, fresh chile, lemon juice, cilantro and olive oil, with paprika on top). Alphafoodie fries at 175-190°C for 6 to 10 minutes and uses 3 garlic cloves, 3 tbsp lemon juice, 1 cup cilantro and 1 tsp salt per 1 kg of potatoes, so 4 garlic cloves and 1 lemon for 800 g of potatoes is between them. Coriander (1/2 tsp) is from Alphafoodie.
+fix Food Network boils whole large potatoes for 30 minutes then peels them; I peel and cube first and simmer 10 minutes so the cubes are done sooner. Potatoes are dried well before frying so the oil does not spatter. Scaled the dressing down from 9 garlic cloves and 2 lemons for 4 large potatoes to 4 cloves and 1 lemon for 800 g.
+
+# tiropitakia-greek-cheese-triangles
+src My Greek Dish | https://www.mygreekdish.com/recipe/greek-feta-cheese-triangles-recipe-tiropitakia/
+src Souvlaki For The Soul | https://souvlakiforthesoul.com/tyropitakia-recipe/
+ok  Follows My Greek Dish (8 phyllo sheets, 170 g feta, 50 g Gouda, 50 g Parmesan, 1 egg, a splash of milk, 2 tbsp strained yogurt, herbs and pepper; two buttered sheets cut into strips, 1 tbsp filling each, folded into triangles; 180°C for 25-30 minutes; makes 16). Souvlaki For The Soul also uses 180°C, a feta-ricotta-kefalotyri filling with 2 eggs, 1 heaped tbsp of filling per strip and about 20 minutes, with strips about 8 cm wide.
+fix Neither source says how long they keep or freeze, so the keeps 3 and freezes 2 tags are my own estimates for baked phyllo pastries (reheat from frozen in a 180°C oven until hot). Butter is 80 g, an estimate for 8 sheets plus the tops, as My Greek Dish gives no amount. Milk set at 1 tbsp for "a splash".
+
+# moroccan-cheese-briouats
+src Maroc Mama | https://marocmama.com/cheese-briouats/
+src Moroccan Recipes | https://moroccan-recipe.blogspot.com/2012/08/cheese-briouats-recipe-moroccan.html
+ok  Follows Maroc Mama (8 oz feta, 8 oz mozzarella, 2 eggs, 1 tsp crushed garlic, 1/2 tsp pepper, three buttered sheets stacked, filling rolled burrito style, yolk brushed on top, 190°C (375°F) for 15-20 minutes). The Moroccan Recipes blog fills the pastry with 1 tbsp of cream cheese per strip about 5 cm wide (folded into triangles and fried), and says unbaked briouats can be refrigerated a day or frozen up to 2 months, which matches the keeps and freezes tags.
+fix I halved the filling and cut each stack into two strips so that a tablespoon of filling per piece makes 16 briouats; Maroc Mama's amounts spread over about 15 pieces need roughly 2 tbsp each. Baked as in Maroc Mama rather than fried as in the second source. Butter at 80 g is my estimate as neither source gives an amount.
+
+# domatokeftedes-greek-tomato-fritters
+src Coley Cooks | https://coleycooks.com/greek-tomato-fritters/
+src Dimitras Dishes | https://www.dimitrasdishes.com/santorini-style-tomato-fritters-domatokeftedes/
+ok  Follows Coley Cooks (1 lb tomatoes, 1/2 onion, 3 scallions, 2 tbsp each parsley and mint, 3/4 tsp salt, 1 cup flour, 1 tsp baking powder, 4 oz feta, shallow-fried by the tablespoon for 3-4 minutes per side, finished in a 350°F oven if the centres are raw). Dimitras Dishes uses 1 1/2 lb tomatoes with 1 1/2 to 2 cups flour, 1 1/2 tsp baking powder, 2 tsp oregano and fries 6 to 7 minutes in all, so about 1 cup flour per pound and 1 tsp oregano are in line with both.
+fix Neither source gives a pan oil amount; 1/2 cup is my estimate for a thin layer. Makes about 20 fritters, so 3 to 4 each for 6. Keeps 2 days (reheat in a hot oven to re-crisp) is my estimate.
+
+# kuku-sabzi-persian-herb-frittata-squares
+src The Delicious Crescent | https://www.thedeliciouscrescent.com/kuku-sabzi-herb-frittata/
+src Ahead of Thyme | https://www.aheadofthyme.com/kookoo-sabzi-persian-herb-frittata/
+ok  Follows The Delicious Crescent (375°F oven, 8 inch dish heated with the oil for about 10 minutes, 6 to 8 eggs, 1 cup each cilantro, parsley, dill and chives or green onions, 1 tbsp flour, 1 tsp baking powder, 1/3 cup walnuts, baked 25 to 30 minutes). Ahead of Thyme uses 6 eggs with 4 cups of herbs, 1 tsp salt, 1/2 tsp each turmeric, pepper and paprika, bakes at 350°F for 25-30 minutes in its oven version, and keeps 4 days and freezes 2 months, which matches our tags.
+fix Left out the optional barberries and fenugreek, and used turmeric and paprika in place of the Persian spice mix (advieh) the base uses, which is hard to find in Thunder Bay. Baked until the centre reads 74°C, Health Canada's temperature for egg dishes, since neither source gives one.
+
+# makanek-lebanese-mini-sausages
+src Hadia's Lebanese Cuisine | https://hadiaslebanesecuisine.com/blog/makanek/
+src SBS Food | https://www.sbs.com.au/food/recipes/dressed-lebanese-sausages
+ok  Follows Hadia's Lebanese Cuisine casing-free version at half size (500 g of 30% fat ground beef or lamb, 1/3 cup pine nuts halved to 3 tbsp; coriander, paprika, nutmeg, black pepper and cloves; vinegar; links chilled 24-48 hours, cooked covered on low heat for about 10 minutes, finished with lemon and pomegranate molasses). SBS Food dresses the cooked sausages with garlic, lemon juice of 1/2 lemon, 3 tbsp pomegranate molasses and pine nuts, which our glaze matches.
+fix Neither source gives a doneness temperature; I added until no pink is left (71°C), the Health Canada temperature for ground meat. I left out the white pepper and the optional cumin, and used all black pepper. Hadia gives no keeping times; keeps 3 and freezes 2 are my estimates, based on a Recipe Lion snippet (raw makanek keeps 3 days, frozen 3 months) that I read but did not use as a source. I added 3-4 minutes of browning after the covered cook to match SBS's golden finish.
+
+# arnabeet-mekle-lebanese-fried-cauliflower-with-tahini
+src Hadia's Lebanese Cuisine | https://hadiaslebanesecuisine.com/blog/fried-cauliflower-with-tahini-sauce/4/
+src Mediterranean Living | https://www.mediterraneanliving.com/lebanese-fried-cauliflower-with-tahini-arnabit-with-tarator/
+ok  Follows Hadia's Lebanese Cuisine (cauliflower florets deep-fried raw in batches for about 8 minutes until golden and crisp, then served with a tahini sauce of tahini, water, lemon juice, garlic and salt). Mediterranean Living makes the sauce with 1/3 cup tahini, 1/4 cup water, 1/4 cup lemon juice and 1 small garlic clove for a medium cauliflower and fries at 175°C (350°F) after boiling, so the sauce here (1/3 cup tahini, 1/4 cup water, 3 tbsp lemon) sits between that and Hadia's 1/2 cup tahini and 3 tbsp lemon.
+fix Hadia gives no oil temperature, so I used 175°C (350°F) from Mediterranean Living. I skipped Mediterranean Living's boiling step and fry the florets raw as in Hadia, so they must be dried well. Cauliflower weight (600 g for 1 medium head) is my estimate as Hadia gives no amount.

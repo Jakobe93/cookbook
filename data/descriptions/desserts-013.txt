@@ -85,3 +85,35 @@ cherry-grunt | An old Maritime stovetop dessert: soft biscuit dumplings steamed 
 rhubarb-upside-down-cake | A tender nutmeg cake baked on a layer of sweet, tangy rhubarb that turns glossy and jammy when the cake is flipped.
 
 fresh-peach-cake | A moist, tender yogurt cake with peaches baked through the middle and across the top, with lemon and a touch of almond.
+
+rocky-road-ice-cream | A no-churn chocolate ice cream loaded with toasted almonds, mini marshmallows and chocolate chips. No ice cream maker needed.
+
+chocolate-ice-cream | Rich, deeply chocolatey ice cream made from a cooked custard base with cocoa and melted chocolate. Needs an ice cream maker.
+
+cantaloupe-sorbet | A bright, melon-sweet sorbet with just a splash of lemon. Churned smooth in an ice cream maker.
+
+blueberry-sorbet | A deep purple, three-ingredient style sorbet made in a food processor from frozen berries. No ice cream maker needed.
+
+pineapple-sorbet | A sunny, tangy sorbet from fresh pineapple and lime. Churned in an ice cream maker for a smooth scoop.
+
+cherry-chocolate-chunk-ice-cream | Cold, creamy no-churn vanilla ice cream studded with fresh cherries and dark chocolate chunks. No ice cream maker needed.
+
+strawberry-cheesecake-ice-cream | Tangy cream cheese ice cream with ribbons of strawberry sauce and buttery graham cracker crumble. Made without an ice cream maker.
+
+dulce-de-leche-ice-cream | A no-churn caramel ice cream swirled with candied pecans. Soft and creamy, with streaks of dulce de leche throughout.
+
+cashew-brittle | Buttery, golden brittle packed with salted cashews, crisp and glassy with a tender snap. A great edible gift.
+
+pepita-brittle | A thin, buttery caramel brittle studded with toasty green pumpkin seeds and flecked with sea salt. Salty-sweet and very crisp.
+
+cranberry-pistachio-bark | Creamy white chocolate studded with green pistachios and ruby dried cranberries. Colourful, quick and an easy holiday gift.
+
+cookies-and-cream-bark | White chocolate bark loaded with crunchy chocolate sandwich cookie chunks. Sweet, crisp and very easy for kids to help with.
+
+mint-chocolate-fudge | Rich, dark chocolate fudge with cool peppermint and chunks of chocolate mint candies. No candy thermometer needed.
+
+cookies-and-cream-fudge | Creamy white chocolate fudge studded with chocolate sandwich cookie chunks. No thermometer and no beating, just melt and pour.
+
+raspberry-marshmallows | Pillowy pink homemade marshmallows with a bright berry flavour from freeze-dried raspberries. Lovely in hot chocolate or as a gift.
+
+salted-caramel-truffles | Silky chocolate ganache laced with burnt-sugar caramel and a pinch of sea salt, rolled in cocoa. A small, rich French-style truffle.

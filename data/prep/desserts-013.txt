@@ -86,3 +86,35 @@ cherry-grunt | keeps 2
 rhubarb-upside-down-cake | keeps 2
 
 fresh-peach-cake | keeps 4 ; freezes 3
+
+rocky-road-ice-cream | keeps 0 ; freezes ; window 7-336h @1-4: Make and freeze the ice cream
+
+chocolate-ice-cream | keeps 0 ; freezes ; window 8-336h @1-5: Make the custard, churn and freeze
+
+cantaloupe-sorbet | keeps 0 ; freezes ; window 6-336h @1-5: Make and freeze the sorbet
+
+blueberry-sorbet | keeps 0 ; freezes ; window 2-48h @1-4: Make and freeze the sorbet
+
+pineapple-sorbet | keeps 0 ; freezes ; window 3-168h @1-4: Make and freeze the sorbet
+
+cherry-chocolate-chunk-ice-cream | keeps 0 ; freezes ; window 7-336h @1-4: Make and freeze the ice cream
+
+strawberry-cheesecake-ice-cream | keeps 0 ; freezes ; window 9-336h @1-5: Make the sauce and base and freeze
+
+dulce-de-leche-ice-cream | keeps 0 ; freezes ; window 7-336h @1-4: Make and freeze the ice cream
+
+cashew-brittle | keeps 14
+
+pepita-brittle | keeps 14
+
+cranberry-pistachio-bark | keeps 7 ; window 1-72h @1-4: Make the bark and chill
+
+cookies-and-cream-bark | keeps 14 ; window 1-72h @1-4: Make the bark and chill
+
+mint-chocolate-fudge | keeps 14 ; window 2-48h @1-4: Make the fudge and chill
+
+cookies-and-cream-fudge | keeps 14 ; freezes 3 ; window 1-48h @1-4: Make the fudge and chill
+
+raspberry-marshmallows | keeps 14 ; freezes 3 ; window 4-24h @1-4: Make the marshmallows and let set
+
+salted-caramel-truffles | keeps 14 ; window 2-48h @1-4: Make the ganache and chill
