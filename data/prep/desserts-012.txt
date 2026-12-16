@@ -82,3 +82,19 @@ ricciarelli-sienese-almond-cookies | keeps 7 ; freezes ; window 2-24h @1-2: Make
 phirni-cardamom-ground-rice-pudding | keeps 3 ; window 4-48h @1-4: Make the phirni and chill
 
 cinnamon-ice-cream | keeps 0 ; freezes ; window 7-336h @1-5: Make and freeze the ice cream
+
+cinnamon-twists | keeps 2
+
+vanilla-custard-slices | keeps 2 ; window 4-48h @3-4: Fill with custard and chill
+
+caneles-de-bordeaux | keeps 1 ; window 12-48h @1-2: Make the batter and chill
+
+petit-fours | keeps 3 ; freezes 2 ; ahead 1 @1-3: Bake and chill the cake, wrapped well
+
+banana-bundt-cake | keeps 4 ; freezes 2 ; ahead 1 @1-4: Bake the cake and keep it wrapped
+
+cheese-blintzes-with-blueberry-sauce | keeps 2 ; freezes 1 ; ahead 1 @1-3: Make and fill the blintzes, cover and refrigerate before baking
+
+raspberry-linzer-bars | keeps 5 ; freezes 2 ; window 2-24h @6: Chill the glazed bars
+
+italian-rainbow-cookies | keeps 14 ; freezes 2 ; window 8-24h @1-4: Make the cake stack, press and chill before glazing

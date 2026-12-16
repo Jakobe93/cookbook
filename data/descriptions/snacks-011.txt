@@ -31,3 +31,19 @@ cocoa-roasted-almonds | Whole almonds in a crisp cocoa, brown sugar and cinnamon
 birthday-sprinkle-popcorn | Popcorn in a creamy white chocolate and vanilla coating loaded with rainbow sprinkles. A party snack that tastes like birthday cake.
 
 banana-bread-energy-bites | No-bake balls of oats, banana, nuts and cinnamon that taste like a slice of banana bread. A kid favourite for the lunchbox.
+
+aloo-bonda-indian-potato-fritters | Spiced mashed potato balls dipped in a chickpea flour batter and fried until crisp outside and soft inside. A South Indian tea-time favourite, naturally gluten-free.
+
+pupusas-salvadoran-stuffed-corn-cakes | Thick griddled corn masa cakes stuffed with melty cheese, a Salvadoran street food staple. Crisp and browned outside, soft and stretchy in the middle.
+
+vada-pav-mumbai-potato-fritter-buns | Mumbai's famous street burger: a spiced potato fritter in a buttered soft roll with green chutney and a dry garlic-coconut powder.
+
+bread-pakora-indian-stuffed-bread-fritters | Potato-stuffed bread triangles dipped in spiced chickpea flour batter and fried until crisp. A classic Indian tea-time and rainy-day snack.
+
+chipa-cassava-cheese-bread-balls | Chewy, cheesy bread rolls made with tapioca starch, popular across Paraguay and northern Argentina. Naturally gluten-free and best eaten warm.
+
+masala-sweet-corn-cups | Buttery sweet corn tossed with chaat masala, chili and lemon, the popular Indian street snack served warm in small cups.
+
+jumeokbap-korean-rice-balls | Fist-sized Korean rice balls tossed with savoury beef and carrot, squeezed by hand into snack-sized bites. A lunchbox and picnic favourite.
+
+chilli-cheese-toast | Crisp buttery bread piled with melted cheese, green chili and ginger, a Mumbai cafe and roadside snack. Quick enough for an after-school or game night bite.

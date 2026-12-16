@@ -186,7 +186,7 @@ chocolate chip cookie|chocolate-chip cookie | 3813 | each=16
 mars bar|caramel bar|candy bar | 4373 | each=52
 butterscotch chip|semi-sweet|semisweet|chocolate chip|milk chocolate|white chocolate|chocolate$|baking chocolate|chocolate bar|melting wafer|candy melt | 4373
 marshmallow | 4183
-sweetened shredded coconut|sweetened coconut|flaked coconut|coconut flake|shredded coconut|desiccated coconut|toasted coconut | 2560
+sweetened shredded coconut|unsweetened dried coconut|dried coconut|sweetened coconut|flaked coconut|coconut flake|shredded coconut|desiccated coconut|toasted coconut | 2560
 // Salt counts toward sodium (salt "to taste" can't be measured, so it isn't)
 ^salt$|kosher salt|sea salt|flaky salt|table salt|coarse salt|^salt \( | 214
 // Herbs, spices and leaveners: too little to count
@@ -398,7 +398,7 @@ chicken liver | 5335
 brandy|whisky|cognac | 0
 green tomato | 2255
 poha|flattened rice | 4476
-seaweed sheet|nori sheet|roasted seaweed|^nori | 2499 | each=3
+seaweed sheet|nori sheet|roasted seaweed|seaweed flake|gim jaban|furikake|^nori | 2499 | each=3
 gummy worm|gummy bear|gummies | 4174 | each=4
 applesauce | 1700
 chocolate syrup|fudge sauce|chocolate sauce | 2866

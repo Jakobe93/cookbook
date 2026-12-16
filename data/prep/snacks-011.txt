@@ -32,3 +32,19 @@ cocoa-roasted-almonds | keeps 7
 birthday-sprinkle-popcorn | keeps 3 ; window 0-6h @1-4: Make and let set at room temperature
 
 banana-bread-energy-bites | keeps 5 ; window 0-24h @1-3: Make and chill
+
+aloo-bonda-indian-potato-fritters | keeps 1
+
+pupusas-salvadoran-stuffed-corn-cakes | keeps 2
+
+vada-pav-mumbai-potato-fritter-buns | keeps 1 ; ahead 2 @1: Make both chutneys and keep them in the fridge
+
+bread-pakora-indian-stuffed-bread-fritters | keeps 0
+
+chipa-cassava-cheese-bread-balls | keeps 2 ; freezes 2
+
+masala-sweet-corn-cups | keeps 0
+
+jumeokbap-korean-rice-balls | keeps 1
+
+chilli-cheese-toast | keeps 0

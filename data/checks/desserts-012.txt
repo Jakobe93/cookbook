@@ -263,3 +263,60 @@ src Recipe Girl | https://www.recipegirl.com/cinnamon-ice-cream/
 ok  Follow David Lebovitz (1 cup milk, 2 cups cream, 3/4 cup sugar, 5 yolks, 10 cinnamon sticks steeped 1 hour, custard strained into cold cream, chilled then churned)
 ok  Recipe Girl uses 4 yolks, 3 cups cream, 1 cup milk, 3/4 cup sugar and 2 tsp ground cinnamon, cooks the custard until thick and chills it at least 8 hours; ours chills at least 4 hours as a middle
 fix Cooked the custard to 74°C (165°F), the Health Canada temperature for egg dishes, since neither source gives one
+
+# cinnamon-twists
+src A Spicy Perspective | https://www.aspicyperspective.com/easy-cinnamon-twists/
+src Spatula Desserts | https://www.spatuladesserts.com/puff-pastry-cinnamon-twists/
+ok  Amounts and method follow A Spicy Perspective (1 sheet pastry, 1/2 cup sugar, 3/4 tsp cinnamon, pinch of salt, 24 strips twisted in pairs into 12 twists, 200°C (400°F) for 10 to 14 minutes, tossed in cinnamon sugar again hot)
+ok  Spatula Desserts uses a butter and egg-wash coating and 190°C for about 16 minutes with twists of single strips; I kept the simpler dry sugar coating and 200°C of the base source
+
+# vanilla-custard-slices
+src Smitten Kitchen | https://smittenkitchen.com/2020/12/vanilla-custard-slices/
+src SBS Food | https://www.sbs.com.au/food/recipe/vanilla-slice/six7czj89
+ok  Pastry, custard and chill follow Smitten Kitchen (2 sheets baked weighted 18-20 minutes plus 5-10 uncovered at 190°C, 3/4 cup sugar, 6 tbsp cornstarch, 2 eggs, 2 cups milk, 3/4 cup cream, 3 tbsp butter, chill at least 4 hours, 8x8 inch pan)
+ok  SBS uses 500 ml milk, 300 ml cream, 3 yolks and custard powder, baked at 200°C for 25-30 minutes, chilled about 3 hours and says it keeps 2 days; same method, so I kept the Smitten amounts and 2 days
+fix Custard is cooked to a bubbling simmer and at least 74°C, Health Canada's temperature for egg dishes, since neither source gives one
+
+# caneles-de-bordeaux
+src Tasting Table | https://www.tastingtable.com/858727/canneles-de-bordeaux-recipe/
+src Saveur | https://www.saveur.com/caneles-recipe
+ok  Batter follows Tasting Table (2 cups milk, 2 tbsp butter, 1 cup sugar, 1/2 cup plus 2 tbsp flour, 2 eggs, rested overnight, molds filled three-quarters); Saveur has 2 1/2 cups milk, 220 g sugar, 100 g flour, 2 eggs plus 2 yolks and a 2 to 3 day rest, so I added 1 yolk as a middle
+ok  Tasting Table bakes 250°C 10 minutes then 175°C 1 hour, Saveur 220°C 15 minutes then 175°C 1 hour 50 minutes; I took 220°C for 15 minutes then 175°C for 65 to 75 minutes
+fix Left out the dark rum both sources use (optional in Tasting Table) and used 1 1/2 tsp vanilla extract in place of the vanilla bean; no alcohol in the app
+fix Saveur 12 hours rest vs 2-3 days: wrote 12 hours minimum, up to 2 days (not 3, since the batter holds raw egg and I want a safe fridge window)
+
+# petit-fours
+src Food Network (Gale Gand) | https://www.foodnetwork.com/recipes/fondant-glazed-petit-fours-2042002
+src Baking-Sense | https://www.baking-sense.com/2018/10/26/almond-petit-fours/
+ok  Cake, glaze and decoration follow Gale Gand (4 egg whites, 1 stick butter, 1 cup sugar, 2 cups cake flour, 1 tbsp baking powder, 2/3 cup milk, 350°F, 20-25 minutes; glaze of 2/3 cup corn syrup, 2/3 cup hot water, 7 cups powdered sugar; yields 40)
+ok  Baking-Sense uses an almond-paste cake in a half sheet pan, 175°C for about 15 minutes, apricot preserves between layers and on top (2 cups, I used 1 cup for a smaller cake), a 30-minute freeze and 1 1/2 inch squares poured with fondant; I took the jam and freeze steps from it since Gale Gand's jam is only an optional variation
+fix Used a warm-gently step for the glaze since Gale Gand's glaze would not pour at room temperature; quantity of jam is mine (1 cup) and not tested
+
+# banana-bundt-cake
+src Natasha's Kitchen | https://natashaskitchen.com/wprm_print/banana-bundt-cake-recipe
+src Recipe Girl | https://www.recipegirl.com/classic-banana-bundt-cake/
+ok  Amounts follow Natasha's Kitchen (1 cup butter, 1 1/2 cups sugar, 4 eggs, 3 cups flour, 2 tsp baking soda, 1 tsp salt, 350°F, cream cheese glaze)
+fix Natasha uses 6 bananas (about 3 cups mashed); Recipe Girl uses 1 1/2 to 1 3/4 cups mashed with sour cream, 2 cups sugar and bakes 65-75 minutes. I took 5 bananas (about 2 1/2 cups) and 60 minutes as a middle, which is untested
+ok  Salt is split (1/2 tsp in the batter and the pinch in the glaze) because Natasha has 1 tsp in the batter and a pinch in the glaze; I list 1 tsp total
+
+# cheese-blintzes-with-blueberry-sauce
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/cheese-blintzes.html
+src Nigella Lawson | https://www.nigella.com/recipes/cheese-blintzes
+ok  Crepes and filling follow Once Upon a Chef (1 cup flour, 1 1/3 cups milk, 2 eggs, 2 tbsp sugar, 1/3 cup batter per crepe, 450 g farmer's cheese, 1 egg, 1/2 cup sugar, cinnamon, vanilla; makes 8; can be filled a day ahead)
+ok  Baking, blueberry sauce and sour cream follow Nigella (200°C for 20-30 minutes, 200 g blueberries simmered about 3 minutes with sugar and lemon juice, thickened); Nigella uses 350 g curd cheese plus 200 g cream cheese for 12
+fix Baked rather than fried (Once Upon a Chef fries 2 minutes a side) so the egg in the filling is cooked through to 74°C; thickened sauce with 1 tsp cornstarch in place of Nigella's arrowroot and used 1 tbsp lemon juice (Nigella uses a whole lemon) for the smaller portion
+ok  Sugar is 2 tbsp batter + 1/2 cup filling + 2 tbsp sauce, so 3/4 cup in total; butter 8 tbsp total
+
+# raspberry-linzer-bars
+src Leite's Culinaria | https://leitesculinaria.com/print/linzer-bars
+src How To Feed A Loon | https://howtofeedaloon.com/raspberry-linzer-bars
+ok  Crumb, filling and glaze follow Leite's Culinaria (3 cups flour, 3/4 cup each sugar and brown sugar, 1/2 tsp salt, lemon zest, 3 sticks cold butter, 4 cups raspberries, 1/3 cup sugar, 1 tbsp cornstarch, 1 1/2 cups icing sugar, almond extract, 350°F, 3/4 of the crumbs for the crust)
+ok  How To Feed A Loon has the same amounts in a 10x10 inch (9x9 also works) pan, baking the crust 15 minutes and the bars 30
+fix Leite's bakes the crust 30-35 minutes and the bars 25 in a 9x13 pan, How To Feed A Loon 15 and 30 minutes in a 10x10 pan; I used a 23 cm pan and 20 and 30 minutes as a middle. Cream is 1/4 cup (Leite's 5 tbsp)
+ok  Leite's Culinaria says 24 bars from a 9x13 pan; I list 16 from a 23 cm square, matching How To Feed A Loon
+
+# italian-rainbow-cookies
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/rainbow-cookies-recipe
+src Leite's Culinaria | https://leitesculinaria.com/3396/recipes-rainbow-cookies.html
+ok  Amounts and method follow King Arthur (195 g almond paste, 3/4 cup sugar, 6 tbsp butter, 3 eggs, 1 1/4 cups flour, 1/4 cup jam per layer, 9-11 minutes at 350°F, weighted overnight, 170 g chocolate; about 32 pieces)
+ok  Leite's Culinaria uses 12 oz almond paste, 1 cup butter, 4 eggs and 2 cups flour for about 80 cookies, baking 10-12 minutes and pressing 24 hours; the ratios of paste, butter, sugar and flour match King Arthur's
