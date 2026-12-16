@@ -294,3 +294,57 @@ src Cookie and Kate | https://cookieandkate.com/roasted-delicata-squash-recipe/
 src Love and Lemons | https://www.loveandlemons.com/roasted-delicata-squash/
 ok  Cookie and Kate is the base: 2 medium delicata (about 900 g), 1 tbsp olive oil, 1/4 tsp salt, 220°C (425°F), 1/2 inch half-moons, roasted 25 to 35 minutes with a flip halfway
 ok  Love and Lemons uses the same 2 squash, 1 tbsp oil and a heaping 1/4 tsp salt with pepper at 220°C (425°F) for 20 to 30 minutes; I used 25 minutes with up to 5 more if needed
+
+# saltfish-accras-caribbean-salt-cod-fritters
+src Caribbean Pot | https://caribbeanpot.com/how-to-make-saltfish-accras/
+src Global Kitchen Travels | https://globalkitchentravels.com/fish-cakes/
+ok  Batter follows Caribbean Pot (1/2 lb salt cod, 1 cup flour, 2 tsp baking powder, 1 small onion, 2 garlic cloves, 2 tbsp scallions, 1 egg, 1/4 to 1/2 cup water, boiled 20 minutes, dropped into hot oil and fried until golden, about 12 small accras)
+ok  Global Kitchen Travels soaks the cod 2 hours twice, boils it 20 minutes, rests a looser milk batter 15 minutes and shallow-fries until golden; it also uses more cod to flour (680 g to 2 cups) and Scotch bonnet, bell and pimento peppers, which we keep to a little hot sauce
+fix Added a 4-hour fridge soak before boiling because shop salt cod is very salty (Global Kitchen Travels soaks 4 hours or overnight; Caribbean Pot only boils). Neither source gives an oil temperature or a done temperature; we fry at 175°C and cook to 74°C because the fritters hold fish and egg (fish alone is 70°C). Rounded tablespoons give about 18 accras instead of 12 small ones
+
+# trinidadian-doubles-curried-chickpea-sandwiches
+src CTV Mary Berg (The Good Stuff) | https://more.ctv.ca/shows/the-good-stuff-with-mary-berg/recipes/2026/trinidadian-doubles/
+src African Bites | https://www.africanbites.com/doubles-chickpeas-sandwich/
+ok  Dough, rises and chana follow Mary Berg (3 cups flour, 1 1/2 tsp yeast, 1 tsp sugar, 1/2 tsp baking powder, 1/2 tsp turmeric, 1 1/2 hours rise, 12 balls, 1 hour rest, oil at 350°F; chickpeas simmered about 30 minutes then lightly mashed with garlic, garam masala, cumin, pepper, turmeric)
+ok  Water is 1 1/3 cups, between Mary Berg's 1 1/2 and African Bites' 1 1/4 for the same 3 cups flour. Frying is about 15 seconds a side, between Mary Berg's 5 seconds and African Bites' 30; African Bites fries them until they puff and uses about 1 tbsp of chana per bara
+fix Halved Mary Berg's chana to one 540 ml tin so each double gets about 1/4 cup, used store-bought hot sauce in place of her homemade scotch bonnet sauce, and cilantro for chadon beni; the chana salt (3/4 tsp) is ours since she says only to taste. Her pot uses 7 cm of oil; ours is the same
+
+# carimanolas-panamanian-beef-stuffed-yuca-fritters
+src Analida's Ethnic Spoon | https://ethnicspoon.com/yuca-fritters-carimanolas/
+src Goya Foods | https://goya.com/en/recipes/carimanola-meat-stuffed-yuca
+ok  Dough and filling follow Analida's Ethnic Spoon (1 1/2 lb yuca boiled 15 to 20 minutes, mashed with butter, salt, an egg and 1 tbsp flour; 8 oz beef cooked with onion, garlic, tomato, tomato paste, recaito and paprika, cumin, chili powder, adobo and allspice; deep-fried at 350°F until golden)
+ok  Goya also fills 12 pieces with 1/2 lb beef (heaping tablespoon each) and uses a mashed-yuca dough with butter, egg, and masarepa, fried at 370°F for 4 to 5 minutes; we keep 175°C (350°F) and 4 to 5 minutes. Ethnic Spoon lists 24 small servings from the same amounts, which we shape as 12 larger pieces
+fix Beef cooked until no pink is left (71°C), which neither source gives a temperature for. Frozen peeled yuca chunks used (Ethnic Spoon allows them) so no peeling raw cassava; refrigerate up to 2 days (Ethnic Spoon says 3) because they hold cooked meat. Salt is 1 1/2 tsp in the dough and 3/4 tsp in the filling (Ethnic Spoon's 2 tsp and 1 tsp are kosher salt)
+
+# maduros-cuban-fried-sweet-plantains
+src A Sassy Spoon | https://asassyspoon.com/sweet-plantains-platanos-maduros/
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/maduros-8670801
+ok  Peeling and pan-frying follow A Sassy Spoon (2 large black-skinned plantains for 4, sliced diagonally, fried in a nonstick skillet over medium-high heat 3 to 5 minutes a side until golden with crispy edges, salted at once)
+ok  Food Network Kitchen uses 3 large black plantains (1 3/4 lb) cut 3/4 inch thick into 1/4 inch of oil, 2 minutes a side over medium-high then 4 to 8 minutes more over medium, drained on a rack; our 1.5 cm slices and 3 minutes a side sit between the two. Salt amount is ours, since both say to taste
+
+# baked-yuca-fries-with-cilantro-lime-crema
+src Wholesome Yum | https://www.wholesomeyum.com/yuca-fries/
+src A Sassy Spoon | https://asassyspoon.com/yuca-fries/
+ok  Method and amounts follow Wholesome Yum (2 lb yuca cut into 1/2 inch fries and boiled 8 to 10 minutes, tossed with 2 tbsp oil, 1 tsp baking powder, garlic powder, salt and pepper and baked at 400°F for 25 to 30 minutes, flipping halfway; crema of 3/4 cup sour cream, 2 tbsp mayo, 1/3 cup cilantro, 1 tbsp lime)
+ok  A Sassy Spoon boils whole 2 lb pieces 20 to 30 minutes before cutting and deep-fries at 350°F; we cut first and boil 8 to 10 minutes as Wholesome Yum does, then bake. Both say to pat dry and not overboil
+fix Wholesome Yum's smoked paprika in the crema is left out (optional); salt in the boiling water is counted in the total (2 tsp), and the tablespoon-per-quart rule on its page gave about 2 tsp for a 2 L pot
+
+# cachapas-with-mozzarella-venezuelan-corn-pancakes
+src A Beautiful Mess | https://abeautifulmess.com/cachapas/
+src Food Network Kitchen | https://www.foodnetwork.com/fnk/recipes/cachapas-venezuelan-corn-pancakes-9388354
+ok  Batter, pan and folding follow A Beautiful Mess (2 cups corn, 1/3 cup arepa flour, 1 egg, 1/4 cup milk, 1/2 tsp each salt and sugar, 6 to 8 oz mozzarella or queso de mano; 1 to 2 minutes a side over medium-high, then folded over the cheese; 6 cachapas)
+ok  Food Network Kitchen blends 3 cups canned corn with 1/2 cup crema, 2 eggs, 1/3 cup arepa flour, 2 heaping tbsp sugar and 1 1/2 tsp salt and cooks each 5 minutes over medium; we use 3/4 tsp salt and 1 tsp sugar, between the two, since frozen corn is less sweet and salty than canned
+
+# tlacoyos-mexican-bean-stuffed-masa-cakes
+src Isabel Eats | https://www.isabeleats.com/tlacoyos
+src Jessica in the Kitchen | https://jessicainthekitchen.com/tlacoyos
+ok  Dough and cooking follow Isabel Eats (2 cups masa harina, 1 tsp salt, 1 1/2 cups warm water, 1 can black beans mashed with oil, 1 1/2 to 2 tbsp filling folded in, 3 minutes a side on a dry comal over medium-high heat); Jessica in the Kitchen makes 12 smaller ones from 2 cups masa and 2 cups hot water, cooks them over medium-low 3 minutes a side and checks the middle is not raw
+ok  Water is 1 3/4 cups, between the two (1 1/2 and 2 cups), because masa brands vary; add water until the dough is soft and not cracking. Salt is 3/4 tsp in the dough and 1/2 tsp in the beans
+fix Made 12 snack-size tlacoyos (1 tbsp filling) instead of 6 large ones, and left out Jessica's dried chiles de arbol. Cooked over medium heat as a middle between the two sources
+
+# aborrajados-colombian-cheese-stuffed-plantain-fritters
+src My Colombian Recipes | https://www.mycolombianrecipes.com/aborrajados-ripe-plantain-fritters/comment-page-1
+src Smithsonian Folklife Festival | https://festival.si.edu/blog/2011/colombia-recipe-3-aborrajados-from-cali/
+ok  Method follows My Colombian Recipes (very ripe plantains cut in chunks, fried about 3 minutes at 360°F, flattened to 1/4 inch, filled with a mozzarella stick, dipped in batter and fried about 1 minute a side)
+ok  Batter is between the two: My Colombian Recipes uses 2 eggs, 4 tbsp flour, 2 tbsp sugar and 2 tbsp milk; the Smithsonian uses 1 egg, 3/4 cup flour, 1 cup milk and 1 tsp each sugar and salt, with queso fresco and about 2-inch sections
+fix My Colombian Recipes lists 8 chunks for 8 cheese slices, but each fritter needs two flattened pieces, so we use 3 plantains cut in 12 chunks for 6 fritters. Batter is 1 egg, 6 tbsp flour, 1/3 cup milk, 1 tbsp sugar and a pinch of salt (our middle). Mozzarella used because it melts better than queso fresco

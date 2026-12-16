@@ -92,3 +92,19 @@ cauliflower-fritters | keeps 2 ; ahead 1 @1-3: Shape the fritters, cover and ref
 broccoli-parmesan-fritters | keeps 2 ; freezes 2
 
 roasted-delicata-squash-half-moons | keeps 3
+
+saltfish-accras-caribbean-salt-cod-fritters | keeps 2 ; freezes 2 ; window 4-24h @1: Soak the salt cod in cold water in the fridge
+
+trinidadian-doubles-curried-chickpea-sandwiches | keeps 1 ; ahead 1 @3: Cook the chana and chill it, then reheat before serving
+
+carimanolas-panamanian-beef-stuffed-yuca-fritters | keeps 2 ; freezes 2 ; ahead 2 @1-3: Make the filling and dough, shape the carimañolas and chill them, covered
+
+maduros-cuban-fried-sweet-plantains | keeps 0
+
+baked-yuca-fries-with-cilantro-lime-crema | keeps 2 ; freezes 3 ; ahead 1 @4: Make the crema and chill
+
+cachapas-with-mozzarella-venezuelan-corn-pancakes | keeps 1
+
+tlacoyos-mexican-bean-stuffed-masa-cakes | keeps 2 ; freezes 2 ; ahead 1 @1-3: Make and shape the tlacoyos and chill, covered
+
+aborrajados-colombian-cheese-stuffed-plantain-fritters | keeps 1 ; ahead 1 @1-2: Fry, flatten and fill the plantains and chill them, covered

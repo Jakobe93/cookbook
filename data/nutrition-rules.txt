@@ -191,7 +191,7 @@ sweetened shredded coconut|unsweetened dried coconut|dried coconut|sweetened coc
 // Salt counts toward sodium (salt "to taste" can't be measured, so it isn't)
 ^salt$|kosher salt|sea salt|flaky salt|table salt|coarse salt|^salt \( | 214
 // Herbs, spices and leaveners: too little to count
-\b(cumin|coriander|paprika|turmeric|cinnamon|nutmeg|clove$|cloves$|whole clove|allspice|cardamom|oregano|thyme|^fresh basil|^basil|basil leaf|thai basil|rosemary|sage|^fresh dill|^dill$|dill weed|parsley|cilantro|^fresh mint|mint leaf|mint sprig|pickling spice|^mint$|dried mint|fenugreek leaf|kasuri methi|chive|tarragon|bay leaf|curry leaf|curry powder|chili powder|cayenne|pepper flake|chili flake|black pepper|white pepper|peppercorn|garam masala|five-spice|seasoning|everything bagel|za'atar|sumac|saffron|vanilla extract|vanilla bean|vanilla paste|almond extract|peppermint extract|maple extract|rum extract|coconut extract|extract$|baking powder|baking soda|cream of tartar|yeast|gelatin|agar|celery salt|msg|bouillon|food colou?ring|sprinkle|nonpareil|lemongrass|galangal|lime leaf|star anise|fennel seed|mustard seed|cumin seed|caraway|celery seed|anise|^fresh ginger|ginger$|ground ginger|garlic powder|onion powder|berbere|ras el hanout|herbes|lemon zest|lime zest|orange zest|zest$|cinnamon stick|whole spice|epazote|pandan|kombu|wakame|bonito|nori|liquid smoke|rose water|orange blossom|vinegar|lemon peel|orange peel|tajín|tajin)\b | 0
+\b(cumin|coriander|paprika|turmeric|cinnamon|nutmeg|clove$|cloves$|whole clove|allspice|cardamom|oregano|thyme|^fresh basil|^basil|basil leaf|thai basil|rosemary|sage|^fresh dill|^dill$|dill weed|parsley|cilantro|^fresh mint|mint leaf|mint sprig|pickling spice|^mint$|dried mint|sofrito|recaito|fenugreek leaf|kasuri methi|chive|tarragon|bay leaf|curry leaf|curry powder|chili powder|cayenne|pepper flake|chili flake|black pepper|white pepper|peppercorn|garam masala|five-spice|seasoning|everything bagel|za'atar|sumac|saffron|vanilla extract|vanilla bean|vanilla paste|almond extract|peppermint extract|maple extract|rum extract|coconut extract|extract$|baking powder|baking soda|cream of tartar|yeast|gelatin|agar|celery salt|msg|bouillon|food colou?ring|sprinkle|nonpareil|lemongrass|galangal|lime leaf|star anise|fennel seed|mustard seed|cumin seed|caraway|celery seed|anise|^fresh ginger|ginger$|ground ginger|garlic powder|onion powder|berbere|ras el hanout|herbes|lemon zest|lime zest|orange zest|zest$|cinnamon stick|whole spice|epazote|pandan|kombu|wakame|bonito|nori|liquid smoke|rose water|orange blossom|vinegar|lemon peel|orange peel|tajín|tajin)\b | 0
 
 // Nuts and seeds
 natural peanut butter|peanut butter|smooth peanut butter | 3399
@@ -361,7 +361,8 @@ pineapple wedge|pineapple slice|pineapple ring|pineapple spear | 1734 | each=30
 pineapple | 1734 | each=900
 orange$|mandarin|clementine|^orange|tangerine | 1616
 grapefruit | 1562
-banana|plantain | 1704 | each=118
+plantain | 1704 | each=250
+banana | 1704 | each=118
 strawberr | 1749
 blueberr|saskatoon|wild blueberr | 1705
 raspberr | 1747
@@ -393,7 +394,7 @@ soy sauce|tamari|coconut aminos|shoyu | 3329
 teriyaki | 997
 worcestershire | 1133
 mustard|dijon | 4970
-sweet chili sauce|chili sauce|sriracha|hot sauce|gochujang|pepper paste|sambal|chili garlic | 5364
+sweet chili sauce|chili sauce|sriracha|hot sauce|pepper sauce|gochujang|pepper paste|sambal|chili garlic | 5364
 enchilada sauce | 4735
 soft caramel|caramel candy|caramels | 4143 | each=10
 tea biscuit|marie biscuit|arrowroot biscuit|arrowroot cookie | 3803 | each=7
@@ -472,7 +473,7 @@ açaí|acai purée|acai puree | 1705 | each=100
 dragon fruit|pitaya | 1585
 caramel sauce|caramel topping|salted caramel sauce|dulce caramel | 4143 | use=0.8
 roasted barley tea|barley tea grain|chrysanthemum flower|dried hawthorn|smoked plum|wumei | 0
-ice-cold water|cold water|tap water|cooking liquid|aquafaba|lukewarm water|warm water|hot water|water for|aniseed|anise seed | 0
+ice-cold water|cold water|tap water|cooking liquid|bean liquid|aquafaba|lukewarm water|warm water|hot water|water for|aniseed|anise seed | 0
 lemonade concentrate|limeade concentrate | 2892
 chocolate cake mix|devil's food cake mix | 3757
 wafer paper|rice paper sheet | 0
