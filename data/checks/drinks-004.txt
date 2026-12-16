@@ -40,3 +40,51 @@ src Nyonya Cooking | https://www.nyonyacooking.com/recipes/lychee-soda~r1tlOwiDf
 src Sift and Simmer | https://www.siftandsimmer.com/lychee-soda
 ok  Follows Nyonya Cooking (3 tbsp sugar melted in 100 ml water and cooled, about 5 lychees per glass, a quarter glass of the can liquid, mint, cold carbonated water to top, sweeten with the syrup to taste); its serves is blank so 4 is inferred from 20 lychees at 5 per drink.
 fix Nyonya lists only 350 ml sparkling water for about 4 drinks, which would not fill the glasses. Used 750 ml, a middle between that and Sift and Simmer's drink, which is 1 cup lychee nectar to just 1/2 cup sparkling water (a stronger lychee flavour than ours).
+
+# chicha-morada-peruvian-purple-corn-drink
+src A Cozy Kitchen | https://www.acozykitchen.com/peruvian-chicha-morada
+src EatPeru | https://www.eatperu.com/chicha-morada/
+ok  Corn, water, spices and fruit peels follow A Cozy Kitchen (15 oz bag of dried purple corn, 16 cups water, 3 cinnamon sticks, 5 cloves, pineapple and apple peels, 1/2 cup lime juice, diced pineapple and apple stirred in once cold); EatPeru uses 2 lb corn in 1 gallon, 2 cinnamon, 8 cloves, and the same peels and lime added after cooling
+fix Simmered 60 minutes, between A Cozy Kitchen (45) and EatPeru (90), until the liquid is deep purple. Sugar is 1 cup, the amount EatPeru uses, rather than A Cozy Kitchen's 1 1/2 cups, so it can be sweetened to taste
+
+# atole-de-vainilla-mexican-vanilla-masa-drink
+src Muy Bueno Cookbook | https://muybuenoblog.com/atole-de-vainilla/
+src The Other Side of the Tortilla | https://theothersideofthetortilla.com/2014/10/atole-de-vainilla-recipe/
+ok  Amounts and method follow Muy Bueno (2 1/2 cups water, 4 oz piloncillo, 1/2 cup masa harina, 2 cups milk, vanilla bean, 30 minute steep then about 20 minutes simmer); The Other Side of the Tortilla uses 3 cups milk to 1/2 cup Maseca and simmers 30-35 minutes, so the thickness is similar
+ok  Dark brown sugar and vanilla extract are offered as substitutes since piloncillo and vanilla beans are hard to find in Thunder Bay; add extract at the end of the simmer
+
+# agua-de-limon-con-chia-lime-chia-agua-fresca
+src Lola's Cocina | https://lolascocina.com/?p=14818
+src Cup of Yum | https://cupofyum.com/recipes/agua-con-chia-y-limon-recipe
+ok  Amounts follow Lola's Cocina (3/4 cup lime juice, 8 cups water, 1/2 cup sugar, 3 tbsp chia, 30 minutes at room temperature stirring now and then); Cup of Yum uses the same 3 tbsp chia in 6 cups water with the juice of 5 limes and 1/2 cup simple syrup
+ok  Lola's says 1 cup sugar for full Mexican sweetness; kept to 1/2 cup, which matches Cup of Yum's lightly sweet version
+
+# jaljeera-spiced-cumin-mint-cooler
+src Veg Recipes of India | https://www.vegrecipesofindia.com/jal-jeera-or-jaljeera-recipe/
+src Whisk Affair | https://www.whiskaffair.com/jal-jeera-indian-mint-cumin-lemonade/
+ok  Spices follow Veg Recipes of India (1 1/2 tsp cumin seeds, 1 tsp fennel, 1/2 tsp peppercorns, 1 tbsp tamarind, 1/2 cup mint, 1 tsp amchur, 1 tsp chaat masala, pinch hing); Whisk Affair uses 2 tsp amchur, 1 tbsp tamarind paste, 2 tsp black salt, 2 tbsp lime juice, 1 tsp sugar and 4 cups water
+fix Veg Recipes of India makes only 1 3/4 cups for 3 people and Whisk Affair 4 cups for 4, so used 3 cups water for 4 servings, with amchur (2 tsp), tamarind (1 1/2 tbsp), lime and sugar taken from Whisk Affair to balance. Salt is 1 tsp black salt, below Whisk Affair's 2 tsp plus regular salt, to be adjusted to taste. Asafoetida can contain wheat, so skip it for gluten-free
+
+# aam-panna-raw-mango-cooler
+src Cook With Manali | https://www.cookwithmanali.com/aam-panna
+src Whisk Affair | https://www.whiskaffair.com/aam-panna/
+ok  Amounts and method follow Cook With Manali (350 g green mango simmered in 1 cup water about 10 minutes, then blended with 3 cups cold water, 3/4 cup sugar, 25-30 mint leaves; 1 1/2 tsp cumin, 1 tsp black salt, 1/4 tsp pepper), diluted in the glass
+fix Whisk Affair uses 500 g mango, 1 cup sugar, 2 tsp cumin and 4 tsp black salt for 8, a much saltier drink, so black salt is kept at 1 tsp; Whisk Affair pressure-cooks the mango for 5 minutes, which a simmer replaces
+
+# ayran-turkish-yogurt-drink
+src Hungry Paprikas | https://www.hungrypaprikas.com/ayran/
+src The Mediterranean Dish | https://www.themediterraneandish.com/ayran-turkish-yogurt-drink/
+ok  Amounts follow Hungry Paprikas (2 cups full-fat yogurt, 2 1/2 cups cold water, 2 tsp dried mint, 1/2 to 1 tsp salt); The Mediterranean Dish uses 1/2 cup yogurt to 3/4 cup water (a slightly thinner 1:1.5) and a healthy pinch of salt per glass, shaken with ice
+ok  Salt is 3/4 tsp, the middle of Hungry Paprikas's range; it separates on standing, so stir before pouring
+
+# caribbean-sorrel-hibiscus-spice-drink
+src National Kidney Foundation | https://www.kidney.org/nutrition/recipes/caribbean-sorrel-hibiscus-tea
+src Food.com | https://www.food.com/amp/recipe/sorrel-drink-315491
+ok  Base follows the National Kidney Foundation (2 cups dried sorrel, 4 cups water, 1 cinnamon stick, ginger slices, 10-15 minute simmer, 30-60 minute steep, 1 tbsp lime juice) with the cloves from Food.com (10 cloves, ginger, cinnamon, 10 minute simmer, strained, chilled and served over ice)
+fix Sweetener is 1/2 cup sugar, between the Foundation's 1/4 cup honey and Food.com's 1 cup sugar, adjust to taste. Cloves reduced to 6 so they do not overwhelm; traditional versions with rum are omitted and the drink is steeped 40 minutes in the pot rather than for days at room temperature
+
+# thai-lime-soda-manao-soda
+src A Bus on a Dusty Road | https://abusonadustyroad.com/manaw-soda-the-refreshing-thai-lime-soda-recipe
+src Food.com | https://www.food.com/recipe/limeade-nam-manao-311706
+ok  Lime base follows A Bus on a Dusty Road (1 1/2 cups lime juice, 1/2 to 1 cup each sugar and water cooked into a syrup, 2 quarts soda water, mint); Food.com's Thai limeade uses 1 cup juice to 4 cups water with 3/4 cup sugar and a pinch of salt, which is sweeter and stronger per glass
+ok  Pinch of salt comes from Food.com (a traditional Thai touch); kaffir lime and the hot-water infusion are left out
