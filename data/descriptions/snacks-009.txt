@@ -67,3 +67,19 @@ sweet-potato-muffins | Soft, lightly sweet muffins with sweet potato and cinnamo
 pancake-muffins | Mini pancake-batter muffins studded with blueberries. Finger food for little ones and easy to freeze for busy mornings.
 
 baked-chickpea-nuggets | Crunchy plant-based nuggets made from chickpeas and oats with a toasted panko coat. A baked nugget kids can help shape.
+
+medu-vada | Crisp, golden South Indian lentil doughnuts with a soft, fluffy middle, made from nothing but ground urad dal and a few seasonings. Dunk them in coconut chutney or sambar.
+
+khaman-dhokla | Soft, spongy steamed chickpea-flour cakes from Gujarat, soaked in a sweet-and-sour tempering of mustard seeds, curry leaves and sesame. Light, tangy and naturally dairy-free.
+
+sabudana-vada | Crunchy golden patties of tapioca pearls, mashed potato and crushed peanuts, spiced with green chili and cumin. A classic Maharashtrian snack, soft inside and crisp outside.
+
+sri-lankan-fish-cutlets | Crisp breadcrumb-coated croquettes of spiced mackerel and potato, with ginger, green chili and lime. A favourite Sri Lankan tea-time bite.
+
+popiah | Fresh, soft rolls filled with sweet stir-fried jicama, carrot and shrimp, with crisp lettuce, crushed peanuts and a swipe of hoisin and sweet chili. A Singapore street-food favourite, rolled just before eating.
+
+murukku | Crunchy spirals of rice flour and roasted urad dal, spiced with sesame and ajwain. A South Indian festival snack, especially at Diwali, that keeps for weeks in a tin. Needs a murukku (chakli) press with a star plate.
+
+chicken-momo-with-tomato-achar | Little pleated dumplings of spiced ground chicken, steamed until tender and served with a warm, tangy tomato achar. A Nepali street-food staple.
+
+perkedel-kentang-indonesian-potato-fritters | Golden mashed-potato patties with a little chicken, scallion and crispy shallots, dipped in egg and shallow-fried. Served warm with sweet soy and chilies, a staple of Indonesian snack tables.

@@ -212,3 +212,51 @@ src The Kitchn | https://www.thekitchn.com/recipe-chickpea-nuggets-235880
 src Live Eat Learn | https://www.liveeatlearn.com/chickpea-nuggets/
 ok  Base is The Kitchn (1 can of chickpeas, 1/2 cup panko, 1/2 cup oats, 1/4 cup reserved liquid, 12 nuggets, 375°F for 15 to 20 minutes, fridge 5 days). Live Eat Learn is a different tofu and nutritional-yeast version at 400°F for 30 minutes (freezer 3 months, fridge 3 days); I used The Kitchn's temperature and time as that recipe is thinner nuggets and kept the 3 month freezing note from Live Eat Learn
 ok  Salt written as 3/4 tsp table salt, since The Kitchn prints 1 tsp of kosher salt (coarser, so less salty by the spoon)
+
+# medu-vada
+src Hebbar's Kitchen | https://hebbarskitchen.com/medu-vada-uddina-vada-urad-dal-vada-recipe/
+src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/vada-recipes/
+ok  The batter follows Indian Healthy Recipes (1 cup urad dal, 1/3 tsp salt, ice-cold water added a little at a time, float test, 4 to 5 hour soak, shaped with a hole and fried until golden on both sides); Hebbar's Kitchen uses the same 1 cup urad dal and the same wet-hand shaping and adds ginger, green chili and curry leaves, which I used for the flavouring, with a 2 to 3 hour soak (I used the 4 hours of the base)
+fix Neither source gives the oil temperature in degrees or frying minutes. I gave a drop-test and about 4 to 5 minutes per batch from the usual 25 minutes of cooking the base lists. Hebbar's also adds 1/4 cup channa dal, 3 tbsp dry coconut and 2 tsp rice flour, which I left out to keep to the plain urad dal batter that Indian Healthy Recipes uses.
+
+# khaman-dhokla
+src Veg Recipes of India | https://www.vegrecipesofindia.com/dhokla-recipe/
+src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/khaman-dhokla
+ok  Veg Recipes of India (base): 1 1/2 cups besan, 1 tbsp sugar, 1 1/2 tbsp lemon juice, 1 cup water, baking soda 1/2 to 3/4 tsp as the Eno alternative, steam 12 to 15 minutes until a toothpick is clean, tempering of 2 tbsp oil, mustard seeds, curry leaves, sesame, 1/3 cup water and 2 tsp sugar. Indian Healthy Recipes uses 2 cups besan with 1 tsp baking soda (the same ratio), 18 to 21 minutes in a 7 to 8 inch pan
+fix I left out the optional semolina and asafoetida (many brands contain wheat) so the dish is gluten-free, and used baking soda with lemon juice rather than Eno, which is hard to find here. I used a 20 cm pan, so about 15 minutes in the pot; check with a toothpick.
+
+# sabudana-vada
+src Veg Recipes of India | https://www.vegrecipesofindia.com/sabudana-vada-recipe-how-to-make-sabudana-vada-recipe/
+src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/sabudana-vada-recipe/
+ok  Both sources use the same ratio (Veg Recipes of India: 1 cup sabudana, 4 potatoes, 1/2 cup peanuts; Indian Healthy Recipes: 1/2 cup sabudana, 2 medium potatoes, 1/4 cup peanuts for 12 vadas), so I used the smaller one. Soaking is 5 hours minimum at Veg Recipes of India, 4 to 6 at Indian Healthy Recipes.
+fix Soaking water differs (2 to 2.5 cups per cup of pearls at one, 1/2 cup per 1/2 cup at the other); I used 3/4 cup for 1/2 cup, a middle that still covers the pearls. Neither source gives frying minutes; 3 to 4 minutes is my estimate from the golden-and-crisp cues, and I gave 180°C from Veg Recipes of India's 180 to 190°C.
+
+# sri-lankan-fish-cutlets
+src Love and Other Spices | https://www.loveandotherspices.com/sri-lankan-fish-cutlets/
+src Island Smile | https://www.islandsmile.org/sri-lankan-fish-cutlets/
+ok  Love and Other Spices (base): boiled potatoes mashed, fish and onion, garlic, ginger, chili, turmeric and pepper sauteed, 2 tbsp balls, flour, egg and breadcrumbs, 10 minute chill, fried at 165-170°C (330-340°F) for 3 to 4 minutes per batch. Island Smile uses the same boil, mix, egg and crumb method with raw onion and lime juice, fried until golden.
+fix Fish-to-potato ratio varies (one can of mackerel to 3 potatoes at the base; 425 g of fish to 250 g of potato at Island Smile), so I used 200 g fish to 300 g potato for 15 cutlets. Island Smile uses 1 tbsp of black pepper which looked heavy; I used the base's 1/2 tsp. I used the base's sauteed onion rather than raw.
+
+# popiah
+src What To Cook Today | https://whattocooktoday.com/popiah.html
+src SBS Food | https://www.sbs.com.au/food/recipe/popiah/r2ryu0fzq
+ok  What To Cook Today (base, for 20 rolls; I halved it): 500 g jicama, 1 large carrot, 1/3 cup soaked dried shrimp, 3 garlic cloves, 4 tbsp oil, 1/2 tsp salt, 1/4 tsp each sugar and white pepper, 2 to 3 tbsp filling per roll, hoisin and sweet chili sauce, crushed peanuts, rolled just before serving. SBS Food also uses shredded jicama and carrot, garlic, ground dried shrimp, hoisin and crushed peanuts with lettuce.
+fix I used 100 g raw shrimp instead of the base's crab meat (the base says shrimp works), cooked until pink and opaque, and bought wrappers (SBS) instead of making the crepes. The base stir-fries until the jicama is soft with no time; SBS cooks the filling about 20 minutes with oyster sauce, soy and rice wine, so I settled on about 8 minutes. I left out the optional egg strips and Chinese sausage. Wrapper size and count (10 rolls) are my own guess.
+
+# murukku
+src Veg Recipes of India | https://www.vegrecipesofindia.com/murukku-recipe/
+src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/murukulu-murukku-recipe-jantikalu/
+ok  Veg Recipes of India (base): 1 cup rice flour, 3 tbsp urad dal ground to flour, 1/4 tsp each asafoetida and chili powder, 1/2 tsp salt, 1 tsp sesame, 1/2 tsp ajwain, 10 to 11 tbsp water added gradually, fried at 180 to 190°C. Indian Healthy Recipes also uses 1 cup rice flour with 4 tbsp urad dal flour, 3/4 tsp each sesame and ajwain, 1/2 tsp salt and mixes dough with a little water at a time.
+fix Fat differs (2 tbsp or 40 g ghee at the base; 1 tbsp hot oil at Indian Healthy Recipes), so I used 1 1/2 tbsp ghee. Neither gives frying minutes, only golden and crisp, so I gave none. Total 50 minutes is the base's own.
+
+# chicken-momo-with-tomato-achar
+src SBS Food | https://www.sbs.com.au/food/recipe/nepali-chicken-dumplings-momo/j6gsx3t89
+src Food Network | https://www.foodnetwork.com/recipes/nepali-momo-4635126
+ok  SBS Food (base, for 500 g chicken and 60 wrappers; I scaled to 400 g and 48): chicken thigh mince with red onion, coriander, ginger, garlic, ground coriander, turmeric, cumin, green chili and 2 tbsp oil, rested 10 to 15 minutes, 1/2 tbsp filling per wrapper, steamed 8 to 10 minutes, tomato achar cooked about 10 minutes and blended. Food Network (a restaurant recipe) also uses ground chicken thigh, cilantro, onion, garlic, ginger, cumin, 1 tablespoon filling per 10 cm wrapper and steams 8 to 9 minutes.
+fix SBS uses mustard oil for the achar, which is sold here for external use only, so I used neutral oil. I left out jimbu (hard to find). The salt amount is my own: SBS says "to taste" and Food Network lists 2 tbsp for 2 1/2 lb of chicken, so I used 1 tsp in the filling and 1/2 tsp in the achar. I used store-bought wrappers (SBS) not the homemade dough. Cooked to 74°C, the Health Canada temperature for poultry.
+
+# perkedel-kentang-indonesian-potato-fritters
+src What To Cook Today | https://whattocooktoday.com/perkedel-kentang-potato-fritters.html
+src Daily Cooking Quest | https://dailycookingquest.com/perkedel-kentang.html
+ok  What To Cook Today (base): 500 g potato, 100 g ground meat, Chinese celery, 2 tbsp fried shallots, 1 tbsp cornstarch, 1/2 tsp each salt and white pepper, egg-dipped, chilled 1 hour, fried 2 to 3 minutes per side. Daily Cooking Quest also uses mashed potato with ground meat cooked first, fried shallots, scallions, a chill of 1 hour and an egg dip before frying.
+fix I used chicken, cooked to 74°C, instead of the base's "pork or chicken" (pork would need 71°C) and added Daily Cooking Quest's pinch of nutmeg (it uses 1/2 tsp) with a bit more salt. Scallions replace Chinese celery leaves. The base's total of 1 hour 55 minutes matches the step timers.

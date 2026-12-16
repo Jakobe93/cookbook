@@ -108,7 +108,7 @@ cake flour|pastry flour | 4446
 whole wheat flour|whole-wheat flour|buckwheat flour | 4500
 almond flour|ground almond|almond meal | 2535
 chickpea flour|gram flour|besan | 4886
-cornstarch|corn starch|potato starch|tapioca starch|tapioca flour|arrowroot | 4419
+cornstarch|corn starch|potato starch|tapioca starch|tapioca flour|sabudana|tapioca pearl|arrowroot | 4419
 cornmeal|polenta|grits|masa harina|semolina | 4418
 rolled oats|quick oats|old-fashioned oats|large-flake oats|quick-cooking oats|steel-cut oats|^oats$|oat flour|scottish oatmeal|pinhead oats|medium oatmeal|^oatmeal | 1413 | ml=0.36
 cooked (jasmine |basmati |white |long-grain |short-grain |brown )?rice|day-old rice|leftover rice|^rice, cooked | 4523
@@ -217,7 +217,7 @@ pinto bean | 3270 | can=0.6
 navy bean|white bean|cannellini|great northern|white kidney | 3276 | can=0.95
 black-eyed pea|cowpea | 3284 | can=0.95
 refried bean | 3314 | can=1.05
-lentil | 3392 | can=0.6 canid=3393
+lentil|urad dal|chana dal|toor dal|moong dal|^dal$ | 3392 | can=0.6 canid=3393
 edamame | 6217
 extra-firm tofu|firm tofu|^tofu|medium tofu | 3418
 silken tofu|soft tofu | 4911
@@ -307,7 +307,7 @@ mini sweet pepper | 2484 | each=35
 red bell pepper|yellow bell pepper|orange bell pepper|sweet pepper|roasted red pepper|piquillo pepper | 2484 | each=120
 green bell pepper|bell pepper|green pepper|padr[oó]n pepper|shishito|red pepper$|^pepper$|poblano|anaheim|cubanelle | 2413 | each=120
 tomatillo | 2255 | each=35
-jalapeño|jalapeno|serrano|thai chil|bird's eye|green chil|red chil|chili pepper|hot pepper|fresno|habanero|scotch bonnet|shishito | 4860
+chily|hot chil|jalapeño|jalapeno|serrano|thai chil|bird's eye|green chil|red chil|chili pepper|hot pepper|fresno|habanero|scotch bonnet|shishito | 4860
 zucchini|courgette|yellow squash|summer squash | 2225
 pumpkin purée|pumpkin puree|canned pumpkin | 2192 | can=1.05
 butternut|acorn squash|squash|pumpkin | 2451 | each=1000

@@ -68,3 +68,19 @@ sweet-potato-muffins | keeps 4 ; freezes 2 ; ahead 3 @1: Cook and mash the sweet
 pancake-muffins | keeps 5 ; freezes 3
 
 baked-chickpea-nuggets | keeps 5 ; freezes 3
+
+medu-vada | keeps 1 ; window 4-12h @1: Soak the dal
+
+khaman-dhokla | keeps 2
+
+sabudana-vada | keeps 1 ; window 5-12h @1: Soak the tapioca pearls
+
+sri-lankan-fish-cutlets | keeps 2 ; ahead 1 @1-4: Make and bread the cutlets, cover and refrigerate, then fry just before serving
+
+popiah | keeps 0 ; ahead 1 @1-2: Make the filling, cool and refrigerate, then roll just before serving
+
+murukku | keeps 14
+
+chicken-momo-with-tomato-achar | keeps 2
+
+perkedel-kentang-indonesian-potato-fritters | keeps 2 ; window 1-24h @1-4: Make the patties and chill
