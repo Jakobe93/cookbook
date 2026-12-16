@@ -56,3 +56,54 @@ src The Full Helping | https://www.thefullhelping.com/walnut-lentil-pate/
 src Bojon Gourmet | https://www.bojongourmet.com/lentil-walnut-pate/
 ok  The Full Helping uses 3/4 cup dried lentils simmered 20 to 25 minutes, 3/4 cup walnuts toasted 5 minutes, 2 shallots, 2 garlic cloves, 2 tsp thyme, 1 tbsp cider vinegar, 2 tsp lemon juice, 1/2 tsp salt, 1 tbsp white miso, pepper and 1/3 to 1/2 cup water, making about 2 cups, and keeps 5 days
 ok  Bojon Gourmet also uses 3/4 cup green lentils but 1 1/4 cups walnuts for about 3 cups, with onion, garlic, miso, herbs and olive oil, and serves it with crackers or baguette and cornichons; I kept The Full Helping's lower walnut amount, and used 1/2 cup total water as a middle, adding it as needed
+
+# peanut-butter-banana-roll-ups
+src Eating on a Dime | https://www.eatingonadime.com/banana-peanut-butter-roll-ups-easy-snack-idea/
+src Montana State University Extension | https://www.montana.edu/extension/buyeatlivebetter/recipes/peanutbutterbananarollup/index.html
+ok  Eating on a Dime uses 6 bananas, 6 8-inch tortillas and 3/4 cup peanut butter (2 tbsp each), rolled and cut in 1-inch pieces; Montana State uses 1 tbsp peanut butter per whole wheat tortilla, so I used 1/2 cup for six (about 1 1/3 tbsp each), the middle
+ok  Warming a stiff tortilla for 10 seconds is the Eating on a Dime tip; whole wheat tortillas follow Montana State
+
+# cinnamon-sugar-roasted-chickpeas
+src Live Eat Learn | https://www.liveeatlearn.com/cinnamon-sugar-chickpeas/
+src Rachel Cooks | https://www.rachelcooks.com/cinnamon-roasted-chickpeas/
+ok  Live Eat Learn uses one 15 oz can, 1 tbsp oil, 1 tbsp sugar, 2 tsp cinnamon and 1/4 tsp salt, roasts at 400°F for 20 minutes, tosses with the sugar while hot, then bakes 10 more minutes; Rachel Cooks roasts at 400°F for 25 to 30 minutes, shaking every 10 minutes, with 3/4 tsp cinnamon and a little honey
+ok  Cinnamon is 1 1/2 tsp, between the two sources (2 tsp and 3/4 tsp). Cooling timer and the 3 day keeping time are mine (Live Eat Learn says to store cooled chickpeas in an open bowl, since sealed containers soften them)
+
+# pumpkin-spice-energy-bites
+src Well Plated | https://www.wellplated.com/pumpkin-energy-balls/
+src Ambitious Kitchen | https://www.ambitiouskitchen.com/pumpkin-energy-bites/
+ok  Well Plated uses 1 cup dates, 1 cup oats, 1/4 cup pecans, 1/4 cup pumpkin, 1 tbsp maple syrup plus 1 to 3 tsp more to taste, 1 tbsp chia or flax, 2 1/4 tsp pumpkin pie spice and 1 tsp vanilla for about 12 balls, chilled 30 minutes; Ambitious Kitchen uses 2 tsp pumpkin pie spice with 1 tbsp chia and 2 cups oats for 15 bites
+ok  Pumpkin pie spice is 2 tsp, between the two sources. Both freeze them (2 months and 3 months), so I used 2
+fix Fridge life is 7 days, shorter than Well Plated's 2 weeks, since the dough contains fresh pumpkin puree. Maple extract and the optional chocolate drizzle left out
+
+# peppermint-white-chocolate-popcorn
+src Food Network (Ree Drummond) | https://www.foodnetwork.com/recipes/ree-drummond/white-chocolate-peppermint-popcorn-8009499
+src Chelsea's Messy Apron | https://www.chelseasmessyapron.com/peppermint-popcorn
+ok  Chelsea's Messy Apron uses 8 to 9 cups popcorn, a 10 oz package of white chocolate melted with 1 1/2 tsp oil, 5 crushed candy canes and a drizzle of 1/2 cup chocolate melted with 1/2 tsp oil, set 30 minutes; Food Network coats 10 cups of kettle corn with 1 lb white chocolate and 2 tbsp coconut oil, with peppermints and sprinkles, dry in about 15 minutes
+ok  Followed Chelsea's Messy Apron (280 g white chocolate for 9 cups, which is a lighter coating than Food Network's heavy 450 g for 10 cups); coconut oil total is 2 tsp, and I kept the full 30 minutes setting time to be safe
+
+# cinnamon-sugar-cereal-snack-mix
+src Ken Arry | https://www.kenarry.com/cinnamon-sugar-chex-snack-recipe/
+src Belly Full | https://bellyfull.net/cinnamon-sugar-chex-mix
+ok  Ken Arry uses 6 cups Rice Chex, 1/2 cup butter, 1/2 cup brown sugar, 1/4 cup white sugar and 1 1/2 tsp cinnamon, baked at 275°F for 45 minutes; Belly Full also bakes at 275°F for 45 minutes, tossing about every 15 minutes, with a butter, sugar and cinnamon coating (a bigger batch with more cereals, pretzels and pecans)
+ok  Stirring every 15 minutes is from Belly Full; Ken Arry does not stir. Cool and 7 day keeping times are mine (both sources just say airtight container)
+
+# cocoa-roasted-almonds
+src Gimme Some Oven | https://www.gimmesomeoven.com/spiced-cocoa-roasted-almonds
+src Girl Versus Dough | https://www.girlversusdough.com/cocoa-roasted-almonds/
+ok  Gimme Some Oven coats 3 cups almonds in 1 egg white, 1/3 cup each of white and brown sugar, 2 tbsp cocoa, 1 tsp cinnamon and 1/2 tsp salt, roasting at 275°F for 30 to 40 minutes and stirring every 10 to 15 minutes; Girl Versus Dough uses 3 cups almonds with 2 egg whites, 1 cup sugar and 3 tbsp cocoa roasted at 350°F, 30 to 40 minutes
+fix Followed Gimme Some Oven's lower oven temperature (the sugar coating burns easily). Used 2 tsp vanilla extract in place of its 1 tbsp vanilla bean paste, and left out the cayenne, since the portion is meant to suit kids. Egg white is baked 30 to 40 minutes until dry
+ok  Keeps 7 days at room temperature, as Girl Versus Dough says (up to 1 week)
+
+# birthday-sprinkle-popcorn
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/birthday-white-chocolate-popcorn-3363860
+src Crazy for Crust | https://www.crazyforcrust.com/birthday-cake-popcorn/
+ok  Food Network Kitchen makes a double-boiler coating of 10 oz white chocolate, 1 stick butter, 1 tbsp vanilla, 3/4 tsp salt and 1/2 cup icing sugar with 1/2 cup sprinkles; Crazy for Crust coats 9 cups popcorn with 8 oz white chocolate and 2 tbsp sprinkles
+fix Left out the 1/2 cup dry cake mix in Crazy for Crust's recipe, since it is raw flour and not heated. Scaled Food Network's coating (about 0.8x) to about 12 cups popcorn, because its 1 1/2 cups of kernels for 14 to 16 cups looks like a misprint (1/3 cup of kernels pops to about 10 to 12 cups)
+ok  Setting time of 30 minutes matches Food Network
+
+# banana-bread-energy-bites
+src Downshiftology | https://downshiftology.com/recipes/banana-bread-energy-balls/
+src Desserts with Benefits | https://dessertswithbenefits.com/banana-bread-no-bake-energy-bites/
+ok  Downshiftology uses 2 cups oats, 1/2 cup mashed banana, 1/2 cup each almonds and pecans, 1/3 cup maple syrup, 1 tsp cinnamon, 1/4 tsp vanilla and 1/4 tsp salt, processed, rolled and chilled 30 minutes for 16 balls; Desserts with Benefits blends nuts, seeds, oats, one banana, 2 tsp vanilla and 2 tsp cinnamon the same way for 14 bites
+ok  Vanilla is 1/2 tsp, between the two sources. The extra tablespoon of oats for sticky dough is my addition. Keeps 5 days in the fridge (Desserts with Benefits says up to 1 week) because of the fresh banana

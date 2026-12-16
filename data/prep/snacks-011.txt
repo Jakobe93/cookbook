@@ -16,3 +16,19 @@ beet-borani-persian-beet-and-yogurt-dip | keeps 3 ; ahead 1 @1-2: Boil and peel 
 pea-and-mint-crostini-with-whipped-garlic-feta | keeps 1 ; ahead 1 @1: Make the whipped feta
 
 lentil-walnut-pate | keeps 5 ; ahead 2 @1-4: Make the pâté
+
+peanut-butter-banana-roll-ups | keeps 0
+
+cinnamon-sugar-roasted-chickpeas | keeps 3
+
+pumpkin-spice-energy-bites | keeps 7 ; freezes 2 ; window 0-24h @1-3: Mix and chill the dough
+
+peppermint-white-chocolate-popcorn | keeps 5 ; window 0-6h @1-4: Make and set at room temperature
+
+cinnamon-sugar-cereal-snack-mix | keeps 7
+
+cocoa-roasted-almonds | keeps 7
+
+birthday-sprinkle-popcorn | keeps 3 ; window 0-6h @1-4: Make and let set at room temperature
+
+banana-bread-energy-bites | keeps 5 ; window 0-24h @1-3: Make and chill
