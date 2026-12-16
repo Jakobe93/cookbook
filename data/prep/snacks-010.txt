@@ -1,0 +1,12 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+banana-cue | keeps 0
+
+molletes | keeps 1
+
+turnip-cake-lo-bak-go | keeps 3 ; freezes 2 ; ahead 2 @1-5: Make, steam and chill the cake, then fry slices to serve
+
+taiwanese-sweet-potato-balls | keeps 0
+
+pandesal | keeps 2 ; window 2-4h @1-5: Make the dough and bake them the same morning
+
+gamjajeon-korean-potato-pancakes | keeps 1

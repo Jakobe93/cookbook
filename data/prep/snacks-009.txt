@@ -116,3 +116,7 @@ parmesan-black-pepper-biscotti | keeps 14 ; freezes
 pan-de-bono | keeps 2 ; freezes
 
 cheese-and-garlic-muffins | keeps 3 ; freezes
+
+hong-kong-egg-waffles | keeps 1 ; window 1-24h @1-2: Make the batter and keep it chilled
+
+bean-and-cheese-gorditas | keeps 2

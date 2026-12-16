@@ -108,7 +108,7 @@ cake flour|pastry flour | 4446
 whole wheat flour|whole-wheat flour|buckwheat flour | 4500
 almond flour|ground almond|almond meal | 2535
 chickpea flour|gram flour|besan | 4886
-cornstarch|corn starch|potato starch|tapioca starch|tapioca flour|sabudana|tapioca pearl|arrowroot | 4419
+cornstarch|corn starch|potato starch|tapioca starch|tapioca flour|sabudana|custard powder|tapioca pearl|arrowroot | 4419
 cornmeal|polenta|grits|masa harina|semolina | 4418
 rolled oats|quick oats|old-fashioned oats|large-flake oats|quick-cooking oats|steel-cut oats|^oats$|oat flour|scottish oatmeal|pinhead oats|medium oatmeal|^oatmeal | 1413 | ml=0.36
 cooked (jasmine |basmati |white |long-grain |short-grain |brown )?rice|day-old rice|leftover rice|^rice, cooked | 4523

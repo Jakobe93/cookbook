@@ -360,3 +360,16 @@ src RecipeTin Eats | https://www.recipetineats.com/wprm_print/savoury-cheese-muf
 src South Your Mouth | https://www.southyourmouth.com/2022/01/cheddar-garlic-muffins.html
 ok  Amounts and method follow RecipeTin Eats (2 cups flour, 1 1/2 tsp baking powder, 1/2 tsp baking soda, 200 g cheddar, 1 egg, 1 cup milk, 1/4 cup sour cream, 1/3 cup oil, garlic butter, 180°C/350°F for 25-27 minutes, makes 11)
 ok  South Your Mouth is a simpler version (1 3/4 cups flour, 1 tbsp baking powder, 4 oz cheddar, 1 cup milk, 1/4 cup butter, garlic powder) baked hotter at 400°F for 18-22 minutes; same batter style and same mix-just-until-combined rule. I kept the lower temperature and longer time of the base
+
+# hong-kong-egg-waffles
+src What To Cook Today | https://whattocooktoday.com/egg-waffles.html
+src Hungry Huy | https://www.hungryhuy.com/hong-kong-egg-waffles/
+ok  What To Cook Today uses 2 eggs, 100 g sugar, 160 g milk, 28 g oil, 140 g flour, 28 g tapioca starch, 15 g custard powder, 8 g baking powder and a pinch of salt, chilled at least 1 hour; Hungry Huy has about the same sugar, egg and baking powder ratios with extra rice flour, evaporated milk and water
+fix Chilled the batter for the hour instead of resting it at room temperature as Hungry Huy does, since it contains raw egg. Neither source gives a cooking time on an electric iron (Hungry Huy's 5 to 7 minutes is for a stovetop iron), so 4 to 6 minutes is a judgement; the waffles are done when golden
+
+# bean-and-cheese-gorditas
+src The Big Man's World | https://thebigmansworld.com/gorditas-recipe/
+src Maricruz Avalos | https://www.maricruzavalos.com/wprm_print/gorditas-recipe-with-maseca
+src Masienda | https://masienda.com/blogs/learn/how-to-make-gorditas
+ok  The Big Man's World uses 2 cups masa harina, 1 teaspoon salt, 8 balls of 50 g pressed about 5 mm thick, and cooks them on a medium-high skillet; Maricruz Avalos cooks 1 1/2 to 3 minutes a side on medium heat until dark spots show
+fix The Big Man's World prints only 160 ml of water for 2 cups of masa harina, which is far too dry (about 1/3 cup per cup); Maricruz Avalos uses 3/4 cup of water per cup and Masienda says equal parts by weight (about 1 cup for 2 cups). Used 1 1/4 cups as a middle, with a note to add water until the dough is soft, and 1/2 tsp salt between the sources' pinch and 1 tsp. Cooked on medium heat as Maricruz Avalos recommends so the outside does not burn before the middle sets. The bean and cheese filling is our own, as the sources suggest "refried beans" and "cheese" as fillings

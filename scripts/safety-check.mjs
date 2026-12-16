@@ -7,7 +7,7 @@ import { readFileSync } from 'node:fs';
 const recipes = JSON.parse(readFileSync(new URL('../src/data/recipes.json', import.meta.url)));
 const prep = JSON.parse(readFileSync(new URL('../src/data/prep.json', import.meta.url)));
 
-const COOKED = /cooked|smoked|cured|canned|deli|rotisserie|prosciutto|salami|pepperoni|ham\b|bacon bits|jerky|anchov|leftover|tuna \(|sardines|lox|smoked salmon|crab meat|imitation|bacon|roast turkey|roast beef|roast pork|corned|pastrami|spam|fish cake|drippings|sushi-grade|guanciale|pancetta|peameal|back bacon|lobster shells|cocktail sausage|hot dog/i;
+const COOKED = /cooked|smoked|cured|canned|deli|rotisserie|prosciutto|salami|pepperoni|ham\b|bacon bits|jerky|anchov|leftover|tuna \(|sardines|lox|smoked salmon|crab meat|imitation|bacon|roast turkey|roast beef|roast pork|corned|pastrami|spam|fish cake|drippings|sushi-grade|guanciale|pancetta|peameal|back bacon|lobster shells|cocktail sausage|hot dog|lap cheong|chinese sausage/i;
 // Whole cuts of beef and lamb are safe once the outside is seared, so they only need a doneness cue when a token or word asks for one.
 const WHOLE_RED = /steak|sirloin|striploin|ribeye|rib-eye|flank|skirt|short rib|eye of round|tenderloin|brisket|chuck roast|lamb (leg|shoulder|chop|rack)/i;
 const POULTRY = /chicken|turkey|duck|cornish|hen\b|quail/i;
