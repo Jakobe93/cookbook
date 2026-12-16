@@ -131,3 +131,58 @@ src Two Peas & Their Pod | https://www.twopeasandtheirpod.com/cranberry-orange-b
 src Lemons & Zest | https://lemonsandzest.com/wprm_print/cranberry-brie-crostini
 ok  Follows Two Peas & Their Pod (1/4 inch baguette slices, orange marmalade, brie, dried cranberries, pistachios, 4-5 minutes at 200°C (400°F)); Lemons & Zest bakes thicker oiled slices with brie at 190°C (375°F) for 5-7 minutes and tops them with a cranberry chutney
 fix Two Peas is inconsistent on marmalade (1 1/2 tsp per slice in the list, 1 tbsp in the method); used 1 tsp per slice. Dried cranberries cut from 1 1/2 cups to 3/4 cup for 24 slices, and pistachios have no amount in the source, so 1/4 cup is my estimate. Olive oil on the bread is from Lemons & Zest
+
+# cranberry-orange-muffins
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/cranberry-orange-muffins/
+src Well Plated | https://www.wellplated.com/cranberry-orange-muffins/
+ok  Base is Sally's Baking Addiction without the optional crumb topping and icing: 1 3/4 cups flour, 1/2 cup butter, 1/2 cup sugar plus 1/4 cup brown sugar, 1 tbsp zest, 2 eggs, 1/2 cup yogurt, 1 1/2 cups cranberries, 425°F for 5 minutes then 350°F for 16 to 19 minutes; stores and freezes as she says (a few days, up to a week chilled, 3 months frozen)
+ok  Well Plated uses 2 cups flour, 1 1/4 cups cranberries and a flat 400°F for 20 to 22 minutes with melted butter, honey and milk; same batter-to-cranberry proportions and a toothpick test, so the amounts and times are consistent
+
+# pumpkin-bread
+src Preppy Kitchen | https://preppykitchen.com/pumpkin-bread/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/spiced-pumpkin-bread.html
+ok  Base is Preppy Kitchen: 1 3/4 cups flour, 1 1/3 cups (300 g) pumpkin, 1 1/4 cups sugar, 2/3 cup oil, 2 eggs, 1 tsp each baking soda and vanilla, 350°F for about 1 hour in a 9 x 5 loaf pan
+ok  Once Upon a Chef makes two 8 x 4 loaves with butter, 2 cups sugar, 1 tsp each of three spices and 325°F for 65 to 75 minutes; per loaf that is the same flour, pumpkin and bake-until-a-tester-is-clean approach, a bit sweeter. Kept Preppy's lower sugar and its 350°F
+fix  Neither page says how long the loaf freezes; 3 months is my estimate for a well-wrapped quick bread (the Date Nut Bread source gives the same)
+
+# cherry-almond-granola
+src The Striped Spatula | https://stripedspatula.com/cherry-almond-granola/
+src Taste of Home | https://www.tasteofhome.com/recipes/cherry-almond-granola/
+ok  Base is The Striped Spatula: 3 cups oats, 1/2 cup wheat germ, 1/4 cup brown sugar, 1/4 cup sunflower seeds, 1/2 cup each oil and honey, 1 cup whole almonds, 1/2 cup coconut, 1 cup dried cherries, 300°F for 40 to 45 minutes, cherries folded in after baking
+ok  Taste of Home uses 6 cups oats, 1 cup almonds, 1 1/2 cups dried cherries, 1 cup brown sugar and 1/2 cup honey with almond extract and bakes hotter (375°F, 15 to 20 minutes); different style, but the same oats, almonds, dried cherries and honey, and I kept the lower, slower bake because honey burns easily
+fix  Neither page gives storage times; 2 weeks airtight and 2 months frozen are my estimates (a similar granola source gives a month and 2 months)
+
+# oatmeal-raisin-muffins
+src Taste of Home | https://www.tasteofhome.com/recipes/oatmeal-raisin-muffins/print
+src The Kitchen Magpie | https://www.thekitchenmagpie.com/wprm_print/oatmeal-raisin-muffins
+ok  Base is Taste of Home: 1 cup quick oats soaked in 1 1/4 cups buttermilk, 1 egg, 1/2 cup brown sugar, 1/3 cup oil, 1 3/4 cups flour, 1 tsp each baking powder and soda, 1/2 cup raisins, 400°F for 15 to 18 minutes
+ok  The Kitchen Magpie also bakes at 400°F (17 to 20 minutes, 12 muffins) with 1 1/2 cups flour, 1 cup oats, 2 eggs and 1 cup raisins; its salt is printed as 1/3 tsp, which looks like a misprint, so I used Taste of Home's 1/2 tsp
+fix  Neither page gives storage times; 4 days and 3 months frozen are my estimates for muffins
+
+# date-nut-bread
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/date-nut-bread/
+src Recipe Girl | https://www.recipegirl.com/date-nut-bread/
+ok  Base is Tastes Better From Scratch: 3/4 cup (110 g) dates in 1 cup boiling water, 4 tbsp butter, 3/4 cup brown sugar, 1 egg, 1 1/2 cups flour, 1 1/2 tsp baking powder, 1 tsp baking soda, 1/2 cup walnuts, 325°F for about 1 hour; it freezes 3 months
+ok  Recipe Girl is a denser loaf (2 1/2 cups dates, honey, 1 3/4 cups flour, 350°F, 65 to 75 minutes); the method (soak dates in hot water, beat, alternate dry and date mixture, toothpick test, cool 15 minutes in the pan) matches. Kept the base date amount since it pairs with its leavening and sugar
+fix  Pan cooling time of 10 minutes before turning out is my addition (the base says only "cool before slicing"); Recipe Girl cools 15 minutes in the pan
+
+# apple-cinnamon-granola
+src Two Peas & Their Pod | https://www.twopeasandtheirpod.com/apple-cinnamon-granola/comment-page-1
+src Noble Pig | https://noblepig.com/apple-cinnamon-granola/
+ok  Base is Two Peas & Their Pod: 3 1/2 cups oats, 1 cup pepitas, 1/4 cup brown sugar, 2 tsp cinnamon, 1/4 tsp allspice, 3/4 cup applesauce, 1 1/2 tbsp honey, 1 tbsp oil, 1 cup dried apples, 300°F for about 45 minutes stirring every 10 minutes; keeps about a month
+ok  Noble Pig uses 4 cups oats, 1 cup walnuts, 1/3 cup each applesauce and maple syrup, butter and brown sugar and 325°F for 25 minutes, with dried apples and cranberries stirred in after baking and a month at room temperature, 2 months frozen; a richer, hotter version, so I kept the base's lower, longer bake and used Noble Pig for the storage times
+fix  Parchment-lined sheet and the dried apples going in while the granola is hot are my additions to the base (Noble Pig adds fruit after cooling)
+
+# banana-nut-muffins
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/banana-honey-walnut-muffins.html
+src The Forked Spoon | https://theforkedspoon.com/banana-nut-muffins-recipe/
+ok  Base is Once Upon a Chef: 1 2/3 cups flour, 1/2 cup butter, 2/3 cup sugar, 1/4 cup honey, 2 eggs, 1 cup mashed banana, 1/3 cup Greek yogurt, 1 cup walnuts tossed in 1 tbsp honey and 1 tsp cinnamon, 350°F for 25 to 28 minutes; freezes 3 months
+ok  The Forked Spoon makes about 18 muffins with oil, milk, 3 3/4 cups flour, 4 bananas and 375°F for 16 to 20 minutes; the banana-to-flour ratio, leavening and toothpick test are similar. Cinnamon goes only in the topping, as the Once Upon a Chef recipe card says (its step text lists it in the dry mix by mistake)
+fix  Storage in the fridge or tin for 3 days is my estimate ("a few days" on the source)
+
+# raspberry-white-chocolate-muffins
+src Modern Honey | https://www.modernhoney.com/raspberry-white-chocolate-muffins
+src Cake 'n' Knife | https://www.cakenknife.com/raspberry-white-chocolate-muffins/
+ok  Base is Modern Honey without the optional sparkling sugar and almonds: 1/2 cup butter, 3/4 cup sugar, 2 eggs, 2 cups flour, 1 1/2 tsp baking powder, 1/2 tsp baking soda, 1 cup sour cream, 1 1/2 cups raspberries, 1 cup white chocolate chips (3/4 in the batter, 1/4 on top), 350°F for 18 to 22 minutes
+ok  Cake 'n' Knife uses 2 1/4 cups flour, 3/4 cup sugar, 1 1/4 cups raspberries, 1/2 cup chips, melted butter and milk, with streusel, at 400°F for 18 to 22 minutes; same flour, sugar and bake time, so the amounts agree
+fix  Storage times are my estimate; neither fetched page gives them

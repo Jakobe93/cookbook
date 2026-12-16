@@ -42,3 +42,19 @@ pizza-stuffed-mushrooms | keeps 1
 smoked-salmon-crostini | keeps 1 ; ahead 1 @1: Toast the crostini and store airtight
 
 brie-and-cranberry-crostini | keeps 1
+
+cranberry-orange-muffins | keeps 4 ; freezes 3
+
+pumpkin-bread | keeps 4 ; freezes 3
+
+cherry-almond-granola | keeps 14 ; freezes 2
+
+oatmeal-raisin-muffins | keeps 4 ; freezes 3
+
+date-nut-bread | keeps 5 ; freezes 3
+
+apple-cinnamon-granola | keeps 30 ; freezes 2
+
+banana-nut-muffins | keeps 3 ; freezes 3
+
+raspberry-white-chocolate-muffins | keeps 3 ; freezes 3
