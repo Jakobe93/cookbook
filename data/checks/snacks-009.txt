@@ -17,3 +17,52 @@ src The Mediterranean Dish | https://www.themediterraneandish.com/pan-con-tomate
 src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/pan-con-tomate/
 ok  Follows The Mediterranean Dish (3 very ripe tomatoes grated, a ciabatta cut in pieces, brushed with oil, broiled up to 3 minutes, garlic rubbed on hot toast); neither source gives an olive oil or salt amount, so 3 tbsp and 1/2 tsp are my choice
 ok  Chili Pepper Madness uses 2 tomatoes (about 285 g) to 1 loaf for 12 servings, with minced garlic stirred into the tomato; I kept garlic as a rub, and my 3 tomatoes are for a full loaf
+
+# southern-boiled-peanuts
+src Southern Plate | https://www.southernplate.com/boiled-peanuts/comment-page-3/
+src Food Network | https://www.foodnetwork.com/recipes/low-country-boiled-peanuts-recipe2-1956050.amp
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/boiled-peanuts/
+fix  Salt is between the sources: Southern Plate uses 1 cup per 1 lb of peanuts, Food Network 1/4 cup per 2 lb in 2 to 3 quarts of water, Chili Pepper Madness 2 tbsp salt plus 1/2 cup Cajun seasoning per 2 lb; we use 1/3 cup salt for 900 g in 3 L, with an optional 2 tbsp of Cajun seasoning (Southern Plate offers 2 tbsp of Old Bay or Cajun)
+ok  Southern Plate simmers raw peanuts at least 3 hours (Chili Pepper Madness 5 hours); Food Network's 1 to 2 hours is for fresh green peanuts, which are hard to find here, so we give 3 to 4 hours for raw peanuts and 1 to 2 for green. Fridge keeping is 2 days (Food Network), 1 week (Chili Pepper Madness) and 10 days (Southern Plate), so we say 5; freezing several months (Southern Plate) to 6 months (Chili Pepper Madness), we say 3
+
+# pepper-jelly-cream-cheese-dip
+src Spend With Pennies | https://www.spendwithpennies.com/pepper-jelly-cheese-dip/
+src The Cookie Rookie | https://www.thecookierookie.com/pepper-jelly-dip/
+ok  Follows Spend With Pennies (8 oz cream cheese, 1/2 tsp each garlic and onion powder, 1/2 cup finely shredded sharp cheddar, 1/2 cup pepper jelly on top, 1 green onion, about 10 minutes, leftovers 4 days); The Cookie Rookie beats 2 to 4 tbsp of jelly straight into 8 oz cream cheese, a stronger-flavoured but plainer version, and keeps it 2 days; we take 4 days from the base source with the jelly on top
+ok  Crackers are listed as one box for serving; the sources do not give an amount
+
+# quebecois-cretons
+src Kitchen Dreaming | https://kitchendreaming.com/cretons
+src Ricardo | https://ricardocuisine.com/en/recipes/3360-pork-creton-meat-spread
+fix  Pork is cooked until no pink is left (71°C) in step 1; Kitchen Dreaming only says "no longer pink". Small pinch of ground cloves (1/8 tsp) added, as cloves are traditional in cretons and Ricardo uses a spice blend, though neither source lists cloves
+ok  Follows Kitchen Dreaming (1 lb pork, 2 tbsp olive oil, 1 cup onion, 2 garlic cloves, 1/4 tsp each cinnamon and allspice, 3/4 tsp salt, 1/2 tsp pepper, 2 cups liquid, 1 hour simmer, 1 cup fresh breadcrumbs, 4 days in the fridge, 3 months frozen); Ricardo uses 1/4 cup butter, milk plus broth and 2 cups of dry breadcrumbs with 1 1/2 hours of cooking, giving a looser, breadier spread
+ok  Our onion is 1 medium (about 1 cup chopped), matching Kitchen Dreaming's 1 cup
+
+# garlic-fingers-with-donair-sauce
+src Delicious on a Dime | https://deliciousonadime.com/garlic-fingers-and-donair-sauce/
+src Flavour Network | https://www.flavournetwork.ca/recipe/garlic-fingers-with-donair-sauce/
+ok  Fingers follow Delicious on a Dime (garlic butter from 1/4 cup butter and 5 cloves, 225 g mozzarella, oven 450°F, 12 to 14 minutes on a sheet pan); Flavour Network uses 1 tbsp garlic butter, 2 cups cheese and a 15 minute bake on a 500 g dough, so we use 500 g of dough and 12 to 15 minutes
+ok  Donair sauce follows Flavour Network (2/3 cup sweetened condensed milk, 1/4 cup white vinegar, 1/2 tsp garlic powder); Delicious on a Dime makes a much larger batch from cold evaporated milk, 1 1/2 cups sugar, 6 tsp vinegar and 1 1/2 tsp garlic powder. We leave out the optional bacon that Delicious on a Dime adds
+
+# armadillo-eggs
+src Chili Pepper Madness | https://www.chilipeppermadness.com/chili-pepper-recipes/appetizers/cheesy-armadillo-eggs
+src ThermoWorks | https://blog.thermoworks.com/armadillo-eggs/
+fix  Chili Pepper Madness gives a 400°F oven with no time (a reader reports 375°F for about 40 minutes) and ThermoWorks smokes at 275°F for about an hour; we bake at 200°C (400°F) for 35 to 40 minutes and check for 74°C (165°F) in the centre, which both sources give, clearing the 71°C safe temperature for ground pork sausage
+ok  Filling follows Chili Pepper Madness (8 oz cream cheese, 1 tsp each chili powder and garlic, 1 lb Italian sausage, bacon wrap); ThermoWorks uses 6 jalapeños, a 1 lb tube of breakfast sausage and 12 bacon slices, so we use 6 jalapeños and 12 slices rather than Chili Pepper Madness's 4 peppers and 12 slices. Sausage is raw, so wear gloves and wash hands after handling
+
+# midwest-bierocks
+src House of Nash Eats | https://houseofnasheats.com/runzas/
+src Ramshackle Pantry | https://ramshacklepantry.com/homemade-bierock-recipe-runza/
+ok  Follows House of Nash Eats (1 1/2 cups warm water, 2 tbsp sugar, 1 1/2 tbsp yeast, 4 tbsp melted butter and 4 to 5 cups flour for 12 buns; 1 1/2 lb beef, 4 cups cabbage, onion, 2 tsp salt, 1 tsp each garlic powder and pepper; 375°F, 20 to 25 minutes, 3 days in the fridge). Ramshackle Pantry makes 6 larger buns at 350°F for 30 minutes with 1 tsp salt per pound of beef; we use 1 1/2 tsp salt in the filling, between the two, and leave out its optional cheese and egg wash
+ok  The ground beef is cooked until no pink is left (71°C) in step 3, which neither source states. Extra butter for brushing (2 tbsp) is included in the 6 tbsp total
+
+# pineapple-pecan-cheese-ball
+src Well Plated | https://www.wellplated.com/pineapple-cheese-ball
+src Taste of Home | https://www.tasteofhome.com/recipes/pineapple-pecan-cheese-ball
+ok  Follows Well Plated (2 cups pecans toasted at 350°F for 8 to 10 minutes and divided, two 8 oz packages cream cheese, 1/2 tsp each garlic powder and salt, pinch of cayenne, an 8 oz can of well drained crushed pineapple, chilled at least 1 hour, 3 days in the fridge); Well Plated uses reduced-fat cream cheese, we use regular
+ok  Vegetables are between the sources: Well Plated uses 1 small red pepper (about 1 cup) and 1/4 cup green onions, Taste of Home 1/2 cup green pepper and 1/2 cup green onions, so we use 3/4 cup red pepper and 1/4 cup green onions. Taste of Home chills overnight and rolls in pecans just before serving, which our step 5 matches
+
+# walking-tacos
+src All Things Mamma | https://www.allthingsmamma.com/walking-tacos-recipe/
+src Amanda's Cookin' | https://amandascookin.com/walking-tacos/
+ok  Follows All Things Mamma (1 lb beef cooked until no pink, 2 tbsp taco seasoning, 1/2 cup salsa, a small bag of chips per serving); Amanda's Cookin' uses 1 oz (about 3 tbsp) of packet seasoning with water and about 1/4 cup of meat per bag, which we use for the filling amount. Meat keeps 3 to 4 days in the fridge (All Things Mamma); assemble the bags fresh so the chips stay crisp

@@ -19,6 +19,7 @@ grape lea | 2395 | each=3
 mini bagel | 3671 | each=26
 cocktail sausage | 1185 | each=12
 almonds or manchego | 2534 | each=1.2
+peanuts in the shell|in-shell peanut|peanuts in shell | 3362 | use=0.7
 whole almond|raw almond|toasted almond|sliced almond|slivered almond|blanched almond|^almonds?$ | 2534 | each=1.2
 hazelnut|filbert | 2567
 pound cake|sponge cake | 3777
@@ -138,7 +139,7 @@ spaghetti|linguine|fettuccine|penne|rigatoni|rotini|macaroni|pasta|orzo|ziti|buc
 panko|breadcrumb|bread crumb|cracker crumb | 4069
 graham cracker crumb|graham crumb|digestive crumb|digestive biscuit|graham cracker|gingersnap|vanilla wafer|ladyfinger|cookie crumb|speculoos | 3826
 chocolate cookie crumb|chocolate wafer|chocolate sandwich cookie|oreo | 3819 | ml=0.5
-tortilla chip | 4127
+tortilla chip|corn chip|bags of corn chip | 4127 | each=28
 corn tortilla|taco shell|tostada | 3997 | each=25
 mandarin pancake | 4049 | each=15
 flour tortilla|tortilla|wrap$ | 4049 | each=60
