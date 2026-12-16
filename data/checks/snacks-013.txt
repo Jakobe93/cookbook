@@ -112,3 +112,51 @@ src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/dabeli/
 src Ministry of Curry | https://ministryofcurry.com/dabeli
 ok  450 g potatoes, 2 1/2 tbsp dabeli masala, 1 cup peanuts, tamarind chutney, garlic chutney, 8 pav, the sev and pomegranate coating and the butter toasting follow Indian Healthy Recipes; Ministry of Curry also uses 1 to 2 tbsp masala, a garlic-chili chutney, masala peanuts and 2 to 3 minutes per side in a buttered pan.
 ok  I used store-bought dabeli masala and tamarind chutney (both sources allow them) instead of the homemade masala. I boiled the potatoes on the stove rather than in a pressure cooker,.
+
+# welsh-rarebit-toasts
+src Sainsbury's Magazine | https://www.sainsburysmagazine.co.uk/recipes/british/welsh-rarebit
+src Food Network (Ree Drummond) | https://www.foodnetwork.com/recipes/ree-drummond/welsh-rarebit-3632671.amp
+fix Left out the beer or ale that both sources use (milk instead, as in Food Network's milk portion) and the raw egg yolk Food Network whisks in at the end; the sauce is cooked and then broiled until bubbling.
+ok  Sainsbury's: 40 g butter, 40 g flour, 200 g cheese total per 4 big slices, broil until bubbling; Food Network: 4 tbsp butter, 2 tbsp flour, about 170 g cheddar for 2 servings. I used the middle (2 tbsp butter, 1/4 cup flour, 200 ml milk, 250 g cheddar) for 16 small toasts.
+
+# gilda-pintxos-olive-anchovy-and-pepper-skewers
+src Saveur | https://www.saveur.com/recipes/classic-gilda-pintxo-recipe
+src Not Quite Nigella | https://notquitenigella.com/2024/03/13/gilda-pintxos
+ok  Saveur: 1 guindilla, 1 anchovy fillet and 1 olive per skewer (8 skewers); Not Quite Nigella: 1 guindilla, 2 anchovies, 1 olive and strips of piquillo per skewer. I used two anchovies and piquillo strips per skewer (the Not Quite Nigella version); the olive oil is optional in that source.
+ok  No cooking involved. Guindillas can be hard to find in Thunder Bay; I named a milder pickled pepper as a swap, which neither source says.
+
+# obatzda-bavarian-cheese-spread
+src The Daring Gourmet | https://daringgourmet.com/obatzda-bavarian-cheese-spread
+src Quick German Recipes | https://www.quick-german-recipes.com/obatzda-recipe.html
+fix Left out the beer both sources use; milk replaces it (the Quick German Recipes notes allow milk). Onion is stirred in just before serving, as one source advises, so it stays crisp.
+ok  The Daring Gourmet: 255 g Camembert, 115 g cream cheese, 2 tbsp butter, 1 tsp paprika, 1 hour chill (the other source says 4 hours; I used 1 hour minimum, longer is fine). The other source uses 5 tbsp butter, 1/2 cup onion, 2 tsp paprika and 1 tsp caraway; I took the middle (3 tbsp butter, 1/4 cup onion, 1 1/2 tsp paprika, 1/2 tsp caraway).
+
+# toast-skagen-swedish-shrimp-toasts
+src Food Network Kitchen | https://www.foodnetwork.com/fnk/recipes/shrimp-and-dill-toast-toast-skagen-7151584
+src Chowhound | https://chowhound.com/1604374/shrimp-salad-toast-skagen-recipe
+fix Both sources use pre-cooked shrimp; make sure the shrimp are fully cooked (pink and opaque) and kept cold, and do not leave the salad out more than 2 hours. I used store-bought mayonnaise because Chowhound's homemade mayonnaise uses a raw egg yolk, which I did not copy.
+ok  Food Network: 225 g shrimp, 3 tbsp mayonnaise, 2 tbsp chopped dill, half a lemon's juice, 3 slices of bread. Chowhound: 340 g shrimp with much more dressing, horseradish and lemon juice. I used 4 tbsp mayonnaise (middle) and a little horseradish from Chowhound; I skipped the fish roe and shallot, and Food Network's lettuce leaves.
+
+# frikadeller-bites-danish-meatballs
+src Denmark.dk | https://denmark.dk/People-and-Culture/Recipes/Danish-meat-balls
+src EatRight (Academy of Nutrition and Dietetics) | https://eatright.org/recipes/entrees/frikadeller-danish-meatballs-recipe
+fix Denmark.dk lists 1 tbsp salt for 500 g pork, which is about double what the other two sources I checked use (EatRight 1 1/2 tsp for 1.1 kg; Nordic Food & Living 1 tbsp for 1 kg), so I used 1 1/2 tsp. I also cooked to 71°C, the Health Canada temperature for ground meat, because Denmark.dk only says "cooked through".
+ok  Denmark.dk: 500 g pork, 1 onion, 1 garlic, 1 tbsp each flour and oats, 100 ml milk, 1 egg, 30 minute chill, fried in butter. EatRight uses more bread crumbs and spices (nutmeg, allspice, cloves) and 8 to 10 minutes per batch; I used 2 tbsp each of flour and oats (Nordic Food & Living uses roughly 50 ml of each per 500 g) and the smaller 1 tbsp size, so the cook time is shorter.
+
+# raclette-potato-bites-with-cornichons
+src Christina's Cucina | https://www.christinascucina.com/wprm_print/18915
+src Food Network (Time-Life) | https://www.foodnetwork.com/recipes/raclette-melted-cheese-with-potatoes-and-pickles-recipe-1916185.amp
+ok  Christina's Cucina: 6 boiled baby potatoes, 3 half-size cheese slices and 12 cornichons for 2, cheese melted under the broiler. Food Network (Time-Life) serves 225 g cheese with 4 potatoes on very hot plates in a 260°C (500°F) oven, which is a much heavier cheese-to-potato ratio; I used the broiler method and about 150 g cheese for 600 g potatoes.
+ok  The base source gives no boil time for the potatoes; I used 15 to 18 minutes for baby potatoes.
+
+# lefse-norwegian-potato-flatbread
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/lefse-norwegian-potato-flatbread-recipe
+src Preppy Kitchen | https://preppykitchen.com/lefse/
+ok  King Arthur: 270 g riced potato, 53 g flour, 2 tbsp butter, 2 tbsp milk or cream, 3/4 tsp salt, 1 tsp sugar, makes 12 six-inch rounds, griddle at 190°C (375°F), 1 minute per side. Preppy Kitchen: 450 g raw potato, 120 g flour, 57 g butter, 60 ml cream, makes 16, 30 to 45 seconds per side. I used the middle for flour (about 60 g, 1/2 cup), butter (3 tbsp) and cream (3 tbsp).
+ok  The 4 tsp of flour added to the hot mix, then the rest after chilling, is from King Arthur; the 120 minute chill is in both sources (2 hours).
+
+# glamorgan-sausages-welsh-cheese-and-leek-bites
+src Woman & Home | https://www.womanandhome.com/us/recipes/glamorgan-sausages-recipe/
+src Visit Wales | https://www.wales.com/visit/food-and-drink/welsh-recipes/glamorgan-sausages
+fix Neither source gives an internal temperature. I fried then baked until the egg-and-cheese centre is piping hot (74°C), Health Canada's temperature for egg dishes, because the egg is only partly cooked by quick frying.
+ok  Woman & Home: 100 g leek, 275 g breadcrumbs total, 250 g Caerphilly, 2 + 2 eggs, shallow fry. Visit Wales: 2 leeks, 100 g breadcrumbs plus extra for coating, 200 g Caerphilly, 2 eggs, fried and then baked at 190°C. I used 150 g leek, 210 g breadcrumbs, 250 g cheese and 1 1/2 tsp mustard (sources use 1 and 2 tsp), and the 190°C bake from Visit Wales.

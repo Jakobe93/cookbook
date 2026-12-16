@@ -90,11 +90,11 @@ bocconcini | 110 | each=15
 fresh mozzarella|burrata | 110 | each=200
 mozzarella|string cheese|pizza cheese | 111
 parmesan|parmigiano|pecorino|grana padano|asiago|kefalotyri|graviera|kefalograviera | 40
-cheddar|colby|mexican cheese blend|mexican-style shredded cheese|mexican style shredded cheese|mexican-blend cheese|mexican blend cheese|tex-mex cheese|cheese curd|brick cheese | 119
+cheddar|colby|caerphilly|wensleydale|mexican cheese blend|mexican-style shredded cheese|mexican style shredded cheese|mexican-blend cheese|mexican blend cheese|tex-mex cheese|cheese curd|brick cheese | 119
 monterey jack|pepper jack|jack cheese|queso fresco|queso blanco|oaxaca | 34
 ^feta|cotija | 108
 goat cheese|chèvre|chevre | 98
-gruyère|gruyere|comté|emmental | 32
+gruyère|gruyere|comté|emmental|raclette | 32
 swiss cheese|^swiss | 47
 provolone|manchego|fontina|havarti|gouda|halloumi|paneer | 42
 ^brie|camembert | 20

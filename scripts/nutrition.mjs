@@ -112,12 +112,13 @@ export function loadNutrition(root) {
       else if (ing.unit === 'pinch') g = 0.3;
       else {
         // "Black beans (540 ml can) | 1": a can, weighed by its size (drained, for beans).
-        const can = /\((\d+)\s*ml cans?\)/i.exec(ing.name);
-        g = ing.amount * (!rule.id ? 0 : can ? Number(can[1]) * (rule.opt.can ?? 0.9) : eachGrams(rule.id, rule.opt, b));
+        // Also "Cake mix, 432 g box | 1" and "Pineapple, 540 ml can | 1".
+        const can = /(\d+)\s*(ml|g)\s+(cans?|tins?|box(?:es)?|jars?|packages?|bags?|tubs?)\b/i.exec(ing.name);
+        g = ing.amount * (!rule.id ? 0 : can ? Number(can[1]) * (can[2].toLowerCase() === 'g' ? 1 : rule.opt.can ?? 0.9) : eachGrams(rule.id, rule.opt, b));
       }
       known += g;
       if (!rule.id) continue;
-      const canned = rule.opt.canid && /\(\d+\s*ml cans?\)/i.test(ing.name);
+      const canned = rule.opt.canid && /\d+\s*ml (cans?|tins?)\b/i.test(ing.name);
       const per = food.get(canned ? rule.opt.canid : rule.id);
       const use = rule.opt.use ?? 1;
       per.forEach((v, k) => { sum[k] += (v * g * use) / 100; });
