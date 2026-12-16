@@ -48,3 +48,19 @@ masala-sweet-corn-cups | keeps 0
 jumeokbap-korean-rice-balls | keeps 1
 
 chilli-cheese-toast | keeps 0
+
+tortillitas-de-camarones-spanish-shrimp-fritters | keeps 1 ; window 1-6h @1-2: Make the batter with the shrimp and chill
+
+ebi-fry-japanese-fried-shrimp | keeps 2 ; freezes 1
+
+mirchi-bajji-stuffed-chili-fritters | keeps 1
+
+hara-bhara-kebab-spinach-and-pea-patties | keeps 3 ; ahead 1 @1-3: Make the patty mix and refrigerate
+
+panelle-sicilian-chickpea-fritters | keeps 3 ; freezes 2 ; window 1-24h @1-2: Cook the paste, spread and chill
+
+bacon-wrapped-shrimp | keeps 3 ; window 1-8h @1-2: Par-bake, wrap and refrigerate, then bake
+
+thai-sweet-corn-cakes-tod-man-khao-pod | keeps 1 ; freezes 2
+
+amritsari-fish-pakora | keeps 1

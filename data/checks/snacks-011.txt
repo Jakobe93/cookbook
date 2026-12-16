@@ -160,3 +160,55 @@ src Veg Recipes of India | https://www.vegrecipesofindia.com/cheese-chilli-toast
 src Cook With Manali | https://www.cookwithmanali.com/chilli-cheese-toast/
 ok  Veg Recipes of India is the base: 5 to 6 slices of bread, 1/2 cup each grated mozzarella and cheddar, chili and ginger, baked 5 to 7 minutes; Cook With Manali uses 1 cup of cheese for 4 slices, baked at 220°C (425°F) for 5 to 6 minutes after toasting
 fix Oven set to 220°C (425°F), the middle of Veg Recipes of India (230°C in the text, 440°F on the card) and Cook With Manali (425°F), and I bake 6 to 8 minutes because the bread is not toasted first; the cheese is 1/2 cup each as the base's card, 120 g in all
+
+# tortillitas-de-camarones-spanish-shrimp-fritters
+src Spanish Sabores | https://spanishsabores.com/tortillitas-de-camarones-recipe/
+src Saveur | https://www.saveur.com/article/Recipes/Shrimp-Fritters
+ok  Batter follows Spanish Sabores (3/4 cup each all-purpose and chickpea flour, 1 cup cold water, 1 spring onion, parsley, 30 minutes chill, oil about 2 cm deep at 182°C); shrimp cut from 5 oz to 150 g so it is a good, shrimp-forward fritter. Saveur uses a much thicker batter (1/4 cup chickpea flour, 5 tbsp water, 12 oz shrimp, baking powder, paprika) and about 3 minutes total frying, so I kept the thinner Spanish Sabores batter and its 30 minute rest
+fix Used vegetable oil in a 20 cm skillet instead of extra-virgin olive oil in a large pan so the amount of oil and the cost stay reasonable; neither source gives a frying time in minutes for the thin batter, so "about 2 minutes per side until golden and the shrimp are pink and opaque" is my wording (Saveur says about 3 minutes total per fritter)
+
+# ebi-fry-japanese-fried-shrimp
+src Just One Cookbook | https://www.justonecookbook.com/ebi-fry-fried-shrimp/
+src No Recipes | https://norecipes.com/ebi-fry-japanese-fried-shrimp/
+ok  Follows Just One Cookbook (1 lb prawns, 1/2 cup flour, 3 eggs, 2 cups panko, flour-egg-flour-egg then panko, 4 cups oil at 180°C, about 2 1/2 minutes), scaled to 400 g shrimp and 2 eggs; No Recipes fries at 170°C for about 3 minutes with a single egg-flour batter, so I used the middle of the two, 175°C and about 3 minutes
+ok  Tartar sauce simplified to mayonnaise, pickle and lemon (Just One Cookbook also adds boiled egg, onion and parsley)
+fix Fridge storage set to 2 days (Just One Cookbook says 3 to 4) as a cautious choice for cooked seafood; shrimp cooked until pink and opaque
+
+# mirchi-bajji-stuffed-chili-fritters
+src Veg Recipes of India | https://www.vegrecipesofindia.com/mirchi-bajji-recip/
+src Swasthi's Recipes | https://www.indianhealthyrecipes.com/stuffed-mirchi-mirapakaya-bajji/
+ok  Follows Veg Recipes of India (200 g chilies, 1 1/2 cups besan, 1/4 cup rice flour, cumin and lemon stuffing before frying, onion and chaat masala stuffing after, 3/4 to 1 cup water); Swasthi's uses 2 cups besan and cornflour for 12 to 14 chilies, a tamarind or carom stuffing, and a second fry to crisp them, which matches the technique
+fix Neither source gives a frying temperature or minutes (only a batter-drop test), so about 175°C (350°F) is my addition; named banana or Anaheim peppers as the easy-to-find substitute for Indian bajji chilies, and left out the optional pinch of chili powder in the onion filling
+ok  Seeds scraped out completely as both sources advise
+
+# hara-bhara-kebab-spinach-and-pea-patties
+src Veg Recipes of India | https://www.vegrecipesofindia.com/hara-bhara-kabab
+src Cook With Manali | https://cookwithmanali.com/hara-bhara-kebab
+ok  Follows Veg Recipes of India (100 g spinach, 200 g potatoes, 150 g peas, 4 tbsp roasted besan, 1 green chili, ginger, 1 tsp chaat masala, 1 tsp amchur, 1/4 tsp garam masala; 8 patties pan-fried); Cook With Manali uses 1 potato, 1 cup peas, bread crumbs and cornstarch for 5 kebabs, with only 1/4 tsp amchur and 1/2 tsp chaat masala
+fix Amchur set to 1/2 tsp, the middle of the two sources (1 tsp vs 1/4 tsp), as it is sour and can be hard to find; boiled the potatoes in a pot in chunks instead of pressure cooking since most kitchens have no pressure cooker, and left out the optional cashew halves; replace amchur with 1 tsp lemon juice if needed (both sources allow this)
+ok  Fry time of about 4 minutes per side is my estimate (neither source gives a time); both say to fry until golden
+
+# panelle-sicilian-chickpea-fritters
+src Coley Cooks | https://coleycooks.com/panelle/
+src Mangia Bedda | https://www.mangiabedda.com/panelle-sicilian-chickpea-fritters/
+src Saveur | https://www.saveur.com/article/Recipes/Panelle-Chickpea-Fritters
+ok  Follows Coley Cooks' recipe card (2 cups chickpea flour, 4 cups water, 2 tsp salt, 8 to 10 minutes stirring, chill 30 to 60 minutes, fry at 177°C, 2 to 3 minutes per side), halved; Mangia Bedda matches the 1:2 flour to water ratio with parsley, a 5 minute cook and 3 plus 2 to 3 minutes frying
+fix Coley's body text says 3 cups water but its card says 4 cups; Saveur uses only about 1.3 cups water per cup of flour (3 cups to 2 1/3 cups), so I checked it as a third source and kept the 1:2 ratio that two sources agree on. Stuck pieces break up if the paste is too thin, so check it pulls away from the pan sides before spreading
+
+# bacon-wrapped-shrimp
+src Preppy Kitchen | https://preppykitchen.com/bacon-wrapped-shrimp
+src The Cookie Rookie | https://www.thecookierookie.com/bacon-wrapped-shrimp-appetizers/
+ok  Follows Preppy Kitchen (8 slices bacon halved, 16 large shrimp, 1 tbsp oil, 2 garlic cloves, bacon par-baked 8 minutes at 425°F, then 10 minutes, then 2 minutes broiled); The Cookie Rookie uses 400°F for 15 minutes with bacon in thirds and a butter, brown sugar and chipotle glaze, so the temperature and timing sit in the same range
+ok  Both say refrigerate leftovers up to 3 days and wrap up to 8 hours ahead; cooked until shrimp pink and opaque and bacon crisp
+
+# thai-sweet-corn-cakes-tod-man-khao-pod
+src Real Thai Recipes | https://www.realthairecipes.com/recipes/spicy-corn-cakes/
+src Hungry in Thailand | https://hungryinthailand.com/thai-corn-fritters/
+ok  Follows Real Thai Recipes (1 cup corn, 1/4 cup flour, 1 egg, 1 tbsp red curry paste, 1/2 tsp sugar, 2 lime leaves, about a minute per side), doubled; Hungry in Thailand binds 1 1/4 cups corn with 1 1/2 cups starch plus an egg and 1/2 cup water for 20 small fritters and adds 1 tsp fish sauce
+fix The two sources disagree widely on flour (1/4 cup per cup of corn vs 1 1/4 cups), so I used 3/4 cup rice flour for 2 cups corn, a middle that should bind without turning gluey; this ratio is untested. Neither source gives an oil temperature, so 180°C is mine, and lime zest is offered as a stand-in for hard-to-find lime leaves
+
+# amritsari-fish-pakora
+src Yummy Tummy | https://www.yummytummyaarthi.com/amristari-fish-pakora-recipe-amristari/
+src Easy Cooking with Molly | https://www.easycookingwithmolly.com/2015/11/amritsari-fish-indian-style-battered-fish/
+ok  Follows Yummy Tummy (500 g firm fish, 1 tbsp Kashmiri chili, 1/2 tsp turmeric, 2 tbsp ginger-garlic paste, 1/2 tsp ajwain, 3 tbsp besan, 2 tbsp rice flour, 2 tbsp cornstarch, 2 tbsp yogurt, fry 3 to 4 minutes); Molly marinates 1 lb in 1 cup yogurt and 5 tbsp besan for 15 minutes with 1 tsp each chili powder and ajwain and 1 tsp ginger and garlic pastes, fried about 2 minutes a piece
+fix Chili powder set to 2 tsp, ginger-garlic paste to 1 tbsp and ajwain to 3/4 tsp, middles between the two sources, and besan to 4 tbsp (3 vs 5); neither source gives an oil temperature, so 175°C is mine, and I added the 70°C fish doneness check for Health Canada
