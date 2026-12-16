@@ -83,3 +83,51 @@ src Downshiftology | https://downshiftology.com/recipes/air-fryer-beets/
 src The Big Man's World | https://thebigmansworld.com/air-fryer-beets/
 ok  Downshiftology: 3 medium peeled beets in 8 wedges each, 1 tbsp oil, 1/2 tsp salt, 1/4 tsp pepper, 200°C (390°F) for 18 to 20 minutes until fork-tender, with optional feta.
 ok  The Big Man's World dices unpeeled beets, adds 1 1/2 tbsp orange juice and 1/4 tsp salt, and cooks 15 minutes at 175°C (350°F) with feta and parsley; I took its juice and toppings and kept the base source's wedges, heat and time.
+
+# everything-bagel-deviled-eggs
+src Gimme Some Oven | https://www.gimmesomeoven.com/everything-deviled-eggs
+src Tasty | https://tasty.co/recipe/everything-bagel-deviled-eggs
+ok  Filling follows Gimme Some Oven (12 eggs: 1/3 cup Greek yogurt, 1 tbsp lemon juice, 2 tsp Dijon, salt, pepper, seasoning on each half), halved for 6 eggs; Tasty uses 6 eggs with 2 tbsp mayo, 4 oz cream cheese, 2 tsp Dijon and 1 1/2 tbsp seasoning, a richer version of the same idea
+fix Neither source gives a boiling method; hard-cooked 12 minutes off the heat in a covered pan so yolks are fully set, and chilled until serving (eat within 2 days)
+
+# garlic-parmesan-popcorn
+src Little Spice Jar | https://www.littlespicejar.com/wprm_print/garlic-parmesan-stovetop-popcorn
+src PureWow | https://purewow.com/recipes/garlic-parmesan-popcorn
+ok  Follows Little Spice Jar (2/3 cup kernels, 1/4 cup oil, 1/4 cup butter, 1/2 tsp granulated garlic, 1/2 tsp parsley, 1/2 cup Parmesan) scaled to 1/3 cup kernels, with a little extra butter and garlic; PureWow uses 1/4 cup kernels, 4 tbsp butter and 2 tbsp Parmesan
+fix Dry garlic powder used instead of PureWow's fresh garlic so no raw garlic sits in butter; very finely grated Parmesan so it clings. Tip: this is best eaten the same day
+
+# black-bean-hummus
+src A Couple Cooks | https://www.acouplecooks.com/black-bean-hummus
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/black-bean-hummus-recipe-2105075.amp
+ok  Follows A Couple Cooks (15 oz can black beans, 2 tbsp lime juice, 1/4 cup tahini, 1 tbsp olive oil, 1/4 tsp each smoked paprika and cumin, 1/2 tsp kosher salt; keeps 4 days in the fridge); Food Network Kitchen uses 2 tbsp tahini, lemon juice and 1 tsp cumin with water to thin
+ok  Table salt 1/4 tsp stands in for 1/2 tsp kosher salt, which is about half as salty by volume; a 398 ml can is about 1 1/2 cups drained beans
+
+# fig-and-prosciutto-flatbread
+src The Kitchen Girl | https://thekitchengirl.com/fig-prosciutto-flatbread-pizza/
+src Food Network | https://www.foodnetwork.com/recipes/trisha-yearwood/fig-and-prosciutto-flatbread-5505759
+ok  Follows The Kitchen Girl (375°F oven, 2 flatbreads, 1/4 cup fig jam, goat cheese, arugula, prosciutto, walnuts, Parmesan, balsamic glaze, 7-10 minutes); Food Network also bakes at 375°F, adds the prosciutto and arugula after baking and bakes only the spread 4-5 minutes
+ok  Prosciutto added after baking, as Food Network does, so it stays silky; fig jam used in place of the fresh figs both sources add, which are hard to find in winter, and the Kitchen Girl source does not say where the Parmesan goes, so it bakes with the goat cheese
+
+# apple-cheddar-quesadillas
+src Whole Foods Market | https://www.wholefoodsmarket.com/recipes/apple-and-cheddar-whole-wheat-quesadillas
+src Food.com | https://www.food.com/amp/recipe/apple-cheddar-quesadillas-268202
+ok  Method follows Whole Foods (6 tortillas, 1 1/2 cups cheddar, 1 large apple, medium-high heat, 2-3 minutes per side); Food.com uses 12 oz cheddar, 2 apples and 2 tbsp butter in the pan for the same 6 tortillas
+ok  Amounts sit between the two sources: 200 g cheddar (about 2 cups) and 2 small apples, with butter from Food.com instead of spray oil
+
+# pizza-stuffed-mushrooms
+src Jo Cooks | https://www.jocooks.com/recipes/pepperoni-pizza-stuffed-mushrooms/
+src RecipeTin Eats | https://www.recipetineats.com/pizza-stuffed-mushrooms/
+ok  Follows Jo Cooks (12 to 15 large mushrooms, 1/4 cup pizza sauce, 1 cup mozzarella, 2 to 3 pepperoni slices each, 15-18 minutes at 232°C (450°F)); RecipeTin Eats uses large portobellos with 2/3 cup sauce, 1 cup mozzarella and salami, baked in two rounds for 20 minutes at 180°C (350°F)
+fix Oven set at 220°C (425°F), between Jo Cooks (232°C/450°F) and RecipeTin Eats (180°C/350°F), since smaller button-type mushrooms cook faster than portobellos; pepperoni is cured, ready-to-eat meat and is heated through in the oven
+
+# smoked-salmon-crostini
+src Ambitious Kitchen | https://www.ambitiouskitchen.com/smoked-salmon-crostini/
+src Tori Avey | https://toriavey.com/smoked-salmon-crostini/
+ok  Follows Ambitious Kitchen (1/2 inch baguette slices brushed with oil, 8-10 minutes at 175°C (350°F), chive cream cheese, lox, red onion, everything seasoning, chives); Tori Avey bakes thinner 1/4 inch slices at 200°C (400°F) for 8-10 minutes and uses a cream cheese and Greek yogurt spread with dill and lemon juice
+fix Added the lemon juice from Tori Avey to the cream cheese. Smoked salmon is ready-to-eat and not cooked here; keep it refrigerated until serving. Pregnant or immune-compromised guests are advised by Health Canada to avoid refrigerated smoked fish unless it is cooked
+
+# brie-and-cranberry-crostini
+src Two Peas & Their Pod | https://www.twopeasandtheirpod.com/cranberry-orange-brie-crostini/comment-page-1
+src Lemons & Zest | https://lemonsandzest.com/wprm_print/cranberry-brie-crostini
+ok  Follows Two Peas & Their Pod (1/4 inch baguette slices, orange marmalade, brie, dried cranberries, pistachios, 4-5 minutes at 200°C (400°F)); Lemons & Zest bakes thicker oiled slices with brie at 190°C (375°F) for 5-7 minutes and tops them with a cranberry chutney
+fix Two Peas is inconsistent on marmalade (1 1/2 tsp per slice in the list, 1 tbsp in the method); used 1 tsp per slice. Dried cranberries cut from 1 1/2 cups to 3/4 cup for 24 slices, and pistachios have no amount in the source, so 1/4 cup is my estimate. Olive oil on the bread is from Lemons & Zest
