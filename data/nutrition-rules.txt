@@ -499,3 +499,4 @@ marzipan|almond paste | 2540
 candied mixed peel|candied peel|candied orange peel|candied citrus | 4397
 baking spray|cooking spray|nonstick spray | 0
 soft butter|softened butter|melted butter | 118
+wheat germ | 1223
