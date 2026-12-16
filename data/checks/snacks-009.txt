@@ -1,0 +1,19 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# saganaki-greek-fried-cheese
+src The Mediterranean Dish | https://www.themediterraneandish.com/saganaki-fried-greek-cheese/
+src My Greek Dish | https://www.mygreekdish.com/recipe/saganaki-pan-seared-greek-cheese-appetizer/
+ok  Follows The Mediterranean Dish (8 oz kefalotyri, graviera or pecorino cut into two 1/2-inch slices, rinsed, floured with pepper, fried about 2 minutes a side in olive oil over medium heat, lemon); olive oil cut from 1/4 cup to 3 tbsp for a smaller pan
+ok  My Greek Dish uses 110 g graviera in a 1.5 cm slab with plain flour and medium heat; also no egg. The optional brandy or ouzo flambé in both sources is left out, since the dish works without it and the app's rule is no alcohol
+
+# keftedes-greek-meatballs
+src RecipeTin Eats | https://www.recipetineats.com/wprm_print/greek-meatballs
+src Cooking Classy | https://cookingclassy.com/greek-meatballs-keftedes
+ok  Follows RecipeTin Eats (500 g beef and 200 g pork, grated red onion, 2 garlic cloves, 1 cup panko, 1 egg, 1/4 cup parsley, mint, 1/2 tsp oregano, 3/4 tsp salt, floured and fried 5-6 minutes in batches; about 32 meatballs)
+fix  Cooked to 71°C, the Health Canada temperature for ground meat. RecipeTin Eats gives no temperature and Cooking Classy says 74°C (165°F)
+ok  Cooking Classy uses all beef with cumin and coriander, 1 1/2-inch balls and a hotter oven or deeper pan fry; its bake option (220°C, 15-19 minutes) is not used here; my 1-inch balls are the snack size from RecipeTin Eats
+
+# pan-con-tomate-spanish-tomato-toasts
+src The Mediterranean Dish | https://www.themediterraneandish.com/pan-con-tomate/
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/pan-con-tomate/
+ok  Follows The Mediterranean Dish (3 very ripe tomatoes grated, a ciabatta cut in pieces, brushed with oil, broiled up to 3 minutes, garlic rubbed on hot toast); neither source gives an olive oil or salt amount, so 3 tbsp and 1/2 tsp are my choice
+ok  Chili Pepper Madness uses 2 tomatoes (about 285 g) to 1 loaf for 12 servings, with minced garlic stirred into the tomato; I kept garlic as a rub, and my 3 tomatoes are for a full loaf

@@ -349,3 +349,37 @@ src The Greedy Gourmet | https://www.greedygourmet.com/recipes-by-dish/baked-goo
 src Salima's Kitchen | https://salimaskitchen.com/msmen/
 ok  Follows The Greedy Gourmet (500 g, about 4 cups flour, 100 g semolina, 1 1/2 tsp salt, 400 ml water, 100 ml oil, 85 g butter; 12 balls, 30 minute rest, folded envelopes, 15 minute rest, about 3 minutes per side over medium heat). Salima's Kitchen uses 3 cups flour, 1 cup semolina, 1 1/2 cups water, a double fold of two layered sheets, and toasts on medium heat until golden
 fix Kept the simpler single-sheet fold from The Greedy Gourmet rather than Salima's doubled layers, and left out Salima's sugar. Semolina is listed as one total (100 g in the dough, 25 g for sprinkling the folds)
+
+# hong-kong-egg-tarts
+src The Woks of Life | https://thewoksoflife.com/hong-kong-egg-tarts/
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/hong-kong-egg-tarts-recipe
+ok  Amounts, folding and baking follow The Woks of Life (2 cups flour, 12 tbsp butter, 1/2 cup sugar in 1 cup hot water, 1/2 cup evaporated milk, 3 eggs, 1 tsp vanilla; 190°C dropped to 180°C, 26-29 minutes, about 16 tarts)
+ok  King Arthur uses a cream-and-butter rough puff with the same 240 g flour to 170 g butter, a thinner filling with an extra yolk, and bakes at 200°C then 175°C for 20 minutes in smaller 7.5 cm molds; I took the sensible middle on oven temperature and kept the Woks of Life time for muffin-pan tarts
+ok  The tarts are baked until the custard is just set (no raw egg left)
+
+# kimchi-pancakes-kimchijeon
+src Korean Bapsang | https://www.koreanbapsang.com/kimchi-jeon-kimchi-pancake
+src Maangchi | https://www.maangchi.com/recipe/kimchijeon
+ok  Follows Korean Bapsang (1 1/4 cups flour to 1 cup icy water, 2-3 tbsp kimchi juice, 1 cup sliced kimchi, scallions, 1/4 onion, medium heat, about 3 minutes then 2-3 minutes; dipping sauce 1 tbsp soy, 1 tsp vinegar, 1 tbsp water, 1/2 tsp sugar); optional egg, pork and gochujang left out
+ok  Maangchi uses a thinner 1:1 flour and water batter (1/2 cup each) with more kimchi (225 g with 2 tbsp brine) and 3-5 minutes per side on a 12-inch pan, so I kept the kimchi quantity moderate for a batter that holds together; makes about 4 small pancakes
+ok  Kimchi usually contains fish sauce or shrimp, so I did not tag it Vegetarian
+
+# sev-puri
+src Veg Recipes of India | https://www.vegrecipesofindia.com/sev-puri-recipe
+src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/sev-puri-recipe/
+ok  Topping and chutney proportions follow Veg Recipes of India scaled to two-thirds (36 puris to 24; 2-3 potatoes, 1 onion, 1 tomato, 1/2-3/4 cup sev, cilantro chutney with 2 cups cilantro, tamarind-date-jaggery chutney simmered 8-9 minutes, chaat masala, cumin, lemon)
+ok  Indian Healthy Recipes (14 papdi per 2 servings, 1 potato, 1 onion, 1/2 cup sev, tamarind chutney with dry ginger powder) agrees on the layering order and the ginger powder; I used ginger powder rather than amchur since it is easier to find and both sources list it
+ok  I left out the optional red garlic chili chutney that both recipes include, to keep it manageable; add store-bought chili chutney if wanted. Tamarind chutney is a small batch; any extra keeps in the fridge
+
+# bean-and-cheese-sopes
+src Rick Bayless | https://www.rickbayless.com/recipe/simple-street-style-sopes/
+src Carlsbad Cravings | https://carlsbadcravings.com/?p=31417
+ok  Dough follows Rick Bayless (8 oz or 1 3/4 cups masa harina, 1/2 tsp salt, 1 cup plus 2 tbsp hot water, 8 balls pressed to 3 1/2 inches); Carlsbad Cravings uses 2 cups masa harina to 1 1/3 cups water, the same ratio, and 12 sopes
+ok  Toast times differ (Bayless about 3 minutes on the first side; Carlsbad 60 seconds then 30 seconds), so I used about 2 minutes then 1 minute; frying 1-2 minutes per side matches Carlsbad, and I used a shallow 1/2 cup of oil as Bayless does (about 1/3 cup) rather than Carlsbad's 2 cups
+ok  Toppings follow Carlsbad Cravings (refried beans, lettuce, onion, salsa, crema, queso fresco), with Bayless's salsa, onion and cilantro; meat left out
+
+# padron-peppers-pimientos-de-padron
+src The Mediterranean Dish | https://www.themediterraneandish.com/padron-peppers-pimientos-de-padron/
+src Spanish Sabores | https://spanishsabores.com/best-padron-peppers-recipe-how-to-prepare-spanish-pimientos-de-padron/
+ok  Follows The Mediterranean Dish (340 g peppers, high heat in a skillet, about 1 1/2 minutes until blistered and al dente, flaky salt)
+ok  Spanish Sabores uses 10 oz of peppers and 1/4 cup oil; I used 3 tbsp, between the two, and 2 minutes, since both say to cook until the skins blister and soften

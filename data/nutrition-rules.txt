@@ -87,7 +87,7 @@ mascarpone | 28
 bocconcini | 110 | each=15
 fresh mozzarella|burrata | 110 | each=200
 mozzarella|string cheese|pizza cheese | 111
-parmesan|pecorino|grana padano|asiago | 40
+parmesan|pecorino|grana padano|asiago|kefalotyri|graviera|kefalograviera | 40
 cheddar|colby|mexican-blend cheese|mexican blend cheese|tex-mex cheese|cheese curd|brick cheese | 119
 monterey jack|pepper jack|jack cheese|queso fresco|queso blanco|oaxaca | 34
 ^feta|cotija | 108
@@ -162,7 +162,7 @@ granola | 1222
 rice cereal|crispy rice|crisp rice|rice krispie | 1265
 corn flakes|cornflakes | 1242
 pretzel | 4394 | ml=0.25 each=10
-cracker|saltine|crispbread | 3862 | ml=0.3 each=4
+cracker|saltine|crispbread|papdi|flat puri|puri for | 3862 | ml=0.3 each=4
 falafel | 3339 | each=17
 popcorn | 4110
 rice flour|mochiko | 6192 | ml=0.63
@@ -468,7 +468,7 @@ açaí|acai purée|acai puree | 1705 | each=100
 dragon fruit|pitaya | 1585
 caramel sauce|caramel topping|salted caramel sauce|dulce caramel | 4143 | use=0.8
 roasted barley tea|barley tea grain|chrysanthemum flower|dried hawthorn|smoked plum|wumei | 0
-ice-cold water|cold water|lukewarm water|warm water|hot water|water for|aniseed|anise seed | 0
+ice-cold water|cold water|tap water|lukewarm water|warm water|hot water|water for|aniseed|anise seed | 0
 lemonade concentrate|limeade concentrate | 2892
 chocolate cake mix|devil's food cake mix | 3757
 wafer paper|rice paper sheet | 0

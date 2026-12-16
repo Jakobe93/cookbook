@@ -1,0 +1,6 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+saganaki-greek-fried-cheese | keeps 0
+
+keftedes-greek-meatballs | keeps 3 ; freezes 3 ; window 1-24h @1-2: Mix and shape the meatballs and chill
+
+pan-con-tomate-spanish-tomato-toasts | keeps 0
