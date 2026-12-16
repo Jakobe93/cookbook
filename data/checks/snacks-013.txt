@@ -314,3 +314,55 @@ src International Cuisine | https://www.internationalcuisine.com/kazakh-baursak/
 src Margarita's International Recipes | https://www.marga.org/food/int/kazakh/baursak.html
 ok  Base follows International Cuisine: 2 cups flour, 1 tbsp yeast, 1/4 cup each milk and water, 1 egg, 1 tbsp butter, 1 tbsp sugar, 1/4 tsp salt, 30 minute rest, tablespoon-sized balls fried until golden; Margarita's uses the same flour, yeast, milk, water, butter, sugar and salt without the egg
 fix  Neither source gives an oil temperature or frying time; we fry at 170°C (340°F) for 2 to 3 minutes per side so the centre cooks through before the outside browns. We also use warm (not cold) liquids to activate the yeast
+
+# scallion-flower-rolls-huajuan
+src The Woks of Life | https://thewoksoflife.com/hua-juan-flower-rolls-scallion-buns/
+src Red House Spice | https://redhousespice.com/scallion-flower-rolls/
+ok  The Woks of Life uses 2 cups flour, 1 tsp yeast, 1 tbsp sugar, 1 tsp baking powder, 3/4 cup water, 1/2 tsp five-spice, 2 scallions, 15 min steam plus 10 min off heat, 8 buns; Red House Spice uses 250 g flour with 130 ml water and 10 min steaming
+ok  The two disagree on water (180 ml vs 130 ml per about 250 g flour), so I used the middle, 2/3 cup (160 ml), and tell the cook to knead until smooth rather than sticky
+
+# camote-cue-caramelized-sweet-potato-skewers
+src Recipes by Nora | https://www.recipesbynora.com/kamote-cue-recipe-caramelized-sweet-potatoes/
+src Panlasang Pinoy | https://panlasangpinoy.com/?p=2018
+ok  Recipes by Nora uses 2 lb sweet potatoes in 1/2 inch slices, 1 cup sugar, about 1/2 inch of oil, fry 6 to 8 minutes then melt the sugar in the same pan; Panlasang Pinoy uses 1 lb with 1 cup brown sugar and 7 to 10 minutes of frying with the sugar added to the oil first, so the sugar amount per potato is the sensible middle
+fix  Neither source gives an oil temperature, so I added 175°C (350°F) for the fry; the sources only say medium-high heat
+
+# kwek-kwek-orange-battered-quail-eggs
+src Kawaling Pinoy | https://www.kawalingpinoy.com/kwek-kwek/
+src Panlasang Pinoy | https://panlasangpinoy.com/?p=2237
+ok  Kawaling Pinoy uses 36 hard-boiled quail eggs with 1 cup flour, 1 cup cold water, baking powder, orange powder, deep-fried at 175°C (350°F) for 2 to 4 minutes, with a vinegar-ketchup dip; Panlasang Pinoy uses 12 to 18 eggs with 1 cup flour, 3 tbsp cornstarch and 3/4 to 1 cup water, and gives no oil temperature
+ok  I scaled to 24 eggs with 1 cup flour and 3/4 cup water, a middle between the two, and halved the Kawaling Pinoy vinegar dip, leaving out their seasoning-powder packet
+fix  Eggs boiled 5 minutes so the yolks are fully set, since the sources give no time or only about 3 to 4 minutes
+
+# menchi-katsu-japanese-ground-meat-cutlets
+src RecipeTin Japan | https://japan.recipetineats.com/menchi-katsu-ground-meat-cutlet/comment-page-1/
+src Just One Cookbook | https://www.justonecookbook.com/menchi-katsu/comment-page-1/
+ok  RecipeTin Japan uses 250 g each beef and pork, 3 tbsp panko soaked in 2 tbsp milk, 1 egg, 2 tsp Worcestershire, a pinch of nutmeg, 8 patties, oil at 160°C (320°F) for 3 to 4 minutes a side, sauce of ketchup and Worcestershire
+ok  Just One Cookbook uses 1 lb mince with 1 egg, 2 tbsp panko, nutmeg, 2 beaten eggs and 1 1/2 cups panko to coat, chilled 30 to 60 minutes, oil at 160 to 170°C; I used 165°C (325°F) between them and 2 beaten eggs for the coating
+fix  Both sources judge doneness by clear juices only; I added a centre temperature of 71°C, Health Canada's temperature for ground meat
+fix  Sauce halved to 4 tbsp each ketchup and Worcestershire in total (the 1 tsp and 2 tsp in the meat come out of that); onion cooked with 1 tbsp of the frying oil
+
+# youtiao-chinese-fried-dough-sticks
+src Red House Spice | https://redhousespice.com/chinese-doughnut-stick/
+src The Woks of Life | https://thewoksoflife.com/youtiao-recipe/
+ok  Red House Spice uses 400 g flour, 2 tsp baking powder, 1/4 tsp baking soda, eggs plus water to 250 g, 2 tbsp oil, 2 to 4 hours rest, oil at 190°C (374°F), 10 sticks
+ok  The Woks of Life uses 2 cups flour with 1 egg, milk, butter and about 1/3 cup water (a similar 60 percent dough), an overnight rest, and hotter oil at 205 to 220°C; I kept 190°C from Red House Spice, which is safer at home, the dough is the same softness in both
+
+# daigaku-imo-japanese-candied-sweet-potato
+src No Recipes | https://norecipes.com/daigaku-japanese-sweet-potatoes/
+src Japanese Taste | https://japanesetaste.com/blogs/japanese-taste-recipes/how-to-make-daigaku-imo-japanese-glazed-candied-sweet-potatoes
+ok  No Recipes uses 450 g sweet potatoes steamed with 1/4 cup water 5 to 6 minutes, fried at 170°C (340°F) for about 5 minutes, then tossed in a glaze of rice syrup and sugar with black sesame; Japanese Taste uses 500 g, fried at 170°C and a glaze of equal parts sugar, mirin and soy sauce
+fix  Left out the mirin (it contains alcohol) and used a simple glaze of sugar, water and soy sauce simmered until syrupy, so the glaze is my own mix of the two rather than either source's amounts
+
+# banh-tom-vietnamese-shrimp-and-sweet-potato-fritters
+src Vicky Pham | https://vickypham.com/blog/vietnamese-shrimp-and-sweet-potato-fritters-banh-tom/
+src Bun Bo Bae | https://bunbobae.com/vietnamese-shrimp-and-sweet-potato-fritters-banh-tom-chien-khoai-lang/
+ok  Vicky Pham uses 1 lb shrimp, 10 oz sweet potato, 1 cup flour, 2 tbsp rice flour, 1 egg, 1 cup water, turmeric and green onions, oil at 175°C (350°F), 2 minutes plus 1 minute, about 14 fritters; Bun Bo Bae uses 1 lb shrimp, 3 sweet potatoes, 1 cup each flour and rice flour, cornstarch, baking powder, 2 eggs and 1/2 cup water, also at 175°C
+ok  The batters differ a lot (a thin one and a thick one), so I used 1 cup flour, 1/2 cup rice flour, 1 egg and 3/4 cup water as the middle; the bouillon powder in Vicky Pham's version is left out
+fix  Neither source gives an amount for a dipping sauce, so I serve with bottled sweet chili sauce, which Bun Bo Bae suggests, rather than inventing a nuoc cham
+
+# cheese-lumpia-filipino-fried-cheese-rolls
+src Recipes by Nora | https://www.recipesbynora.com/cheese-lumpia-recipe/
+src Flavour Network | https://flavournetwork.ca/recipe/cheese-lumpia
+ok  Recipes by Nora uses 8 cheese sticks from 227 g cheese in 8 wrappers cut in half, rolled and fried until light brown, 16 pieces; Flavour Network uses 200 g mozzarella in 1/2 inch sticks with 16 wrappers, sealed with water, fried 3 to 5 minutes
+fix  Neither source gives an oil temperature, so I added 175°C (350°F) and 2 to 3 minutes; the rolls are sealed with water, not the raw egg wash one source uses

@@ -98,3 +98,19 @@ mercimek-koftesi-turkish-red-lentil-kofte | keeps 3 ; window 1-24h @1-5: Make an
 bolani-afghan-potato-stuffed-flatbread | keeps 3 ; freezes 2 ; ahead 1 @1-3: Make the dough and filling and chill
 
 baursak-kazakh-fried-dough-puffs | keeps 2
+
+scallion-flower-rolls-huajuan | keeps 4 ; freezes 2
+
+camote-cue-caramelized-sweet-potato-skewers | keeps 1
+
+kwek-kwek-orange-battered-quail-eggs | keeps 1 ; ahead 1 @1: Boil, cool and peel the quail eggs, keep covered in the fridge
+
+menchi-katsu-japanese-ground-meat-cutlets | keeps 3 ; freezes 2 ; ahead 1 @1-3: Mix, shape, bread and refrigerate the patties
+
+youtiao-chinese-fried-dough-sticks | keeps 1 ; window 2-24h @1-2: Make the dough, oil it and let it rest, at room temperature or overnight in the fridge
+
+daigaku-imo-japanese-candied-sweet-potato | keeps 2
+
+banh-tom-vietnamese-shrimp-and-sweet-potato-fritters | keeps 1
+
+cheese-lumpia-filipino-fried-cheese-rolls | keeps 1 ; freezes 1 ; ahead 1 @1-2: Cut and roll the lumpia, cover and refrigerate
