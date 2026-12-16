@@ -187,3 +187,55 @@ src Mom On Timeout | https://momontimeout.com/mocha-breakfast-shake
 src The Big Man's World | https://thebigmansworld.com/?p=107243
 ok  Base is Mom On Timeout: 4 oz (125 g) plain Greek yogurt, 1 tsp espresso powder, 1 tsp cocoa, 1 small frozen banana, 1/3 cup milk, 1 scoop protein powder (about 2 tbsp); I wrote 30 g for one scoop.
 ok  The Big Man's World uses 1/2 frozen banana, 1/4 cup each almond milk and cold coffee, 1/4 cup protein powder and ice, with no yogurt; a thinner shake with similar protein powder per glass. We follow Mom On Timeout's yogurt version. Leftovers keep up to 24 hours chilled; stir before drinking.
+
+# strawberry-slushie
+src A Couple Cooks | https://www.acouplecooks.com/strawberry-slushie
+src Eating on a Dime | https://www.eatingonadime.com/quick-and-easy-strawberry-slushie-recipe/
+ok  Base follows A Couple Cooks (3 cups strawberries, 2 tbsp sweetener, 1/4 cup orange juice, 2 to 2 1/2 cups ice, two-stage blend)
+ok  Eating on a Dime uses 3 cups strawberries with 1/2 cup sugar, 1 lemon, 1 cup water and 2 cups ice; I went midway on sugar (3 tbsp) and added 2 tbsp lemon juice for tang, and use the orange juice in place of the water
+
+# vegan-cashew-eggnog
+src Nora Cooks | https://www.noracooks.com/wprm_print/vegan-eggnog
+src Minimalist Baker | https://minimalistbaker.com/easy-vegan-eggnog/
+ok  Base follows Nora Cooks (1 cup cashews soaked in boiling water 5 minutes, one 13.5 oz can coconut milk, 1 1/2 cups oat milk, 1/4 cup maple syrup, 1 tsp vanilla, cinnamon, nutmeg, cloves, cardamom, 1/8 tsp salt; chill at least 1 hour); I left out the optional rum or bourbon both sources list
+ok  Minimalist Baker has no cashews in the blender (3 cups nut milk plus a 14 oz can of coconut milk, 4 to 6 tbsp maple syrup, 1/2 tsp cinnamon, 1/4 tsp nutmeg, 1/8 tsp cardamom) and agrees on the maple range, spices and that it is served chilled or gently warmed; its 4-5 day fridge life and 1 month freezer life as ice cubes are used for the keep times
+
+# fresh-guava-nectar
+src Veg Recipes of India | https://www.vegrecipesofindia.com/guava-juice-recipe/
+src That Girl Cooks Healthy | https://thatgirlcookshealthy.com/guava-juice-recipe
+ok  Base follows Veg Recipes of India (4 medium guavas, about 500 g, blended with 1 cup water, strained, thinned with 1 more cup water, 3 tbsp sugar to taste); That Girl Cooks Healthy adds 2 tbsp lime juice to a much larger, thinner batch (8 guavas to 8 cups water, with ginger) and I scaled the lime to 1 tbsp
+ok  Both sources call this guava juice; it is kept thick here (about 1 cup water per 250 g guava) so it reads as a nectar. That Girl Cooks Healthy keeps it up to 5 days in the fridge, Veg Recipes of India says serve right away, so 2 days is a cautious middle
+
+# bandrek-indonesian-ginger-spice-drink
+src Cook Me Indonesian | https://www.cookmeindonesian.com/bandrek-traditional-sundanese-herbal-ginger-drink-vegan/
+src What To Cook Today | https://whattocooktoday.com/bandrek.html
+ok  Base follows Cook Me Indonesian (100 g fresh ginger charred then bruised, 50 g palm sugar plus 1 tbsp sugar, 4 cloves, 5 cm cinnamon, 2 pandan leaves, pinch of salt, boiled with 500 ml water, then 5 minutes)
+ok  What To Cook Today uses 4 cups water for the same 100 g ginger, 4 tbsp palm sugar, 5 cloves, a cinnamon stick, cardamom, lemongrass and pandan, simmered 20 minutes and steeped 15; I took a middle amount of water (3 cups) and sugar (55 g), skipped the cardamom and lemongrass, and used a 15 minute simmer plus 10 minute steep
+ok  Neither source gives a fridge life; 3 days reheated gently is my estimate
+
+# cinderella-mocktail
+src Mindful Mocktail | https://mindfulmocktail.com/cinderella-mocktail/
+src The Live-In Kitchen | https://theliveinkitchen.com/cinderella-mocktail/
+fix Left out the optional dashes of bitters that Mindful Mocktail lists, because bitters are made with alcohol and this book keeps drinks completely alcohol-free
+ok  Both sources use 2 tbsp each of orange, lemon and pineapple juice per glass; I multiplied by four for a pitcher (1/2 cup each)
+ok  Grenadine is 1/2 tsp per glass at Mindful Mocktail and 1 tsp at The Live-In Kitchen, so I used about 3/4 tsp per glass (1 tbsp total); soda is 1/2 cup (Mindful Mocktail) or 5 oz (The Live-In Kitchen) per glass, so I used about 5/8 cup (2 1/2 cups total)
+
+# butterscotch-cream-soda-with-whipped-cream
+src Lil' Luna | https://lilluna.com/butterbeer
+src Taste Better From Scratch | https://tastesbetterfromscratch.com/butterbeer/
+fix Copycat of the Butterbeer drink from the Wizarding World of Harry Potter theme parks. Left out the yellow and brown food colouring that some butterbeer recipes add, since it is not needed for taste
+ok  Base follows Lil' Luna (1/2 cup butterscotch topping and 1/2 tbsp softened butter whisked, then 1 cup cold cream soda stirred in for 2 mugs, topped with whipped cream)
+ok  Taste Better From Scratch makes a butterscotch syrup from caramels and cider and uses 1/4 cup syrup, 1 cup cream soda and whipped cream with 2 tbsp icing sugar per cup of cream, plus vanilla; I split the syrup-to-soda ratio between the two (about 3/4 cup topping for 2 cups soda) and took its icing sugar and vanilla
+
+# virgin-coquito
+src Laylita's Recipes | https://www.laylita.com/recipes/wprm_print/coquito-coconut-eggless-eggnog
+src Food Network | https://www.foodnetwork.com/fnk/recipes/coquito-puerto-rican-coconut-eggnog-9544661
+fix Both sources are made with rum (1 to 2 cups at Laylita's, 3 cups at Food Network); I left it out. Laylita says to omit it or use rum essence, and Food Network replaces it with ice-cold coconut milk and water; I added 3/4 cup cold water so the nog is not too thick. Fridge life cut to 4 days (Food Network says about 1 week), since the alcohol is not there to help keep it
+ok  Base follows Laylita's (250 ml coconut cream, 400 ml coconut milk, about 300 ml condensed milk, 1 tsp each vanilla and cinnamon, 1/4 tsp nutmeg, chilled a few hours); neither source uses raw egg
+ok  Food Network uses a bigger batch (12 oz evaporated milk, 14 oz condensed milk, 14 oz coconut milk, 15 oz cream of coconut) and chills at least 2 hours, matching ours
+
+# warm-maple-milk
+src Savvy Mom | https://www.savvymom.ca/?p=33090
+src Berly's Kitchen | https://www.berlyskitchen.com/cinnamon-maple-steamer/
+ok  Base follows Savvy Mom (5 cups milk, 3 to 4 tbsp maple syrup, 1 tsp vanilla, 1/2 tsp cinnamon or cardamom, warmed until steaming)
+ok  Berly's Kitchen is sweeter (2 tbsp maple syrup, 1 tsp vanilla, 1/2 tsp cinnamon for 1 1/2 cups milk, warmed until steaming but not boiling); I used 5 tbsp for 5 cups, between the two

@@ -88,7 +88,7 @@ mascarpone | 28
 bocconcini | 110 | each=15
 fresh mozzarella|burrata | 110 | each=200
 mozzarella|string cheese|pizza cheese | 111
-parmesan|pecorino|grana padano|asiago|kefalotyri|graviera|kefalograviera | 40
+parmesan|parmigiano|pecorino|grana padano|asiago|kefalotyri|graviera|kefalograviera | 40
 cheddar|colby|mexican-blend cheese|mexican blend cheese|tex-mex cheese|cheese curd|brick cheese | 119
 monterey jack|pepper jack|jack cheese|queso fresco|queso blanco|oaxaca | 34
 ^feta|cotija | 108

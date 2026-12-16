@@ -60,3 +60,19 @@ honey-citrus-mint-tea | keeps 0
 korean-style-banana-milk | keeps 1
 
 mocha-protein-shake | keeps 1 ; ahead 2 @1: Slice and freeze the banana
+
+strawberry-slushie | keeps 0
+
+vegan-cashew-eggnog | keeps 4 ; freezes 1 ; window 1-48h @1-3: Blend and chill the nog
+
+fresh-guava-nectar | keeps 2
+
+bandrek-indonesian-ginger-spice-drink | keeps 3
+
+cinderella-mocktail | keeps 0
+
+butterscotch-cream-soda-with-whipped-cream | keeps 0
+
+virgin-coquito | keeps 4 ; window 2-72h @1-2: Blend and chill
+
+warm-maple-milk | keeps 1

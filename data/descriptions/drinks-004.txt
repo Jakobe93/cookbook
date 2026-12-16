@@ -59,3 +59,19 @@ honey-citrus-mint-tea | A soothing, honey-sweet tea of peach and citrus-mint tea
 korean-style-banana-milk | A pale, lightly sweet banana-flavoured milk like the bottled Korean treat, made with just a ripe banana, milk, water and a touch of maple syrup.
 
 mocha-protein-shake | A thick chocolate-coffee shake with Greek yogurt, frozen banana and a scoop of protein powder. A quick breakfast or post-workout drink.
+
+strawberry-slushie | A thick, icy strawberry slush made in a blender in five minutes. Sweet-tart and bright red, with no syrup or machine needed.
+
+vegan-cashew-eggnog | A thick, creamy holiday nog made with cashews and coconut milk instead of eggs or dairy. Warm it up for a cold evening or serve it chilled.
+
+fresh-guava-nectar | A thick, perfumed pink guava drink, strained smooth and lightly sweetened. Serve it very cold over ice.
+
+bandrek-indonesian-ginger-spice-drink | A warming Sundanese drink of charred ginger, cinnamon and cloves, sweetened with palm sugar. Made for chilly, rainy evenings.
+
+cinderella-mocktail | A pretty, fizzy party drink of orange, lemon and pineapple juice with a rosy hint of grenadine and a ginger ale top. Fully alcohol-free and a hit with kids.
+
+butterscotch-cream-soda-with-whipped-cream | A cold butterscotch cream soda topped with a thick cap of whipped cream, in the style of the Wizarding World butterbeer. No alcohol, despite the name.
+
+virgin-coquito | Puerto Rican coconut holiday drink made without rum or eggs. Creamy, sweet and spiced with cinnamon and nutmeg, served in small glasses.
+
+warm-maple-milk | A mug of hot milk sweetened with Canadian maple syrup, vanilla and a pinch of cinnamon. Soothing for kids on a cold winter night.
