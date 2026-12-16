@@ -40,3 +40,33 @@ cocadas-mexican-coconut-candies | keeps 3 ; freezes 2
 yema-filipino-custard-candies | keeps 7
 
 peanut-butter-eggs | keeps 14 ; freezes 3 ; window 1-24h @1-3: Make and chill the shaped eggs before dipping
+
+earl-grey-cake | keeps 4 ; freezes 3 ; ahead 1 @1-4: Bake the layers and wrap them well
+
+orange-creamsicle-cake | keeps 4 ; freezes 3 ; ahead 1 @1-3: Bake the layers and wrap them well
+
+strawberry-lemonade-cake | keeps 3 ; freezes 2 ; ahead 1 @1-3: Bake the layers and wrap them well
+
+lemon-raspberry-sheet-cake | keeps 4 ; freezes 2 ; ahead 1 @1-3: Bake and cool the cake in its pan, cover
+
+chai-cupcakes | keeps 4 ; freezes 3 ; ahead 1 @1-3: Steep the chai milk and bake the cupcakes
+
+maple-cupcakes | keeps 4 ; freezes 3
+
+mocha-cupcakes | keeps 4 ; freezes 3 ; ahead 1 @1-3: Bake the cupcakes and keep them covered
+
+peanut-butter-blondies | keeps 5 ; freezes 3
+
+caramel-pecan-blondies | keeps 3 ; freezes 3
+
+s-mores-brownies | keeps 3
+
+cookies-and-cream-brownies | keeps 4 ; freezes 3
+
+congo-bars | keeps 5 ; freezes 3
+
+turtle-brownies | keeps 5 ; freezes 2 ; window 4-48h @1-5: Bake and top the brownies, then chill until set
+
+cookie-dough-brownies | keeps 5 ; window 4-48h @1-5: Bake, top and chill the brownies
+
+brown-butter-blondies | keeps 5 ; freezes 3

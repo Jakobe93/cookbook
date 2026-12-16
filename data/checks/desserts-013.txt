@@ -130,3 +130,100 @@ src Sally's Baking Addiction | https://sallysbakingaddiction.com/peanut-butter-e
 src Brown Eyed Baker | https://www.browneyedbaker.com/homemade-peanut-butter-eggs/
 ok  Sally's is the base: 6 tbsp butter, 1 cup creamy peanut butter, 300 g (2 1/2 cups) icing sugar, 339 g chocolate with 1 tsp oil, 1 1/2 tbsp filling per egg for 18 eggs, 1 hour chill then 30 minutes to set, 2 weeks in the fridge
 ok  Brown Eyed Baker melts the filling on the stove and uses only 1 1/4 cups powdered sugar plus 1/4 cup brown sugar for 15 eggs, with the same 1 cup peanut butter and a 30 minute chill; its filling is much softer, so I kept Sally's firmer, easier-to-shape filling
+
+# earl-grey-cake
+src Broma Bakery | https://bromabakery.com/london-fog-cake-with-honey-cream-cheese-frosting/
+src Sugar & Sparrow | https://sugarandsparrow.com/london-fog-cake-recipe/
+ok  Cake and frosting follow Broma Bakery (two 8-inch pans, 350°F, 30 to 35 minutes; 5 Earl Grey bags, 3 steeped in 1 1/3 cups buttermilk and 2 emptied into the batter; 1/2 cup butter plus 1/2 cup oil, 1 1/2 cups sugar, 4 eggs, 2 2/3 cups flour; frosting 3/4 cup butter, 4 oz cream cheese, 4 cups powdered sugar, 2 tbsp honey, orange zest)
+ok  Sugar & Sparrow is an all-butter version (2 1/2 cups cake flour, 1 3/4 cups sugar, 3 eggs, sour cream, 1 cup Earl Grey milk, 350°F, 30 to 35 minutes, 15 servings), which matches the oven, time and tea-in-liquid approach; Broma lists 16 servings
+
+# orange-creamsicle-cake
+src The View from Great Island | https://theviewfromgreatisland.com/orange-creamsicle-cake-recipe/
+src Preppy Kitchen | https://preppykitchen.com/creamsicle-cake/
+ok  Cake and frosting follow The View from Great Island: two 9-inch pans, 2 3/4 cups flour, 1/4 cup cornstarch, 1 cup butter, 1 3/4 cups sugar, 4 eggs, 1 cup buttermilk, 1/3 cup orange juice, 350°F about 35 minutes; frosting 1 cup butter, 6 cups icing sugar, 4 tbsp orange juice, 1 tbsp vanilla, 4 tbsp cream
+ok  Preppy Kitchen is a bigger three-layer version (4 1/2 cups flour, 3 cups sugar, 6 eggs, 2 cups orange juice, 350°F about 30 minutes, orange curd and Italian buttercream); the ratios of sugar to flour, the 350°F oven and the 30 to 35 minute bake agree, and I kept the simpler buttercream of the base source
+
+# strawberry-lemonade-cake
+src Two Peas & Their Pod | https://www.twopeasandtheirpod.com/strawberry-lemonade-cake/comment-page-4/
+src Preppy Kitchen | https://preppykitchen.com/strawberry-lemonade-cake
+ok  Follows Two Peas & Their Pod: two 9-inch pans, 1 cup butter, 1 3/4 cups sugar, 2 tbsp lemon zest, 2 1/2 cups flour, 1 tsp each baking powder and soda, 4 eggs, 1/3 cup lemon juice, 1 cup buttermilk, 350°F 25 to 30 minutes; frosting 1 cup butter, 5 cups icing sugar, 2 tbsp milk, chopped strawberries. The source gives no serving count, so I used Preppy Kitchen's 12
+ok  Preppy Kitchen is a three-layer version (3 cups flour, 2 cups sugar, 1 cup butter, 4 eggs, 1/4 cup lemon juice, 350°F 30 to 35 minutes, cooked strawberry reduction in the buttercream); flour, sugar, butter and egg ratios and the oven agree
+
+# lemon-raspberry-sheet-cake
+src The Noble Pig | https://noblepig.com/lemon-raspberry-frosted-sheet-cake/
+src Scientifically Sweet | https://scientificallysweet.com/lemon-raspberry-sheet-cake/
+ok  Follows The Noble Pig: 9x13 pan, 3 cups flour, 2 tbsp lemon zest, 2 tsp baking powder, 1 3/4 cups sugar, 1 cup butter, 3 eggs, 3/4 cup sour cream, 1/4 cup buttermilk, 3 tbsp lemon juice, 350°F 30 to 40 minutes; frosting of 8 oz cream cheese, 1/2 cup butter, 1 tbsp lemon juice, 2 3/4 cups confectioners' sugar and 1 1/2 cups mashed raspberries with 1/2 cup sugar (I used 250 g cream cheese, the usual Canadian brick)
+ok  Scientifically Sweet is a 16-slice 9x13 with a lighter whipped cream cheese topping (1 2/3 cups flour, 2 eggs, 350°F 22 to 25 minutes, mashed raspberries folded in); the same pan, oven and mashed-raspberry frosting idea agree, the shorter bake is for its thinner batter
+
+# chai-cupcakes
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/2018/09/25/chai-latte-cupcakes/
+src Taste of Home | https://www.tasteofhome.com/recipes/chai-cupcakes/
+ok  Follows Sally's Baking Addiction: 14 cupcakes, 350°F, 20 to 22 minutes; 1 3/4 cups cake flour, 3 1/2 tsp of a 5 1/2 tsp spice mix (2 1/2 tsp cinnamon, 1 1/4 tsp each ginger and cardamom, 1/2 tsp allspice), 1/2 cup butter, 1 cup sugar, 3 egg whites, 1/2 cup sour cream, 1/2 cup chai-steeped milk; frosting 1 1/2 cups butter, 5 1/2 to 6 cups icing sugar, 1/4 cup cream, 2 tsp vanilla
+ok  Sally's lists 2 tsp of the spice mix in the frosting but 1 3/4 tsp in the method; I used 2 tsp, which uses up the 5 1/2 tsp mix exactly. Taste of Home is a plain one-egg version (12 cupcakes, 1 1/2 cups cake flour, 350°F 24 to 28 minutes, 1/2 tsp each of the spices) and agrees on the oven and the cake flour; Sally's shorter time is for 14 smaller cupcakes
+
+# maple-cupcakes
+src Veena Azmanov | https://veenaazmanov.com/maple-cupcakes-with-maple-buttercream-frosting/
+src Alpine Ella | https://alpineella.com/maple-cupcakes/
+ok  Follows Veena Azmanov: 1 1/4 cups flour, 1 tsp baking powder, 1/2 tsp baking soda, 1 egg, 1/2 cup brown sugar, 1/2 cup (120 ml) maple syrup, 1/4 cup oil, 1/4 cup buttermilk, 12 cupcakes; buttercream 8 oz butter, 1/3 cup (80 ml) maple syrup, 4 cups powdered sugar, 1 tbsp vanilla
+ok  Veena bakes at 165°C (325°F) for 18 to 20 minutes and Alpine Ella at 175°C (350°F) for 15 to 18 minutes; I used 175°C (350°F) for 16 to 18 minutes. Alpine Ella is a butter-and-oil version with 1/4 cup syrup and 2 eggs
+fix  Left out the 2 tbsp of raw cornstarch Veena adds to the buttercream, which is not needed for a butter and sugar frosting (Alpine Ella has none); used 1/4 tsp salt in the frosting as a middle between Veena's 1/2 tsp and Alpine Ella's 1/4 tsp
+
+# mocha-cupcakes
+src Brown Eyed Baker | https://www.browneyedbaker.com/mocha-cupcakes-with-espresso-buttercream-frosting/
+src Preppy Kitchen | https://preppykitchen.com/mocha-cupcakes/
+ok  Follows Brown Eyed Baker: 1/2 cup brewed coffee with 1 1/2 tsp espresso powder, 1/2 cup milk, 1 1/3 cups flour, 1/3 cup cocoa, 1 tsp baking powder, 1/2 tsp baking soda, 1/2 cup butter, 1/2 cup each white and brown sugar, 1 egg, 350°F 17 to 20 minutes; frosting 1 cup butter, 2 1/2 cups powdered sugar, 1 1/2 tsp each vanilla and espresso powder
+fix  The source says it makes 16, but 1 1/3 cups of flour with that much liquid fills about 12 liners two-thirds full (Preppy Kitchen's 24-cupcake version uses 3 cups flour), so I wrote 12. Preppy Kitchen is an oil and hot-coffee version (350°F, 20 to 23 minutes, chocolate ganache centres); its page also lists 2 cups butter with a 226 g weight, which I did not use
+
+# peanut-butter-blondies
+src Sally's Baking Addiction | https://www.sallysbakingaddiction.com/peanut-butter-blondies
+src Brown Eyed Baker | https://www.browneyedbaker.com/peanut-butter-blondies-recipe/
+ok  Amounts follow Sally's Baking Addiction (170 g butter, 2 cups brown sugar, 3/4 cup peanut butter, 2 eggs plus 1 yolk, 2 cups flour, 1 tsp baking powder, 1 tsp salt, 1 1/4 cups peanut butter candies, 177°C/350°F, about 30 minutes in a 9x13); Brown Eyed Baker is a smaller batch (1 1/2 cups flour, 2 eggs, 30-35 minutes at 350°F, 9x13) and agrees on temperature, pan, time and the toothpick test
+fix Sally's says 18 large bars and Brown Eyed Baker 24; cut into 20 bars (4 x 5), inside the 16-24 range
+
+# caramel-pecan-blondies
+src Handle the Heat | https://handletheheat.com/caramel-pecan-blondies
+src Bakerita | https://www.bakerita.com/browned-butter-caramel-pecan-chocolate-chip-blondies/
+ok  Follows Handle the Heat exactly (8x8 pan, 227 g butter, 2 cups dark brown sugar, 2 cups flour, 25 soft caramels with 3 tbsp cream and 1 cup pecans, 15 minutes then about 30 minutes at 350°F); I re-fetched its print page and it matches
+ok  Bakerita is a half-size browned butter version in an 8x8 (1 cup flour, 15-20 minutes total) with the same layering of batter, caramel and batter at 350°F, so it only confirms the method and temperature, not the amounts
+fix Handle the Heat says 9 large blondies; cut into 12 smaller pieces because these are very rich
+
+# s-mores-brownies
+src Sugar Spun Run | https://sugarspunrun.com/smores-brownies/
+src Taste of Home | https://www.tasteofhome.com/recipes/s-mores-brownies/print/
+ok  Follows Sugar Spun Run (9x9 pan, 1 1/4 cups sugar, 2 eggs, 1/2 cup each butter, cocoa and flour, 27 halved marshmallows, 7 graham sheets, 350°F for 35-40 minutes, centre over 74°C/165°F); the 172 g of chopped chocolate is the 129 g plus 43 g the source lists in two parts
+ok  Taste of Home is a different style (9x13, 3 eggs, 1 1/4 cups flour, a pre-baked crumb crust, 18-22 minutes at 350°F, mini marshmallows folded in and on top); it agrees on 350°F, graham cracker plus marshmallow plus chocolate, and cooling before cutting
+fix I added no ingredients; I call out marshmallows as "cut side down" so they do not slide, a wording choice of mine, not from the sources
+
+# cookies-and-cream-brownies
+src Live Well Bake Often | https://www.livewellbakeoften.com/oreo-brownies/
+src Dinner at the Zoo | https://www.dinneratthezoo.com/oreo-brownies/
+ok  Follows Live Well Bake Often (8-inch pan, 1/2 cup butter, 85 g semi-sweet chocolate, 1 cup sugar, 2 eggs, 1/2 cup flour, 1/3 cup cocoa, 22 cookies, 350°F, 30-35 minutes)
+ok  Dinner at the Zoo is richer (2 cups chocolate chips, 1/2 cup sugar, 24 cookies, 25-30 minutes at 350°F in an 8 or 9 inch pan); same 350°F, same half-batter-cookies-batter layering and toothpick test, so I kept the longer bake of the base recipe
+
+# congo-bars
+src Brown Eyed Baker | https://www.browneyedbaker.com/congo-bars/
+src I Heart Naptime | https://www.iheartnaptime.net/congo-bars
+ok  Follows Brown Eyed Baker (9x13, 1 1/2 cups flour, 3/4 cup butter, 1 1/2 cups brown sugar, 2 eggs, 1 1/2 cups toasted coconut, 1 cup pecans, 1/2 cup each chip, 350°F, 22-25 minutes)
+ok  I Heart Naptime has a plainer dough (2 1/2 cups flour, 2/3 cup butter, 2 cups brown sugar, 3 eggs, chocolate chips only, no coconut) in a 9x13 at 350°F for 20-25 minutes; it agrees on pan, temperature, time range, baking powder and the soft centre
+fix Brown Eyed Baker says to cut 36 bars; cut 24 instead for a more generous square
+
+# turtle-brownies
+src Preppy Kitchen | https://preppykitchen.com/turtle-brownies/
+src Averie Cooks | https://www.averiecooks.com/the-best-turtle-brownies/
+ok  Follows Preppy Kitchen (8x8, 10 tbsp butter, 1 1/4 cups sugar, 1/2 cup cocoa, 2 eggs, 3/4 cup flour, 1 cup pecans split in two, 1 cup caramel sauce, 1/2 cup chips, 350°F, 22-25 minutes, chill 30-60 minutes)
+ok  Averie Cooks (8x8, melted butter and chopped chocolate, 3/4 cup sugar, caramel and pecans baked as a middle layer) agrees on pan, temperature and the 8x8 size; its topping and bake are different so I kept the topping-on-top method of the base recipe
+fix Preppy Kitchen says "toasted" pecans without saying how; I added toasting on a tray at 175°C (350°F) for 5 to 8 minutes (my wording)
+
+# cookie-dough-brownies
+src Brown Eyed Baker | https://www.browneyedbaker.com/chocolate-chip-cookie-dough-brownies/
+src Spend With Pennies | https://www.spendwithpennies.com/cookie-dough-brownies/
+ok  Follows Brown Eyed Baker (9x13, 350°F on the lowest rack, 30-35 minutes for the brownie; eggless dough of 1 cup butter, 1 cup brown sugar, 1/2 cup sugar, 1/4 cup cream, 1 1/2 cups flour, 1 cup mini chips, chilled about 1 hour); the vegetable oil, cocoa, boiling water and sugar amounts are the source's brownie layer, combined here with the dough amounts where an ingredient appears twice (sugar 2 1/2 + 1/2, flour 1 3/4 + 1 1/2, vanilla 2 + 1, salt 3/4 + 1/2)
+ok  Spend With Pennies is a smaller 9x9 version (1/2 cup butter, 1 1/2 cups sugar, 3/4 cup flour brownie; milk instead of cream; ganache on top) at 350°F for 22-26 minutes; it agrees on temperature, eggless dough and cooling the brownies before topping
+fix Brown Eyed Baker does not heat-treat the flour but Spend With Pennies does; raw flour can carry bacteria, so I heat-treat it to 74°C (165°F), matching Spend With Pennies (350°F for 5 minutes)
+
+# brown-butter-blondies
+src Love and Lemons | https://www.loveandlemons.com/blondie-recipe/
+src RecipeTin Eats | https://www.recipetineats.com/blondies/comment-page-2/
+ok  Follows Love and Lemons (8x8, 3/4 cup butter, 1 1/2 cups brown sugar, 2 eggs plus 1 yolk, 1 tbsp vanilla, 1 1/2 cups flour, 1/2 cup walnuts and 1/2 cup white chocolate chips folded in plus extra on top, 350°F, 28-30 minutes; its header says 40 minutes but its steps say 28 to 30, so I used the steps)
+ok  RecipeTin Eats is a smaller batch in the same 8-inch pan (125 g butter, 1 cup sugar, 1 egg, 1 cup flour, 1 cup white chocolate and 1/2 cup walnuts, 180°C/350°F, about 25 minutes); it agrees on browning the butter 3-4 minutes to nutty golden specks, 350°F, and the soft centre
+fix Love and Lemons uses 1 teaspoon sea salt; RecipeTin Eats uses only 1/4 tsp for 1 cup flour, so I used 1/2 tsp fine salt, between the two

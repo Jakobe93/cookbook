@@ -96,3 +96,27 @@ joojeh-kabab-persian-saffron-chicken-skewers | keeps 3 ; freezes 3 ; window 6-24
 chicken-65 | keeps 2 ; window 1-36h @1: Marinate the chicken
 
 nem-nuong-vietnamese-grilled-pork-skewers | keeps 3 ; freezes 3 ; window 1-24h @1: Marinate the pork
+
+pineapple-jalapeno-salsa | keeps 2 ; window 0-4h @3: Rest or chill the salsa until serving
+
+pomegranate-guacamole | keeps 1
+
+skillet-roasted-corn-salsa | keeps 4
+
+baked-black-bean-and-cheese-taquitos | keeps 3 ; freezes 2 ; ahead 1 @2-3: Make the filling and roll the taquitos, then cover and chill until baking
+
+baked-potato-and-cheese-taquitos | keeps 3 ; freezes 2
+
+sweet-potato-nachos | keeps 1
+
+mushroom-quesadillas | keeps 2
+
+shrimp-quesadilla-wedges | keeps 1
+
+mini-okonomiyaki | keeps 2
+
+mini-korean-vegetable-pancakes-yachaejeon | keeps 2
+
+mini-vegetable-uttapam | keeps 2
+
+banana-split-yogurt-parfaits | keeps 0

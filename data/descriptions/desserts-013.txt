@@ -39,3 +39,33 @@ cocadas-mexican-coconut-candies | Chewy Mexican coconut candies baked until gold
 yema-filipino-custard-candies | Soft, chewy Filipino milk candies made from condensed milk and egg yolks, cooked until thick and rolled in sugar. A sweet little treat for parties.
 
 peanut-butter-eggs | Homemade peanut butter eggs with a sweet, creamy filling and a thin chocolate shell. A classic Easter candy you can make ahead.
+
+earl-grey-cake | A soft, tea-scented layer cake in the style of a London Fog latte, with a honey and orange cream cheese frosting. Pretty enough for a tea party or birthday.
+
+orange-creamsicle-cake | Orange-scented vanilla layers with orange buttercream, like the frozen creamsicle bar in cake form. A cheerful summer birthday cake.
+
+strawberry-lemonade-cake | A tangy lemon cake layered with fresh strawberries and a pink strawberry buttercream, like a glass of strawberry lemonade. Good for summer birthdays and picnics.
+
+lemon-raspberry-sheet-cake | A tender lemon sour cream cake in a 9x13 pan under a tangy raspberry cream cheese frosting. Easy to cut and carry to a party.
+
+chai-cupcakes | Soft vanilla cupcakes flavoured with cinnamon, ginger, cardamom and allspice, with a swirl of spiced buttercream. Tastes like a chai latte.
+
+maple-cupcakes | Tender maple-sweetened cupcakes with a warm spice note, topped with a fluffy maple buttercream. A Canadian favourite for any bake sale.
+
+mocha-cupcakes | Moist chocolate cupcakes made with coffee, topped with a fluffy espresso buttercream. Good with a cup of coffee, of course.
+
+peanut-butter-blondies | Thick, chewy brown sugar blondies with peanut butter in the batter and candy-coated peanut butter pieces folded through. A simple one-bowl bake.
+
+caramel-pecan-blondies | Brown sugar blondies with a gooey layer of caramel and pecans baked into the middle. Rich and chewy, so cut small pieces.
+
+s-mores-brownies | Fudgy chocolate brownies baked over a layer of marshmallows and buttery graham crackers, topped with melted milk chocolate. Tastes like a campfire s'more.
+
+cookies-and-cream-brownies | Fudgy chocolate brownies with a whole layer of chocolate sandwich cookies baked in the middle and crushed cookies on top.
+
+congo-bars | Chewy brown sugar bars loaded with toasted coconut, pecans and two kinds of chocolate chips. A classic bake-sale square.
+
+turtle-brownies | Fudgy brownies topped with a thick layer of caramel, toasted pecans and chocolate chips. Let them set before cutting for clean squares.
+
+cookie-dough-brownies | A deep fudgy brownie base under a thick layer of eggless chocolate chip cookie dough. The flour in the dough is heat-treated so it is safe to eat.
+
+brown-butter-blondies | Chewy butterscotch-flavoured blondies made with nutty brown butter, with walnuts and white chocolate. Browning the butter takes five minutes and makes the flavour.
