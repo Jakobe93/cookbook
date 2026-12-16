@@ -265,3 +265,52 @@ src The Kitchn | https://www.thekitchn.com/oysters-rockefeller-recipe-23279078
 src Taste of Home | https://www.tasteofhome.com/recipes/deb-s-oysters-rockefeller/
 ok  The Kitchn is the base: 12 oysters on rock salt, shallot, garlic, watercress, parsley, 1/4 cup panko, 2 tbsp parmesan, 6 tbsp butter, baked at 450°F for about 5 minutes. Taste of Home bakes at 400°F for 14 to 16 minutes until the oysters are plump, with spinach, bacon and cheddar. I used 425°F and 8 to 10 minutes as the middle so the oysters cook through.
 fix  Left out the 1 tbsp Pernod (The Kitchn) to keep it alcohol-free and added 1 tsp lemon juice in its place. Added "hot all through (74°C)", Health Canada's shellfish temperature; neither source gives one.
+
+# haydari-turkish-thick-yogurt-dip
+src The Mediterranean Dish | https://www.themediterraneandish.com/haydari-turkish-yogurt-dip/
+src Turkeys For Life | https://www.turkeysforlife.com/2014/02/turkish-recipes-meze-yoghurt-haydari-chilli.html
+ok  Base follows The Mediterranean Dish: 450 g (2 cups) thick yogurt-type base, 1 garlic clove, 1 tbsp dill, 1 tsp dried mint, 2 tbsp olive oil, finished with Aleppo pepper; Turkeys For Life uses yoghurt with garlic, dill, dried mint, lemon juice and olive oil, which supplies our 1 tbsp lemon juice
+fix  The Mediterranean Dish uses labneh; we use thick full-fat Greek yogurt (easier to find; if it looks loose, drain it in a sieve 30 minutes first). The 20-minute chill is ours, neither source times a rest
+
+# mirza-ghasemi-persian-smoked-eggplant-dip
+src Cooking With Ayeh | https://cookingwithayeh.com/mirza-ghasemi/
+src Unicorns in the Kitchen | https://www.unicornsinthekitchen.com/mirza-ghasemi-eggplants-tomatoes/
+ok  Base follows Cooking With Ayeh: 700 g eggplant, 350 g Roma tomatoes, 3 eggs, 1 tbsp tomato paste, 2 tbsp olive oil, oven option 180°C (350°F) for 30 to 40 minutes, 15-minute covered simmer; Unicorns in the Kitchen uses 3 eggplants, 4 tomatoes, 3 eggs, 3 tbsp oil and 7 garlic cloves, so we took 5 garlic cloves and 3/4 tsp turmeric (Ayeh 1 tsp, Unicorns 1/2 tsp) as the middle
+fix  Both sources leave the eggs soft or runny; we cook them until completely set (74°C, Health Canada's temperature for egg dishes). Total time is longer than either source because we roast the eggplants in the oven
+
+# spinach-borani-persian-spinach-yogurt-dip
+src Unicorns in the Kitchen | https://www.unicornsinthekitchen.com/?p=1321
+src Food52 | https://food52.com/recipes/3541-yoghurt-spinach-dip-borani-esfanaaj-in-the-persian-manner
+ok  Base follows Unicorns in the Kitchen: spinach wilted dry in a pan with garlic, cooled, mixed with 2 1/2 cups Greek yogurt and 2 cloves garlic; Food52 uses about 340 g spinach with 300 g yogurt, walnuts, mint and olive oil, so we used 225 g spinach with 500 g (2 cups) yogurt as the middle and Food52's walnut and mint topping
+fix  Unicorns uses no oil and mentions the garlic only once; we cook half the garlic in 1 tbsp oil (as Food52 does) and stir the other half in raw. Food52 blanches the spinach, we wilt it in a pan as Unicorns does
+
+# uzbek-samsa-flaky-baked-meat-pastries
+src Oven Tales | https://oventales.com/uzbek-samsa/
+src Myriad Recipes | https://myriadrecipes.com/uzbek-samsa/
+ok  Base follows Oven Tales: 2 cups flour, 1/2 tsp salt, 1 tbsp ghee, 450 g lamb, 3 stacked ghee-brushed sheets rolled into a log chilled 30 minutes, cut into 18 pieces, 190°C (375°F), cumin, mint and garlic; Myriad Recipes uses a yeast dough and about 1 onion per 200 g meat at 190°C for 15 minutes
+fix  Oven Tales uses 3 to 4 cups of chopped onion for 450 g lamb; Myriad uses about 1 onion per 200 g meat, so we used 2 onions as the middle. Oven Tales bakes about 30 minutes and Myriad 15 minutes (smaller pieces), so we bake 25 minutes and require 71°C inside (Health Canada, ground meat); neither source gives a temperature. Water cut to 3/4 cup because Oven Tales says to add it gradually
+fix  Salt is split in two lines (1/2 tsp in the dough, 1 tsp in the filling) for clarity
+
+# arayes-lebanese-meat-stuffed-pita
+src RecipeTin Eats | https://www.recipetineats.com/arayes-lebanese-meat-stuffed-pita
+src Alphafoodie | https://alphafoodie.com/arayes-lebanese-meat-stuffed-pita
+ok  Base follows RecipeTin Eats: 500 g mince, 5 pitas halved into 10 pockets of about 55-60 g filling, 3 tsp each coriander and cumin, 1 1/2 tsp smoked paprika, 3/4 tsp allspice, 1/4 tsp cayenne, 1 1/4 tsp salt, yogurt-tahini sauce; Alphafoodie uses beef with about 1/4 cup per pocket and an oven option at 200°C (400°F) for 15 to 20 minutes, flipping halfway, 71°C inside
+fix  RecipeTin Eats pan-fries 2 to 4 minutes per side; we bake at 200°C as Alphafoodie does, because thick stuffed pitas pan-fried in small batches are slow and we want the meat to reach 71°C (Health Canada, ground meat). Sauce is whisked cold (RecipeTin Eats microwaves it 15 seconds)
+
+# mercimek-koftesi-turkish-red-lentil-kofte
+src The Mediterranean Dish | https://themediterraneandish.com/mercimek-koftesi-turkish-lentil-balls
+src Unicorns in the Kitchen | https://www.unicornsinthekitchen.com/turkish-lentil-meatballs-vegan/
+ok  Base follows The Mediterranean Dish: 3/4 cup red lentils, 3/4 cup fine bulgur, 2 onions, 1 tbsp each tomato and red pepper paste, 4 green onions, parsley, 1 1/2 tsp cumin, 15 minute lentil simmer, bulgur soaked 5 minutes in hot water, shaped into walnut-sized ovals; Unicorns in the Kitchen uses 1 cup lentils to 1 1/2 cups bulgur with about 1/3 cup olive oil, tomato paste and 1 tsp each cumin and Aleppo pepper, chilled before serving
+fix  Salt and black pepper amounts are ours (the base says "to taste"); Unicorns uses 1/2 tsp salt and 1/4 tsp pepper for a larger batch, so we used 1 tsp salt, 1/4 tsp pepper. Red pepper paste is skipped by Unicorns; if you cannot find it, use extra tomato paste with a pinch of chili
+
+# bolani-afghan-potato-stuffed-flatbread
+src Foodtasia | https://foodtasia.com/afghani-bolani-potato-green-onion-stuffed-flatbread/
+src My Diverse Kitchen | https://www.mydiversekitchen.com/recipe/afghani-bolani-boulanee-e-katchaloo-potato-spring-recipe
+ok  Base follows Foodtasia: 500 g flour, 1 tsp salt, 2 tbsp oil, 680 g potatoes, 8 portions rolled to 20 cm rounds, shallow fried 2 to 3 minutes per side; My Diverse Kitchen uses 3 1/2 cups flour, 1 1/2 cups water, 1 tsp each salt, pepper and coriander, 1/3 cup cilantro and 1/2 cup scallions
+fix  Foodtasia gives 1 1/4 cups water per 3 1/2 cups flour and My Diverse Kitchen 1 1/2 cups; we use 1 1/4 cups, adding it gradually. Foodtasia filling has 2 cups each green onion and cilantro, My Diverse Kitchen far less, so we used 1 cup of each. Total oil is 7 tbsp (2 dough, 1 filling, 4 for frying), less than Foodtasia's 8 tbsp frying oil. Potatoes boiled (My Diverse Kitchen) rather than microwaved; dough rest set at 30 minutes (sources: 20 minutes and 1 hour)
+
+# baursak-kazakh-fried-dough-puffs
+src International Cuisine | https://www.internationalcuisine.com/kazakh-baursak/
+src Margarita's International Recipes | https://www.marga.org/food/int/kazakh/baursak.html
+ok  Base follows International Cuisine: 2 cups flour, 1 tbsp yeast, 1/4 cup each milk and water, 1 egg, 1 tbsp butter, 1 tbsp sugar, 1/4 tsp salt, 30 minute rest, tablespoon-sized balls fried until golden; Margarita's uses the same flour, yeast, milk, water, butter, sugar and salt without the egg
+fix  Neither source gives an oil temperature or frying time; we fry at 170°C (340°F) for 2 to 3 minutes per side so the centre cooks through before the outside browns. We also use warm (not cold) liquids to activate the yeast

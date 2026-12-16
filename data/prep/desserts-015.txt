@@ -18,3 +18,19 @@ fried-ice-cream | keeps 0 ; window 4-48h @1-3: Scoop, coat twice and freeze soli
 speculaas | keeps 14 ; freezes 3 ; window 4-72h @1-2: Make the dough and chill
 
 homemade-cream-eggs | keeps 14 ; freezes 3 ; window 4-72h @1-4: Make and chill the eggs, then dip
+
+watermelon-sorbet | keeps 0 ; freezes ; window 6-336h @1-4: Make and freeze the sorbet
+
+coconut-paletas-paletas-de-coco | keeps 0 ; freezes 3 ; window 6-720h @1-4: Make and freeze the pops
+
+chocolate-frozen-yogurt | keeps 0 ; freezes ; window 3-336h @1-4: Make and freeze the frozen yogurt
+
+raspberry-fool | keeps 1 ; window 1-8h @1-4: Make and keep chilled
+
+balsamic-roasted-strawberries | keeps 5
+
+cucumber-lime-paletas-paletas-de-pepino-y-limon | keeps 0 ; freezes 3 ; window 4-720h @1-4: Make and freeze the pops
+
+grilled-nectarines-with-honey-yogurt | keeps 0
+
+pink-grapefruit-sorbet | keeps 0 ; freezes ; window 4-336h @1-4: Make and freeze the sorbet

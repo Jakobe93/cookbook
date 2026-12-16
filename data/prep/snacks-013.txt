@@ -82,3 +82,19 @@ quick-pickled-asparagus | keeps 14 ; window 12-72h @1-4: Pickle and chill before
 southern-fried-oysters | keeps 0 ; window 0-2h @1: Soak the oysters in the fridge
 
 oysters-rockefeller | keeps 0 ; ahead 1 @2-3: Make the crumbs and cooked greens, cool and keep covered in the fridge
+
+haydari-turkish-thick-yogurt-dip | keeps 4 ; ahead 2 @1-3: Mix the dip and keep it covered in the fridge
+
+mirza-ghasemi-persian-smoked-eggplant-dip | keeps 3
+
+spinach-borani-persian-spinach-yogurt-dip | keeps 4 ; ahead 1 @1-3: Make the dip a day ahead, it tastes better
+
+uzbek-samsa-flaky-baked-meat-pastries | keeps 3 ; freezes 3 ; window 1-24h @1-3: Make the dough, layer and chill the log
+
+arayes-lebanese-meat-stuffed-pita | keeps 3 ; freezes 2 ; window 1-24h @1-2: Make and stuff the pitas, cover and chill
+
+mercimek-koftesi-turkish-red-lentil-kofte | keeps 3 ; window 1-24h @1-5: Make and chill the kofte, serve at room temperature
+
+bolani-afghan-potato-stuffed-flatbread | keeps 3 ; freezes 2 ; ahead 1 @1-3: Make the dough and filling and chill
+
+baursak-kazakh-fried-dough-puffs | keeps 2
