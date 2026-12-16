@@ -320,3 +320,52 @@ src Veg Recipes of India | https://www.vegrecipesofindia.com/sooji-halwa-recipe-
 src Ministry of Curry | https://ministryofcurry.com/sheera-sooji-halwa
 ok  Follows Veg Recipes of India (1/2 cup fine suji, 1/3 cup ghee, 1/3 cup sugar, 1 1/4 cups water, 1/2 tsp cardamom, 10 to 12 cashews, 2 tbsp raisins, roast 7 to 8 minutes)
 ok  Ministry of Curry uses 1 cup sooji, 1/2 cup ghee, 2 cups milk plus 1 cup water and 2/3 cup sugar (similar ratios, more liquid), roasted 8 to 10 minutes; chironji and camphor left out as hard to find
+
+# madeleines
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/madeleines.html
+src RecipeTin Eats | https://www.recipetineats.com/madeleines/
+ok  Once Upon a Chef (base): 12 tbsp butter, 1/2 cup plus 2 tbsp flour, 2/3 cup almond flour, 1 1/2 cups icing sugar, 3 eggs, 1 tbsp honey, 1 tsp vanilla, chilled at least 1 hour in the pans, baked at 205°C (400°F) 11 to 13 minutes. RecipeTin Eats has a similar batch of 3 eggs, 135 g butter (about 11 tbsp), baked at 200°C for about 10 minutes after chilling at least 6 hours, so we bake at 200°C.
+ok  Salt kept at 1/4 tsp (the source says heaping 1/4 tsp); RecipeTin Eats uses 1 tsp and commenters found it too salty. Lemon zest and baking powder from RecipeTin Eats are left out to follow the base recipe.
+
+# financiers
+src David Lebovitz | https://www.davidlebovitz.com/brown-pastry-browned-butter-financiers-recipe-french/
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/financiers-19090760
+ok  David Lebovitz (base): 140 g almond flour, 180 g sugar, 45 g flour, 4 egg whites, vanilla, 75 g browned butter, 24 mini muffin tins, about 13 minutes; keeps a week airtight and freezes 2 months. Food Network Kitchen uses 3 whites with 1 cup icing sugar, 1/2 cup almond flour, 1/4 cup cake flour and 8 tbsp browned butter, bakes at 375°F (190°C), and says they are best the day they are made.
+fix David Lebovitz prints 375°F as 180°C, which is a mismatch; 375°F is 190°C and Food Network Kitchen also says 375°F, so we use 190°C (375°F) for about 13 minutes.
+fix Lebovitz starts with 115 g butter and uses 75 g of the browned result; Food Network uses a full 113 g. We brown 100 g and use all of it (about 80 g), between the two, so nothing has to be weighed hot. Kept to 4 days rather than his 7 because Food Network says best the same day.
+
+# sables-bretons
+src Leite's Culinaria | https://leitesculinaria.com/361041/recipes-sables-breton.html
+src Pardon Your French | https://www.pardonyourfrench.com/breton-salted-butter-sables/
+ok  Leite's Culinaria (base): 1/4 cup sugar, 6 tbsp salted butter, 1/4 tsp flaky salt, 1 yolk, 1 tsp vanilla, 1 cup flour, egg wash of 1 egg and 1 tbsp cream or milk, rolled 6 mm thick, cut 5 cm, baked at 190°C (375°F) for 13 to 16 minutes. Pardon Your French has a similar butter to flour ratio (250 g butter to 500 g flour, so a bit richer in flour than ours) and rolls 1.25 cm thick, baked at 180°C for 20 to 25 minutes.
+fix Leite's Culinaria needs no chill, but Pardon Your French chills the dough 1 hour and cut cookies hold their shape better cold, so we chill the cut rounds 15 minutes. Sugar and baking powder differ a lot between sources (David Lebovitz uses 1 cup sugar and 4 tsp baking powder for 1 3/4 cups flour); we follow Leite's and Pardon Your French, which are similar and use no baking powder. Dough keeping 3 days comes from Pardon Your French.
+
+# stollen-german-christmas-fruit-bread
+src Little Sunny Kitchen | https://littlesunnykitchen.com/german-stollen-recipe/
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/christmas-stollen-recipe
+ok  Little Sunny Kitchen (base, one loaf of 12 slices): 2 cups flour, 1 1/4 tsp yeast, 1/2 cup warm milk, 1/4 cup sugar, 6 tbsp butter plus 2 tbsp to brush, 1 egg, 113 g marzipan, fruit soaked at least 2 hours, baked at 180°C (350°F) for 35 to 40 minutes to 88°C (190°F). King Arthur makes three loaves with 420 g flour, 3/4 cup water, 113 g butter, 1 egg, 191 g almond paste and 3 cups fruit, baked at 350°F for 30 to 35 minutes to 190°F; per loaf its ratios are close to ours.
+fix Both sources soak the fruit in rum or juice; we use orange juice only (no alcohol). Little Sunny Kitchen says it keeps about a week without the alcohol, so keeps 7 and freezes 3 months, matching King Arthur's freezer advice.
+
+# brunsviger-danish-brown-sugar-cake
+src Scandi Kitchen | https://www.scandikitchen.co.uk/brunsviger-cake-brunswick-bun/
+src Sunday Baker | https://sundaybaker.co/recipes/brunsviger-danish-coffee-cake/
+ok  Scandi Kitchen (base): 250 ml milk, 40 g sugar, 1 tsp cardamom, 100 g butter, 1 yolk, 350 g flour, 1 tsp salt; topping of 175 g butter, 225 g brown sugar (25 g kept to sprinkle), 4 tbsp corn syrup and 1 tbsp cinnamon in a 35 x 25 cm pan at 200°C (400°F) for 20 to 25 minutes. Sunday Baker uses 240 ml milk, 420 g flour, 85 g butter, 7 g yeast and a 170 g butter, 215 g brown sugar topping at 200°C for 20 to 25 minutes, so the ratios are close.
+fix Scandi Kitchen lists 13 g dry yeast to replace 25 g fresh, which is more than the usual third; Sunday Baker uses 7 g (one packet, 2 1/4 tsp) for 420 g flour, so we use 2 1/4 tsp for 350 g flour.
+
+# baci-di-dama-italian-hazelnut-sandwich-cookies
+src The Mediterranean Dish | https://www.themediterraneandish.com/baci-di-dama-hazelnut-cookies
+src Natasha's Kitchen | https://natashaskitchen.com/italian-cookies-baci-di-dama/
+ok  The Mediterranean Dish (base): 140 g hazelnuts, 85 g icing sugar, 120 g flour, 113 g cold butter, 1 tsp vanilla, 1 tsp lemon zest, 113 g chocolate, baked at 350°F for 8 minutes then 6 more, no chilling, about 48 sandwiches. Natasha's Kitchen has the same cookie-and-chocolate idea but uses 2 cups (240 g) hazelnuts, 2/3 cup granulated sugar, cornstarch and 10 tbsp butter, chills 1 hour, bakes at 325°F for 17 to 18 minutes and makes only about 20 larger sandwiches.
+ok  Sizes and times in the two sources differ, so we kept to the base recipe's tiny 4 to 5 g balls and short bake. Vanilla is used and the optional rum is left out. Keeping and freezing times are not given in the base page; 7 days airtight and 2 months frozen are our estimate.
+
+# grands-peres-au-sirop-d-erable-maple-syrup-dumplings
+src Marchés publics de Montréal | https://www.marchespublics-mtl.com/en/recipes/maple-syrup-dumplings-grands-peres
+src Taste of Home | https://www.tasteofhome.com/recipes/quebec-maple-syrup-dumplings-grands-peres/
+ok  Marchés publics de Montréal (base, serves 6): 2 cups flour, 2 tbsp sugar, 4 tsp baking powder, 1/2 tsp salt, 1/3 cup softened butter, 1 cup milk; 1 3/4 cups maple syrup and 1 3/4 cups water, covered and simmered about 15 minutes without lifting the lid. Taste of Home uses the same dough (3 tbsp butter, plus vanilla) over a sauce of 2 1/2 cups water, 2 cups brown sugar, 1/2 cup butter and 1/2 cup maple syrup, 13 to 15 minutes, until a toothpick comes out clean.
+ok  We use the pure maple syrup sauce of the base for the traditional flavour and the toothpick check from Taste of Home, since the base gives no doneness test. Taste of Home gets 16 dumplings from the same dough; we expect 12 to 16. Our keeping time is an estimate; reheat gently.
+
+# yorkshire-parkin
+src Tesco Real Food | https://www.tesco.com/recipes/en-GB/recipe/yorkshire-parkin
+src Sainsbury's Magazine | https://www.sainsburysmagazine.co.uk/recipes/baking/double-ginger-parkin
+ok  Tesco (base): 250 g butter, 175 g golden syrup, 100 g black treacle, 100 g light muscovado, 100 g oatmeal, 250 g plain flour, 2 tsp bicarbonate of soda, 2 tsp ground ginger, 75 g crystallised ginger, 1 egg, 3 tbsp milk, 23 cm tin at 170°C for about 1 hour; freezes 3 months. Sainsbury's Magazine has a similar mix (175 g butter, 150 g syrup, 100 g treacle, 100 g sugar, 100 g oatmeal, 200 g self-raising flour, 20 cm tin at 160°C for 40 to 45 minutes) and keeps it up to 2 weeks airtight.
+fix Black treacle is hard to find here, so fancy molasses is suggested; quick oats can stand in for medium oatmeal. Another site (Lavender and Lovage) uses only 55 g butter and 200 ml milk, so we compared with Sainsbury's instead, which agrees with Tesco on butter and syrup. Kept for 7 days, shorter than Sainsbury's 14, as a safe middle.

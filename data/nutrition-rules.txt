@@ -110,7 +110,7 @@ almond flour|ground almond|almond meal | 2535
 chickpea flour|gram flour|besan | 4886
 cornstarch|corn starch|potato starch|tapioca starch|tapioca flour|arrowroot | 4419
 cornmeal|polenta|grits|masa harina|semolina | 4418
-rolled oats|quick oats|old-fashioned oats|large-flake oats|quick-cooking oats|steel-cut oats|^oats$|oat flour|scottish oatmeal|pinhead oats | 1413 | ml=0.36
+rolled oats|quick oats|old-fashioned oats|large-flake oats|quick-cooking oats|steel-cut oats|^oats$|oat flour|scottish oatmeal|pinhead oats|medium oatmeal|^oatmeal | 1413 | ml=0.36
 cooked (jasmine |basmati |white |long-grain |short-grain |brown )?rice|day-old rice|leftover rice|^rice, cooked | 4523
 brown rice | 4496
 wild rice | 4450
@@ -495,3 +495,7 @@ fish cake|eomuk|odeng | 3074 | each=40
 yellow cake mix|white cake mix|vanilla cake mix|cake mix | 3750
 powdered milk|milk powder|dry milk | 66
 dried purple corn|dried sorrel|sorrel (hibiscus)|dried hibiscus|hibiscus flower | 0
+marzipan|almond paste | 2540
+candied mixed peel|candied peel|candied orange peel|candied citrus | 4397
+baking spray|cooking spray|nonstick spray | 0
+soft butter|softened butter|melted butter | 118

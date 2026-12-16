@@ -102,3 +102,19 @@ poffertjes | keeps 0
 watalappan | keeps 3
 
 sooji-halwa | keeps 2
+
+madeleines | keeps 1 ; window 1-24h @1-2: Make the batter, fill the pans and chill
+
+financiers | keeps 4 ; freezes 2
+
+sables-bretons | keeps 5 ; ahead 3 @1-3: Make and cut the dough, keep chilled
+
+stollen-german-christmas-fruit-bread | keeps 7 ; freezes 3 ; window 2-24h @1: Soak the fruit
+
+brunsviger-danish-brown-sugar-cake | keeps 2
+
+baci-di-dama-italian-hazelnut-sandwich-cookies | keeps 7 ; freezes 2
+
+grands-peres-au-sirop-d-erable-maple-syrup-dumplings | keeps 2
+
+yorkshire-parkin | keeps 7 ; freezes 3 ; ahead 2 @1-5: Bake, cool and wrap it up so it turns sticky
