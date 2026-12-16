@@ -99,14 +99,14 @@ ok  Pretty Simple Sweet uses 3 tbsp water, 2 1/4 tsp gelatin, 1 cup cream, 1/2 c
 # chocolate-bread-pudding
 src Once Upon a Chef | https://www.onceuponachef.com/recipes/dark-chocolate-bread-pudding-vanilla-ice-cream.html
 src Sally's Baking Addiction | https://sallysbakingaddiction.com/dark-chocolate-bread-pudding
-fix Left out the 2 tbsp bourbon in Once Upon a Chef's custard (it works without; the source offers an alcohol-free version). Added a doneness check of 71°C in the centre because the egg custard bakes inside the bread.
+fix Left out the 2 tbsp bourbon in Once Upon a Chef's custard (it works without; the source offers an alcohol-free version). Added a doneness check of 74°C in the centre because the egg custard bakes inside the bread.
 ok  Once Upon a Chef (base): 2 cups milk, 4 eggs, 4 oz chocolate, 1 cup sugar, 2 tbsp cocoa, 3 tbsp butter, 4 packed cups (255 g) challah, soak 2 hours, bake 45-55 minutes at 165°C (325°F); I used 140 g chocolate and 3/4 cup sugar, between its amounts and Sally's (8 oz chocolate and 1/2 cup sugar for about 3 1/2 cups of milk and cream), Sally's bakes at 177°C and soaks only 30 minutes
 
 # croissant-bread-pudding
 src Little Sunny Kitchen | https://littlesunnykitchen.com/croissant-bread-pudding/
 src The Recipe Critic | https://therecipecritic.com/croissant-bread-pudding/
 fix Little Sunny Kitchen (base) uses 6 eggs, 1 cup each milk and cream, only 1/4 cup sugar and 1 tsp vanilla for 8 cups of croissant; The Recipe Critic uses 8 eggs, 4 cups of liquid and 2 cups sugar for 12 croissants plus a butter sauce, so I used 1/2 cup sugar, 2 tsp vanilla and 1 tsp cinnamon as a middle and left out the sauce
-ok  Bake covered 30 minutes, then uncovered 10 to 15, until the centre reaches 70°C (160°F) (Little Sunny Kitchen); I state 71°C (160°F) to match Health Canada, and The Recipe Critic bakes 45 to 50 minutes at the same 180°C (350°F)
+ok  Bake covered 30 minutes, then uncovered 10 to 15, until the centre reaches 70°C (160°F) (Little Sunny Kitchen); I state 74°C (165°F), Health Canada's temperature for egg dishes, and The Recipe Critic bakes 45 to 50 minutes at the same 180°C (350°F)
 
 # chai-rice-pudding
 src Food52 | https://food52.com/recipes/20863-chai-tea-rice-pudding
@@ -344,3 +344,45 @@ src Natasha's Kitchen | https://natashaskitchen.com/easy-cherry-pineapple-dump-c
 src CopyKat Recipes | https://copykat.com/dump-cake/
 ok  Follows Natasha's Kitchen (21 oz cherry pie filling, 20 oz crushed pineapple with juice, 1 box yellow cake mix, optional nuts, 1/2 cup melted butter, 350°F, 55-60 minutes); CopyKat layers the same and adds 1 cup nuts but uses 325°F and about 1 hour
 fix  Butter raised to 2/3 cup, between Natasha's 1/2 cup and CopyKat's 3/4 cup, because Natasha's commenters report dry powdery patches; the 540 ml cans are the Canadian size close to the 20-21 oz cans in the sources
+
+# bolo-de-bolacha-portuguese-coffee-cookie-cake
+src Food52 | https://food52.com/recipes/2445-cookie-cake-bolo-de-bolacha
+src A Portuguese Affair | https://www.aportugueseaffair.com/bolo-de-bolacha/
+fix Coffee cut to 2 cups: Food52 prints 5 cups, which would drown the cookies, and A Portuguese Affair uses 1 cup for a similar number of cookies; 2 cups is a middle amount for about 75 cookies
+ok  Cookie-and-whipped-cream layering follows Food52 (2 packs Maria cookies, 16 fl oz cream, 8 tbsp sugar, chilled overnight); A Portuguese Affair uses the same dip-and-layer method with a butter-and-sugar cream and about 4 hours of chilling, so I kept the cream version and 4 hours minimum
+ok  A Portuguese Affair's optional raw egg yolks are left out; the Food52 whipped cream needs no eggs. About 400 g is my estimate for 2 packs of Maria cookies
+
+# galatopita-greek-milk-pie
+src Wandercooks | https://www.wandercooks.com/galatopita-greek-milk-pie/
+src Olive Tomato | https://www.olivetomato.com/greek-custard-pie-galatopita/comment-page-1/
+ok  Base recipe is Wandercooks (2 cups milk, 2 eggs plus 1 for the wash, 1/3 cup sugar, 1/3 cup fine semolina, 2 tbsp butter, 180°C, 30 to 40 minutes, 23 cm pan); Olive Tomato per 2 cups of milk uses about 5 tbsp semolina, 1/2 cup sugar and 2 eggs and bakes about 45 minutes at 180°C, so amounts match closely and I kept the less sweet Wandercooks sugar
+fix Neither source gives a doneness temperature; I say bake until the center is at 74°C (Health Canada's temperature for egg dishes) as well as set and golden
+ok  Olive Tomato cooks the custard on the stove before baking; I followed Wandercooks, which thickens the semolina with whisking, adds the eggs off the heat and bakes. Cinnamon is Wandercooks' optional egg wash flavouring
+
+# vanillekipferl-austrian-vanilla-crescents
+src The Daring Gourmet | https://www.daringgourmet.com/vanillekipferl-austrian-vanilla-crescent-cookies/comment-page-9/
+src Saveur | https://www.saveur.com/article/recipes/Vanillekipferl-Vanilla-Crescents
+ok  Base is The Daring Gourmet (2 cups flour, 1 cup butter, about 1 cup ground nuts, 3/4 cup icing sugar plus 1/2 cup for dusting, 1 hour chill, 350°F for 12 to 15 minutes, about 40 cookies); Saveur uses 2 1/2 cups flour, 1 cup butter, 5 oz walnuts, 1 cup icing sugar, 325°F and no chill, which is the same ratio of flour, butter and nuts within a normal range
+fix Vanilla sugar (in The Daring Gourmet) is replaced with 2 teaspoons of vanilla extract, the amount Saveur uses, since vanilla sugar is hard to find here; the optional egg yolks are left out as The Daring Gourmet advises
+ok  Dusting is done twice (warm, then cool), as The Daring Gourmet does; Saveur dusts once. I used 175°C (350°F), The Daring Gourmet's temperature, with Saveur at 160°C (325°F) for a similar time
+
+# aebleskiver-danish-pancake-balls
+src Sunset | https://sunset.com/recipe/danish-pancake-balls-aebleskiver
+src Taste of Home | https://www.tasteofhome.com/recipes/aebleskiver/
+ok  Base is Sunset (1 1/4 cups flour, 3 tbsp sugar, 2 3/4 tsp baking powder, 1/4 tsp cardamom, 1 egg, 1 cup milk, 2 tbsp melted butter in the batter, medium-low heat, about 10 to 12 minutes of turning, skewer comes out clean); Taste of Home uses a buttermilk, baking soda and separated-egg batter at medium heat that makes about 3 dozen
+fix Neither source gives a ball count that matches this batter; I estimated about 16 balls from the batter volume (Sunset gives no yield, Taste of Home's 3 dozen is for a batter more than twice the size)
+ok  Taste of Home fills with peach pieces; I used the jam filling Sunset mentions. Needs an aebleskiver pan (a cake-pop or takoyaki pan works in a pinch)
+
+# makowiec-polish-poppy-seed-roll
+src Polonist | https://www.polonist.com/poppy-seed-roll-makowiec/
+src Polish Your Kitchen | https://www.polishyourkitchen.com/polish-poppyseed-roll-makowiec/
+ok  Base is Polonist (500 g flour, 100 g butter, 100 g sugar, 2 yolks, about 600 g canned poppy seed filling, whipped whites folded in, 180 to 190°C for 40 minutes, 12 servings); Polish Your Kitchen is similar (540 g flour, 150 ml milk, 1 egg plus 2 yolks, 55 g butter, 180°C for 40 to 50 minutes, a second 30 to 45 minute rise) and grinds its own boiled poppy seeds, which I replaced with canned filling as Polonist allows
+fix Yeast cut to one 8 g packet (2 1/4 tsp), since both sources use 12 g or more for 500 g of flour; the longer 90 minute rise makes up for it. Milk set at 140 ml, between Polonist's 120 ml and Polish Your Kitchen's scaled amount, because Polonist's dough is stiff
+ok  I added the second 30 minute rise from Polish Your Kitchen (Polonist bakes right after wrapping). The whites folded into the filling are baked with the roll; both sources use them, and Polish Your Kitchen sprinkles the roll with almonds or orange peel as the glaze topping
+
+# gugelhupf-austrian-yeast-cake
+src Austria.info | https://www.austria.info/en-us/recipes/yeast-gugelhupf/
+src The Daring Gourmet | https://www.daringgourmet.com/wprm_print/traditional-gugelhupf-kugelhopf
+ok  Base is the Austria.info recipe (300 g flour, 100 g sugar, 130 g butter, 3 yolks and 2 whites, about 200 ml milk, 100 g raisins, 180°C for 35 to 40 minutes, 30 to 45 minute rise in the pan); The Daring Gourmet uses a larger 4 cup flour batch with 5 yolks, cream and lard and a longer 2 hour plus 1 hour rise, which agrees on the method of a rich yeast dough in a kugelhopf pan at 175 to 180°C
+fix Raisins are soaked in hot water instead of rum (both sources use rum), and fresh yeast (25 g) is changed to 2 1/4 tsp active dry yeast, the amount The Daring Gourmet uses for 500 g of flour, so 300 g gets a full packet. Vanilla sugar is replaced by 1 teaspoon of vanilla extract
+ok  Pan size is mine (about 1.5 litres) because Austria.info gives none and The Daring Gourmet's 8 to 9 cup pan is for a 4 cup flour batch; serving count of 8 slices is my estimate (Austria.info says 10)

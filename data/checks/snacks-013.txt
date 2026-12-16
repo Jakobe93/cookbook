@@ -212,3 +212,56 @@ src My Fearless Kitchen | https://www.myfearlesskitchen.com/cheeseburger-cups/
 ok  Taste of Home: 1 lb beef, 1/2 cup ketchup, 2 tbsp brown sugar, 1 tbsp mustard, 1 1/2 tsp Worcestershire, two 10.5 oz tubes of large biscuits (10 cups), 400°F for 14 to 16 minutes; I used the same and 15 minutes
 ok  My Fearless Kitchen uses the same sauce amounts, one 12 oz tube of regular biscuits and 1 cup shredded cheddar, 400°F for 15 minutes; I used its 1 cup shredded cheddar instead of Taste of Home's 1/2 cup cubed processed cheese
 fix Added "until no pink is left (71°C)" for the ground beef, since neither source gives a temperature, and the fridge and freezer storage times are my own (neither source gives them)
+
+# salt-and-pepper-squid
+src RecipeTin Eats | https://www.recipetineats.com/crispy-salt-pepper-squid/
+src Omnivore's Cookbook | https://omnivorescookbook.com/salt-and-pepper-squid/
+ok  RecipeTin Eats is the base: 500 g squid tubes, 2/3 cup cornstarch, 1/3 cup flour, 1/2 tsp baking powder, 2/3 cup cold water, chilled 30 minutes, fried at 160°C for 2 to 3 minutes then at 200°C for about 90 seconds. Omnivore's Cookbook uses 1 1/2 lb squid, a flour, cornstarch and cornmeal coating and a single fry at 190 to 200°C for 2 to 3 minutes, so the two agree on a hot, short fry and on salt and white pepper.
+ok  The garlic mayo is RecipeTin Eats' (1/2 cup mayonnaise, 1/2 tsp grated garlic, here one grated clove). I skipped the Shaoxing wine marinade from Omnivore's Cookbook to keep the dish alcohol-free and simple.
+fix  Neither source gives a doneness cue for the squid beyond colour; I added "opaque all the way through" and the hot oil warning. Squid pieces are too small to probe, so no temperature is given.
+
+# clams-casino
+src Tasting Table | https://www.tastingtable.com/642619/elegant-baked-clams-casino-recipe
+src Food Network | https://www.foodnetwork.com/recipes/clams-casino-7550993.amp
+ok  Tasting Table is the base: 12 clams, 170 g (6 oz) bacon, 1/4 cup each red and green pepper, 1 shallot, 1 cup panko, 1/4 cup butter, 2 tbsp parmesan, 1 tbsp Worcestershire, salted-water soak of 30 minutes, broil 5 minutes to open and 5 to 7 minutes to finish. Food Network (Aaron May) uses 16 clams with 4 oz bacon, 1/2 cup breadcrumbs and 1/3 cup parmesan, broiling 6 to 8 minutes to open and 2 to 3 minutes to brown, so the method matches.
+fix  Left out the 2 tbsp dry white wine (Tasting Table) and the 3 oz vermouth (Food Network) to keep it alcohol-free; the lemon juice in the crumbs replaces the acidity. Added "74°C" as the Health Canada temperature for shellfish and "throw away any clam that stays shut"; neither source gives a final temperature. I also dropped the rock salt bed for crumpled foil.
+
+# crab-stuffed-mushrooms
+src Well Plated | https://www.wellplated.com/crab-stuffed-mushrooms/
+src Downshiftology | https://downshiftology.com/recipes/crab-stuffed-mushrooms/
+ok  Well Plated is the base: 16 oz mushrooms, 3 tbsp Greek yogurt, 1 egg yolk, 2 cloves garlic, 1/2 tsp Old Bay, 2 tbsp breadcrumbs, 2 green onions, 1/3 cup cheddar, 1/4 cup parmesan, 8 oz crab, baked at 350°F for 20 to 25 minutes.
+ok  Downshiftology uses 20 mushrooms with 8 oz crab and 4 oz cream cheese baked at 400°F for 20 to 25 minutes; same crab-to-mushroom ratio and bake time as mine. Its recipe card prints 200°F, a typo.
+fix  Added a 74°C check since the filling holds a raw egg yolk and crab; neither source gives a temperature.
+
+# gobi-manchurian
+src Veg Recipes of India | https://www.vegrecipesofindia.com/gobi-manchurian-dry-recipe/
+src Indian Healthy Recipes | https://indianhealthyrecipes.com/gobi-manchurian-recipe/
+ok  Veg Recipes of India is the base: 1 cup flour, 4 tbsp cornstarch, 1 tsp ginger-garlic paste, 1 tsp soy sauce, about 1 cup water, blanched 3 to 4 minutes, pan-fried in 5 to 6 tbsp oil, then tossed in a ginger, garlic, chili, spring onion and capsicum sauce with ketchup, chili sauce, soy sauce and vinegar.
+ok  Indian Healthy Recipes uses a 2:1 flour to cornstarch batter with a slightly looser water ratio, deep-fried, and a similar sauce of garlic, ginger, soy, chili sauce, ketchup and vinegar, so the batter and sauce proportions agree. Neither source gives an oil temperature; I used medium heat and the golden colour as the cue. The 2 tbsp total soy sauce is 1 tbsp in the batter and sauce each (Veg Recipes of India uses 1 tsp in the batter), a small rise to match the spice level.
+
+# baked-fish-nuggets
+src Spend With Pennies | https://www.spendwithpennies.com/baked-fish-bites-caper-dill-mayo/
+src Simply Scratch | https://www.simplyscratch.com/crispy-baked-fish-nuggets/
+ok  Spend With Pennies is the base: 1 lb fish, 1/4 cup flour, 2 eggs, 1 tsp Old Bay, 1 tbsp lemon pepper, panko plus cornflake crumbs, 1 tsp garlic powder, baked at 425°F for 10 minutes (8 to 14 depending on thickness), with a caper dill mayo of pickle, 1 tsp capers and 1/4 cup mayonnaise.
+ok  Simply Scratch also uses 1 lb cod and 2 eggs, baked at 400°F for 10 minutes, but coats with 2 cups of panko; I used 1 cup panko plus 1/2 cup cornflake crumbs as a middle between the sources.
+fix  The base source's 1/2 cup panko plus 1/2 cup cornflake crumbs looked too little to coat 1 lb of fish, so I raised the panko to 1 cup. Added 70°C as Health Canada's fish temperature, which neither source gives. Frozen keeps 2 months is my estimate.
+
+# quick-pickled-asparagus
+src Love & Lemons | https://www.loveandlemons.com/pickled-asparagus/
+src Kitchen Treaty | https://www.kitchentreaty.com/pickled-asparagus/
+ok  Love & Lemons is the base: 1 bunch thin asparagus, 1/2 shallot, garlic, dill, 1 cup white vinegar, 1 cup water, 2 tbsp sugar, 1 tbsp salt, hot brine poured over, chilled overnight, up to 2 weeks in the fridge.
+ok  Kitchen Treaty uses 1 lb asparagus, 1 cup vinegar to 1 1/2 cups water, 1 tbsp each of sugar and salt, 1 tsp peppercorns, boiling brine, at least a day in the fridge and up to 2 weeks on the card (its FAQ says a month). I kept the sharper 1:1 vinegar to water ratio, the 2-week keeping time, and its 1 tsp of peppercorns.
+fix  These are refrigerator pickles, not canned; stated that they must stay chilled. Chill time shortened to 12 hours (overnight) per Love & Lemons rather than Kitchen Treaty's full day.
+
+# southern-fried-oysters
+src Melissa's Southern Style Kitchen | https://www.melissassouthernstylekitchen.com/fried-oysters/
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/fried-oysters/
+ok  Melissa's Southern Style Kitchen is the base: buttermilk, egg and hot sauce soak for 5 to 10 minutes, a cornmeal and flour coating with seasoned salt, pepper, garlic, onion powder and smoked paprika, oil at 350°F, about 2 minutes a side until golden. I scaled her 36 oysters to 24.
+ok  Chili Pepper Madness uses 12 large oysters in 1 cup cornmeal and 1/2 cup cornstarch with oil at 375°F for 3 to 5 minutes, so I used 175°C and 2 to 3 minutes for medium oysters as a middle.
+fix  Added "cooked through (74°C)", Health Canada's temperature for shellfish; neither source gives one, and the soak stays in the fridge. Oysters are fried small, so check one by cutting it open before serving the batch.
+
+# oysters-rockefeller
+src The Kitchn | https://www.thekitchn.com/oysters-rockefeller-recipe-23279078
+src Taste of Home | https://www.tasteofhome.com/recipes/deb-s-oysters-rockefeller/
+ok  The Kitchn is the base: 12 oysters on rock salt, shallot, garlic, watercress, parsley, 1/4 cup panko, 2 tbsp parmesan, 6 tbsp butter, baked at 450°F for about 5 minutes. Taste of Home bakes at 400°F for 14 to 16 minutes until the oysters are plump, with spinach, bacon and cheddar. I used 425°F and 8 to 10 minutes as the middle so the oysters cook through.
+fix  Left out the 1 tbsp Pernod (The Kitchn) to keep it alcohol-free and added 1 tsp lemon juice in its place. Added "hot all through (74°C)", Health Canada's shellfish temperature; neither source gives one.

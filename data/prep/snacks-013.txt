@@ -66,3 +66,19 @@ peanut-butter-banana-quesadillas | keeps 0
 baked-zucchini-tots | keeps 3 ; freezes 3
 
 cheeseburger-biscuit-cups | keeps 3 ; freezes 2
+
+salt-and-pepper-squid | keeps 0 ; ahead 1 @1: Make the garlic mayo
+
+clams-casino | keeps 0 ; ahead 1 @1-4: Prepare the clams and topping, keep covered in the fridge
+
+crab-stuffed-mushrooms | keeps 2 ; ahead 1 @1-3: Stuff the mushrooms, cover and keep in the fridge
+
+gobi-manchurian | keeps 1
+
+baked-fish-nuggets | keeps 2 ; freezes 2
+
+quick-pickled-asparagus | keeps 14 ; window 12-72h @1-4: Pickle and chill before serving
+
+southern-fried-oysters | keeps 0 ; window 0-2h @1: Soak the oysters in the fridge
+
+oysters-rockefeller | keeps 0 ; ahead 1 @2-3: Make the crumbs and cooked greens, cool and keep covered in the fridge

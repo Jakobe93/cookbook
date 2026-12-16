@@ -107,3 +107,15 @@ dutch-apple-cake | A buttery vanilla cake topped with rows of cinnamon sugar app
 chocolate-mayonnaise-cake | A very moist chocolate cake made with mayonnaise in place of eggs and oil. It tastes of chocolate only and keeps well.
 
 cherry-pineapple-dump-cake | Canned cherries and pineapple under a buttery cake mix crust that bakes up crisp on top and jammy beneath. About five minutes of work.
+
+bolo-de-bolacha-portuguese-coffee-cookie-cake | A no-bake Portuguese icebox cake of coffee-dipped Maria cookies layered with sweet whipped cream. It slices like a soft cake after a night in the fridge.
+
+galatopita-greek-milk-pie | A creamy Greek semolina custard baked in a pan with a golden egg-washed top, like a milk pudding you can slice. Lightly sweet and lemony, it is a classic in Greek homes.
+
+vanillekipferl-austrian-vanilla-crescents | Delicate, buttery almond crescents that crumble on the tongue, dusted with plenty of icing sugar. A Christmas cookie in Austria and Germany.
+
+aebleskiver-danish-pancake-balls | Round, puffy Danish pancake balls cooked in a special cast-iron pan and turned with a skewer so they cook through. Dusted with icing sugar, with jam on the side.
+
+makowiec-polish-poppy-seed-roll | A yeast dough rolled around a sweet poppy seed filling, baked until golden and finished with a lemon glaze. A Polish holiday classic served in thick slices.
+
+gugelhupf-austrian-yeast-cake | A tall, ring-shaped Austrian yeast cake studded with raisins and almonds, lighter than a pound cake and best with coffee. Traditional on a Sunday morning table.

@@ -277,7 +277,7 @@ Vanilla ice cream, to serve | 500 ml | F
 - Chocolate custard | 8 | Whisk the milk, sugar and cocoa in a saucepan, add the butter and bring just to a boil, stirring. Off the heat, set aside 1/3 cup (about 55 g) of the chopped chocolate, add the rest with the cinnamon and whisk until smooth.
 - Eggs | 5 | Whisk the eggs, salt and vanilla in a large bowl. Pour in the hot chocolate milk very slowly, whisking constantly so the eggs do not scramble. Stir in the bread cubes.
 - Soak | 120 | Cover and refrigerate at least 2 hours, or overnight, so the bread soaks up the custard.
-- Bake | 50 | Heat the oven to 165°C (325°F) and butter a 2 L (8 x 8 inch) baking dish. Spread in the pudding, scatter the saved chocolate over the top and press half of it in. Bake 45 to 55 minutes, until puffed and set in the middle (the centre reaches 71°C).
+- Bake | 50 | Heat the oven to 165°C (325°F) and butter a 2 L (8 x 8 inch) baking dish. Spread in the pudding, scatter the saved chocolate over the top and press half of it in. Bake 45 to 55 minutes, until puffed and set in the middle (the centre reaches 74°C (165°F)).
 - Rest | 10 | Let cool 10 minutes and serve warm with vanilla ice cream.
 
 # croissant-bread-pudding | 10 | Easy
@@ -294,7 +294,7 @@ Icing sugar, to dust | 1 tbsp | P
 - Cut | 10 | Butter a 9 x 13 inch (3.5 L) baking dish. Cut the croissants into 2.5 cm pieces and spread them in the dish.
 - Custard | 20 | Whisk the eggs, milk, cream, sugar, vanilla, cinnamon and salt, pour it over the croissants and press them down. Leave 20 minutes at room temperature while the oven heats to 180°C (350°F), or cover and refrigerate overnight.
 - Bake covered | 30 | Cover the dish with foil and bake 30 minutes.
-- Bake uncovered | 15 | Uncover and bake 10 to 15 minutes more, until the top is golden and the centre reaches 71°C (160°F) on a thermometer.
+- Bake uncovered | 15 | Uncover and bake 10 to 15 minutes more, until the top is golden and the centre reaches 74°C (165°F) on a thermometer.
 - Rest | 10 | Rest 10 minutes, dust with icing sugar and serve warm or at room temperature.
 
 # chai-rice-pudding | 4 | Easy
@@ -884,3 +884,98 @@ Pecans, chopped | 1/2 cup | P
 - Butter | 3 | Drizzle the melted butter over the whole surface in thin lines so no dry powder is left, patting any dry spots down with the back of a spoon.
 - Bake | 58 | Bake uncovered until the top is golden and the fruit is bubbling at the edges, 55 to 60 minutes.
 - Rest | 15 | Let it cool 15 minutes before scooping warm, with ice cream if you like.
+
+# bolo-de-bolacha-portuguese-coffee-cookie-cake | 10 | Easy
+Maria cookies (plain tea biscuits) | 400 g | P
+Whipping cream (35%) | 2 cup | D
+Sugar | 1/2 cup | P
+Strong coffee (decaf is fine), cooled | 2 cup | P
+- Cream | 10 | Chill the bowl and beaters 30 minutes if you can. Whip the cream with the sugar to stiff peaks and stop there, since more beating turns it grainy. Keep 6 cookies aside for the top.
+- Layer | 25 | Pour the cooled coffee into a wide shallow dish. Dip each cookie for a second or two, just to soften the edges, and lay them in a tight layer (3 rows of 6) on a serving plate. Spread with whipped cream and repeat for 4 cookie layers, ending with a thick layer of cream over the top and sides.
+- Chill | 240 | Cover and refrigerate at least 4 hours or overnight until the cookies have softened into a sliceable cake. Crush the reserved cookies and scatter over the top just before serving.
+
+# galatopita-greek-milk-pie | 6 | Easy
+Whole milk | 2 cup | D
+Sugar | 1/3 cup | P
+Fine semolina | 1/3 cup | P
+Butter | 2 tbsp | D
+Vanilla extract | 2 tsp | P
+Lemon, zested | 1 | V
+Eggs | 3 | D
+Ground cinnamon | 1/2 tsp | P
+Icing sugar, for dusting | 1 tbsp | P
+- Thicken | 8 | Heat the milk, all but 1 teaspoon of the sugar, 1 1/2 teaspoons of the vanilla, the butter and the lemon zest in a saucepan over medium heat. When the butter melts, whisk in the semolina and keep whisking 2 to 3 minutes until it thickens like a porridge. Take it off the heat.
+- Cool | 10 | Let the pot sit 10 minutes. Heat the oven to 180°C (350°F) and line a 23 cm (9 inch) square baking dish with parchment.
+- Eggs | 5 | Whisk the thickened milk smooth, then whisk in 2 of the eggs, one at a time, until no streaks remain. Pour into the dish and level the top.
+- Bake | 35 | Whisk the third egg with the remaining 1/2 teaspoon vanilla, the remaining 1 teaspoon sugar and the cinnamon, and brush it over the top. Bake until the top is golden and the custard is set, with the center at 74°C (165°F). Cover with foil if it browns too fast.
+- Cool | 60 | Cool to room temperature, then chill if you like; it is best cold. Dust with icing sugar and cut into squares.
+
+# vanillekipferl-austrian-vanilla-crescents | 40 | Medium
+All-purpose flour | 2 cup | P
+Butter, softened | 1 cup | D
+Almond flour (ground almonds) | 1 cup | P
+Icing sugar | 1 1/4 cup | P
+Vanilla extract | 2 tsp | P
+Salt | 1/4 tsp | S
+- Dough | 10 | Put the flour, butter, almond flour, 3/4 cup of the icing sugar, vanilla and salt in a bowl and knead until it holds together. The dough is crumbly at first and comes together as the butter warms from your hands. Shape into a log and wrap.
+- Chill | 60 | Chill the dough at least 1 hour, until firm enough to shape.
+- Shape | 15 | Heat the oven to 175°C (350°F) and line two baking sheets with parchment. Work with a third of the dough at a time, keeping the rest cold. Roll pieces about the size of a hazelnut into short sausages, taper the ends lightly and bend into crescents.
+- Bake | 28 | Bake one sheet at a time, in the middle of the oven, 12 to 14 minutes until the edges just turn golden. Keep the tips from getting too thin or they will burn.
+- Dust | 5 | Let the cookies rest 1 minute on the sheet, then sift over some of the remaining icing sugar while they are still warm. Cool completely on a rack and dust again with the rest.
+
+# aebleskiver-danish-pancake-balls | 16 | Medium
+All-purpose flour | 1 1/4 cup | P
+Sugar | 3 tbsp | P
+Baking powder | 2 3/4 tsp | P
+Ground cardamom | 1/4 tsp | P
+Salt | 1/4 tsp | S
+Egg | 1 | D
+Milk | 1 cup | D
+Butter, melted | 4 tbsp | D
+Raspberry jam (optional) | 3 tbsp | P
+Icing sugar, for dusting | 2 tbsp | P
+- Batter | 5 | Whisk the flour, sugar, baking powder, cardamom and salt. In another bowl beat the egg with the milk and 2 tablespoons of the melted butter, then stir into the dry ingredients until just combined.
+- Heat | 5 | Heat an aebleskiver pan (a special pan with round wells) over medium-low heat until a drop of water dances on it. Brush each well with melted butter and fill almost to the top with batter. If using jam, add 1/2 teaspoon to each ball after it has formed a thin crust.
+- Turn | 33 | After about 1 1/2 minutes the bottoms will have a thin crust. Pierce the crust with a wooden skewer and turn each ball a quarter turn so the raw batter flows into the well. Keep turning for 10 to 12 minutes per batch until the balls are evenly browned and set; a skewer in the center should come out clean. Lower the heat if they brown too fast and never leave the hot pan alone. Make 3 batches, buttering the pan between.
+- Serve | 2 | Dust with icing sugar and serve warm, with jam on the side.
+
+# makowiec-polish-poppy-seed-roll | 16 | Hard
+All-purpose flour | 500 g | P
+Active dry yeast | 2 1/4 tsp | P
+Milk | 140 ml | D
+Butter | 100 g | D
+Sugar | 100 g | P
+Eggs, separated | 2 | D
+Salt | 1/4 tsp | S
+Canned poppy seed filling (like Solo) | 600 g | P
+Icing sugar | 1 cup | P
+Lemon juice | 1 tbsp | V
+Poppy seeds | 1 tbsp | P
+Candied orange peel (optional) | 2 tbsp | P
+- Dough | 15 | Warm the milk, butter and sugar in a small pan on low until the butter melts, then cool to lukewarm (about 40°C). Whisk the 2 yolks with the yeast in a large bowl. Add the flour, the salt and the milk mixture and knead about 5 minutes, until smooth and soft.
+- Rise | 90 | Cover and leave in a warm spot (not a heated oven) until doubled, about 1 1/2 hours.
+- Fill | 20 | Whip the 2 egg whites with a pinch of salt to stiff peaks and fold them into the poppy seed filling. Halve the dough and roll each half into a rectangle about 30 x 25 cm, 1 cm thick. Spread with the filling, leaving a border, and roll up tightly from a long side, pinching the seam. Wrap each roll loosely in parchment, leaving about 2 cm of room to rise, and place on a baking sheet.
+- Rise again | 30 | Leave the wrapped rolls in a warm spot for 30 minutes.
+- Bake | 45 | Heat the oven to 180°C (350°F) and bake on the middle rack until firm and deep golden, 40 to 45 minutes.
+- Glaze | 30 | Unwrap and cool completely. Stir the icing sugar with the lemon juice and a few drops of water into a thick glaze, spoon over the rolls, and scatter with poppy seeds and candied peel. Let set, then slice.
+
+# gugelhupf-austrian-yeast-cake | 10 | Medium
+All-purpose flour | 300 g | P
+Active dry yeast | 2 1/4 tsp | P
+Milk, lukewarm | 200 ml | D
+Sugar | 100 g | P
+Butter, softened | 130 g | D
+Eggs, separated (3 yolks, 2 whites used) | 3 | D
+Raisins | 3/4 cup | P
+Vanilla extract | 1 tsp | P
+Lemon, zested | 1 | V
+Salt | pinch | S
+Butter, melted, for the pan | 1 tbsp | D
+Sliced almonds | 1/4 cup | P
+Icing sugar, for dusting | 2 tbsp | P
+- Starter | 20 | Soak the raisins in hot water 15 minutes, then drain. Stir the yeast, 1 teaspoon of the sugar and 4 tablespoons of the flour into 100 ml of the lukewarm milk, cover, and leave in a warm spot until foamy and clearly bigger.
+- Dough | 15 | Beat the butter with the 3 yolks, half of the remaining sugar, the vanilla and lemon zest until creamy. Stir in the rest of the flour, the remaining 100 ml milk and the yeast mixture until you have a smooth, soft dough.
+- Fold | 10 | Whisk 2 of the egg whites with the salt and the rest of the sugar to stiff peaks. Fold them into the dough with the drained raisins. Brush a 1.5 litre (6 cup) gugelhupf or small bundt pan with the melted butter, coat with the almonds and spoon in the dough.
+- Rise | 40 | Cover and leave in a warm spot 30 to 45 minutes until the dough has risen about two thirds of the way up the pan. Heat the oven to 180°C (350°F) toward the end.
+- Bake | 38 | Bake until deep golden and a toothpick comes out clean, 35 to 40 minutes.
+- Cool | 20 | Rest in the pan 10 minutes, turn out onto a rack and cool, then dust with icing sugar.

@@ -108,3 +108,15 @@ dutch-apple-cake | keeps 3 ; freezes 2
 chocolate-mayonnaise-cake | keeps 4 ; freezes 3
 
 cherry-pineapple-dump-cake | keeps 3 ; freezes 2
+
+bolo-de-bolacha-portuguese-coffee-cookie-cake | keeps 3 ; freezes 2 ; window 4-48h @1-3: Make the cake and chill
+
+galatopita-greek-milk-pie | keeps 3 ; window 2-24h @1-5: Make the pie and chill
+
+vanillekipferl-austrian-vanilla-crescents | keeps 14 ; freezes 3 ; window 1-48h @1-2: Make the dough and chill
+
+aebleskiver-danish-pancake-balls | keeps 1
+
+makowiec-polish-poppy-seed-roll | keeps 4 ; freezes 2
+
+gugelhupf-austrian-yeast-cake | keeps 3 ; freezes 2

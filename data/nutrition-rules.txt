@@ -138,7 +138,7 @@ jumbo pasta shell | 4515 | each=12
 lasagna noodle | 4515 | each=20
 spaghetti|linguine|fettuccine|penne|rigatoni|rotini|macaroni|pasta|orzo|ziti|bucatini|pappardelle|tagliatelle|orecchiette|farfalle|fusilli|ditalini|cavatappi|tonnarelli|fideo|pasta shell|^shell | 4515 | ml=0.42 each=10
 panko|breadcrumb|bread crumb|cracker crumb | 4069
-graham cracker crumb|graham crumb|digestive crumb|digestive biscuit|graham cracker|gingersnap|vanilla wafer|ladyfinger|cookie crumb|speculoos | 3826
+graham cracker crumb|graham crumb|digestive crumb|digestive biscuit|graham cracker|gingersnap|vanilla wafer|ladyfinger|cookie crumb|speculoos|maria cookie|maria biscuit|marie biscuit|tea biscuit | 3826
 chocolate cookie crumb|chocolate wafer|chocolate sandwich cookie|oreo | 3819 | ml=0.5
 tortilla chip|corn chip|bags of corn chip | 4127 | each=28
 corn tortilla|taco shell|tostada | 3997 | each=25
@@ -162,7 +162,7 @@ empanada disc|empanada dough round|empanada round | 3970 | each=40
 pie crust|pie dough|pie shell|tart shell|pastry dough | 3970 | each=270
 granola | 1222
 rice cereal|crispy rice|crisp rice|rice krispie | 1265
-corn flakes|cornflakes | 1242
+corn flakes|cornflakes|cornflake crumb|corn flake crumb | 1242
 pretzel | 4394 | ml=0.25 each=10
 cracker|saltine|crispbread|oatcake|papdi|flat puri|puri for | 3862 | ml=0.3 each=4
 falafel | 3339 | each=17
@@ -390,6 +390,7 @@ ketchup|catsup | 2494
 bbq sauce|barbecue sauce | 1017
 hoisin | 4729
 oyster sauce | 4730
+oyster | 3109 | each=15
 fish sauce | 4731
 soy sauce|tamari|coconut aminos|shoyu | 3329
 teriyaki | 997
