@@ -369,3 +369,9 @@ src Tesco Real Food | https://www.tesco.com/recipes/en-GB/recipe/yorkshire-parki
 src Sainsbury's Magazine | https://www.sainsburysmagazine.co.uk/recipes/baking/double-ginger-parkin
 ok  Tesco (base): 250 g butter, 175 g golden syrup, 100 g black treacle, 100 g light muscovado, 100 g oatmeal, 250 g plain flour, 2 tsp bicarbonate of soda, 2 tsp ground ginger, 75 g crystallised ginger, 1 egg, 3 tbsp milk, 23 cm tin at 170°C for about 1 hour; freezes 3 months. Sainsbury's Magazine has a similar mix (175 g butter, 150 g syrup, 100 g treacle, 100 g sugar, 100 g oatmeal, 200 g self-raising flour, 20 cm tin at 160°C for 40 to 45 minutes) and keeps it up to 2 weeks airtight.
 fix Black treacle is hard to find here, so fancy molasses is suggested; quick oats can stand in for medium oatmeal. Another site (Lavender and Lovage) uses only 55 g butter and 200 ml milk, so we compared with Sainsbury's instead, which agrees with Tesco on butter and syrup. Kept for 7 days, shorter than Sainsbury's 14, as a safe middle.
+
+# gajar-halwa-carrot-halwa
+src Veg Recipes of India | https://www.vegrecipesofindia.com/gajar-halwa-recipe-gajar-ka-halwa/
+src Swasthi's Recipes | https://www.indianhealthyrecipes.com/gajar-ka-halwa-recipe-carrot-halwa/
+ok  Amounts follow Veg Recipes of India (about 650 g carrots, 4 cups whole milk, 4 tbsp ghee, 1/2 to 1 tsp cardamom, cashews, almonds and 2 tbsp golden raisins; milk reduced by about 75%, then ghee, sugar and cardamom, cooked until thick with ghee releasing from the sides). Saffron left out as optional.
+ok  Swasthi's uses 500 g carrots, 2 cups milk, 1/2 cup plus 2 tbsp sugar and 2 tbsp ghee, with the same milk-then-sugar-then-ghee order and a moist, not dry, finish. Sugar set at 3/4 cup (about 150 g), between Veg Recipes' 180 to 190 g and Swasthi's proportionally lower amount. Neither gives a minute count for the milk reduction, so 35 minutes plus 15 is an estimate; go by the texture described.

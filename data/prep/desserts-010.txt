@@ -118,3 +118,5 @@ baci-di-dama-italian-hazelnut-sandwich-cookies | keeps 7 ; freezes 2
 grands-peres-au-sirop-d-erable-maple-syrup-dumplings | keeps 2
 
 yorkshire-parkin | keeps 7 ; freezes 3 ; ahead 2 @1-5: Bake, cool and wrap it up so it turns sticky
+
+gajar-halwa-carrot-halwa | keeps 4 ; ahead 2 @1-4: Make the halwa and refrigerate

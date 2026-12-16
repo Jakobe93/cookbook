@@ -1,0 +1,14 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+besan-ladoo | keeps 14 ; ahead 3 @1-5: Make the ladoo and keep airtight
+
+rasmalai | keeps 3 ; window 4-48h @1-6: Make the rasmalai and chill
+
+quesillo-venezuelan-caramel-flan | keeps 4 ; window 5-48h @1-5: Make the quesillo and chill
+
+guava-and-cream-cheese-pastelitos | keeps 2
+
+arroz-con-leche-mexican-rice-pudding | keeps 5
+
+capirotada-mexican-bread-pudding | keeps 4 ; ahead 1 @1-2: Make the syrup and toast the bread
+
+sheer-khurma-vermicelli-and-date-pudding | keeps 4

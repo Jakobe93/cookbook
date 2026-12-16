@@ -1,0 +1,46 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# besan-ladoo
+src Swasthi's Recipes | https://www.indianhealthyrecipes.com/besan-ladoo-recipe/
+src Veg Recipes of India | https://www.vegrecipesofindia.com/besan-ladoo-recipe-easy-besan-ladoos/
+ok  Follows Swasthi's (2 cups besan, 1/2 cup ghee, cashews fried in ghee first, besan roasted dry then with the remaining ghee on low, sugar mixed in once warm, 16 ladoo). Her powdered sugar is 200 g and cardamom 2/3 tsp.
+ok  Veg Recipes of India uses 2 cups besan, 1/2 cup (125 g) ghee, 175 g powdered sugar, 1 tsp cardamom and roasts 10 to 12 minutes dry then 12 to 15 with ghee, then adds sugar hot; I used 175 g sugar, 3/4 tsp cardamom and a cool-to-warm step as Swasthi does. Total roasting time (about 28 minutes) sits between the two sources.
+ok  Raisins from Veg Recipes left out as optional. Icing sugar used in place of finely ground sugar.
+
+# rasmalai
+src Swasthi's Recipes | https://www.indianhealthyrecipes.com/rasmalai-recipe/
+src Veg Recipes of India | https://www.vegrecipesofindia.com/rasmalai-recipe/
+ok  Follows Swasthi's from-scratch version (5 cups milk curdled with lemon juice or vinegar, hung 45 to 60 minutes, 12 discs, syrup of 1 cup sugar to 3 1/2 cups water, boiled covered 9 to 10 minutes then rested 20 minutes, 3 cups milk reduced to half with 1/2 cup sugar and saffron for the rabri).
+ok  Veg Recipes of India uses 1 litre milk reduced to half in 20 to 25 minutes with about 4 to 5 tbsp sugar, cardamom, saffron and nuts, then simmers squeezed rasgulla in it; it relies on ready-made rasgulla, so I used it to check the milk reduction and the time, and the keeping time of 2 to 3 days. Rose water left out as optional.
+ok  Swasthi gives lemon juice as 1 to 2 tbsp, used 2 tbsp; she also soaks the discs in the milk 3 to 4 hours. Flagged as the hardest recipe in the batch because chenna that will not curdle or discs that crack need a retry.
+
+# quesillo-venezuelan-caramel-flan
+src Laylita's Recipes | https://www.laylita.com/recipes/quesillo-venezuelan-flan/
+src Baked Bree | https://bakedbree.com/quesillo-recipe
+ok  Follows Laylita's (1 cup sugar caramel, 5 eggs, one 14 oz can condensed milk, vanilla, 20 cm pan covered with foil, water bath, toothpick test, cool then chill).
+ok  Baked Bree uses 1/4 cup water for the caramel and 1 cup milk, bakes 75 minutes at 175°C; Laylita uses 1/2 cup water, 1 1/2 cups milk and bakes about 1 hour at 180°C. I used the middle: 1/3 cup water, 1 1/4 cups milk, 175°C for about 70 minutes.
+fix Both sources add 1 tsp or 1 tbsp of rum or brandy; left out because it is not needed. Vanilla set at 2 tsp between 1 tsp and 1 tbsp. Baked until set rather than to a temperature, as both sources do.
+
+# guava-and-cream-cheese-pastelitos
+src Preppy Kitchen | https://preppykitchen.com/pastelitos-de-guayaba/
+src A Sassy Spoon | https://asassyspoon.com/pastelitos-de-guayaba/
+ok  Follows Preppy Kitchen (8 oz cream cheese with 1/3 cup icing sugar, 2 tsp vanilla, salt, 6 oz guava paste, two puff pastry sheets cut in 9 squares each, egg wash and turbinado sugar, 400°F for about 15 minutes, 9 pastries).
+ok  A Sassy Spoon bakes 400°F for 20 to 25 minutes with plain sliced cream cheese and 14 oz guava paste. I used 18 to 20 minutes, between the two, and the lighter 170 g of guava paste of Preppy Kitchen. Unsure of the exact paste weight in Canadian shops; blocks are often 400 g, so cut a smaller piece.
+
+# arroz-con-leche-mexican-rice-pudding
+src I Heart Naptime | https://www.iheartnaptime.net/arroz-con-leche
+src Mexican Food Journal | https://mexicanfoodjournal.com/arroz-con-leche/
+ok  Follows I Heart Naptime (1 cup rice, 3 cups water, 2 to 3 cinnamon sticks, 2 cups whole milk, one 12 oz can each of evaporated and condensed milk, 1/2 tsp vanilla, about 15 minutes for the rice, 25 to 30 minutes simmer, 15 minutes rest, serves 8).
+ok  Mexican Food Journal uses 3/4 cup rice, 2 cups milk, 1/3 cup sugar, butter and a cinnamon-infused milk for 4 servings; its ratio of rice to total liquid is similar to ours and it confirms the creamy, not dry, finish and raisins as optional. Unsure: Canadian cans are 354 ml evaporated and 300 ml condensed, slightly smaller than 12 oz, so the pudding may be a touch thicker.
+
+# capirotada-mexican-bread-pudding
+src Preppy Kitchen | https://preppykitchen.com/capirotada
+src Muy Bueno | https://muybuenoblog.com/capirotada-mexican-bread-pudding/comment-page-1/
+ok  Follows Preppy Kitchen (4 bolillos, 1 1/2 cups brown sugar, 3 cinnamon sticks, 8 cloves, 6 tbsp butter on the bread and 2 tbsp for the dish, 1 1/2 cups Colby Jack, 1 cup almonds, 1/2 cup raisins, syrup cooled about 2 hours, bread toasted 5 minutes per side, bake covered then uncovered).
+ok  Muy Bueno uses 4 1/2 cups water, 20 minutes simmering, 3 cups cheese, no almonds and bakes 350°F for 40 minutes covered then 10 to 15 uncovered; Preppy uses 3 1/2 cups water, 5 minutes and 400°F for 25 plus 10. I used 4 cups water, 15 minutes, and the middle temperature of 190°C (375°F) with 30 plus 10 to 15 minutes. Toast times are 3 minutes per side at 350°F (Muy Bueno) or 5 at 400°F (Preppy), so 5 at 375°F.
+ok  Muy Bueno notes it is unclear whether the dish is 8 x 10 1/2 or 9 x 13 inch, Preppy gives 8 inch square or 2 quarts; I used the smaller 8 inch (20 cm) dish since 16 slices fit when layered.
+
+# sheer-khurma-vermicelli-and-date-pudding
+src Veg Recipes of India | https://www.vegrecipesofindia.com/sheer-khurma-recipe-sheer-korma-recipe/
+src The Kitchn | https://www.thekitchn.com/recipe-nani-s-sheer-khurma-231745
+ok  Follows Veg Recipes of India (1 cup, about 40 g, vermicelli, 3 tbsp ghee, 100 g dates, nuts and raisins, 1 litre milk, 4 tbsp sugar, 1 tsp cardamom, saffron, vermicelli cooked 8 to 10 minutes in the milk). Chironji and rose water left out as optional.
+ok  The Kitchn (Nani's) uses 2 1/2 cups milk plus 3/4 cup evaporated milk, 1/4 cup sugar, 3 tbsp vermicelli, toasted in ghee, and serves it thin, like a milky drink, in small glasses; it confirms a thin pudding that thickens as it sits, so loosen with hot milk if needed. Its sugar is about 1/4 cup for a much smaller amount of milk, so I kept Veg Recipes' 4 tbsp since the dates and raisins add sweetness.
