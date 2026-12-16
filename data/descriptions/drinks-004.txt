@@ -75,3 +75,19 @@ butterscotch-cream-soda-with-whipped-cream | A cold butterscotch cream soda topp
 virgin-coquito | Puerto Rican coconut holiday drink made without rum or eggs. Creamy, sweet and spiced with cinnamon and nutmeg, served in small glasses.
 
 warm-maple-milk | A mug of hot milk sweetened with Canadian maple syrup, vanilla and a pinch of cinnamon. Soothing for kids on a cold winter night.
+
+peanut-butter-banana-smoothie | A thick, creamy smoothie that tastes like a peanut butter and banana sandwich in a glass. Frozen bananas make it cold without ice.
+
+pistachio-milkshake | A thick, cold shake made from pistachio ice cream and milk, topped with crunchy chopped pistachios.
+
+gingerbread-latte | A cozy holiday latte with ginger, cinnamon, nutmeg and molasses, sweetened with a little maple syrup.
+
+maple-cinnamon-latte | A warm latte sweetened with Canadian maple syrup, with vanilla and a hint of cinnamon.
+
+earl-grey-iced-tea | Floral, citrusy bergamot tea chilled and lightly sweetened with honey, served over ice with lemon.
+
+blackberry-lemonade | Sweet-tart lemonade stirred with seedless blackberry purée for a deep purple, fruity pitcher.
+
+chocolate-banana-smoothie | A thick, chocolatey smoothie made with frozen banana, cocoa and a little honey. It tastes like a milkshake.
+
+strawberry-kiwi-smoothie | A bright green-pink smoothie of sweet strawberries and tangy kiwi, made creamy with a little Greek yogurt.
