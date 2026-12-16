@@ -108,3 +108,52 @@ src RecipeTin Eats | https://recipetineats.com/magic-3-layer-custard-cake/
 src White On Rice Couple | https://whiteonricecouple.com/magic-custard-cake/
 ok  Follows RecipeTin Eats (4 eggs, 3/4 cup/150 g sugar, 1 tsp vanilla, 1/2 cup butter, 3/4 cup flour, 2 cups lukewarm milk, 8-inch tin, 160°C/325°F, 40-50 minutes, whites folded in thirds); White On Rice Couple uses 150 g powdered sugar, a little water and bakes 45-60 minutes in an 8x8 dish at 160°C
 fix Added the 74°C centre check for the egg custard layer, which neither source gives. Chilling is not required by either source, only cooling before cutting; we cool about 1 hour, and the cake keeps 3 days covered in the fridge
+
+# persimmon-pudding
+src Taste of Home | https://www.tasteofhome.com/recipes/indiana-persimmon-pudding
+src Mashed | https://mashed.com/634228/old-fashioned-persimmon-pudding-recipe
+ok  Base is Taste of Home (1 1/2 cups flour, 1 cup each white and brown sugar, 1 tsp each baking powder and soda, 2 cups persimmon pulp, 1 1/2 cups buttermilk, 3 eggs, 1/4 cup butter, 13 x 9 pan at 325°F, 40 to 45 minutes until it pulls from the sides and is firm in the centre)
+ok  Mashed uses 2 cups flour, 1 1/2 cups sugar, 2 eggs and 2 1/2 cups milk at 325°F for 50 to 60 minutes; since it is a wetter batter, ours is baked 45 to 50 minutes, between the two. Taste of Home's 1 tsp maple flavouring is replaced by 1 tbsp maple syrup, which that page lists as the alternative; its 24 small pieces are cut as 12 generous squares
+
+# poached-quince
+src Adamant Kitchen | https://adamantkitchen.com/poached-quince/
+src A Beautiful Plate | https://www.abeautifulplate.com/simple-poached-quince/
+ok  Base is Adamant Kitchen (900 g quince, peeled, cored and quartered; vanilla, lemon and orange zest; simmered 30 to 40 minutes; cooled in the syrup; keeps a week in the fridge in its syrup)
+ok  Adamant uses 2 cups sugar in 5 cups water; A Beautiful Plate poaches thin unpeeled slices in 3 cups water with 1/2 cup honey plus 1/4 cup sugar for 15 to 25 minutes. Ours is the middle (1 cup sugar in 4 cups water), uses vanilla extract (A Beautiful Plate's 2 tsp) in place of a vanilla bean, and adds a cinnamon stick from A Beautiful Plate; honey left out to keep it vegan
+
+# nectarine-almond-cake
+src Country Crock | https://www.countrycrock.com/recipe/nectarine-almond-cake-214935
+src Sense & Edibility | https://senseandedibility.com/?p=4403
+ok  Base is Country Crock (1 1/2 cups flour, 2 tsp baking powder, 1/2 cup plus 1 tbsp butter, 3/4 cup sugar, 2 eggs, 2 tsp vanilla, 1/2 tsp almond extract, 1/2 cup milk, 2 nectarines, 8 x 8 inch pan at 350°F for 45 to 50 minutes); real butter replaces the plant butter and any milk works; the 1 tsp topping sugar is part of the 3/4 cup
+ok  Sense & Edibility's nectarine almond coffee cake is a bigger 9 x 13 pan (2 cups flour, 3 nectarines, 1 1/2 tsp baking powder, 55 to 60 minutes at 350°F), which fits the same ratio of about 1 nectarine per 3/4 cup flour and the clean toothpick test; Country Crock's 12 servings are cut as 9 squares
+
+# passion-fruit-tart
+src Sugar Salt Magic | https://www.sugarsaltmagic.com/passionfruit-tart/
+src Irish Times | https://www.irishtimes.com/life-and-style/food-and-drink/recipes/passion-fruit-tart-1.3747678
+ok  Base is Sugar Salt Magic (pâte sucrée of 100 g butter, 40 g icing sugar, 1 egg and 225 g flour; filling of 200 g sugar, 2/3 cup pulp, 2 eggs plus 2 yolks, 1/2 lemon's zest, 150 g butter, 2/3 cup cream and 1 more egg; blind bake 180°C for 15 plus 7 minutes, filled tart baked at 160°C for 30 to 35 minutes until a slight wobble); our 1 3/4 cups flour is its 225 g
+ok  Irish Times bakes a simpler egg, cream, sugar and passion fruit custard (125 g sugar, 4 eggs, 125 g cream, 100 ml purée plus lemon) at 170°C for 20 to 25 minutes until just set, which fits our bake and the cream-to-eggs ratio
+fix  Added "the centre should reach 74°C", Health Canada's temperature for egg dishes, since neither source gives a temperature for the baked custard
+
+# broiled-brown-sugar-grapefruit
+src Self Proclaimed Foodie | https://selfproclaimedfoodie.com/baked-grapefruit/
+src Food Network | https://www.foodnetwork.com/recipes/bobby-flay/brown-sugar-spiced-grapefruit-recipe-2109849.amp
+ok  Base is Self Proclaimed Foodie (1 large grapefruit halved, 1 tbsp brown sugar per half, broiled about 5 minutes until the sugar melts and bubbles, serves 2)
+ok  Food Network (Bobby Flay) uses 1/4 cup brown sugar with 1/4 tsp each cinnamon and ginger for 2 large grapefruit, rack 4 inches from the broiler, about 3 minutes until lightly golden; ours matches its 1/4 cup sugar for 2 grapefruit with the cinnamon (ginger left out), broiled 3 to 5 minutes
+
+# pomegranate-granita
+src Chatelaine | https://chatelaine.com/recipe/desserts/pomegranate-granita-recipe/
+src Sunset | https://www.sunset.com/recipe/pomegranate-granita
+ok  Base is Chatelaine (2 cups pomegranate juice, 1/4 cup lemon juice, 8 x 8 inch glass dish, frozen at least 4 hours, left 10 minutes at room temperature and scraped, topped with seeds; its optional orange flower water is left out)
+ok  Sunset also uses 2 cups pomegranate juice with 1/4 cup sugar and a little citrus, frozen 3 to 4 hours; sweetened juice needs no sugar so ours makes the sugar optional (2 tbsp), a smaller amount than Sunset's 1/4 cup
+
+# kiwi-lime-popsicles
+src Farmhouse on Boone | https://www.farmhouseonboone.com/wprm_print/kiwi-lime-popsicles
+src Food Hero | https://www.foodhero.org/recipes/kiwi-popsicles
+ok  Base is Farmhouse on Boone (6 kiwis, juice of 1 lime, 2 cups plain full-fat yogurt, 1/4 cup honey, blended smooth, 8 servings, frozen 3 to 6 hours until solid)
+ok  Food Hero also gets 8 pops, from 4 kiwi and 1 3/4 cups fruit juice, frozen 3 to 4 hours until firm; ours uses 4 hours, the overlap of both
+
+# roasted-fig-and-mascarpone-tart
+src Feasting at Home | https://www.feastingathome.com/roasted-fig-tart-with-honey-and-mascarpone
+src Culinary Ginger | https://culinaryginger.com/fresh-fig-and-ricotta-dessert-tart/
+ok  Base is Feasting at Home (1/2 cup butter, 3 tbsp sugar, 1 cup flour, 1 yolk crust blind baked at 350°F for 30 to 40 minutes plus 5; 8 figs broiled 5 minutes with brown sugar and rosemary; 8 oz mascarpone, 4 oz goat cheese, 1/3 cup Greek yogurt, 1/2 tsp vanilla, 2 to 3 tbsp honey; chilled at least 1 hour; keeps 2 to 3 days)
+ok  Culinary Ginger uses a puff pastry base with 1 1/2 cups ricotta, 1 1/2 tbsp honey and 7 to 10 sliced figs, assembled just before serving because leftovers go soggy; this agrees on the fig count and soft cheese filling, so the tart is best eaten within 2 days

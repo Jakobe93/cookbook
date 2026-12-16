@@ -507,3 +507,5 @@ instant (french )?vanilla pudding mix|pudding mix|instant pudding | 4419 | use=1
 milk of choice|milk or non-dairy | 61
 margarine|vegan butter|plant butter|dairy-free butter | 118
 khoya|mawa|khoa | 66 | use=0.6
+persimmon | 1653 | each=170
+quince | 1675 | each=250
