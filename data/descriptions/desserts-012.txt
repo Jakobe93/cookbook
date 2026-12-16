@@ -97,3 +97,19 @@ cheese-blintzes-with-blueberry-sauce | Thin crepes wrapped around a sweet farmer
 raspberry-linzer-bars | Buttery lemon-brown sugar crumb bars with a layer of raspberry filling, drizzled with almond glaze. The bar version of the Linzer cookie.
 
 italian-rainbow-cookies | Three thin almond cake layers in red, white and green, sandwiched with apricot jam and covered in dark chocolate. The Italian-American bakery classic, pressed overnight.
+
+chai-spice-cookies | Soft sugar cookies rolled in a warm blend of cinnamon, ginger, cardamom and cloves, like a cup of chai in cookie form.
+
+orange-cardamom-shortbread | Buttery shortbread wedges scented with orange zest and cardamom and finished with a thin shine of marmalade.
+
+oatmeal-lace-cookies | Thin, crisp, caramelly oat cookies with lacy holes, drizzled with dark chocolate.
+
+maple-walnut-cookies | Soft maple cookies with a sugary crunch outside, each topped with a walnut half.
+
+coconut-lime-bars | Tangy lime curd bars on a coconut shortbread crust, finished with a cloud of coconut whipped cream.
+
+salted-honey-walnut-bars | Chewy honey and walnut caramel on a buttery shortbread crust, drizzled with dark chocolate and a pinch of flaky salt.
+
+lemon-lavender-shortbread-bars | Buttery lavender-lemon shortbread under a creamy honey lemon custard.
+
+raspberry-almond-bars | Buttery almond shortbread layered with raspberry jam and a crumb topping.
