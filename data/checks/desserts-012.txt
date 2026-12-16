@@ -59,3 +59,52 @@ src Crayons & Cravings | https://crayonsandcravings.com/birds-nest-cookies/
 src Six Sisters' Stuff | https://www.sixsistersstuff.com/recipe/butterscotch-bird-nest-treats-with-chow-mein-noodles/
 ok  Follows Crayons & Cravings (12 oz chow mein noodles, 11 oz milk chocolate chips, 11.5 oz butterscotch chips, 22 nests with 3 eggs each, set 10-15 minutes, stored airtight at room temperature up to a week); Six Sisters' Stuff uses 12 oz of each of noodles, butterscotch and white chocolate chips, makes 12 larger nests with 36 eggs and chills them
 ok  Kept at room temperature as the first source advises (it warns the fridge can make chocolate bloom)
+
+# skillet-chocolate-chip-cookie
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/chocolate-chip-skillet-cookie/
+src Preppy Kitchen | https://preppykitchen.com/skillet-cookie/
+ok  Amounts follow Tastes Better From Scratch (12 tbsp melted butter, 1 cup brown and 1/2 cup white sugar, 1 egg plus 1 yolk, 2 tsp vanilla, 2 cups plus 2 tbsp flour, 1/2 tsp each baking soda and salt, 1 1/2 cups chips; 165°C/325°F, 28-35 minutes); flour rounded to 2 cups
+ok  Preppy Kitchen bakes a smaller dough (10 tbsp softened butter, 1 egg, 1/2 cup of each sugar) at 175°C/350°F for 22-25 minutes in a 10-inch skillet; both stress pulling it when the top is lightly golden, so we kept the lower oven and a 28-32 minute window
+
+# no-bake-cornflake-peanut-butter-cookies
+src Live Well Bake Often | https://www.livewellbakeoften.com/cornflake-cookies/
+src Southern Bite | https://southernbite.com/easy-cornflake-cookies/
+ok  Follows Live Well Bake Often (1/2 cup each white and brown sugar, 1 cup light corn syrup, 1 cup peanut butter, 1 tsp vanilla, 6 cups corn flakes; boil, stir in peanut butter, set 20-30 minutes); Southern Bite uses 1 cup sugar and also stops cooking the moment the syrup bubbles
+fix Salt set at 1/4 tsp, between Live Well Bake Often (1/8 tsp) and Southern Bite (1 tsp); the cookies make about 30 at 2 tablespoons, Southern Bite says 18 larger ones
+
+# edible-cookie-dough
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/edible-cookie-dough.html
+src Live Well Bake Often | https://www.livewellbakeoften.com/edible-cookie-dough/
+ok  Follows Once Upon a Chef (1 cup flour, 1/2 cup butter, 1/2 cup confectioners' sugar, 3 tbsp dark brown sugar, 1/2 tsp salt, 2 tbsp cream or milk, 1/2 cup chocolate; flour baked at 175°C/350°F 7-10 minutes); Live Well Bake Often uses brown and white sugar with 1 1/2 tbsp milk and 2/3 cup chips
+fix Flour heated to 74°C (165°F) with a thermometer; Once Upon a Chef gives only a visual cue and Live Well Bake Often says 71°C (160°F), so we used 74°C, the same temperature the brief uses for egg dishes, as a safety margin. Fridge life set to 3 days, the shorter of the sources (5 and 3)
+
+# homemade-hot-fudge-sauce
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/homemade-hot-fudge-sauce/
+src Once Upon a Chef | https://onceuponachef.com/recipes/hot-fudge-sauce.html
+ok  Follows Sally's Baking Addiction (4 oz semi-sweet chocolate, 6 tbsp sugar, 1/2 cup cream, 1/4 cup corn syrup, 3 tbsp cocoa, 2 tbsp butter, 1 tsp vanilla; boiled 3 minutes to 104°C/220°F; keeps 1 week)
+ok  Once Upon a Chef makes a thinner cocoa-and-cream version with no corn syrup and only a 1-minute simmer, keeping 2 weeks; we used the 1 week fridge life of the base recipe and skipped its Dutch-process cocoa
+
+# no-bake-banana-split-dessert
+src Brown Eyed Baker | https://www.browneyedbaker.com/no-bake-banana-split-cake-dessert/
+src I Heart Naptime | https://www.iheartnaptime.net/banana-split-dessert
+ok  Layers and order follow Brown Eyed Baker (9x13 dish, 12 oz cream cheese, 8 oz whipped topping folded in, bananas, drained pineapple, strawberries, a second 8 oz topping, walnuts, chocolate syrup, cherries; chill 4 hours)
+fix Crust is 2 cups crumbs with 1/2 cup butter as in Brown Eyed Baker plus 1/4 cup sugar as in I Heart Naptime (which uses 1 1/2 cups crumbs). I Heart Naptime uses 16 oz cream cheese and fresh whipped cream; we used 340 g cream cheese and the topping both sources can share. Fridge life set to 3 days (the sources give 4 and 2) because the bananas and pineapple weep
+ok  Whipped topping comes in different tub sizes in Canada, so we list 450 g total; fresh whipped cream (about 2 cups whipped with 1/2 cup icing sugar) can replace it, but keep leftovers only 2 days
+
+# sopapilla-cheesecake-bars
+src The Recipe Critic | https://therecipecritic.com/sopapilla-cheesecake-bars/
+src The Kitchn | https://www.thekitchn.com/sopapilla-cheesecake-recipe-23580018
+ok  Follows The Recipe Critic (two 8 oz tubes crescent dough, 16 oz cream cheese, 1 cup sugar plus 1/3 cup for the top, 1 tsp vanilla, 5 tbsp melted butter, 1 1/2 tsp cinnamon; 175°C/350°F for 35 minutes, chill 2 hours)
+fix Cream cheese set to 500 g (two Canadian 250 g bricks) instead of 16 oz (454 g) for easy shopping. The Kitchn uses 24 oz cream cheese plus 3 eggs and bakes about 30 minutes with a honey drizzle; we left out the eggs and honey so the filling needs no extra doneness check
+
+# chocolate-chip-cookie-cake
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/chocolate-chip-cookie-cake/
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/chocolate-chip-cookie-cake-recipe
+ok  Cookie cake follows Sally's Baking Addiction (3/4 cup butter, 1 cup brown sugar, 1 egg plus 1 yolk, 2 tsp vanilla, 2 cups flour, 2 tsp cornstarch, 1 tsp baking soda, 1/2 tsp salt, 1 1/2 cups chips; 9-inch pan, 175°C/350°F, 22-26 minutes, no chill)
+fix Sally's has no frosting; we made a small vanilla buttercream by halving King Arthur's plain frosting (8 tbsp butter, 2 2/3 cups confectioners' sugar, 4 1/2 tsp milk, 1 1/4 tsp vanilla). King Arthur's cake itself is a 12-inch version with melted butter, 2 egg yolks and baking powder, baked the same 22-26 minutes at 175°C
+
+# magic-custard-cake
+src RecipeTin Eats | https://recipetineats.com/magic-3-layer-custard-cake/
+src White On Rice Couple | https://whiteonricecouple.com/magic-custard-cake/
+ok  Follows RecipeTin Eats (4 eggs, 3/4 cup/150 g sugar, 1 tsp vanilla, 1/2 cup butter, 3/4 cup flour, 2 cups lukewarm milk, 8-inch tin, 160°C/325°F, 40-50 minutes, whites folded in thirds); White On Rice Couple uses 150 g powdered sugar, a little water and bakes 45-60 minutes in an 8x8 dish at 160°C
+fix Added the 74°C centre check for the egg custard layer, which neither source gives. Chilling is not required by either source, only cooling before cutting; we cool about 1 hour, and the cake keeps 3 days covered in the fridge

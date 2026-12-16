@@ -18,3 +18,19 @@ witch-finger-cookies | keeps 3 ; freezes 3 ; window 1-48h @1-2: Make the dough a
 baked-gujiya | keeps 2 ; ahead 1 @2: Make the filling and refrigerate it
 
 birds-nest-cookies | keeps 7
+
+skillet-chocolate-chip-cookie | keeps 3 ; freezes 3
+
+no-bake-cornflake-peanut-butter-cookies | keeps 7 ; freezes 3
+
+edible-cookie-dough | keeps 3 ; freezes 3
+
+homemade-hot-fudge-sauce | keeps 7 ; freezes 3
+
+no-bake-banana-split-dessert | keeps 3 ; window 4-24h @1-5: Make the dessert and chill
+
+sopapilla-cheesecake-bars | keeps 4 ; freezes 2 ; window 3-24h @1-5: Make the bars and chill
+
+chocolate-chip-cookie-cake | keeps 3 ; freezes 2
+
+magic-custard-cake | keeps 3 ; window 2-48h @1-4: Bake and cool before serving
