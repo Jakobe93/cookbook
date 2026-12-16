@@ -66,3 +66,56 @@ ok  Vegetables are between the sources: Well Plated uses 1 small red pepper (abo
 src All Things Mamma | https://www.allthingsmamma.com/walking-tacos-recipe/
 src Amanda's Cookin' | https://amandascookin.com/walking-tacos/
 ok  Follows All Things Mamma (1 lb beef cooked until no pink, 2 tbsp taco seasoning, 1/2 cup salsa, a small bag of chips per serving); Amanda's Cookin' uses 1 oz (about 3 tbsp) of packet seasoning with water and about 1/4 cup of meat per bag, which we use for the filling amount. Meat keeps 3 to 4 days in the fridge (All Things Mamma); assemble the bags fresh so the chips stay crisp
+
+# pirozhki-russian-potato-hand-pies
+src Leite's Culinaria | https://leitesculinaria.com/17704/recipes-potato-piroshki.html
+src Natasha's Kitchen | https://natashaskitchen.com/russian-potato-piroshki-with-garlic-dip/
+ok  Dough and filling follow Leite's Culinaria (1 package yeast, 3 cups flour, 1 1/4 cups warm water, 2 tbsp butter, 1 egg, 1 1/2 tsp salt; 2 onions, about 2 lb potatoes, 1 tbsp dill), 30 minute rest, sealed oval pies
+fix Divided into 12 snack-size pies with about 1/4 cup filling each instead of 6 pies with 3/4 cup, and fried at 175°C (350°F), between Leite's 190°C (375°F) and Natasha's Kitchen 165°C (330°F); Natasha's makes 15 small pies with a shallow-fry in oil halfway up the pie, a yeast dough with 1 1/2 tbsp oil and the same potato, butter and fried onion filling
+ok  Leite's also bakes these at 190°C (375°F) for 20 to 30 minutes if you would rather not fry
+
+# sfiha-lebanese-open-faced-meat-pies
+src Alphafoodie | https://www.alphafoodie.com/sfiha-lebanese-meat-pies/
+src Little Spice Jar | https://littlespicejar.com/lebanese-meat-pies-sfeehas/
+ok  Dough and topping follow Alphafoodie (3 cups flour, 2 tsp yeast, 1 tbsp sugar, 1 cup water, 1/3 cup yogurt; about 1 lb ground meat, 2 onions, 2 tomatoes, 1 chili, 1 tsp seven-spice, 400°F oven, about 10 minutes); Little Spice Jar also uses 1 lb meat for 16 large or 32 small pies, bakes at 425°F for 12 to 15 minutes, and rests the shaped pies
+fix Rolled to about 4 mm instead of Alphafoodie's printed "0.8 in (2 cm)" thick, which cannot be right for 25 to 30 pies from 3 cups of flour, and added "no pink left (71°C)" for the ground meat; made 24 pies, about 1 1/2 tbsp topping each; Little Spice Jar's tahini, sumac and pomegranate molasses version was not used
+ok  Alphafoodie says to freeze up to 3 months and Little Spice Jar 2 months, so 2 is used
+
+# chebureki-crimean-fried-meat-turnovers
+src Grantourismo | https://grantourismotravels.com/chebureki-recipe/
+src Momsdish | https://momsdish.com/?p=1040
+ok  Dough follows Grantourismo (2 cups flour, 1 tsp salt, 1/2 cup water, 1 tbsp oil, 1 hour rest) and a cumin, pepper and dill beef and onion filling fried in about 1 cm of oil; Momsdish skips the dough with raw flour tortillas and uses 450 g mixed beef and chicken with half an onion, an egg and no spices
+fix Made 8 smaller pastries instead of 4, with 150 g onion instead of 300 g (Momsdish has about 1 onion per 450 g meat), garlic powder 1 tsp instead of Grantourismo's printed 4 tsp which looks like a misprint, and cooked until no pink is left (71°C), as neither source gives a doneness check; Grantourismo gives no oil temperature
+ok  Cuisine is listed as Russian because both sources call it Russian or Crimean; unsure if Ukrainian would be preferred
+
+# lebanese-pickled-turnips
+src Chatelaine | https://chatelaine.com/recipe/snack/lebanese-style-turnip-beet-pickles/
+src Maureen Abood | https://maureenabood.com/?p=688
+ok  Brine and vegetables follow Chatelaine (1 kg turnips, 1 small beet, 4 garlic cloves, 1 chili, 3 cups water, 1 cup vinegar, 2 bay leaves; ready after 1 day); Maureen Abood uses 1 1/4 lb turnips, 1 small beet, 3 garlic cloves in 1 cup vinegar, 1/2 cup water and 1 1/2 tbsp kosher salt and says to chill at least 3 days, so 2 days is used
+fix Salt is 1/4 cup kosher salt instead of Chatelaine's 1/3 cup, to land between Chatelaine and Maureen Abood's stronger brine; unsure which brand of kosher salt Chatelaine means, since volume differs a lot (use Diamond Crystal if you have it)
+
+# kutab-azerbaijani-herb-flatbreads
+src Food52 | https://food52.com/recipes/17240-kutabi-azerbaijani-savory-pancakes-filled-with-greens-and-herbs/amp
+src Arousing Appetites | https://arousingappetites.com/kutab-azerbaijani-azeri-herb-filled-wheat-pancake/
+ok  Dough and method follow Food52 (3 1/2 cups flour, 1 tsp salt, 1 tsp sugar, 2 eggs, 3 tbsp yogurt, 1 tbsp oil, warm water as needed, 30 minute rest, 8 rounds rolled to 1/16 in, dry skillet 2 to 3 minutes per side, brushed with butter)
+fix Food52 lists bunches of sorrel and herbs with no amounts, so the filling amounts come from Arousing Appetites doubled for 8 (spinach about 1 cup per 4 kutabs, 1/2 cup herbs, 1 small onion per 4) with Food52's cooked onion and lemon juice; sorrel is replaced by spinach plus lemon juice as Arousing Appetites suggests; the optional serrano pepper and the egg in the Arousing Appetites filling were left out
+ok  Arousing Appetites makes 4 larger kutabs from 2 cups flour, 1 egg and 1/2 cup water, the same ratio per piece as ours, and also toasts in a dry skillet 2 to 3 minutes per side; salt amount in the dough is 1 tsp, Food52 gives none, added for taste
+
+# badrijani-nigvzit-georgian-eggplant-walnut-rolls
+src Saveur | https://www.saveur.com/eggplant-rolls-recipe
+src No Frills Kitchen | https://nofrillskitchen.com/badrijani-nigvzit-recipe/
+ok  Follows Saveur (walnut paste with garlic, coriander, fenugreek, herbs and 1/4 cup water, slices salted 30 minutes, rinsed, fried at 175°C (350°F), 1 tbsp paste per slice); No Frills Kitchen uses 200 g walnuts, 4 garlic, 1 tbsp vinegar, 1/8 tsp cayenne, 5 mm slices and medium heat, so slices are cut 8 mm and walnuts 150 g, in between
+fix Salting uses 1 tbsp kosher salt instead of Saveur's 2 tbsp since the slices are rinsed anyway and Saveur says "lightly salt"; fry time 3 minutes per side sits between Saveur's 3 to 4 and No Frills Kitchen's 2 to 5; basil and fresh chili from Saveur and dill were left out
+ok  Both say keep covered in the fridge, No Frills Kitchen up to 2 to 3 days, so 2 days is used
+
+# langos-hungarian-fried-flatbread
+src Where Is My Spoon | https://whereismyspoon.co/hungarian-fried-bread-quick-homemade-langos/
+src Foreign Fork | https://foreignfork.com/hungarian-langos-recipe-fried-bread-with-cheese-sour-cream/
+ok  Follows Where Is My Spoon (500 g flour, 1 tsp yeast sachet, 300 ml water, 1 tsp sugar, 1 tsp salt, 2 tbsp oil, 8 rounds of 15 cm, about 40 minutes rise, 2 to 3 minutes per side); Foreign Fork uses 2 cups flour and 1 cup milk for 4 and fries at 175°C (350°F) 1 to 2 minutes per side, which was used since Where Is My Spoon gives no temperature
+fix Cheese is 150 g, between Where Is My Spoon's 75 g for 8 and Foreign Fork's 280 g for 4, and sour cream 1 cup; the mustard in the garlic topping and the chili flakes were left out; yeast is 2 1/4 tsp (one 7 g sachet) which Where Is My Spoon calls for
+
+# pkhali-georgian-spinach-walnut-balls
+src No Frills Kitchen | https://nofrillskitchen.com/pkhali-recipe/
+src Helen Graves | https://www.helengraves.co.uk/georgian-spinach-pkhali-recipe/
+ok  Method follows No Frills Kitchen (blanch spinach 1 minute, toast walnuts at 180°C (350°F) about 5 minutes, pulse walnuts and garlic, chill about 1 hour, balls with pomegranate seeds); No Frills uses 300 g spinach to 50 g walnuts, 2 garlic, 2 tsp vinegar, 60 ml oil, Helen Graves 600 g spinach to 180 g walnuts, 2 tbsp vinegar and no oil
+fix Spinach 400 g to 100 g walnuts and 1 tbsp vinegar, 2 tbsp oil are a middle between the two sources, and Helen Graves's overnight chill is shortened to 1 hour as in No Frills; tarragon and turmeric from Helen Graves were left out
