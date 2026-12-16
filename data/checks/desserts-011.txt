@@ -99,3 +99,51 @@ src Sustain My Cooking Habit | https://sustainmycookinghabit.com/croatian-fritul
 ok  Base is Chasing the Donkey: 500 g (3 1/2 cups) flour, 20 g fresh yeast, 2 egg yolks, 80 g raisins, zest of 1 lemon, 50 g sugar, 20 g melted butter, 150-200 ml warm milk, 1 tsp salt, about 500 ml frying oil, powdered sugar; rest about 30 minutes; spoon into oil until golden
 ok  Sustain My Cooking Habit uses 5 cups flour, 1 egg, 5 tbsp butter, 1 1/2 cups milk, quick-rise yeast, and a risen dough dropped by tablespoon; I took the middle on butter (2 tbsp) and milk
 fix  Both sources add rakija, brandy or rum (a splash in the dough and the rest poured over the finished fritule); I left it out entirely. Fresh yeast replaced by instant yeast (20 g fresh is about 2 1/4 tsp). Neither source gives an oil temperature or time, so 175°C (350°F) and 3 to 4 minutes are my own, and rise is 45 minutes instead of the sources' 30 minute rest because instant yeast needs it to puff
+
+# joe-froggers
+src House of Nash Eats | https://houseofnasheats.com/joe-froggers-cookies/
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/3356-joe-froggers
+ok  Amounts follow House of Nash Eats (1 cup unsulphured molasses, 1/3 cup hot water, 1 tsp rum extract, 3 1/2 cups flour, 1/2 cup butter, 1 cup sugar, 1 1/2 tsp salt, 1 tsp baking soda, 1 1/4 tsp ginger, 1/2 tsp each cloves and allspice, 1/4 tsp nutmeg; chilled, rolled 1/4 inch, baked at 190°C (375°F) 8 to 10 minutes). America's Test Kitchen has the same 1 cup molasses, 1 cup sugar, 1 tsp baking soda and 1/4 inch thickness at 375°F for about 8 minutes, with 3 cups flour, 1 stick butter and a smaller 3 1/2 inch cutter for 24 cookies
+ok  Both sources dough is very sticky and needs a long chill (House of Nash 2 hours or overnight, ATK at least 8 hours); I chose 4 hours or overnight as the middle. ATK uses 1/3 cup dark rum; House of Nash uses rum extract, which I kept, so no real rum goes in. I used the 3 1/2 inch cutter for 24 cookies instead of House of Nash's 6 inch lid (16 cookies)
+
+# lemon-sponge-pie
+src Beyond the Butter | https://beyondthebutter.com/lemon-sponge-pie/
+src Bunny's Warm Oven | https://bunnyswarmoven.net/lemon-sponge-pie
+ok  Filling and crust follow Beyond the Butter (1 1/2 cups sugar, 3 tbsp butter, 3 eggs separated, 2/3 cup lemon juice, 3 tsp zest, 1 cup milk, 1/3 cup flour, 1/4 tsp salt; baked 10 minutes at 230°C (450°F) then 35 to 40 minutes at 175°C (350°F)). Bunny's Warm Oven has the same 1 1/2 cups sugar, 2/3 cup juice, 1 cup milk, 1/3 cup flour and 3 eggs, baked at a steady 350°F for 45 to 50 minutes, so total bake time matches
+fix Added a centre temperature of 74°C (Health Canada's temperature for egg dishes) since neither source gives one; both only say golden with a slight jiggle
+
+# figgy-duff
+src Canadian Food Focus | https://canadianfoodfocus.org/recipes/classic-canadian-dish-figgy-duff
+src Rock Recipes | https://www.rockrecipes.com/newfoundland-figgy-duff/comment-page-1/
+ok  Amounts follow Canadian Food Focus (2 cups flour, 1/2 cup brown sugar, 2 tsp baking powder, 1 tsp each ginger, allspice and cinnamon, 1 cup raisins, 1/3 cup melted butter, 1/2 cup molasses, 1 tbsp hot water; bagged and boiled about 1 1/2 hours). Rock Recipes has the same 2 cups flour, 2 tsp baking powder, 1 cup raisins and 1/3 cup butter, but uses 1/2 cup sugar with 3/4 cup milk and vanilla, and boils about 1 1/2 hours too
+ok  Both sources use a wet cotton pudding bag tied with room to expand, boiled about 90 minutes; Rock Recipes' commenter advises cooling about 10 minutes before opening the bag, which I used. Serving with molasses is from Canadian Food Focus
+
+# newfoundland-toutons
+src Rock Recipes | https://www.rockrecipes.com/newfoundland-toutons/
+src Saltscapes | https://saltscapes.com/kitchen-party/recipes/item/traditional-newfoundland-toutons.html
+ok  Follows Rock Recipes (about 450 g leftover white bread dough in 8 balls of about 2 oz, flattened to 3 to 4 inches and 1/2 inch thick, rested 15 to 20 minutes, fried in oil about 1/2 inch deep at about 275°F, 4 to 5 minutes per side, optional 10 minutes in a 250°F oven). Saltscapes uses 12 pieces of 60 g (2 oz), rests them 10 minutes and fries in a skillet on medium until golden on both sides, serving with butter and molasses
+ok  The oven finish is optional in Rock Recipes; I made it a step as a safe way to ensure the dough is cooked through. Both sources serve with butter and molasses; molasses amount is mine (Saltscapes suggests 2 tbsp each per touton, which is a lot, so I used less)
+
+# vinegar-pie
+src Southern Bite | https://southernbite.com/old-fashioned-vinegar-pie/
+src Life, Love and Sugar | https://www.lifeloveandsugar.com/vinegar-pie/
+ok  Follows Southern Bite (4 eggs, 1 1/2 cups sugar, 1 1/2 tbsp white vinegar, 1 tsp vanilla, 4 tbsp melted butter, 350°F for 40 to 50 minutes). Life, Love and Sugar matches exactly on amounts (1/4 cup butter, 1 1/2 tbsp white vinegar) and bakes 30 to 40 minutes in a pre-baked shell
+fix Southern Bite gives 160°F (71°C) for the centre; I used 74°C, Health Canada's temperature for egg dishes. Used a plain unbaked crust as in Southern Bite. Two other pages I saw (Southern Lady Cooks, The Novice Chef) use 1/2 cup butter, cider vinegar and spices and I did not use them
+
+# apple-stack-cake
+src House of Nash Eats | https://houseofnasheats.com/apple-stack-cake/
+src Taste of Home | https://www.tasteofhome.com/recipes/apple-stack-cake
+ok  Follows House of Nash Eats (1 lb dried apples simmered with 1 cup brown sugar, cinnamon, ginger and nutmeg in 4 cups water for about an hour; batter of 4 1/2 cups flour, 1 tsp each baking powder, baking soda and salt, 1 cup shortening, 1 cup sugar, 1/2 cup dark brown sugar, 1 cup molasses or sorghum, 2 eggs, 1 cup buttermilk; six layers at 350°F for 14 to 18 minutes; rested 2 days). Taste of Home also uses 1 lb dried apples with 1 cup brown sugar and a simmered chunky filling, but a stiffer dough (6 cups flour, 1 cup butter, 2 cups sugar, 2 eggs) rolled into eight layers baked 10 to 12 minutes at 400°F and chilled for 1 to 2 days
+ok  Both sources rest the finished cake 1 to 2 days so the layers soften; I kept House of Nash's 2 days (24 hours minimum). House of Nash's recipe card says about 1 cup of filling per layer but its method says about 1/5 per layer; the filling makes about 4 to 5 cups, so I used the 1/5 per layer. Rest time is not in the total minutes
+
+# applesauce-spice-cake
+src Cooking Classy | https://www.cookingclassy.com/applesauce-cake/comment-page-1/
+src Dinner, Then Dessert | https://dinnerthendessert.com/applesauce-cake/
+ok  Follows Cooking Classy (2 1/4 cups flour, 1 tsp each baking soda and baking powder, 3/4 cup sugar, 1/2 cup brown sugar, 2 eggs, 2 cups applesauce, 3/4 cup oil, spices; 13x9 pan at 350°F for 30 to 40 minutes; frosting of 8 oz cream cheese, 6 tbsp butter, 3 cups icing sugar, 1 tsp vanilla). Dinner, Then Dessert has 2 cups applesauce, 2 cups flour, 1 1/2 cups sugar and 1/2 cup butter in place of the oil, 13x9 at 350°F for 35 to 40 minutes
+ok  Both use a 13x9 pan at 350°F for 30 to 40 minutes. Cooking Classy has 1 tsp vanilla in the cake and 1 tsp in the frosting, which I list together as 2 tsp. Cream cheese frosting makes the cake perishable so it is kept in the fridge
+
+# pennsylvania-dutch-funny-cake
+src Dinner, Then Dessert | https://dinnerthendessert.com/pennsylvania-dutch-funny-cake/
+src Taste of Home | https://www.tasteofhome.com/recipes/pennsylvania-dutch-funny-cake/
+ok  Follows Dinner, Then Dessert (one deep-dish crust; batter of 1/2 cup sugar, 1 cup flour, 1 tsp baking powder, 1 egg yolk, 6 tbsp milk, 1 tbsp shortening, 1 tsp vanilla; chocolate of 1/2 cup sugar, 1/4 cup cocoa, 6 tbsp milk; 350°F for 45 to 50 minutes). Taste of Home makes two pies from double the batter (2 cups flour, 1 cup sugar, 1 whole egg, 1 cup milk, 1 cup sugar and 1/2 cup cocoa for the sauce) and bakes 40 minutes
+ok  Taste of Home pours the sauce into the crust first and covers it with batter; Dinner, Then Dessert pours it over the batter, which I followed. Dinner, Then Dessert's 1/8 tsp salt is written as a pinch

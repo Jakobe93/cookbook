@@ -28,3 +28,19 @@ bublanina | keeps 3
 krumkake | keeps 7 ; freezes 3
 
 fritule | keeps 1
+
+joe-froggers | keeps 5 ; freezes ; window 4-72h @1-2: Make the dough and chill
+
+lemon-sponge-pie | keeps 4 ; window 1-48h @1-2: Make the dough and chill
+
+figgy-duff | keeps 4 ; freezes 3
+
+newfoundland-toutons | keeps 1
+
+vinegar-pie | keeps 4
+
+apple-stack-cake | keeps 5 ; window 24-72h @1-5: Make the cake and let it rest covered
+
+applesauce-spice-cake | keeps 4
+
+pennsylvania-dutch-funny-cake | keeps 3

@@ -100,3 +100,19 @@ vegan-cashew-queso | keeps 5
 roasted-carrot-hummus | keeps 5 ; freezes 1
 
 whipped-goat-cheese-with-hot-honey-and-bacon | keeps 3
+
+taralli | keeps 14 ; freezes
+
+olive-oil-crackers | keeps 5 ; freezes
+
+mathri | keeps 14
+
+tamari-almonds | keeps 14
+
+sun-dried-tomato-and-basil-scones | keeps 3 ; freezes
+
+parmesan-black-pepper-biscotti | keeps 14 ; freezes
+
+pan-de-bono | keeps 2 ; freezes
+
+cheese-and-garlic-muffins | keeps 3 ; freezes

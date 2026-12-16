@@ -312,3 +312,51 @@ src How Sweet Eats | https://www.howsweeteats.com/2023/05/whipped-goat-cheese/
 src The Real Food Dietitians | https://therealfooddietitians.com/honey-whipped-goat-cheese/
 ok  Follows How Sweet Eats: 6 slices bacon, about 11 oz (300 g) goat cheese blended until smooth, 3 green onions, hot honey and black pepper
 ok  The Real Food Dietitians whips 8 oz goat cheese with 4 oz cream cheese and honey, so a liquid or soft cheese helps loosen goat cheese; the optional 1 tbsp of milk is our addition for goat cheese that stays crumbly, not in either source; honey amount (3 tbsp, about the 1/4 cup of that source) is a guess because How Sweet Eats gives none
+
+# taralli
+src Sip and Feast | https://www.sipandfeast.com/taralli/
+src Delicious. magazine | https://www.deliciousmagazine.co.uk/recipes/fennel-taralli-biscuits/
+fix  Both sources use dry white wine (180 g with 390 g flour at Sip and Feast; 100 ml with 250 g flour at Delicious). I used the same amount of water instead so the recipe has no alcohol; the dough works the same but tastes a little less winey
+ok  Flour, oil and fennel follow Sip and Feast (3 cups flour, 1/2 cup oil, 2 tbsp fennel, 1 tsp salt in the dough, 2 tsp in the boiling water, boil 1-2 minutes, bake at 190°C/375°F 30-35 minutes); Delicious has a similar ratio (250 g flour, 80 ml oil, 2 tsp fennel) and bakes at 200°C for 25-30 minutes
+
+# olive-oil-crackers
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/light-and-crisp-olive-oil-crackers-recipe
+src 101 Cookbooks | https://www.101cookbooks.com/olive-oil-crackers/
+ok  Amounts and method follow King Arthur (2 cups flour, 1 tsp baking powder, 3/4 tsp salt, 1/2 cup water, 1/4 cup oil, rest 1-2 hours, roll very thin, bake at 400°F 10-14 minutes, makes about 40)
+ok  101 Cookbooks has a similar ratio (3 cups mixed flours, 1 cup water, 1/3 cup oil, no baking powder) but bakes at 450°F in small batches with no time given; I kept King Arthur's 400°F and times
+
+# mathri
+src Veg Recipes of India | https://www.vegrecipesofindia.com/mathri-recipe-mathri/
+src Swasthi's Recipes | https://www.indianhealthyrecipes.com/mathri/
+ok  Dough follows Veg Recipes of India (2 cups all-purpose and 1/2 cup whole wheat flour, ajwain, pepper, cumin, kasuri methi, firm dough rested 30 minutes, pricked discs fried until golden, about 30 mathri); Swasthi's uses 2 cups atta plus semolina and 6 tbsp oil and rests 10 minutes
+fix  Used 4 tbsp oil, between the sources (3 tbsp at Veg Recipes of India, 6 tbsp at Swasthi's for a bigger batch with semolina), and 1 1/2 tsp each of ajwain and pepper (they print 2 tsp and 1 tsp). Neither source gives an oil temperature, so I used their dough-drop test
+
+# tamari-almonds
+src Sweet Potato Soul | https://sweetpotatosoul.com/tamari-almonds/
+src Simple Green Smoothies | https://simplegreensmoothies.com/tamari-almonds/
+ok  Amounts and method follow Sweet Potato Soul (2 cups almonds, 2 tbsp tamari, 1/2 tsp sesame oil, 150°C/300°F for 20 minutes, then 95°C/200°F for 10 minutes)
+ok  Simple Green Smoothies uses the same ratio of tamari to almonds (1 tbsp per 1 cup) but toasts the coated nuts once at 175°C (350°F) for 10-15 minutes; I kept the gentler two-stage method
+
+# sun-dried-tomato-and-basil-scones
+src Tasting Table | https://tastingtable.com/1486663/tomato-pesto-scones-recipe
+src Amy's Healthy Baking | https://amyshealthybaking.com/blog/2014/11/05/tomato-basil-scones/
+ok  Amounts follow Tasting Table (3 cups flour, 1 1/4 tsp baking powder, 1/4 tsp baking soda, 1/2 cup each Parmesan and sun-dried tomatoes, 1/2 cup olive oil, 1/2 cup milk, 400°F then 350°F); Amy's Healthy Baking is a lighter whole-wheat version with tomato paste and yogurt, but its leavening ratio (1 1/2 tsp baking powder per 1 1/2 cups flour) and 425°F bake are in the same range
+fix  Tasting Table makes 6 big wedges 4 cm thick baking 10 + 10-20 minutes; I made 12 smaller wedges 2.5 cm thick for snack size and shortened the second bake to 10-12 minutes, so check early
+
+# parmesan-black-pepper-biscotti
+src Smitten Kitchen | https://smittenkitchen.com/2006/12/parmesan-black-pepper-biscotti/
+src Brown Eyed Baker | https://www.browneyedbaker.com/parmesan-black-pepper-biscotti/
+ok  Amounts and method follow Smitten Kitchen (4 cups flour, 2 tsp each baking powder and kosher salt, 4 1/2 oz Parmigiano, 3/4 cup cold butter, 4 eggs, 1 cup milk; 350°F for 30 minutes, then 300°F for 35-45 minutes); Brown Eyed Baker is the same recipe
+ok  Neither source gives the kosher brand; with table salt use 1 tsp. Makes about 60 biscotti, so serves 20 at 3 each. The pepper is strong; use 1 tbsp for the dough and 1/2 tbsp on top as written, or less to taste
+
+# pan-de-bono
+src Sweety Salado | https://sweetysalado.com/en/colombian-pandebonos-cheese-bread/
+src Food Fanatic | https://foodfanatic.com/2021/04/pan-de-bono/
+ok  Amounts follow Sweety Salado (2 cups cassava starch, 2 tbsp precooked cornmeal, 1 tsp baking powder, 2 tbsp sugar, 2 cups queso fresco plus 1/2 cup feta, 3 tbsp butter, 1 egg, milk as needed; makes 10)
+fix  Sweety Salado bakes at 425°F for 20-25 minutes and Food Fanatic at 400°F for about 20 minutes (with a different mix of cooked cornmeal, tapioca flour, 2 eggs and 2 cups cheese), so I used 410°F. Salt cut to 1/2 tsp because the cheeses are already salty (Sweety Salado 1 tsp, Food Fanatic a pinch)
+
+# cheese-and-garlic-muffins
+src RecipeTin Eats | https://www.recipetineats.com/wprm_print/savoury-cheese-muffins
+src South Your Mouth | https://www.southyourmouth.com/2022/01/cheddar-garlic-muffins.html
+ok  Amounts and method follow RecipeTin Eats (2 cups flour, 1 1/2 tsp baking powder, 1/2 tsp baking soda, 200 g cheddar, 1 egg, 1 cup milk, 1/4 cup sour cream, 1/3 cup oil, garlic butter, 180°C/350°F for 25-27 minutes, makes 11)
+ok  South Your Mouth is a simpler version (1 3/4 cups flour, 1 tbsp baking powder, 4 oz cheddar, 1 cup milk, 1/4 cup butter, garlic powder) baked hotter at 400°F for 18-22 minutes; same batter style and same mix-just-until-combined rule. I kept the lower temperature and longer time of the base
