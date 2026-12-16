@@ -92,3 +92,19 @@ cheesecake-stuffed-strawberries | keeps 2 ; ahead 2 @2: Make the filling and kee
 pistachio-layered-dessert | keeps 3 ; window 4-24h @1-5: Make the dessert and chill
 
 chocolate-pretzel-cranberry-bark | keeps 14 ; freezes ; window 1-72h @1-4: Make the bark and chill
+
+earthquake-cake | keeps 5 ; freezes 2
+
+queen-elizabeth-cake | keeps 4 ; freezes 3
+
+mandarin-orange-pig-pickin-cake | keeps 4 ; window 3-24h @1-5: Make the cake and topping and chill
+
+sock-it-to-me-cake | keeps 4 ; freezes 3
+
+spanish-yogurt-cake-bizcocho-de-yogur | keeps 4 ; freezes 3
+
+dutch-apple-cake | keeps 3 ; freezes 2
+
+chocolate-mayonnaise-cake | keeps 4 ; freezes 3
+
+cherry-pineapple-dump-cake | keeps 3 ; freezes 2

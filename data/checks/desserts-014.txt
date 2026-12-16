@@ -295,3 +295,52 @@ src Inspired Taste | https://inspiredtaste.net/9431/pretzel-cranberry-and-toaste
 src Food Network | https://www.foodnetwork.com/fnk/recipes/valentines-chocolate-bark-with-pretzels-and-dried-fruit-9843017
 ok  Follows Inspired Taste (12 oz bittersweet chocolate, 1/4 cup coconut, 1/2 cup pretzels, 1/4 cup cranberries, melted in the microwave in 20-second bursts, chilled about 1 hour); Food Network uses 12 oz dark chocolate with 1 1/2 to 2 cups pretzel sticks, melted over simmering water, and chills about 30 minutes
 fix  Pretzels raised to 3/4 cup because Inspired Taste's 1/2 cup is light for 12 oz of chocolate (Food Network uses far more); makes about 12 pieces rather than Inspired Taste's 4 to 6 servings
+
+# earthquake-cake
+src CopyKat Recipes | https://copykat.com/earthquake-cake/
+src Berly's Kitchen | https://www.berlyskitchen.com/german-chocolate-earthquake-cake/
+ok  Method and 175°C oven follow Berly's Kitchen (9x13 pan, 1 cup pecans, 3 eggs, 1 cup water, 1/2 cup oil, 8 oz cream cheese, 1/2 cup butter, 3 1/2 cups icing sugar, 1 cup chocolate chips, bake 35-45 minutes); CopyKat uses the same pan and temperature with 1 cup coconut, 1 tsp vanilla, 1 lb (about 3 1/2 cups) icing sugar and bakes 45-50 minutes
+ok  Coconut set at 1 1/2 cups, between CopyKat (1 cup) and Berly's (2 cups); bake time 45 minutes, the overlap of the two sources
+fix  Added the rimmed baking sheet and box-size note because the cake bubbles over; cream cheese is baked until set, so no raw dairy or eggs
+
+# queen-elizabeth-cake
+src Seasons and Suppers | https://www.seasonsandsuppers.ca/queen-elizabeth-cake/
+src Redpath Sugar | https://www.redpathsugar.com/recipes/queen-elizabeth-cake
+ok  Amounts follow Seasons and Suppers (1 cup dates, 1 tsp baking soda in 1 cup boiling water, 1/2 cup butter, 1 cup brown sugar, 1 egg, 1 1/2 cups flour, 1 tsp baking powder, 1/2 tsp nutmeg; topping 1/2 cup brown sugar, 1/4 cup butter, 3 tbsp cream, 1/2 cup coconut; 9 inch square at 350°F)
+ok  Redpath also uses 1 cup dates, 1 1/2 cups flour, 1 egg, a boiled butter, sugar, cream and coconut topping and 350°F; it simmers the dates in water instead of soaking, uses 1/4 cup butter in the cake and bakes 40-50 minutes in a deeper 20 cm pan, so I kept 30-35 minutes for the wider 23 cm pan. Walnuts left out as Seasons and Suppers has none
+
+# mandarin-orange-pig-pickin-cake
+src The Country Cook | https://www.thecountrycook.net/pig-pickin-cake/
+src CopyKat Recipes | https://copykat.com/pig-out-cake/
+ok  Follows The Country Cook (cake mix, 1/2 cup butter, 1/2 cup mandarin juice, 4 eggs, 1 tsp vanilla, 350°F, 25-30 minutes; pineapple, 3.4 oz instant pudding, 1/2 cup powdered sugar, chilled 2-3 hours)
+fix  The Country Cook lists only 4 oz of whipped topping while CopyKat uses 16 oz; I used 225 g (8 oz) as the middle, enough to lighten the pudding frosting. CopyKat's method (oil, flour and coconut in the cake, undrained pineapple) differs a lot, so only its 9x13 pan, 350°F and chilled finish were used as a check
+
+# sock-it-to-me-cake
+src The Kitchen Magpie | https://www.thekitchenmagpie.com/sock-it-to-me-cake/
+src The Country Cook | https://www.thecountrycook.net/sock-it-to-me-cake/
+ok  Batter and glaze follow The Kitchen Magpie (cake mix, 1 cup sour cream, 1/2 cup oil, 1/4 cup sugar, 1/4 cup water, 4 eggs; filling 1 cup pecans, 1/2 cup brown sugar; glaze 1 cup powdered sugar, 2 tbsp milk; 45-55 minutes)
+fix  The Kitchen Magpie bakes at 190°C (375°F) but The Country Cook uses 175°C (350°F) for a 10 inch bundt; I used 175°C. Cinnamon was 1/2 tbsp in one source and 1 tbsp in the other, so I used 2 tsp. The Country Cook adds more sugar and melted butter, which I left out
+
+# spanish-yogurt-cake-bizcocho-de-yogur
+src Spanish Sabores | https://spanishsabores.com/lemon-yogurt-cake/
+src Directo al Paladar | https://www.directoalpaladar.com/postres/receta-bizcocho-yogur-griego-tierno-esponjoso-casero
+ok  Follows Spanish Sabores (1 1/2 cups flour, 2 tsp baking powder, 1 cup yogurt, 1 cup sugar, 3 eggs, 2 tsp lemon zest, 1/2 cup olive oil, 350°F, 30-45 minutes)
+ok  Directo al Paladar measures by yogurt pot (1 yogurt : 1 oil : 2 sugar : 3 flour, 3 eggs, 8 g baking powder, 180°C, 40-45 minutes); it uses about 125 g yogurt and flour three times that, a similar ratio of flour to eggs, so my 40 minute bake sits in the overlap
+
+# dutch-apple-cake
+src Bake It With Love | https://bakeitwithlove.com/dutch-apple-cake
+src Taste of Home | https://www.tasteofhome.com/recipes/dutch-apple-cake/print
+ok  Follows Bake It With Love (1 1/2 cups flour, 1 tsp baking powder, 1/2 cup butter, 1 cup sugar, 1 egg, 2 tsp vanilla, 3/4 cup milk; 2 apples with 1/4 cup sugar, 1 tbsp brown sugar and 1 tsp cinnamon; 350°F, 45-50 minutes)
+fix  Taste of Home is a different style (a leavening-free pound cake batter with 2/3 cup butter, 4 eggs and 2 cups flour, apples pressed in upright, 150°C for 90 minutes or more), so it was used only to check the apple quantity (about 3 cups slices) and the cinnamon sugar; I did not use its batter or temperature
+
+# chocolate-mayonnaise-cake
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/chocolate-mayonnaise-cake-recipe
+src Shugary Sweets | https://www.shugarysweets.com/chocolate-mayonnaise-cake-recipe/
+ok  Cake follows King Arthur (1 1/2 cups mayonnaise, 1 1/2 cups lukewarm water, 2 tsp vanilla, 3 cups flour, 1 1/2 cups sugar, 3/4 cup cocoa, 2 1/2 tsp baking soda, 2 tsp espresso powder, 1/2 tsp salt; 9x13 at 350°F, 30-35 minutes). Shugary Sweets also uses 3 cups flour and 1 1/2 cups mayonnaise but 1 1/4 cups sugar, 1/2 cup cocoa, baking powder plus soda and 1 cup hot water in two round pans
+fix  King Arthur links to a frosting without listing it, so I scaled Shugary Sweets' chocolate buttercream (1 cup butter, 1/4 cup cocoa, 3 1/2 cups powdered sugar) to about half, with a little more cocoa, to cover a single 9x13 top
+
+# cherry-pineapple-dump-cake
+src Natasha's Kitchen | https://natashaskitchen.com/easy-cherry-pineapple-dump-cake/
+src CopyKat Recipes | https://copykat.com/dump-cake/
+ok  Follows Natasha's Kitchen (21 oz cherry pie filling, 20 oz crushed pineapple with juice, 1 box yellow cake mix, optional nuts, 1/2 cup melted butter, 350°F, 55-60 minutes); CopyKat layers the same and adds 1 cup nuts but uses 325°F and about 1 hour
+fix  Butter raised to 2/3 cup, between Natasha's 1/2 cup and CopyKat's 3/4 cup, because Natasha's commenters report dry powdery patches; the 540 ml cans are the Canadian size close to the 20-21 oz cans in the sources
