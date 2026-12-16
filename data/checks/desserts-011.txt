@@ -147,3 +147,52 @@ src Dinner, Then Dessert | https://dinnerthendessert.com/pennsylvania-dutch-funn
 src Taste of Home | https://www.tasteofhome.com/recipes/pennsylvania-dutch-funny-cake/
 ok  Follows Dinner, Then Dessert (one deep-dish crust; batter of 1/2 cup sugar, 1 cup flour, 1 tsp baking powder, 1 egg yolk, 6 tbsp milk, 1 tbsp shortening, 1 tsp vanilla; chocolate of 1/2 cup sugar, 1/4 cup cocoa, 6 tbsp milk; 350°F for 45 to 50 minutes). Taste of Home makes two pies from double the batter (2 cups flour, 1 cup sugar, 1 whole egg, 1 cup milk, 1 cup sugar and 1/2 cup cocoa for the sauce) and bakes 40 minutes
 ok  Taste of Home pours the sauce into the crust first and covers it with batter; Dinner, Then Dessert pours it over the batter, which I followed. Dinner, Then Dessert's 1/8 tsp salt is written as a pinch
+
+# crookies-cookie-stuffed-croissants
+src Crazy for Crust | https://www.crazyforcrust.com/crookie-recipe/
+src House of Nash Eats | https://houseofnasheats.com/cookie-croissant/
+ok  Crazy for Crust makes 8 crookies from a small batch of dough (4 tbsp butter, 1/4 cup brown sugar, 3 tbsp sugar, 1 egg yolk, 2/3 cup flour, 1/3 cup chips, 175°C (350°F), 10 to 15 minutes); House of Nash Eats uses about four times as much dough per croissant (1/2 cup butter, 1 egg, 1 1/3 cups flour, 1 cup chips for 4 croissants, 190°C (375°F), 12 to 14 minutes). I used the Crazy for Crust dough for only 4 croissants, which is about twice as much per croissant, a sensible middle between the two
+fix  House of Nash Eats says the centre should stay gooey and underbaked; because the dough contains egg and neither source gives a doneness test beyond the surface, I bake until the dough is no longer glossy (Crazy for Crust) and say not to pull them out while it looks wet
+
+# brookies-brownie-cookie-bars
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/brookies.html
+src Preppy Kitchen | https://preppykitchen.com/brookies/
+ok  Once Upon a Chef: 13 x 9 inch pan, 175°C (350°F), brownie layer with 1/2 cup butter, 4 oz bittersweet chocolate, 1/2 cup each sugar and brown sugar and 1/2 cup flour; cookie layer with 1 1/4 cups flour; baked 20 minutes covered with foil and about 20 minutes uncovered. Preppy Kitchen uses the same pan, temperature and 20 plus 20 minute foil method with cocoa-based brownie batter and slightly more flour in the cookie dough, so the method and times match
+ok  I listed the ingredients shared by both layers once as a total (butter 1 cup, flour 1 3/4 cups, 3 eggs, 3/4 tsp salt, 1 1/2 tsp vanilla) and converted the two sugars to grams so they can be split between layers: sugar 100 g plus 65 g, brown sugar 105 g plus 70 g, matching Once Upon a Chef's 1/2 cup plus 1/3 cup of each
+
+# cookie-butter-icebox-cake
+src Amanda's Cookin' | https://amandascookin.com/biscoff-icebox-cake/
+src Laura in the Kitchen | https://www.laurainthekitchen.com/recipes/biscoff-ice-box-cake/
+ok  Amanda's Cookin' uses 4 oz cream cheese, 3/4 cup cookie butter, 1/2 cup powdered sugar and 3 cups whipping cream in the filling, 12 oz of cookies, 1 cup cookie butter melted on top, 1 hour chill then at least 4 hours more, keeps 5 days (not freezer-friendly). Laura in the Kitchen uses 2 cups cream, 1/4 cup powdered sugar and about 3/4 cup cookie butter folded in (no cream cheese) with a 24-hour chill, so the ratio of cookie butter to cream and a long fridge rest match
+ok  Cookie butter amounts converted to weight (14.1 oz jar = 400 g: about 170 g in the filling, about 230 g on top) so the jar splits cleanly; no raw egg is used
+
+# tanghulu-candied-strawberry-skewers
+src Taste of Home | https://www.tasteofhome.com/recipes/tanghulu/
+src Alphafoodie | https://www.alphafoodie.com/how-to-make-tanghulu/0/
+ok  Taste of Home: 16 strawberries, 2 cups sugar, 1 cup water, boil without stirring to 300-310°F (hard crack), dip, set 2 to 3 minutes. Alphafoodie: 2 cups sugar and 1 cup water to 300°F/150°C with 1 lb of fruit; I used the 150°C (300°F) both agree on
+ok  Alphafoodie also dips the coated fruit into an ice bath; I left that out because Taste of Home sets the berries in the air and both note moisture dissolves the shell. Both say it is best eaten right away (Taste of Home allows up to 3 days in the fridge but says the shell goes soft), so I list keeps 0
+
+# coconut-miso-mochi-muffins
+src Modern Asian Baking | https://www.modernasianbaking.com/recipes/the-super-easy-mochi-muffins-i-cant-stop-making
+src Sarah's Scoop | https://sarahscoop.com/easy-mochi-muffins-butter-recipe/
+ok  Modern Asian Baking: 400 g can coconut milk, 360 g mochiko, 1/2 cup melted butter, 120 g sugar, 2 eggs, 1 tbsp miso, a heaping tsp baking powder, 163°C (325°F) for about 45 minutes. Sarah's Scoop uses about 2 cups mochiko, 1/3 cup butter, 1 cup total sugar, 3 tsp baking powder, 177°C (350°F) for 35 to 40 minutes
+ok  The sources disagree on sugar (120 g vs about 1 cup) and baking powder (1 heaping tsp vs 3 tsp), so I used 3/4 cup sugar and 1 1/2 tsp as a middle, and the 165°C (325°F) / 45 minute bake from the base recipe
+fix  Modern Asian Baking says the batter makes 9 muffins; the volume (about 4 cups) fits 12 standard cups filled three-quarters, so I wrote 12. Wipe any extra batter into a greased ramekin and bake it alongside
+
+# baked-mochi-doughnuts
+src Teak & Thyme | https://teakandthyme.com/baked-mochi-donuts/
+src Snixy Kitchen | https://www.snixykitchen.com/?p=20037
+ok  Teak & Thyme: 150 g mochiko, 1 tsp baking powder, 50 g butter, 50 g brown sugar, 1 egg, 200 g milk, 175°C (350°F) for 25 to 30 minutes, white chocolate glaze. Snixy Kitchen's chocolate version uses the same oven temperature, about the same ratio of mochiko to liquid and baking powder (2 tsp for 320 g), and 32 to 35 minutes with a warning not to bake past 35
+fix  Teak & Thyme says 10 doughnuts but Snixy Kitchen gets 12 from about twice the batter, so the yield depends on pan cavity size; I wrote 8 as a cautious count and a standard doughnut pan may give 6 to 8. Both sources need a doughnut pan (Snixy says a muffin tin works with about 55 minutes of baking, which I did not adopt)
+
+# tahini-chocolate-chip-cookies
+src The Mediterranean Dish | https://www.themediterraneandish.com/tahini-chocolate-chip-cookies
+src Jar of Lemons | https://www.jaroflemons.com/tahini-chocolate-chip-cookies/
+ok  The Mediterranean Dish (base): 2 cups flour, 1 cup tahini, 1/2 cup sugar, 2/3 cup brown sugar, 2 eggs, 3 tbsp water, 1 1/2 cups chips, 190°C (375°F) for about 10 minutes, about 33 cookies. Jar of Lemons uses 1/2 cup tahini plus butter, 1 1/4 cups flour, 1 egg, 175°C (350°F) for 13 to 17 minutes with a 30 minute chill, so the ratio of chips, sugar and baking powder per cup of flour is in the same range even though that recipe also has butter
+ok  I wrote 30 cookies (source says about 33) to be safe with heaping-tablespoon scoops
+
+# dubai-chocolate-bars
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/dubai-chocolate-bar
+src Not Quite Nigella | https://www.notquitenigella.com/2024/09/16/dubai-chocolate-recipe/
+ok  Not Quite Nigella: 150 g kataifi toasted in 60 g butter, 360 g pistachio cream, 20 g tahini and a pinch of salt filling two bars inside 500 g chocolate. Feel Good Foodie: 8 oz kataifi toasted in 1/4 cup butter, two 7 oz jars pistachio butter, 1/4 cup tahini and 12 oz chocolate, shell frozen 20 minutes, filled and sealed then frozen 20 minutes; keeps 5 to 7 days in the fridge, freezes 3 months
+fix  The two sources differ a lot in filling to chocolate ratio, so I used 400 g chocolate with 150 g kataifi, 60 g butter (4 tbsp), 360 g pistachio cream and 2 tbsp tahini as a middle; the molds are not sized in either source, so I gave a loaf pan option. Kataifi is sold frozen at Middle Eastern grocers and may need ordering in Thunder Bay

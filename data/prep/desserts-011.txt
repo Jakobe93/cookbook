@@ -44,3 +44,19 @@ apple-stack-cake | keeps 5 ; window 24-72h @1-5: Make the cake and let it rest c
 applesauce-spice-cake | keeps 4
 
 pennsylvania-dutch-funny-cake | keeps 3
+
+crookies-cookie-stuffed-croissants | keeps 1
+
+brookies-brownie-cookie-bars | keeps 3 ; freezes 3
+
+cookie-butter-icebox-cake | keeps 5 ; window 6-48h @1-5: Assemble, top and chill until soft
+
+tanghulu-candied-strawberry-skewers | keeps 0
+
+coconut-miso-mochi-muffins | keeps 3 ; freezes 3
+
+baked-mochi-doughnuts | keeps 3
+
+tahini-chocolate-chip-cookies | keeps 4 ; freezes 3
+
+dubai-chocolate-bars | keeps 7 ; freezes 3 ; window 1-48h @2-4: Chill until set
