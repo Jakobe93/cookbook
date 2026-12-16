@@ -288,3 +288,56 @@ src Sally's Baking Addiction | https://sallysbakingaddiction.com/chocolate-peanu
 src Add a Pinch | https://addapinch.com/peanut-butter-pretzel-bites-recipe
 ok  Follows Sally's Baking Addiction (1 cup creamy peanut butter, 2 tbsp butter, 1/2 cup confectioners' sugar, 3/4 cup brown sugar, 30 balls pressed between 60 pretzels, 8 oz chopped semi-sweet chocolate, chilled before dipping; stores 10 days in the fridge or 3 months frozen); Add a Pinch uses a similar peanut butter filling with 1 cup graham crumbs, 1 cup icing sugar and melted butter, and dips in chocolate chips melted with peanut butter
 ok  Both freeze the sandwiches briefly before dipping, matching ours. Kept at 7 days in the fridge, shorter than Sally's 10, to be careful. Sally's says to use baking chocolate rather than chips for smooth dipping
+
+# chicken-empanadas
+src Easy Chicken Recipes | https://easychickenrecipes.com/chicken-empanadas/
+src Savor the Flavour | https://savortheflavour.com/chicken-empanadas/
+ok  Filling, dough rounds, 2 tbsp filling per round and 25 to 30 minutes at 200°C (400°F) follow Easy Chicken Recipes (10 empanadas from 2 cups chicken); Savor the Flavour uses a similar tomato, cumin, oregano and paprika filling at about 1/8 cup per empanada, baked at 190°C (375°F) for 35 to 40 minutes because its dough is homemade
+fix Filling is heated until steaming hot (74°C) before chilling and baking, a Health Canada poultry temperature that neither source states
+
+# keema-samosas
+src But First, Chai | https://butfirstchai.com/keema-samosas/
+src Whisk Affair | https://www.whiskaffair.com/mutton-keema-samosa-recipe/
+ok  Filling amounts (250 g meat, 1 onion, 2 tsp ginger-garlic paste, 1 tsp each coriander and garam masala, 12 to 15 store-bought sheets, flour paste) follow But First, Chai; Whisk Affair uses 250 g mince, 2 tsp ginger-garlic paste and 1/2 tsp garam masala with fresh herbs and lime, and fries at 175°C (350°F) on medium heat, which we use
+fix But First, Chai gives no frying temperature or time; used Whisk Affair's 175°C (350°F) and a 3 to 4 minute estimate per batch. Meat cooked until no pink is left (71°C), which Whisk Affair also gives. Left out But First, Chai's raw red onion and extra raw chilies, which would not suit make-ahead samosas, and Whisk Affair's optional charcoal smoke
+
+# paneer-and-potato-samosas
+src Masala and Chai | https://masalaandchai.com/paneer-aloo-samosa/
+src Archana's Kitchen | https://archanaskitchen.com/tandoori-paneer-samosa-recipe-with-baked-option
+ok  Dough (1 1/2 cups flour, 1/3 cup ghee, 1/3 cup water, 1 tsp salt), potato and paneer filling and frying at 165°C (325°F) follow Masala and Chai, which makes 16 samosas
+ok  Archana's Kitchen uses a firm oil-and-flour dough, a thin 18 cm round cut in half into cones, a flour-paste seal and medium-heat frying, matching our shaping; its paneer is marinated and pan-fried so the filling differs
+fix Baked option left out: Masala and Chai says 220°C (425°F) for 20 to 30 minutes while Archana's Kitchen says 180°C (350°F) for about 20 minutes, so they disagree widely
+
+# ham-and-cheese-hand-pies
+src Land O'Lakes | https://www.landolakes.com/recipe/8115/ham-cheese-hand-pies/
+src Food Fanatic | https://www.foodfanatic.com/recipes/easy-ham-and-cheese-hand-pies-recipe/
+ok  Pizza dough, 1 slice of cheese plus ham per pie, egg wash and 230°C (450°F) for 10 to 12 minutes follow Land O'Lakes, which makes 4 large pies
+ok  Food Fanatic uses a pie crust cut in 9 cm rounds at 220°C (425°F) for 7 to 8 minutes with ham and 1 cup of shredded cheese for 9 small pies, which supports cutting ours smaller
+fix Cut into 8 snack-size pies instead of 4, using half a slice of cheese on each side; the bake time is kept at Land O'Lakes' 10 to 12 minutes since the dough is the same thickness. Deli ham is already cooked so no cooking temperature is needed
+
+# baked-cheese-empanadas
+src Laylita's Recipes | https://www.laylita.com/recipes/wprm_print/baked-cheese-empanadas-empanadas-de-queso-al-horno
+src Chisel and Fork | https://www.chiselandfork.com/cheese-empanadas/
+ok  Cheese and onion filling, store-bought rounds, chilling 30 minutes and baking at 200°C (400°F) for 20 to 25 minutes follow Laylita's Recipes (3 cups mozzarella for 15 medium empanadas)
+ok  Chisel and Fork bakes at 200°C (400°F) for 20 to 25 minutes with about 2 tbsp of cheese per 13 cm round, matching our filling amount; it uses pepper jack and no onion
+
+# sweet-potato-and-black-bean-empanadas
+src SBS Food | https://www.sbs.com.au/food/recipes/black-bean-and-sweet-potato-empanadas
+src Food.com (Kelsey Nixon) | https://www.food.com/recipe/black-bean-and-sweet-potato-empanadas-531732
+ok  Dough (3 cups flour, 115 g butter, egg, milk), roasted sweet potato with black beans, cumin, chipotle, 9 cm rounds and 16 minutes at 200°C (400°F) follow SBS Food
+ok  Food.com uses a butter and egg dough with vinegar, cumin, coriander and jalapeno, bakes at 200°C (400°F) for about 25 minutes with larger 15 cm rounds, so ours bakes shorter for the smaller size
+fix SBS Food gives 1/4 tsp salt for the dough and 1 kg sweet potato of which only 1 cup is used; we use 1/2 tsp salt in total (Food.com uses 4 tsp per 4 cups flour) and 250 g sweet potato, about 1 cup roasted. Makes about 20 small empanadas; SBS Food uses egg white for sealing and sesame seeds, we use whole egg as in Food.com
+
+# ethiopian-lentil-sambusas
+src Great British Chefs | https://greatbritishchefs.com/recipes/lentil-sambusa-recipe
+src Demand Africa | https://demandafrica.com/food/recipes/lentil-sambusas/
+ok  Lentil filling (150 g brown lentils, 1 large onion, 1 tbsp berbere, 1 tsp ginger paste, 2 garlic cloves, 300 ml stock simmered 50 to 60 minutes) and frying at 180°C follow Great British Chefs, which makes 24 to 26 sambusas
+ok  Demand Africa uses spring roll sheets with a heaping teaspoon of onion, garlic and jalapeno spiced lentil filling folded into triangles, which supports the wrapper choice
+fix Great British Chefs makes a spiced niter kibbeh butter and a homemade dough; we use plain oil and ready-made spring roll wrappers (Great British Chefs also allows spring roll wrappers). Cutting the wrappers into 3 strips, 1 tbsp of filling and 1 to 2 minutes of frying are our own adaptation for the wrappers, since neither source gives wrapper strip sizes. Demand Africa's baked version left out
+
+# creamy-mushroom-hand-pies
+src Taste | https://tastecooking.com/recipes/creamy-mushroom-hand-pies/
+src 101 Cookbooks | https://www.101cookbooks.com/mushroom-hand-pies/
+ok  Mushroom filling (450 g mushrooms, 3 tbsp butter, 3 garlic cloves, thyme, 1 1/2 tbsp flour, 1/2 cup milk), puff pastry squares and 220°C (425°F) for 20 to 25 minutes follow Taste, which makes about 8 pies
+ok  101 Cookbooks also uses 450 g mushrooms roasted with miso and Gruyere in all-butter dough at 200°C (400°F) for 15 to 20 minutes, so it supports the filling quantity but not the puff pastry timing
+fix Taste uses 1/4 cup dry white wine; left out and replaced with vegetable broth since the dish works without it

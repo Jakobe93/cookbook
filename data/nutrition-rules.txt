@@ -98,7 +98,7 @@ swiss cheese|^swiss | 47
 provolone|manchego|fontina|havarti|gouda|halloumi|paneer | 42
 ^brie|camembert | 20
 blue cheese|gorgonzola | 18
-american cheese|processed cheese|cheese sauce|nacho cheese|velveeta | 51
+american cheese|american-style cheese|cheese slice|processed cheese|cheese sauce|nacho cheese|velveeta | 51
 ice cream|gelato | 4163
 whipped cream|whipped topping|cool whip | 54
 // Grains, flour and bread
@@ -126,7 +126,7 @@ rice noodle|rice vermicelli|vermicelli|rice stick|pad thai noodle|wide fresh ric
 instant ramen|ramen noodle|ramen$ | 4512 | each=85
 udon|yakisoba|fresh ramen | 4512 | each=200
 egg noodle|lo mein|chow mein noodle|wheat noodle|soba | 4512
-egg roll wrapper|spring roll wrapper | 4001 | each=30
+egg roll wrapper|spring roll wrapper|samosa pastry sheet|samosa sheet | 4001 | each=30
 wonton wrapper|dumpling wrapper|gyoza wrapper|rice paper | 4001 | each=9
 gnocchi | 501830
 tortellini | 5455 | each=6
@@ -157,7 +157,7 @@ baguette|french bread|sourdough|crusty bread|italian loaf|italian bread|day-old 
 pizza dough|pizza crust|naan dough | 3700
 puff pastry | 3973
 kataifi|phyllo|filo | 3974
-empanada disc | 3970 | each=40
+empanada disc|empanada dough round|empanada round | 3970 | each=40
 pie crust|pie dough|pie shell|tart shell|pastry dough | 3970 | each=270
 granola | 1222
 rice cereal|crispy rice|crisp rice|rice krispie | 1265

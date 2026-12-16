@@ -89,3 +89,19 @@ marshmallow-popcorn-balls | Chewy, buttery popcorn pressed into soft balls with 
 cheesy-spaghetti-cups | Twirled spaghetti baked into muffin-pan nests with marinara and melted mozzarella. Easy hand-held pasta for kids' parties.
 
 peanut-butter-pretzel-bites | Sweet-salty peanut butter filling pressed between two pretzels and dipped in chocolate. A no-bake treat for potlucks and holiday trays.
+
+chicken-empanadas | Half-moon pastries filled with shredded chicken, peppers and cumin-spiced tomato. Made with ready-rolled empanada rounds so they come together quickly.
+
+keema-samosas | Crisp triangles of pastry around spiced minced lamb with ginger, chilies and fresh cilantro. Serve hot with mint chutney or ketchup.
+
+paneer-and-potato-samosas | Flaky, crisp samosas with a spiced potato and grated paneer filling. Serve warm with mint or tamarind chutney.
+
+ham-and-cheese-hand-pies | Pockets of pizza dough around deli ham and melty cheese, baked until golden. A quick snack for lunchboxes and game day.
+
+baked-cheese-empanadas | Half-moon pastries with a gooey mozzarella and onion filling, baked until golden. Chilling first keeps the cheese from leaking out.
+
+sweet-potato-and-black-bean-empanadas | Flaky butter-dough half-moons filled with roasted sweet potato, black beans and smoky chipotle. A meat-free party snack that reheats well.
+
+ethiopian-lentil-sambusas | Crisp triangles of spiced brown lentils with onion, ginger and berbere. A vegan Ethiopian snack that is also good cold.
+
+creamy-mushroom-hand-pies | Puff pastry triangles around thyme-scented mushrooms in a creamy sauce. Flaky outside, savoury inside.
