@@ -80,3 +80,19 @@ provoleta-argentinian-grilled-provolone | keeps 0
 fried-camembert-with-cranberry-sauce | keeps 0 ; window 1-24h @1-2: Cut and bread the wedges, then cover and chill
 
 ontario-cheese-board-with-warm-maple-brie | keeps 1
+
+chicken-lollipops | keeps 3 ; freezes 3
+
+pork-belly-burnt-ends | keeps 4 ; freezes
+
+char-siu-pork-bites | keeps 4 ; freezes ; window 3-48h @1: Marinate the pork
+
+dak-kkochi-korean-chicken-skewers | keeps 3 ; window 1-24h @1: Marinate the chicken
+
+pinchos-morunos-spanish-pork-skewers | keeps 3 ; freezes 3 ; window 2-24h @1-2: Marinate the pork
+
+joojeh-kabab-persian-saffron-chicken-skewers | keeps 3 ; freezes 3 ; window 6-24h @1-2: Marinate the chicken
+
+chicken-65 | keeps 2 ; window 1-36h @1: Marinate the chicken
+
+nem-nuong-vietnamese-grilled-pork-skewers | keeps 3 ; freezes 3 ; window 1-24h @1: Marinate the pork

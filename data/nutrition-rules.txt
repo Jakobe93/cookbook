@@ -256,7 +256,7 @@ kielbasa|smoked sausage|andouille|polish sausage|chouriço | 502375
 hot dog|wiener|frankfurter|cocktail sausage|^dog$ | 1185
 chicken thighs and drumstick|chicken drumsticks and thigh|chicken piece|bone-in chicken|whole chicken|chicken legs?$ | 560 | each=1000
 chicken thigh | 853
-chicken wing | 626
+chicken wing|chicken drumette|drumette | 626
 chicken drumstick | 844
 chicken breast|chicken tender|chicken cutlet|chicken supreme | 841 | each=200
 cooked chicken|rotisserie chicken|shredded chicken|leftover chicken | 919

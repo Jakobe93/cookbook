@@ -260,3 +260,58 @@ src Milk.org (Ontario Dairy) | https://new.milk.org/discover-dairy/recipes/local
 src Elle Canada | https://ellegourmet.ca/canadian-cheese-plate-recipe
 ok  Milk.org makes a board for 6: a wheel of brie baked 10 minutes at 180°C (350°F), 1 cup (about 200 g) each of gouda, old cheddar and alpine cheese, a mozzarella or bocconcini, grapes, raspberries, tomatoes, apple, maple cookies, 15 to 20 crackers and a maple Greek yogurt dip; Elle Canada also builds a board around Canadian cheeses, maple and a soft cheese
 fix Milk.org's "1 cup (about 200 g)" of each hard cheese is more than a cup of cubes (about 150 g), so used 150 g each; its dip says "2/3 cup" of maple syrup for 1/2 cup yogurt, which looks like a misprint, so used 2 tbsp in the dip and 1 tbsp to drizzle the brie. Left out the optional deli meats
+
+# chicken-lollipops
+src The Big Man's World | https://thebigmansworld.com/chicken-lollipop/
+src Julie's Eats & Treats | https://www.julieseatsandtreats.com/chicken-drumstick-lollipops
+fix  The Big Man's World fries 3 to 4 minutes in 1/2 cup of oil, which is too short for bone-in chicken; I use about 1 cup of oil, fry 8 to 10 minutes per batch and require 74°C (165°F), which both sources give as the safe temperature (Julie's bakes 25 minutes at 200°C to 74°C)
+ok  Spice mix, flour 3 tbsp, cornstarch 4 tbsp and 1 egg follow The Big Man's World (450 g chicken, 175°C oil); drumettes instead of whole wings, and Julie's frenching method
+
+# pork-belly-burnt-ends
+src Kitchen Sanctuary | https://www.kitchensanctuary.com/pork-belly-burnt-ends/
+src Food Network | https://www.foodnetwork.com/recipes/jeff-mauro/honey-glazed-pork-belly-burnt-ends-5299593.amp
+fix  Kitchen Sanctuary's oven method roasts only 2 1/2 hours total and its smoker method adds a foil-covered stage; Food Network does 2 hours then 1 1/2 to 2 hours covered, so I use 2 hours uncovered, 1 hour covered and 15 minutes uncovered to get the belly tender in an oven
+ok  Rub, vinegar spritz, glaze (1/2 cup BBQ sauce, 2 tbsp each butter, honey, brown sugar) and 1 kg belly follow Kitchen Sanctuary; Food Network uses 6 to 8 lb belly with 1/4 cup rub, 3 tbsp honey and 1 cup BBQ sauce at 150°C, same method
+ok  Kitchen Sanctuary prints "120°C/275°F" for the oven but 120°C/250°F for the smoker; 120°C is 250°F so I use 120°C (250°F)
+
+# char-siu-pork-bites
+src RecipeTin Eats | https://www.recipetineats.com/chinese-barbecue-pork-char-siu/
+src NoRecipes | https://norecipes.com/chinese-barbecued-pork-char-siu/
+fix  Added a 71°C (160°F) check for the pork (Health Canada's temperature for pork); RecipeTin Eats gives none and NoRecipes stops at 71°C (160°F) before broiling
+ok  Amounts follow RecipeTin Eats (1.2 kg pork shoulder, 1/4 cup each honey and hoisin, 1 tsp five-spice, 160°C roast 30+30+20+10 minutes, 2 tbsp extra honey in the glaze); the optional red food colouring is left out and the two soys are combined as 3 tbsp
+ok  NoRecipes uses pork belly with maltose, hoisin and a long marinade and broils to finish, same marinate-roast-baste idea; I chose the shoulder version and cut it into cubes after resting
+
+# dak-kkochi-korean-chicken-skewers
+src Maangchi | https://www.maangchi.com/recipe/dak-kkochi
+src Beyond Kimchee | https://www.beyondkimchee.com/dakkochi-chicken-skewers/
+fix  Added a 74°C (165°F) check for the chicken and a set-aside portion of sauce for dipping so raw-chicken brush does not touch it, neither source says this
+ok  Chicken marinade and the red gochujang sauce follow Maangchi (2 lb thighs, 1/3 cup each gochujang and rice syrup, 2 tbsp gochugaru, 5 minutes per side then sauce); the optional rice cake is left out. Maangchi grills, I use a skillet which she also lists
+ok  Beyond Kimchee glazes with soy, oyster sauce and mirin instead of gochujang (a soy-garlic style) but sears 2 to 3 minutes per side and then glazes on medium-low, which matches the method; I cut the pieces 3 cm to cook through in 10 minutes
+
+# pinchos-morunos-spanish-pork-skewers
+src Spanish Sabores | https://spanishsabores.com/spanish-pork-skewers-recipe-pinchos-morunos/
+src NPR | https://www.npr.org/130516910
+fix  Spanish Sabores cooks to 62°C (145°F); I cook to 71°C (160°F), Health Canada's temperature for pork cubes
+ok  Spices, 900 g tenderloin, garlic and olive oil follow Spanish Sabores (2 lb, 1 tbsp cumin, 1 tbsp paprika, 1/4 cup oil, marinate 2 hours or overnight)
+ok  NPR is stronger (1/2 cup oil, 3 tbsp cumin, cayenne, parsley) with sirloin and 12 to 15 minutes on a hot grill, close to the cook time I give
+
+# joojeh-kabab-persian-saffron-chicken-skewers
+src The Delicious Crescent | https://www.thedeliciouscrescent.com/persian-grilled-chicken-kabobs/
+src The Mediterranean Dish | https://www.themediterraneandish.com/joojeh-kabob-persian-chicken-kabob-recipe/
+fix  The marinade uses the yogurt option from The Delicious Crescent (1/3 cup yogurt plus 2 tbsp lemon) and I take the saffron water to a total of 2 tbsp with 1/2 tsp saffron; the Delicious Crescent says 1/2 tsp for 2 lb, The Mediterranean Dish 1/4 tsp for 1 kg, so 1/2 tsp is the high end
+ok  Thighs, onion, garlic, saffron basting butter and 6 to 24 hours marinade follow The Delicious Crescent; its grill time is 6 to 8 minutes per side, The Mediterranean Dish says 10 to 12 minutes total, so I use 12 to 15
+ok  Both give 74°C (165°F) for doneness
+
+# chicken-65
+src Swasthi's Recipes | https://www.indianhealthyrecipes.com/chicken-65-recipe/
+src Archana's Kitchen | https://archanaskitchen.com/chicken-65-recipe
+fix  Added a 74°C (165°F) check for the chicken; Swasthi's gives a time (about 5 minutes) but no temperature
+ok  Amounts follow Swasthi's Recipes (600 g chicken, 4 tbsp cornstarch, 2 tbsp rice flour, 1 egg white, 1 1/2 tsp chili powder in the marinade and 2 tsp in the paste, 2 sprigs curry leaves fried, 4 to 6 chilies); I use 4 chilies and 4 sprigs in total
+ok  Archana's Kitchen uses a besan-and-yogurt batter and pan-fries 8 to 10 minutes with more garlic and pepper; it agrees on the lemon, chili, garlic and curry leaf flavour but uses a different coating, which I did not follow
+
+# nem-nuong-vietnamese-grilled-pork-skewers
+src Food Network | https://www.foodnetwork.com/recipes/vietnamese-bbq-pork-meatballs-nem-nuong-3644728.amp
+src Wok & Kin | https://www.wokandkin.com/nem-nuong/
+fix  Added the 71°C (160°F) check for the pork; Food Network says only "cooked through"
+ok  Pork, fat, shallots, garlic, sugar, fish sauce, pepper and rice powder follow Food Network (1 1/2 lb loin, 4 oz fat, 3 tbsp rice powder, 1 1/2 tbsp balls, medium-low grill); the 1 tbsp oil is for oiling the grill and hands
+ok  Wok & Kin has 5 parts pork to 1 part fat and a longer ingredient list (bouillon, baking soda, annatto oil, honey-fish sauce glaze) and about 10 minutes of grilling, since it presses a thin layer onto skewers; I did not follow those parts. Its page summary gave no oven temperatures, so I could not cross-check the grill heat
