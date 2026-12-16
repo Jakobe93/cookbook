@@ -240,3 +240,51 @@ src Chili Pepper Madness | https://chilipeppermadness.com/recipes/pickled-jalape
 ok  Follows Mexican Made Meatless (1 lb carrots, onion, jalapenos, 4 garlic, 3 bay leaves, 1 tsp each peppercorns and oregano, 2 tbsp oil, carrots sauteed then aromatics about 8 minutes, spices 3, hot vinegar brine, rest overnight, keeps 1 to 2 weeks); Chili Pepper Madness cooks the vegetables in oil 5 minutes, then simmers them in the brine 10 minutes and keeps them several weeks
 ok  Brine is 1 1/2 cups each of vinegar and water (Mexican Made Meatless 1 1/2 and 1 3/4, Chili Pepper Madness 1 and 1) and salt is 2 tsp (versus 1 tsp and 1 tbsp), the middle of the two
 fix Kept to 7 days in the fridge because the vegetables are cooked in oil and neither source is tested for canning; do not can. Used half an onion and 2 jalapenos to suit a 1 litre jar, and skipped boiling the jar, washing it in hot soapy water instead since these are fridge pickles
+
+# chili-corn-chip-pie
+src Taste of Home | https://www.tasteofhome.com/recipes/frito-pie/print/
+src Brown Eyed Baker | https://www.browneyedbaker.com/frito-chili-pie-recipe/
+ok  Follows Taste of Home (450 g beef and 1 onion, two 15 oz cans pinto beans in seasoned tomato sauce, a 9 1/4 oz bag of corn chips, two 10 oz cans of enchilada sauce, 2 cups cheddar, baked at 175°C (350°F) for 15 to 20 minutes); Brown Eyed Baker makes a from-scratch chili with 900 g beef, bakes at 190°C (375°F) for about 30 minutes and uses the same chips, cheddar and green onions
+ok  Taste of Home serves 6 as a meal; written for 8 small snack servings. Beef cooked until no pink is left (71°C), added to the step as neither source gives a temperature
+
+# ham-salad-sandwich-spread
+src Spend With Pennies | https://spendwithpennies.com/ham-salad
+src Taste of Home | https://www.tasteofhome.com/recipes/ham-salad-spread/
+ok  Follows Spend With Pennies (1 lb ham pulsed in a food processor, 3/4 cup mayonnaise, celery, pepper, optional relish and mustard); Taste of Home adds a chopped hard-boiled egg and mixes 3/4 cup mayonnaise with 1 tbsp mustard and 2 tsp relish into about 3 cups ham, with much less celery (2 tbsp)
+ok  Celery set at 1/2 cup, between Spend With Pennies (1 cup) and Taste of Home (2 tbsp); egg from Taste of Home, hard-boiled until firm. Neither source gives a fridge time (Spend With Pennies says "a few days"), so 3 days is my choice for a mayonnaise and egg spread
+
+# campfire-banana-boats
+src Fresh Off the Grid | https://freshoffthegrid.com/campfire-banana-boats/
+src Taste of Home | https://www.tasteofhome.com/recipes/banana-boats
+ok  Fresh Off the Grid's classic boat uses 2 tbsp chopped milk chocolate, 8 mini marshmallows and a graham square per banana, wrapped in foil for about 10 minutes; Taste of Home uses 2 tsp mini chips and 1 tbsp mini marshmallows per banana and grills 5 to 10 minutes covered over medium heat
+ok  Fillings set between the two (1 tbsp chips, 2 tbsp marshmallows per banana); 5 to 10 minutes covers both timings. Foil should be heavy-duty (Taste of Home)
+
+# cheeseburger-biscuit-bombs
+src Taste of Home | https://www.tasteofhome.com/recipes/cheeseburger-bombs/print/
+src The Cookie Rookie | https://www.thecookierookie.com/cheeseburger-bombs/
+ok  Follows Taste of Home (1/2 lb beef, 1/4 cup each onion, bacon and ketchup, 2 tbsp each mustard and pickle, 8 large biscuits, 1/2 cup cheddar, egg wash, 175°C (350°F) for 18 to 20 minutes); The Cookie Rookie uses 1 lb beef, ketchup, Worcestershire and pickle, a butter brush and 190°C (375°F) for about 20 minutes for the same 8 bombs
+ok  Filling amount (2 tbsp per biscuit) follows Taste of Home, which fits the dough; The Cookie Rookie's 1 lb of beef makes a heavier bomb. Storage: Cookie Rookie says 4 days in the fridge and 3 months frozen; I chose 3 days to be cautious. Beef cooked until no pink is left (71°C), added since neither source gives a temperature
+
+# fruit-salsa-with-cinnamon-chips
+src Cooking Classy | https://www.cookingclassy.com/fruit-salsa-baked-cinnamon-sugar-chips/
+src Taste of Home | https://www.tasteofhome.com/recipes/tangy-fruit-salsa-with-cinnamon-chips
+ok  Follows Cooking Classy (1 lb strawberries, 1 peach, 1 mango, 3 kiwis, 1 1/2 tsp lemon juice, 2 tbsp strawberry jam; 1/4 cup sugar, 1 tsp cinnamon, 6 six-inch flour tortillas, 2 tbsp butter, cut in 6 wedges each); Taste of Home uses strawberries, orange, kiwi and drained pineapple with 1/3 cup sugar and 1/4 cup butter for 10 eight-inch tortillas
+ok  Oven temperature: Cooking Classy bakes at 205°C (400°F) for 10 to 12 minutes, Taste of Home at 175°C (350°F) for 5 to 10 minutes; I used the middle, 190°C (375°F) for 8 to 10 minutes. Cooking Classy says to serve the salsa within 2 hours and use fresh fruit; kept at 1 day in the fridge to be safe, although it gets watery
+
+# marshmallow-popcorn-balls
+src Budget Bytes | https://www.budgetbytes.com/popcorn-balls/
+src The Novice Chef | https://thenovicechefblog.com/marshmallow-popcorn-balls/
+ok  Follows Budget Bytes (1/2 cup kernels popped in 3 tbsp oil for about 12 cups, 1/2 cup sugar, 1/2 cup corn syrup, 1/4 tsp salt boiled 2 1/2 minutes, then 2 tbsp butter, 1/2 tsp vanilla and 1/4 cup mini marshmallows; makes 12 balls; keeps up to 3 days at room temperature)
+ok  The Novice Chef uses the same 12 cups of popcorn but a different syrup of 3/4 cup corn syrup, 1/4 cup butter, powdered sugar and 5 cups marshmallows for 24 balls and keeps 5 days; it confirms the method of pouring a hot syrup over the popcorn and shaping with buttered hands. I kept Budget Bytes' syrup
+
+# cheesy-spaghetti-cups
+src Food Network | https://www.foodnetwork.com/fnk/recipes/easy-cheesy-spaghetti-cupcakes-11331182
+src Food.com | https://www.food.com/amp/recipe/spaghetti-cupcakes-149584
+ok  Follows Food Network (8 oz spaghetti, 1 1/2 cups marinara, 1 1/2 cups mozzarella, Parmesan to garnish, 12-cup muffin pan, 15 minutes at 205°C (400°F), 5 minutes cooling); Food.com uses 8 oz spaghetti, 4 eggs, 1/2 cup Parmesan, 1 1/2 cups sauce and 2 cups mozzarella at 190°C (375°F) for about 15 minutes
+ok  Oven set at 190°C (375°F), Food.com's temperature, within the range of the two. Food.com binds the pasta with eggs; Food Network does not, so I followed it and added the 5-minute rest so the cups hold. Mozzarella amount (1 1/2 cups) converted to about 150 g
+
+# peanut-butter-pretzel-bites
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/chocolate-peanut-butter-pretzel-bites/
+src Add a Pinch | https://addapinch.com/peanut-butter-pretzel-bites-recipe
+ok  Follows Sally's Baking Addiction (1 cup creamy peanut butter, 2 tbsp butter, 1/2 cup confectioners' sugar, 3/4 cup brown sugar, 30 balls pressed between 60 pretzels, 8 oz chopped semi-sweet chocolate, chilled before dipping; stores 10 days in the fridge or 3 months frozen); Add a Pinch uses a similar peanut butter filling with 1 cup graham crumbs, 1 cup icing sugar and melted butter, and dips in chocolate chips melted with peanut butter
+ok  Both freeze the sandwiches briefly before dipping, matching ours. Kept at 7 days in the fridge, shorter than Sally's 10, to be careful. Sally's says to use baking chocolate rather than chips for smooth dipping

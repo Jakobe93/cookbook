@@ -10,3 +10,52 @@ src Sally's Baking Addiction | https://sallysbakingaddiction.com/peanut-butter-c
 src Preppy Kitchen | https://preppykitchen.com/peanut-butter-chocolate-chip-cookies/
 ok  Base follows Sally's Baking Addiction (2 1/2 cups flour, 1 cup butter, 1 cup sugar plus 3/4 cup brown sugar, 2 eggs, 2 tsp vanilla, 1 tsp each baking powder and soda, 1 hour chill, 350°F for 14-15 minutes, about 30 cookies). Preppy Kitchen uses 2 1/4 cups flour, 1 cup butter, 1 1/2 cups peanut butter and chocolate chips, no chill and 12-14 minutes.
 fix Sally uses 2 cups of peanut butter and chips, Preppy Kitchen 1 1/2 cups, so I used 1 3/4 cups of each as the middle. Bake time set to 13-14 minutes, between the two sources. Sally's yield is about 32 cookies and Preppy Kitchen's 30; listed 30.
+
+# sesame-balls-jian-dui
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/jian-dui-fried-sesame-balls-recipe
+src Omnivore's Cookbook | https://omnivorescookbook.com/sesame-balls/
+ok  Dough and method follow King Arthur (16 balls, about 130 g flour plus a 1 1/2 tbsp flour and water slurry for the seeds, 1/4 cup sugar, 9 g of bean paste per ball, 30 minute rest, fried 4-6 minutes until they float plus 8-10 more); Omnivore's Cookbook makes 12 larger balls from about 190 g flour and 3/4 cup water, with a similar rest and a 15 minute fry
+fix Fry oil set at 130°C (265°F), between King Arthur's 120°C (250°F) and Omnivore's 135-143°C (275-290°F) target (its own 150°C start conflicts with that range), with a hard limit of 150°C (300°F) that both sources give. Total fry time about 15 minutes per batch matches both. Sesame balls are only best the day they are fried (both sources), so keeps 0
+
+# tang-yuan-black-sesame-rice-balls
+src Omnivore's Cookbook | https://omnivorescookbook.com/black-seseam-sweet-rice-balls
+src The Woks of Life | https://thewoksoflife.com/tang-yuan-recipe/
+ok  Amounts follow Omnivore's Cookbook (60 g sesame, 50 g brown sugar, 85 g butter, 200 g rice flour, 200 ml warm water, 24 balls, boil until they float then 2 more minutes); The Woks of Life uses 2 oz sesame, 3 oz sugar and 6 tbsp butter with 1 cup of flour and 1/2 cup of water for 12 balls
+ok  Water cut to 3/4 cup (180 ml) between Omnivore's 200 ml and The Woks of Life's drier dough, with an instruction to add a spoonful more if crumbly. Shaped balls can be frozen and cooked from frozen (Omnivore's Cookbook), so freezes refers to the uncooked balls
+
+# coconut-ladoo
+src Veg Recipes of India | https://www.vegrecipesofindia.com/coconut-ladoo-recipe-with-condensed-milk/
+src Swasthi's Recipes | https://indianhealthyrecipes.com/coconut-ladoo-coconut-balls-recipe
+ok  Follows Veg Recipes of India's second version (2 1/2 cups desiccated coconut, 1 cup condensed milk, 1 tbsp ghee, 3 tbsp coconut to roll, cook until it leaves the pan sides); Swasthi's Recipes uses 1 1/2 to 1 3/4 cups coconut with 150 ml condensed milk and 1/4 cup milk for 18 balls, about the same coconut to milk ratio
+ok  Veg Recipes of India prints cardamom as 1/3 tsp in the list and 1/2 tsp in the method; Swasthi uses a pinch, so 1/4 tsp. Storage: Veg Recipes of India says 8-10 days in the fridge, Swasthi 3-4 days, so keeps 5
+
+# shahi-tukda
+src Veg Recipes of India | https://www.vegrecipesofindia.com/shahi-tukra-recipe-shahi-tukda
+src Swasthi's Recipes | https://www.indianhealthyrecipes.com/shahi-tukda/
+ok  Follows Veg Recipes of India (1 litre milk simmered to one third, 3 tbsp milk powder, 6 slices bread toasted in 2 tbsp ghee, syrup of 1/2 cup sugar and 1/4 cup water, cardamom, saffron and rose water; served 4); Swasthi's Recipes uses 3 1/2 cups milk reduced to 2 cups with 4 tbsp sugar, deep-fried bread and a thinner 1/3 cup sugar and 1/2 cup water syrup, served 6
+ok  Rabri sugar set at 3 tbsp, between Veg Recipes of India's 2 to 2 1/2 tbsp and Swasthi's 4 tbsp (the latter prints 3 tbsp in one place). Serves 6 as a smaller portion (one half-slice each), between the sources' 4 and 6. Bread is shallow-toasted in ghee, not deep-fried
+
+# simnel-cake
+src Nigella Lawson | https://www.nigella.com/recipes/simnel-cake
+src Jane's Patisserie | https://www.janespatisserie.com/wprm_print/simnel-cake
+ok  Cake follows Nigella (20 cm springform, 175 g butter, 175 g sugar, 225 g flour, 3 eggs, 600 g dried fruit and cherries, 170°C for 30 minutes then 150°C for about 1 1/2 hours, 11 apostle balls); Jane's Patisserie bakes an 8-inch cake at 150°C for 2 hours with more ground almonds (150 g) and mixed spice
+fix Marzipan set at 750 g, between Nigella's 1 kg and Jane's 500 g, split 300 g middle, 300 g top and 150 g for 11 balls (about 14 g each, smaller than Nigella's 2.5 cm balls). Nigella and Jane's both brush with egg or egg white and torch it; I left raw egg white out for safety and stick the balls on with warm jam, with the torch or grill optional
+ok  Total 260 minutes: batter 20, layering 10, baking 120 (30 at 170°C plus 90 at 150°C, as Nigella; Jane's bakes 120 at 150°C), cooling 90, decorating 20
+
+# witch-finger-cookies
+src Little Sunny Kitchen | https://littlesunnykitchen.com/halloween-wicked-witch-finger-cookies/
+src Baked Bree | https://bakedbree.com/witch-finger-cookies
+ok  Amounts follow Little Sunny Kitchen (300 g flour, 3/4 cup butter, 1 cup powdered sugar, 1 egg, 1 1/2 tsp vanilla, 1 tsp almond extract, 20 cookies, 180°C, 8-10 minutes, keeps 3 days); Baked Bree uses a drier dough (1 cup butter, 2 2/3 cups flour, 1/2 cup granulated plus 1 cup powdered sugar, 2 tsp almond extract, no leavening) chilled 2 hours and baked 15-20 minutes for 24
+fix Chilled 30 minutes and baked 10-12 minutes, between Little Sunny Kitchen (no chill, 8-10 minutes) and Baked Bree (2 hour chill, 15-20 minutes), to keep the thin fingers from spreading. The recipe card's baking powder is used (the text mentions baking soda)
+
+# baked-gujiya
+src Veg Recipes of India | https://www.vegrecipesofindia.com/gujiya-recipe-fried-baked-gujiya/
+src Cook with Manali | https://www.cookwithmanali.com/gujiya/
+ok  Follows Veg Recipes of India's baked version (1 cup whole wheat plus 1 cup all-purpose flour, 2 tbsp ghee, 200 g khoya, 1/2 tbsp ghee to roast it, nuts, raisins, 1/2 tsp cardamom, 200°C for 20-30 minutes, 12 gujiya, keeps 1-2 days in the fridge); Cook with Manali uses 260 g all-purpose flour, 4 tbsp ghee, 187 g khoya with 130 g sugar and coconut, fried, and only suggests an untested bake at 190°C for 15 minutes
+fix Icing sugar 1/2 cup (about 60 g), between Veg Recipes of India's 1/3 cup and Cook with Manali's 130 g sugar for the same amount of khoya. Ghee 3 tbsp total (2 in the dough, 1 tsp for the khoya, the rest for brushing). Baked, not fried, since Manali's bake is untested and Veg Recipes of India's is tested
+
+# birds-nest-cookies
+src Crayons & Cravings | https://crayonsandcravings.com/birds-nest-cookies/
+src Six Sisters' Stuff | https://www.sixsistersstuff.com/recipe/butterscotch-bird-nest-treats-with-chow-mein-noodles/
+ok  Follows Crayons & Cravings (12 oz chow mein noodles, 11 oz milk chocolate chips, 11.5 oz butterscotch chips, 22 nests with 3 eggs each, set 10-15 minutes, stored airtight at room temperature up to a week); Six Sisters' Stuff uses 12 oz of each of noodles, butterscotch and white chocolate chips, makes 12 larger nests with 36 eggs and chills them
+ok  Kept at room temperature as the first source advises (it warns the fridge can make chocolate bloom)

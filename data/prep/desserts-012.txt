@@ -2,3 +2,19 @@
 glazed-lemon-loaf | keeps 4 ; freezes 3 ; ahead 1 @1-3: Bake the loaf, wrap it and glaze the next day
 
 peanut-butter-chocolate-chip-cookies | keeps 7 ; freezes 3 ; ahead 3 @1-2: Make the dough and keep it in the fridge before scooping
+
+sesame-balls-jian-dui | keeps 0
+
+tang-yuan-black-sesame-rice-balls | keeps 0 ; freezes 2 ; window 1-24h @1-2: Make the filling and chill
+
+coconut-ladoo | keeps 5
+
+shahi-tukda | keeps 1 ; ahead 1 @1: Make the rabri and chill it
+
+simnel-cake | keeps 7 ; freezes 3 ; ahead 5 @1-4: Bake, cool and wrap the cake, then decorate before serving
+
+witch-finger-cookies | keeps 3 ; freezes 3 ; window 1-48h @1-2: Make the dough and chill
+
+baked-gujiya | keeps 2 ; ahead 1 @2: Make the filling and refrigerate it
+
+birds-nest-cookies | keeps 7

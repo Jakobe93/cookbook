@@ -181,7 +181,7 @@ cocoa powder|cocoa$|cacao powder | 4223
 chocolate baton|bar piece | 501893 | each=5
 dark chocolate|bittersweet|70% | 501893 | ml=0.6
 chocolate kiss|hershey | 4373 | each=4.5
-m&m|candy-coated chocolate|smarties | 4373
+m&m|candy-coated chocolate|smarties|mini egg|chocolate egg | 4373 | each=3
 chocolate chip cookie|chocolate-chip cookie | 3813 | each=16
 mars bar|caramel bar|candy bar | 4373 | each=52
 butterscotch chip|semi-sweet|semisweet|chocolate chip|milk chocolate|white chocolate|chocolate$|baking chocolate|chocolate bar|melting wafer|candy melt | 4373
@@ -367,7 +367,7 @@ cranberries, dried|dried cranberr|craisin | 5390
 cranberr | 1538
 blackberr|mixed berr|berry|berries | 1515
 cherr | 1531 | each=8
-raisin|currant|sultana|dried apricot|dried fig|prune | 1745 | each=0.5
+raisin|currant|sultana|mixed dried fruit|dried fruit|dried apricot|dried fig|prune | 1745 | each=0.5
 medjool|date$|dates|pitted date | 5401 | ml=0.6
 watermelon wedge|melon wedge|watermelon slice|watermelon cube | 1691 | each=80
 watermelon|cantaloupe|honeydew|melon | 1691 | each=2000
@@ -506,3 +506,4 @@ cocoa mix|hot chocolate mix|hot cocoa mix | 2869
 instant (french )?vanilla pudding mix|pudding mix|instant pudding | 4419 | use=1.1
 milk of choice|milk or non-dairy | 61
 margarine|vegan butter|plant butter|dairy-free butter | 118
+khoya|mawa|khoa | 66 | use=0.6
