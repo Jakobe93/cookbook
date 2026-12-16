@@ -83,3 +83,19 @@ murukku | Crunchy spirals of rice flour and roasted urad dal, spiced with sesame
 chicken-momo-with-tomato-achar | Little pleated dumplings of spiced ground chicken, steamed until tender and served with a warm, tangy tomato achar. A Nepali street-food staple.
 
 perkedel-kentang-indonesian-potato-fritters | Golden mashed-potato patties with a little chicken, scallion and crispy shallots, dipped in egg and shallow-fried. Served warm with sweet soy and chilies, a staple of Indonesian snack tables.
+
+korean-gochujang-wings | Sticky, sweet and savoury baked wings in a gochujang glaze with garlic, ginger and sesame. Marinate ahead and the oven does the rest.
+
+salt-and-pepper-chicken-wings | Super crisp oven wings with nothing but coarse salt, lots of cracked pepper and a touch of garlic. The baking powder is what makes the skin crackle.
+
+jerk-chicken-wings | Fiery, fragrant baked wings with allspice, thyme, scotch bonnet and lime. A second brush of reserved marinade gives the edges a sticky char.
+
+teriyaki-chicken-wings | Sticky baked wings tossed in a homemade soy, honey and ginger teriyaki glaze. No bottled sauce needed.
+
+sun-dried-tomato-hummus | A creamy hummus with a sweet, tangy red tint from sun-dried tomatoes and a hint of oregano. Ready in 15 minutes.
+
+vegan-cashew-queso | A creamy, tangy dairy-free queso made from cashews, potato and nutritional yeast, spiked with fire-roasted tomatoes and spices. Great with chips or over nachos.
+
+roasted-carrot-hummus | A sweet roasted carrot and chickpea hummus with tahini, sumac, harissa and a pistachio crunch. Bright orange and good with pita or veggies.
+
+whipped-goat-cheese-with-hot-honey-and-bacon | A fluffy whipped goat cheese spread in a few minutes, topped with crisp bacon, green onion and a drizzle of spicy honey.

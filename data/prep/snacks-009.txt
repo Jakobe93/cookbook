@@ -84,3 +84,19 @@ murukku | keeps 14
 chicken-momo-with-tomato-achar | keeps 2
 
 perkedel-kentang-indonesian-potato-fritters | keeps 2 ; window 1-24h @1-4: Make the patties and chill
+
+korean-gochujang-wings | keeps 3 ; window 1-24h @1-2: Make the sauce and marinate the wings in the fridge
+
+salt-and-pepper-chicken-wings | keeps 3 ; ahead 1 @1-2: Season the wings, lay them on the rack and refrigerate uncovered
+
+jerk-chicken-wings | keeps 3 ; window 1-8h @1-2: Blend the marinade and marinate the wings in the fridge
+
+teriyaki-chicken-wings | keeps 3 ; freezes 1
+
+sun-dried-tomato-hummus | keeps 5 ; freezes 1
+
+vegan-cashew-queso | keeps 5
+
+roasted-carrot-hummus | keeps 5 ; freezes 1
+
+whipped-goat-cheese-with-hot-honey-and-bacon | keeps 3

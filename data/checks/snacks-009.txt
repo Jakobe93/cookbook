@@ -260,3 +260,55 @@ src What To Cook Today | https://whattocooktoday.com/perkedel-kentang-potato-fri
 src Daily Cooking Quest | https://dailycookingquest.com/perkedel-kentang.html
 ok  What To Cook Today (base): 500 g potato, 100 g ground meat, Chinese celery, 2 tbsp fried shallots, 1 tbsp cornstarch, 1/2 tsp each salt and white pepper, egg-dipped, chilled 1 hour, fried 2 to 3 minutes per side. Daily Cooking Quest also uses mashed potato with ground meat cooked first, fried shallots, scallions, a chill of 1 hour and an egg dip before frying.
 fix I used chicken, cooked to 74°C, instead of the base's "pork or chicken" (pork would need 71°C) and added Daily Cooking Quest's pinch of nutmeg (it uses 1/2 tsp) with a bit more salt. Scallions replace Chinese celery leaves. The base's total of 1 hour 55 minutes matches the step timers.
+
+# korean-gochujang-wings
+src House of Nash Eats | https://houseofnasheats.com/oven-baked-korean-bbq-chicken-wings/
+src The Big Man's World | https://thebigmansworld.com/korean-wings/
+ok  Marinade follows House of Nash Eats (4 lb wings with 1/4 cup each gochujang, brown sugar and soy sauce, 6 garlic cloves, 1 tbsp ginger, sesame oil, rice vinegar) scaled to 900 g, with the gochujang and soy raised to the 3 tbsp The Big Man's World uses for 2 lb
+fix Big Man's World sets aside leftover marinade after the raw wings are in it for brushing; we reserve 2 tbsp of the sauce before the wings go in so the glaze is food safe, and baked at 220°C (425°F) for 40 minutes then broiled, the middle of Nash Eats (175°C then 200°C, 60 min) and Big Man's (220°C, 25 min plus broil), to 74°C
+ok  Minced onion left out (Nash Eats 2 tbsp) and a little extra garlic added so the sauce stays simple; marinating 30 minutes sits within both sources (Nash Eats 2 to 4 hours or overnight, Big Man's 10 minutes to 12 hours), at the short end so it fits a snack timeline
+
+# salt-and-pepper-chicken-wings
+src The Endless Meal | https://www.theendlessmeal.com/salt-and-pepper-chicken-wings/
+src Jo Cooks | https://www.jocooks.com/recipes/crispy-baked-salt-and-pepper-chicken-wings/
+ok  Base is The Endless Meal: 2 lb wings, 2 tbsp olive oil, 1 tbsp baking powder, 2 tsp sea salt, 2 tsp pepper, 1 tsp garlic powder, 425°F rack bake about 45 minutes; Jo Cooks matches on oil, salt and oven (425°F, 40 to 45 minutes) and uses 1 tsp pepper with optional baking powder
+ok  Pepper set at 1 1/2 tsp, the middle of the two sources; both state 74°C (165°F) as the finished temperature
+
+# jerk-chicken-wings
+src The Cookie Rookie | https://www.thecookierookie.com/wprm_print/jerk-chicken-wings
+src Dinner, then Dessert | https://dinnerthendessert.com/jerk-chicken-wings/
+ok  Base is The Cookie Rookie (3 to 4 lb wings, 2 scotch bonnets, allspice, thyme, 2 tbsp brown sugar, 1/3 cup soy, 2 tbsp oil, 2 tbsp vinegar, lime; marinate 1 to 8 hours, 425°F for 20 minutes, brush with reserved marinade, 15 more minutes) scaled to 900 g
+fix Soy sauce and vinegar sit between the two sources: Dinner, then Dessert uses 3/4 cup soy and 1/2 cup vinegar for 3 lb, Cookie Rookie 1/3 cup and 2 tbsp for 3 to 4 lb, so we use 1/4 cup soy and 3 tbsp vinegar for 900 g; one scotch bonnet instead of two, and Dinner, then Dessert's cinnamon and cloves left out
+ok  Reserved marinade is blended and set aside before it meets raw chicken (as in Cookie Rookie), unlike Dinner, then Dessert which brushes on marinade used on raw wings; the 74°C finished temperature is Health Canada's for poultry (Cookie Rookie gives no temperature; Averie Cooks' baked jerk wings state 165°F)
+
+# teriyaki-chicken-wings
+src Just One Cookbook | https://www.justonecookbook.com/teriyaki-wings/
+src White on Rice Couple | https://whiteonricecouple.com/teriyaki-chicken-wings/
+ok  Marinade aromatics and sauce follow Just One Cookbook (2 lb wings, 1 tbsp sesame oil, 1 tsp ginger, 2 garlic, 2 tbsp honey, 2 tbsp brown sugar, 1/4 cup soy); honey, sugar and soy match, and the oven method (425°F, 30 minutes, flip, 10 to 20 minutes) comes from the second source, since the original cooks the wings in a Dutch oven
+fix Sake and mirin are alcohol, so they are replaced with water and rice vinegar, and the brown sugar raised from 2 to 3 tbsp to make up for the sweetness of the mirin; cornstarch (1 tsp, as in the second source) thickens the sauce instead of a long reduction. Cooked to 74°C
+ok  The second source printed no units for its soy, sake and sugar (read as 1/4 cup each); we use 1/4 cup soy and 1/4 cup water. This is an unverified reading, flagged for review
+
+# sun-dried-tomato-hummus
+src Minimalist Baker | https://minimalistbaker.com/simple-sun-dried-tomato-hummus/
+src Taste of Home | https://www.tasteofhome.com/recipes/sun-dried-tomato-hummus/print
+ok  Follows Minimalist Baker: 1/2 cup dry sun-dried tomatoes soaked 5 minutes, one 15 oz can chickpeas, 1/4 cup tahini, 3 tbsp lemon, 1 tsp oregano, 2 to 4 tbsp oil, 1/4 to 1/2 cup chickpea liquid; keeps 5 to 7 days
+ok  Taste of Home blends a 7 oz jar of oil-packed tomatoes with 2 cans of chickpeas and no tahini, a larger batch with about the same tomato-to-chickpea balance; our can is 540 ml (a Canadian can), 2 garlic cloves and 3 tbsp oil are the middle of the Minimalist Baker ranges
+
+# vegan-cashew-queso
+src Cookie and Kate | https://cookieandkate.com/vegan-queso-recipe/comment-page-1/
+src Well Plated | https://www.wellplated.com/vegan-queso/
+ok  Follows Cookie and Kate (2 tbsp oil, 1 onion, 1 cup grated potato, 4 garlic cloves, 1/2 tsp of each spice, 1 cup cashews, 1 1/2 cups water, 1/4 cup nutritional yeast, 2/3 cup tomatoes; simmer until the potato is tender)
+ok  Well Plated uses 1 cup soaked cashews and 1/4 cup nutritional yeast for about 6 cups of queso, the same cashew and yeast amounts, which supports our 1 cup and 1/4 cup; leftovers keep up to 5 days in both
+ok  Unsoaked cashews are simmered until soft, as in Cookie and Kate; white wine vinegar was swapped for plain white vinegar (no alcohol); the blender is vented and covered with a towel because the mixture is hot
+
+# roasted-carrot-hummus
+src The Mediterranean Dish | https://www.themediterraneandish.com/roasted-carrot-hummus/
+src Downshiftology | https://downshiftology.com/recipes/roasted-carrot-hummus/
+ok  Follows The Mediterranean Dish (4 carrots, 1 can chickpeas, 1/3 cup tahini, 1 tsp sumac, 1/2 tsp cumin, 1 to 2 tsp harissa, juice of 1 lemon, about 2 tbsp oil to blend, 425°F for 40 minutes)
+ok  Downshiftology roasts 400°F for 30 to 35 minutes with two cans of chickpeas, 1/2 cup tahini and 1/4 cup oil for 12 oz carrots; we roast at 210°C (410°F) for 30 to 35 minutes, between the two oven temps, and use 2 garlic cloves roasted in their skins as Downshiftology does
+
+# whipped-goat-cheese-with-hot-honey-and-bacon
+src How Sweet Eats | https://www.howsweeteats.com/2023/05/whipped-goat-cheese/
+src The Real Food Dietitians | https://therealfooddietitians.com/honey-whipped-goat-cheese/
+ok  Follows How Sweet Eats: 6 slices bacon, about 11 oz (300 g) goat cheese blended until smooth, 3 green onions, hot honey and black pepper
+ok  The Real Food Dietitians whips 8 oz goat cheese with 4 oz cream cheese and honey, so a liquid or soft cheese helps loosen goat cheese; the optional 1 tbsp of milk is our addition for goat cheese that stays crumbly, not in either source; honey amount (3 tbsp, about the 1/4 cup of that source) is a guess because How Sweet Eats gives none
