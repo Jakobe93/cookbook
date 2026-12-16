@@ -18,3 +18,19 @@ lobiani-georgian-bean-stuffed-bread | keeps 2 ; freezes 2
 olive-fougasse-provencal-olive-flatbread | keeps 2 ; freezes 2
 
 pan-de-jamon-venezuelan-ham-bread | keeps 3 ; freezes 1
+
+moong-dal-kachori | keeps 2 ; window 2-12h @1: Soak the dal
+
+dahi-vada-lentil-fritters-in-yogurt | keeps 2 ; window 4-30h @1-5: Soak, fry and chill
+
+khandvi-gujarati-gram-flour-rolls | keeps 2
+
+kelewele-ghanaian-spiced-fried-plantain | keeps 0
+
+kenyan-potato-bhajia | keeps 0
+
+kuli-kuli-nigerian-peanut-crisps | keeps 14
+
+masala-vada-south-indian-chana-dal-fritters | keeps 1
+
+dabeli-kutchi-potato-pav-buns | keeps 1 ; ahead 2 @1-3: Make the garlic chutney and potato filling

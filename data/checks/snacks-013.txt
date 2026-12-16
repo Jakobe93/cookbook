@@ -64,3 +64,51 @@ src Taste of Home | https://www.tasteofhome.com/recipes/pan-de-jamon-venezuelan-
 src Laylita's Recipes | https://www.laylita.com/recipes/pan-de-jamon-venezuelan-bread-ham/
 ok  Follows Taste of Home: 1/2 cup warm water, 1 tbsp yeast, 3 1/2 to 4 cups flour, 10 tbsp softened butter, 1 egg, 1/2 cup milk, 3 tbsp sugar, 1 tsp salt, 2 tbsp melted butter, 1/2 lb ham, 1/2 cup each raisins and olives, 1 hour per rise, yolk and 1 tsp sugar wash, 350°F for 30 to 35 minutes; 2 loaves, about 20 slices; butter total 170 g is 140 g softened plus 30 g melted
 ok  Laylita's version uses more ham, bacon and olives, a 160°C oven for about 30 minutes, a shorter rise and more sugar; it confirms the same layered ham, raisin and olive filling rolled up in a sweet butter dough. The ham is ready-to-eat deli ham, and I left out Laylita's bacon
+
+# moong-dal-kachori
+src Veg Recipes of India | https://www.vegrecipesofindia.com/dal-kachori-recipe/
+src Hebbar's Kitchen | https://hebbarskitchen.com/moong-dal-ki-kachori-recipe/
+ok  Dough (2 cups flour, 1/2 tsp salt, 1/4 cup ghee rubbed in, rested 30 min), filling (1/2 cup moong soaked 2 hours and crushed coarse, the spice list) and fry times follow Veg Recipes of India; Hebbar's Kitchen uses 2 1/2 cups flour with 3 tbsp hot ghee and adds besan and garam masala to the filling, which I left out.
+fix  Neither source gives an oil temperature (both say low heat or a dough test), so I set 160°C (320°F) so the pastry cooks through before it browns. Made 10 kachori (the first source's text says 9 to 10; its card says 12).
+
+# dahi-vada-lentil-fritters-in-yogurt
+src Indian Healthy Recipes | https://indianhealthyrecipes.com/dahi-vada-recipe/
+src Cook With Manali | https://www.cookwithmanali.com/dahi-vada/
+ok  Urad-only batter, 2 to 3 tbsp chilled water, whisking until it floats, soaking in salted water 15 to 20 minutes, 2 1/2 cups yogurt with 1 tbsp sugar and 1/2 tsp salt, and a 2-hour chill follow Indian Healthy Recipes; Cook With Manali uses half moong, whips 7 to 8 minutes, soaks in lukewarm water 20 minutes and uses 2 cups yogurt with store-bought tamarind chutney, so I used store-bought chutney and skipped the green chutney.
+fix  Neither source gives an oil temperature (both say medium heat), so I set 175°C (350°F). The recipe makes about 26 small vadas; 8 people get about 3 each.
+
+# khandvi-gujarati-gram-flour-rolls
+src Veg Recipes of India | https://www.vegrecipesofindia.com/khandvi-recipe-how-to-make-khandvi
+src Piping Pot Curry | https://pipingpotcurry.com/gujarati-khandvi-recipe/
+ok  Batter ratios (1 cup besan to about 3 cups buttermilk, 1 tsp ginger-chili paste, 1/4 tsp turmeric, hing), the coconut and cilantro filling and the mustard, curry leaf and sesame tempering follow Veg Recipes of India; Piping Pot Curry uses the same 1 part besan to 3 parts yogurt and water and the same plate test.
+ok  The sources disagree on cooking time (about 17 minutes on the lowest heat for the first, 5 to 7 minutes on medium for a small batch in the second), so I used low to medium-low heat for 12 to 15 minutes with the plate test deciding.
+
+# kelewele-ghanaian-spiced-fried-plantain
+src We Eat At Last | https://weeatatlast.com/kelewele/
+src The Storied Recipe | https://thestoriedrecipe.com/kelewele-recipe/
+ok  Plantain cubes tossed in a blended paste of onion, ginger, garlic and spices, 5 to 10 minutes of marinating, medium-heat frying and peanuts on the side follow We Eat At Last; The Storied Recipe blends onion, cayenne, ginger, salt and water and fries at 180°C (360°F) for 4 to 6 minutes, which I used.
+ok  Both sources use roughly 6 plantains for 8 servings; I halved to 3. Cayenne is 1 tsp (the first source's alternative to fresh hot peppers; the second uses 1 tbsp for 6 plantains). The nutmeg stands in for the calabash nutmeg and mixed spice, which are hard to find.
+
+# kenyan-potato-bhajia
+src My Cooking Journey | https://www.mycookingjourney.com/kenyan-potato-bhajia/
+src Chef's Pencil | https://www.chefspencil.com/kenyan-bhajia-potato-fritters/
+ok  Batter (3 medium potatoes, 1 3/4 cups besan, 1/4 cup rice flour, the spice list, kasuri methi and cilantro, thick pancake-batter consistency) follows My Cooking Journey, which gives no frying temperature; I took 160°C (320°F) from Chef's Pencil, which fries thin battered slices 3 to 4 minutes.
+ok  My Cooking Journey says each batch takes about 10 minutes and Chef's Pencil 3 to 4 minutes; I used 4 to 5 minutes until deep golden. Salt is 1 tsp where the first source says only "to taste", and the water is about 1 1/4 cups where the first says "as needed", so adjust to a thick batter.
+
+# kuli-kuli-nigerian-peanut-crisps
+src Nigerian Food TV | https://www.nigerianfoodtv.com/kuli-kuli-nigerian-hausa/
+src Cup of Yum | https://cupofyum.com/recipes/kuli-kuli-west-african-peanut-snack
+ok  Ground roasted peanuts and ginger, squeezing out the oil, shaping, and frying until golden follow Nigerian Food TV (1 cup, about 1/2 tbsp ginger, optional chili); Cup of Yum uses 8 oz (225 g) salted peanuts, 1 tbsp ginger, 1/4 tsp chili, 20 pieces and up to 2 tbsp water, which I used with 200 g peanuts and 1/4 tsp salt for unsalted nuts.
+fix  The first source says to heat the oil "until it begins to smoke", which is unsafe; neither source gives a temperature, so I set 175°C (350°F) and a 3 to 4 minute fry time by colour.
+
+# masala-vada-south-indian-chana-dal-fritters
+src Veg Recipes of India | https://www.vegrecipesofindia.com/masala-vada/
+src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/masala-vada-recipe-chana-dal-vada/
+ok  1/2 cup chana dal soaked 2 hours, the coarse dry grind with chilies, fennel, coriander seed and pepper, the aromatics, 10 vadas and the rice flour fix follow Veg Recipes of India; Indian Healthy Recipes uses 1 cup dal for the same 10 vadas with cinnamon, mint and ginger-garlic paste, and also soaks 2 hours and fries 2 to 3 minutes before turning.
+fix  Neither source gives an oil temperature (both say medium heat and a dough test), so I set 170°C (340°F) so the thick vadas cook through. Salt is 1/2 tsp for the half cup of dal (the first source says only "as needed"; the second uses 1/2 to 3/4 tsp for a whole cup).
+
+# dabeli-kutchi-potato-pav-buns
+src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/dabeli/
+src Ministry of Curry | https://ministryofcurry.com/dabeli
+ok  450 g potatoes, 2 1/2 tbsp dabeli masala, 1 cup peanuts, tamarind chutney, garlic chutney, 8 pav, the sev and pomegranate coating and the butter toasting follow Indian Healthy Recipes; Ministry of Curry also uses 1 to 2 tbsp masala, a garlic-chili chutney, masala peanuts and 2 to 3 minutes per side in a buttered pan.
+ok  I used store-bought dabeli masala and tamarind chutney (both sources allow them) instead of the homemade masala. I boiled the potatoes on the stove rather than in a pressure cooker,.
