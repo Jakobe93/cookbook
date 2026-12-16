@@ -504,3 +504,4 @@ cookie butter|speculoos spread|biscoff spread | 3826 | use=1.1
 apricot | 1498 | each=35
 cocoa mix|hot chocolate mix|hot cocoa mix | 2869
 instant (french )?vanilla pudding mix|pudding mix|instant pudding | 4419 | use=1.1
+milk of choice|milk or non-dairy | 4419

@@ -287,3 +287,53 @@ src Evolving Table | https://www.evolvingtable.com/strawberry-kiwi-smoothie/
 src The Endless Meal | https://www.theendlessmeal.com/strawberry-kiwi-smoothie/
 ok  Base is Evolving Table (2 servings: 2 cups frozen strawberries, 2 kiwis, 1/2 cup milk, 1/4 cup plain Greek yogurt, 1 to 2 tbsp sweetener, blend 1 to 2 minutes)
 ok  The Endless Meal uses 2 cups strawberries, 2 kiwis, 1 banana, 1/4 cup yogurt and 1/4 cup water with honey to taste; its banana left out, honey kept at 1 tbsp optional
+
+# strawberry-matcha-latte
+src Love and Lemons | https://www.loveandlemons.com/iced-strawberry-matcha-latte
+src Just One Cookbook | https://www.justonecookbook.com/strawberry-matcha-latte/
+ok  Strawberries mashed with 1 tsp sugar (5 berries, about 90 g) and a 1/2 to 1 tsp matcha follow Love and Lemons; Just One Cookbook uses 1 1/2 to 2 tsp matcha, 3 tbsp water at 80°C and 3/4 cup milk with a cooked purée
+ok  Chose 1 tsp matcha as the middle of the two, took the 3 tbsp of 80°C water and 3/4 cup milk from Just One Cookbook (Love and Lemons whisks with cold water); both layer ice, milk then matcha
+
+# pomegranate-lemonade
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/pomegranate-lemonade-recipe-1928306.amp
+src Cooking with a Wallflower | https://cookingwithawallflower.com/2015/02/05/pomegranate-lemonade/
+ok  Mint syrup method follows Food Network Kitchen (4 cups water, 6 tbsp sugar, 1/3 cup mint, 1/3 cup lemon juice and 2 cups pomegranate juice for 4 drinks); I scaled it up to 6 servings
+ok  Cooking with a Wallflower is much stronger (per drink 1 cup pomegranate juice, 2 tbsp lemon juice, 1/2 cup water, no sugar), so I used the middle: 3 cups pomegranate juice and 1/2 cup lemon juice in 6 cups total, with less sugar than Food Network since pomegranate juice is already sweet
+
+# cucumber-limeade
+src Mashed | https://www.mashed.com/2260216/sparkling-cucumber-limeade-recipe/
+src Saveur | https://www.saveur.com/article/Recipes/Cucumber-Limeade/
+ok  Blended-cucumber method follows Mashed (2 English cucumbers, 8 limes, 1/2 cup sugar, 2 cups ice, 3 cups club soda, serves 8)
+ok  Saveur uses 1 cup sugar for 1 cup lime juice in about 5 cups of liquid (plus a seltzer top-up) and cooks a syrup, so it is much sweeter; I used 3/4 cup sugar as the middle and the base can be sweetened to taste
+
+# strawberry-limeade
+src The Ginger Whisk | https://thegingeredwhisk.com/strawberry-limeade/
+src Two Peas and Their Pod | https://www.twopeasandtheirpod.com/wprm_print/strawberry-limeade
+ok  Syrup method, 1 cup sugar, 1 cup lime juice and 6 cups total water follow The Ginger Whisk (which uses 1 quart of strawberries and serves 6)
+ok  Two Peas and Their Pod uses less fruit (1 1/2 cups quartered strawberries, 5 cups water, 3/4 to 1 cup sugar), so I used 400 g strawberries as the middle; sugar of 1 cup is within both
+ok  Keeps 3 days in the fridge per The Ginger Whisk; stir before serving since it settles
+
+# hot-caramel-apple-cider
+src Our Best Bites | https://ourbestbites.com/caramel-apple-cider/
+src I Heart Naptime | https://www.iheartnaptime.net/caramel-apple-cider
+ok  Cider, orange juice, clove-studded orange, cinnamon sticks, allspice and 1/3 cup caramel (plus more to taste) follow Our Best Bites, serving 8
+fix Shortened the simmer from Our Best Bites' 60 minutes to 30 minutes; I Heart Naptime only heats the cider and cinnamon until hot, so 30 minutes is plenty to flavour it without a long wait. I Heart Naptime also uses a bit more caramel (2 tbsp per 2 cups, about 1/2 cup for 8 cups), which is why the step says to add more to taste
+
+# hot-spiced-pear-cider
+src Dash of Jazz | https://www.dashofjazz.com/wprm_print/easy-pear-cider
+src Occasionally Eggs | https://www.occasionallyeggs.com/spiced-pear-cider/
+ok  Method follows Dash of Jazz (9 cups pear juice or nectar, 12 oz water, orange rind, 1 inch ginger, 2 cinnamon sticks, 2 cloves, 20 minutes simmer, maple syrup to taste, serves 10); scaled to 6 servings
+fix Replaced Dash of Jazz's vanilla bean with 1 tsp vanilla extract added at the end (easier to find). Occasionally Eggs uses half juice, half water plus whole pears simmered 1 1/2 hours; I kept the faster juice-only method and did not use alcohol (Dash of Jazz mentions an optional spirit, which I left out)
+
+# cantaloupe-agua-fresca
+src The Little Epicurean | https://www.thelittleepicurean.com/cantaloupe-agua-fresca/
+src Drive Me Hungry | https://drivemehungry.com/cantaloupe-agua-fresca/
+ok  Blend, strain, then dilute with water follows The Little Epicurean (10 cups cantaloupe, 3 cups water, 3 tbsp lime juice, 5 tbsp sugar for 10 servings)
+ok  Drive Me Hungry is much more dilute (5 cups melon, 4 cups water, 1 to 2 tbsp lime, 1 to 3 tbsp sugar, keeps about a day); I used about 1 kg melon with 3 1/2 cups water, 2 tbsp lime and 3 tbsp sugar for 6 servings as the middle
+
+# strawberry-horchata
+src Isabel Eats | https://www.isabeleats.com/strawberry-horchata
+src Muy Bueno | https://muybuenoblog.com/strawberry-horchata/
+ok  Rice, almonds, cinnamon, fridge soak of at least 8 hours, cooked strawberry purée, whole and evaporated milk, vanilla and 1/2 to 3/4 cup sugar follow Isabel Eats (1 1/4 lb strawberries, serves 8)
+ok  Muy Bueno uses 1 cup rice and 6 cups water with 16 oz strawberries, 1/2 cup sugar and a 2 to 4 hour soak, no milk and optional condensed milk; I kept Isabel Eats' longer fridge soak (safer than a long soak at room temperature), used 500 g strawberries as the middle, and took the lower 1/2 cup sugar for the pitcher plus 2 tbsp in the purée
+ok  Keeps 4 days: Isabel Eats says up to 1 week, Muy Bueno 3 days; freezes 3 months per Isabel Eats. Left out the rum or tequila Muy Bueno mentions

@@ -92,3 +92,19 @@ blackberry-lemonade | keeps 3 ; window 1-48h @1-3: Make the lemonade and chill
 chocolate-banana-smoothie | keeps 0 ; window 4-720h @1: Slice and freeze the bananas
 
 strawberry-kiwi-smoothie | keeps 0
+
+strawberry-matcha-latte | keeps 0
+
+pomegranate-lemonade | keeps 3 ; window 1-24h @1-3: Make the pitcher and chill
+
+cucumber-limeade | keeps 1 ; ahead 1 @1-3: Make the cucumber-lime base (add the club soda just before serving)
+
+strawberry-limeade | keeps 3 ; window 1-48h @1-4: Make the pitcher and chill
+
+hot-caramel-apple-cider | keeps 4 ; freezes 3
+
+hot-spiced-pear-cider | keeps 5
+
+cantaloupe-agua-fresca | keeps 1
+
+strawberry-horchata | keeps 4 ; freezes 3 ; window 8-24h @1: Soak the rice, almonds and cinnamon in the fridge

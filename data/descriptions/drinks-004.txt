@@ -91,3 +91,19 @@ blackberry-lemonade | Sweet-tart lemonade stirred with seedless blackberry puré
 chocolate-banana-smoothie | A thick, chocolatey smoothie made with frozen banana, cocoa and a little honey. It tastes like a milkshake.
 
 strawberry-kiwi-smoothie | A bright green-pink smoothie of sweet strawberries and tangy kiwi, made creamy with a little Greek yogurt.
+
+strawberry-matcha-latte | Sweet mashed strawberries, cold milk and frothy whisked matcha layered over ice. A pink and green cafe drink you can make in ten minutes.
+
+pomegranate-lemonade | A ruby-pink lemonade of tart lemon, pomegranate juice and a light mint syrup. Pretty enough for a party pitcher.
+
+cucumber-limeade | A cool, green sparkling limeade of fresh cucumber juice, lime and club soda. Make the base ahead and add the fizz at the last minute.
+
+strawberry-limeade | A sweet-tart pink limeade made with fresh strawberries, lots of fresh lime juice and a simple syrup. Great for a hot day and easy to double.
+
+hot-caramel-apple-cider | Warm spiced apple cider with orange and cinnamon, stirred with buttery caramel and finished with whipped cream. A cozy drink for fall and the holidays.
+
+hot-spiced-pear-cider | A warm, gently spiced pear drink simmered with ginger, orange rind, cinnamon and cloves. Naturally sweet and completely non-alcoholic.
+
+cantaloupe-agua-fresca | A light, sweet melon cooler made by blending cantaloupe with water, lime and a little sugar. Simple, refreshing and ready in half an hour.
+
+strawberry-horchata | A pink, creamy rice and almond horchata blended with strawberry purée and cinnamon. Soak the rice the night before and chill it well.
