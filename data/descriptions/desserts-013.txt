@@ -69,3 +69,19 @@ turtle-brownies | Fudgy brownies topped with a thick layer of caramel, toasted p
 cookie-dough-brownies | A deep fudgy brownie base under a thick layer of eggless chocolate chip cookie dough. The flour in the dough is heat-treated so it is safe to eat.
 
 brown-butter-blondies | Chewy butterscotch-flavoured blondies made with nutty brown butter, with walnuts and white chocolate. Browning the butter takes five minutes and makes the flavour.
+
+pear-ginger-cake | A tender, buttery yogurt cake with plenty of fresh ginger and a hint of cardamom, topped with sliced ripe pears.
+
+blackberry-buckle | A buttery, golden batter rises up around juicy blackberries as it bakes, with a crunchy sugar top. Easy and good warm.
+
+plum-upside-down-cake | Juicy plum halves baked in brown sugar caramel under a light, tender cake, flipped to show off the glossy fruit.
+
+pear-clafoutis | A French baked custard, like a puffed pancake, over slices of pear, scented with vanilla and orange. Best warm.
+
+apricot-crisp | Juicy apricots under a crunchy oat and pecan topping scented with cinnamon, ginger and nutmeg. Good warm with ice cream.
+
+cherry-grunt | An old Maritime stovetop dessert: soft biscuit dumplings steamed on top of simmering tart cherries, served warm in a bowl with the juice.
+
+rhubarb-upside-down-cake | A tender nutmeg cake baked on a layer of sweet, tangy rhubarb that turns glossy and jammy when the cake is flipped.
+
+fresh-peach-cake | A moist, tender yogurt cake with peaches baked through the middle and across the top, with lemon and a touch of almond.

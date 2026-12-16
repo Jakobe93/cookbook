@@ -70,3 +70,19 @@ turtle-brownies | keeps 5 ; freezes 2 ; window 4-48h @1-5: Bake and top the brow
 cookie-dough-brownies | keeps 5 ; window 4-48h @1-5: Bake, top and chill the brownies
 
 brown-butter-blondies | keeps 5 ; freezes 3
+
+pear-ginger-cake | keeps 3 ; freezes
+
+blackberry-buckle | keeps 2 ; freezes
+
+plum-upside-down-cake | keeps 2
+
+pear-clafoutis | keeps 2
+
+apricot-crisp | keeps 3 ; freezes
+
+cherry-grunt | keeps 2
+
+rhubarb-upside-down-cake | keeps 2
+
+fresh-peach-cake | keeps 4 ; freezes 3
