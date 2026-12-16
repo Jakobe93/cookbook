@@ -95,3 +95,19 @@ pastel-de-queijo-brazilian-cheese-pastries | keeps 1 ; window 1-24h @1-2: Make t
 pan-fried-kimchi-mandu-korean-dumplings | keeps 2 ; freezes
 
 cha-gio-vietnamese-fried-spring-rolls | keeps 2 ; window 1-24h @1-3: Make and wrap the rolls, then refrigerate
+
+suya-nigerian-peanut-spiced-beef-skewers | keeps 3 ; window 2-24h @1-3: Spice, skewer and marinate the beef in the fridge
+
+khachapuri-georgian-cheese-bread-boats | keeps 3
+
+simit-turkish-sesame-bread-rings | keeps 1 ; freezes 2
+
+gozleme-turkish-spinach-and-feta-flatbread | keeps 3
+
+pholourie-trinidadian-split-pea-fritters | keeps 2
+
+jamaican-festival-sweet-fried-cornmeal-dumplings | keeps 1
+
+vetkoek-south-african-fried-bread | keeps 1 ; freezes 2
+
+msemen-moroccan-flaky-square-flatbread | keeps 2 ; freezes 2
