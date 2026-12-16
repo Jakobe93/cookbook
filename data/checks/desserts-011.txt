@@ -255,3 +255,51 @@ src Skinnytaste | https://www.skinnytaste.com/peppermint-meringues
 ok  Follows Like Mother, Like Daughter: 4 egg whites, 1 cup sugar, 1/4 tsp cream of tartar, 1/4 tsp peppermint and 1/2 tsp vanilla, piped 1 to 1 1/2 inch, baked 1 hour at 95°C (200°F) then left in the oven to dry 1-2 hours
 ok  Skinnytaste uses 3 egg whites and 3/4 cup sugar (the same 1/4 cup per white), warmed over simmering water, baked at 80°C (175°F) for 1 hour 40 minutes then 30 minutes off, and 1/2 tsp peppermint for 3 whites; I kept the weaker 1/4 tsp since extract strength varies
 fix Egg whites are warmed with the sugar to 74°C (165°F) over simmering water (Skinnytaste only warms them until the sugar dissolves; Like Mother, Like Daughter uses raw whites) so the whites are safe before the long dry bake
+
+# blueberry-cheesecake
+src RecipeTin Eats | https://www.recipetineats.com/blueberry-cheesecake/
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/blueberry-swirl-cheesecake/
+ok  Base is RecipeTin Eats: 500 g cream cheese, 2 tbsp flour, 1/2 cup sour cream, 3 eggs, 250 g blueberries in the batter, 20 cm pan, 160°C for 70 minutes, 2 hours cooling in the oven with the door ajar, at least 4 hours chilling, then a sauce of 375 g blueberries and 2 hours more chilling. Sally's Baking Addiction (24 oz cream cheese, 3 eggs, 350°F, 55-65 minutes, cool 1 hour in the oven, chill 6+ hours) agrees on eggs, bake-until-slight-wobble and slow cooling
+fix  RecipeTin Eats prints 1 1/2 cups sugar in the filling for 500 g cream cheese, which is about double the sweetness of Sally's (1 cup for 678 g) and Tesco's (200 g for 1 kg); I used 1 cup in the filling. The 1/2 cup in the sauce and the crust (no pre-bake, as RecipeTin Eats) are unchanged; Sally's and Tesco pre-bake the crust 10-15 minutes, which I left out
+
+# chocolate-cheesecake
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/chocolate-cheesecake/
+src Mel's Kitchen Cafe | https://www.melskitchencafe.com/decadent-chocolate-cheesecake/
+ok  Base is Sally's Baking Addiction: 24 oz cream cheese, 1 cup sugar, 3/4 cup sour cream, 3 eggs, 8 oz chocolate melted with 1/4 cup cream plus 2 tsp espresso powder, 350°F water bath for 55-65 minutes, 1 hour cooling in the oven, 6+ hours chilling, ganache of 4 oz chocolate and 1/2 cup cream. Mel's Kitchen Cafe uses 32 oz cream cheese, 10 oz chocolate, 4 eggs and about 1 hour at 350°F, so the chocolate to cream cheese ratio (about 1:3) matches
+fix  Cream cheese rounded from 678 g to 750 g (three Canadian 250 g blocks), between Sally's amount and Mel's 908 g; sugar (1 cup in the filling, 1/4 cup in the crust) and the 3 eggs are kept as Sally's. Pan is 23 cm (9 inch). Chocolate wafer cookies are offered since chocolate graham crackers are hard to find in Thunder Bay
+
+# espresso-brownies
+src The Petite Cook | https://thepetitecook.com/espresso-brownies/
+src JoyFoodSunshine | https://joyfoodsunshine.com/?p=63870
+ok  Base is The Petite Cook: 160 g butter, 150 g 70% chocolate, 210 g sugar, 3 tbsp maple syrup, 3 eggs, 100 g flour, 50 g cocoa, 8 inch pan, 175°C for 30-35 minutes. JoyFoodSunshine (5 oz chocolate, 1/2 cup butter, 3/4 cup sugar, 2 eggs, 2/3 cup flour, 9x9 pan, 350°F for 25-30 minutes) uses similar fat to chocolate and is also cooled before baking
+fix  The Petite Cook lists 60 g ground espresso (or about 2 1/2 tablespoons espresso powder), which do not match each other, and 60 g of ground beans would be gritty. JoyFoodSunshine uses 1 tbsp espresso powder with about two thirds the chocolate and butter, so I used 2 tbsp instant espresso powder as a sensible middle. Sugar rounded to 1 cup (200 g vs 210 g) and I added a short cooling step before the eggs; neither source says it. Cocoa 50 g is about 1/2 cup
+
+# banana-cupcakes
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/banana-cupcakes-with-cinnamon-cream-cheese-frosting/
+src Chelsea's Messy Apron | https://chelseasmessyapron.com/banana-cupcakes
+ok  Base is Sally's Baking Addiction: 2 cups flour, 1 tsp baking soda, 1/2 tsp baking powder, 1 cup butter total, 1 cup sugars, 2 eggs, 1 1/2 cups mashed banana, 1/2 cup buttermilk, 350°F for 18-20 minutes, makes about 18. Chelsea's Messy Apron (1 1/2 cups flour, 1/2 tsp baking soda, 3/4 tsp baking powder, 3/4 cup mashed banana, 3/4 cup buttermilk, 350°F for 18-22 minutes) has the same leavening per cup of flour and the same temperature and time
+ok  Cream cheese is 250 g (one Canadian block) instead of 226 g (8 oz). Salt is 3/4 tsp in the batter plus 1/8 tsp in the frosting, listed as 7/8 tsp
+
+# coconut-cupcakes
+src Brown Eyed Baker | https://www.browneyedbaker.com/coconut-cupcakes-with-toasted-coconut-frosting/
+src Spend With Pennies | https://www.spendwithpennies.com/coconut-cupcakes/
+ok  Base is Brown Eyed Baker: 1 cup flour, 1 1/4 tsp baking powder, 1/3 cup finely ground sweetened coconut, 1/2 cup butter, 3/4 cup sugar, 1 egg plus 1 egg white, 1 tsp vanilla, 1/2 cup unsweetened coconut milk, 350°F for 18-20 minutes, 12 cupcakes; frosting of 1 cup butter, 2 1/2 cups icing sugar, 2 tsp vanilla and 1 tsp coconut extract, with 1 cup toasted coconut. Spend With Pennies (1 1/2 cups flour, 1 1/2 tsp baking powder, 3/4 cup sugar, 1/2 cup coconut milk, 2 eggs, 350°F for about 18 minutes, makes 12) agrees on temperature, time and leavening
+ok  Malted milk egg garnish left out. The freezes tag is my own estimate for unfrosted cupcakes; neither source states it
+
+# peach-ice-cream
+src Food Network | https://www.foodnetwork.com/fnk/recipes/no-churn-peach-ice-cream-11325188
+src Sugar Hero | https://www.sugarhero.com/no-churn-peach-ice-cream
+ok  Base is Food Network Kitchen: 1 lb peaches pureed, one 14 oz can sweetened condensed milk, 1/2 tsp vanilla, 3/4 tsp ground ginger, 2 cups cream, frozen at least 6 hours. Sugar Hero uses the same 2 cups cream and one can of condensed milk (plus 16 oz canned peaches folded in whole, cinnamon) and also freezes 4-6 hours or more
+fix  Food Network prints 1 tsp kosher salt, which is about 1/2 tsp of fine table salt, so I list 1/2 tsp salt; peach extract left out as it is optional. Canadian condensed milk cans are 300 ml; both sources use a 14 oz can, about the same amount. Canned peaches (drained, 400 mL can, mashed or chopped) work out of season, as Sugar Hero shows
+
+# cranberry-orange-cookies
+src Jo Cooks | https://www.jocooks.com/recipes/cranberry-orange-cookies/
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/soft-and-chewy-cranberry-orange-cookies-recipe
+ok  Base is Jo Cooks: 1 cup butter, 1 cup sugar, 1 egg, 1 tbsp orange zest, 2 tbsp orange juice, 2 1/4 cups flour, 3/4 tsp baking soda, 2 cups fresh or frozen chopped cranberries, 375°F for 9-11 minutes, makes 24, glaze of 1 cup icing sugar and 2 tbsp juice. King Arthur uses dried cranberries with a lower butter to flour ratio and a 425°F oven for 6-7 minutes
+fix  Jo Cooks' method mentions baking powder but the ingredient list says baking soda; I used 3/4 tsp baking soda as listed, which is in the normal range for 2 1/4 cups flour (King Arthur uses only 1/4 tsp baking powder for 1 1/2 cups flour). I kept Jo Cooks' 190°C (375°F) rather than King Arthur's 425°F since that dough has fresh berries and more butter. The freezes tag is my own estimate; neither source states it
+
+# lemon-sugar-cookies
+src Mel's Kitchen Cafe | https://www.melskitchencafe.com/easy-lemon-sugar-cookies
+src Life, Love and Sugar | https://www.lifeloveandsugar.com/lemon-sugar-cookies/
+ok  Base is Mel's Kitchen Cafe: 1 cup butter, 1 1/2 cups sugar plus 1/3 cup lemon sugar, 1 egg, 1/4 cup lemon juice, 1 tbsp zest, 1/2 tsp each baking soda and baking powder, 350°F for 9-11 minutes, about 36 cookies. Life, Love and Sugar (1 cup butter, 1 cup + 2 tbsp sugar plus 2 tbsp brown sugar, 1 egg, 3-4 tbsp lemon juice, 2 tbsp zest, 1/2 tsp each soda and powder, 350°F for 7-10 minutes) has the same leavening and temperature
+fix  Mel's Kitchen Cafe prints 2 3/4 cups + 2 tbsp flour but also 409 g, which would be about 3 1/4 cups; Life, Love and Sugar uses 3 cups (390 g). I used 3 cups, in between, which matches the second source. No high-altitude extra flour needed

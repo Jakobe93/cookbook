@@ -75,3 +75,19 @@ hot-chocolate-cookies | Soft chocolate cookies with a melted marshmallow top and
 kourabiedes | Greek Christmas butter cookies full of toasted almonds, baked until tender and buried in icing sugar. They melt in your mouth.
 
 peppermint-meringue-cookies | Light, crisp little meringue stars with a cool peppermint flavour, striped with red for the holidays. Gluten-free and perfect for a cookie tray.
+
+blueberry-cheesecake | A creamy baked cheesecake with blueberries folded through, cooled slowly so it stays crack-free, under a glossy fresh blueberry sauce.
+
+chocolate-cheesecake | A dense, silky chocolate cheesecake on a chocolate crumb crust, baked in a water bath and finished with a shiny chocolate ganache.
+
+espresso-brownies | Fudgy dark chocolate brownies with a real coffee hit and a touch of maple, made in one bowl.
+
+banana-cupcakes | Moist banana cupcakes with a hint of cinnamon under a fluffy cinnamon cream cheese frosting.
+
+coconut-cupcakes | Tender coconut cupcakes with ground coconut in the batter, topped with a fluffy coconut buttercream and toasted coconut.
+
+peach-ice-cream | Creamy no-churn ice cream with a real fresh peach flavour and a hint of ginger. No ice cream machine needed.
+
+cranberry-orange-cookies | Soft orange-scented cookies studded with tart cranberries and finished with a sweet orange glaze.
+
+lemon-sugar-cookies | Soft, chewy sugar cookies packed with lemon zest and juice and rolled in zesty lemon sugar.
