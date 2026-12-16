@@ -44,3 +44,19 @@ chinese-chive-pockets-jiu-cai-he-zi | keeps 2 ; freezes 2
 malaysian-beef-satay-with-spicy-peanut-sauce | keeps 2 ; window 4-24h @1: Make the marinade and marinate the beef in the fridge
 
 thai-shrimp-cakes-tod-mun-goong | keeps 1 ; ahead 1 @2-3: Mix, shape and coat the cakes and refrigerate until frying
+
+peanut-butter-banana-muffins | keeps 3 ; freezes 3
+
+salt-and-vinegar-roasted-chickpeas | keeps 2
+
+buffalo-roasted-chickpeas | keeps 2
+
+cheddar-popcorn | keeps 3
+
+roasted-makhana-spiced-fox-nuts | keeps 7
+
+crispy-pepperoni-chips | keeps 2
+
+masala-papad | keeps 0 ; ahead 1 @2: Fry the papadums and keep airtight
+
+methi-khakhra-gujarati-crispy-flatbread | keeps 14

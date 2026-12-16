@@ -149,3 +149,52 @@ src Hungry in Thailand | https://hungryinthailand.com/thai-shrimp-cakes-recipe/
 ok  Follows Hot Thai Kitchen (300 g/10.5 oz shrimp, 1 egg, 3 tbsp red curry paste cooked down in 1/4 cup coconut milk, 3 lime leaves, 1/2 cup green beans, 1 tsp each fish sauce and sugar, 1 1/2 cups panko, 1 tbsp portions fried at 175°C/350°F for 2 to 3 minutes). I used store-bought sweet chili sauce instead of making it
 ok  Hungry in Thailand is a different style of cake (150 g shrimp, 200 g ground pork, 1 egg, tempura flour and soy sauce, no curry paste, no minute-time given), so I only used it to confirm the shrimp mince, egg binder, panko coating and a chill before frying. Hot Thai Kitchen's make-ahead note allows shaping and breading a day ahead
 fix Neither page gives a safe temperature; shrimp are fried until pink and opaque as per Health Canada. Unsure: the mixture is sticky, so wet hands are needed when shaping
+
+# peanut-butter-banana-muffins
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/peanut-butter-banana-muffins/
+src Taste of Home | https://www.tasteofhome.com/recipes/peanut-butter-banana-muffins/
+ok  Follows Sally's (1 3/4 cups flour, 1 cup mashed banana, 1/2 cup honey, 1/2 cup yogurt, 2 tbsp coconut oil, 1 egg, 1/3 cup milk, 1/2 cup peanut butter, 2 tsp vanilla; 425°F for 5 minutes then 350°F for about 15, 12 muffins). Left out her optional chocolate chips and drizzle.
+ok  Taste of Home is a mini-muffin version with oats and sugar (3/4 cup banana, 1/2 cup peanut butter, 1/2 tsp baking soda, toothpick test, 350°F), so only the banana-to-peanut-butter ratio and toothpick test were compared; both agree with what is written here.
+
+# salt-and-vinegar-roasted-chickpeas
+src Oh She Glows | https://ohsheglows.com/easy-salt-vinegar-roasted-chick-peas/
+src Somewhat Simple | https://www.somewhatsimple.com/salt-and-vinegar-chickpeas/
+ok  Follows Oh She Glows (one 15 oz can, 2 1/2 to 4 cups white vinegar brought to a boil then left 15 to 20 minutes, 2 tsp olive oil, 1/2 to 1 tsp salt, 400°F for 25 to 35 minutes with one stir); used the low end of the vinegar, enough to cover the chickpeas in a small pot.
+ok  Somewhat Simple roasts first (400°F, 25 to 30 minutes) and adds red wine vinegar at the end for 10 to 15 minutes more; temperature and roasting time agree. Her page and the author of Oh She Glows both say they stay crisp only a short while, so keeps is 2 days.
+
+# buffalo-roasted-chickpeas
+src Food Network (Mary Berg) | https://www.foodnetwork.com/recipes/roasted-buffalo-chickpeas-12342924.amp
+src The Kitchen Magpie | https://www.thekitchenmagpie.com/buffalo-hot-sauce-roasted-chickpeas/
+ok  Follows Mary Berg (540 ml can, 1 tbsp olive oil, 1/2 tsp salt, 1/4 tsp each garlic powder, cayenne, chili powder and cumin, 1/4 cup hot sauce, 1 tbsp optional butter, 350°F for 25 to 30 minutes, 10 more for extra crunch).
+ok  The Kitchen Magpie roasts at 400°F for about 30 minutes and adds the hot sauce in rounds of 2 tbsp, baking 3 to 4 minutes each time; same chickpea-to-sauce idea and roasting time, higher oven. Kept Mary's lower temperature. Its keeping time (3 to 4 days at room temperature) was cut to 2 days since the sauce softens them.
+
+# cheddar-popcorn
+src Grandbaby Cakes | https://grandbaby-cakes.com/cheddar-popcorn
+src The Mom 100 | https://themom100.com/recipe/cheddar-popcorn
+ok  Follows Grandbaby Cakes (2 tbsp oil, 1/2 cup kernels, 3 tbsp melted butter, 1/2 tsp salt, 6 tbsp cheddar powder, medium heat, pops 1 to 2 seconds apart). Its page says it keeps up to 5 days; cut to 3 since popcorn goes stale.
+ok  The Mom 100 uses 4 tbsp melted butter and 1/2 cup finely grated real cheddar instead of powder; that is the only difference and the butter amount is close. If you cannot find powder, her method works with grated sharp cheddar.
+
+# roasted-makhana-spiced-fox-nuts
+src Veg Recipes of India | https://www.vegrecipesofindia.com/roasted-makhana-phool-makhana
+src Piping Pot Curry | https://pipingpotcurry.com/roasted-makhana/
+ok  Follows Veg Recipes of India (3 cups makhana, 2 to 3 tsp oil or ghee, 1/4 tsp turmeric, 1/2 tsp chili powder, 1 tsp chaat masala, rock salt, low heat 10 to 12 minutes, spices off the heat, chaat masala last). Its page says they last 10 to 15 days but recommends eating within a week, so keeps is 7.
+ok  Piping Pot Curry uses the same amounts with 1/2 tsp salt and roasts 8 to 10 minutes, spices bloomed in a little extra ghee; used 1/2 tsp salt, a 8 to 12 minute roast, and 1 tbsp oil in total (2 tsp then 1 tsp) as the middle of the two.
+
+# crispy-pepperoni-chips
+src Food Network (George Stella) | https://www.foodnetwork.com/recipes/crispy-pepperoni-chips-recipe-2103351
+src Wholesome Yum | https://www.wholesomeyum.com/pepperoni-chips/
+ok  Follows Food Network (6 oz pepperoni, 425°F, 8 to 10 minutes, blot, 2 to 4 minutes more, keeps 1 to 2 days airtight).
+ok  Wholesome Yum bakes 5 oz at 400°F for 5 to 7 minutes on a rack and also says to blot; same method, a bit cooler and shorter, so check early. The two sources only say the chips can go with cheese or dips: the mozzarella and pizza sauce amounts are mine, listed as optional serving ideas.
+
+# masala-papad
+src Veg Recipes of India | https://www.vegrecipesofindia.com/masala-papad-recipe/
+src Whisk Affair | https://www.whiskaffair.com/masala-papad/
+ok  Follows Veg Recipes of India (papads fried a few seconds without browning, topping of onion, tomato, cilantro, 1 tsp lime juice, 1 tsp chaat masala, 1/2 tsp chili powder, salt added last). Its topping is for 2 to 3 large papads; scaled to 4 medium ones using Whisk Affair as a guide.
+ok  Whisk Affair (4 medium papads, 1 cup onion, 1/2 cup tomato, 1 tsp chaat masala, 1/4 tsp Kashmiri chili, 2 tbsp lime juice, 1 tsp green chili, salt held until serving) differs on onion, lime and chili, so used the middle: 3/4 cup onion, 1 tbsp lime, 1/4 tsp chili plus 1 tsp green chili. Both say fried papads keep crisp airtight and the topping goes on at the last moment; microwave (30 seconds) or air-fry (180°C, about 2 minutes) are lower-oil options in the sources.
+
+# methi-khakhra-gujarati-crispy-flatbread
+src Archana's Kitchen | https://archanaskitchen.com/methi-khakra-gujarati-savory-crispy-flat-bread
+src Yummy Tummy | https://www.yummytummyaarthi.com/methi-khakhra-recipe/
+ok  Follows Archana's Kitchen (2 cups whole wheat flour, 2 tbsp oil in the dough, 1/4 tsp asafoetida, 1/2 tsp turmeric, 20 portions rolled very thin, 15-minute rest, skillet over medium heat pressed with a cloth until fully crisp, keeps about two weeks).
+fix Fresh fenugreek leaves are hard to find here, so the base's 2 tbsp fresh is replaced by 2 tbsp dried (kasuri methi), the middle between Archana's 2 tbsp fresh per 2 cups flour and Yummy Tummy's 3 tbsp dried per 1 cup flour (which also uses 2 tbsp gram flour, left out). Chili is 1 tsp, between Archana's 1/4 tsp and Yummy Tummy's 1 tsp per cup. Cooking oil is 2 tbsp brushed on lightly, since Archana's 1 tsp per khakhra would be about 7 tbsp.
+ok  Yummy Tummy cooks each round about 3 minutes per side pressing with a cloth over low heat, so timing per piece is roughly 2 to 3 minutes; the 30-minute cook step covers cooking 20 in batches.
