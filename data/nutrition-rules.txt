@@ -158,7 +158,7 @@ pizza dough|pizza crust|naan dough | 3700
 puff pastry | 3973
 kataifi|phyllo|filo | 3974
 empanada disc | 3970 | each=40
-pie crust|pie dough|pie shell|tart shell|pastry dough | 3970
+pie crust|pie dough|pie shell|tart shell|pastry dough | 3970 | each=270
 granola | 1222
 rice cereal|crispy rice|crisp rice|rice krispie | 1265
 corn flakes|cornflakes | 1242

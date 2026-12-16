@@ -1,0 +1,12 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# glazed-lemon-loaf
+src RecipeTin Eats | https://www.recipetineats.com/glazed-lemon-loaf-quick-bread/
+src Barefeet in the Kitchen | https://barefeetinthekitchen.com/lemon-cake-with-lemon-glaze/
+ok  Base follows RecipeTin Eats (2 cups flour, 4 tsp baking powder, 1 cup yogurt, 2 eggs, 75 g butter and 1/4 cup oil, 2 tbsp zest, 1/4 cup juice, 1 1/4 cups sugar, 350°F for 45 minutes plus about 20 under foil). Barefeet in the Kitchen is a butter-and-sour-cream version, 3/4 cup flour per 1/2 cup butter, in a smaller 8 x 4 pan at 325°F for 55-60 minutes with a 1/2 cup icing sugar glaze; it matches on 2 tbsp zest and the glaze method, though the batter differs.
+fix Freezing is my addition (standard for loaf cakes); neither source mentions it. The two sources are different formulas, so only temperature, time and doneness test were cross-checked, not the ingredients.
+
+# peanut-butter-chocolate-chip-cookies
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/peanut-butter-chocolate-chip-cookies/
+src Preppy Kitchen | https://preppykitchen.com/peanut-butter-chocolate-chip-cookies/
+ok  Base follows Sally's Baking Addiction (2 1/2 cups flour, 1 cup butter, 1 cup sugar plus 3/4 cup brown sugar, 2 eggs, 2 tsp vanilla, 1 tsp each baking powder and soda, 1 hour chill, 350°F for 14-15 minutes, about 30 cookies). Preppy Kitchen uses 2 1/4 cups flour, 1 cup butter, 1 1/2 cups peanut butter and chocolate chips, no chill and 12-14 minutes.
+fix Sally uses 2 cups of peanut butter and chips, Preppy Kitchen 1 1/2 cups, so I used 1 3/4 cups of each as the middle. Bake time set to 13-14 minutes, between the two sources. Sally's yield is about 32 cookies and Preppy Kitchen's 30; listed 30.

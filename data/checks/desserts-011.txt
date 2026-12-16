@@ -351,3 +351,39 @@ src Just One Cookbook | https://www.justonecookbook.com/wprm_print/58575
 src NoRecipes | https://norecipes.com/easy-coffee-jelly/
 ok  Amounts follow Just One Cookbook (600 ml strong coffee, 4 g or 2 tsp kanten powder, 1/3 cup sugar, simmered 2 minutes, then a drizzle of 3 tbsp each condensed milk and milk); NoRecipes uses 4 cups coffee with the same 4 g agar and 1/4 cup sugar, served with cream and condensed milk, for a softer jelly
 ok  Just One Cookbook chills 4-5 hours; NoRecipes lists about 2 hours total. We chose the middle, about 45 minutes at room temperature plus 3 hours in the fridge. For a dairy-free version NoRecipes suggests sweetened coconut cream instead of the milk drizzle
+
+# strawberry-cheesecake
+src RecipeTin Eats | https://www.recipetineats.com/strawberry-cheesecake/
+src Preppy Kitchen | https://preppykitchen.com/strawberry-cheesecake/
+ok  Base follows RecipeTin Eats (20 cm pan, 500 g cream cheese, 3 eggs, 160°C for about 55 minutes, 200 g crumbs and 120 g butter, topping of diced and halved berries thickened with cornstarch). Preppy Kitchen uses a 23 cm pan, 680 g cream cheese, 3 eggs and a 350°F start dropping to 300°F, which is the same set-and-jiggle test.
+fix RecipeTin Eats lists 1 1/2 cups sugar for 500 g cream cheese while Preppy Kitchen scales to about 3/4 cup per 500 g; used 1 1/4 cups in the filling as the middle. Both sources allow the crust unbaked or lightly baked; kept unbaked as RecipeTin Eats does.
+
+# lemon-cheesecake
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/lemon-cheesecake-recipe/
+src Natasha's Kitchen | https://natashaskitchen.com/lemon-cheesecake-recipe/
+ok  Base follows Sally's Baking Addiction (23 cm springform, about 900 g cream cheese, 3 eggs, 1 1/4 cups sugar, 1/2 cup lemon juice, 1 tbsp zest, 175°C (350°F) water bath 55-70 minutes, 1 hour in the turned-off oven, 3/4 cup lemon curd). Natasha's Kitchen also bakes at 350°F in a water bath until the centre barely wobbles (60-80 minutes), then 45 minutes in the oven.
+fix Natasha's Kitchen uses only 2 tbsp lemon juice and 5 eggs while Sally uses 1/2 cup juice and 3 eggs; kept Sally's tested balance. Freezing is from Sally (without the curd). Lemon curd is bought or homemade, listed as a jar.
+
+# dulce-de-leche-brownies
+src Brown Eyed Baker | https://www.browneyedbaker.com/dulce-de-leche-brownies/comment-page-1/
+src Rich and Delish | https://richanddelish.com/dulce-de-leche-brownies/
+ok  Base follows Brown Eyed Baker (23 x 33 cm pan, 310 g dark chocolate, 1 cup butter, 1 1/2 cups sugar plus 1/2 cup brown sugar, 5 eggs, 3/4 cup dulce de leche, 350°F for about 30 minutes). Rich and Delish bakes a smaller pan at 350°F for 25-30 minutes with 200 g chocolate, 115 g butter and 1 cup dulce de leche, a similar chocolate-to-egg balance when scaled.
+fix Freezing time is my addition (standard for baked brownies); neither source mentions it.
+
+# pear-pie
+src Crazy for Crust | https://www.crazyforcrust.com/pear-pie/
+src Recipe Girl | https://www.recipegirl.com/fresh-pear-pie/
+ok  Base follows Crazy for Crust (about 1.4 kg pears, 1/2 cup brown sugar, 3 tbsp flour, 1 tsp cinnamon, 1 tbsp lemon juice, 1 tbsp butter, pears simmered 5 minutes, pie shield, 15 minutes hot then 350°F for 40-50). Recipe Girl uses a similar 1.4 kg or more of pears with 3/4 cup white sugar and a thicker filling, and starts at 425°F then 350°F for 45 minutes.
+fix Crazy for Crust starts at 450°F while Recipe Girl uses 425°F; used 425°F (220°C). Recipe Girl calls for 8-10 large pears raw, whereas Crazy for Crust gives about 3 lb; used 1.4 kg. Both sources allow store-bought crusts, so crust amounts are listed as two crusts.
+
+# caramel-apple-pie
+src Modern Honey | https://www.modernhoney.com/caramel-apple-pie/
+src Crazy for Crust | https://www.crazyforcrust.com/wprm_print/recipe/56217
+ok  Base follows Modern Honey (about 1.6 kg apples, 2 tbsp butter, 1/2 cup brown sugar, 1/4 cup sugar, 1/4 cup flour, caramel of 1 cup sugar, 1/2 cup each water, butter and cream, 1 cup of caramel in the pie, 400°F for 25 minutes then 350°F for about 30). Crazy for Crust also pre-cooks the apples, uses 1/2 cup caramel and bakes 425°F for 10 minutes then 350°F for 30-40.
+fix Modern Honey links a homemade crust whose amounts are not on the page, and Crazy for Crust says store-bought crusts are fine, so the crust is listed as two crusts. Modern Honey's flour is given twice in the method; I used the single 1/4 cup in its list.
+
+# black-bottom-cupcakes
+src Preppy Kitchen | https://preppykitchen.com/black-bottom-cupcakes/
+src Brown Eyed Baker | https://www.browneyedbaker.com/black-bottom-cupcakes-recipe/
+ok  Base follows Preppy Kitchen (12 cupcakes, 3/4 cup flour, 1/2 cup sugar and 1/4 cup cocoa in the batter, water, oil and vinegar, 170 g cream cheese filling with 1 egg and mini chips, 350°F for 16-18 minutes). Brown Eyed Baker makes 24 with a sour cream and butter batter, 400°F for 23-25 minutes, and a similar baking soda ratio (about 1/2 tsp per 3/4 cup flour).
+fix Storage: Preppy Kitchen says up to 5 days chilled, Brown Eyed Baker 2 days; listed 4 days as the middle. Freezing is my addition (standard for cupcakes); neither source mentions it.

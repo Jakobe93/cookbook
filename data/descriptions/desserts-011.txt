@@ -107,3 +107,15 @@ vegan-lemon-layer-cake | A tall, tender two-layer lemon cake made without eggs o
 sweet-potato-brownies | Fudgy, dense chocolate brownies sweetened with maple syrup and mashed sweet potato, with no eggs, dairy or wheat. Use sunflower seed butter for a nut-free version.
 
 japanese-coffee-jelly | Cubes of lightly sweet coffee jelly set with agar, served in glasses with a drizzle of sweet milk. A cool Japanese cafe dessert with no eggs or gluten. Contains caffeine; use decaf for kids.
+
+strawberry-cheesecake | A tall, creamy baked cheesecake on a graham crust, topped with a glossy fresh strawberry sauce and whole berries.
+
+lemon-cheesecake | A dense baked cheesecake with a bright lemon flavour, set in a water bath for a smooth, crack-free top, and finished with a layer of lemon curd.
+
+dulce-de-leche-brownies | Fudgy dark chocolate brownies with a ribbon of soft caramel dulce de leche baked through the middle.
+
+pear-pie | A classic double-crust pie packed with sweet, cinnamon-spiced pears.
+
+caramel-apple-pie | A lattice-topped apple pie with a layer of buttery salted caramel poured over the cooked apples.
+
+black-bottom-cupcakes | Moist chocolate cupcakes with a creamy, chocolate-chip cream cheese centre baked right in.

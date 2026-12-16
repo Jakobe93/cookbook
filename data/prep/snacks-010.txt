@@ -58,3 +58,19 @@ apple-cinnamon-granola | keeps 30 ; freezes 2
 banana-nut-muffins | keeps 3 ; freezes 3
 
 raspberry-white-chocolate-muffins | keeps 3 ; freezes 3
+
+citrus-marinated-olives | keeps 3 ; window 2-72h @1-4: Make and marinate in the fridge
+
+marinated-mushrooms | keeps 5 ; window 8-48h @1-3: Cook, dress and marinate in the fridge
+
+quick-pickled-red-onions | keeps 14
+
+beet-pickled-eggs | keeps 14 ; window 24-72h @1-4: Make and chill in the jar
+
+refrigerator-dilly-beans | keeps 14 ; window 24-72h @1-3: Make and chill in the jar
+
+watermelon-salsa | keeps 2 ; window 1-3h @1-2: Chill before serving
+
+shrimp-ceviche-cups | keeps 1 ; window 1-4h @1-3: Poach and marinate, keep chilled
+
+zanahorias-en-escabeche-mexican-pickled-carrots | keeps 7 ; window 12-72h @4-5: Jar and chill

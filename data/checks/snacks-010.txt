@@ -186,3 +186,57 @@ src Cake 'n' Knife | https://www.cakenknife.com/raspberry-white-chocolate-muffin
 ok  Base is Modern Honey without the optional sparkling sugar and almonds: 1/2 cup butter, 3/4 cup sugar, 2 eggs, 2 cups flour, 1 1/2 tsp baking powder, 1/2 tsp baking soda, 1 cup sour cream, 1 1/2 cups raspberries, 1 cup white chocolate chips (3/4 in the batter, 1/4 on top), 350°F for 18 to 22 minutes
 ok  Cake 'n' Knife uses 2 1/4 cups flour, 3/4 cup sugar, 1 1/4 cups raspberries, 1/2 cup chips, melted butter and milk, with streusel, at 400°F for 18 to 22 minutes; same flour, sugar and bake time, so the amounts agree
 fix  Storage times are my estimate; neither fetched page gives them
+
+# citrus-marinated-olives
+src Food Network (Giada De Laurentiis) | https://www.foodnetwork.com/recipes/giada-de-laurentiis/warm-citrus-marinated-olives-4552731.amp?ic1=amp_prev_recipe
+src The Chunky Chef | https://www.thechunkychef.com/wprm_print/easy-citrus-herb-marinated-olives
+ok  Method follows Giada's recipe (2 cups olives blanched 30 seconds, 1/2 tangerine, 4 strips lemon zest, thyme, oregano, bay leaf, garlic, 1/2 tsp red pepper flakes, oil warmed and simmered about 7 minutes with the garlic); The Chunky Chef marinates 4 cups of olives in 3/4 cup oil with citrus juice and herbs for 1 to 2 days in the fridge
+ok  Oil is 3/4 cup for 300 g of olives, between Giada (1 cup for 2 cups olives) and The Chunky Chef (3/4 cup for 4 cups olives)
+fix Marinated in the fridge for 2 hours instead of at room temperature (Giada), and keeps 3 days instead of her 4, since the oil holds fresh garlic and herbs; neither source says anything about food safety here, so this is the cautious choice
+
+# marinated-mushrooms
+src Taste of Home | https://www.tasteofhome.com/recipes/favorite-marinated-mushrooms
+src An Italian in My Kitchen | https://anitalianinmykitchen.com/marinated-mushrooms
+ok  Follows Taste of Home at half size (2 lb mushrooms become 450 g; caps simmered 3 minutes, drained, marinated at least 8 hours in the fridge; 1/2 cup oil, 1/3 cup cider vinegar, 2 tbsp lemon juice, 1 tbsp sugar, 1 tbsp soy sauce, 2 tsp pepper flakes, 3 garlic cloves become the amounts listed, rounded)
+ok  An Italian in My Kitchen uses about 400 g mushrooms with 4 to 5 tbsp oil, 1 1/2 tbsp lemon juice and parsley, close to our 1/4 cup oil and 1 tbsp lemon; it keeps them up to 5 days in the fridge, which we use (Taste of Home says 10)
+fix Taste of Home needs an envelope of Italian salad dressing mix; replaced with 1 tsp dried oregano, minced garlic and a little salt and pepper, and cut the water from 1 cup to 1/2 cup since the dressing is no longer diluted by the mix; unsure of exact flavour match, taste and add salt if wanted
+
+# quick-pickled-red-onions
+src Cookie and Kate | https://cookieandkate.com/quick-pickled-onions-recipe/print/28491/
+src Gimme Some Oven | https://www.gimmesomeoven.com/quick-pickled-red-onions
+ok  Follows Cookie and Kate (1 large red onion, 3/4 cup cider vinegar, 1/4 cup water, 1 tsp fine salt, 1 to 2 tbsp sweetener, brine heated to a simmer and poured over, 30 minutes, keeps 2 weeks in the fridge); Gimme Some Oven uses 1/2 cup water, 1/2 cup mixed vinegars, 1 1/2 tbsp sweetener and 1 1/2 tsp salt, and keeps them 2 to 3 weeks
+ok  Sugar set at 1 1/2 tbsp and the pepper flakes from Gimme Some Oven; both agree on cooling to room temperature before refrigerating
+
+# beet-pickled-eggs
+src Taste of Home | https://www.tasteofhome.com/recipes/pickled-eggs-with-beets
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/beet-pickled-eggs/
+ok  Follows Taste of Home at half size (12 eggs, 2 cans beets and 1 cup each of juice, sugar, water and vinegar become 6 eggs, 1 can, and 1/2 cup sugar and juice); Feel Good Foodie uses 6 eggs with 1 cup each of water and vinegar, 1/2 cup sugar and 1 tsp salt
+ok  Both pour the hot brine over the eggs and chill at least 24 hours, as ours does; Taste of Home says best within 2 weeks (Feel Good Foodie says 3 months), so we keep 14 days
+fix Liquid raised to 3/4 cup each of water and vinegar plus 1/2 cup beet juice so the eggs stay covered in a 1 litre jar, and salt reduced to 1/2 tsp; eggs cooked until fully hard (neither source gives a method) and kept in the fridge the whole time, never at room temperature beyond cooling the brine
+
+# refrigerator-dilly-beans
+src The View from Great Island | https://theviewfromgreatisland.com/refrigerator-dilly-beans/
+src Rachel Cooks | https://www.rachelcooks.com/pickled-green-beans
+ok  Follows The View from Great Island (1 lb beans, 1 cup each vinegar and water, 1 tbsp sugar, 1 tbsp pickling spice, 1 tsp dill seeds, boiling brine poured over, 24 hours in the fridge, keeps 2 weeks or more); Rachel Cooks uses 1 1/2 lb beans, garlic, mustard seeds, peppercorns, dill, 1 1/2 tbsp kosher salt and 1 tbsp sugar, and says best after 3 days
+ok  Salt set at 1 1/2 tbsp (Rachel Cooks) instead of 2 tbsp; garlic added from Rachel Cooks
+fix Used equal vinegar and water as The View from Great Island does; Rachel Cooks has only 1/4 cup vinegar to 2 cups water, which is too mild for a safe fridge pickle. Kept to 14 days in the fridge although the sources allow up to a month; never can these
+
+# watermelon-salsa
+src Isabel Eats | https://www.isabeleats.com/watermelon-salsa/
+src Recipe Girl | https://www.recipegirl.com/watermelon-salsa/
+ok  Follows Isabel Eats (3 cups diced watermelon, 1 cup cucumber, 1/4 cup red onion, 1 jalapeno, zest and juice of 1 lime, 2 tbsp mint, salt added just before serving, chilled up to 3 hours); Recipe Girl uses 3 cups watermelon, 1/3 cup cilantro, 1/4 cup onion, 1 jalapeno, 1/4 cup lime juice and 1/4 tsp salt
+ok  Lime juice is the middle of the two (about 3 tbsp from 2 limes versus 2 tbsp-ish from 1 lime and 1/4 cup); cilantro added in a small amount from Recipe Girl alongside the mint; salt amount from Recipe Girl
+
+# shrimp-ceviche-cups
+src Skinnytaste | https://www.skinnytaste.com/shrimp-ceviche/
+src Food Network (Marcela Valladolid) | https://www.foodnetwork.com/recipes/marcela-valladolid/shrimp-ceviche-recipe-2125172.amp
+ok  Amounts follow Skinnytaste (1 lb shrimp, 1 cup lime juice, red onion, cucumber, jalapeno, cilantro, optional avocado, chips); Food Network uses the same 1 lb of shrimp and 1 cup of lime juice, split in half between the shrimp and the vegetables, plus 1 cup each of cucumber and tomato, which we use
+ok  Both marinate chopped shrimp in lime juice for 15 to 60 minutes; we use 15 minutes, the Food Network time
+fix Both sources lime-cure raw shrimp; we poach the shrimp first until pink and opaque (Skinnytaste's own suggested alternative) because lime juice does not reliably make raw shrimp safe. Salt cut to 1 tsp since the shrimp is poached in salted water; not sure how much citrus the shrimp takes up, so taste for salt
+
+# zanahorias-en-escabeche-mexican-pickled-carrots
+src Mexican Made Meatless | https://mexicanmademeatless.com/zanahorias-en-escabeche-or-mexican-spicy-pickled-carrots-2/comment-page-2/
+src Chili Pepper Madness | https://chilipeppermadness.com/recipes/pickled-jalapenos-and-carrots/
+ok  Follows Mexican Made Meatless (1 lb carrots, onion, jalapenos, 4 garlic, 3 bay leaves, 1 tsp each peppercorns and oregano, 2 tbsp oil, carrots sauteed then aromatics about 8 minutes, spices 3, hot vinegar brine, rest overnight, keeps 1 to 2 weeks); Chili Pepper Madness cooks the vegetables in oil 5 minutes, then simmers them in the brine 10 minutes and keeps them several weeks
+ok  Brine is 1 1/2 cups each of vinegar and water (Mexican Made Meatless 1 1/2 and 1 3/4, Chili Pepper Madness 1 and 1) and salt is 2 tsp (versus 1 tsp and 1 tbsp), the middle of the two
+fix Kept to 7 days in the fridge because the vegetables are cooked in oil and neither source is tested for canning; do not can. Used half an onion and 2 jalapenos to suit a 1 litre jar, and skipped boiling the jar, washing it in hot soapy water instead since these are fridge pickles
