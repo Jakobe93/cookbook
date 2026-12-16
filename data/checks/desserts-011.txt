@@ -44,3 +44,58 @@ src Veg Recipes of India | https://www.vegrecipesofindia.com/sheer-khurma-recipe
 src The Kitchn | https://www.thekitchn.com/recipe-nani-s-sheer-khurma-231745
 ok  Follows Veg Recipes of India (1 cup, about 40 g, vermicelli, 3 tbsp ghee, 100 g dates, nuts and raisins, 1 litre milk, 4 tbsp sugar, 1 tsp cardamom, saffron, vermicelli cooked 8 to 10 minutes in the milk). Chironji and rose water left out as optional.
 ok  The Kitchn (Nani's) uses 2 1/2 cups milk plus 3/4 cup evaporated milk, 1/4 cup sugar, 3 tbsp vermicelli, toasted in ghee, and serves it thin, like a milky drink, in small glasses; it confirms a thin pudding that thickens as it sits, so loosen with hot milk if needed. Its sugar is about 1/4 cup for a much smaller amount of milk, so I kept Veg Recipes' 4 tbsp since the dates and raisins add sweetness.
+
+# crema-catalana
+src The Mediterranean Dish | https://www.themediterraneandish.com/crema-catalana/
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/crema-catalana/
+ok  Base is The Mediterranean Dish: 4 cups milk, 8 yolks, 3/4 cup sugar (1/2 cup custard, 1/4 cup topping), 3 tbsp cornstarch, 1/2 tsp salt, lemon and orange strip, cinnamon stick; 6 ramekins; cooked about 5 minutes until it bubbles; chilled at least 4 hours; keeps 4 days
+ok  Tastes Better From Scratch uses 3 cups milk, 6 yolks, 3/4 cup sugar and about 3 tbsp cornstarch (same 2 yolks per cup of milk) and cooks 7-10 minutes; same chill time
+fix  Custard is cooked until it bubbles, which is above 74°C (Health Canada's temperature for egg dishes); neither source gives a thermometer reading
+
+# torrijas
+src The Mediterranean Dish | https://www.themediterraneandish.com/torrijas-spanish-french-toast/
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/torrijas
+ok  Base is The Mediterranean Dish: milk simmered with honey, sugar, cinnamon stick and citrus peel then cooled, bread soaked 30 minutes, dipped in egg, fried in olive oil 1 to 2 minutes a side over medium heat, rolled in cinnamon sugar; fresh bread dried at 300°F (150°C) for 10-15 minutes
+fix  The Mediterranean Dish uses 3 cups milk and 1 egg per 3 slices (6 slices, 2 eggs); Tastes Better From Scratch only 1 1/2 cups milk and 1 egg per 4-5 slices for 15 slices. I chose the middle: 8 slices, 2 cups milk, 2 eggs. Slices are 2 cm thick rather than TBFS's 1.5 inches
+ok  Red wine variation in the sources is not used; milk version only
+
+# welsh-cakes
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/welsh-cakes-recipe?sf87585271=1
+src Delicious. magazine | https://www.deliciousmagazine.co.uk/recipes/welsh-cakes/
+ok  Method follows Delicious.: sift dry, rub in butter, add currants, egg and milk, roll, cook on a lightly greased griddle on low heat 3-4 minutes per side. King Arthur is the same method but 2 1/2 minutes per side on a 325°F pan, rolled 1/4 inch thick, cut 2 1/2 to 3 1/2 inches
+fix  The two sources disagree on richness: Delicious. uses 225 g flour with 100 g butter and 50 g sugar, King Arthur 360 g flour with 227 g butter and 198 g sugar (butter 63% and sugar 55% of the flour). I took the middle: 1 3/4 cups (225 g) flour, 1/2 cup (113 g) butter, 1/4 cup sugar in the dough. Used one whole egg like King Arthur (Delicious. uses one yolk) plus 1 tbsp milk; nutmeg from King Arthur instead of mixed spice
+
+# bara-brith
+src Tesco Real Food | https://realfood.tesco.com/recipes/bara-brith.html
+src Delicious. magazine | https://www.deliciousmagazine.co.uk/recipes/bara-brith/
+ok  Base is Tesco Real Food: 400 g dried mixed fruit, 50 g currants, 200 g dark muscovado, 270 ml strong tea, 350 g self-raising flour, 1 tsp cinnamon, 2 tsp mixed spice, 1 egg, 50 g melted butter; soaked overnight; 160°C (325°F); 900 g loaf pan; 1 hour 15 to 1 hour 30; keeps 5 days
+ok  Delicious. uses about 225 g fruit, 75 g sugar, 100 g tea and 225 g flour per loaf (plain flour with bicarbonate and baking powder, 180°C, 1 hour to 1 1/2 hours), so it is less fruity and sweeter-spiced; the oven time range matches
+fix  Self-raising flour is not common in Canada, so I used 2 3/4 cups (about 350 g) all-purpose flour with 4 tsp baking powder and 1/2 tsp salt (the standard 1 1/2 tsp baking powder per cup substitute). Oven kept at Tesco's 160°C, the lower of the two sources, because of the heavy fruit load
+
+# runeberg-cakes
+src Not Quite Nigella | https://notquitenigella.com/2024/02/05/runeberg-torte
+src Bake Street | https://bake-street.com/en/runeberg-cake-runebergin-torttu/
+ok  Base is Not Quite Nigella: 200 g butter, 240 g sugar, 3 eggs, 150 ml buttermilk, 200 g flour, 150 g ground almonds, 2 tsp each cardamom and baking powder, 1 tsp ginger, muffin tin, syrup of 1/2 cup sugar and 1/2 cup water simmered 3-4 minutes, icing sugar and a little milk piped then jam
+ok  Bake Street bakes at 180°C for 20-22 minutes in muffin tins and uses crushed gingerbread and orange; I used the middle oven temperature 170°C with 22-25 minutes
+fix  Both sources add rum to the syrup after it cools (not cooked off); I left the alcohol out and used plain syrup. Vanilla extract used in place of vanilla bean paste. Unsure of whether to use 10 or 8 cakes (Not Quite Nigella makes 8-10); I chose 10 so each is not overfilled
+
+# bublanina
+src Cook Like Czechs | https://cooklikeczechs.com/bublanina-czech-fruit-sheet-cake/
+src Taste of Home | https://www.tasteofhome.com/recipes/community/cherry--or-other-fruit--sponge-cake--bublanina-
+ok  Base is Cook Like Czechs: 3 eggs, 1 cup sugar, 2 1/4 cups flour, 1 tsp baking powder, 1 cup heavy cream, 1 tbsp lemon zest, 3 cups strawberries, 9 x 13 inch pan, 340°F (170°C) about 30 minutes
+ok  Taste of Home (cherries or other fruit) uses 2 cups flour, 2 tsp baking powder, 1 cup sugar, 3 separated eggs, 1/2 cup each milk and oil, baked at 325°F (160°C) about 35 minutes in a jelly roll pan; I kept 170°C and gave 30 to 35 minutes to cover both
+ok  Strawberries by weight (about 3 cups = 450 g); any soft fruit such as cherries or blueberries can replace them
+
+# krumkake
+src Scandinavian Cookbook | https://scandinaviancookbook.com/norwegian-krumkake/
+src Bigger Bolder Baking | https://www.biggerbolderbaking.com/norwegian-krumkake-recipe/
+ok  Base is Scandinavian Cookbook: 3 eggs, 3/4 cup sugar, 2/3 cup melted butter, 1 tsp cardamom plus a pinch of nutmeg, 1/2 tsp salt, 1 1/4 cups flour, batter rested at least 30 minutes, a heaping tablespoon per cake, rolled hot over a roller; makes about 20
+ok  Bigger Bolder Baking uses a smaller batch (1/4 cup butter, 1/2 cup sugar, 1 egg, 1/2 cup milk, 3/4 cup flour, 1/4 tsp cardamom, 16 cookies) and 1 1/2 tbsp batter per cake, rolled around a cone within about 30 seconds; same egg-butter-sugar-flour balance
+fix  Neither source gives an iron temperature or a time per cake (Bigger Bolder Baking says "a few minutes", Scandinavian Cookbook says "until golden"). The 1 to 2 minutes and medium-high setting are my own estimate; I am not sure of this, and the iron manual should be followed. Cardamom kept at 1 tsp since the source says ground is weaker than fresh-ground seeds
+
+# fritule
+src Chasing the Donkey | https://www.chasingthedonkey.com/croatian-cooking-mamas-fritule-recipe/
+src Sustain My Cooking Habit | https://sustainmycookinghabit.com/croatian-fritule-recipe/
+ok  Base is Chasing the Donkey: 500 g (3 1/2 cups) flour, 20 g fresh yeast, 2 egg yolks, 80 g raisins, zest of 1 lemon, 50 g sugar, 20 g melted butter, 150-200 ml warm milk, 1 tsp salt, about 500 ml frying oil, powdered sugar; rest about 30 minutes; spoon into oil until golden
+ok  Sustain My Cooking Habit uses 5 cups flour, 1 egg, 5 tbsp butter, 1 1/2 cups milk, quick-rise yeast, and a risen dough dropped by tablespoon; I took the middle on butter (2 tbsp) and milk
+fix  Both sources add rakija, brandy or rum (a splash in the dough and the rest poured over the finished fritule); I left it out entirely. Fresh yeast replaced by instant yeast (20 g fresh is about 2 1/4 tsp). Neither source gives an oil temperature or time, so 175°C (350°F) and 3 to 4 minutes are my own, and rise is 45 minutes instead of the sources' 30 minute rest because instant yeast needs it to puff
