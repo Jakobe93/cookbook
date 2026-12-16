@@ -43,3 +43,19 @@ cinnamon-syrup-latte | A café-style latte sweetened with homemade cinnamon syru
 homemade-chocolate-milk | Real chocolate milk made with cocoa and sugar, with no syrup bottle needed. A lunchbox and after-school favourite.
 
 purple-cow | A purple grape and vanilla ice cream shake that kids love. Nothing to cook, ready in 5 minutes.
+
+strawberry-acai-refresher | A bright, fruity pink iced drink of strawberry, açaí, lemonade and a little green tea, like the coffee-shop refreshers. Makes a pitcher for five.
+
+strawberry-coconut-milk-refresher | A pale pink, creamy drink of strawberries, berry juice and coconut milk poured over ice with strawberry slices, like the popular coffee-shop pink drink.
+
+frosted-lemonade | A thick, creamy frozen lemonade blended with vanilla ice cream, like the fast-food favourite. Sweet, tangy and very cold.
+
+chamomile-honey-tea | A gentle, floral caffeine-free tea of dried chamomile flowers sweetened with honey. A calming cup for the evening.
+
+apple-cinnamon-tea | A warm tea of simmered apple and cinnamon sticks finished with black tea. Cozy on a cold day, and sweet enough to need little sugar.
+
+honey-citrus-mint-tea | A soothing, honey-sweet tea of peach and citrus-mint tea with a squeeze of lemon, like the coffee-shop tea people order when they feel a cold coming on.
+
+korean-style-banana-milk | A pale, lightly sweet banana-flavoured milk like the bottled Korean treat, made with just a ripe banana, milk, water and a touch of maple syrup.
+
+mocha-protein-shake | A thick chocolate-coffee shake with Greek yogurt, frozen banana and a scoop of protein powder. A quick breakfast or post-workout drink.

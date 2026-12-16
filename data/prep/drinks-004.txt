@@ -44,3 +44,19 @@ cinnamon-syrup-latte | keeps 0 ; ahead 7 @1-2: Make the cinnamon syrup and keep 
 homemade-chocolate-milk | keeps 5 ; window 1-24h @3: Chill the chocolate milk
 
 purple-cow | keeps 0
+
+strawberry-acai-refresher | keeps 2 ; ahead 1 @1-3: Make the drink without ice and chill it
+
+strawberry-coconut-milk-refresher | keeps 2
+
+frosted-lemonade | keeps 0
+
+chamomile-honey-tea | keeps 0
+
+apple-cinnamon-tea | keeps 4
+
+honey-citrus-mint-tea | keeps 0
+
+korean-style-banana-milk | keeps 1
+
+mocha-protein-shake | keeps 1 ; ahead 2 @1: Slice and freeze the banana
