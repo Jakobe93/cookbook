@@ -550,10 +550,10 @@ Shrimp Ceviche Cups,Party Platters,Party,Mexican,40,2.10,"Gluten-free, Dairy-fre
 Zanahorias en Escabeche (Mexican Pickled Carrots),Finger Foods,Everyday,Mexican,765,0.35,"Vegan, Gluten-free, Dairy-free",Idea
 Chili Corn Chip Pie,Finger Foods,"Game Day, Party",Tex-Mex,35,1.60,Kid-friendly,Idea
 Ham Salad Sandwich Spread,Dips & Spreads,"Everyday, Party",American,55,1.10,Kid-friendly,Idea
-Campfire Banana Boats,Kids' Snacks,"Everyday, BBQ",American,20,0.90,"Vegetarian, Kid-friendly",Idea
+Campfire Banana Boats,Kids' Snacks,"Everyday, BBQ",American,20,0.90,Kid-friendly,Idea
 Cheeseburger Biscuit Bombs,Baked Snacks,"Game Day, Party",American,45,1.25,Kid-friendly,Idea
 Fruit Salsa with Cinnamon Chips,Dips & Spreads,"Party, Brunch, BBQ",American,35,1.45,"Vegetarian, Kid-friendly",Idea
-Marshmallow Popcorn Balls,Kids' Snacks,"Party, Holiday",American,45,0.40,"Vegetarian, Kid-friendly",Idea
+Marshmallow Popcorn Balls,Kids' Snacks,"Party, Holiday",American,45,0.40,Kid-friendly,Idea
 Cheesy Spaghetti Cups,Kids' Snacks,"Everyday, Party",Italian-American,40,0.60,"Vegetarian, Kid-friendly",Idea
 Peanut Butter Pretzel Bites,Finger Foods,"Party, Holiday",American,75,0.65,"Vegetarian, Kid-friendly",Idea
 Chicken Empanadas,Baked Snacks,"Party, Game Day",Argentinian,95,0.95,"Dairy-free, Kid-friendly",Idea
@@ -687,3 +687,19 @@ Baked Yuca Fries with Cilantro-Lime Crema,Finger Foods,"Everyday, Game Day",Cuba
 Cachapas with Mozzarella (Venezuelan Corn Pancakes),Finger Foods,"Everyday, Brunch",Venezuelan,35,0.85,"Vegetarian, Gluten-free",Idea
 Tlacoyos (Mexican Bean-Stuffed Masa Cakes),Finger Foods,"Party, Everyday",Mexican,60,0.55,"Vegetarian, Gluten-free",Idea
 Aborrajados (Colombian Cheese-Stuffed Plantain Fritters),Finger Foods,"Party, Everyday",Colombian,40,0.80,Vegetarian,Idea
+Sausage Stuffed Mushrooms,Finger Foods,"Party, Game Day, Holiday",American,45,0.95,Kid-friendly,Idea
+Avocado Deviled Eggs,Finger Foods,"Party, Brunch, Holiday",American,30,0.60,"Vegetarian, Gluten-free, Low-carb",Idea
+Reuben Sliders,Finger Foods,"Game Day, Party",American,35,1.60,Kid-friendly,Idea
+Sweet Chili Chicken Wings,Party Platters,"Game Day, Party",Asian fusion,55,1.60,Dairy-free,Idea
+Twice-Baked Potato Bites,Finger Foods,"Party, Game Day, Holiday",American,70,0.90,Kid-friendly,Idea
+Roasted Red Pepper & Feta Bruschetta,Finger Foods,"Party, Date Night",Greek,45,1.00,Vegetarian,Idea
+Buffalo Chicken Pinwheels,Party Platters,"Game Day, Party",American,265,1.10,Kid-friendly,Idea
+BBQ Meatballs,Party Platters,"Game Day, Party, BBQ",American,40,1.10,Kid-friendly,Idea
+Bialys (Onion and Poppy Seed Rolls),Baked Snacks,"Brunch, Everyday",Jewish,240,0.35,"Vegan, Vegetarian, Dairy-free, Kid-friendly",Idea
+Karelian Pasties (Karjalanpiirakka),Baked Snacks,"Brunch, Party, Holiday",Finnish,110,0.60,Vegetarian,Idea
+Flammkuchen Squares (Alsatian Onion and Bacon Tart),Baked Snacks,"Party, Game Day, Everyday",French,45,0.80,Kid-friendly,Idea
+Pissaladiere (Provencal Onion Tart),Baked Snacks,"Party, Date Night",French,150,0.90,Dairy-free,Idea
+Tomato and Mustard Puff Pastry Tart,Baked Snacks,"Brunch, Party",French,75,1.60,Vegetarian,Idea
+Lobiani (Georgian Bean-Stuffed Bread),Baked Snacks,"Everyday, Party",Georgian,115,0.70,"Vegetarian, Kid-friendly",Idea
+Olive Fougasse (Provencal Olive Flatbread),Baked Snacks,"Party, Everyday",French,160,0.60,"Vegan, Vegetarian, Dairy-free",Idea
+Pan de Jamon (Venezuelan Ham Bread),Baked Snacks,"Holiday, Party",Venezuelan,190,0.85,Kid-friendly,Idea

@@ -348,3 +348,40 @@ src Smithsonian Folklife Festival | https://festival.si.edu/blog/2011/colombia-r
 ok  Method follows My Colombian Recipes (very ripe plantains cut in chunks, fried about 3 minutes at 360°F, flattened to 1/4 inch, filled with a mozzarella stick, dipped in batter and fried about 1 minute a side)
 ok  Batter is between the two: My Colombian Recipes uses 2 eggs, 4 tbsp flour, 2 tbsp sugar and 2 tbsp milk; the Smithsonian uses 1 egg, 3/4 cup flour, 1 cup milk and 1 tsp each sugar and salt, with queso fresco and about 2-inch sections
 fix My Colombian Recipes lists 8 chunks for 8 cheese slices, but each fritter needs two flattened pieces, so we use 3 plantains cut in 12 chunks for 6 fritters. Batter is 1 egg, 6 tbsp flour, 1/3 cup milk, 1 tbsp sugar and a pinch of salt (our middle). Mozzarella used because it melts better than queso fresco
+
+# sausage-stuffed-mushrooms
+src Natasha's Kitchen | https://natashaskitchen.com/2017/12/12/sausage-stuffed-mushrooms/
+src The Well Plated | https://www.wellplated.com/sausage-stuffed-mushrooms/
+ok  Amounts, 200°C (400°F) and about 15 minutes follow Natasha's Kitchen (2 lb mushrooms, 16 oz sausage, 4 oz cream cheese, 1/4 cup each Parmesan and panko); Well Plated bakes at 175°C (350°F) for about 20 minutes with the same sausage-to-mushroom balance and adds an egg yolk and sherry vinegar, which I left out
+fix  Both sources just say the sausage is browned; I say to cook it until no pink is left (71°C), Health Canada's temperature for ground pork
+
+# avocado-deviled-eggs
+src The Well Plated | https://www.wellplated.com/avocado-deviled-eggs/
+src The Recipe Critic | https://therecipecritic.com/avocado-deviled-eggs/
+ok  Amounts follow The Well Plated (6 eggs, 1 avocado, 1 tbsp lemon juice, 1/4 tsp salt, 1/8 tsp garlic powder, 1 tbsp Greek yogurt); The Recipe Critic uses 12 eggs, 2 avocados, 1 tbsp lime, 1/2 tsp salt and 1/4 tsp garlic powder, which is the same ratio per egg
+fix  Well Plated simmers the eggs 8 to 9 minutes; I use 10 minutes (the cover-off-the-heat 10 minutes a Recipe Critic reader suggests is similar) so the yolks are fully set. I left out the optional bacon
+
+# reuben-sliders
+src Spend With Pennies | https://www.spendwithpennies.com/reuben-sandwich-sliders/
+src The Country Cook | https://www.thecountrycook.net/reuben-sliders/
+ok  Amounts follow Spend With Pennies (12 rolls, 8 oz corned beef, 8 oz Swiss, 1/3 cup dressing, 1 cup sauerkraut, 1/4 cup butter, 1 tbsp Dijon, 175°C (350°F)); The Country Cook uses 8 slices Swiss, 1/2 cup butter with onion soup mix and poppy seeds, covered 25 minutes then uncovered 5
+ok  Baking time is a middle: Spend With Pennies bakes 20 to 25 minutes, The Country Cook 25 covered plus 5 uncovered; I do 20 covered plus 5 uncovered. Deli corned beef is already cooked and is just heated through
+
+# sweet-chili-chicken-wings
+src Inspired Taste | https://inspiredtaste.net/14819/sweet-chili-baked-chicken-wings-video
+src The Chunky Chef | https://www.thechunkychef.com/wprm_print/sweet-chili-baked-chicken-wings
+ok  Amounts, 220°C (425°F) and 35 to 45 minutes follow Inspired Taste (1 1/2 lb wings, 3/4 cup sweet chili sauce, 2 tsp soy sauce, sambal oelek, 1/2 cup glaze reserved for tossing at the end)
+ok  The Chunky Chef makes a homemade sauce (sambal, honey, soy, rice vinegar) and bakes 3 lb of wings at 200°C (400°F) for 40 minutes, then broils with sauce; it agrees with 40 minutes for wings on a rack and with finishing in a sticky sauce
+fix  Neither source gives an internal temperature; I added "thickest part should reach 74°C", Health Canada's temperature for poultry
+
+# twice-baked-potato-bites
+src Julie's Eats & Treats | https://www.julieseatsandtreats.com/mini-twice-baked-potatoes
+src Laughing Spatula | https://laughingspatula.com/twice-baked-potato-bites/
+ok  Amounts, 200°C (400°F), 35 minutes roasting and 10 minutes refilled follow Julie's Eats & Treats (24 oz baby gold potatoes, 4 tbsp butter, 1/4 cup sour cream, 1/2 cup bacon, 3/4 cup cheddar)
+ok  Laughing Spatula roasts at 175°C (350°F) for 25 to 30 minutes, refills with 3 tbsp sour cream and a splash of milk and bakes 15 to 20 minutes plus 5; same method, lower temperature and longer second bake; I kept the base times
+
+# roasted-red-pepper-and-feta-bruschetta
+src Diane Kochilas | https://www.dianekochilas.com/wprm_print/bruschetta-with-feta-and-roasted-red-peppers
+src Taste of Home | https://www.tasteofhome.com/recipes/red-pepper-bruschetta
+ok  Feta spread, pepper strips, oregano, olive oil and lemon follow Diane Kochilas (2 peppers, 1/2 lb feta, 1/2 cup oil, 3 tbsp oregano, 1 tbsp lemon, 12 slices bread, peppers grilled 10 to 14 minutes)
+ok  Taste of Home broils pepper halves about 10 minutes, covers them 15 to 20 minutes to loosen the skins and broils baguette slices (16 slices from 12 oz), so I roasted under the broiler instead of on a grill and used 16 slices; I used 2 tbsp oregano instead of 3 and left out Taste of Home's roasted garlic and basil

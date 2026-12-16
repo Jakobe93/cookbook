@@ -1,0 +1,66 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# buffalo-chicken-pinwheels
+src The Recipe Critic | https://therecipecritic.com/buffalo-chicken-pinwheels/
+src Belly Full | https://bellyfull.net/buffalo-chicken-pinwheels/
+ok  Amounts follow The Recipe Critic (2 cups cooked chicken, 8 oz cream cheese, 1 cup cheddar, 1/3 cup buffalo sauce, 4 large tortillas, spices as listed); I used 3 tbsp blue cheese, between its 1/3 cup and Belly Full's 2 tbsp
+ok  Belly Full chills the rolls at least 4 hours and cuts them into 1/2 inch rounds (36 pieces); The Recipe Critic gives no chill time, so I followed Belly Full on chilling and used slightly thicker 1.5 cm rounds
+fix  Both sources say "cooked chicken"; I added that it must be cooked to 74°C, Health Canada's temperature for poultry. I left out Belly Full's ranch seasoning
+
+# bbq-meatballs
+src Baked Bree | https://bakedbree.com/bbq-meatballs
+src Fed & Fit | https://fedandfit.com/bbq-meatballs/
+ok  Meatballs and 200°C (400°F) for 15 to 20 minutes follow Baked Bree (1 lb beef, 1/2 cup bread crumbs, 1 egg, 1/4 cup milk, 1/4 cup onion, 1 tsp salt, 1/2 tsp pepper, 1/2 tsp garlic powder)
+ok  Sauce amount is a middle: Baked Bree tosses in 1 1/2 cups BBQ sauce per pound; Fed & Fit bakes 2 lb of meatballs in one 8.5 oz jar (about 1 cup) at 190°C (375°F) for 40 to 45 minutes. I used 1 cup per 450 g
+fix  Neither source states a done temperature; I added no pink left (71°C), Health Canada's temperature for ground beef
+
+# bialys-onion-and-poppy-seed-rolls
+src Smitten Kitchen | https://smittenkitchen.com/2009/03/bialys/
+src Alexandra's Kitchen | https://alexandracooks.com/2015/01/13/homemade-bialys/
+ok  Dough follows Smitten Kitchen (300 g bread flour, 1/2 tsp instant yeast, 1 tsp salt, 206 g water, 1 1/2 to 2 hours first rise, 6 pieces, about 2 hours second rise, 245°C (475°F) with ice cubes, 6 to 10 minutes; filling 6 tbsp onion, 3/4 tsp poppy seeds, 2 1/4 tsp oil); Alexandra's Kitchen uses the same dough ratio (about 68% water, 2% salt) with an overnight rise, 90 g pieces, 8 to 12 minutes at 230 to 260°C, and adds breadcrumbs to the filling, which I left out
+ok  Salt is 1 tsp in the dough (Smitten Kitchen 1 tsp, Alexandra's Kitchen about 2%) plus 1/4 tsp in the filling; oil is 2 1/4 tsp as printed by Smitten Kitchen
+
+# karelian-pasties-karjalanpiirakka
+src Saveur | https://www.saveur.com/savory-rice-pudding-pie-recipe
+src Not Quite Nigella | https://www.notquitenigella.com/2015/03/11/rice-pie-recipe-karjalanpiirakka/
+ok  Follows Saveur: 2 cups rye and 1 cup all-purpose flour, 6 tbsp melted butter and 3/4 cup plus 1 tbsp water in the dough, 1 cup sushi rice in 3 cups milk with 3 tbsp butter, 16 pies from 15 cm rounds, 3 tbsp filling each, 450°F for 25 minutes, egg butter of 2 eggs and 6 tbsp butter. Butter total of 300 g is 85 g dough, 40 g filling, 85 g egg butter and 85 g for brushing
+ok  Not Quite Nigella uses the same rye and all-purpose flour mix, a much wetter rice porridge (about 4 1/2 cups liquid to 1 1/4 cups rice, 40 minutes), 280°C and 12 to 15 minutes for thinner pies, and egg butter with chives, which I did not use
+fix Saveur's 4 tsp kosher salt in the dough converts to about 2 tsp fine salt, which matches Not Quite Nigella's 1.5 tsp in a smaller batch, so I list fine salt (2 tsp dough, 1/2 tsp filling) and say so; the eggs are cooked through (boiled, then 9 minutes covered) as Saveur does
+
+# flammkuchen-squares-alsatian-onion-and-bacon-tart
+src The Kitchn | https://www.thekitchn.com/recipe-flammenkeuche-from-alsace-tarte-flambee-246241
+src Caroline's Cooking | https://www.carolinescooking.com/flammekueche-tarte-flambee/
+ok  Amounts follow The Kitchn (2 cups flour, 3 tbsp oil, 1 tsp salt, 2/3 cup water added a little at a time, 1 onion, 4 oz bacon, 1/2 cup sour cream, 1/2 tsp salt, nutmeg, 1/2 cup Emmental optional, 10 x 16 inch oval)
+ok  Oven temperature is a middle: The Kitchn bakes 20 minutes at 260°C; Caroline's Cooking bakes a thinner 3 mm crust 10 minutes at 230°C (her bacon is pre-fried); I use 245°C and about 15 minutes with raw bacon
+fix Added "cooked through (71°C)" for the bacon, since the raw bacon bakes on the tart and neither source gives a temperature
+
+# pissaladiere-provencal-onion-tart
+src The Mediterranean Dish | https://www.themediterraneandish.com/pissaladiere/
+src Food Network | https://www.foodnetwork.com/recipes/melissa-darabian/pissaladiere-recipe-1920938.amp
+ok  Follows The Mediterranean Dish: 250 g flour, 1 tsp instant yeast, 1 tsp salt, 2/3 cup warm water, 2 tbsp oil, about 1.36 kg onions boiled with 3/4 cup water, then cooked until golden, 12 anchovies, 1/4 cup olives, 200°C (400°F) for 20 to 25 minutes
+ok  Food Network (Melissa d'Arabian) uses 6 medium onions cooked 30 minutes in oil, garlic and thyme, 8 anchovies, 16 olives, store dough and 425°F for 15 to 20 minutes; the amounts of onions and toppings are in the same range as mine
+
+# tomato-and-mustard-puff-pastry-tart
+src The Striped Spatula | https://stripedspatula.com/puff-pastry-tomato-tart
+src Saveur | https://www.saveur.com/recipes/tomato-tart-mustard-herbs/
+ok  Follows The Striped Spatula: 1 sheet (about 400 g) puff pastry, 10 x 14 inch rectangle, scored border, 400°F for 25 to 30 minutes, tomatoes salted and drained, Gruyère on and under the tomatoes, egg wash on the border; I left out its optional 1/2 cup caramelized onions
+ok  Saveur uses 3 lb tomatoes on two sheets of pastry that are blind-baked first at 375°F, 1/2 cup Dijon and 3/4 cup Comté; I used 3 tbsp mustard, between the two (Striped Spatula 2 tbsp)
+
+# lobiani-georgian-bean-stuffed-bread
+src No Frills Kitchen | https://nofrillskitchen.com/lobiani-recipe/
+src Saveur | https://www.saveur.com/khachapuri-lobiani-recipe
+ok  Dough and filling follow No Frills Kitchen (75 ml warm milk, 1 tsp sugar, 1 tsp yeast, 200 g flour, 1 tsp salt, 1 egg, 1 tbsp oil; 400 g beans mashed with 50 g butter and spices; 200°C oven; 25 cm bread) but with canned kidney beans, as the page allows
+ok  Saveur cooks 5 stuffed 18 cm breads on a griddle, 3 to 4 minutes a side, and flavours the beans with sauteed onion, coriander and paprika, which I borrowed (onion and coriander); I used cayenne and thyme from the first source in place of blue fenugreek, which is hard to find
+fix No Frills Kitchen gives two oven times (10 to 15 minutes on the card, 8 to 10 in the text), so I use 12 to 15 minutes until golden
+
+# olive-fougasse-provencal-olive-flatbread
+src Saveur | https://www.saveur.com/article/Recipes/Provencal-Bread-with-Olives-and-Herbs-Fougasse/
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/rustic-olive-flatbread-recipe
+ok  Method follows Saveur (yeast, flour, 2 tbsp olive oil and salt dough, knead 6 minutes, rise 1 1/2 hours, triangles with 3 long slits and 1 short slit, rest 30 minutes, brush with oil and top with minced olives and herbs, bake until golden), scaled to 3 loaves from 300 g flour
+ok  Saveur's dough is drier (about 56% water) and bakes 15 minutes at 260°C, one loaf at a time; King Arthur's is wetter (about 72% water) and bakes one large flatbread 20 to 25 minutes at 205°C; I used 63% water and 230°C (450°F) for 15 to 18 minutes as a middle
+ok  Hungry Mouse is a copy of Saveur's recipe, so not used as the second source
+
+# pan-de-jamon-venezuelan-ham-bread
+src Taste of Home | https://www.tasteofhome.com/recipes/pan-de-jamon-venezuelan-ham-bread/
+src Laylita's Recipes | https://www.laylita.com/recipes/pan-de-jamon-venezuelan-bread-ham/
+ok  Follows Taste of Home: 1/2 cup warm water, 1 tbsp yeast, 3 1/2 to 4 cups flour, 10 tbsp softened butter, 1 egg, 1/2 cup milk, 3 tbsp sugar, 1 tsp salt, 2 tbsp melted butter, 1/2 lb ham, 1/2 cup each raisins and olives, 1 hour per rise, yolk and 1 tsp sugar wash, 350°F for 30 to 35 minutes; 2 loaves, about 20 slices; butter total 170 g is 140 g softened plus 30 g melted
+ok  Laylita's version uses more ham, bacon and olives, a 160°C oven for about 30 minutes, a shorter rise and more sugar; it confirms the same layered ham, raisin and olive filling rolled up in a sweet butter dough. The ham is ready-to-eat deli ham, and I left out Laylita's bacon

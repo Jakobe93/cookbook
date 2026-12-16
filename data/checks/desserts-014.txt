@@ -89,3 +89,55 @@ src Cleobuttera | https://cleobuttera.com/?p=4031
 src Munaty Cooking | https://www.munatycooking.com/kahk-eid-cookies/
 fix  Scaled Cleobuttera's batch of about 135 cookies (1 kg flour, 600 g ghee, 65 g icing sugar, 40 g sesame, 6 g baking powder, 160 g milk) down to a quarter for 24 cookies, with the date filling (her agwa) cut to 200 g to suit 8 g per cookie; the filling amount, 20 g dough ball and the 1/8 tsp each cardamom and cinnamon (Munaty's kahk spice substitute) are my own scaling. Yeast was left out (flavour only)
 ok  Cleobuttera bakes at 160°C (320°F) for 18-22 minutes; Munaty at 180°C (350°F) for 18-20 minutes with 31 g balls, 2 1/2 cups flour, about 3/4 cup ghee and 1/4 cup water. Our 170°C (340°F) for 18-20 minutes sits between them. Milk is 3 tbsp, between Cleobuttera's 16% of the flour weight and Munaty's water, and I made Hard because of the ghee dough that cracks if too dry
+
+# coffee-panna-cotta
+src Pretty Simple Sweet | https://prettysimplesweet.com/coffee-panna-cotta/
+src Manu's Menu | https://www.manusmenu.com/coffee-panna-cotta
+fix Left out the optional coffee liqueur in the syrup that Pretty Simple Sweet suggests, and skipped the syrup; topped with chopped chocolate as Manu's Menu does.
+ok  Pretty Simple Sweet uses 3 tbsp water, 2 1/4 tsp gelatin, 1 cup cream, 1/2 cup milk, 1/2 cup coffee, 1/4 cup sugar and 1 tsp vanilla for 4, chilled at least 4 hours; Manu's Menu uses about the same ratio of cream, milk and coffee with 6 g gelatin per 520 ml and also chills at least 4 hours, matching ours
+
+# chocolate-bread-pudding
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/dark-chocolate-bread-pudding-vanilla-ice-cream.html
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/dark-chocolate-bread-pudding
+fix Left out the 2 tbsp bourbon in Once Upon a Chef's custard (it works without; the source offers an alcohol-free version). Added a doneness check of 71°C in the centre because the egg custard bakes inside the bread.
+ok  Once Upon a Chef (base): 2 cups milk, 4 eggs, 4 oz chocolate, 1 cup sugar, 2 tbsp cocoa, 3 tbsp butter, 4 packed cups (255 g) challah, soak 2 hours, bake 45-55 minutes at 165°C (325°F); I used 140 g chocolate and 3/4 cup sugar, between its amounts and Sally's (8 oz chocolate and 1/2 cup sugar for about 3 1/2 cups of milk and cream), Sally's bakes at 177°C and soaks only 30 minutes
+
+# croissant-bread-pudding
+src Little Sunny Kitchen | https://littlesunnykitchen.com/croissant-bread-pudding/
+src The Recipe Critic | https://therecipecritic.com/croissant-bread-pudding/
+fix Little Sunny Kitchen (base) uses 6 eggs, 1 cup each milk and cream, only 1/4 cup sugar and 1 tsp vanilla for 8 cups of croissant; The Recipe Critic uses 8 eggs, 4 cups of liquid and 2 cups sugar for 12 croissants plus a butter sauce, so I used 1/2 cup sugar, 2 tsp vanilla and 1 tsp cinnamon as a middle and left out the sauce
+ok  Bake covered 30 minutes, then uncovered 10 to 15, until the centre reaches 70°C (160°F) (Little Sunny Kitchen); I state 71°C (160°F) to match Health Canada, and The Recipe Critic bakes 45 to 50 minutes at the same 180°C (350°F)
+
+# chai-rice-pudding
+src Food52 | https://food52.com/recipes/20863-chai-tea-rice-pudding
+src Tori Avey | https://toriavey.com/coconut-chai-rice-pudding/
+fix Food52 lists "4 cloves garlic", which looks like a misprint for 4 whole cloves (its method also mentions whole cloves), so I used 4 whole cloves. Food52 does not state servings; I wrote 4 for 1 litre of milk.
+ok  Food52 (base): 1 quart milk, 1 tsp black tea, 8 cardamom pods, 1/2 cinnamon stick, a slice of ginger, 1/3 cup short-grain rice, a scant 1/2 cup sugar, baked at 150°C (300°F) for about 90 minutes, sachet out after 30 minutes
+ok  Tori Avey is a stovetop version with a different method (cooked rice, coconut milk, 1 egg), so I used it only to check the spice range (cinnamon, ginger, cardamom, cloves) and the sugar level of about 6 tbsp for 3 cups of liquid; the eggless baked method is Food52's
+
+# natillas
+src Caroline's Cooking | https://www.carolinescooking.com/natillas-spanish-custard/
+src Archana's Kitchen | https://archanaskitchen.com/natillas-de-leche-recipe-spanish-custard
+fix Neither source gives a temperature, so the custard is cooked to 74°C (165°F), Health Canada's temperature for egg dishes. Added a little vanilla from Archana's Kitchen.
+ok  Caroline's Cooking (base): 2 cups milk, 2 egg yolks, 1/3 cup sugar, 1 1/2 tbsp cornstarch, lemon peel and a cinnamon stick, cooked until it coats a spoon, chilled at least 1 hour; it says it serves 3 or fewer if larger dishes are used, so I wrote 4 small ramekins
+ok  Archana's Kitchen uses the same flavours with 2 cups milk, 1 egg yolk, 1 tsp cornflour and vanilla for 2 servings, and chills 2 hours; it is thinner, so I kept Caroline's thickener
+
+# lemon-blueberry-trifle
+src Taste of Home | https://www.tasteofhome.com/recipes/blueberry-lemon-trifle/
+src Two Peas & Their Pod | https://www.twopeasandtheirpod.com/lemon-blueberry-trifle/
+fix Combined the two: Taste of Home layers cake, lemon mixture and 3 cups blueberries in three layers (canned lemon pie filling, lemon yogurt and whipped topping, serves 14), while Two Peas uses lemon curd (about 1 1/2 cups), 2 cups cream whipped with 1/4 cup icing sugar and 1 tsp vanilla, and 4 cups blueberries. Canned lemon pie filling is hard to find in Canada, so I used jarred lemon curd with the Two Peas cream and the Taste of Home angel food cake, three layers and 3 cups of blueberries, scaled to serve 8. These totals are mine, not printed in either source.
+ok  Both chill at least 2 hours and keep up to 1 day (Two Peas: up to 24 hours ahead; Taste of Home: up to 2 days but best made the night before)
+
+# steamed-chocolate-pudding
+src Bigger Bolder Baking | https://www.biggerbolderbaking.com/wprm_print/decadent-steamed-chocolate-pudding-recipe
+src The Daring Gourmet | https://www.daringgourmet.com/heritage-steamed-chocolate-pudding/
+fix Left out the 1/2 tsp rum extract in The Daring Gourmet's batter (alcohol-based; vanilla is enough). Bigger Bolder Baking prints "1 cup (170 g)" brown sugar, but 170 g is about 3/4 cup packed, which is what The Daring Gourmet uses, so I wrote 3/4 cup. The ganache amounts (100 g chocolate, 1/2 cup cream) are mine because Bigger Bolder Baking only links to a ganache recipe.
+ok  Bigger Bolder Baking (base): 4 tbsp butter, 2 eggs, 115 g chocolate, 1/2 cup milk, 1 cup flour, 2 tbsp cocoa, 1 tsp baking powder, 1 L bowl, steamed 1 1/2 to 1 3/4 hours, rest 10 minutes
+ok  The Daring Gourmet uses 1/4 cup butter, 4 oz chocolate, the same flour, cocoa, baking powder and eggs in a 1 1/2 quart mould, steamed 1 1/2 hours, rest 5 minutes; I used 90 minutes with a skewer check
+
+# black-sticky-rice-pudding
+src RecipeTin Eats | https://recipetineats.com/thai-black-sticky-rice-pudding
+src Hot Thai Kitchen | https://hot-thai-kitchen.com/black-sticky-rice-pudding
+fix Used 3/4 cup sugar as a middle: RecipeTin Eats uses 1 cup palm or brown sugar for 1 cup black plus 4 tbsp white rice, Hot Thai Kitchen uses 1/2 cup palm sugar for 1/2 cup plus 2 tbsp rice and says to start low with granulated. Taste and add more. Left out the taro, young coconut and corn extras from Hot Thai Kitchen.
+ok  RecipeTin Eats (base): 1 cup black rice, 4 tbsp white rice, 4 cups water, 2 pandan leaves, soak 4 hours, simmer 30 minutes, 1/2 cup coconut cream with salt, toasted coconut at 180°C (350°F) for 5-8 minutes
+ok  Hot Thai Kitchen uses the same ratio of about 3.2 parts water to rice (2 cups for 1/2 cup black plus 2 tbsp white), soaks 4 hours or overnight and cooks 25-30 minutes

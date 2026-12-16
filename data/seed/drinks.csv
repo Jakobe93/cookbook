@@ -1,6 +1,6 @@
 Dish,Category,Occasion,Cuisine,Time (min),Cost per serving (CAD),Diet tags,Status
 Homemade Eggnog,Hot & Cozy,Holiday,Canadian,20,0.90,"Vegetarian, Gluten-free",Idea
-Hot Chocolate Bar,Hot & Cozy,Holiday,Canadian,15,0.80,"Vegetarian, Gluten-free, Kid-friendly",Idea
+Hot Chocolate Bar,Hot & Cozy,Holiday,Canadian,15,0.80,"Gluten-free, Kid-friendly",Idea
 Spiced Apple Cider,Hot & Cozy,Holiday,Canadian,20,0.60,"Vegan, Gluten-free, Kid-friendly",Idea
 Masala Chai,Hot & Cozy,Everyday,Indian,15,0.40,"Vegetarian, Gluten-free",Idea
 London Fog Latte,Hot & Cozy,Everyday,Canadian,10,0.70,"Vegetarian, Gluten-free",Idea
@@ -201,7 +201,7 @@ Root Beer Float,Sodas & Fizz,"Party, BBQ",American,20,1.30,"Vegetarian, Gluten-f
 White Chocolate Mocha,Coffee & Tea,"Everyday, Date Night",American,10,1.60,"Vegetarian, Gluten-free",Idea
 Fresh Strawberry Milk,Smoothies & Shakes,"Everyday, Holiday, Party",American,10,1.10,"Vegetarian, Gluten-free, Kid-friendly",Idea
 Mint Shamrock Milkshake,Smoothies & Shakes,"Holiday, Party",American,5,1.80,"Vegetarian, Gluten-free, Kid-friendly",Idea
-Candy Cane Hot Chocolate,Hot & Cozy,"Holiday, Party",American,15,1.10,"Vegetarian, Gluten-free, Kid-friendly",Idea
+Candy Cane Hot Chocolate,Hot & Cozy,"Holiday, Party",American,15,1.10,"Gluten-free, Kid-friendly",Idea
 Cinnamon Syrup Latte,Coffee & Tea,"Everyday, Brunch",American,25,0.95,"Vegetarian, Gluten-free",Idea
 Homemade Chocolate Milk,Smoothies & Shakes,Everyday,American,100,0.60,"Vegetarian, Gluten-free, Kid-friendly",Idea
 Purple Cow,Smoothies & Shakes,Party,American,5,1.00,"Vegetarian, Gluten-free, Kid-friendly",Idea

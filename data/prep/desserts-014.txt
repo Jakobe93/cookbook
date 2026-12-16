@@ -28,3 +28,19 @@ ghraybeh | keeps 14 ; freezes
 berlinerkranser | keeps 10 ; freezes
 
 date-filled-kahk | keeps 14 ; freezes
+
+coffee-panna-cotta | keeps 3 ; window 4-48h @1-4: Make the panna cotta and chill
+
+chocolate-bread-pudding | keeps 4 ; freezes 3 ; window 2-24h @1-3: Make the custard, add the bread and chill
+
+croissant-bread-pudding | keeps 4 ; window 1-24h @1-2: Assemble, cover and chill before baking
+
+chai-rice-pudding | keeps 4
+
+natillas | keeps 3 ; window 1-48h @1-4: Make the custard and chill
+
+lemon-blueberry-trifle | keeps 2 ; window 2-24h @1-3: Assemble and chill
+
+steamed-chocolate-pudding | keeps 3
+
+black-sticky-rice-pudding | keeps 3 ; window 4-12h @1: Soak the rice

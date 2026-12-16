@@ -39,18 +39,18 @@ Mincemeat Tarts,Pies & Tarts,Holiday,British,60,0.70,Vegetarian,Idea
 Nanaimo Bars,Bars & Squares,"Everyday, Holiday",Canadian,40,0.80,Vegetarian,Idea
 Fudgy Brownies,Bars & Squares,Everyday,American,40,0.50,"Vegetarian, Kid-friendly",Idea
 Lemon Bars,Bars & Squares,Party,American,50,0.70,Vegetarian,Idea
-Rice Krispie Squares,Bars & Squares,"Everyday, Party",Canadian,15,0.30,"Vegetarian, Kid-friendly",Idea
+Rice Krispie Squares,Bars & Squares,"Everyday, Party",Canadian,15,0.30,Kid-friendly,Idea
 Blondies,Bars & Squares,Everyday,American,35,0.50,Vegetarian,Idea
 Date Squares (Matrimonial Cake),Bars & Squares,Everyday,Canadian,50,0.60,Vegetarian,Idea
 Magic Cookie Bars,Bars & Squares,"Everyday, Holiday",American,35,0.60,Vegetarian,Idea
-Peanut Butter Marshmallow Squares,Bars & Squares,Holiday,Canadian,20,0.50,"Vegetarian, Gluten-free",Idea
+Peanut Butter Marshmallow Squares,Bars & Squares,Holiday,Canadian,20,0.50,Gluten-free,Idea
 Millionaire's Shortbread,Bars & Squares,Holiday,Scottish,60,0.70,Vegetarian,Idea
 Raspberry Oat Crumble Bars,Bars & Squares,Everyday,Canadian,45,0.60,Vegetarian,Idea
 Pumpkin Cheesecake Bars,Bars & Squares,Holiday,American,60,0.90,Vegetarian,Idea
 Cheesecake Brownies,Bars & Squares,Party,American,50,0.70,Vegetarian,Idea
 Puffed Wheat Squares,Bars & Squares,Everyday,Canadian,15,0.30,"Vegetarian, Kid-friendly",Idea
 Vegan Peanut Butter Chocolate Bars,Bars & Squares,Everyday,Canadian,20,0.70,"Vegan, Gluten-free",Idea
-Butterscotch Confetti Squares,Bars & Squares,"Holiday, Party",Canadian,20,0.50,"Vegetarian, Gluten-free",Idea
+Butterscotch Confetti Squares,Bars & Squares,"Holiday, Party",Canadian,20,0.50,Gluten-free,Idea
 Classic Chocolate Layer Cake,Cakes & Cupcakes,"Party, Holiday",American,90,1.10,Vegetarian,Idea
 Carrot Cake with Cream Cheese Frosting,Cakes & Cupcakes,"Party, Holiday",American,75,1.00,Vegetarian,Idea
 New York Cheesecake,Cakes & Cupcakes,"Party, Holiday",American,90,1.90,Vegetarian,Idea
@@ -78,7 +78,7 @@ Chocolate Avocado Mousse,Puddings & Custards,Everyday,Fusion,10,1.20,"Vegan, Glu
 Bread Pudding,Puddings & Custards,Everyday,British,55,0.70,Vegetarian,Idea
 Mango Sticky Rice,Puddings & Custards,Everyday,Thai,40,1.60,"Vegan, Gluten-free",Idea
 Rice Pudding,Puddings & Custards,Everyday,Canadian,45,0.40,"Vegetarian, Gluten-free",Idea
-Panna Cotta with Berry Compote,Puddings & Custards,Date Night,Italian,240,1.20,"Vegetarian, Gluten-free",Idea
+Panna Cotta with Berry Compote,Puddings & Custards,Date Night,Italian,240,1.20,Gluten-free,Idea
 Chocolate Pudding (from Scratch),Puddings & Custards,Everyday,American,20,0.50,"Vegetarian, Gluten-free, Kid-friendly",Idea
 Banana Pudding,Puddings & Custards,"Everyday, BBQ",Southern US,30,0.80,Vegetarian,Idea
 Sticky Toffee Pudding,Puddings & Custards,Holiday,British,60,0.90,Vegetarian,Idea
@@ -123,7 +123,7 @@ Peppermint Bark,Candy & Confections,Holiday,American,20,0.40,"Vegetarian, Gluten
 Maple Taffy on Snow,Candy & Confections,Holiday,Québécois,20,0.40,"Vegan, Gluten-free, Kid-friendly",Idea
 Homemade Caramels,Candy & Confections,Holiday,French,45,0.30,"Vegetarian, Gluten-free",Idea
 Chocolate Bark with Nuts & Fruit,Candy & Confections,"Everyday, Holiday",Canadian,20,0.60,"Vegetarian, Gluten-free",Idea
-Rocky Road,Candy & Confections,Holiday,Australian,20,0.50,"Vegetarian, Gluten-free",Idea
+Rocky Road,Candy & Confections,Holiday,Australian,20,0.50,Gluten-free,Idea
 English Toffee,Candy & Confections,Holiday,British,30,0.40,"Vegetarian, Gluten-free",Idea
 Peanut Brittle,Candy & Confections,Holiday,American,30,0.30,"Vegetarian, Gluten-free",Idea
 Coconut Haystacks,Candy & Confections,Holiday,Canadian,20,0.30,"Vegetarian, Gluten-free",Idea
@@ -159,7 +159,7 @@ Oatmeal Chocolate Chip Cookies,Cookies,Everyday,American,30,0.40,"Vegetarian, Ki
 Lemon Crinkle Cookies,Cookies,Everyday,American,30,0.30,Vegetarian,Idea
 Salted Brown Butter Toffee Cookies,Cookies,Everyday,American,40,0.50,Vegetarian,Idea
 Red Velvet Cookies,Cookies,"Party, Holiday",American,30,0.40,Vegetarian,Idea
-S'mores Cookies,Cookies,"Everyday, BBQ",American,30,0.50,"Vegetarian, Kid-friendly",Idea
+S'mores Cookies,Cookies,"Everyday, BBQ",American,30,0.50,Kid-friendly,Idea
 Funfetti Cookies,Cookies,Party,American,25,0.30,"Vegetarian, Kid-friendly",Idea
 Maple Leaf Cream Cookies,Cookies,"Everyday, Holiday",Canadian,60,0.50,Vegetarian,Idea
 Pecan Sandies,Cookies,Holiday,American,35,0.50,Vegetarian,Idea
@@ -187,7 +187,7 @@ Mississippi Mud Pie,Pies & Tarts,Party,Southern US,60,1.20,Vegetarian,Idea
 Pear Frangipane Tart,Pies & Tarts,"Date Night, Holiday",French,75,1.20,Vegetarian,Idea
 Rhubarb Custard Pie,Pies & Tarts,Everyday,Canadian,75,0.90,Vegetarian,Idea
 Salted Caramel Brownies,Bars & Squares,Party,American,45,0.70,Vegetarian,Idea
-S'mores Bars,Bars & Squares,"BBQ, Party",American,40,0.60,"Vegetarian, Kid-friendly",Idea
+S'mores Bars,Bars & Squares,"BBQ, Party",American,40,0.60,Kid-friendly,Idea
 Pumpkin Spice Bars,Bars & Squares,Holiday,Canadian,45,0.50,Vegetarian,Idea
 Lemon Blueberry Bars,Bars & Squares,BBQ,Canadian,50,0.70,Vegetarian,Idea
 Oatmeal Fudge Bars,Bars & Squares,Everyday,American,40,0.50,Vegetarian,Idea
@@ -208,7 +208,7 @@ Basque Burnt Cheesecake,Cakes & Cupcakes,"Party, Date Night",Spanish,75,1.60,"Ve
 Matcha Swiss Roll,Cakes & Cupcakes,Everyday,Japanese,60,0.80,Vegetarian,Idea
 Spice Cake with Maple Frosting,Cakes & Cupcakes,Holiday,Canadian,60,0.70,Vegetarian,Idea
 Victoria Sponge,Cakes & Cupcakes,Everyday,British,50,0.70,Vegetarian,Idea
-Mango Mousse Cake,Cakes & Cupcakes,Party,Fusion,240,1.40,Vegetarian,Idea
+Mango Mousse Cake,Cakes & Cupcakes,Party,Fusion,240,1.40,,Idea
 Vegan Carrot Cake,Cakes & Cupcakes,Everyday,American,75,0.80,Vegan,Idea
 Chocolate Peanut Butter Cupcakes,Cakes & Cupcakes,Party,American,45,0.70,"Vegetarian, Kid-friendly",Idea
 Pumpkin Roll,Cakes & Cupcakes,Holiday,American,60,0.80,Vegetarian,Idea
@@ -293,7 +293,7 @@ Texas Sheet Cake,Cakes & Cupcakes,Party,American,70,0.35,Vegetarian,Idea
 Chocolate Peanut Clusters,Candy & Confections,Holiday,American,30,0.30,"Vegetarian, Gluten-free",Idea
 Cherry Cobbler,Fruit Desserts,BBQ,American,85,1.40,Vegetarian,Idea
 Baked Apple Cider Doughnuts,Pastries & Doughnuts,Brunch,American,45,0.40,"Vegetarian, Kid-friendly",Idea
-Hong Kong Mango Pudding,Puddings & Custards,Everyday,Chinese,270,1.30,"Vegetarian, Gluten-free",Idea
+Hong Kong Mango Pudding,Puddings & Custards,Everyday,Chinese,270,1.30,Gluten-free,Idea
 Scotcheroos,Bars & Squares,Party,American,45,0.45,"Vegetarian, Kid-friendly",Idea
 Chocolate Cupcakes,Cakes & Cupcakes,Party,American,70,0.25,"Vegetarian, Kid-friendly",Idea
 Buckeyes,Candy & Confections,Holiday,American,100,0.20,"Vegetarian, Gluten-free",Idea
@@ -419,7 +419,7 @@ Cream Horns,Pastries & Doughnuts,Party,British,85,0.70,Vegetarian,Idea
 Portuguese Sweet Bread (Massa Sovada),Pastries & Doughnuts,"Holiday, Brunch",Portuguese,325,0.40,Vegetarian,Idea
 Mexican Buñuelos,Pastries & Doughnuts,Holiday,Mexican,75,0.20,"Vegetarian, Vegan, Dairy-free",Idea
 Flapjacks,Bars & Squares,Everyday,British,280,0.30,"Vegetarian, Kid-friendly",Idea
-Fifteens,Bars & Squares,"Holiday, Party",Irish,260,0.50,"Vegetarian, Kid-friendly",Idea
+Fifteens,Bars & Squares,"Holiday, Party",Irish,260,0.50,Kid-friendly,Idea
 Peanut Butter Swirl Brownies,Bars & Squares,"Everyday, Party",American,180,0.45,Vegetarian,Idea
 Chocolate Orange Brownies,Bars & Squares,"Holiday, Party",British,300,1.00,Vegetarian,Idea
 Maple Pecan Blondies,Bars & Squares,"Everyday, Holiday",Canadian,145,0.70,Vegetarian,Idea
@@ -529,8 +529,8 @@ Pineapple Sheet Cake,Cakes & Cupcakes,"Party, BBQ",American,120,0.35,"Vegetarian
 Pecan Tassies,Pies & Tarts,"Holiday, Party",American,118,0.30,Vegetarian,Idea
 Chocolate Haupia Pie,Pies & Tarts,Party,Hawaiian,162,1.10,Vegetarian,Idea
 Maple Walnut Pie,Pies & Tarts,"Holiday, Everyday",Canadian,180,1.10,Vegetarian,Idea
-Eggnog Pie,Pies & Tarts,Holiday,American,340,0.85,Vegetarian,Idea
-Chocolate Panna Cotta,Puddings & Custards,Date Night,Italian,260,1.30,"Vegetarian, Gluten-free",Idea
+Eggnog Pie,Pies & Tarts,Holiday,American,340,0.85,,Idea
+Chocolate Panna Cotta,Puddings & Custards,Date Night,Italian,260,1.30,Gluten-free,Idea
 Spotted Dick,Puddings & Custards,"Holiday, Everyday",British,140,0.60,"Vegetarian, Kid-friendly",Idea
 White Chocolate Mousse,Puddings & Custards,"Date Night, Party",French,145,1.20,"Vegetarian, Gluten-free",Idea
 Sugared Cranberries,Candy & Confections,"Holiday, Party",American,150,0.45,"Vegan, Gluten-free, Dairy-free, Kid-friendly",Idea
@@ -615,7 +615,7 @@ Chocolate Eclair Cake,Cakes & Cupcakes,"Party, Holiday",American,453,0.85,Vegeta
 Apricot Almond Galette,Pies & Tarts,"Party, Brunch",French,215,1.15,Vegetarian,Idea
 Apple Dump Cake,Fruit Desserts,"Everyday, Holiday",American,75,0.55,"Vegetarian, Kid-friendly",Idea
 Cranberry Orange Bundt Cake,Cakes & Cupcakes,"Holiday, Brunch",American,160,0.70,Vegetarian,Idea
-Hot Chocolate Cookies,Cookies,"Holiday, Everyday",American,190,0.35,"Vegetarian, Kid-friendly",Idea
+Hot Chocolate Cookies,Cookies,"Holiday, Everyday",American,190,0.35,Kid-friendly,Idea
 Kourabiedes,Cookies,"Holiday, Party",Greek,65,0.45,Vegetarian,Idea
 Peppermint Meringue Cookies,Cookies,Holiday,American,150,0.20,"Vegetarian, Gluten-free, Kid-friendly",Idea
 Blueberry Cheesecake,Cakes & Cupcakes,"Party, Holiday",American,575,1.30,Vegetarian,Idea
@@ -731,7 +731,7 @@ Maple Cupcakes,Cakes & Cupcakes,"Everyday, Brunch, Party",Canadian,70,0.65,"Vege
 Mocha Cupcakes,Cakes & Cupcakes,"Party, Everyday",American,75,0.70,Vegetarian,Idea
 Peanut Butter Blondies,Bars & Squares,"Everyday, Party",American,100,0.40,"Vegetarian, Kid-friendly",Idea
 Caramel Pecan Blondies,Bars & Squares,"Holiday, Party",American,120,0.85,Vegetarian,Idea
-S'mores Brownies,Bars & Squares,"Party, BBQ",American,120,0.60,"Vegetarian, Kid-friendly",Idea
+S'mores Brownies,Bars & Squares,"Party, BBQ",American,120,0.60,Kid-friendly,Idea
 Cookies and Cream Brownies,Bars & Squares,"Everyday, Party",American,107,0.55,"Vegetarian, Kid-friendly",Idea
 Congo Bars,Bars & Squares,"Everyday, Party",American,100,0.55,"Vegetarian, Kid-friendly",Idea
 Turtle Brownies,Bars & Squares,"Holiday, Party",American,175,0.70,Vegetarian,Idea
@@ -759,7 +759,7 @@ Cranberry Pistachio Bark,Candy & Confections,Holiday,American,50,0.95,"Vegetaria
 Cookies and Cream Bark,Candy & Confections,"Everyday, Party",American,50,0.85,"Vegetarian, Kid-friendly",Idea
 Mint Chocolate Fudge,Candy & Confections,"Holiday, Party",American,145,0.55,Vegetarian,Idea
 Cookies and Cream Fudge,Candy & Confections,"Party, Holiday",American,90,0.50,"Vegetarian, Kid-friendly",Idea
-Raspberry Marshmallows,Candy & Confections,"Date Night, Holiday",American,285,0.30,"Vegetarian, Gluten-free",Idea
+Raspberry Marshmallows,Candy & Confections,"Date Night, Holiday",American,285,0.30,Gluten-free,Idea
 Salted Caramel Truffles,Candy & Confections,"Date Night, Holiday",French,125,0.70,"Vegetarian, Gluten-free",Idea
 Dutch Apple Pie,Pies & Tarts,"Holiday, Everyday",Pennsylvania Dutch,145,0.95,Vegetarian,Idea
 Old-Fashioned Egg Custard Pie,Pies & Tarts,"Everyday, Holiday",Southern US,325,0.70,Vegetarian,Idea
@@ -777,3 +777,11 @@ Mandelbrot,Cookies,Everyday,Jewish,90,0.25,"Vegetarian, Dairy-free",Idea
 Ghraybeh,Cookies,Holiday,Middle Eastern,95,0.30,Vegetarian,Idea
 Berlinerkranser,Cookies,Holiday,Norwegian,100,0.15,Vegetarian,Idea
 Date-Filled Kahk,Cookies,Holiday,Egyptian,85,0.45,Vegetarian,Idea
+Coffee Panna Cotta,Puddings & Custards,"Date Night, Party",Italian,255,0.95,Gluten-free,Idea
+Chocolate Bread Pudding,Puddings & Custards,"Everyday, Holiday",American,195,0.95,Vegetarian,Idea
+Croissant Bread Pudding,Puddings & Custards,"Brunch, Holiday",French,85,1.00,Vegetarian,Idea
+Chai Rice Pudding,Puddings & Custards,"Everyday, Holiday",Fusion,110,0.55,"Vegetarian, Gluten-free",Idea
+Natillas,Puddings & Custards,"Everyday, Date Night",Spanish,85,0.50,"Vegetarian, Gluten-free",Idea
+Lemon Blueberry Trifle,Puddings & Custards,"Party, Brunch",British,145,1.60,"Vegetarian, Kid-friendly",Idea
+Steamed Chocolate Pudding,Puddings & Custards,"Holiday, Date Night",British,120,1.10,Vegetarian,Idea
+Black Sticky Rice Pudding,Puddings & Custards,"Everyday, Party",Thai,285,0.80,"Vegan, Gluten-free, Dairy-free",Idea
