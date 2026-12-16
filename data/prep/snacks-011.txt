@@ -1,2 +1,18 @@
 // Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
 moroccan-lamb-meatballs-with-minted-yogurt | keeps 3 ; freezes 3
+
+red-lentil-dip-with-pita-chips | keeps 4
+
+zaalouk-moroccan-eggplant-and-tomato-dip | keeps 4
+
+caponata-sicilian-eggplant-relish | keeps 5 ; freezes 3 ; ahead 2 @1-4: Make the caponata and chill it
+
+russian-eggplant-caviar-baklazhannaya-ikra | keeps 4 ; ahead 2 @1-3: Make the spread and chill it
+
+smoked-mackerel-pate-with-oatcakes | keeps 3 ; window 1-48h @1-3: Make the pâté and chill
+
+beet-borani-persian-beet-and-yogurt-dip | keeps 3 ; ahead 1 @1-2: Boil and peel the beets
+
+pea-and-mint-crostini-with-whipped-garlic-feta | keeps 1 ; ahead 1 @1: Make the whipped feta
+
+lentil-walnut-pate | keeps 5 ; ahead 2 @1-4: Make the pâté

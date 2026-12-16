@@ -163,7 +163,7 @@ granola | 1222
 rice cereal|crispy rice|crisp rice|rice krispie | 1265
 corn flakes|cornflakes | 1242
 pretzel | 4394 | ml=0.25 each=10
-cracker|saltine|crispbread|papdi|flat puri|puri for | 3862 | ml=0.3 each=4
+cracker|saltine|crispbread|oatcake|papdi|flat puri|puri for | 3862 | ml=0.3 each=4
 falafel | 3339 | each=17
 popcorn | 4110
 rice flour|mochiko | 6192 | ml=0.63

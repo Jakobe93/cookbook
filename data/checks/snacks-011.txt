@@ -5,3 +5,54 @@ src Salima's Kitchen | https://salimaskitchen.com/lamb-meatballs/
 ok  Follows RecipeTin Eats (500 g lamb, grated onion, 1/2 cup panko, egg, 2 garlic cloves, 1/4 cup coriander, 1 1/2 tsp each cumin, ground coriander and smoked paprika, 1/2 tsp cinnamon, 1 tsp salt, minted yogurt of 3/4 cup yogurt, 1/2 cup mint, 2 tsp lemon, 1/4 tsp salt); we cut the cayenne from 1/2 tsp to 1/4 tsp
 ok  Oven: RecipeTin Eats oven option is 220°C for about 20 minutes, Salima's Kitchen 190°C (375°F) for 20 to 25 minutes; we use 200°C (400°F) for 20 to 22 minutes
 fix Salima's Kitchen takes lamb to 145°F (63°C); changed to 71°C because Health Canada's temperature for ground meat is 71°C
+
+# red-lentil-dip-with-pita-chips
+src Love and Lemons | https://www.loveandlemons.com/red-lentil-hummus/
+src Cooking LSL | https://cookinglsl.com/red-lentil-dip-recipe/
+ok  Love and Lemons uses 1 cup dried red lentils simmered about 15 minutes, 1/4 cup tahini, 3 tbsp lemon juice, 2 garlic cloves, cumin, coriander, turmeric, cardamom, cayenne, 1/2 tsp salt and blends until creamy; Cooking LSL also uses 1 cup red lentils cooked 15 to 20 minutes with garlic, cumin and lemon juice and serves it with pita chips or crackers
+fix Swapped the 2 tbsp melted coconut oil in Love and Lemons for olive oil, which most kitchens already have and which suits the tahini; pita chips (190°C / 375°F, 8 to 10 minutes) are my own addition for the dipper, not from either source
+
+# zaalouk-moroccan-eggplant-and-tomato-dip
+src The Mediterranean Dish | https://www.themediterraneandish.com/zaalouk-moroccan-eggplant-salad/
+src Alphafoodie | https://www.alphafoodie.com/zaalouk-eggplant-tomato-dip/
+ok  The Mediterranean Dish uses 1 peeled globe eggplant in 1 1/2 inch cubes, 2 to 3 large tomatoes, 3 garlic cloves, 2 tsp cumin, 1 tsp smoked paprika, pepper flakes, cilantro, parsley, about 1/3 cup water and 1 lemon's juice, simmered covered about 20 minutes after a 5-minute start, then mashed
+ok  Alphafoodie uses 1 tsp cumin, 1/2 tsp chili and simmers 30 minutes, so I used 1 1/2 tsp cumin and 1/2 tsp pepper flakes as a middle; it also says to thicken uncovered if watery, which I included
+
+# caponata-sicilian-eggplant-relish
+src Cookie and Kate | https://cookieandkate.com/caponata-recipe/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/caponata.html
+ok  Cookie and Kate roasts about 1 3/4 lb eggplant at 220°C (425°F) for 30 to 35 minutes, then simmers it with onion, bell pepper, celery, a 14 oz can of crushed fire-roasted tomatoes, 1/4 cup olives, 1/4 cup raisins, 3 tbsp red wine vinegar, 2 tbsp capers, 1 tbsp honey or sugar, pepper flakes and a bay leaf, then rests an hour
+ok  Once Upon a Chef pan-fries 1 1/4 lb eggplant and uses 2 tbsp vinegar, 3 tbsp raisins and 1 1/2 tsp sugar, so I used 2 tsp sugar rather than honey (keeps it vegan) and left the pine nuts out; Once Upon a Chef says it keeps 3 days in the fridge and freezes 3 months, Cookie and Kate says about 5 days, so keeps is 5 and freezing follows Once Upon a Chef
+ok  The baguette crostini (190°C / 375°F, 6 to 8 minutes) are my addition as the dipper, timed to match the 375°F, 5 to 7 minute crostini in other recipes
+
+# russian-eggplant-caviar-baklazhannaya-ikra
+src Natasha's Kitchen | https://natashaskitchen.com/eggplant-spread-recipe/
+src Vikalinka | https://vikalinka.com/russian-eggplant-caviar/
+ok  Natasha's Kitchen uses 2 lb eggplant, 2 bell peppers, 2 to 3 carrots, 1 onion, 3 tomatoes, 1 tsp salt, 1/2 tsp pepper, 3 to 4 tbsp oil for the eggplant and 2 tbsp for the vegetables, simmered covered on low about 1 hour
+ok  Vikalinka makes it with 4 eggplants, 1 red pepper, onion, garlic, coriander and tomato juice and cooks it covered on low 1 1/2 hours until spreadable, so it agrees on the long slow cook and the chunky spreadable finish; I followed Natasha's for the amounts and used 5 tbsp oil as a middle of its 5 to 6
+ok  Keeping time of 4 days follows Vikalinka (3 to 4 days in the fridge); serving on rye is my choice for the dipper
+
+# smoked-mackerel-pate-with-oatcakes
+src Fuss Free Flavours | https://fussfreeflavours.com/smoked-mackerel-pate/
+src The Happy Foodie | https://thehappyfoodie.co.uk/recipes/smoked-mackerel-pate/
+ok  Fuss Free Flavours uses 200 g smoked mackerel, 100 g cream cheese, 2 tsp horseradish sauce, lemon juice and pepper, blended or mashed, chilled at least an hour; The Happy Foodie (Marcus Wareing) uses 250 g mackerel with cream cheese, crème fraîche, mayonnaise, the zest and juice of 1/2 lemon, Tabasco and salt, so I borrowed the lemon zest and juice
+ok  Smoked mackerel is already cooked hot-smoked fish, so no cooking step; use the ready-to-eat fillets and keep it cold. Keeps 3 days is my own safe figure as neither source gives one
+ok  Oatcakes added as the named dipper (the Tesco recipe in the search results pairs the pâté with oatcakes); amounts are unchanged from Fuss Free Flavours
+
+# beet-borani-persian-beet-and-yogurt-dip
+src Vikalinka | https://vikalinka.com/beetroot-borani/
+src SBS Food | https://www.sbs.com.au/food/recipe/roasted-beetroot-and-yoghurt-dip-borani-e-labu/cz8psy2e4
+ok  Vikalinka uses 400 g cooked beetroot, 1/2 cup Greek yogurt, 1 garlic clove, 1 tbsp lemon juice, 2 to 3 tbsp olive oil and salt, with raw beets boiled unpeeled 40 to 45 minutes; SBS Food boils 2 large beets about 40 minutes, adds dried mint, and uses 3/4 cup strained yogurt, so I used 2/3 cup thick Greek yogurt as a middle and added 1 tsp dried mint from SBS
+ok  SBS Food says it keeps up to 3 days in the fridge, which I used; 500 g raw beets gives roughly 400 g cooked. Pistachios and pita wedges are the serving suggestions from Vikalinka's garnish and my own dipper choice
+
+# pea-and-mint-crostini-with-whipped-garlic-feta
+src Life as a Strawberry | https://www.lifeasastrawberry.com/pea-mint-crostini-garlic-whipped-feta/
+src SBS Food | https://www.sbs.com.au/food/recipes/pea-mint-feta-crostini
+ok  Life as a Strawberry uses 8 oz feta, 2 oz whipped cream cheese, 2 small garlic cloves, a baguette baked at 375°F for 5 to 7 minutes, and peas with olive oil, lemon, mint, salt and pepper, assembled right away; SBS Food uses 120 g peas, 1 tbsp mint, lemon zest and juice, garlic and 2 tbsp olive oil on grilled sourdough with 50 g feta
+ok  Peas: Life as a Strawberry uses 1 cup for the whole baguette and SBS about 20 g per toast, so I used 1 1/2 cups as a middle, with 1 tbsp mint and 1 tbsp oil in the peas; I used softened regular cream cheese in place of whipped, and blanched the frozen peas as SBS does
+
+# lentil-walnut-pate
+src The Full Helping | https://www.thefullhelping.com/walnut-lentil-pate/
+src Bojon Gourmet | https://www.bojongourmet.com/lentil-walnut-pate/
+ok  The Full Helping uses 3/4 cup dried lentils simmered 20 to 25 minutes, 3/4 cup walnuts toasted 5 minutes, 2 shallots, 2 garlic cloves, 2 tsp thyme, 1 tbsp cider vinegar, 2 tsp lemon juice, 1/2 tsp salt, 1 tbsp white miso, pepper and 1/3 to 1/2 cup water, making about 2 cups, and keeps 5 days
+ok  Bojon Gourmet also uses 3/4 cup green lentils but 1 1/4 cups walnuts for about 3 cups, with onion, garlic, miso, herbs and olive oil, and serves it with crackers or baguette and cornichons; I kept The Full Helping's lower walnut amount, and used 1/2 cup total water as a middle, adding it as needed

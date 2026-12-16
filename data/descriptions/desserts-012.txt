@@ -49,3 +49,19 @@ pomegranate-granita | A ruby-red Sicilian-style ice, scraped into light, crunchy
 kiwi-lime-popsicles | Creamy, tangy green popsicles made with ripe kiwi, lime and yogurt, lightly sweetened with honey.
 
 roasted-fig-and-mascarpone-tart | A buttery shortbread-style crust with a tangy whipped mascarpone and goat cheese filling, topped with caramelized roasted figs and rosemary.
+
+chocolate-souffle | Light, deeply chocolatey French soufflés baked in individual ramekins, with a crisp sugared edge and a soft, airy centre. A date-night showpiece that is easier than it looks.
+
+caramel-slice | Australia's classic bake sale slice: a buttery coconut shortbread base, thick golden caramel, and a glossy chocolate top. Cut small, because it is rich.
+
+devil-s-food-cake | A tall, deep-brown fudgy chocolate layer cake with a soft sour cream crumb and a glossy chocolate fudge frosting. The birthday cake for serious chocolate lovers.
+
+chocolate-pavlova | A crisp-shelled, marshmallowy chocolate meringue piled with softly whipped cream and fresh berries. Naturally gluten-free and made ahead.
+
+chocolate-fudge-pie | A crustless Southern fudge pie that bakes up with a crackly brownie top and a dense, fudgy middle. Pecans add crunch, and ice cream on the side is traditional.
+
+chocolate-chip-pie | The famous cookie-in-a-crust pie: a gooey brown sugar and chocolate chip filling baked in a flaky shell, with plenty of crunchy nuts. Best served warm with ice cream.
+
+chocolate-hazelnut-truffles | Silky chocolate and hazelnut ganache centres rolled by hand and dipped in chocolate, with a crunch of toasted nuts. A make-ahead holiday gift.
+
+chocolate-pound-cake | A dense, buttery, deep-chocolate loaf with a fine, tender crumb and a crackly top. Slice thick and serve with whipped cream and fresh berries.
