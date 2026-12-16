@@ -86,3 +86,19 @@ pisang-goreng-indonesian-fried-bananas | keeps 0
 syrnyky-ukrainian-farmer-s-cheese-pancakes | keeps 2
 
 atayef-lebanese-stuffed-pancakes | keeps 2
+
+kaiserschmarrn | keeps 0
+
+galaktoboureko | keeps 3 ; window 2-24h @1-5: Make the pie and let it soak
+
+om-ali | keeps 3 ; ahead 1 @1: Thaw the puff pastry overnight in the fridge
+
+dutch-appeltaart | keeps 3 ; ahead 2 @1: Make the dough, wrap and chill
+
+hawaiian-butter-mochi | keeps 3 ; freezes 1
+
+poffertjes | keeps 0
+
+watalappan | keeps 3
+
+sooji-halwa | keeps 2

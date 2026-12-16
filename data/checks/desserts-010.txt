@@ -271,3 +271,52 @@ src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitc
 src Unicorns in the Kitchen | https://www.unicornsinthekitchen.com/qatayef-recipe/
 ok  Follows Food Network Kitchen (2 cups flour, 1/2 tsp yeast, 1/2 tsp baking powder, about 1 3/4 cups warm water, 30 minute rest, 2 tbsp batter per pancake cooked one side only, 2 cups sugar to 1 cup water syrup simmered 10 minutes, fried at 350°F about 2 minutes per side). Unicorns in the Kitchen has the same flour, yeast, baking powder, water, syrup and 1 tbsp-per-pancake filling, and fries 3 minutes in total
 fix  Middle amounts where they differ: 1 tbsp powdered milk (1 tbsp vs 2 tsp), 1 tbsp rose water (1 tbsp vs 2 tbsp), 1 tsp batter sugar (1 1/2 tsp vs 1 tsp). Used the walnut filling only: Food Network also adds 1 cup of sweet cheese (not easy to find here) and Unicorns does not. Syrup is cold so the fried pastries stay crisp; both sources toss them in syrup.
+
+# kaiserschmarrn
+src Once Upon a Chef | https://onceuponachef.com/?p=48334
+src Daring Gourmet | https://www.daringgourmet.com/kaiserschmarrn/
+src Austria.info | https://www.austria.info/en-gb/recipes/kaiserschmarren/
+fix  Method, 3 eggs, 3/4 cup milk, 1/3 cup sugar in the whites and the caramelizing step follow Once Upon a Chef (220°C, 14 to 16 min). Its 1/3 cup flour looked low next to Daring Gourmet (about 1 1/8 cups flour, 1 1/3 cups milk for 3 eggs) and Austria.info (200 g flour, 350 ml milk for 6 eggs), so I used 3/4 cup flour, which matches Austria.info's ratio per egg; oven set at 200°C, between Once Upon a Chef (220°C) and Austria.info (180°C finish)
+ok  Rum left out of the raisin soak (hot water instead), which Daring Gourmet also allows; rum is not essential
+
+# galaktoboureko
+src Brown Eyed Baker | https://www.browneyedbaker.com/greek-custard-pie-galaktoboureko-recipe/
+src Closet Cooking | https://www.closetcooking.com/galaktoboureko-greek-custard-pie/
+ok  Amounts follow Brown Eyed Baker (6 cups milk, 1 cup fine semolina, 3/4 cup sugar, 3 eggs, 1 package phyllo, 1 cup butter; syrup 1 1/2 cups sugar, 1 cup water, 1/4 cup orange juice); Closet Cooking is a smaller pie with the same method (custard between buttered phyllo, hot syrup) and 3 eggs
+fix  Brown Eyed Baker's 16 inch pan is too big for this amount, so I used its other suggested dish, 25 x 33 cm. Oven 180°C (350°F, Closet Cooking) rather than 190°C (375°F) and baked 45 minutes until the custard is set, which suits both. Syrup is cooled before pouring, the usual Greek method. Orange from Brown Eyed Baker; Closet Cooking uses lemon
+
+# om-ali
+src The Mediterranean Dish | https://www.themediterraneandish.com/umm-ali-egyptian-bread-pudding/
+src Alphafoodie | https://www.alphafoodie.com/om-ali-egyptian-bread-pudding/
+ok  Follows The Mediterranean Dish (1 lb puff pastry baked at 200°C for 10 to 12 min, 1/2 cup each hazelnuts, almonds, pistachios, coconut and raisins, 2 cups milk, 1/2 cup sugar, 1 cup cream, broil 3 to 6 min)
+ok  Alphafoodie uses 2 cups milk with 1/2 cup condensed milk and 1/2 cup cream and bakes it, but the same layers of crisp pastry, nuts and hot milk; its 15 to 20 minutes of baking is not needed here because the cream is broiled
+
+# dutch-appeltaart
+src Smitten Kitchen | https://smittenkitchen.com/2017/12/dutch-apple-pie/
+src Baking Sense | https://www.baking-sense.com/2015/12/01/dutch-apple-tart-appeltaart/comment-page-3/
+ok  Follows Smitten Kitchen (300 g flour, 100 g sugar plus 100 g in the filling, 200 g butter, 1 egg, 1 tsp vanilla, 1.5 kg apples, 2 tsp cinnamon, 70 g raisins, 4 tbsp breadcrumbs, 175°C for 60 to 70 minutes, 24 cm springform)
+ok  Baking Sense is a bigger-batch crust (3 cups flour, 10 oz butter, brown sugar and lemon zest) with 3 lb apples, 1/2 tsp cinnamon, no raisins, a 9 inch pan at 163°C for about 75 minutes; it also layers breadcrumbs under the apples and uses a lattice, and its filling amounts are lower than Smitten Kitchen's, which fills the 24 cm pan generously
+
+# hawaiian-butter-mochi
+src Just One Cookbook | https://www.justonecookbook.com/butter-mochi
+src Tasting Table | https://www.tastingtable.com/1257188/hawaiian-butter-mochi-recipe/
+ok  Follows Just One Cookbook (1 lb mochiko, 1 1/2 tsp baking powder, 4 eggs, 2 cups sugar, 400 ml can coconut milk, 12 oz evaporated milk, 1/2 cup butter, 180°C for 50 to 60 minutes); salt set at 1/4 tsp since its 1/2 tsp is Diamond Crystal kosher, half that for table salt
+ok  Tasting Table uses 1 3/4 cups sugar, 1 tbsp baking powder, whole milk instead of evaporated and 1 hour at 180°C; the same total liquid and the same mochiko, so the amounts agree. Frozen pieces keep 1 month per Just One Cookbook
+
+# poffertjes
+src Christie at Home | https://christieathome.com/blog/poffertjes-dutch-mini-pancakes
+src Maddy's Avenue | https://maddysavenue.com/poffertjes-recipe
+ok  Follows Christie at Home (2 cups flour, 1 1/2 cups milk, 3 eggs, 1/4 cup sugar, 1 tsp yeast, batter risen 30 minutes, makes about 48)
+fix  Christie at Home cooks 2 to 4 minutes a side, Maddy's Avenue about 1 minute a side, so I used until bubbles form and golden, then 1 to 2 minutes after the flip. Maddy's Avenue uses 2 1/4 tsp yeast, 1 egg, a 1 hour rise and 1 tsp salt; I kept Christie's smaller amounts since both give a pourable batter
+
+# watalappan
+src Olive Magazine | https://www.olivemagazine.com/recipes/baking-and-desserts/sri-lankan-watalappan-coconut-custard-with-kithul
+src Saveur | https://www.saveur.com/sri-lankan-coconut-custard-recipe
+ok  Follows Olive Magazine (4 eggs plus 2 yolks, 400 ml coconut milk, 6 cardamom pods, 1/4 tsp nutmeg, 170°C water bath for 25 to 30 minutes, 15 minute rest)
+fix  Olive uses 125 ml kithul syrup, which is hard to find; I used 3/4 cup jaggery as in Saveur (3/4 cup plus 1 tbsp). Saveur's 6 eggs with only 1/2 cup coconut milk is a much denser custard, so I kept Olive's ratio. Saveur prints "225°" (presumably F) for 50 to 60 minutes, which does not match Olive's 170°C, so I followed Olive and added "bake until set" with 74°C as the Health Canada egg temperature. Unsure whether Saveur's 225° is a misprint
+
+# sooji-halwa
+src Veg Recipes of India | https://www.vegrecipesofindia.com/sooji-halwa-recipe-rava-sheera/
+src Ministry of Curry | https://ministryofcurry.com/sheera-sooji-halwa
+ok  Follows Veg Recipes of India (1/2 cup fine suji, 1/3 cup ghee, 1/3 cup sugar, 1 1/4 cups water, 1/2 tsp cardamom, 10 to 12 cashews, 2 tbsp raisins, roast 7 to 8 minutes)
+ok  Ministry of Curry uses 1 cup sooji, 1/2 cup ghee, 2 cups milk plus 1 cup water and 2/3 cup sugar (similar ratios, more liquid), roasted 8 to 10 minutes; chironji and camphor left out as hard to find
