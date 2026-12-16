@@ -7,3 +7,19 @@ peach-sorbet | A bright, intense peach sorbet with only a little sugar and lemon
 lemon-granita | A Sicilian lemon ice scraped with a fork into light, crunchy crystals. Sharp, sweet and refreshing, with only three ingredients.
 
 rodgrod-med-flode-danish-red-berry-pudding | A classic Danish summer pudding of cooked red berries lightly thickened and served cold with cream. Tart, sweet and bright.
+
+apple-cranberry-crisp | A warm apple crisp with tart cranberries under a buttery oat topping. The cranberries bring colour and a sharp edge to the sweet apples.
+
+plum-cobbler | Juicy baked plums under golden buttermilk biscuits, with a cinnamon-sugar top. The fruit goes in first so the biscuits sit on hot, bubbling plums and bake through.
+
+strawberry-cobbler | Fresh strawberries baked in their own juices under a tender, cream-rich biscuit topping. A quick summer cobbler that needs no rolling or cutting.
+
+blueberry-galette | A rustic free-form tart: a tender buttermilk-cornmeal crust folded around lemony blueberries. No pie plate needed.
+
+cherry-galette | A free-form tart of juicy cherries with a hint of almond, wrapped in a flaky butter crust. Pit the cherries and there is nothing else to fuss over.
+
+cranberry-apple-pie | A double-crust apple pie with a handful of cranberries for tartness and colour, spiced with cinnamon, cloves and orange zest. Best made a few hours ahead so it slices cleanly.
+
+salted-caramel-tart | A rich tart with a crisp biscuit crust, a thick brown-sugar caramel and a glossy dark chocolate top, finished with flaky salt. It makes small slices go a long way.
+
+apple-cobbler | Tender cinnamon apples under big buttermilk biscuits, baked until the top is golden and the juices bubble. Mix tart and sweet apples for the best flavour.
