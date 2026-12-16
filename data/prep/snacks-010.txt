@@ -10,3 +10,19 @@ taiwanese-sweet-potato-balls | keeps 0
 pandesal | keeps 2 ; window 2-4h @1-5: Make the dough and bake them the same morning
 
 gamjajeon-korean-potato-pancakes | keeps 1
+
+air-fryer-eggplant-fries | keeps 1
+
+crispy-air-fryer-artichoke-hearts | keeps 2
+
+air-fryer-carrot-fries | keeps 3
+
+air-fryer-green-bean-fries | keeps 4
+
+air-fryer-corn-ribs | keeps 2
+
+oyster-mushroom-jerky | keeps 5 ; window 6-24h @1-2: Slice and marinate in the fridge
+
+roasted-cauliflower-popcorn-with-chili-lime-seasoning | keeps 3
+
+air-fryer-beet-wedges-with-feta | keeps 4

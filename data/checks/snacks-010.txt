@@ -34,3 +34,52 @@ src Korean Bapsang | https://www.koreanbapsang.com/gamjajeon-potato-pancakes/
 src Maangchi | https://www.maangchi.com/recipe/gamjajeon
 ok  Korean Bapsang uses 1 1/2 lb (680 g) potatoes, a quarter onion, 1/4 teaspoon salt, 2 ounces chives, 2 tablespoons of oil per batch, medium-low heat and 2 to 3 minutes a side, with a soy, vinegar, water and sugar dip; Maangchi blends 1 lb potato with 1/2 teaspoon salt, chives and a little water, fries over high heat, and dips in soy sauce and vinegar
 fix Used 1/2 teaspoon of salt for 680 g of potato, between Korean Bapsang's 1/4 teaspoon and Maangchi's 1/2 teaspoon per pound (about 3/4 teaspoon at this weight). Made small rounds for snack servings (Korean Bapsang makes 2 large pancakes) and used medium-low heat as Korean Bapsang does so the middle cooks through. Sauce quantities are Korean Bapsang's
+
+# air-fryer-eggplant-fries
+src Taste of Home | https://www.tasteofhome.com/recipes/air-fryer-eggplant-fries/print/
+src The Well Plated | https://www.wellplated.com/air-fryer-eggplant/
+ok  Taste of Home uses one 570 g eggplant, 2 eggs, 1/2 cup each Parmesan and wheat germ, 1 tsp Italian seasoning, 3/4 tsp garlic salt, 190°C (375°F), 4 to 5 minutes a side, with 1 cup warm pasta sauce.
+ok  Well Plated also air fries eggplant at 190°C (375°F) but uncoated rounds for 12 to 15 minutes, so the temperature agrees; the coated strips here cook faster. Eggplant is cooked through until golden and soft, so the egg coating is fully cooked.
+
+# crispy-air-fryer-artichoke-hearts
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/air-fryer-crispy-artichokes-11959141
+src Platings and Pairings | https://www.platingsandpairings.com/air-fryer-artichoke-hearts/
+ok  Food Network Kitchen: two 14.5 oz cans of artichoke hearts, 1/2 cup flour, 2 eggs, 1 cup panko with lemon zest, oregano and salt, 182°C (360°F) for 7 minutes a side, with a mayo, garlic, lemon and oil sauce. I used 180°C (360°F) as the sensible rounding.
+ok  Platings and Pairings air fries unbreaded hearts at 205°C (400°F) for 8 minutes, so a slightly lower temperature suits the breaded version. Both stress drying the hearts very well.
+
+# air-fryer-carrot-fries
+src A Couple Cooks | https://www.acouplecooks.com/air-fryer-carrot-fries/print/171286/
+src Live Eat Learn | https://www.liveeatlearn.com/air-fryer-carrot-fries/
+ok  A Couple Cooks: 1 1/2 lb carrots cut about 1 cm thick, 1 1/2 tbsp cornstarch, 1 tbsp oil, garlic, onion, dill and 3/4 tsp salt, 200°C (390°F) for 5 minutes, shake, then 5 to 7 more minutes; yogurt and mayo dip. Fries soften as they sit, so they keep 3 days but are best fresh.
+ok  Live Eat Learn cooks 450 g of carrots at 175°C (350°F) for about 20 minutes without cornstarch, with 1 tbsp oil and garlic and paprika; its lower heat and longer time is a gentler alternative, so I kept the first source's hotter, shorter method.
+
+# air-fryer-green-bean-fries
+src Bake It With Love | https://bakeitwithlove.com/air-fryer-green-bean-fries
+src Amanda's Cookin' | https://amandascookin.com/air-fryer-green-bean-fries/
+ok  Bake It With Love: 1 lb beans, 1/2 cup flour for dredging plus 1/4 cup in the crumbs, 2 eggs, 1 cup panko, 1/2 cup Parmesan, salt, garlic powder, pepper, 205°C (400°F) for 3 to 5 minutes.
+ok  Amanda's Cookin' uses an almond flour and Parmesan coating at 400°F (about 200°C) for 3 to 5 minutes with ranch, matching on time, temperature and dip. I wrote 200°C (400°F).
+
+# air-fryer-corn-ribs
+src CopyKat Recipes | https://copykat.com/air-fryer-corn-ribs/
+src Mashed | https://www.mashed.com/591479/air-fryer-corn-ribs-recipe
+ok  CopyKat: 4 ears, oil, paprika, garlic powder, salt, pepper, 3 oz (6 tbsp) butter with 1 tsp garlic, 190°C (375°F) for 8 to 10 minutes. Mashed cooks at 200°C (400°F) for 12 minutes with olive oil and a different spice mix.
+fix Sources disagree on time and heat, so I took 190°C (375°F) for 10 to 12 minutes. CopyKat uses 2 tsp each of paprika and garlic powder while Mashed uses only 1/2 tsp and 1/8 tsp, so I used 1 tsp each, in the middle. Oil amount (2 tbsp) is from Mashed; CopyKat gives none. The safe-cutting advice is mine.
+
+# oyster-mushroom-jerky
+src Summer Yule | https://summeryule.com/air-fryer-jerky-vegan-oyster-mushroom-jerky/
+src Forager Chef | https://foragerchef.com/mushroom-jerky-recipe
+ok  Summer Yule: 170 g oyster mushrooms in 6 mm to 12 mm strips, 1/2 tbsp sesame oil, 1 1/2 tbsp soy sauce, 2 tbsp rice vinegar, 1/2 tsp liquid smoke, garlic and onion powder, marinated overnight, air fried at 82°C (180°F) for about 2 hours.
+ok  Forager Chef uses a stronger soy and Worcestershire marinade for 24 to 72 hours and dries at 38°C for 5 to 6 hours in a dehydrator, finishing pliable and leathery with no dampness, which is the doneness I describe.
+fix Summer Yule gives no storage advice and Forager Chef keeps jerky in the fridge, so I set 5 days in the fridge; this is my own conservative number. Marinating is in the fridge. Some air fryers cannot go as low as 82°C (180°F); if so, use the lowest setting and check earlier.
+
+# roasted-cauliflower-popcorn-with-chili-lime-seasoning
+src Food Network | https://www.foodnetwork.com/recipes/valerie-bertinelli/roasted-cauliflower-popcorn-with-chile-lime-seasoning-3660148.amp
+src The Endless Meal | https://www.theendlessmeal.com/sriracha-cauliflower-popcorn/
+ok  Food Network (Valerie Bertinelli): 1 head cauliflower, 1 tbsp oil, salt, pepper, about 1 tbsp chile-lime seasoning, 220°C (425°F) for 15 to 30 minutes, stirring once or twice.
+ok  The Endless Meal roasts a large head at 220°C (425°F) for 30 minutes, turning halfway, so I used 20 to 25 minutes for small florets, between the two. Salt and pepper amounts are mine as the source says "a pinch".
+
+# air-fryer-beet-wedges-with-feta
+src Downshiftology | https://downshiftology.com/recipes/air-fryer-beets/
+src The Big Man's World | https://thebigmansworld.com/air-fryer-beets/
+ok  Downshiftology: 3 medium peeled beets in 8 wedges each, 1 tbsp oil, 1/2 tsp salt, 1/4 tsp pepper, 200°C (390°F) for 18 to 20 minutes until fork-tender, with optional feta.
+ok  The Big Man's World dices unpeeled beets, adds 1 1/2 tbsp orange juice and 1/4 tsp salt, and cooks 15 minutes at 175°C (350°F) with feta and parsley; I took its juice and toppings and kept the base source's wedges, heat and time.
