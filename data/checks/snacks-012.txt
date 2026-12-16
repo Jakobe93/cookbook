@@ -198,3 +198,50 @@ src Yummy Tummy | https://www.yummytummyaarthi.com/methi-khakhra-recipe/
 ok  Follows Archana's Kitchen (2 cups whole wheat flour, 2 tbsp oil in the dough, 1/4 tsp asafoetida, 1/2 tsp turmeric, 20 portions rolled very thin, 15-minute rest, skillet over medium heat pressed with a cloth until fully crisp, keeps about two weeks).
 fix Fresh fenugreek leaves are hard to find here, so the base's 2 tbsp fresh is replaced by 2 tbsp dried (kasuri methi), the middle between Archana's 2 tbsp fresh per 2 cups flour and Yummy Tummy's 3 tbsp dried per 1 cup flour (which also uses 2 tbsp gram flour, left out). Chili is 1 tsp, between Archana's 1/4 tsp and Yummy Tummy's 1 tsp per cup. Cooking oil is 2 tbsp brushed on lightly, since Archana's 1 tsp per khakhra would be about 7 tbsp.
 ok  Yummy Tummy cooks each round about 3 minutes per side pressing with a cloth over low heat, so timing per piece is roughly 2 to 3 minutes; the 30-minute cook step covers cooking 20 in batches.
+
+# philly-cheesesteak-dip
+src The Recipe Critic | https://therecipecritic.com/philly-cheesesteak-dip/
+src Spend With Pennies | https://www.spendwithpennies.com/philly-cheesesteak-dip/
+ok  The Recipe Critic uses 7 oz deli roast beef, 1 cup each diced peppers and onion, 8 oz cream cheese, 1/2 cup cheese spread, 1/3 cup Parmesan and 8 oz provolone, baked at 375°F for 25 to 30 minutes, as ours does; Spend With Pennies uses 8 oz cream cheese, 3/4 cup sour cream and 2 1/2 cups provolone baked at 375°F for 20 to 25 minutes
+fix  Both sources bake until golden; ours also bakes until steaming hot in the centre (74°C) since the roast beef is reheated. Spend With Pennies sears ribeye to medium rare, which we did not use. Salt cut to 1/4 tsp from the Recipe Critic's 1/3 tsp so it is a measurable amount
+
+# mississippi-sin-dip
+src The Country Cook | https://www.thecountrycook.net/mississippi-sin-dip/
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/mississippi-sin-dip-17944024.amp
+ok  The Country Cook uses 2 1/2 cups cheddar, 14 oz sour cream, a 10 oz can of tomatoes with green chilies, 8 oz cream cheese and 3/4 cup ham in a 16 oz French loaf, wrapped in foil and baked at 350°F for 45 minutes, as ours does; Food Network also uses 8 oz cream cheese and 1 cup sour cream with 8 oz ham, but bakes at 425°F for about 75 minutes
+fix  Both sources use ham that is already cooked; ours is baked until hot all the way through (74°C). Cheddar converted to grams (2 1/2 cups to 250 g)
+
+# pumpkin-pie-dip
+src Preppy Kitchen | https://preppykitchen.com/pumpkin-dip/
+src Spend With Pennies | https://www.spendwithpennies.com/fluffy-pumpkin-pie-dip/
+ok  Preppy Kitchen uses 8 oz cream cheese, 3/4 cup icing sugar, 3/4 cup pumpkin puree, 1 tsp vanilla, 1 tsp ginger and 1/2 tsp pumpkin pie spice, chilled 2 hours; Spend With Pennies uses 8 oz cream cheese, 1 1/3 cups icing sugar, 2/3 cup pumpkin and whipped topping, chilled at least 30 minutes
+ok  Chill time set to 1 hour, between the two sources (2 hours and 30 minutes)
+
+# strawberry-cheesecake-dip
+src The Recipe Critic | https://therecipecritic.com/strawberry-cheesecake-dip/
+src Skinnytaste | https://www.skinnytaste.com/strawberry-cheesecake-dip
+ok  The Recipe Critic uses 8 oz cream cheese, 1/3 cup powdered sugar, 1/2 cup heavy cream, 1/2 tsp vanilla and 1/3 cup strawberry jam; Skinnytaste is a lighter version with 4 oz cream cheese, 1 cup yogurt, 2 tbsp sugar and 1/4 cup preserves, and keeps it covered in the fridge up to 3 days, as ours does
+
+# caramel-apple-dip
+src Dinner, then Dessert | https://dinnerthendessert.com/caramel-apple-dip/
+src A Spicy Perspective | https://www.aspicyperspective.com/cream-cheese-caramel-apple-dip/
+ok  Dinner, then Dessert uses 8 oz cream cheese, 1/3 cup brown sugar, 1 tsp vanilla, 1 cup caramel sauce and 1/2 cup chopped peanuts, as ours does; A Spicy Perspective cooks its own caramel from 1 cup brown sugar, 1/2 cup butter and 1/2 cup water and whisks in 12 oz cream cheese, which we did not use
+ok  Neither source gives a chill time; ours serves it right away and keeps it chilled
+
+# bagna-cauda
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/bagna-cauda-17952118.amp
+src Williams Sonoma | https://www.williams-sonoma.com/m/recipe/bagna-cauda.amp.html
+ok  Food Network uses 1/2 cup olive oil, 10 grated garlic cloves, 8 anchovies and 6 tbsp butter, cooked 12 to 15 minutes on very low heat without browning the garlic; Williams Sonoma uses 3/4 cup oil, 8 to 10 garlic cloves, 12 anchovies and 4 tbsp butter, cooked about 5 minutes
+ok  Followed Food Network's amounts and cook time; its 12 to 15 minutes trimmed to 13 for the timer. Serves 6 as a snack (Food Network says 4, Williams Sonoma says 6 to 8). Dip keeps 2 days chilled; garlic in oil must be refrigerated, reheat gently until hot
+
+# peanut-butter-yogurt-dip
+src Project Meal Plan | https://projectmealplan.com/peanut-butter-greek-yogurt-fruit-dip/
+src Healthline | https://www.healthline.com/recipes/peanut-butter-yogurt-dip-with-apple-slices
+ok  Project Meal Plan uses 1 cup Greek yogurt, 1/4 cup peanut butter, 3 tbsp maple syrup or honey and 1/4 tsp vanilla, chilling 2 to 4 hours is optional, keeps 5 days; Healthline uses 1 1/3 cups Greek yogurt and 1/2 cup peanut butter with no sweetener, ready in 5 minutes
+ok  Used the Project Meal Plan amounts with maple syrup. Contains peanuts, so not for nut-free gatherings
+
+# hot-mushroom-dip
+src The Recipe Critic | https://therecipecritic.com/stuffed-mushroom-dip/
+src Closet Cooking | https://www.closetcooking.com/hot-cheesy-mushroom-dip/
+ok  The Recipe Critic uses 16 oz chopped mushrooms, 8 oz cream cheese, 1/2 cup sour cream and 1 1/2 cups Parmesan, baked at 375°F for 10 to 12 minutes; Closet Cooking uses 8 oz mushrooms with cream cheese, sour cream, mayonnaise, mozzarella and Parmesan baked at 350°F
+fix  Left out the sausage the Recipe Critic includes so the dip is vegetarian. Its method says a 1- or 2-quart dish while its ingredient list says 2 or 3 quarts, so we used a 2-litre (2-quart) dish. Closet Cooking's white wine was left out

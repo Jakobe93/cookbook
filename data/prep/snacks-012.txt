@@ -60,3 +60,19 @@ crispy-pepperoni-chips | keeps 2
 masala-papad | keeps 0 ; ahead 1 @2: Fry the papadums and keep airtight
 
 methi-khakhra-gujarati-crispy-flatbread | keeps 14
+
+philly-cheesesteak-dip | keeps 3 ; ahead 1 @1-3: Make the dip mixture, cover and chill
+
+mississippi-sin-dip | keeps 2
+
+pumpkin-pie-dip | keeps 4 ; window 1-48h @1-3: Make the dip and chill
+
+strawberry-cheesecake-dip | keeps 3
+
+caramel-apple-dip | keeps 3
+
+bagna-cauda | keeps 2
+
+peanut-butter-yogurt-dip | keeps 5
+
+hot-mushroom-dip | keeps 3 ; ahead 1 @1-3: Make the mushroom and cheese mixture, cover and chill

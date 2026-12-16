@@ -59,3 +59,19 @@ crispy-pepperoni-chips | Pepperoni baked until crunchy and lightly curled, a cra
 masala-papad | Crisp lentil papadums piled with a zesty onion, tomato, cilantro and chaat masala topping, a classic Indian restaurant starter. Papadums are sold at Indian grocers and many supermarkets.
 
 methi-khakhra-gujarati-crispy-flatbread | Paper-thin Gujarati whole wheat crackers flavoured with fenugreek, turmeric and chili, dry-roasted in a skillet with almost no oil. A crunchy snack that goes well with tea or chutney. Dried fenugreek is sold at Indian grocers.
+
+philly-cheesesteak-dip | A hot, cheesy dip with beef, peppers and onions, with the flavours of a Philly cheesesteak sandwich. Scoop it up with toasted baguette slices.
+
+mississippi-sin-dip | A hot bread bowl filled with a creamy cheddar, ham and green-chili dip. It is rich, tangy and gone fast at any gathering.
+
+pumpkin-pie-dip | A silky, fluffy cream cheese dip with pumpkin and warm spice, like pumpkin pie filling you scoop up with apple slices. Great for fall gatherings.
+
+strawberry-cheesecake-dip | A quick, creamy cheesecake-style dip swirled with strawberry jam. Dip fresh strawberries and graham crackers right into the bowl.
+
+caramel-apple-dip | A creamy brown sugar cream cheese layer topped with caramel and peanuts, made for dunking crisp apple slices. Ready in minutes.
+
+bagna-cauda | A warm Piedmont dip of garlic and anchovy melted into olive oil and butter, for dunking raw vegetables. It is bold and savoury.
+
+peanut-butter-yogurt-dip | A 4-ingredient, protein-rich dip with the taste of peanut butter and a little maple sweetness. Dunk apple slices, bananas or pretzels.
+
+hot-mushroom-dip | A creamy, savoury dip of finely chopped mushrooms, garlic and thyme in a cream cheese and Parmesan base. It tastes like stuffed mushrooms in a bowl.

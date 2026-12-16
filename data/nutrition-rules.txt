@@ -99,7 +99,7 @@ swiss cheese|^swiss | 47
 provolone|manchego|fontina|havarti|gouda|halloumi|paneer | 42
 ^brie|camembert | 20
 blue cheese|gorgonzola | 18
-american cheese|american-style cheese|cheese slice|processed cheese|cheese sauce|nacho cheese|velveeta | 51
+american cheese|american-style cheese|cheese slice|processed cheese|cheese sauce|nacho cheese|velveeta|cheese spread|cheese whiz | 51
 ice cream|gelato | 4163
 whipped cream|whipped topping|cool whip | 54
 // Grains, flour and bread
