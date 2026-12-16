@@ -346,7 +346,7 @@ okra | 2370
 artichoke | 2370 | each=20
 jackfruit | 2225
 olive$|kalamata|green olive|black olive | 1613
-dill pickle|pickle|gherkin|cornichon | 2495
+dill pickle|pickle|gherkin|cornichon|relish | 2495
 kimchi | 2361
 // Fruit
 apple$|^apple|honeycrisp|granny smith|gala|fuji|mcintosh | 1696

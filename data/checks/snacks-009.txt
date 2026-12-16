@@ -119,3 +119,96 @@ src No Frills Kitchen | https://nofrillskitchen.com/pkhali-recipe/
 src Helen Graves | https://www.helengraves.co.uk/georgian-spinach-pkhali-recipe/
 ok  Method follows No Frills Kitchen (blanch spinach 1 minute, toast walnuts at 180°C (350°F) about 5 minutes, pulse walnuts and garlic, chill about 1 hour, balls with pomegranate seeds); No Frills uses 300 g spinach to 50 g walnuts, 2 garlic, 2 tsp vinegar, 60 ml oil, Helen Graves 600 g spinach to 180 g walnuts, 2 tbsp vinegar and no oil
 fix Spinach 400 g to 100 g walnuts and 1 tbsp vinegar, 2 tbsp oil are a middle between the two sources, and Helen Graves's overnight chill is shortened to 1 hour as in No Frills; tarragon and turmeric from Helen Graves were left out
+
+# slow-cooker-cheeseburger-dip
+src Crayons & Cravings | https://crayonsandcravings.com/cheeseburger-dip/
+src The Magical Slow Cooker | https://www.themagicalslowcooker.com/slow-cooker-bacon-cheeseburger-dip
+ok  Follows Crayons & Cravings: 1 lb beef, 1 lb bacon, 1 cup red onion, 1/2 cup ketchup, 1/4 cup stone-ground mustard, 3 1/2 tbsp relish, 15 oz diced tomatoes, 8 oz each of cream cheese, cheddar and Colby Jack, low for 2 to 3 hours stirring every 20 to 30 minutes. I used 2 hours and the 71 degree C ground beef temperature
+ok  The Magical Slow Cooker uses the same 1 lb of beef and about 12 oz bacon, 14 oz tomatoes and 1/2 cup red onion but with Velveeta and sour cream, cooked on high for 2 hours; I kept the cream cheese and cheddar version and the low setting, which both sources show gives a melted dip in about 2 hours
+
+# million-dollar-dip
+src Preppy Kitchen | https://preppykitchen.com/million-dollar-dip/
+src CopyKat Recipes | https://copykat.com/million-dollar-dip/
+ok  Follows Preppy Kitchen: 2/3 cup toasted slivered almonds, 8 oz cream cheese, 1 cup mayonnaise, 8 oz cheddar, 6 slices bacon, 4 green onions, 1/2 tsp garlic powder, 1/4 tsp pepper, pinch of cayenne, chilled 1 hour
+ok  CopyKat uses the same 8 oz cream cheese, 1 cup mayonnaise and 8 oz cheddar with 1/2 cup almonds, 3/4 cup green onions and 1/3 cup bacon, and says the dip is best made the day before; I kept Preppy Kitchen's seasoning and added the overnight chill as an option
+
+# garlic-and-herb-cheese-spread
+src The View from Great Island | https://theviewfromgreatisland.com/homemade-boursin-cheese-recipe/
+src Beyond the Chicken Coop | https://www.beyondthechickencoop.com/boursin-cheese-spread/
+ok  Follows The View from Great Island: 8 oz cream cheese, 4 tbsp butter, 1 garlic clove, 4 oz goat cheese, chives, thyme, parsley, tarragon, dill, onion powder, white pepper, a pinch of salt, chilled for several hours; its card says to use within about a week, and I used 7 days
+ok  Beyond the Chicken Coop skips the goat cheese for a full stick of butter, 2 garlic cloves and 2 tbsp Parmesan with dried herbs, chilled 2 to 4 hours, so I used a 2 hour minimum chill; same cream cheese and butter base
+
+# layered-greek-dip
+src Well Plated | https://www.wellplated.com/greek-layer-dip/
+src Two Peas & Their Pod | https://www.twopeasandtheirpod.com/?p=115739
+ok  Follows Well Plated: 10 oz hummus (about 1 1/4 cups), 1/2 cup Greek yogurt, 1 tomato, 1/2 cup seeded cucumber, 1/3 cup feta, 1/4 cup Kalamata olives, 2 tbsp parsley, layered in an 8x8 inch dish; Well Plated says the chopped vegetables can be prepped a day ahead and leftovers keep 2 days
+ok  Two Peas uses 1 1/2 cups hummus with tzatziki in place of the yogurt, with the same feta, tomato, cucumber and olives plus red onion and dill, and says to eat it within 2 days as the vegetables release water; I patted the vegetables dry for that reason
+
+# candied-bacon
+src Spend with Pennies | https://www.spendwithpennies.com/candied-bacon/
+src Budget Bytes | https://www.budgetbytes.com/candied-bacon/
+ok  Follows Spend with Pennies: 1 lb thick-cut bacon on a rack, 190 degrees C (375 F) for 25 minutes, cooled 10 minutes; it uses 1 cup brown sugar and 1 tbsp pepper, which is a lot, while Budget Bytes uses 1/2 cup sugar and 2 tsp pepper for 9 slices (about 2/3 cup and 1 1/2 tsp for 12 slices)
+fix  Used 3/4 cup brown sugar and 2 tsp pepper for the pound, the middle of the two sources. Baked 25 to 30 minutes (Budget Bytes bakes up to 30 minutes for crisper bacon); stored 4 days in the fridge, as Budget Bytes does and the notes on Spend with Pennies say
+
+# blt-bites
+src Taste of Home | https://www.tasteofhome.com/recipes/blt-bites/print
+src Six Sisters' Stuff | https://www.sixsistersstuff.com/recipe/mini-blt-bites/
+ok  Follows Taste of Home: cherry tomatoes hollowed and drained, filling of crumbled bacon, 1/2 cup mayonnaise per 20 tomatoes, 1/3 cup green onions, 3 tbsp Parmesan and 2 tbsp parsley, then chilled
+fix  Taste of Home calls for a full pound of bacon for 20 tomatoes while Six Sisters uses only 1/2 cup crumbled bacon, 1/4 cup mayo and 1/4 cup cream cheese for 36; I used 225 g bacon and 1/3 cup mayo for 24 tomatoes, the middle of the two, and scaled the onion, Parmesan and parsley to match. Chill time is not given by either source ("several hours" and "until serving"), so I used 1 to 6 hours
+
+# cranberry-feta-pinwheels
+src Spend with Pennies | https://www.spendwithpennies.com/cranberry-feta-pinwheels/
+src Recipe Girl | https://www.recipegirl.com/cranberry-feta-pinwheels/
+ok  Follows Spend with Pennies: 8 oz cream cheese, 1 cup feta, 1/3 cup chives, 4 large tortillas, rolled, wrapped and chilled at least 1 hour, up to 24 hours, which makes 48 pinwheels
+fix  Spend with Pennies uses 1 1/2 cups whole dried cranberries while Recipe Girl uses a 6 oz package, chopped (about 1 cup); I used 1 cup chopped so the filling spreads and slices cleanly. Recipe Girl uses green onions and a little milk to loosen the cheese, which I left out as the base recipe does not need it
+
+# strawberry-balsamic-bruschetta
+src Ambitious Kitchen | https://www.ambitiouskitchen.com/strawberry-basil-goat-cheese-bruschetta/
+src The Recipe Critic | https://therecipecritic.com/?p=58566
+ok  Follows Ambitious Kitchen: baguette brushed with olive oil and baked at 200 degrees C (400 F) for 7 to 10 minutes, 4 oz goat cheese, 1 pint strawberries tossed with 2 tbsp balsamic vinegar for 10 to 15 minutes, 1/3 cup basil, about 1 tbsp goat cheese per toast
+ok  The Recipe Critic toasts at 190 degrees C (375 F) for 5 to 7 minutes and uses 2 cups strawberries, 3 tbsp basil and balsamic glaze instead of vinegar; I used vinegar as the base does, and the toast time and oven temperature are close
+
+# baked-cauliflower-tots
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/baked-cauliflower-tots-3363639
+src Life Made Sweeter | https://lifemadesweeter.com/cauliflower-tots/
+fix Salt cut to 1 tsp: Food Network says about 2 tsp kosher salt for the mixture (coarser, so roughly half as salty by the teaspoon) and Life Made Sweeter uses 1/2 tsp for a smaller batch of 4 cups of florets
+ok  Base is Food Network Kitchen (2 small heads of cauliflower, 1 cup almond meal, 2 eggs separated, 2 cups crispy rice cereal, 15 to 20 minutes). Its 450°F oven vs Life Made Sweeter's 400°F and 20 minutes: I used the middle, 425°F and 18 to 20 minutes. Life Made Sweeter is a different, cheese-and-flax version and also squeezes out the cauliflower in cloth. A clean tea towel replaces the cheesecloth
+
+# baked-tempeh-nuggets
+src Canada's Food Guide | https://food-guide.canada.ca/en/recipes/tempeh-nuggets
+src PETA (Jamaican Jerk-Spiced Tempeh Nuggets) | https://www.peta.org/living/food/jamaican-jerk-spiced-tempeh-nuggets/
+ok  Base is Canada's Food Guide (250 g tempeh in 16 strips, browned then steamed with 3/4 cup water, egg and breadcrumb coating, 190°C for about 15 minutes, chipotle yogurt dip). PETA's unbreaded version simmers the tempeh 30 minutes before pan-frying, which agrees that tempeh is cooked first to soften it; its spice amounts (about 1/2 tsp each) are in line with ours
+
+# apricot-almond-energy-balls
+src Brit + Co | https://www.brit.co/5-ingredient-apricot-bites
+src Flavor the Moments | https://flavorthemoments.com/?p=7975
+ok  Base is Brit + Co (1/2 cup almonds, 1/2 cup oats, 1 packed cup dried apricots, 1/8 tsp almond extract, 1/3 cup coconut, 30 to 35 balls, keeps up to a week). Flavor the Moments uses the same proportions (1 cup apricots, 1/2 cup each oats and almonds, 1/3 cup coconut) and chills the paste about an hour before rolling; Brit + Co has no chilling, so I used 30 minutes as the middle
+
+# chicken-zucchini-poppers
+src Haute & Healthy Living | https://hauteandhealthyliving.com/zucchini-chicken-poppers/
+src Recipes Worth Repeating | https://recipesworthrepeating.com/zucchini-chicken-bites
+fix Oven set to 190°C (375°F) as the middle of the two sources (350°F for 22 to 25 minutes in Haute & Healthy, 425°F for 20 minutes then a 5 minute broil in Recipes Worth Repeating); doneness stated as 74°C, which is Health Canada's temperature for poultry and equals the 165°F both sources give
+ok  Base is Haute & Healthy Living (1 lb ground chicken, 1/2 cup squeezed zucchini, 12 muffin cups half full, 4 days in the fridge). Recipes Worth Repeating uses 1 lb chicken with a whole grated zucchini and Parmesan, rolled into 28 balls; its meat to zucchini ratio is wetter so I kept the drier base amount. Freezing 3 months is my own cautious number (Haute & Healthy says 6)
+
+# savoury-oat-bars
+src Good To Know (GoodTo) | https://www.goodto.com/recipes/cheese-and-oat-slices
+src Ocado | https://www.ocado.com/recipes/cheesy-seed-and-veg-flapjacks/228617
+ok  Base is GoodTo's savoury oatmeal bars (100 g wholemeal flour, 150 g oats, 50 g seeds, 2 eggs, 2 tsp Dijon, 50 g butter, 100 g cheddar, 23 cm tin, 200°C for about 20 minutes, cut in 16). Ocado's cheesy seed and veg flapjacks use the same 200°C oven and the same hold-together method (oats, seeds, cheese, eggs, butter) in a 20 cm tin with grated veg for 30 to 35 minutes; I allow 20 to 25 minutes for the thinner, vegetable-free 23 cm layer. Both print 200°C as the conventional (not fan) setting. Storage: 4 days in a tin (Ocado) and 3 months frozen (GoodTo; Ocado says 2 months, so 3 is the GoodTo figure)
+
+# sweet-potato-muffins
+src Yummy Toddler Food | https://www.yummytoddlerfood.com/sweet-potato-muffins/
+src Baby Foode | https://babyfoode.com/blog/sweet-potato-muffins/
+src Healthy Little Foodies | https://www.healthylittlefoodies.com/sweet-potato-muffins/
+fix Raising agent changed: Yummy Toddler Food prints 1 1/2 tsp baking soda for about 1 3/4 cups of flour with very little acid in the batter, which would taste soapy. Baby Foode uses 1 tsp baking powder plus 1/2 tsp baking soda for the same 1 3/4 cups flour, so I used that and left every other amount as in Yummy Toddler Food
+ok  Base is Yummy Toddler Food (1 cup sweet potato, 1 cup milk, 1/4 cup each butter and maple syrup, 1 egg, 2 tsp vanilla, 1 cup all-purpose plus 3/4 cup whole wheat flour, 375°F, 16 to 20 minutes). Baby Foode also bakes at 375°F for 18 to 20 minutes, makes 12 muffins and keeps 4 days; Healthy Little Foodies is a mini-muffin version at 190°C. Storage: fridge 4 days (Baby Foode) and freezer 2 months (Baby Foode) are the shorter of the sources' numbers
+
+# pancake-muffins
+src Yummy Toddler Food | https://www.yummytoddlerfood.com/pancake-muffins/
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/pancake-muffins/
+ok  Base is Yummy Toddler Food (1 cup flour, 1 tbsp sugar, 1 tsp baking powder, 3/4 cup milk, 2 eggs, 2 tbsp butter, 1 tsp vanilla, 1 cup mix-ins, 24 minis at 375°F for 12 to 14 minutes, fridge 5 days, freezer 3 months). Feel Good Foodie uses a boxed pancake mix and maple syrup at 350°F, with minis taking 14 to 16 minutes and about 20 to 22 for standard muffins; I kept 375°F and 12 to 14 minutes for minis, since a slightly lower oven simply needs a bit longer. Both give a toothpick test
+
+# baked-chickpea-nuggets
+src The Kitchn | https://www.thekitchn.com/recipe-chickpea-nuggets-235880
+src Live Eat Learn | https://www.liveeatlearn.com/chickpea-nuggets/
+ok  Base is The Kitchn (1 can of chickpeas, 1/2 cup panko, 1/2 cup oats, 1/4 cup reserved liquid, 12 nuggets, 375°F for 15 to 20 minutes, fridge 5 days). Live Eat Learn is a different tofu and nutritional-yeast version at 400°F for 30 minutes (freezer 3 months, fridge 3 days); I used The Kitchn's temperature and time as that recipe is thinner nuggets and kept the 3 month freezing note from Live Eat Learn
+ok  Salt written as 3/4 tsp table salt, since The Kitchn prints 1 tsp of kosher salt (coarser, so less salty by the spoon)

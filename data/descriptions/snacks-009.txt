@@ -35,3 +35,35 @@ badrijani-nigvzit-georgian-eggplant-walnut-rolls | Soft fried eggplant slices ro
 langos-hungarian-fried-flatbread | Puffy fried Hungarian flatbread with a crisp golden edge and a soft middle, spread with garlic sour cream and cheese. Street food at its best.
 
 pkhali-georgian-spinach-walnut-balls | Georgian spinach and walnut balls with garlic, cilantro and coriander, topped with a pomegranate seed. Served cold with bread, a lovely make-ahead party plate.
+
+slow-cooker-cheeseburger-dip | A hot, cheesy dip that tastes like a bacon cheeseburger, with beef, bacon, pickle relish, mustard and three cheeses melted together in the slow cooker. Keep it on warm for a game day crowd.
+
+million-dollar-dip | A cold, creamy dip of cream cheese, cheddar, crisp bacon, toasted almonds and green onions with a little cayenne. It tastes better after a night in the fridge.
+
+garlic-and-herb-cheese-spread | A homemade version of the creamy French garlic and herb cheese you find in the deli case. Cream cheese, goat cheese and butter are whipped with fresh and dried herbs for spreading on crackers or bread.
+
+layered-greek-dip | Hummus topped with a layer of tangy Greek yogurt, then tomato, cucumber, feta, olives and parsley. It looks like a Greek salad and scoops up with pita chips or veggies.
+
+candied-bacon | Thick bacon baked with brown sugar and black pepper until it turns crisp, sweet and glossy. Cut in halves, it makes an easy party platter or brunch snack.
+
+blt-bites | Cherry tomatoes hollowed out and stuffed with a creamy filling of crisp bacon, green onions, Parmesan and parsley. All the flavour of a BLT in a single bite.
+
+cranberry-feta-pinwheels | Soft tortillas rolled around a creamy filling of cream cheese, feta, chives and chewy dried cranberries, then sliced into pretty pinwheels. They can be made the day before for a holiday table.
+
+strawberry-balsamic-bruschetta | Crisp baguette toasts spread with tangy goat cheese and topped with balsamic strawberries and fresh basil. A fresh, pretty bite for summer parties.
+
+baked-cauliflower-tots | Crispy little cauliflower tater tots with a cereal crust, baked instead of fried. A fun way to get vegetables into a snack plate.
+
+baked-tempeh-nuggets | Tempeh strips browned, steamed to soften and mellow, then breaded and baked until crisp. Served with a smoky chipotle yogurt dip.
+
+apricot-almond-energy-balls | Chewy little balls of dried apricot, almonds and oats rolled in coconut. No baking, no added sugar, and easy for small hands to make.
+
+chicken-zucchini-poppers | Little muffin-tin chicken bites with hidden zucchini and parsley. Soft, mild and good warm or cold in a lunch box.
+
+savoury-oat-bars | Cheesy oat squares with seeds and a little Dijon. A grab-and-go snack that is not sweet and packs well for school.
+
+sweet-potato-muffins | Soft, lightly sweet muffins with sweet potato and cinnamon, sweetened with maple syrup. A good lunch-box or after-school snack.
+
+pancake-muffins | Mini pancake-batter muffins studded with blueberries. Finger food for little ones and easy to freeze for busy mornings.
+
+baked-chickpea-nuggets | Crunchy plant-based nuggets made from chickpeas and oats with a toasted panko coat. A baked nugget kids can help shape.
