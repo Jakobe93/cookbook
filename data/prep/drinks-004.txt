@@ -108,3 +108,15 @@ hot-spiced-pear-cider | keeps 5
 cantaloupe-agua-fresca | keeps 1
 
 strawberry-horchata | keeps 4 ; freezes 3 ; window 8-24h @1: Soak the rice, almonds and cinnamon in the fridge
+
+hot-spiced-apple-juice | keeps 3
+
+fresh-mint-tea | keeps 3
+
+cafe-mocha | keeps 0
+
+classic-iced-coffee | keeps 3 ; window 2-48h @1-2: Brew the coffee and chill it
+
+iced-mocha | keeps 0
+
+classic-iced-tea | keeps 3 ; window 2-48h @1-3: Brew the tea and chill it

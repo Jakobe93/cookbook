@@ -337,3 +337,39 @@ src Muy Bueno | https://muybuenoblog.com/strawberry-horchata/
 ok  Rice, almonds, cinnamon, fridge soak of at least 8 hours, cooked strawberry purée, whole and evaporated milk, vanilla and 1/2 to 3/4 cup sugar follow Isabel Eats (1 1/4 lb strawberries, serves 8)
 ok  Muy Bueno uses 1 cup rice and 6 cups water with 16 oz strawberries, 1/2 cup sugar and a 2 to 4 hour soak, no milk and optional condensed milk; I kept Isabel Eats' longer fridge soak (safer than a long soak at room temperature), used 500 g strawberries as the middle, and took the lower 1/2 cup sugar for the pitcher plus 2 tbsp in the purée
 ok  Keeps 4 days: Isabel Eats says up to 1 week, Muy Bueno 3 days; freezes 3 months per Isabel Eats. Left out the rum or tequila Muy Bueno mentions
+
+# hot-spiced-apple-juice
+src Taste of Home | https://www.tasteofhome.com/recipes/hot-spiced-apple-juice/
+src Food.com | https://www.food.com/amp/recipe/spiced-apple-juice-209465
+fix Taste of Home is a 3 to 4 hour slow cooker batch of 7.6 L juice with 20 cinnamon sticks, 1/3 cup cloves and 2 lemons; Food.com heats 1.4 L juice with only 2 cloves, 2 allspice, 2 cinnamon sticks and 2 tbsp brown sugar, with no time given. I scaled to 2 L on the stove and chose the middle for the spices (4 cinnamon sticks, 1 tsp cloves, 1 lemon, no added sugar), because scaling Taste of Home's cloves down literally would be overpowering and Food.com's would be faint
+ok  Lemon zest and juice follow Taste of Home (about 1 lemon per 2 L); Food.com has no lemon. Stovetop heating until hot and steeping 5 minutes is my adaptation of the slow cooker "heated through" step
+
+# fresh-mint-tea
+src Minimalist Baker | https://minimalistbaker.com/wprm_print/fresh-mint-tea-hot-or-iced
+src Kitchen Treaty | https://www.kitchentreaty.com/mint-tea/
+ok  Method follows Minimalist Baker (1 cup very loosely packed mint to 3 cups boiling water, muddled, steeped covered 5 minutes, strained, hot or iced). Kitchen Treaty uses 1/2 cup lightly packed mint to 4 cups water and steeps 5 to 10 minutes, so I used 15 g mint (about 3/4 cup loosely packed) and 7 minutes, in between the two
+ok  Honey is optional as in Kitchen Treaty (honey, sugar or agave); the tea keeps up to 3 days in the fridge per Kitchen Treaty
+
+# cafe-mocha
+src A Couple Cooks | https://www.acouplecooks.com/?p=81368
+src A Beautiful Mess | https://abeautifulmess.com/mocha/
+ok  Base is A Couple Cooks per serving (2 espresso shots, 1 tbsp chocolate chips, 1/2 cup whole milk, 1/2 tbsp maple syrup, milk heated to 150°F) doubled for 2 with 1 tbsp more chocolate chips than doubling to stay richer
+ok  A Beautiful Mess uses 1 shot, 1 to 2 tbsp chocolate syrup and a full cup of milk per mug; I used 3/4 cup milk per mug, between the two, and strong brewed coffee for those without an espresso machine (1/4 cup per mug matches 2 shots)
+
+# classic-iced-coffee
+src Love and Lemons | https://www.loveandlemons.com/iced-coffee/
+src De'Longhi | https://www.delonghi.com/en-us/e/r/how-to-make-iced-coffee
+ok  Method follows Love and Lemons (1 cup brewed coffee, chilled or at room temperature, over ice with milk and sweetener to taste); De'Longhi agrees to brew the coffee stronger than for drinking hot, cool it before using, and not pour hot coffee over ice
+fix Neither source gives brewing amounts or how long it keeps, so I used 1 cup ground coffee to 4 cups water (about 1.5 times a normal pot, a double-strength-ish brew as De'Longhi advises) and a 3 day fridge keep time; the amounts are my own estimate
+
+# iced-mocha
+src A Couple Cooks | https://www.acouplecooks.com/iced-mocha/print/125563/
+src A Beautiful Mess | https://abeautifulmess.com/iced-mocha/
+ok  Method follows A Couple Cooks per drink (2 shots espresso or 1/4 cup strong coffee, 1 tbsp chocolate chips melted in the hot coffee, 1 tbsp syrup, 1/4 cup milk, shaken until foamy) doubled for 2, using chocolate syrup as the sweetener, which that page allows
+ok  A Beautiful Mess uses 1 shot espresso, 1 tbsp chocolate syrup and 3/4 cup milk per drink; I used 1/2 cup milk per drink, between the two. Both pages are single servings so the doubling to 2 is mine
+
+# classic-iced-tea
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/homemade-iced-tea/
+src Natasha's Kitchen | https://natashaskitchen.com/iced-tea-recipe/
+ok  Tastes Better From Scratch uses 4 tea bags steeped 4 minutes in 2 cups boiling water, then 6 cups cold water, 8 servings; Natasha's Kitchen uses 6 bags steeped 10 minutes in 4 cups of boiled water, then 4 cups cold. I chose 5 bags, 6 minutes, 3 cups boiling and 5 cups cold, in between, for 8 cups total
+ok  Sugar stirred into the hot tea as Natasha's Kitchen does (1/3 cup, optional); Tastes Better uses 1/2 cup sugar as simple syrup. Neither source gives a fridge-keeping time in what I read, so 3 days is my own estimate

@@ -107,3 +107,15 @@ hot-spiced-pear-cider | A warm, gently spiced pear drink simmered with ginger, o
 cantaloupe-agua-fresca | A light, sweet melon cooler made by blending cantaloupe with water, lime and a little sugar. Simple, refreshing and ready in half an hour.
 
 strawberry-horchata | A pink, creamy rice and almond horchata blended with strawberry purée and cinnamon. Soak the rice the night before and chill it well.
+
+hot-spiced-apple-juice | Plain apple juice warmed with cinnamon, cloves and strips of lemon zest. A cozy, kid-friendly mug that takes ten minutes of attention.
+
+fresh-mint-tea | A simple pot of fresh mint steeped in hot water, with no tea bags needed. Calming after dinner and good hot or over ice.
+
+cafe-mocha | Hot chocolate and coffee together under a cap of frothy milk. Made with real melted chocolate, so no espresso machine is needed.
+
+classic-iced-coffee | The everyday glass of iced coffee: strong brewed coffee chilled in the fridge, poured over ice with a splash of milk. Brew a pot the night before.
+
+iced-mocha | A chocolatey iced coffee drink: melted chocolate stirred into hot coffee, poured over ice and topped with frothy chocolate milk.
+
+classic-iced-tea | Plain black iced tea brewed hot and diluted with cold water, the way it is made in most kitchens. Serve it as is or sweetened, with lemon.

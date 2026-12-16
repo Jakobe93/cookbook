@@ -1,0 +1,35 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# fresh-limeade
+src Spend With Pennies | https://www.spendwithpennies.com/fresh-homemade-limeade/
+src Chef Savvy | https://chefsavvy.com/limeade/
+ok  Spend With Pennies makes a syrup of 2 cups water, 1 cup sugar and 1 cup lime juice (plus 1 tsp zest), diluted with an equal amount of water (so about 4 cups water, 1 cup sugar, 1 cup juice in all, and its "16 cups" yield looks off); Chef Savvy uses 4 cups water, 3/4 cup sugar and 1/2 cup lime juice. I used 4 cups water, 3/4 cup sugar and 3/4 cup lime juice, the middle for the juice
+ok  Keeps up to 5 days in the fridge per Chef Savvy (Spend With Pennies says the concentrate keeps a week)
+
+# sweet-lassi
+src Ministry of Curry | https://ministryofcurry.com/sweet-lassi/
+src Whisk Affair | https://www.whiskaffair.com/punjabi-lassi-recipe/
+ok  Ministry of Curry per 3 servings: 2 cups yogurt, 1/2 cup milk or cream, 4 tbsp sugar, 1/2 tsp ground cardamom, 1/2 tsp salt, 4 ice cubes, blended 30 to 45 seconds; scaled to 1 1/2 cups yogurt and 1/4 cup milk for 2 servings. Whisk Affair has 1 1/2 cups yogurt, 1/4 cup water or milk, 1/4 cup sugar and 1 tsp cardamom for 2 servings, so I used 3 tbsp sugar and 1/2 tsp cardamom, the lower amounts, to taste
+ok  Salt reduced to a pinch (Ministry of Curry uses 1/2 tsp, Whisk Affair uses none). Keeps 1 day without ice, per Whisk Affair (1 to 2 days); stir before serving
+
+# orange-banana-smoothie
+src Today's Parent | https://www.todaysparent.com/recipe/snacks/orange-banana-smoothie/
+src Patient | https://patient.info/recipes/vegetarian-recipes/orange-and-banana-yogurt-smoothie
+ok  Amounts follow Today's Parent for 2 servings (1 large frozen banana, 1 cup orange juice, 1/2 cup plain or vanilla yogurt, 1 tbsp honey, 4 ice cubes, ice added through the lid). Patient has the same with 240 ml juice and 120 ml plain yogurt, matching to the rounding
+
+# orange-cream-soda
+src Food Lovin Family | https://www.foodlovinfamily.com/orange-italian-cream-soda
+src Savor the Best | https://savorthebest.com/orange-creamsicle-soda/
+ok  Food Lovin Family makes a syrup of 1 cup each sugar, water and fresh orange juice with 3 pieces of peel, then 1/4 cup syrup, 3 tbsp heavy cream and club soda per drink; I halved the syrup batch, which still gives 4 drinks with some left over (the spare syrup keeps in the fridge for a few days). Its 30 minutes is the simmer plus chilling; I simmer 5 minutes and chill 30
+ok  Savor the Best, a float with orange sherbet and ice cream, also uses 1/4 cup orange syrup per glass with about 1 1/2 cups club soda; I used about 1 cup because the cream already adds volume. The cream-and-syrup soda follows Food Lovin Family only
+
+# sparkling-lemonade
+src A Couple Cooks | https://www.acouplecooks.com/sparkling-lemonade/print/93280/
+src Love Mom Laugh Dad | https://lmld.org/sparkling-lemonade/
+ok  Per glass A Couple Cooks stirs 1/4 cup simple syrup, 1/4 cup lemon juice and 1 cup soda water (pitcher of 8: 1 1/2 cups each syrup and juice, 6 cups soda); I scaled to 4 servings with a 1 cup syrup batch, the same ratio. Love Mom Laugh Dad mixes a 12 oz can of frozen lemonade concentrate with 36 oz club soda (1 part to 3), a sweeter, thinner version
+ok  Pour 1/2 cup of lemon syrup (syrup plus juice) per glass, which equals 1/4 cup syrup and 1/4 cup juice. A Couple Cooks does not give the water to sugar ratio for its simple syrup, so I used the standard 1 to 1 by volume
+
+# orange-spritzer
+src Honest Cooking | https://honestcooking.com/orange-spritzer-drink-up
+src Shweta in the Kitchen | https://shwetainthekitchen.com/orange-spritzer
+ok  Follows Honest Cooking exactly (2 cups 100% orange juice, 2 cups sparkling water, orange slices, ice, stirred gently and served immediately; 4 servings)
+ok  Shweta in the Kitchen makes a larger party version (4 cups orange juice, 2 cups lemonade, 2 cups lemon-lime soda, 2 to 3 cups sparkling water, 1/2 tsp salt for 8) which confirms that the orange juice to bubbles ratio is about 1 to 1 or a bit juicier; I did not use its extra lemonade or soda
