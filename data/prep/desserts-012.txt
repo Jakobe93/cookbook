@@ -114,3 +114,9 @@ salted-honey-walnut-bars | keeps 5 ; freezes 2
 lemon-lavender-shortbread-bars | keeps 5 ; window 3-48h @1-5: Make the bars and chill
 
 raspberry-almond-bars | keeps 5 ; freezes 2
+
+blancmange-with-blackberry-coulis | keeps 3 ; window 3-48h @1-4: Make the pudding and coulis and chill
+
+lemon-syllabub | keeps 1 ; window 1-8h @1-3: Assemble and chill
+
+creme-caramel | keeps 3 ; window 4-48h @1-4: Bake and chill

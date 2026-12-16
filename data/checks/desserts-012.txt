@@ -367,3 +367,24 @@ fix Frolic and Fare also adds the juice of a lemon to the shortbread dough, but 
 src I Am Baker | https://iambaker.net/raspberry-almond-bars/
 src The View from Great Island | https://theviewfromgreatisland.com/raspberry-almond-bars/
 ok  Base is I Am Baker (1 cup butter, 3/4 cup icing sugar, 2 1/4 cups flour, 1/4 cup almonds, 1 tsp almond extract, 3/4 cup seedless raspberry jam, 8 inch pan, 350F for 45 to 50 minutes, cooled before cutting); The View from Great Island uses 2 cups flour, 1 cup sugar and 1 cup butter plus an egg in a 9x13 pan at 350F for about 30 minutes, with a jam or cooked raspberry layer and crumb top, which matches the layered method and temperature
+
+# blancmange-with-blackberry-coulis
+src Wandercooks | https://www.wandercooks.com/blanc-manger-recipe/
+src Food.com | https://www.food.com/recipe/blancmange-20514
+ok  Method and coulis follow Wandercooks (1 litre milk, 60 g sugar, 80 g cornstarch, vanilla; coulis of 125 g blackberries, 50 g sugar and 50 ml water, simmered 5 minutes); Food.com uses 2 1/2 cups milk with 5 tablespoons cornstarch (about 68 g per litre)
+ok  Cornstarch set at 1/2 cup (about 64 g per litre), between the two sources, and sugar at 1/4 cup in the pudding, between Food.com (1/4 cup per 2 1/2 cups) and Wandercooks
+fix  Added 2 minutes of cooking once it bubbles and a 3-hour chill, because Wandercooks cooks only 5 minutes and says "a few hours" while Food.com cooks 10 more minutes, so the starch is fully cooked and the pudding unmoulds cleanly
+
+# lemon-syllabub
+src SBS Food | https://www.sbs.com.au/food/recipe/lemon-syllabub/16ns0ugi8
+src Food.com | https://www.food.com/recipe/lemon-syllabub-94129?nav=recipe
+ok  Base is SBS Food (300 ml cream, 50 g sugar, juice and zest of 1 lemon folded into soft peaks, over 150 g raspberries, chill about 1 hour); Food.com uses 284 ml cream, 3 tablespoons lemon juice and 100 g sugar (which includes a meringue), chilled 30 minutes
+fix  Left out the egg whites in Food.com and the rose extract and lemon thyme in SBS; vanilla stands in for the rose extract, which SBS lists as substitutable. No alcohol in either source, and none added
+ok  Sugar set at 1/4 cup (about 50 g), as SBS, since there is no meringue here
+
+# creme-caramel
+src Leite's Culinaria | https://leitesculinaria.com/103466/recipes-creme-caramel.html
+src The Novice Chef | https://thenovicechefblog.com/classic-creme-caramel/
+ok  Base is Leite's Culinaria (1/2 cup sugar and 3 tablespoons water for the caramel; 1 1/2 cups milk, 3 1/2 tablespoons cream, 4 eggs, scant 2/3 cup sugar, vanilla; 150°C (300°F), water bath halfway up, 30 to 45 minutes, centre 76 to 79°C, chilled overnight); The Novice Chef bakes at the same 150°C (300°F) for 40 to 45 minutes in a water bath, with 2 1/2 cups milk to 3 eggs and 2 yolks and chills 3 to 4 hours
+fix  Sugar listed as one total (1/2 cup caramel plus 10 tablespoons custard, about 1 1/8 cups). Doneness given as "at least 74°C" (Health Canada's temperature for egg dishes), lower than Leite's 76 to 79°C, so check with a thermometer and do not overbake; chill given as 4 hours minimum as Novice Chef (3 to 4) while Leite's says overnight
+ok  Used granulated sugar for the caramel rather than blitzing to superfine; it works with the no-stir method

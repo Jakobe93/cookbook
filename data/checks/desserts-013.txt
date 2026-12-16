@@ -1,0 +1,31 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# bread-and-butter-pudding
+src RTE | https://www.rte.ie/lifestyle/recipes/2011/1005/746229-bread-butter-pudding/
+src RecipeTin Eats | https://www.recipetineats.com/bread-and-butter-pudding/
+ok  Base is RTE (75 g butter, 12 slices bread, 50 g sultanas, 450 ml milk, 150 ml cream, 4 eggs, 75 g sugar; two-thirds of the custard poured over, 30-minute soak, then the rest; 180°C (350°F) for 30 to 35 minutes); RecipeTin Eats uses 3 eggs, 1 1/2 cups milk and 1 cup cream for bread cubes and bakes 25 to 30 minutes at 180°C (350°F)
+fix  RTE whisks the eggs and sugar over simmering water; replaced with pouring hot (not boiling) milk over the eggs, and baking until set (74°C in the centre) cooks the custard through. Added vanilla from RecipeTin Eats
+ok  Soak set at 30 minutes in two pours as RTE, since RecipeTin Eats' 3 minutes is for loosely cubed bread
+
+# strawberry-semifreddo
+src Love in My Oven | https://loveinmyoven.com/strawberry-semifreddo/
+src Dairy Farmers of Canada | https://dairyfarmersofcanada.ca/en/node/30846
+ok  Base is Love in My Oven (1 lb strawberries, 1/4 cup plus 3 tablespoons honey, 3 egg whites, 1/4 cup sugar, 1 cup cream, 1 cup puree folded in, loaf pan, freeze 5 to 6 hours); Dairy Farmers of Canada uses 3/4 cup cream and 4 whole eggs beaten with hot syrup, 3 cups of puree plus berries and freezes 8 hours or more
+fix  Whites are heated to 74°C on a thermometer, because Love in My Oven heats them only until the sugar dissolves and Dairy Farmers of Canada itself warns its eggs are raw; the 74°C figure is Health Canada's temperature for egg dishes. Freeze given as 6 hours minimum, the top of Love in My Oven's 5 to 6
+
+# peach-sorbet
+src A Couple Cooks | https://www.acouplecooks.com/peach-sorbet/print/132058/
+src Taste of Home | https://www.tasteofhome.com/recipes/peach-sorbet?cpi=1
+ok  Base is A Couple Cooks (3 cups sliced peaches, about 1 1/4 lb, 1/2 cup sugar, 1 tbsp lemon juice, salt, 1/2 cup ice, churn 20 to 25 minutes, 45-second boil to peel, freezes for up to 1 week); Taste of Home blends 4 peaches with 1/2 cup water, 3 tablespoons sugar and 2 tablespoons lemon juice, freezes 4 hours after churning or 6 to 7 hours without a machine
+ok  Sugar kept at 1/2 cup as A Couple Cooks; Taste of Home is much lower in sugar and uses a cooked syrup. The no-machine method is from Taste of Home
+
+# lemon-granita
+src Great Italian Chefs | https://www.greatitalianchefs.com/recipes/lemon-granita-recipe
+src The Daring Gourmet | https://www.daringgourmet.com/wprm_print/granita-al-limone-lemon-granita
+ok  Base is Great Italian Chefs (1 litre water, 150 g sugar, 150 ml lemon juice and zest of 4 lemons; syrup simmered 2 minutes, steeped 20 minutes, strained, frozen); The Daring Gourmet uses 2 cups water, 1 cup sugar, 1 cup lemon juice and peel, scraped with a fork every 30 to 45 minutes over 5 to 6 hours
+fix  Amounts set between the two sources (3 cups water, 3/4 cup sugar, 3/4 cup lemon juice, zest of 2 lemons), since Great Italian Chefs is quite mild and The Daring Gourmet very sharp; fork-scraping from The Daring Gourmet rather than blending, and about 4 hours rather than 5 to 6 because the layer is shallow
+
+# rodgrod-med-flode-danish-red-berry-pudding
+src Nordic Food & Living | https://nordicfoodliving.com/danish-red-berry-pudding-rodgrod-med-flode/
+src Saveur | https://www.saveur.com/article/recipes/Rodgrod-med-Flode-Danish-Red-Berry-Pudding-with-Cream
+ok  Base is Nordic Food & Living (500 g mixed red berries, 125 g sugar, 2.5 dl water, 1 tsp vanilla, 2 tbsp potato starch in 5 tbsp water, soaked, simmered 8 minutes, then 3 to 5 minutes more); Saveur uses 1 1/2 lb berries, 1 cup sugar, 3 cups water and 1/4 cup cornstarch, strained, whisked 8 to 10 minutes and chilled 1 hour
+fix  Used 3 tablespoons cornstarch in place of 2 tablespoons potato starch, since potato starch is not a common pantry staple here (cornstarch needs to reach a bubble to thicken, so step 3 says so); sugar set at 2/3 cup (about 130 g), between the two sources. Berries are not strained, as in Nordic Food & Living

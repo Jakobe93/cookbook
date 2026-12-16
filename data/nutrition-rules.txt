@@ -510,3 +510,4 @@ khoya|mawa|khoa | 66 | use=0.6
 persimmon | 1653 | each=170
 quince | 1675 | each=250
 lavender | 0
+shortbread|lady finger | 3803 | each=12
