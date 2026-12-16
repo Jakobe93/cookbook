@@ -1,0 +1,7 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# moroccan-lamb-meatballs-with-minted-yogurt
+src RecipeTin Eats | https://recipetineats.com/moroccan-lamb-meatballs/
+src Salima's Kitchen | https://salimaskitchen.com/lamb-meatballs/
+ok  Follows RecipeTin Eats (500 g lamb, grated onion, 1/2 cup panko, egg, 2 garlic cloves, 1/4 cup coriander, 1 1/2 tsp each cumin, ground coriander and smoked paprika, 1/2 tsp cinnamon, 1 tsp salt, minted yogurt of 3/4 cup yogurt, 1/2 cup mint, 2 tsp lemon, 1/4 tsp salt); we cut the cayenne from 1/2 tsp to 1/4 tsp
+ok  Oven: RecipeTin Eats oven option is 220°C for about 20 minutes, Salima's Kitchen 190°C (375°F) for 20 to 25 minutes; we use 200°C (400°F) for 20 to 22 minutes
+fix Salima's Kitchen takes lamb to 145°F (63°C); changed to 71°C because Health Canada's temperature for ground meat is 71°C

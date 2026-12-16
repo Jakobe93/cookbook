@@ -106,3 +106,17 @@ sweet-potato-and-black-bean-empanadas | keeps 3 ; freezes 2 ; ahead 2 @2-3: Roas
 ethiopian-lentil-sambusas | keeps 2 ; freezes 3 ; ahead 2 @1-3: Cook the lentils and fold the sambusas
 
 creamy-mushroom-hand-pies | keeps 2 ; freezes 1 ; ahead 2 @1-2: Make the mushroom filling and chill it
+
+homemade-beef-jerky | keeps 7 ; freezes 3 ; window 12-72h @1-2: Slice and marinate the beef
+
+ground-turkey-jerky | keeps 7 ; freezes 3
+
+homemade-beef-snack-sticks | keeps 7 ; freezes 3
+
+albondigas-in-chipotle-sauce | keeps 3 ; freezes 3
+
+buffalo-chicken-meatballs | keeps 3
+
+mini-tuna-cakes | keeps 2
+
+ajitama-soy-marinated-eggs | keeps 3 ; window 8-48h @3-4: Peel and marinate the eggs

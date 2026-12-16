@@ -1,0 +1,2 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+moroccan-lamb-meatballs-with-minted-yogurt | keeps 3 ; freezes 3
