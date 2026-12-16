@@ -2,3 +2,19 @@
 struffoli-italian-honey-balls | keeps 2 ; freezes 1
 
 verdens-beste-kake-norwegian-world-s-best-cake | keeps 3 ; ahead 1 @1-4: Make the custard and bake the layers ; window 2-24h @5-6: Fill and chill
+
+sugar-plums | keeps 7 ; ahead 5 @1-3: Make the fruit balls and keep them uncoated in the fridge
+
+homemade-candy-corn | keeps 14
+
+joulutorttu-finnish-christmas-prune-pastries | keeps 5 ; ahead 2 @1-2: Soak and cook the prune jam and refrigerate it
+
+panettone | keeps 4 ; freezes 2 ; window 12-36h @1-3: Make the sponge and dough and chill overnight
+
+pan-de-muerto | keeps 3 ; freezes 2 ; window 10-34h @1-3: Make the dough, rise it and chill it (4 hours to overnight)
+
+fried-ice-cream | keeps 0 ; window 4-48h @1-3: Scoop, coat twice and freeze solid
+
+speculaas | keeps 14 ; freezes 3 ; window 4-72h @1-2: Make the dough and chill
+
+homemade-cream-eggs | keeps 14 ; freezes 3 ; window 4-72h @1-4: Make and chill the eggs, then dip

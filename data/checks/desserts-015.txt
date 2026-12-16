@@ -11,3 +11,54 @@ src Scandi Kitchen | https://www.scandikitchen.co.uk/verdens-beste-kake-worlds-b
 ok  Base is The Simple Sweet Life (7 tbsp butter, 2/3 cup sugar, 4 yolks, 1/4 cup milk, 1 1/4 cups flour, 4 whites with 1 cup sugar and 1/2 cup almonds, a 2 cup milk custard with 4 yolks, 1/2 cup sugar and 1/4 cup cornstarch, 325°F); Scandi Kitchen has a similar cake with 150 g butter, 130 g sugar, 5 yolks, 150 g flour, 100 ml milk, 5 whites with 250 g sugar, 160°C for 35 to 40 minutes
 fix Butter set at 1/2 cup (8 tbsp), between the two sources' 7 tbsp and about 10 1/2 tbsp. Cream set at 3/4 cup, between Scandi Kitchen's 150 ml with a half portion of custard and The Simple Sweet Life's 1 cup. Custard is cooked to 74°C, Health Canada's temperature for egg dishes; neither source gives one
 fix Bake time of 35 minutes at 160°C (325°F) is Scandi Kitchen's range (The Simple Sweet Life says 30 to 35 in a larger pan). Pan size (35 x 25 cm) is Scandi Kitchen's. The 2 hour chill is my estimate; neither source states it, and 4 extra egg whites are left over
+
+# sugar-plums
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/sugar-plums-13351732
+src Alton Brown | https://altonbrown.com/recipes/spiced-sugar-plums/
+fix Food Network lists 1/4 cup dried apricots as "about 2.5 oz", which does not match (1/4 cup is closer to 40 g). The other fruits and Alton Brown's nut-to-fruit ratio (about 1 part almonds to 2.4 parts fruit by weight) fit 2.5 oz each, so all three fruits are 70 g and the almonds 85 g
+ok  Base is Food Network (20 balls, 1 tbsp honey, cinnamon, fennel, cardamom, nutmeg, 10 pulses, rolled in sugar, fridge up to 1 week); Alton Brown uses figs, anise and caraway but the same pulse, honey, roll and sugar method
+
+# homemade-candy-corn
+src Alton Brown | https://altonbrown.com/recipes/homemade-candy-corn/
+src Food52 | https://food52.com/recipes/38922-homemade-candy-corn
+ok  Base is Alton Brown (1 1/4 cups icing sugar, 6 1/2 tsp milk powder, 1/2 cup sugar, 1/3 cup corn syrup, 2 1/2 tbsp water, 2 tbsp butter, syrup to 240°F, 60 to 80 pieces, dry at least 1 hour); Food52 uses a smaller batch (1 cup icing sugar, 1/2 cup sugar, 1/4 cup syrup, 240°F) and says to soften crumbly dough in 5 to 10 second microwave bursts, which I used
+ok  Salt kept at Alton's 1/4 tsp (Food52 uses 1/8 tsp); drying 1 hour (Alton) rather than 2 hours (Food52). Neither source gives a shelf life, so keeps 14 is my estimate
+
+# joulutorttu-finnish-christmas-prune-pastries
+src Tara's Multicultural Table | https://tarasmulticulturaltable.com/joulutorttu-finnish-christmas-tarts/
+src Not Quite Nigella | https://www.notquitenigella.com/2021/12/17/joulutorttu-finnish-christmas-tart/
+fix Left out the optional Cognac in Tara's cream dough; the dough works without it
+ok  Base is Tara's Multicultural Table (300 g prunes, 50 g sugar, 1 1/2 cups cream, 3 cups flour, 1 cup salted butter, 6 mm thick, 8 cm squares, 200°C, 12 to 15 minutes, 28 to 30 pastries); Not Quite Nigella also uses 300 g prunes, puff pastry, egg yolk wash and 200°C but shapes a wreath and bakes 20 to 25 minutes, and adds vanilla and spices to the jam (not used here)
+ok  Prunes soaked 2 hours as in Tara's (Not Quite Nigella simmers dry prunes 8 minutes); jam makes about 1 1/2 cups
+
+# panettone
+src Taste of Home | https://www.tasteofhome.com/recipes/panettone-recipe/
+src Preppy Kitchen | https://preppykitchen.com/panettone/
+fix Left out the 1/4 cup rum that Preppy Kitchen soaks the fruit in; Taste of Home has no alcohol and the fruit needs no soaking
+ok  Base is Taste of Home (5 cups flour, 1 tbsp quick-rise yeast, 5 eggs plus 1 for the wash, 3/4 cup butter, overnight chill, 175°C (350°F), 75 to 90 minutes, 88°C (190°F) inside, cooled upside down); Preppy Kitchen is a similar enriched dough (4 cups flour, 4 eggs, 1/2 cup butter, orange zest, 350°F) baked in two small molds for 40 minutes
+ok  Taste of Home says "about 1 1/2 hours" in the list and "about 90 minutes" in the step; used 90 minutes. Internal temperature 190°F is printed without a unit and I read it as °F. I could not confirm the 75 to 90 minute bake in a single big mold with a second source (Preppy's 40 minutes is for two smaller molds), so check the loaf with the thermometer
+
+# pan-de-muerto
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/pan-de-muerto-day-of-the-dead-bread-recipe
+src Preppy Kitchen | https://preppykitchen.com/pan-de-muerto/
+ok  Base is King Arthur (two 8-inch loaves, 480 g bread flour, 4 eggs, 226 g butter, 1 tbsp instant yeast, 1 1/2 tsp anise, chill at least 4 hours, 350°F, 40 to 45 minutes, 190°F); Preppy Kitchen is a leaner version (4 1/2 cups flour, 3 eggs, 1/2 cup butter, 30 to 35 minutes) with the same crossed-bones shape and butter and sugar topping, but gives no internal temperature
+ok  Sugar 170 g covers 4 g in the preferment, 100 g in the dough and 65 g to dust; butter 311 g covers 226 g in the dough and 85 g melted for brushing. Serves 10 is my estimate (King Arthur gives no servings; Preppy Kitchen says 8)
+
+# fried-ice-cream
+src Taste of Home | https://www.tasteofhome.com/recipes/cornflake-fried-ice-cream/print/
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/fried-ice-cream-21841492
+fix Food Network coats the ice cream in raw egg whites; I used Taste of Home's cream dip instead so no raw egg is eaten
+ok  Base is Taste of Home (2 servings: 1 cup ice cream, 1/4 cup cream, 1/4 tsp vanilla, 3/4 cup crushed frosted cornflakes, 1/4 tsp cinnamon, freeze 1 hour three times, fry at 375°F), doubled here for 4; Food Network gets about the same cereal per ball (3 cups plus coconut for 8 balls) and 375°F
+ok  Fry time 10 to 15 seconds is the middle of Taste of Home (5 to 10 seconds) and Food Network (15 to 20 seconds)
+
+# speculaas
+src Taste of Home | https://www.tasteofhome.com/recipes/dutch-speculaas/
+src Saveur | https://saveur.com/recipes/speculaas-molded-ginger-cookies-recipe
+ok  Base is Taste of Home (1 cup butter, 1 cup dark brown sugar, 2 eggs, 3 1/2 cups flour, 1/2 cup almonds, 3 tsp cinnamon, 1 tsp baking powder, chill 4 hours, 350°F, 8 to 10 minutes, about 2 1/2 dozen); Saveur is an egg-free molded version (3 cups flour, 2 tsp cinnamon, 1 1/2 sticks butter, 1/3 cup milk, 350°F) with a similar cinnamon, nutmeg, clove, ginger and white pepper blend, but bakes thick molded cookies 18 to 20 minutes
+ok  Made the thin cut-out version, so the 8 to 10 minute bake follows Taste of Home; thick molded cookies need the longer Saveur time. Keeping and freezing times are my estimate, as Taste of Home gives none (Saveur says airtight up to 7 days)
+
+# homemade-cream-eggs
+src Love and Olive Oil | https://www.loveandoliveoil.com/2010/04/chocolate-covered-cream-eggs.html/print/
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/easter-egg-buttercream-candies/
+ok  Base is Love and Olive Oil (1/2 cup corn syrup, 1/4 cup butter, 3 cups powdered sugar, one third dyed orange, 12 oz chocolate chips plus 2 tsp shortening, about 2 dozen); Sally's uses butter, 4 cups sugar and cream for a similar filling dipped in chocolate, chills the filling 1 hour and the shaped eggs 1 hour and gets 20 candies
+ok  Love and Olive Oil says to chill the filling at least 2 hours and the shaped eggs 4 hours; I used 2 hours then 1 hour (Sally's); check the eggs are firm before dipping and chill longer if they are soft. Keeps and freezes follow Sally's (2 weeks in the fridge, 3 months frozen), as Love and Olive Oil gives none
