@@ -212,3 +212,51 @@ src Yummy Tummy | https://www.yummytummyaarthi.com/amristari-fish-pakora-recipe-
 src Easy Cooking with Molly | https://www.easycookingwithmolly.com/2015/11/amritsari-fish-indian-style-battered-fish/
 ok  Follows Yummy Tummy (500 g firm fish, 1 tbsp Kashmiri chili, 1/2 tsp turmeric, 2 tbsp ginger-garlic paste, 1/2 tsp ajwain, 3 tbsp besan, 2 tbsp rice flour, 2 tbsp cornstarch, 2 tbsp yogurt, fry 3 to 4 minutes); Molly marinates 1 lb in 1 cup yogurt and 5 tbsp besan for 15 minutes with 1 tsp each chili powder and ajwain and 1 tsp ginger and garlic pastes, fried about 2 minutes a piece
 fix Chili powder set to 2 tsp, ginger-garlic paste to 1 tbsp and ajwain to 3/4 tsp, middles between the two sources, and besan to 4 tbsp (3 vs 5); neither source gives an oil temperature, so 175°C is mine, and I added the 70°C fish doneness check for Health Canada
+
+# baked-brie-with-fig-jam-and-walnuts
+src The Mediterranean Dish | https://www.themediterraneandish.com/baked-brie-recipe/
+src Masala Herb | https://www.masalaherb.com/wprm_print/easy-baked-brie-with-fig-jam-and-walnuts-recipe
+ok  The Mediterranean Dish bakes a 13 oz rind-on brie at 175°C (350°F) for 10 to 15 minutes with 3 tbsp fig jam and 1/4 to 1/3 cup each of dried figs and nuts, half the jam stirred through the fruit and nuts; Masala Herb bakes a wheel at 180°C (350°F) for 10 to 12 minutes with jam and crushed walnuts, as ours does
+ok  Used walnuts only (the base also has pistachios) and a 250 g wheel, the size Masala Herb and the other brie recipes use, so the jam and topping amounts are generous for it
+
+# brie-in-puff-pastry-with-walnuts-and-fig-jam
+src Walnuts.org | https://walnuts.org/recipe/walnut-and-fig-brie-in-croute
+src The Girl Inspired | https://thegirlinspired.com/baked-brie-with-fig-jam/
+ok  Walnuts.org uses an 8 oz brie, 1/2 cup walnuts (1/3 cup blended with 1/2 tsp oil and a pinch of salt into a paste), 2 tbsp fig jam and one pastry sheet baked 20 to 25 minutes; The Girl Inspired also uses an 8 oz wheel and one sheet, with 1/4 cup jam, baked 20 to 25 minutes, and brushes the pastry with egg wash
+ok  Walnuts.org bakes at 220°C (425°F) and The Girl Inspired at 200°C (400°F); used the middle, 210°C (410°F). Added the egg wash from The Girl Inspired so the pastry browns; the egg only brushes the outside of a pastry that bakes 20 minutes or more
+
+# cheddar-crisps
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/cheese-crisps/
+src Comfy Belly | https://comfybelly.com/2023/08/cheddar-cheese-crisps
+ok  Feel Good Foodie bakes 1 cup of freshly grated cheddar as 16 mounds of 1 tablespoon at 200°C (400°F) for 10 to 12 minutes and cools them 5 to 10 minutes; Comfy Belly bakes level tablespoons at 200°C (400°F) for about 7 minutes, up to 20 chips
+ok  The sources differ on bake time (7 vs 10 to 12 minutes); used 9 to 10 minutes with a "watch closely" note. 115 g is about 1 cup grated. Black pepper and smoked paprika are my optional additions (Comfy Belly's commenters suggest spices). Both sources keep them at room temperature, not the fridge, so store them airtight in the tin
+
+# bacon-ranch-cheese-ball
+src The Cozy Cook | https://thecozycook.com/bacon-ranch-cheese-dip/
+src The Cookie Rookie | https://thecookierookie.com/bacon-ranch-cheese-ball-recipe
+ok  The Cozy Cook mixes 16 oz cream cheese, 3 tbsp sour cream, a 1 oz packet (about 3 tbsp) of ranch seasoning, 3/4 tsp garlic powder, 1 1/2 cups grated cheddar, 1/4 cup green onions and 6 strips of bacon, chilled at least 30 minutes, keeps 4 to 5 days; The Cookie Rookie uses less cream cheese with Swiss, Greek yogurt and a bacon and parsley coating, chilled 8 hours
+ok  Rolling in bacon and parsley comes from The Cookie Rookie; I split the 6 strips of bacon between the ball and the coating and used the parsley as the coating. Chilled at least 1 hour as a middle between the sources (30 minutes vs 8 hours). Bacon cooked until crisp with no pink left
+
+# blue-cheese-and-walnut-cheese-ball
+src Food.com | https://www.food.com/recipe/the-best-blue-cheese-party-ball-164806
+src The Daily Meal | https://www.thedailymeal.com/recipes/cheese-ball-please-all-recipe
+ok  Food.com mixes 16 oz cream cheese, 8 oz blue cheese, 1 tbsp sour cream, 3 celery stalks, 1/4 cup chives, 1/2 tsp paprika and 1/4 tsp red pepper flakes into 2 balls rolled in walnuts, chilled at least 1 hour; I halved it to one ball (and rounded the blue cheese to 115 g, the nuts to 3/4 cup because a full 12 oz bag is far more than one ball needs)
+ok  The Daily Meal uses 8 oz cream cheese, 1/2 cup blue cheese and 1 cup cheddar with 1/2 cup nuts, chilled 2 hours or up to 2 days; used its 2 hour minimum. Freezing from Food.com ("can be frozen") with the 1 month limit my choice
+
+# provoleta-argentinian-grilled-provolone
+src Saveur | https://www.saveur.com/recipes/provoleta-grilled-provolone-cheese
+src The Recipe Critic | https://therecipecritic.com/provoleta/
+ok  Saveur sears an 8 oz slice of provolone about 1 inch thick in 1 tsp olive oil over medium-high heat 4 to 6 minutes, flipping once, then bakes it at 220°C (425°F) for about 3 minutes with 1 tsp each of oregano and chili flakes; The Recipe Critic bakes a 1 1/2 inch slice at 200°C (400°F) for 15 minutes and then broils 1 to 2 minutes
+ok  Left out Saveur's salsa criolla and chimichurri to keep it a quick snack, and used 1/2 tsp chili flakes instead of 1 tsp to keep it mild. Because the cheese is hot and melted, serve straight from the pan
+
+# fried-camembert-with-cranberry-sauce
+src Salt Butter Smoke | https://saltbuttersmoke.com/wprm_print/deep-fried-camembert
+src Food.com | https://www.food.com/recipe/deep-fried-camembert-with-cranberry-sauce-175036
+ok  Salt Butter Smoke coats 8 wedges of a 250 g camembert in 40 g flour, egg (3 eggs and 1 tbsp milk) and 100 g panko, double coated, and fries at 180°C (350°F) for 2 to 3 minutes; Food.com cuts an 8 oz wheel into 2 cm wedges with flour, 2 eggs, 1/4 cup milk and breadcrumbs, fried at 180°C until golden and crisp
+ok  Egg: 2 eggs and 2 tbsp milk is a middle between the sources and is enough for a double dip of 8 wedges (it will be thin, whisk well). The sources have no frying oil amount; 750 ml is for a 20 cm deep pot, filled no more than halfway
+
+# ontario-cheese-board-with-warm-maple-brie
+src Milk.org (Ontario Dairy) | https://new.milk.org/discover-dairy/recipes/local-brie-maple-cheese-board/
+src Elle Canada | https://ellegourmet.ca/canadian-cheese-plate-recipe
+ok  Milk.org makes a board for 6: a wheel of brie baked 10 minutes at 180°C (350°F), 1 cup (about 200 g) each of gouda, old cheddar and alpine cheese, a mozzarella or bocconcini, grapes, raspberries, tomatoes, apple, maple cookies, 15 to 20 crackers and a maple Greek yogurt dip; Elle Canada also builds a board around Canadian cheeses, maple and a soft cheese
+fix Milk.org's "1 cup (about 200 g)" of each hard cheese is more than a cup of cubes (about 150 g), so used 150 g each; its dip says "2/3 cup" of maple syrup for 1/2 cup yogurt, which looks like a misprint, so used 2 tbsp in the dip and 1 tbsp to drizzle the brie. Left out the optional deli meats

@@ -511,3 +511,4 @@ persimmon | 1653 | each=170
 quince | 1675 | each=250
 lavender | 0
 shortbread|lady finger | 3803 | each=12
+maple cream cookie|maple leaf cookie|sandwich cookie | 3819 | each=15
