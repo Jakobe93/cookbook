@@ -1,530 +1,1060 @@
 // Maps recipe ingredients to foods in Health Canada's Canadian Nutrient File (data/cnf/).
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 // Built into src/data/nutrition.json by `npm run recipes`.
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 //
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 //   pattern | CNF food id | options
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 //
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 // pattern: a regular expression tested against the ingredient's base name (src/lib/pantry.ts
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 //   baseName: lower case, no prep notes, singular). The first rule that matches wins.
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 // id 0: no calories worth counting (water, ice).
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 // options: each=<grams> for counted items when CNF has no fitting measure;
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 //   ml=<grams> for grams per ml when CNF has no volume measure;
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 //   use=<fraction> for things mostly left behind (frying oil, marinade, broth for poaching).
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 //   can=<grams per ml> for "(540 ml can)" items; canid=<id> to use another CNF food for canned (cooked lentils).
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 // Names that would otherwise match the wrong rule
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 spaghetti squash | 2451 | each=1000
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ^wonton wrapper | 4001 | each=9
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 rice cake$|rice cracker | 4112 | each=9 ml=0.12
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 grape lea | 2395 | each=3
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 mini bagel | 3671 | each=26
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 cocktail sausage | 1185 | each=12
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 almonds or manchego | 2534 | each=1.2
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 peanuts in the shell|in-shell peanut|peanuts in shell | 3362 | use=0.7
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 whole almond|raw almond|toasted almond|roasted almond|roasted salted almond|salted almond|sliced almond|slivered almond|blanched almond|^almonds?$ | 2534 | each=1.2
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 hazelnut|filbert | 2567
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 pound cake|sponge cake|angel food cake | 3777
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 potato chip|ridged potato chip|kettle chip | 4360
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 pickle juice|pickle brine | 0
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 cookies or granola bite|granola bite | 1222 | each=15
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 cornish hen | 560 | each=450 use=0.65
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 fresh egg noodle|fresh noodle|fresh pasta|fresh ramen | 4512 | use=0.75
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 miso | 3319
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 peanut butter cup | 4373 | each=10
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 string cheese | 111 | each=28
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ham hock|ham bone | 1148 | each=400 use=0.5
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 lamb shank | 3432 | each=350 use=0.7
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 // Not food, or nothing worth counting
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 freezer bag|container|lollipop stick|popsicle|pouche?s?$|skewer|toothpick|parchment|liner|cedar plank|cheesecloth|\bcaper | 0
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 // Water and ice
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ^(boiling |cold |warm |hot |ice |sparkling )?water$|^ice( cube)?$|^ice and|crushed ice|packed snow | 0
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 // Broths and drinks
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 vinegar | 0
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 clamato|tomato juice|vegetable cocktail juice|v8 | 2460 | ml=1
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 chicken broth|chicken stock|bone broth|chicken or vegetable broth|chicken or turkey broth | 501763
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 beef broth|beef stock | 927
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 vegetable broth|vegetable stock|mushroom broth|dashi|seafood stock|fish stock|fish or|clam juice|broth|stock | 502650
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 dry white wine|white wine|sake|mirin|shaoxing|marsala|sherry|vermouth | 2852
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 red wine|dry red wine|^port$|port wine | 2850
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 coconut water | 0
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 apple cider$|apple juice|orange juice|cranberry juice|pomegranate juice|pineapple juice|fruit juice|grape juice | 1616 | ml=1
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ginger ale|ginger beer|lemon-lime soda|\bcola\b|root beer|cream soda|tonic|grenadine | 4318 | ml=0.1
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 club soda|soda water|seltzer | 0
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 coffee|espresso|tea bag|^tea$|black tea|green tea | 0
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 // Fats and oils
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 oil for frying|for deep frying | 451 | use=0.04
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 olive oil to cover|oil to cover | 451 | use=0.15
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ^(extra[- ]virgin )?olive oil|^light olive oil | 422
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 vegetable oil|canola oil|neutral oil|avocado oil|grapeseed oil|sunflower oil|peanut oil|^oil$ | 451
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 coconut oil | 420
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 sesame oil | 451
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ^ghee | 17
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ^(cold |unsalted |salted |vegan )?butter$|^butter \(|^unsalted butter|^butter or |^butter for |^butter, for | 118
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 shortening|vegetable suet|suet | 446
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ^lard | 464
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 // Eggs and dairy
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 quail egg | 125 | each=9
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ^egg yolk | 127 | each=17
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ^egg white|liquid egg white|pasteurized (liquid )?egg white | 126 | each=33 ml=1.03
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ^(whole )?egg$|^eggs? \(|^(free-range )?egg$ | 125 | each=50
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 hard-boiled egg|boiled egg|jammy egg | 130 | each=50
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 buttermilk | 5487
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ^whole milk|^homogenized milk | 113
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 evaporated milk | 140 | can=1.05
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 sweetened condensed milk|condensed milk | 68 | can=1.3
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 coconut milk beverage|coconut beverage|carton coconut milk|coconut milk \(carton\) | 502788
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 almond (beverage|milk)|almond or oat milk|plant milk|oat or almond milk|oat milk|almond milk | 502442
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 soy milk|soy beverage | 5241
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 coconut milk|coconut cream | 2565 | can=1
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ^milk$|^milk or |^2% milk|^skim milk|^1% milk|^warm milk|^cold milk | 61
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 whipping cream|heavy cream|^cream$|double cream|35% cream | 138
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 half-and-half|table cream|cooking cream|18% cream|light cream | 136
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 sour cream|crème fraîche|creme fraiche|mexican crema | 139
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 greek yogurt|labneh|skyr | 502776
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 yogurt|yogourt | 502163
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 cream cheese | 28
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 cottage cheese|farmer's cheese|dry-curd | 25
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ricotta | 43
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 mascarpone | 28
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 bocconcini | 110 | each=15
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 fresh mozzarella|burrata | 110 | each=200
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 mozzarella|string cheese|pizza cheese | 111
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 parmesan|parmigiano|pecorino|grana padano|asiago|kefalotyri|graviera|kefalograviera | 40
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 cheddar|colby|caerphilly|wensleydale|mexican cheese blend|mexican-style shredded cheese|mexican style shredded cheese|mexican-blend cheese|mexican blend cheese|tex-mex cheese|cheese curd|brick cheese | 119
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 monterey jack|pepper jack|jack cheese|queso fresco|queso blanco|oaxaca | 34
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ^feta|cotija | 108
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 goat cheese|chèvre|chevre | 98
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 gruyère|gruyere|comté|emmental|raclette | 32
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 swiss cheese|^swiss | 47
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 provolone|manchego|fontina|havarti|gouda|halloumi|paneer | 42
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ^brie|camembert | 20
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 blue cheese|gorgonzola | 18
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 american cheese|american-style cheese|cheese slice|processed cheese|cheese sauce|nacho cheese|velveeta|cheese spread|cheese whiz | 51
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ice cream|gelato | 4163
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 whipped cream|whipped topping|cool whip | 54
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 // Grains, flour and bread
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 all-purpose flour|^flour$|plain flour|^white flour|gluten-free (measure-for-measure |all-purpose |1:1 )?flour|gluten-free flour blend | 4484
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 bread flour|pizza flour|00 flour|tipo 00 | 4445
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 cake flour|pastry flour | 4446
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 whole wheat flour|whole-wheat flour|buckwheat flour | 4500
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 almond flour|ground almond|almond meal | 2535
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 chickpea flour|gram flour|besan | 4886
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 cornstarch|corn starch|potato starch|tapioca starch|granulated tapioca|tapioca pearl|minute tapioca|wheat starch|tapioca flour|sabudana|custard powder|tapioca pearl|arrowroot | 4419
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 cornmeal|polenta|grits|masa harina|semolina | 4418
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 rolled oats|quick oats|old-fashioned oats|large-flake oats|quick-cooking oats|steel-cut oats|^oats$|oat flour|scottish oatmeal|pinhead oats|medium oatmeal|^oatmeal | 1413 | ml=0.36
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 cooked (jasmine |basmati |white |long-grain |short-grain |brown )?rice|day-old rice|leftover rice|^rice, cooked | 4523
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 brown rice | 4496
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 wild rice | 4450
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 short-grain|arborio|sushi rice|carnaroli|risotto rice | 4476
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 glutinous rice|sticky rice|sweet rice | 4424
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 jasmine rice|basmati rice|long-grain|white rice|^rice$|parboiled rice|instant rice | 4471
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 cooked quinoa | 5917
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ^quinoa | 4495
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 couscous | 4420
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 bulgur | 4414
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 pearl barley|^barley | 4411
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 rice noodle|rice vermicelli|vermicelli|rice stick|pad thai noodle|wide fresh rice noodle|flat rice noodle|glass noodle|sweet potato noodle|cellophane|mung bean noodle|bean thread | 4888 | ml=0.4
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 instant ramen|ramen noodle|ramen$ | 4512 | each=85
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 udon|yakisoba|fresh ramen | 4512 | each=200
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 egg noodle|lo mein|chow mein noodle|wheat noodle|soba | 4512
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 egg roll wrapper|spring roll wrapper|samosa pastry sheet|samosa sheet | 4001 | each=30
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 wonton wrapper|dumpling wrapper|gyoza wrapper|rice paper | 4001 | each=9
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 gnocchi | 501830
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 tortellini | 5455 | each=6
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ravioli | 5455 | each=12
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 pierogi|perogie | 5455 | each=45
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 dumpling | 5455 | each=25
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 jumbo pasta shell | 4515 | each=12
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 lasagna noodle | 4515 | each=20
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 spaghetti|linguine|fettuccine|penne|rigatoni|rotini|macaroni|pasta|orzo|ziti|bucatini|pappardelle|tagliatelle|orecchiette|farfalle|fusilli|ditalini|cavatappi|tonnarelli|fideo|pasta shell|^shell | 4515 | ml=0.42 each=10
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 panko|breadcrumb|bread crumb|cracker crumb | 4069
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 graham cracker crumb|graham crumb|digestive crumb|digestive biscuit|graham cracker|gingersnap|vanilla wafer|ladyfinger|cookie crumb|speculoos|maria cookie|maria biscuit|marie biscuit|tea biscuit | 3826
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 chocolate cookie crumb|chocolate wafer|chocolate sandwich cookie|oreo | 3819 | ml=0.5
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 tortilla chip|corn chip|bags of corn chip | 4127 | each=28
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 corn tortilla|taco shell|tostada | 3997 | each=25
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 mandarin pancake | 4049 | each=15
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 flour tortilla|tortilla|wrap$ | 4049 | each=60
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 pita|lavash|flatbread | 3708 | each=60
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 naan | 501829 | each=90
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 bagel | 3671 | ml=0.3
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 english muffin | 3900
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 croissant|crescent roll dough|crescent dough|crescent roll | 3882
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 brioche|challah|egg bread | 3695 | ml=0.15 each=70
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 bun$|slider bun|hamburger bun|dog bun|hot dog bun|kaiser|dinner roll|sweet roll|hawaiian roll|sub roll|hoagie|ciabatta|bolillo | 3985
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 rye bread|pumpernickel | 4065
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 crouton | 4063 | ml=0.12
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 sandwich bread|white bread|soft white bread|whole wheat bread|whole-wheat bread|multigrain bread | 4066 | ml=0.15 each=28
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 baguette|french bread|sourdough|crusty bread|italian loaf|italian bread|day-old bread|bread$|bread slice|toast$ | 4063 | ml=0.15 each=60
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 pizza dough|pizza crust|naan dough | 3700
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 puff pastry | 3973
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 kataifi|phyllo|filo | 3974
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 empanada disc|empanada dough round|empanada round | 3970 | each=40
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 pie crust|pie dough|pie shell|tart shell|pastry dough | 3970 | each=270
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 granola | 1222
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 rice cereal|crispy rice|crisp rice|rice krispie | 1265
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 corn flakes|cornflakes|cornflake crumb|corn flake crumb | 1242
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 pretzel | 4394 | ml=0.25 each=10
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 cracker|saltine|crispbread|oatcake|papdi|flat puri|puri for | 3862 | ml=0.3 each=4
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 falafel | 3339 | each=17
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 popcorn|makhana|fox nut | 4110
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 rice flour|mochiko|joshinko|shiratamako|glutinous rice flour|sweet rice flour | 6192 | ml=0.63
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 // Sugars and sweet things
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 brown sugar|piloncillo|jaggery|panela|demerara|turbinado|coconut sugar|palm sugar | 4317
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 icing sugar|powdered sugar|confectioners | 4319
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 sugar for the soaking syrup | 4318 | use=0.5
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 cinnamon sugar|^sugar$|granulated sugar|white sugar|caster sugar|superfine|sugar for |fine sugar|^sugar \(|^sugar or|cane sugar|coarse sugar|pearl sugar|sanding sugar|cinnamon sugar | 4318
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 maple syrup|^maple$|pure maple | 4326
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ^honey|runny honey|liquid honey|raw honey | 4294
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 corn syrup|golden syrup|glucose | 4323
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 molasses|browning|date syrup|silan | 4299
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 agave|simple syrup | 4323
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 jam|preserve|marmalade|jelly | 4295
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 cocoa powder|cocoa$|cacao powder | 4223
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 chocolate baton|bar piece | 501893 | each=5
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 dark chocolate|bittersweet|70% | 501893 | ml=0.6
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 chocolate kiss|hershey | 4373 | each=4.5
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 m&m|candy-coated chocolate|smarties|mini egg|chocolate egg | 4373 | each=3
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 chocolate chip cookie|chocolate-chip cookie | 3813 | each=16
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 mars bar|caramel bar|candy bar | 4373 | each=52
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 butterscotch chip|semi-sweet|semisweet|chocolate chip|milk chocolate|white chocolate|chocolate$|baking chocolate|chocolate bar|melting wafer|candy melt|white baking chip|baking chip|chocolate mint candy|chocolate mint candies|mint chocolate candy | 4373
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 marshmallow | 4183
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 coconut flour | 2560 | use=0.6
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 young coconut|coconut meat | 2560 | use=0.3
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 sweetened shredded coconut|unsweetened dried coconut|dried coconut|sweetened coconut|flaked coconut|coconut flake|shredded coconut|shaved coconut|desiccated coconut|toasted coconut | 2560
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 // Salt counts toward sodium (salt "to taste" can't be measured, so it isn't)
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ^salt$|kosher salt|sea salt|flaky salt|table salt|coarse salt|^salt \( | 214
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 // Herbs, spices and leaveners: too little to count
-\b(cumin|coriander|paprika|turmeric|cinnamon|nutmeg|clove$|cloves$|whole clove|allspice|cardamom|oregano|thyme|^fresh basil|^basil|basil leaf|thai basil|rosemary|sage|^fresh dill|^dill$|dill weed|parsley|cilantro|^fresh mint|mint leaf|mint sprig|pickling spice|^mint$|dried mint|achiote|annatto|olive brine|pickle brine|arbol|guajillo|ancho chile|dried chile|shiso|green chutney|mint chutney|sofrito|recaito|fenugreek leaf|kasuri methi|chive|tarragon|bay leaf|curry leaf|curry powder|chili powder|cayenne|pepper flake|chili flake|black pepper|white pepper|peppercorn|garam masala|dabeli masala|chaat masala|pav bhaji masala|five-spice|seasoning|everything bagel|za'atar|sumac|saffron|vanilla extract|vanilla bean|vanilla paste|almond extract|peppermint extract|maple extract|rum extract|coconut extract|extract$|baking powder|baking soda|cream of tartar|yeast|gelatin|agar|celery salt|msg|bouillon|food colou?ring|sprinkle|nonpareil|lemongrass|galangal|lime leaf|star anise|fennel seed|mustard seed|cumin seed|caraway|celery seed|anise|^fresh ginger|ginger$|ground ginger|garlic powder|onion powder|berbere|ras el hanout|herbes|lemon zest|lime zest|orange zest|zest$|cinnamon stick|whole spice|epazote|pandan|kombu|wakame|bonito|nori|liquid smoke|rose water|orange blossom|vinegar|lemon peel|orange peel|tajín|tajin)\b | 0
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
+\b(cumin|coriander|paprika|turmeric|cinnamon|nutmeg|clove$|cloves$|whole clove|allspice|cardamom|oregano|thyme|^fresh basil|^basil|basil leaf|thai basil|rosemary|sage|^fresh dill|^dill$|dill weed|parsley|cilantro|^fresh mint|mint leaf|mint sprig|pickling spice|^mint$|dried mint|italian herb|italian seasoning|herbes de provence|banana leaves|banana leaf|corn husks|corn husk|parchment|achiote|annatto|olive brine|pickle brine|arbol|guajillo|ancho chile|dried chile|shiso|green chutney|mint chutney|sofrito|recaito|fenugreek leaf|kasuri methi|chive|tarragon|bay leaf|curry leaf|curry powder|chili powder|cayenne|pepper flake|chili flake|black pepper|white pepper|peppercorn|garam masala|dabeli masala|chaat masala|pav bhaji masala|five-spice|seasoning|everything bagel|za'atar|sumac|saffron|vanilla extract|vanilla bean|vanilla paste|almond extract|peppermint extract|maple extract|rum extract|coconut extract|extract$|baking powder|baking soda|cream of tartar|yeast|gelatin|agar|celery salt|msg|bouillon|food colou?ring|sprinkle|nonpareil|lemongrass|galangal|lime leaf|star anise|fennel seed|mustard seed|cumin seed|caraway|celery seed|anise|^fresh ginger|ginger$|ground ginger|garlic powder|onion powder|berbere|ras el hanout|herbes|lemon zest|lime zest|orange zest|zest$|cinnamon stick|whole spice|epazote|pandan|kombu|wakame|bonito|nori|liquid smoke|rose water|orange blossom|vinegar|lemon peel|orange peel|tajín|tajin)\b | 0
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 // Nuts and seeds
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 natural peanut butter|peanut butter|smooth peanut butter | 3399
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 almond butter|cashew butter|sunflower seed butter | 2548
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 tahini|sesame paste | 2593
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ^almond|sliced almond|slivered almond | 2534 | each=1.2
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 cashew | 2546 | each=1.5
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 pecan | 2582 | each=2
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 walnut | 2590
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 pistachio | 2588 | each=0.7
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 peanut | 3362
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 pine nut|hazelnut|macadamia | 2582
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 sesame seed|poppy seed | 2521
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 pumpkin seed|pepita | 2516
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 sunflower seed | 2526 | ml=0.59
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 chia seed|^chia | 2511
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 flaxseed|ground flax|flax seed | 4528
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 hemp heart|hemp seed | 2526 | ml=0.59
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 // Beans, lentils, soy
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ^chickpea|garbanzo | 3279 | can=0.95
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 black bean | 502451 | can=0.95
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 kidney bean | 502279 | can=0.6
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 pinto bean | 3270 | can=0.6
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 navy bean|white bean|cannellini|great northern|white kidney | 3276 | can=0.95
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 black-eyed pea|cowpea | 3284 | can=0.95
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 refried bean | 3314 | can=1.05
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 sprouted|moong sprout|mung sprout|bean sprout | 2008
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 lentil|urad dal|chana dal|toor dal|moong dal|mung bean|moong bean|^dal$ | 3392 | can=0.6 canid=3393
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 dried adzuki|adzuki bean|azuki bean|dried red bean | 3392
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 roasted soybean powder|kinako|soy flour | 3392 | use=1.3
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 papad|papadum|poppadom | 3392 | each=13
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 edamame | 6217
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 extra-firm tofu|firm tofu|^tofu|medium tofu | 3418
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 silken tofu|soft tofu | 4911
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 tempeh | 3321
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 hummus | 4870
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 // Meat
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 lean ground beef|extra-lean ground beef|ground beef|ground sirloin | 2683
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ground chuck | 2690
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 flank steak|skirt steak|flank or skirt | 6022
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ribeye|rib-eye|rib eye|prime rib|beef rib | 6066 | each=300
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 short rib|galbi | 502592 | use=0.8
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 montreal smoked meat|smoked meat|pastrami | 2790
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 brisket|corned beef | 2789
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 roast beef | 6062
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 pulled pork|roast pork|char siu|chinese bbq pork|chinese barbecue pork | 1974
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 striploin|strip loin|new york|sirloin|porterhouse|t-bone|tenderloin steak|beef tenderloin|filet mignon|picanha|steak | 6107 | each=300
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 beef chuck|chuck roast|stewing beef|stew beef|beef shank|beef stew|^beef | 5945
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 veal | 3509 | each=120
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 venison|game meat | 3579
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 pork rind|chicharr | 1936
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ground pork|pork mince | 6121
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 pork tenderloin | 1931
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 pork belly | 1813
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 pork shoulder|pork butt|boston butt|carnitas | 1813
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 back rib|spare rib|pork rib|^ribs | 1893
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 pork chop|pork loin|pork cutlet|^pork | 1777
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 peameal|back bacon|canadian bacon | 1981
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 bacon|pancetta|guanciale | 1936 | use=0.6 each=25
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 prosciutto|serrano | 501502
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ham|capicola|capocollo | 1148
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 salami|soppressata|chorizo, cured|cured chorizo | 1200
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 pepperoni | 1200
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 breakfast sausage | 1152 | each=25
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 italian sausage|sausage meat|pork sausage|fresh chorizo|chorizo|sausage$|sausages | 1152 | each=90
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 kielbasa|smoked sausage|andouille|polish sausage|chouriço | 502375
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 hot dog|wiener|frankfurter|cocktail sausage|^dog$ | 1185
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 chicken thighs and drumstick|chicken drumsticks and thigh|chicken piece|bone-in chicken|whole chicken|chicken legs?$ | 560 | each=1000
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 chicken thigh | 853
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 chicken wing|chicken drumette|drumette | 626
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 chicken drumstick | 844
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 chicken breast|chicken tender|chicken cutlet|chicken supreme | 841 | each=200
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 cooked chicken|rotisserie chicken|shredded chicken|leftover chicken | 919
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ground chicken | 918
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ground turkey | 815
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 sliced roast turkey|deli turkey|turkey breast slice|smoked turkey|sliced turkey | 1172
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 whole turkey|turkey leg|turkey thigh|cooked turkey|^turkey | 688
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ground lamb | 3639
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 lamb chop|rack of lamb|racks of lamb|lamb rib | 3451 | each=60
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 lamb leg|lamb shoulder|leg of lamb|lamb shank|^lamb | 3432
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 duck | 662 | each=150 use=0.7
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 // Fish and seafood
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 smoked salmon|lox | 3050
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 salmon | 3182 | each=150
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 arctic char|trout | 3186 | each=150
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 \bcod\b|haddock|pollock|white fish|whitefish|walleye|pickerel|\bsole\b|flounder|\bhake\b|basa|tilapia|snapper|sea bass|halibut|swordfish|catfish|\bperch\b|\bpike\b | 3194 | each=150
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 tuna steak|sushi-grade tuna|ahi | 3079
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ^tuna|canned tuna|tuna in | 3081 | each=120
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 anchov | 3021 | each=4
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 sardine|mackerel | 3021 | each=25
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 shrimp|prawn | 3211
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 scallop | 3213
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 mussel | 3115
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 clam | 3109
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 crab|imitation crab|surimi | 3098
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 lobster | 3210 | each=150
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 squid|calamari | 3125
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 octop | 3117
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 // Vegetables
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 green onion|scallion|spring onion | 2144
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 red onion|yellow onion|white onion|sweet onion|^onion|pearl onion|cipollini | 2401
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 shallot | 2326 | each=30
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 leek | 2396
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 garlic | 2394 | each=45
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 yukon gold|lotus root|russet|baby potato|baby gold potato|gold potato|red potato|new potato|fingerling|yellow-fleshed potato|yellow potato|^potato|hash brown|tater tot|frozen fry|fries | 2505
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 sweet potato|yam | 2240
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 cherry tomato|grape tomato | 2460 | each=17
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 plum tomato|roma tomato|^tomato$|^tomatoes|ripe tomato|heirloom tomato|beefsteak | 2460 | each=120
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 crushed tomato|diced tomato|whole tomato|canned tomato|tomato passata|passata|stewed tomato|fire-roasted tomato|tomatoes with green chil | 4736 | can=1
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 tomato paste | 2258
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 tomato purée|tomato puree | 2259
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 tomato sauce|pizza sauce|marinara|pasta sauce|spaghetti sauce|tomato-basil sauce | 4735
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 salsa|pico de gallo | 1025
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 sun-dried tomato | 2260
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 carrot | 2380
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 celery | 2386
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 mini sweet pepper | 2484 | each=35
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 red bell pepper|yellow bell pepper|orange bell pepper|sweet pepper|roasted red pepper|piquillo pepper|pimento|pimiento | 2484 | each=120
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 green bell pepper|bell pepper|green pepper|padr[oó]n pepper|shishito|red pepper$|^pepper$|poblano|anaheim|cubanelle | 2413 | each=120
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 tomatillo | 2255 | each=35
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 chily|hot chil|jalapeño|jalapeno|serrano|thai chil|bird's eye|green chil|red chil|chili pepper|hot pepper|fresno|habanero|scotch bonnet|shishito | 4860
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 zucchini|courgette|yellow squash|summer squash | 2225
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 pumpkin purée|pumpkin puree|canned pumpkin | 2192 | can=1.05
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 delicata | 2451 | each=450
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 butternut|acorn squash|squash|pumpkin | 2451 | each=1000
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 eggplant|aubergine | 2088 | each=450
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 cucumber|kirby | 2363
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 broccolini|broccoli|rapini|chinese broccoli|gai lan | 2374 | each=350
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 cauliflower | 2385 | each=600
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 brussels sprout | 2378
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 red cabbage | 2034 | each=800
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 napa|savoy|green cabbage|cabbage|coleslaw mix|slaw mix|sauerkraut | 2361 | each=900
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 bok choy|pak choi | 2038 | each=90
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 baby spinach|spinach | 2213
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 kale|collard|swiss chard|chard|mustard green | 2395 | each=200
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 arugula|rocket | 2352
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 romaine heart | 2116 | each=250
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 romaine lettuce$|head of lettuce | 2116 | each=500
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 lettuce leaf|romaine leaf|lettuce leaves | 2116 | each=10
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 iceberg|butter lettuce | 2398 | each=400
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 romaine|lettuce|mixed green|spring mix|salad green|mesclun|endive|radicchio|watercress | 2116
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 green bean|string bean|snap bean|haricot | 2370
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 snow pea|snap pea|sugar snap | 2146
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 frozen peas and carrot|peas and carrot|mixed vegetable|frozen vegetable|stir-fry vegetable | 2155
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 split pea | 3392
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 pea$|^peas|green pea|frozen pea | 2151
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 corn on the cob|corn kernel|^corn$|sweet corn|frozen corn|whole kernel corn|canned corn|creamed corn|cream-style corn|hominy | 2391 | each=90
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 asparagus | 1990
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 beet | 2500
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 parsnip | 2406
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 rutabaga|turnip|celeriac|celery root | 2444 | each=600
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 radish|daikon | 2196
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 portobello | 4973 | each=80
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 mushroom|cremini|shiitake|oyster mushroom|enoki|chanterelle|porcini|morel | 4974 | each=18
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 bean sprout|bamboo shoot|sprouted|moong sprout|mung sprout | 2008
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 avocado|guacamole | 1511
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 okra | 2370
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 artichoke | 2370 | each=20
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 jackfruit | 2225
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 olive$|kalamata|green olive|black olive | 1613
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 dill pickle|pickle|gherkin|cornichon|relish | 2495
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 kimchi | 2361
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 // Fruit
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 apple$|^apple|honeycrisp|granny smith|gala|fuji|mcintosh | 1696
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 pear | 1731
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 peach|nectarine | 1728
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 plum$|^plum | 1728
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 mango | 1603
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 pineapple wedge|pineapple slice|pineapple ring|pineapple spear | 1734 | each=30
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 fruit cocktail|canned mixed fruit | 1734 | can=0.6 use=1.2
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 pineapple | 1734 | each=900
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 orange$|mandarin|clementine|^orange|tangerine | 1616
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 grapefruit | 1562
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 plantain | 1704 | each=250
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 banana | 1704 | each=118
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 strawberr | 1749
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 blueberr|saskatoon|wild blueberr | 1705
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 raspberr | 1747
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 cranberry sauce | 1539
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 cranberries, dried|dried cranberr|craisin | 5390
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 cranberr | 1538
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 blackberr|mixed berr|berry|berries | 1515
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 cherr | 1531 | each=8
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 raisin|currant|sultana|mixed dried fruit|dried fruit|dried apricot|dried fig|prune | 1745 | each=0.5
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 medjool|date paste|date$|dates|pitted date | 5401 | ml=0.6
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 watermelon wedge|melon wedge|watermelon slice|watermelon cube | 1691 | each=80
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 watermelon|cantaloupe|honeydew|melon | 1691 | each=2000
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 rhubarb | 1748
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ^lemon juice|lemon juice | 1589
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ^lime juice|lime juice | 1594
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ^lemon|meyer lemon | 1587 | each=60
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ^lime | 1593 | each=45
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 kiwi|passion fruit|fig|pomegranate|papaya|lychee|grape | 1696
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 // Sauces and condiments
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ranch|thousand island|caesar dressing|creamy dressing|blue cheese dressing | 5330
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 tartar sauce | 531
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 mayonnaise|mayo$|japanese mayo|aioli | 531
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ketchup|catsup | 2494
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 bbq sauce|barbecue sauce | 1017
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 hoisin | 4729
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 oyster sauce | 4730
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 oyster | 3109 | each=15
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 fish sauce | 4731
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 soy sauce|tamari|coconut aminos|shoyu | 3329
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 teriyaki | 997
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 worcestershire | 1133
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 mustard|dijon | 4970
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 sweet chili sauce|chili sauce|sriracha|hot sauce|pepper sauce|wing sauce|buffalo sauce|gochujang|pepper paste|harissa|ajvar|sambal|chili garlic | 5364
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 enchilada sauce | 4735
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 soft caramel|caramel candy|caramels | 4143 | each=10
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 tea biscuit|marie biscuit|arrowroot biscuit|arrowroot cookie | 3803 | each=7
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 chicken liver | 5335
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 brandy|whisky|cognac | 0
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 green tomato | 2255
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 poha|flattened rice | 4476
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 seaweed sheet|nori sheet|roasted seaweed|seaweed flake|gim jaban|furikake|^nori | 2499 | each=3
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 gummy worm|gummy bear|gummies | 4174 | each=4
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 applesauce | 1700
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 chocolate syrup|fudge sauce|chocolate sauce | 2866
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 matcha|hojicha | 2910
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 jicama | 2285 | each=400
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 canned chili|chili with bean|chili con carne | 4963
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 amaretti | 3822 | each=8
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 rye flour | 4430
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 guava | 1578 | each=55
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 sugar cane|sugarcane | 0
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 // Backlog: ingredients that left 47 dishes without estimates
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 dolmade|stuffed grape lea | 4855 | each=35
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 wheat bran | 1431
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 tzatziki | 502163
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 bruschetta topping | 2460
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 toffee bit | 6233
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 red bean paste|sweet bean paste | 3243 | use=0.6
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 sweetened red beans|red beans in syrup|ube halaya|ube jam|macapuno | 3243 | use=0.8
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 nata de coco|coconut gel | 4323 | use=0.3
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 meringue nest | 4318 | each=15
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 wheat squares cereal|shreddies | 1279
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 shirataki | 0
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 seven-layer dip | 3314
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 seitan | 501814 | use=0.5
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 corn square cereal|rice or corn square | 1242
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 cannoli shell | 3968 | each=20
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 queso dip | 101
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 puffed wheat | 1278
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 mincemeat | 3960
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 pigs in a blanket | 1147 | each=20
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 pancit canton | 4512
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 pancake batter | 3931 | use=0.5
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 tapenade | 1613
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 mortadella | 502380
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 mixed nut | 2577
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 sub sandwich|mini sub | 4650 | each=120
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 mashed potato|cooked potato | 2169
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 laksa paste|curry paste|aj[ií] amarillo paste|aj[ií] panca paste|aj[ií] paste | 183 | use=0.5
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ^kaya | 502015
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 granulated sweetener | 0
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 giardiniera | 2337
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 lima bean | 2004
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 meatball | 5541 | each=30
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 acai | 1705
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ^frosting|^icing$|store-bought frosting | 4318 | use=0.8
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 tofu puff | 501799 | each=10
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 french fr | 2505
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 fava bean | 2023
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 farro | 4441
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 eggnog | 55
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 dulce de leche | 502015
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 dried (kashmiri|guajillo|ancho)|guajillo|ancho chil | 177 | each=5
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 crispy fried onion | 2403
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 corn flake | 1242
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 cooked risotto | 4477
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 chocolate shaving | 4373
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 chocolate pudding | 4189
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 protein powder | 502447
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 chipotle | 5364 | each=10
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 o cereal|cheerios | 1291
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 candy cane | 4175 | each=12
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 calamansi | 1587 | each=10
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 black pudding | 1178 | each=40
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 biscuit or baking mix|baking mix | 3931
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 balsamic glaze | 6196
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 baked vanilla or chocolate cake | 3793
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 baked bean | 3247
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 baba ghanoush | 2088 | use=1.3
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 açaí|acai purée|acai puree | 1705 | each=100
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 dragon fruit|pitaya | 1585
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 caramel sauce|caramel topping|salted caramel sauce|dulce caramel | 4143 | use=0.8
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 roasted barley tea|barley tea grain|chrysanthemum flower|dried hawthorn|smoked plum|wumei | 0
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ice-cold water|cold water|tap water|cooking liquid|bean liquid|aquafaba|liquid from the chickpea can|chickpea liquid|aquafaba|lukewarm water|warm water|hot water|water for|aniseed|anise seed | 0
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 lemonade concentrate|limeade concentrate | 2892
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 chocolate cake mix|devil's food cake mix | 3757
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 wafer paper|rice paper sheet | 0
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 water chestnut | 2275 | each=12
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 grated coconut|fresh coconut|frozen grated coconut | 2558 | ml=0.45
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 chocolate malt ball|malt ball|malted milk ball | 4373 | each=3
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 malted milk powder|malt powder | 2898
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 rock sugar | 4318
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 elderflower cordial|elderflower syrup | 4318 | use=0.6
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 starchy potato | 2505
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 butterscotch sauce|butterscotch topping | 4143 | use=0.8
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 filtered water|cold filtered water | 0
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 orgeat | 4318 | use=0.8
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 blue cura[cç]ao|flavoured syrup|flavored syrup | 4318 | use=0.8
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 cream of coconut | 2564
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 tonkatsu sauce|okonomiyaki sauce | 1133 | use=1.6
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 fine sev|thin sev|nylon sev|^sev$|boondi | 4886 | use=1.4
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 yuca|cassava|manioc | 2045 | each=500
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 veggie stick|vegetable stick|crudit | 2380 | use=0.6
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 gochugaru|korean chili flake | 177
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 dried kelp|kelp | 0
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 fish cake|eomuk|odeng | 3074 | each=40
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 yellow cake mix|white cake mix|vanilla cake mix|cake mix | 3750
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 powdered milk|milk powder|dry milk | 66
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 dried purple corn|dried sorrel|sorrel (hibiscus)|dried hibiscus|hibiscus flower | 0
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 marzipan|almond paste | 2540
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 candied mixed peel|candied peel|candied orange peel|candied citrus | 4397
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 baking spray|cooking spray|nonstick spray | 0
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 soft butter|softened butter|melted butter | 118
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 wheat germ | 1223
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 cookie butter|speculoos spread|biscoff spread | 3826 | use=1.1
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 apricot | 1498 | each=35
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 cocoa mix|hot chocolate mix|hot cocoa mix | 2869
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 instant (french )?vanilla pudding mix|pudding mix|instant pudding | 4419 | use=1.1
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 milk of choice|milk or non-dairy | 61
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 margarine|vegan butter|plant butter|dairy-free butter | 118
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 khoya|mawa|khoa | 66 | use=0.6
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 persimmon | 1653 | each=170
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 quince | 1675 | each=250
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 lavender | 0
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 shortbread|lady finger | 3803 | each=12
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 maple cream cookie|maple leaf cookie|sandwich cookie | 3819 | each=15
+puri shell|pani puri|golgappa|papdi | 4112 | each=4
 pesto | 40 | use=1.2
+puri shell|pani puri|golgappa|papdi | 4112 | each=4

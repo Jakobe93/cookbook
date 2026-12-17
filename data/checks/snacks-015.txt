@@ -250,3 +250,101 @@ src Inspired Taste | https://inspiredtaste.net/2674/shrimp-salad-on-endive-appet
 src Recipe Girl | https://recipegirl.com/endive-with-shrimp-salad
 ok  Base follows Inspired Taste (1 lb shrimp roasted at 400°F with 2 tbsp olive oil, 1/2 tsp salt and 1/8 tsp pepper for 5 to 10 minutes until pink, 2 tbsp lime juice, a dressing of 1/2 cup sour cream, 2 tbsp mayonnaise, lime zest and 1 tbsp juice, 1 tbsp tarragon, 2 tsp mint and 3 tbsp parsley, over 3 endive); Recipe Girl uses about 8 oz finely chopped cooked shrimp for 20 leaves and also keeps the mixture a day ahead
 fix Inspired Taste says to toss the warm shrimp straight into the dressing; the shrimp are cooled for 10 minutes first so the sour cream dressing stays cold, and the roasting is stated as until pink and opaque (74°C, Health Canada's temperature for shellfish).
+
+# pani-puri-golgappa
+src My Food Story | https://myfoodstory.com/easy-pani-puri-recipe/
+src Veg Recipes of India | https://www.vegrecipesofindia.com/pani-puri-recipe-mumbai-pani-puri-recipe/
+ok  Pani and potato filling follow Veg Recipes of India (4 servings, 24 to 30 puris; 1/2 cup mint, 1 cup cilantro, 1 inch ginger, 2 to 3 green chilies, 1 tbsp tamarind, 3 1/2 to 4 tbsp jaggery, 1 tsp each roasted cumin and chaat masala in the pani, the same two spices in the filling, 1/3 cup water to blend, 1/2 cup to rinse, 1/2 to 3/4 cup more); I used 1/2 cup more water plus a little extra to total 1 1/2 cups. My Food Story makes a similar mint-cilantro pani with tamarind or raw mango, black salt and a pinch of sugar, strained, with potato and chickpea filling and optional boondi
+fix  Shells are bought ready-made: Veg Recipes of India uses ready-made puris and My Food Story's homemade shells are fried with no oil temperature given. Potatoes are boiled on the stove instead of on a trivet in an Instant Pot. Black salt and boondi are optional
+
+# dahi-puri
+src Veg Recipes of India | https://www.vegrecipesofindia.com/dahi-sev-batata-puri-recipe-mumbai-dahi-sev-batata-puri
+src Cook With Manali | https://www.cookwithmanali.com/dahi-puri/
+ok  Follows Veg Recipes of India (24 to 30 puris, 2 to 3 potatoes, 1 small onion and tomato, 1/2 to 3/4 cup yogurt, 1/2 cup each green and tamarind chutney, sev, chaat masala, roasted cumin, black salt), with chutneys scaled to 1/3 cup each; Cook With Manali uses 15 to 20 puris, 1/2 cup potato, 1/4 cup of each chutney and thins the yogurt with water and sugar
+ok  Yogurt is whisked with a little water but no sugar, as Veg Recipes of India says the sweet chutney provides the sugar; Cook With Manali adds 2 tsp sugar per 1 1/2 cups. Shells and both chutneys are bought ready-made (both sources assume ready-made or separately made puris and chutneys)
+
+# ragda-pattice-potato-patties-with-white-pea-curry
+src Veg Recipes of India | https://www.vegrecipesofindia.com/ragda-patties-recipe/
+src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/ragda-patties/
+ok  Ragda follows Veg Recipes of India (1 cup white peas, 2 cups water, 1/4 tsp turmeric, 1/2 tsp chili powder, asafoetida, 1 tbsp oil, then mashed and simmered to thicken) and patties use its 1/4 cup breadcrumbs and shallow frying in 3 to 4 tbsp oil; Indian Healthy Recipes uses 1 cup peas with 2 3/4 to 3 cups water, 500 g potatoes, ginger, green chili, chaat masala, 8 patties, 2 tbsp oil and the same toppings
+ok  Sources disagree on pressure time: Veg Recipes of India says 30 minutes with 2 cups water (potatoes on a trivet) and Indian Healthy Recipes says 11 minutes with about 3 cups; I used 20 minutes with 2 1/2 cups plus a 10-minute natural release and a "cook 10 more minutes if hard" check
+fix  Potatoes are boiled separately on the stove instead of steamed on a trivet over the peas. The 175°C (350°F) shallow-frying oil temperature is mine; neither source gives one. Chutneys are bought ready-made or made ahead. Optional yogurt and pomegranate are left out
+
+# chicken-kathi-roll-bites
+src Spice Cravings | https://spicecravings.com/chicken-kathi-roll
+src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/chicken-kathi-roll
+ok  Follows Spice Cravings (1 lb chicken, 2 tbsp yogurt, 2 tsp each ginger and garlic, 1 tsp salt, 1/4 tsp turmeric, 1 tsp chili powder, 1 tbsp lime juice, red and green pepper and onion, 1/2 cup cilantro, 1 tbsp beaten egg per wrap, small tortillas, onion relish). Indian Healthy Recipes uses 300 g chicken with 2 tbsp yogurt, 3/4 tsp garam masala, 1 tsp fenugreek leaves, egg wrap and a lemon-onion topping, and bakes no tortillas but parottas
+ok  Spice Cravings uses 2 tsp garam masala and 1 tbsp fenugreek leaves per pound and Indian Healthy Recipes about 1 tsp and 1 1/2 tsp for the same weight, so I used the middle: 1 1/2 tsp garam masala and 2 tsp fenugreek leaves
+fix  Spice Cravings gives no chicken temperature (cook until done) so I added 74°C (165°F), which Indian Healthy Recipes also uses and is Health Canada's temperature for poultry. Egg layer cooked until fully set. Each roll is cut in half for snack-size bites
+
+# martabak-telur-indonesian-savoury-stuffed-pancakes
+src Taras Multicultural Table | https://tarasmulticulturaltable.com/martabak-javanese-beef-rolls/
+src Chocolates and Chai | https://www.chocolatesandchai.com/martabak-telur/
+ok  Follows Taras Multicultural Table at half size (1 lb beef, 6 eggs, 1 1/2 tbsp curry powder, 1 large onion, 4 garlic cloves, 4 green onions, 1/4 cup filling per pancake, cornstarch seal, vinegar sauce) so 225 g beef and 3 eggs make 6 snack-size pancakes; Chocolates and Chai uses curried minced chicken with 2 eggs and a homemade stretched dough, pan-frying 3 to 4 minutes per side
+fix  Taras gives no frying times or temperature, so 4 minutes per side comes from Chocolates and Chai (3 to 4), and I added a 74°C (165°F) check so the stirred-in egg is fully cooked; the beef is cooked to 71°C first. Spring roll wrappers are single-layered as in Taras (20 wrappers for 12 to 15 pancakes), so a few may tear: I kept two spares. Cucumber and carrot in the sauce are left out
+
+# cireng-indonesian-fried-tapioca-discs
+src Ketchup with Linda | https://ketchupwithlinda.com/rujak-cireng-fried-tapioca-flour/
+src Halodoc | https://www.halodoc.com/artikel/praktis-dan-simpel-ini-resep-membuat-cireng-yang-kriuk-dan-empuk
+ok  Dough follows Ketchup with Linda (1 1/2 cups tapioca starch, 3 garlic cloves, 2 green onions, 3/4 cup water, cooked over medium heat until thick, shaped while warm); Halodoc uses 200 g tapioca with 2 tbsp wheat flour and 200 ml boiling water, which is about the same ratio. Dipping sauce is Linda's rujak sauce (300 g palm sugar, 3 to 5 Thai chilies, 1 tbsp tamarind paste, 2 tbsp water) cut to about a third
+fix  Linda's chicken seasoning powder is left out; I used salt and white pepper as Halodoc does. Neither source gives frying times or an oil temperature (Halodoc says low-medium heat, not high), so 170°C and 3 to 4 minutes come from me. For the freezer, shape the discs, dust with starch and freeze them uncooked (Linda says up to 6 months); fry from frozen
+
+# otak-otak-grilled-fish-cakes-in-banana-leaf
+src What To Cook Today | https://whattocooktoday.com/otak-otak-grilled-fish-cake-in-banana-leaves.html
+src Nyonya Cooking | https://www.nyonyacooking.com/recipes/otak-otak-grilled-fish-cake~x2UKegZg
+ok  Follows What To Cook Today at half size (1 1/2 lb mackerel, 5 shallots, 3 garlic cloves, 5 tbsp cornstarch, 1/2 cup coconut cream, 1 egg white, 1 tsp salt, 1/2 tsp white pepper, 1 tbsp sugar, 3 spring onions; 1 to 2 heaping tbsp per leaf, grilled 4 to 5 minutes per side on low-medium; tamarind peanut sauce with 1 cup peanuts, 3 tbsp tamarind, 2 to 3 chilies, 1 tbsp sugar, 1/2 lime). Nyonya Cooking uses 150 g fish, a cooked lemongrass-galangal-chili paste, 40 g paste per leaf and bakes at 200°C for 7 minutes, flips and bakes 7 to 8 more
+fix  Baking at 200°C (about 8 minutes per side) is from Nyonya Cooking; What To Cook Today only grills. Neither gives a fish temperature, so I added 70°C (158°F), Health Canada's temperature for fish. Egg white goes in the paste so it is cooked through to the same temperature. Mine is a firmer cake than Nyonya's soft, custard-like version. Unsure of exact packet count and bake time for 50 g packets
+
+# risoles-indonesian-chicken-ragout-rolls
+src What To Cook Today | https://whattocooktoday.com/risoles-rissoles.html
+src Food.com | https://www.food.com/recipe/risoles-indonesian-style-of-rissole-366534
+ok  Follows What To Cook Today at half size (20 pieces to 10: 250 g flour, 550 g water, 1 egg, 40 g condensed milk, 500 g chicken, 150 g carrots, 300 ml broth, 40 g milk powder, 3 tbsp sugar, 2 tbsp flour; flour and cornstarch coating batter; breadcrumbs; flour paste seal; 50 ml per crepe). Food.com uses a thicker 150 g flour, 1 egg and 200 ml milk batter, ragout of minced meat, carrots, potato and celery thickened with a flour slurry, egg and breadcrumb coating, and deep frying on low heat
+fix  What To Cook Today lists 1/2 tbsp salt in the batter (for 250 g flour), which I read as too high, so I used 1/4 tsp for the half batch; the page also gives no chicken temperature (steamed until cooked) so I poached it to 74°C (165°F). The 170°C (340°F) oil temperature is mine: it only says medium heat, with a skewer bubble test. Salt total 3/4 tsp as 1/4 tsp batter and 1/2 tsp filling. Flour listed as 150 g total: 125 g in the batter and about 25 g for the filling, coating and seal. Sources unclear whether the 50 ml crepes yield exactly 10
+
+# mushroom-and-gruyere-puff-pastry-tartlets
+src The Mom 100 | https://themom100.com/recipe/mushroom-puff-pastry-tartlets/
+src Brown Eyed Baker | https://www.browneyedbaker.com/caramelized-onion-mushroom-gruyere-tartlets/
+ok  Amounts, 24 squares, 220°C (425°F), 16 to 20 minutes, 30-minute chill and a heaping tablespoon of filling follow The Mom 100 (8 oz mushrooms, 1 cup diced onion, 2 tbsp butter, 1 cup Gruyere, 13.2 oz pastry); Brown Eyed Baker bakes at 204°C (400°F) for 15 to 25 minutes with the same filling idea, so the time sits inside both ranges
+ok  Brown Eyed Baker adds white wine to the pan; it is left out here (neither the base nor the dish needs it). Parsley is listed but unused in The Mom 100's steps, so it is stirred in with the cheese as in Brown Eyed Baker's garnish. Salt and pepper are added by us ("to taste" in both sources)
+
+# pear-and-blue-cheese-puff-pastry-tartlets
+src RecipeTin Eats | https://www.recipetineats.com/caramelized-pears-and-blue-cheese-gorgonzola-tarts/
+src Delicious. magazine | https://www.deliciousmagazine.co.uk/recipes/pear-and-blue-cheese-tarts/
+ok  Pear filling and finishing follow RecipeTin Eats (2 pears, 2 tbsp butter, 1/3 cup brown sugar, 1/3 to 1/2 cup blue cheese, 3 tbsp walnuts, pears cooked about 5 minutes, egg only on the border); cheese is cut to 60 g because the squares are small
+ok  RecipeTin Eats bakes four big squares at 180°C (350°F) for 20 to 25 minutes; Delicious. bakes squares at 200°C (400°F) for 10 to 12 minutes plus 5 minutes filled. Our 16 small squares at 200°C (400°F) for 15 to 18 minutes sits between. Delicious. also adds onion, cream and a salad; those are left out
+
+# sweet-potato-and-goat-cheese-puff-pastry-bites
+src Tasting Table | https://www.tastingtable.com/2323444/sweet-potato-feta-tartlet-bites-recipe/
+src Wedge Co-op | https://wedge.coop/recipe/1101
+ok  Method, 24 rectangles, amounts of sweet potato, maple, nutmeg, yogurt, lemon, sage and hot honey and the 15 to 18 minute bake at 220°C (425°F) follow Tasting Table
+ok  Tasting Table whips feta; goat cheese is swapped in, as in Wedge Co-op's goat cheese version (3.5 oz, about 100 g; we use 115 g to match Tasting Table's 4 oz feta). Wedge Co-op roasts at 190°C (375°F) and bakes about 20 minutes with sour cream under sliced potato; its sage-less parsley butter and pumpkin seeds are not used. Honey is 3 tbsp as printed
+
+# apple-cheddar-puff-pastry-bites
+src New England Today | https://newengland.com/today/food/appetizers/apple-cheddar-and-caramelized-onion-pastry-bites/
+src Cooking with Carlee | https://cookingwithcarlee.com/apple-cheddar-pinwheels-appleweek/comment-page-1/
+ok  Onions, cider, thyme, apple, pastry, 190°C (375°F), 30 to 35 minutes and the diamond shape follow New England Today (3 cups cheddar is about 300 g)
+ok  Cooking with Carlee makes apple, onion and cheddar pinwheels (2 cups cheddar, 30 pinwheels, baked 12 to 14 minutes at 230°C/450°F because they are thin slices); the filling flavours match, and the long bake here suits the open diamonds. Apple cider means plain pressed cider, not hard cider
+
+# cream-cheese-and-pistachio-stuffed-dates
+src Cupcakes & Kale Chips | https://cupcakesandkalechips.com/pistachio-cream-cheese-stuffed-dates/
+src Sam Does Her Best | https://samdoesherbest.com/stuffed-dates/
+ok  12 dates, 6 tbsp cream cheese (about 90 g), about 36 pistachios, 3-day fridge life and 3-month freeze follow Cupcakes & Kale Chips
+ok  Sam Does Her Best uses 4 oz cream cheese for 12 dates (a heavier fill), 1/4 cup chopped pistachios, honey and flaky salt; we keep the lighter fill and add her honey and salt. Add honey after thawing or just before serving
+
+# prosciutto-wrapped-pears-with-blue-cheese
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/prosciutto-wrapped-pears-22850671
+src Recipe Runner | https://reciperunner.com/prosciutto-wrapped-pears-blue-cheese/
+ok  Two pears wrapped in thin prosciutto and finished with balsamic glaze follow Food Network Kitchen (8 to 10 wedges per half there; we cut 6 so each wedge holds the cheese)
+ok  Recipe Runner adds blue cheese (2 oz, about 60 g) and uses 3 oz (85 g) prosciutto cut in half lengthwise for 24 pieces; we use 100 g because Food Network uses 6 to 8 oz for about 20 slices, so the amount sits between. Prosciutto is a ready-to-eat cured meat and is served uncooked. Lemon juice comes from Recipe Runner's make-ahead note
+
+# christmas-caprese-wreath
+src Cafe Delites | https://cafedelites.com/caprese-christmas-wreath/
+src Well Plated | https://www.wellplated.com/caprese-salad-wreath/
+ok  Tomatoes (12 oz), bocconcini (10 oz), olive oil, dried herbs (3 to 4 tsp), basil and the glaze-in-the-middle idea follow Cafe Delites; glaze is 1/2 cup store-bought for 8 servings (Cafe Delites' 3/4 cup serves 12), and the homemade glaze is skipped
+ok  Well Plated builds the ring on baby arugula (4 oz) and says to serve right away or chill up to 2 hours; arugula is added from there. Dried herbs shown as 1 tbsp (the middle of Cafe Delites' 3 to 4 tsp)
+
+# cranberry-brie-puff-pastry-bites
+src Mel's Kitchen Cafe | https://www.melskitchencafe.com/cranberry-brie-bites/
+src Well Plated | https://www.wellplated.com/brie-bites/
+ok  24 bites from one sheet, 8 oz brie, about 1 tsp cranberry sauce per bite, 190°C (375°F) for 18 to 20 minutes follow Mel's Kitchen Cafe; store-bought sauce is used instead of her homemade one
+ok  Well Plated makes 48 bites from 2 sheets with the same 8 oz brie (so it is thinner there), freezes the brie first, pricks the pastry, and gives 18 to 20 minutes at the same temperature. Her 3-day fridge make-ahead and 2-month freezer note are used for keeps/freezes; Mel's warns assembled bites get soggy, so make-ahead is held to 1 day. Brie is shown as 225 g (Mel's) not Well Plated's thinner pieces

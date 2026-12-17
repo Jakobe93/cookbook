@@ -79,3 +79,19 @@ butterscotch-fudge | Smooth, sweet butterscotch fudge made with marshmallows, bu
 mocha-fudge | A big, rich batch of chocolate fudge with a coffee kick, made on the stove with marshmallow creme for a smooth set.
 
 hardening-chocolate-shell-ice-cream-topping | A two-ingredient chocolate coating that pours like a sauce and sets crisp on cold ice cream. Keep a jar ready for sundaes and dipped cones.
+
+gooseberry-pie | A double-crust pie of tart green gooseberries in a thick, bubbling filling. Serve it with vanilla ice cream or cream to soften the sourness.
+
+chocolate-silk-pie | A mousse-like chocolate filling made with fully cooked eggs and lots of butter, in a crisp pie crust under whipped cream. Rich, so slice it thin.
+
+italian-ricotta-pie | A light, lemony-sweet ricotta pie in a thin almond and graham crust, in the style of the Italian Easter pie. Serve it chilled with warm marmalade or fresh berries.
+
+apricot-squares | Buttery shortbread squares with a layer of apricot jam under a crumbly top. A simple tin bake that keeps well.
+
+cranberry-cheesecake-bars | Layers of shortbread crust, creamy baked cheesecake, tart cranberry filling and an oat crumble. Chill well for clean squares.
+
+vanilla-poached-peaches | Peach halves gently simmered in a vanilla and lemon syrup until tender. Good alone or over yogurt, ice cream or pound cake.
+
+plum-almond-tart | A shortbread-style tart shell with an almond cream filling and rings of sliced plums. Good with cream or vanilla ice cream.
+
+chocolate-hazelnut-tart | A buttery hazelnut crust filled with a smooth set chocolate-hazelnut cream. Serve in small slices; it is very rich.

@@ -249,3 +249,52 @@ src Brown Eyed Baker | https://www.browneyedbaker.com/homemade-magic-shell-recip
 src Jessica Gavin | https://www.jessicagavin.com/how-to-make-magic-shell/
 fix Coconut oil is 1/4 cup per 170 g chocolate. Brown Eyed Baker uses 8 tbsp for 6 oz and Gimme Some Oven (a third check) 2 tbsp for 6 oz; Jessica Gavin uses 1/4 cup for 1 cup chips, which is the middle and sets crisply
 ok  Brown Eyed Baker melts at 50% power and cools before use, as ours does. Jessica Gavin (stays below 38°C, cool about 20 minutes, hardens in 30 to 60 seconds) says store at room temperature for up to 1 month, which I used; Brown Eyed Baker says up to 6 months
+
+# gooseberry-pie
+src Adamant Kitchen | https://adamantkitchen.com/gooseberry-pie
+src Mother Earth News | https://www.motherearthnews.com/real-food/gooseberry-pie-recipe-zmaz02djzgoe/
+ok  Base Adamant Kitchen (from Kate McDermott): 2 1/4 cups flour, 1 cup cold butter, about 1/2 cup ice water, 6 cups (900 g) berries, 1 1/2 cups sugar, 3 tbsp tapioca flour, 1/4 tsp salt, 220°C (425°F) for 20 minutes then 190°C (375°F) for 40-50 minutes, cool about 3 hours
+ok  Mother Earth News uses a little over a quart of berries, only 3/4 cup sugar, 4 1/2 tbsp flour, an 8-inch pie, and 230°C (450°F) then 160°C (325°F); I used 800 g berries and 1 1/4 cups sugar (between the two, leaning sweet because gooseberries are very tart) and kept the base temperatures. Food.com's version (350°F for 30 minutes) is much shorter and was not used
+
+# chocolate-silk-pie
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/chocolate-silk-pie-recipe-2119381.amp
+src Live Well Bake Often | https://www.livewellbakeoften.com/french-silk-pie/
+fix Eggs are cooked to 74°C (165°F), Health Canada's temperature for egg dishes; Food Network does not give a temperature and Live Well Bake Often stops at 71°C (160°F)
+ok  Base Food Network: 4 eggs, 3/4 cup sugar, 2 tbsp water, 10 tbsp butter, 1 cup cream, 3 oz chocolate, chilled 2-3 hours. Live Well Bake Often uses 8 oz chocolate with 1 cup butter and chills 6 hours or more; I used 115 g chocolate and 4 hours as the middle of both. Blind-baked crust (200°C/400°F, 15 + 15-20 min) follows Live Well Bake Often
+
+# italian-ricotta-pie
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/ricotta-pie-recipe
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/4892-italian-ricotta-pie-ricotta-torta
+fix Baked to 74°C (165°F) in the center instead of King Arthur's 71°C (160°F), Health Canada's temperature for egg dishes; this adds a few minutes (50-55 instead of 45-50)
+fix Left out the optional 1/4 cup amaretto liqueur from the King Arthur recipe; the pie works without it
+ok  Base King Arthur: 3 cups (680 g) ricotta, 6 eggs, 1/2 cup sugar, 2 tsp vanilla, 1/3 cup graham crumbs and 1/4 cup almonds crust, 175°C (350°F). America's Test Kitchen uses about 1.36 kg ricotta with 3 eggs and 2 yolks, 1 cup sugar and a much hotter bake (260°C then 165°C) to a 77°C center, so I kept the simpler King Arthur method; the lemon/orange zest and vanilla flavouring in both match. Orange zest is from King Arthur's optional list
+
+# apricot-squares
+src Dinner, then Dessert | https://dinnerthendessert.com/apricot-shortbread-bars/
+src Recipe Girl | https://www.recipegirl.com/apricot-shortbread-bars/
+ok  Base Dinner, then Dessert: 1 cup butter, 1 cup sugar, 2 egg yolks, 1/2 tsp vanilla, 2 cups flour, 1 tsp baking powder, 1/4 tsp salt, 1 1/2 cups jam, 8 x 10 inch dish, 175°C (350°F) for 35-40 minutes
+ok  Recipe Girl uses the same 1 1/2 cups jam and a similar butter-sugar-flour dough (1 1/2 cups butter, 3 1/2 cups flour) in a 9 x 13 pan, but pre-bakes the base 20 minutes at 160°C (325°F) before the jam and crumble and bakes 30 minutes more; I followed the simpler single bake of the base
+
+# cranberry-cheesecake-bars
+src Sugar & Soul | https://www.sugarandsoul.co/wprm_print/cranberry-cheesecake-bars
+src Taste of Home | https://www.tasteofhome.com/recipes/cranberry-cheesecake-bars/
+fix Bake time of 40-45 minutes is my middle; Sugar & Soul says 50-70 minutes and Taste of Home 30-35 minutes. The cheesecake layer has an egg so it is baked until just set in the center
+ok  Base Sugar & Soul: 2 cups cookie crumbs, 16 oz cream cheese, 1/2 cup sugar, 1 egg, 2 cups cranberries cooked with orange juice, brown sugar, spices and cornstarch, oat crumble, 175°C (350°F), cool then chill 4 hours. I used two 250 g blocks of cream cheese for 16 oz and a 23 cm pan for the 9 x 9; Taste of Home uses canned cranberry sauce and a 13 x 9 pan with more crust and oats
+
+# vanilla-poached-peaches
+src Food Network | https://www.foodnetwork.com/recipes/poached-peaches-in-vanilla-syrup-recipe-1911355
+src Not Quite Nigella | https://www.notquitenigella.com/2008/07/26/vanilla-poached-peaches/
+ok  Base Food Network (Michele Urvater): 3 cups water, 1 1/2 cups sugar, vanilla bean, 3 lemon slices for 8 peaches, simmered until tender, syrup reduced by about a third. Not Quite Nigella uses 1 cup each sugar and water for 8 peaches with 1 tsp vanilla and poaches 5 minutes; I used 6 peaches, 1 cup sugar and vanilla extract (instead of a bean) and a 5-10 minute simmer, since the sources give no exact time or ripeness
+ok  Left out the grapes and dried cranberries from the Food Network version to keep the dish simple; no alcohol in either source
+
+# plum-almond-tart
+src Chatelaine | https://chatelaine.com/recipe/world-cuisine-2/almond-and-plum-tart/
+src ITV Lorraine | https://www.itv.com/lorraine/articles/plum-and-almond-tart-frangipane-recipe-james-tanner
+ok  Base Chatelaine: 1 cup flour, 1/2 cup cold butter, 3 tbsp sugar pastry; filling of 1/3 cup butter, 1/2 cup sugar, 1 egg, 1 tsp almond extract, 3/4 cup ground almonds, 1 tbsp flour; 5 plums; 200°C (400°F) for 35-40 minutes in a 23 cm tart pan
+ok  Chatelaine starts the oven at 260°C (500°F) and lowers it when the tart goes in; I used 200°C (400°F) throughout. ITV Lorraine bakes a larger frangipane (125 g each butter, sugar and almonds, 3 eggs) at 180°C (350°F) for about 30 minutes but in a pre-baked shell, which explains the lower temperature; its optional rum was left out
+
+# chocolate-hazelnut-tart
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/chocolate-hazelnut-tart-recipe-1973345.amp
+src The View from Great Island | https://theviewfromgreatisland.com/chocolate-hazelnut-tart/
+ok  Base Food Network Kitchen: hazelnut crust (1/2 cup nuts, 1 cup flour, 6 tbsp butter, 1 egg), 175°C (350°F) blind bake 20 + 15-20 minutes, filling of 2 cups cream, 3/4 cup chocolate-hazelnut spread and 2 tbsp cornstarch boiled 2 minutes, chilled about 1 hour
+ok  The View from Great Island uses an Oreo crust and a ganache of 340 g chocolate chips with 1 1/4 cups cream and ground hazelnuts, chilled at least 3 hours, so it only confirms the 175°C (350°F) crust temperature and that a chocolate-hazelnut tart needs a long chill; I chilled 2 hours as the middle. Its optional Frangelico was not used
