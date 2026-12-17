@@ -37,3 +37,49 @@ beef-kafta-plates | keeps 3 ; freezes ; ahead 1 @1: Mix and shape the kafta and 
 double-decker-special-sauce-burgers | keeps 1 ; ahead 5 @1: Mix the special sauce ; ahead 1: Shape the patties and refrigerate between parchment
 rotisserie-style-chicken-with-dipping-sauce | keeps 3 ; window 8-24h @1: Rub the chicken with the spice mix and refrigerate uncovered
 orange-beef | keeps 2 ; ahead 1: Slice the beef and cut the orange peel strips
+
+gado-gado-indonesian-salad-with-peanut-sauce | keeps 4 ; ahead 1 @1: Make the peanut sauce
+
+goi-ga-vietnamese-chicken-cabbage-salad | keeps 3
+
+soboro-don-japanese-chicken-and-egg-rice-bowls | keeps 3
+
+hiyashi-chuka-japanese-cold-ramen-salad | keeps 2
+
+bibim-guksu-korean-spicy-cold-noodles | keeps 2
+
+tortellini-pasta-salad | keeps 3
+
+huli-huli-chicken-bowls | keeps 3 ; window 4-24h @1: Marinate the chicken
+
+cuban-mojo-chicken-bowls | keeps 3 ; window 1-8h @2: Marinate the chicken
+
+moroccan-chickpea-quinoa-salad | keeps 5
+
+cuban-picadillo-rice-bowls | keeps 3 ; freezes 3
+
+jeyuk-deopbap-korean-spicy-pork-rice-bowls | keeps 3 ; freezes 2 ; ahead 1 @2: Mix the paste and marinate the pork
+
+olivier-salad-russian-potato-salad | keeps 3 ; ahead 1 @1-3: Cook the eggs and vegetables and chop everything
+
+arepas-reina-pepiada-venezuelan-chicken-avocado-arepas | keeps 2 ; ahead 1 @4: Make the filling with plastic pressed on its surface and refrigerate
+
+choripan-argentine-chorizo-sandwiches | keeps 3 ; ahead 1 @1: Make the chimichurri and refrigerate (keep it at most 4 days)
+
+chivito-uruguayan-steak-sandwich | keeps 0
+
+pambazos-chile-dipped-potato-and-chorizo-sandwiches | keeps 3 ; ahead 3 @1-2: Make the chile sauce and filling and refrigerate
+
+gilgeori-toast-korean-street-toast | keeps 0
+
+rou-jia-mo-xi-an-braised-pork-buns | keeps 3 ; freezes ; ahead 2 @2: Braise the pork and refrigerate in its liquid, then reheat to 74°C
+
+macanese-pork-chop-buns | keeps 3 ; window 1-24h @1: Marinate the pork chops in the fridge
+
+durban-chicken-bunny-chow | keeps 3 ; freezes ; ahead 2 @1-3: Make the curry and refrigerate, then reheat to 74°C before filling the bread
+
+chopped-cheese-sandwiches | keeps 3
+
+musakhan-rolls-palestinian-sumac-chicken-rolls | keeps 3 ; ahead 2 @1-3: Make the filling and refrigerate
+
+tortas-de-milanesa-mexican-chicken-cutlet-sandwiches | keeps 3

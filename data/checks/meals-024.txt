@@ -1,0 +1,315 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# chacarero-chilean-steak-and-green-bean-sandwich
+src Chilean Food & Garden | https://www.chileanfoodandgarden.com/steak-green-beans-tomato-sandwich/
+src Mi Diario de Cocina | https://www.midiariodecocina.com/en/chacarero-chilean-sandwich/
+ok  Follows Chilean Food & Garden, doubled (per 2: 1 lb strip loin or rib-eye thinly sliced and seared 1 minute a side over high heat, 1 cup green beans boiled 3-5 minutes and iced, tomato, buttered brioche rolls with optional mayo and banana pepper); Mi Diario de Cocina uses 220 g sirloin per sandwich cooked no more than 2 minutes a side, with 1/2 cup green beans, tomato, chopped banana pepper and mayonnaise or butter
+fix Steak seared to at least 63°C, Health Canada's minimum for beef steaks; neither source gives a temperature
+
+# portuguese-bean-soup
+src Onolicious Hawaiʻi | https://onolicioushawaii.com/portuguese-bean-soup/
+src Hawaii Magazine | https://www.hawaiimagazine.com/how-to-make-hawaii-style-portuguese-bean-soup/
+ok  Onolicious: 1 1/2 lb ham hocks simmered 1 1/2 hours in 2 1/2 quarts water, then a 15 oz can each of diced tomatoes and tomato sauce, 2 cans kidney beans, one 10 oz Portuguese sausage, a small cabbage and 1 cup macaroni simmered 30 minutes; ours follows it (Canadian can sizes)
+ok  Hawaii Magazine's version uses the same core (ham hocks, linguiça, kidney beans, tomato sauce, cabbage, carrots, potatoes) with dried beans and soup bones and no pasta, which confirms the method
+fix Freezing note is ours: the pasta softens when thawed, so it freezes best for up to 3 months; neither source gives a freezer time
+
+# kimchi-jjigae-korean-kimchi-stew
+src Maangchi | https://www.maangchi.com/recipe/kimchi-jjiga
+src My Korean Kitchen | https://mykoreankitchen.com/kimchi-jjigae/
+ok  Maangchi (serves 2-3): 1 lb kimchi, 1/4 cup brine, 1/2 lb pork, 1 onion, 1 tsp salt, 2 tsp sugar, 2 tsp gochugaru, 1 tbsp gochujang, 1 tsp sesame oil, 2 cups anchovy stock or chicken/beef broth, 10 minutes covered then 10-15 with tofu; ours follows it using her chicken broth option
+ok  My Korean Kitchen (serves 3) uses 180 g pork belly, 3/4 cup aged kimchi, 150 g tofu, gochugaru, gochujang and soy, boiled then simmered 10-15 minutes until the pork is cooked, which matches our timing
+fix Freezing note is ours (neither source gives one): tofu turns spongy when frozen, so up to 2 months; rice is ours, since both say to serve it with rice
+
+# ribollita-tuscan-bean-and-bread-soup
+src Love and Lemons | https://loveandlemons.com/ribollita
+src 101 Cookbooks | https://101cookbooks.com/ribollita-recipe/
+ok  Love and Lemons: 8 oz bread dried at 350°F 10-20 min, onion, 2 celery, 2 carrots softened 10-15 min, 3 garlic, 1 tsp rosemary, 14 oz tomatoes, 4 cups broth, Parmesan rind, 20 min covered, 8 oz kale 5 min, half the bread stirred in; ours follows it. Their 1/4 cup white wine is left out (the soup works without it), and the bread is kept separate for making ahead and freezing, as they suggest
+ok  Love and Lemons uses 1 1/2 cups beans for 6; 101 Cookbooks uses 4 cups beans and 1/2 lb bread for 10. Our 540 ml can (about 2 cups) for 4 main-meal bowls sits between them
+
+# irish-stew
+src Delicious Magazine | https://www.deliciousmagazine.co.uk/recipes/irish-stew/
+src Irish Examiner (Ballymaloe) | https://www.irishexaminer.com/recipe-content/recipe-9886.html
+ok  Delicious (serves 4): 500 g lamb shoulder browned, onion, 2 celery, 2 carrots softened 10-15 min, 750 ml hot lamb stock, 450 g potatoes sliced 1 cm layered on top with butter, 160°C (140°C fan) covered about 1 1/2 hours then 10 min uncovered; ours follows it
+ok  Ballymaloe (serves 6) uses 1.1-1.35 kg shoulder and neck chops browned, carrots and onions layered under potatoes with 850 ml-1 L lamb or chicken stock, baked at 180°C 1-1 1/2 hours, which confirms the method and allows chicken stock; the stout variation in Delicious is left out
+
+# chicken-paprikash-with-egg-noodles
+src The Forked Spoon | https://theforkedspoon.com/hungarian-chicken-paprikash-recipe/
+src The Mom 100 | https://themom100.com/recipe/chicken-paprikash
+ok  Forked Spoon (serves 6): 6 bone-in thighs browned 4-5 min a side in butter and oil, 4 onions 6-8 min, 8 garlic cloves, 4 tbsp sweet paprika, optional cayenne (1 tsp; we use 1/2 tsp to keep it kid-friendly), 2 cups broth, covered 30-35 min, 1 cup sour cream whisked with 1 1/2 tbsp flour, 12 oz egg noodles; ours follows it
+ok  The Mom 100 (serves 8) uses 4 lb thighs, 2 onions, 2 tbsp sweet paprika plus tomatoes and 2 cups broth, simmered about 20 minutes, sour cream stirred in off the heat so it doesn't curdle (we add the same warning), and keeps leftovers up to 4 days; neither gives a temperature, so ours says 74°C
+
+# sinigang-na-baboy-filipino-sour-pork-soup
+src Kawaling Pinoy | https://www.kawalingpinoy.com/sinigang/
+src Panlasang Pinoy | https://panlasangpinoy.com/pork-sinigang-na-baboy/
+ok  Kawaling Pinoy (serves 4): 2 lb spare ribs in 8 cups water, skimmed, tomatoes, onion and 2 tbsp fish sauce, simmered 1-1 1/2 hours, then taro, radish, chilies, long beans, eggplant, okra in stages, 1 1/2 packets (1.41 oz each) tamarind base, bok choy 1 minute, keeps 3 days and reheats to 165°F; ours follows it. Small potatoes are our option for taro, which is hard to find in Thunder Bay
+ok  Panlasang Pinoy (serves 4) uses 2 lb pork with tomatoes, onion and fish sauce in 2 quarts of fresh tamarind broth, simmered about 1 hour, then the same vegetables added in stages over about 10 minutes, matching our timing; rice is from both, which say to serve it with steamed rice
+
+# brunswick-stew
+src Spend With Pennies | https://www.spendwithpennies.com/brunswick-stew/
+src Budget Bytes | https://www.budgetbytes.com/brunswick-stew/
+ok  Spend With Pennies (serves 6): 2 tbsp butter, onion, 4 garlic, 3 cups stock, 1 1/2 cups each frozen lima beans and corn, 14.5 oz tomatoes, 1 cup BBQ sauce, 2 tbsp Worcestershire, 1/4 tsp each celery salt, pepper, cayenne, simmered 15 min, then 2 cups each pulled pork and chicken 15-20 min; keeps 4 days and freezes; ours follows it
+ok  Budget Bytes (serves 6) uses 4 cups cooked chicken, 1 cup each corn and lima beans, 1/2 cup BBQ sauce, 3 cups broth and simmers 20 minutes, freezing 2-3 months, which confirms our amounts, time and freezer time
+
+# stuffed-pepper-soup
+src Budget Bytes | https://www.budgetbytes.com/stuffed-pepper-soup/
+src Taste of Home | https://www.tasteofhome.com/recipes/stuffed-pepper-soup?cpi=1
+ok  Budget Bytes (serves 6): 1 cup rice in 2 cups water 20 min, 1 lb ground beef, 2 green peppers, onion, 2 garlic, 1 1/2 tsp salt, 14.5 oz diced tomatoes, 15 oz tomato sauce, 2 cups beef broth, oregano, basil, parsley, paprika, simmered 15 min, rice and soup stored separately, soup freezes 3 months; ours follows it
+ok  Taste of Home (serves 8) uses 2 lb beef, 6 cups water with bouillon, two 28 oz tomato cans, 2 cups green pepper and 2 cups cooked rice, simmered about 30 minutes, and also advises adding rice per bowl so leftovers don't turn to stew, matching our method
+
+# kapusniak-polish-sauerkraut-soup-with-kielbasa
+src Ramshackle Pantry | https://ramshacklepantry.com/polish-sauerkraut-soup-with-sausage-kapusniak/
+src Polish Housewife | https://polishhousewife.com/kapusniak-sauerkraut-soup/
+ok  Ramshackle Pantry: 14 oz sauerkraut, 1/2 lb potatoes, 4 cups beef broth plus 2 cups water, 1/2 lb bacon, 7 oz kielbasa, 1/4 cup flour, bay leaf, carrot, celery, 1/2 onion, simmered about 25 min, 1/4 cup heavy cream stirred in at the end; keeps 3 days and freezes. Ours follows it; they call it 6 bowls, which we count as 4 main-meal servings
+ok  Polish Housewife makes the same soup with 1 lb sauerkraut in 4 cups beef broth plus 4 cups water with spareribs, carrots, bay leaves and dried mushrooms, simmered about 2 hours in all, which confirms the sauerkraut-to-broth ratio
+
+# caldo-de-res-mexican-beef-and-vegetable-soup
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/caldo-de-res
+src Food Network (Marcela Valladolid) | https://www.foodnetwork.com/recipes/marcela-valladolid/beef-soup-caldo-de-res-recipe-2108404.amp
+ok  Chili Pepper Madness: 3 lb bone-in shank in 8-10 cups water with onion, celery, 10 garlic, chiles de árbol, bay, peppercorns and 1 tbsp salt, gently simmered 1 1/2-2 hours, strained; potatoes and carrots 20 min, then zucchini, corn, tomatoes, 1/4 cabbage and 8 oz tomato sauce 10 min, lime juice; keeps 3-4 days, freezes 3 months. Ours follows it (they say serves 8; we count 6 main-meal bowls and leave out their optional jalapeños)
+ok  Food Network (serves 4-6) uses 2 lb bone-in chuck in 10 cups water with carrots, celery, chayote, corn, zucchini and cabbage, simmered 1 hour in all, served with lime, hot sauce and warm corn tortillas, which is where our tortillas come from
+
+# nikujaga-japanese-beef-and-potato-stew
+src Just One Cookbook | https://www.justonecookbook.com/wprm_print/nikujaga-japanese-meat-and-potato-stew
+src RecipeTin Japan | https://japan.recipetineats.com/japanese-meat-and-potato-stew-nikujaga/
+ok  Just One Cookbook (serves 4): 1 onion, 1 carrot, 3 Yukon Gold potatoes, 8 snow peas, 200 g shirataki, 1/2 lb thin-sliced beef, 2 cups dashi, 4 tbsp soy, 1 tbsp sugar, drop lid on low 12-14 min, rested 30-60 min; ours follows it
+ok  RecipeTin Japan (serves 2) uses 200 g beef, 600 g potatoes, 350 ml dashi, 2 tbsp soy and 1 tbsp sugar, drop lid about 10 minutes until a skewer goes through the potatoes, confirming our ratio and timing
+fix Both use sake and mirin; we leave them out (no alcohol needed), replacing them with 1/4 cup more dashi and 1 tbsp more sugar for the mirin's sweetness. Not marked freezer-friendly, since Just One Cookbook says the potatoes change texture when frozen
+
+# fasolada-greek-white-bean-soup
+src The Mediterranean Dish | https://www.themediterraneandish.com/greek-bean-soup-fasolada/
+src The Greek Foodie | https://thegreekfoodie.com/greek-white-bean-soup/
+ok  The Mediterranean Dish (serves up to 6): 2 tbsp oil, onion, 2 garlic, 4 celery, oregano, bay, 4 1/2 cups broth (chicken or vegetable; we use vegetable), three 15 oz cans cannellini, cumin, paprika, cayenne, 3 min boil and 10 min covered, 2 cups blended, 5 min more, finished with about 1/3 cup oil, lemon and parsley; ours follows it as 4 main-meal bowls
+ok  The Greek Foodie (serves 8) cooks dried cannellini with onion, garlic, carrots, celery, oregano and tomatoes in broth with 1/2 cup olive oil, and keeps 3-4 days or freezes 3-4 months, which is where our storage times come from
+
+# nasi-lemak-malaysian-coconut-rice-breakfast
+src Rasa Malaysia | https://rasamalaysia.com/?p=85
+src SBS Food | https://www.sbs.com.au/food/recipes/simple-nasi-lemak
+ok  Rice and sambal follow Rasa Malaysia (2 cups rice, 1/2 cup coconut milk, 1 tsp salt, 3 pandan leaves; paste of 8 dried chilies, 4 shallots, 1 garlic clove and 1 tsp belacan fried in 2 tbsp oil, then onion rings, anchovies, tamarind water and 2 tbsp sugar simmered until thick); SBS's simple nasi lemak follows the same pattern with 400 g rice and 200 ml coconut milk, the paste fried about 10 minutes and simmered 5
+fix Rasa Malaysia cooks the rice "as usual" in 2 cups of liquid (rice cooker); for a stovetop pot we use 2 1/2 cups and SBS's method (boil, 12 minutes covered on very low, then rest)
+ok Rasa Malaysia serves 2 hard-boiled eggs for 4, SBS 4; we use 4, simmered 10 minutes so the yolks are fully set. Rasa's fried fish is left out; half the anchovies go into the sambal and half on top, as SBS uses them both ways; anchovies shallow-fried in 1 cm oil as SBS does
+
+# tapsilog-beef-tapa-garlic-rice-and-egg
+src The Little Epicurean | https://www.thelittleepicurean.com/filipino-beef-tapa-tapsilog/
+src Panlasang Pinoy | https://panlasangpinoy.com/tapsilog-recipe/
+ok  Marinade and frying follow The Little Epicurean (1 lb sirloin, 1/4 cup each soy sauce and calamansi juice, 3 tbsp brown sugar, 6 garlic cloves, 1/4 tsp pepper, 4 to 24 hours in the fridge, fried in batches 2-4 minutes a side over medium); Panlasang Pinoy marinates its tapa overnight in a similar sweet-salty garlic mix (liquid seasoning, pineapple juice, brown sugar)
+ok  Garlic rice and eggs follow Panlasang Pinoy (5 cups leftover rice, 5 garlic cloves and 1 tsp salt in 3 tbsp oil, stir-fried 6-8 minutes; eggs fried 30 seconds, then steamed covered with 2 tbsp water until the yolk is fully cooked, served with vinegar); The Little Epicurean also serves it with tomato and cucumber
+
+# calentado-colombian-rice-and-bean-breakfast
+src My Colombian Recipes | https://www.mycolombianrecipes.com/?p=933
+src Sweetysalado | https://sweetysalado.com/en/colombian-calentado-traditional-breakfast/
+ok  Method follows My Colombian Recipes (rice and beans mixed with hogao and warmed over medium about 15 minutes, served with a chorizo, an arepa and an egg each for 4); Sweetysalado warms beans, rice, steak and chorizo in 1 tbsp oil with optional hogao and serves 2-4 eggs and arepas for 2
+ok  My Colombian Recipes uses 4 cups each of rice and beans and 3 cups of hogao, Sweetysalado about 1/2 cup of each per person; we use the middle, 3 cups each, with a small quick hogao of tomato, green onion and garlic made in the same pan (our own amounts, as the hogao recipe is on a separate page we did not use)
+fix Eggs fried until the yolks are firm and the leftovers reheated until steaming (74°C), chorizo cooked to 71°C, since neither source gives a doneness
+
+# egg-bhurji-with-pav-indian-spiced-scrambled-eggs
+src Whisk Affair | https://www.whiskaffair.com/egg-bhurji-recipe/
+src Indian Healthy Recipes | https://indianhealthyrecipes.com/egg-bhurji-andhra-egg-porutu/
+ok  Masala follows Whisk Affair (for 4 eggs: 1/2 cup onion, 2 tsp green chili, 1 tsp each ginger and garlic, 1/2 cup tomato, 1 tsp coriander, 1/4 tsp turmeric, 2 tsp pav bhaji masala, 1/2 tsp Kashmiri chili, 2 tbsp oil and 1 tbsp butter over medium-high, eggs added over medium-low); Indian Healthy Recipes uses the same onion-tomato-spice base with 4 eggs for 2 people
+ok  We use 2 eggs a person as Indian Healthy Recipes does, so Whisk Affair is doubled, trimming the masala to 1 tbsp and the fat to 3 tbsp oil and 1 tbsp butter in the pan; both serve it with pav or bread, which we toast in butter. Eggs cooked until fully set (Whisk Affair's "firmer" option)
+
+# machaca-con-huevo-shredded-beef-and-eggs
+src Muy Bueno | https://muybuenoblog.com/machaca-con-huevo-machaca-with-eggs
+src Slender Kitchen | https://slenderkitchen.com/recipe/machaca-con-huevo
+ok  Amounts and order follow Muy Bueno (1 tbsp oil, 1/2 cup red onion, 2 Roma tomatoes, 1 jalapeño, 2 cups shredded brisket or 1 cup carne seca, 8 eggs; onion 2 minutes, then tomato and beef 2-3, then eggs 2-3 until cooked through; salsa and warm flour tortillas); Slender Kitchen uses the same eggs, tomatoes, onion and jalapeño with 1 cup machaca for 4, served in corn tortillas
+fix Beef heated until steaming (74°C), as reheated leftovers need, and eggs cooked until fully set
+
+# sucuklu-yumurta-turkish-sausage-and-eggs
+src Turkeys for Life | https://www.turkeysforlife.com/2018/03/sucuk-eggs-sucuklu-yumurta.html
+src Unicorns in the Kitchen | https://www.unicornsinthekitchen.com/?p=54121
+ok  Amounts follow Turkeys for Life (150 g sucuk and 4 eggs for 2, fried about a minute a side in a little sunflower oil, eggs cooked over low heat with chili flakes, eaten with fresh bread); Unicorns in the Kitchen fries the sucuk 1-2 minutes a side in butter, then covers the eggs 5-7 minutes for set yolks, served with crusty bread
+fix Eggs covered and cooked until the yolks are firm (Unicorns' longer time), not left runny for dipping
+
+# gyeran-bap-korean-egg-rice
+src Beyond Kimchee | https://www.beyondkimchee.com/express-egg-rice
+src Maangchi | https://www.maangchi.com/recipe/gyeranbap
+ok  Seasoning follows Beyond Kimchee (per bowl: 1 cup hot rice, 1/2 tbsp butter, 2 tsp each soy sauce, sesame oil and sesame seeds, one or two fried eggs, kimchi on the side); Maangchi uses 1 cup rice and one egg per serving with soy sauce, sesame oil, sesame seeds and crushed roasted seaweed, which we scatter on top
+fix Both sources leave the yolk runny to mix into the rice; we flip the eggs and cook until the yolks are firm, then chop them into the rice
+
+# banh-mi-op-la-vietnamese-fried-egg-baguette
+src Cooking Therapy | https://www.cooking-therapy.com/banh-mi-op-la/
+src Grantourismo | https://grantourismotravels.com/banh-mi-op-la-recipe/
+ok  Fillings follow Cooking Therapy (for 4: 8 fried eggs, 1/4 cup each pâté and mayonnaise, 1 cucumber, 1/4 cup each pickled carrot and daikon, 1/4 cup cilantro, 2 tbsp soy sauce over the eggs, jalapeño optional); Grantourismo layers the same pâté, mayonnaise, cucumber, pickles, coriander and chili in a baguette warmed at 180°C
+fix Neither source gives a doneness for the eggs; we flip them and cook until the yolks are firm. Grantourismo's char siu pork is left out for the simple egg version
+
+# kedgeree-curried-smoked-haddock-rice
+src RecipeTin Eats | https://www.recipetineats.com/kedgeree/comment-page-3/
+src Delicious Magazine | https://www.deliciousmagazine.co.uk/recipes/kedgeree/
+ok  Follows RecipeTin Eats (500 g smoked haddock poached 8 minutes in 1 L stock that then cooks 2 1/4 cups rice for 13 minutes plus a 10-minute rest; 75 g butter with cardamom, curry leaves, onion and garlic, 2 tsp curry powder, 1/2 tsp turmeric, 1 cup peas, 1/2 cup coriander; serves 5); Delicious magazine uses 300 g haddock and 200 g rice for 4 with peas and boiled eggs, steaming the fish on the rice 12 minutes
+ok  RecipeTin tops it with 3 hard-boiled eggs (9 minutes) and Delicious with 2 boiled 6 minutes; we boil 5 eggs 9 to 10 minutes so everyone gets one with a fully set yolk
+fix Fish poached until it flakes easily and reaches 70°C (158°F), since neither source gives a temperature
+
+# mangu-con-los-tres-golpes-dominican-breakfast
+src Dominican Cooking | https://www.dominicancooking.com/45141/tres-golpes-breakfast
+src Goya | https://www.goya.com/en/recipes/mangu-tres-golpes/
+ok  Mangú, onions and the three hits follow Dominican Cooking (4 boiled green plantains mashed with salt, fat and up to 1 cup water; 2 red onions sautéed on low with 2 tbsp cider vinegar and salt; salami fried until browned, queso de freír until golden, eggs fried); Goya pickles the onion in a hot vinegar brine instead and mashes 4 plantains with 4 tbsp butter and reserved cooking water
+ok  Portions follow Goya for 4 (8 oz each of salami and cheese, one egg each) rather than Dominican Cooking's 1 lb each and 12 eggs for 6; we fry in 3 tbsp oil in a nonstick pan instead of Dominican Cooking's 1 cup
+fix Eggs fried and covered until the yolks are firm, since neither source gives a doneness
+
+# hong-kong-macaroni-soup-with-ham-and-egg
+src Christie at Home | https://christieathome.com/blog/hong-kong-style-macaroni-soup
+src What To Cook Today | https://whattocooktoday.com/hong-kong-macaroni-soup.html
+ok  Follows Christie at Home (for 2 bowls: 8 oz macaroni, 4 cups low-sodium chicken stock with 1 tbsp each soy and oyster sauce and 1/2 tsp each sesame oil, bouillon powder and sugar, 1 cup frozen mixed vegetables boiled 30-45 seconds, a fried egg and 2-3 ham slices per bowl); What To Cook Today uses the same lightly seasoned chicken broth with corn, carrot and peas, 250 g macaroni for 5, and luncheon meat or ham with eggs
+fix Christie fries the eggs with runny yolks; we cover them for the last 2 minutes until the yolks are firm
+
+# pan-con-chicharron-peruvian-pork-belly-sandwiches
+src SBS Food | https://www.sbs.com.au/food/recipes/peruvian-pork-roll-pan-con-chicharron
+src Eat Peru | https://www.eatperu.com/pan-con-chicharron/
+ok  Pork, sweet potato and sauces follow SBS (1 kg scored pork belly salted and roasted 2 hours at 160°C, then 25 minutes at 200°C; sweet potato boiled 5 minutes then fried 4 minutes a side in 1 cm oil; onion soaked 30 minutes then dressed with lemon, lime, coriander and chili; mayonnaise with 2 tbsp aji amarillo and lime; 6 rolls); Eat Peru builds the same roll of fried sweet potato, chicharrón and salsa criolla, with 800 g pork belly boiled and fried in its own fat for 4
+fix Pork cooked well past 71°C (160°F), Health Canada's temperature for pork, and roasted-ahead pork reheated to 74°C, since neither source gives a temperature
+
+# carrot-cake-overnight-oats
+src Eating Bird Food | https://www.eatingbirdfood.com/carrot-cake-overnight-oats/
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/overnight-carrot-cake-oats-3364881.amp
+ok  Eating Bird Food per jar: 1/2 cup oats, 3/4 cup milk, 3 tbsp grated carrot, 1/2-1 tbsp maple, 1/2 tbsp raisins, 1/2 tsp cinnamon, 1/4 tsp vanilla, 1 tbsp coconut, nuts on top, chilled overnight, keeps up to 5 days (best within 3); ours is four jars of that
+ok  Food Network per jar: 1/2 cup oats, 3/4 cup milk, 1 small grated carrot, pinch of salt, at least 6 hours, topped with 1 tbsp each coconut, raisins and walnuts; it uses more carrot and raisins, so we took the middle (120 g carrot, 1/4 cup raisins for four)
+
+# pumpkin-pie-overnight-oats
+src Downshiftology | https://downshiftology.com/recipes/pumpkin-pie-overnight-oats/
+src Love and Lemons | https://www.loveandlemons.com/pumpkin-overnight-oats/
+ok  Downshiftology per jar: 1/2 cup oats, 1/2 cup almond milk, 1/4 cup Greek yogurt, 1/4 cup pumpkin, 1 tbsp chia, 1 tbsp maple, 1/2 tsp vanilla, 1/2 tsp pumpkin spice, at least 2 hours (best 8), pecans on top, keeps 4 days and freezes for months; ours is four jars of that with a pinch of salt
+ok  Love and Lemons per jar: 1/2 cup oats, 1 tbsp chia, 2/3 cup almond milk, 2 tbsp pumpkin, 1 tsp maple, cinnamon, nutmeg, cardamom and salt, chilled overnight, pecans on top, keeps 5 days; same method, lighter on pumpkin and sweetener
+
+# bircher-muesli
+src Cookie and Kate | https://cookieandkate.com/homemade-bircher-muesli-recipe/
+src Alphafoodie | https://www.alphafoodie.com/bircher-muesli/
+ok  Cookie and Kate per serving: 1/3 cup oats, 1 tbsp dried fruit, 1/4 tsp cinnamon, 1 tbsp nut butter, 2 tbsp applesauce, 1/3 cup milk, half an apple grated in and half cut in matchsticks on top, at least 30 minutes, keeps 5 days; ours is four servings of that, kept to 4 days
+ok  Alphafoodie per serving: 1/3 cup oats, 1/2 cup milk plus 2 tbsp yogurt, grated apple, raisins and cinnamon, soaked at least 30 minutes (best overnight), keeps 5 days; same ratio of oats to liquid and fruit
+
+# breakfast-cookies
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/breakfast-cookies/
+src Budget Bytes | https://www.budgetbytes.com/breakfast-cookies/
+ok  Sally's: 2 cups oats, 1/2 tsp salt, 1 tsp cinnamon, 1 cup nut butter, 1/4 cup maple, 1/3 cup apple butter or applesauce, 1/2 cup mashed banana, 1/2 cup each cranberries, pepitas and raisins, optional flax, 1/4-cup scoops at 325°F for 16-19 minutes; 12 cookies, keep 5 days at room temperature (10 in the fridge), freeze 3 months
+ok  Budget Bytes: 2 bananas, 1/3 cup peanut butter, 1/3 cup maple, 2 cups oats, cinnamon, salt, cranberries and pecans, 2-tbsp scoops at 350°F for 15-17 minutes, freeze 3 months; smaller cookies so a slightly hotter, shorter bake, same method
+
+# cottage-cheese-egg-bake
+src The Real Food Dietitians | https://therealfooddietitians.com/cottage-cheese-egg-bake/
+src The Foodie Physician | https://thefoodiephysician.com/cottage-cheese-egg-bake/
+ok  Real Food Dietitians: 8 eggs, 3/4 cup cottage cheese, 1/2 cup Parmesan, 3 cups spinach, 1/2 cup diced onion, garlic powder, salt and pepper in a 9x9 at 375°F for 30-35 minutes until the centre is set; serves 4, keeps 3 days
+ok  Foodie Physician: 12 eggs, 2 cups cottage cheese, cheddar, turkey sausage, peppers and spinach in a 9x13 at 350°F for 35-40 minutes until the centre no longer jiggles; keeps 4 days and freezes in squares for 2 months, which is where our freezing note comes from
+
+# breakfast-taquitos
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/egg-sausage-breakfast-taquitos/
+src Damn Delicious | https://damndelicious.net/2013/06/12/breakfast-taquitos/
+ok  Tastes Better From Scratch: 10 corn tortillas, 5 eggs with a splash of milk, 7 oz sausage links, 1 1/2 cups cheese, sprayed and baked at 425°F for 10-15 minutes; freeze unbaked up to 2 months and bake from frozen covered at 350°F for 15 minutes, then uncovered about 15 more
+ok  Damn Delicious: 10-12 corn tortillas, 3 eggs, 6 oz cooked sausage, 1 cup cheddar (plus sun-dried tomato and avocado), baked at 425°F for 12-15 minutes until crisp; same oven and time
+fix Tastes Better From Scratch uses fully cooked links that are only warmed; we use raw links cooked to 71°C and reheat frozen taquitos to 74°C (Health Canada)
+
+# spinach-feta-breakfast-wraps
+src This Healthy Table | https://thishealthytable.com/blog/spinach-feta-wrap/
+src What Molly Made | https://whatmollymade.com/spinach-feta-egg-white-wrap
+ok  This Healthy Table: 32 oz egg whites, 5 oz spinach, 1/4 cup feta, 1/4 cup sun-dried tomatoes, garlic powder and Italian seasoning baked in a 9x13 at 375°F for 25-30 minutes, cut into 4 strips, rolled in 4 lavash with 1 oz cream cheese each and pan-toasted; keeps 4 days, freezes 3 months, reheat at 350°F
+ok  What Molly Made, per wrap: 4 egg whites (about 1/2 cup), 3 tbsp feta, 2 tbsp sun-dried tomatoes, 1 cup spinach, cooked in a skillet and rolled in lavash; keeps 5 days, freezes 3 months. For four wraps it uses about 2 cups of whites to This Healthy Table's 4, so we took the middle: 750 ml whites, 1/2 cup feta, 1/3 cup tomatoes
+ok  Sun-dried tomatoes in oil are inside, so the fridge time is held to 4 days (Health Canada)
+
+# breakfast-egg-rolls
+src Taste of Home | https://www.tasteofhome.com/recipes/cheesy-breakfast-egg-rolls/
+src The Recipe Critic | https://therecipecritic.com/breakfast-egg-rolls/
+ok  Taste of Home: 1/2 lb sausage, 1/2 cup each cheddar and Monterey Jack, 1 tbsp green onion, 4 eggs with 1 tbsp milk scrambled in 1 tbsp butter, 1/4 cup filling in each of 12 wrappers, air fryer 400°F 3-4 minutes a side (or bake 425°F 10-15 minutes); keeps 3 days, freezes 3 months, reheat to 165°F, filling can be made the night before
+ok  The Recipe Critic: 1 lb sausage, 6 eggs, 2 cups hash browns and 1 cup cheddar in 12-18 wrappers, fried or air-fried at 375°F for 4-5 minutes a side; keeps 4 days. Same build, bigger batch with potato
+
+# sausage-kolaches-klobasniki
+src House of Yumm | https://houseofyumm.com/sausage-kolaches/
+src My Texas Kitchen | https://mytxkitchen.com/klobasnek-texas-sausage-kolache/
+ok  House of Yumm: 1/2 cup warm water, 1/2 cup sugar, 1 tbsp yeast, 8 tbsp butter, 1/2 cup milk, 2 eggs, 1 tsp salt, 4 cups flour (plus 2 tbsp for dusting), 12 sausages with half a cheese slice and jalapeños, 1 hour and 45 minute rises, egg wash, 400°F for 14-15 minutes, honey-butter brush
+ok  My Texas Kitchen: 3 1/3 cups bread flour, 1 cup milk, 1/2 cup sugar, 2 1/4 tsp yeast, 1 egg yolk, 12 cooked sausage links, 1 hour and 30 minute rises, 350°F for 30-35 minutes; freeze baked and wrapped, reheat in the microwave. The bake temperatures disagree, so we use the middle: 190°C (375°F) for 16-20 minutes until deep golden
+
+# vegan-breakfast-sandwiches
+src The Hidden Veggies | https://thehiddenveggies.com/tofu-breakfast-sandwich/
+src Eeburgerdude | https://theeburgerdude.com/vegan-freezer-mcmuffins/
+ok  The Hidden Veggies: 14 oz extra-firm tofu pressed and cut in 4 slabs, 2 tbsp oil with 1/8 tsp turmeric, salt, 3-5 minutes a side, then 2 tsp nutritional yeast a minute a side; vegan English muffins, sausage patties, cheese, tomato and a mayo-ketchup-smoked paprika sauce; keeps 3-5 days, freezes 3 months, microwave 3-4 minutes from frozen
+ok  Eeburgerdude: 16 oz tofu cut in muffin-size rounds, seasoned with nutritional yeast, turmeric, garlic and onion powder, 2-3 minutes a side; to freeze, cool fully, add cheese unmelted, wrap in parchment then foil and microwave 2-3 minutes from frozen, which is how our freezer step works
+
+# ham-and-egg-onigirazu-japanese-rice-sandwiches
+src Just One Cookbook | https://www.justonecookbook.com/spam-onigirazu/
+src Zojirushi | https://www.zojirushi.com/app/recipe/onigirazu-rice-sandwich
+ok  Just One Cookbook: 6 eggs fried over hard, 6 nori sheets, 3 cups cooked short-grain rice (about 1/4 cup under and over each filling), salt, 1-2 tbsp furikake, 6 lettuce leaves, folded corners to centre, wrapped and rested 5 minutes, halved with a wet knife; keeps 24 hours wrapped in a towel in the fridge, fillings can be cooked the night before
+ok  We use ham in place of Just One Cookbook's canned luncheon meat and skip its mirin-sake-soy glaze (it has alcohol and ham doesn't need it). Zojirushi fills the same nori fold with ham, cheese, mayonnaise and arugula between two layers of rice, which is where the ham and mayonnaise come from
+
+# breakfast-stuffed-peppers
+src Skinnytaste | https://www.skinnytaste.com/breakfast-stuffed-peppers/
+src The Produce Moms | https://www.theproducemoms.com/breakfast-stuffed-peppers/
+ok  Skinnytaste: 2 peppers halved, 4 eggs plus 1/3 cup egg whites, 1/2 cup cooked turkey sausage, 1 cup mushrooms, 1/4 cup spinach, 1/4 cup cheddar, 2 tbsp water in the dish, 350°F covered 25 minutes then uncovered 20-25 until set; keeps 4 days. Ours is doubled (serves 4, two halves each)
+ok  The Produce Moms: 3 peppers halved, 1 lb pork sausage with onion and spinach, 4 eggs, 3/4 cup Colby Jack, 350°F uncovered 25-30 minutes; keeps 4 days and freezes 3 months, which is where our freezing note comes from
+fix Skinnytaste uses precooked sausage; we start from raw turkey sausage and cook it to 74°C, the Health Canada temperature for poultry
+
+# chicken-tetrazzini
+src RecipeTin Eats | https://www.recipetineats.com/wprm_print/chicken-tetrazzini-creamy-chicken-mushroom-pasta-bake
+src Taste of Home | https://www.tasteofhome.com/recipes/easy-chicken-tetrazzini/
+ok  RecipeTin: 500 g spaghetti, 500 g thighs, 500 g mushrooms, 6 tbsp butter, 4 tbsp flour, 2 cups milk, 1 cup cream, 2 cups stock, 2 cups cheese, 25 min at 160°C (325°F) for 8; ours is three-quarters of that for 6
+ok  Taste of Home uses the same kind of sauce (1/3 cup each butter and flour, broth, half-and-half and cream) with cooked chicken and bakes 20-25 min at 350°F until heated through, which backs up the bake time; both keep 4 days and freeze about 3 months
+fix RecipeTin leaves the chicken part-cooked before baking; we bake until it reaches 74°C and leave out the make-ahead unbaked version so part-cooked chicken is never stored
+
+# pastitsio
+src RecipeTin Eats | https://www.recipetineats.com/wprm_print/pastitsio-greek-pasta-bake
+src The Mediterranean Dish | https://www.themediterraneandish.com/greek-pastitsio-recipe/
+ok  RecipeTin: 1 kg beef, 800 g crushed tomatoes, béchamel of 100 g butter, 3/4 cup flour, 1 L milk and 2 yolks, 400 g pasta mixed with 2 whites and 120 g feta, baked about 30 min at 180°C (350°F) in a 33 x 22 cm dish; ours is half of it in a 20 cm square dish
+ok  Mediterranean Dish uses the same layers (1 1/2 lb beef with cinnamon and nutmeg, 4-cup béchamel with 2 eggs) at 350°F for about 1 hour for a full 9 x 13; RecipeTin's 30 min suits our half-size dish. Both keep 4-5 days and freeze about 3 months
+ok  Both sources use red wine in the meat sauce; we left it out and added 1/3 cup water instead, as the sauce works without it
+
+# moong-dal-khichdi
+src Swasthi's Recipes (Indian Healthy Recipes) | https://www.indianhealthyrecipes.com/dal-khichdi-recipe/
+src Cook With Manali | https://cookwithmanali.com/moong-dal-khichdi
+ok  Indian Healthy Recipes: 1/2 cup rice, 1/2 cup moong dal and 4 cups water for 2, a ghee tempering of cumin, bay leaf, ginger, hing, onion, chili and tomato with turmeric and optional carrot, beans and potato, pressure cooked; ours doubles it and simmers it on the stovetop
+ok  Manali: the same 1:1 rice and dal with 3 1/2-4 cups water and a 20 min soak; she gives about 20 min for the stovetop, and we allow 30-35 min because a doubled batch in an open pot takes longer
+fix Neither source gives a fridge time; we use 3 days, as for other cooked rice dishes. Manali says leftovers freeze
+
+# dal-makhani-with-rice
+src Swasthi's Recipes (Indian Healthy Recipes) | https://www.indianhealthyrecipes.com/dal-makhani/
+src Cook With Manali | https://cookwithmanali.com/dal-makhani/
+ok  Indian Healthy Recipes: 1 cup urad dal and 1/4 cup rajma soaked 8 hours, cooked in 4 cups water, then a masala of 2 tbsp ghee, onion, 1 tbsp ginger garlic paste, 1 cup tomato purée, 1 tsp each chili powder and garam masala, simmered about 90 min and finished with kasuri methi, 1/4-1/3 cup cream and 3 tbsp butter; ours follows it
+ok  Manali: 3/4 cup urad and 1/4 cup rajma, about 1 hr 15 min on the stovetop for the dal, then 45 + 10 min with the masala and cream; our 1 hour simmer sits between her 55 min and IHR's 90. IHR gives 2-3 days in the fridge and about 3 months frozen
+fix Dried kidney beans must boil hard 10 minutes (Health Canada) to be safe, so we say so; neither source does because both use a pressure cooker
+
+# japanese-beef-curry-kare-raisu
+src Just One Cookbook | https://www.justonecookbook.com/wprm_print/japanese-beef-curry
+src Just Hungry | https://justhungry.com/node/551
+ok  Just One Cookbook: 1 1/4 lb chuck, 2 large onions caramelized, 1 potato, 1 carrot, 6 mushrooms, 4 cups stock, simmered about 1 3/4 hours, potatoes 15 min, then a 200-240 g box of roux added a bit at a time; it uses honey as its own swap for grated apple, which we use
+ok  Just Hungry: 450-500 g beef, slow-cooked onions, carrots, apple and potatoes simmered at least 1 hour and thickened with a curry roux; both say freeze without the potatoes, and JOC gives 3 days in the fridge and 1 month frozen
+ok  JOC deglazes with 1/2 cup red wine; we left it out and used 1/2 cup more broth, as the curry works without it
+
+# chicken-nasi-goreng
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/chicken-nasi-goreng-indonesian-fried-rice.html
+src RecipeTin Eats | https://www.recipetineats.com/nasi-goreng-indonesian-fried-rice/
+ok  Once Upon a Chef: 1 lb thighs, 3 eggs, 4 cups cold jasmine rice, 2 tbsp soy, 1 tbsp fish sauce, 1 tbsp brown sugar, turmeric, garlic, ginger, shallots and 1 1/2-2 cups vegetables for 2 large servings; ours is 1 1/2 times that for 4 lunches. It keeps 2-3 days and freezes 3 months
+ok  RecipeTin: the same quick method with garlic, chili, onion and chicken in kecap manis over 3 cups day-old rice; both stress cold, day-old rice
+fix We scramble the eggs until fully set and skip the traditional fried egg with a runny yolk that RecipeTin serves on top
+
+# chicken-mee-goreng
+src Kitchen Sanctuary | https://www.kitchensanctuary.com/mee-goreng/
+src SBS Food (Adam Liaw) | https://www.sbs.com.au/food/the-cook-up-with-adam-liaw/recipe/mee-goreng-chicken/4ikoi4eks
+ok  Kitchen Sanctuary: 500 g cooked yellow noodles, 2 cooked chicken breasts, half a white cabbage, 5 mushrooms, 150 g bean sprouts, a sauce of 4 tbsp kecap manis, 3 tbsp dark soy, 2 tbsp oyster and 2 tbsp sweet chili, hard-boiled egg on top, serves 4-6; ours follows it
+ok  Adam Liaw: 250 g dried egg noodles (about 500 g cooked) for 2 with thinly sliced raw chicken stir-fried until cooked through and a kecap manis-soy-chili sauce; we cook raw breast his way instead of using Kitchen Sanctuary's leftover chicken
+fix Kitchen Sanctuary says it keeps 1 day made ahead; we allow 2 days for lunches since the chicken is cooked fresh, and say to reheat until piping hot (74°C)
+
+# chicken-madras-with-rice
+src Kitchen Sanctuary | https://www.kitchensanctuary.com/chicken-madras/
+src Seasons and Suppers | https://www.seasonsandsuppers.ca/chicken-madras/
+ok  Kitchen Sanctuary: 525 g chicken breast, 3 tbsp Madras curry powder, 1 1/2 tsp paprika, cinnamon, fenugreek, tamarind, 400 ml passata, 2 tbsp tomato purée and 200 ml coconut milk, simmered 10 min, served on rice; ours follows it
+ok  Seasons and Suppers: the same blended onion, garlic and ginger base with Madras paste and passata, simmered 10-12 min until the chicken is cooked through; it gives 3 days in the fridge and 3 months frozen (Kitchen Sanctuary says 2 days), so we use 3
+ok  Gluten-free only if your curry powder has no added wheat; check the label
+
+# hawaiian-shoyu-chicken
+src A Cozy Kitchen | https://www.acozykitchen.com/shoyu-chicken
+src The Kitchn | https://www.thekitchn.com/shoyu-chicken-recipe-23539189
+ok  A Cozy Kitchen: 2 lb bone-in thighs in 3/4 cup shoyu, 1 1/2 cups water, 2 tbsp honey and 1/2 cup dark brown sugar with ginger, garlic, onion and green onion, 30 min covered then flipped for 30 more, sauce thickened with 1 1/2 tbsp cornstarch, skin broiled 1-2 min; ours follows it
+ok  The Kitchn: 8 thighs in 3/4 cup shoyu, 1 cup water, 1/4 cup brown sugar and mirin, simmered 30 + 30 min, which backs up the hour; we follow A Cozy Kitchen and use no mirin. Kitchn gives 4 days in the fridge and 3 months frozen
+fix Neither source gives a temperature; we add 74°C for the chicken
+
+# chicken-afritada
+src Panlasang Pinoy | https://panlasangpinoy.com/chicken-afritada-recipe/
+src Kawaling Pinoy | https://www.kawalingpinoy.com/?p=3193
+ok  Panlasang Pinoy: 1 1/2 lb chicken, 8 oz tomato sauce, 3 cups broth, 3 bay leaves, simmered 30 min, then carrot 3 min, potatoes 8 min and peas 2 min, serves 4; ours follows it and skips the optional hot dogs
+ok  Kawaling Pinoy: a whole 3 lb chicken simmered in fresh tomatoes with fish sauce and 1 cup water for 15-25 min with potatoes, carrots, peas and red and green bell pepper; we borrow her bell pepper and her 3 days in the fridge, 2 months frozen and reheating to 74°C
+
+# arroz-chaufa-peruvian-chicken-fried-rice
+src Laylita's Recipes | https://www.laylita.com/recipes/wprm_print/arroz-chaufa-peruvian-fried-rice
+src Andy Cooks | https://www.andy-cooks.com/blogs/recipes/peruvian-fried-rice-arroz-chaufa
+ok  Laylita: 1 1/2 cups long-grain rice, 500 g chicken breast marinated with garlic-ginger paste, salt, sugar and soy, 100 g ham, 2 eggs as a thin omelette cut in squares, 1/3 cup oil, 4 tbsp soy, serves 4; ours follows it
+ok  Andy Cooks: 300 g chicken thigh, 2 eggs, 2 cups cold cooked jasmine rice, 4 garlic cloves, ginger, 2 tbsp soy and spring onions stir-fried in a hot wok, serves 4; both use cold, day-old rice
+fix Neither source gives storage; we use 3 days in the fridge, and marinate the chicken in the fridge
+
+# kabuli-pulao
+src The Foreign Fork | https://foreignfork.com/wprm_print/kabuli-pulao-recipe
+src The Delicious Crescent | https://www.thedeliciouscrescent.com/kabuli-pulao-recipe/
+ok  Foreign Fork: 500 g lamb, 2 onions fried 15 min, braised 1 hour in 1 1/2 cups water with garam masala, cardamom and cinnamon; 2 cups basmati boiled 6 min in salted water then steamed 5 + 25 min over the lamb juices; 1 1/2 cups carrots, 1 cup raisins, 1/3 cup almonds and 2 tsp sugar; ours follows it
+ok  Delicious Crescent: the same build with lamb simmered 1-1 1/2 hours, 2 cups basmati, 2 cups carrots, 1 cup raisins and 1/2 cup almonds; it keeps 3 days in the fridge and 2-3 months frozen, and the meat and toppings can be made a day ahead, which we use
+ok  Foreign Fork lists 6 tbsp ghee or oil but uses 2 tbsp for the onions, more for the lamb and 1/4 cup for the toppings, so we list 1/2 cup oil; most of the 5 tsp salt goes into the rice water and is drained away

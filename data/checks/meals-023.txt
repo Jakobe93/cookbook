@@ -1,0 +1,149 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# gado-gado-indonesian-salad-with-peanut-sauce
+src The Kitchn | https://www.thekitchn.com/gado-gado-recipe-23649720
+src RecipeTin Eats | https://www.recipetineats.com/gado-gado/
+ok  Sauce and salad follow The Kitchn for 4-6 (1 1/2 cups peanuts, 2 chilies, 3 garlic, 2 tbsp kecap manis, 1 tbsp brown sugar, 1 tsp each fish sauce and rice vinegar, 1 tsp kosher salt (1/2 tsp table salt here), 3/4 cup water; 4 eggs stood 10 minutes off the boil; cabbage, green beans, sprouts and 1 lb spinach blanched separately; tofu fried 4-5 minutes); its leftovers keep 5 days, we say 4 because of the peeled eggs
+ok  RecipeTin Eats (for 2) uses a peanut butter, coconut milk and curry paste sauce over the same blanched sprouts and spinach, potatoes boiled about 5 minutes, eggs and fried tofu or tempeh; we use its potatoes in place of The Kitchn's chayote (hard to find here), boiled 8-10 minutes until tender, and tofu only instead of half tempeh
+fix Bean sprouts are blanched 2 minutes until steaming hot all through (The Kitchn says about 1 minute), since Health Canada advises cooking sprouts thoroughly
+
+# goi-ga-vietnamese-chicken-cabbage-salad
+src Delightful Plate | https://delightfulplate.com/vietnamese-chicken-and-cabbage-salad/
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/goi-ga-3362276
+ok  Delightful Plate (2-3 as a main): 18 oz chicken poached covered in 2 1/2 cups water with ginger and 1/2 tsp salt; onion and carrot soaked in 1/2 cup water, 3 tbsp rice vinegar and 1/4 tsp salt; 12 oz cabbage salted 5 minutes and squeezed; dressing 2 1/2 tbsp lime juice, 2 tbsp fish sauce, 2-3 tsp sugar; ours is scaled about 1.5x for 4, with boneless chicken
+ok  Food Network poaches a whole chicken with ginger and onion to 165°F, chills it in ice water, and dresses the cabbage with lime, fish sauce, sugar, garlic and Thai chilies, plus mint, Thai basil and peanuts; we borrow its garlic, chili and mint
+ok  Neither source gives a fridge time; 3 days is ours for cooked chicken, with the dressing packed apart
+
+# soboro-don-japanese-chicken-and-egg-rice-bowls
+src Just One Cookbook | https://www.justonecookbook.com/tori-soboro-don/
+src No Recipes | https://norecipes.com/soboro-don-chicken-rice-bowl/
+ok  Just One Cookbook (per 2): 1/2 lb ground chicken with 1 tsp ginger, 1 tbsp each sake and mirin, 1-1 1/2 tbsp sugar and 2 1/2 tbsp soy, stirred from a cold pan on medium-low until glossy; 3 eggs with 1 tbsp sugar and 1/4 tsp kosher salt, stirred into curds; peas and 500 g cooked short-grain rice
+ok  No Recipes (per 2): 210 g chicken with 2 tbsp sake or water, 1 tbsp soy, 2 tsp sugar and 1 tsp ginger, liquid boiled off at the end; 4 eggs with 2 tsp sugar and 1/4 tsp salt. Ours doubles for 4 and takes the middle (1/4 cup soy and 2 tbsp sugar for 450 g chicken), using water instead of sake and mirin as No Recipes allows, so there's no alcohol
+fix Eggs cooked until no wet egg is left (Just One Cookbook stops while still moist) and chicken to 74°C, since this is packed and reheated
+
+# hiyashi-chuka-japanese-cold-ramen-salad
+src Pickled Plum | https://pickledplum.com/hiyashi-chuka-recipe/
+src RecipeTin Japan | https://japan.recipetineats.com/hiyashi-chuka-cold-ramen/
+ok  Dressing, noodles and vegetables follow Pickled Plum doubled (per 2: 3 tbsp each rice vinegar and soy, 1 tbsp each sugar, water and sesame oil, 1/2 tbsp sesame seeds; 6 oz dried or 12 oz fresh ramen rinsed cold; cucumber, lettuce, cherry tomatoes, green onion, a thin 2-egg crepe and karashi)
+ok  RecipeTin Japan (per 2) has a close dressing (4 tbsp soy, 3 tbsp vinegar, 2 tbsp each dashi and sugar, sake, sesame oil) and tops it with 100 g ham, cucumber, sprouts, wood ear and egg crepes cooked about 1 minute and flipped; we use its ham instead of Pickled Plum's shrimp and its flip-to-finish crepe, and leave out the sake
+ok  Neither gives a fridge time; 2 days is ours, with the noodles tossed in a little sesame oil and the dressing packed apart so they stay springy
+
+# bibim-guksu-korean-spicy-cold-noodles
+src My Korean Kitchen | https://mykoreankitchen.com/spicy-sweet-and-vinegary-noodles-bibim-guksu/
+src Takes Two Eggs | https://takestwoeggs.com/bibim-guksu-korean-spicy-cold-noodles/
+ok  My Korean Kitchen (per 2, doubled here): 180 g buckwheat or soba noodles boiled about 3 minutes and rinsed cold; 2 tbsp each gochujang and rice vinegar, 1 tbsp each soy, honey, brown sugar, sesame oil and sesame seeds; lettuce, 140 g red cabbage, cucumber, carrot and kimchi
+ok  Takes Two Eggs (per 2): 8 oz somyeon, 3 tbsp gochujang, 2 tsp gochugaru, 2 tbsp each soy, sesame oil and vinegar, 3 garlic cloves, 2 1/2 tbsp honey, with cucumber, kimchi and an egg; leftovers 3 days. We add its garlic and keep 2 days since the noodles soften
+fix Eggs are hard-boiled (12 minutes) instead of Takes Two Eggs' soft-boiled egg, since they are packed for lunch
+
+# tortellini-pasta-salad
+src Foodiecrush | https://www.foodiecrush.com/tortellini-pasta-salad/
+src Two Peas & Their Pod | https://www.twopeasandtheirpod.com/italian-tortellini-salad/
+ok  Dressing and mix-ins follow Foodiecrush (1/2 cup olive oil, 1/4 cup red wine vinegar, 1 tbsp Italian seasoning, 1 tsp kosher salt, 1/2 tsp pepper, 1/8 tsp chili flakes, 1 garlic clove; 20 oz tortellini cooked 2-3 minutes and rinsed cold, 8 oz salami, 16 oz mozzarella pearls, artichokes, olives, cherry tomatoes, cucumbers, red onion, basil; rests 30 minutes; serves 10 as a side). We use 600 g tortellini as 6 lunch portions and less cheese (200 g bocconcini)
+ok  Two Peas & Their Pod: 18 oz tortellini, 8 oz salami, olives, tomatoes, red bell pepper, red onion, pepperoncini, Parmesan and basil for 8; it dresses only half the salad when making ahead and keeps it 3 days (Foodiecrush says 1 day). We follow its half-dressing method, red pepper and 3 days
+
+# huli-huli-chicken-bowls
+src RecipeTin Eats | https://www.recipetineats.com/huli-huli-chicken-hawaiian/comment-page-4/
+src The Defined Dish | https://thedefineddish.com/grilled-huli-huli-inspired-chicken/
+ok  The Defined Dish (base, for 6): 2 lb thighs in 1/2 cup each pineapple juice and soy, 1/4 cup ketchup, 1/3 cup brown sugar, 4 garlic cloves, 1 tsp ginger, 2 tbsp sriracha, 1 tbsp sesame oil, with 1/2 cup set aside for basting; 4-12 hours; grilled 5-7 minutes a side to 165°F; coconut-lime rice (1 cup rice, 1/2 cup broth, 1 cup coconut milk, lime) and grilled pineapple. Ours uses its marinade for 800 g, 1 1/2 cups rice for 4
+ok  RecipeTin Eats (1.5 kg for 5-6): pineapple juice, ketchup, soy, brown sugar, 1 1/2 tbsp each ginger and garlic, sriracha, 2 tbsp rice vinegar, sesame oil and 1/4 cup sherry, reserved basting marinade, cooked 4 + 3 minutes then basted and flipped each minute to 75°C for thighs. We use its pan method, add its vinegar and a little more ginger, and leave out the sherry (The Defined Dish has none)
+ok  Marinating window 4-24 hours sits between The Defined Dish (4-12) and RecipeTin (3 minimum, 24-48 best); neither gives a fridge time, 3 days is ours
+
+# cuban-mojo-chicken-bowls
+src The Roasted Root | https://www.theroastedroot.net/grilled-cuban-mojo-chicken-bowls
+src Jar of Lemons | https://www.jaroflemons.com/cuban-mojo-chicken-and-rice/
+ok  The Roasted Root (base): mojo of 2/3 cup orange juice, 3 tbsp lime juice, 2/3 cup olive oil, zest, garlic, onion, cumin, oregano, honey and ginger; part marinates 1 lb chicken 1-8 hours and the rest is drizzled over bowls of 1 1/2 cups rice, a can of black beans, tomato, red onion and avocado; oven 350°F 15 minutes then broiled to 165°F
+ok  Jar of Lemons: orange and lime juice and zest, 2 tbsp oil, 1/2 cup cilantro, 2 garlic, 1/2 tsp each cumin and oregano for 2 lb chicken, marinated 2-8 hours, baked at 350°F about 30 minutes to 165°F, with rice, black beans and mango-avocado salsa. Ours takes the middle: Roasted Root's juices with 1/3 cup oil, Jar of Lemons' cilantro, spices, bake time and mango; no honey or ginger
+fix The reserved mojo has raw garlic and onion in oil, so it stays in the fridge and is used within 3 days (Health Canada's limit for garlic in oil is 4)
+
+# moroccan-chickpea-quinoa-salad
+src Little Spice Jar | https://littlespicejar.com/?p=7213
+src Ambitious Kitchen | https://www.ambitiouskitchen.com/2018/01/moroccan-chickpea-quinoa-salad/
+ok  Little Spice Jar (base): a can of chickpeas, 1 cup matchstick carrots, 4 scallions, 1/3 cup each dates and golden raisins, 1/4 cup pistachios, a bunch of parsley; dressing 1/3 cup olive oil, 2 tbsp lemon juice, 1 tbsp honey or maple syrup, 1/2 tsp each cumin and salt, 1/8 tsp cayenne; keeps about a week
+ok  Ambitious Kitchen cooks 1 cup quinoa in 2 cups liquid with turmeric, cumin, cinnamon and salt for 15 minutes and serves it as 4 meal-prep lunches with chickpeas, dried fruit, parsley and nuts; we use its 1 cup quinoa and spices (Little Spice Jar uses 1/2 cup, too little for a main) with 1 3/4 cups water, since its commenters found 2 cups too wet, and 3 tbsp lemon to suit the bigger batch
+ok  Maple syrup (Little Spice Jar's option) keeps it vegan; 5 days in the fridge is a little under Little Spice Jar's week
+
+# cuban-picadillo-rice-bowls
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/cuban-picadillo.html/comment-page-1
+src A Spicy Perspective | https://www.aspicyperspective.com/cuban-beef-picadillo
+ok  Once Upon a Chef (base, serves 4): 1 1/4 lb 85% beef rested 20 minutes with 1/4 tsp baking soda and 1 tbsp water; onion and green pepper 5 minutes, 2 garlic cloves; 8 oz tomato sauce, 1/2 cup broth, 1/2 cup raisins, 2 packets Sazón, 1 tsp each salt and cumin, 1 1/2 tsp brown sugar, 1/4 cup olives; beef covered 10-12 minutes; 1 tbsp red wine vinegar; over rice with black beans; keeps 3 days, freezes 3 months
+ok  A Spicy Perspective: 2 lb beef with onion, garlic, serrano, cumin, smoked paprika and cinnamon, a 15 oz can tomato sauce, 1 tbsp vinegar, 1 cup olives and 3/4 cup raisins simmered 5-7 minutes, over rice with black beans; keeps 4 days, freezes 3 months. We use 1/2 cup olives, between the two
+
+# jeyuk-deopbap-korean-spicy-pork-rice-bowls
+src Beyond Kimchee | https://www.beyondkimchee.com/spicy-korean-pork
+src My Korean Kitchen | https://mykoreankitchen.com/jeyuk-bokkeum-korean-spicy-pork-stir-fry/
+ok  Beyond Kimchee (base): 2 lb thinly sliced pork shoulder in 6 tbsp gochujang, 1-2 tbsp gochugaru, 2 tbsp each soy, mirim and sugar, 3 garlic cloves, 1 1/2 tsp ginger, 1 tbsp each sesame oil and seeds, 1/2 tsp pepper; 2 tsp sugar caramelized in 2 tbsp oil with green onion, then stir-fried with onion 3-4 minutes on high; marinate up to 24 hours; keeps 3 days, freezes 2 months
+ok  My Korean Kitchen: about 800 g pork in a gochujang, soy, sugar, rice wine, ginger, garlic and gochugaru paste, marinated 30 minutes to overnight and stir-fried with onion, carrot and cabbage, served with rice; we add its carrot and cabbage
+ok  Mirim and rice wine left out so it's alcohol-free; 1 extra tbsp sugar and 2 tbsp water stand in, and 1 tbsp (not 2 tsp) sugar is caramelized
+
+# olivier-salad-russian-potato-salad
+src The Daring Gourmet | https://www.daringgourmet.com/olivier-salad/
+src Natasha's Kitchen | https://natashaskitchen.com/wprm_print/chicken-olivye-chicken-potato-salad
+ok  The Daring Gourmet (base): 2 lb Yukon Golds, 3 carrots, small onion, 1 1/2 cups peas, 1 lb smoked ham, 4-5 hard-boiled eggs, 2/3 cup dill pickles, 2 tbsp capers; dressing 1 cup mayo, 1/4 cup sour cream, green onions, dill, 1 tbsp Dijon, 1 1/2 tsp Worcestershire, 1 1/2 tsp kosher salt, 1/2 tsp each pepper and sugar; chilled 1 hour; keeps 3-4 days. It says 10 side servings; we call it 6 lunches
+ok  Natasha's Kitchen: diced potatoes and carrots boiled 10-12 minutes, 2 cups peas, 5 eggs, chopped pickles, onion, dill and mayo, with chicken in place of ham. The Daring Gourmet boils 3-5 minutes; we take the middle, 6-8 minutes from cold water until just tender
+fix Frozen peas are boiled for a minute with the potatoes rather than only thawed, since Canadian food-safety advice is to cook frozen vegetables
+
+# arepas-reina-pepiada-venezuelan-chicken-avocado-arepas
+src Laylita's Recipes | https://www.laylita.com/recipes/reina-pepiada-chicken-avocado-arepa/
+src Food Network | https://www.foodnetwork.com/fnk/recipes/reina-pepiada-arepas-arepas-with-chicken-avocado-salad-9414666
+ok  Dough follows Laylita's (2 cups precooked corn flour, 2 1/4 cups warm water, 1 tsp salt, 1 tbsp oil; 6 arepas cooked 5 minutes, flipped, then covered 5 minutes more); Food Network uses 2 cups flour with about 2 cups water and 1 1/4 tsp salt, browns 5 minutes a side and then bakes at 190°C 20-25 minutes, so we allow up to 7 minutes covered for a crusty finish
+ok  Filling follows Laylita's (300 g shredded cooked chicken, about 300 g avocado, 3 tbsp mayonnaise, 1 tbsp each olive oil and lemon juice, onion, cilantro, garlic); Food Network matches with 11 oz chicken, 1 large avocado, 1/3 cup mayonnaise and 2 tbsp lime juice
+
+# choripan-argentine-chorizo-sandwiches
+src Saveur | https://www.saveur.com/argentinian-choripan-grilled-chorizo-sandwiches-with-chimichurri-recipe
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/choripan-argentina
+ok  Follows Saveur (4 fresh Argentine-style chorizo, 4 hero rolls; chimichurri of 1/4 cup each onion and parsley, 1 garlic clove, 7 tbsp olive oil, 3 tbsp red wine vinegar, 1/2 tsp salt, 1/4 tsp pepper; grilled 30-35 minutes, rested chimichurri 15 minutes to 12 hours); Chili Pepper Madness grills 6 sausages about 20 minutes indirect then 4-5 minutes a side direct, with a chimichurri of 1/4 cup each vinegar and olive oil plus herbs and jalapeño
+fix Cooked to 71°C, Health Canada's temperature for pork sausage; Chili Pepper Madness aims for 65°C and Saveur gives no temperature
+
+# chivito-uruguayan-steak-sandwich
+src Barbecue Bible | https://barbecuebible.com/recipe/chivito-uruguays-amazing-steak-egg-sandwich/
+src Saveur | https://www.saveur.com/recipes/chivito-uruguayan-cheesesteak-sandwich-recipe/
+ok  Follows Barbecue Bible, doubled (per 2 sandwiches: 2 kaiser rolls, 3 tbsp mayo, 4 bacon slices, two 3-4 oz steaks pounded to 6 mm and cooked about 2 minutes a side for medium, 2 slices Jack or mild cheddar, 2 eggs fried in the bacon fat, 1 tomato); Saveur makes 1 sandwich with a 6 mm strip steak seared 1-2 minutes a side, bacon, mozzarella, hard-boiled egg and pickled hot peppers
+fix Eggs are flipped and fried until the yolks are firm, as Health Canada advises; Barbecue Bible fries them 2 minutes plus 1 with no doneness given, and Saveur uses a hard-boiled egg. Steak taken to at least 63°C, Health Canada's minimum for beef steaks
+
+# pambazos-chile-dipped-potato-and-chorizo-sandwiches
+src Rick Bayless | https://rickbayless.com/recipe/pambazo-tortas
+src The Splendid Table | https://www.splendidtable.org/recipes/guajillo-soaked-crusty-bread-stuffed-with-potatoes-and-chorizo
+ok  Follows Rick Bayless (4 guajillos, 3 garlic cloves, 3/4 cup water, 1/4 tsp each cinnamon and pepper, 1/8 tsp cloves; 1 lb chorizo with onion cooked 8-10 minutes, 1 lb potatoes microwaved 4-5 minutes; rolls brushed with sauce and baked at 220°C 8 minutes, then oiled and baked 4 more; 6 pambazos); The Splendid Table cooks 1 lb chorizo with 2 lb potatoes for 8-10 rolls and dips and pan-fries the bread instead, the traditional method Bayless also gives
+ok  Bayless salts the sauce with about 2 tsp; we start with 1 tsp and taste, since the chorizo is already well seasoned. Splendid Table says the filling and sauce keep 4 days in the fridge; we say 3
+
+# gilgeori-toast-korean-street-toast
+src Maangchi | https://www.maangchi.com/recipe/street-toast
+src Korean Bapsang | https://www.koreanbapsang.com/wprm_print/gilgeori-toast-korean-street-toast
+ok  Follows Maangchi, times 4 (per sandwich: 5-6 oz shredded cabbage squeezed with onion, 2 green onions, carrot and 1/4 tsp salt, 1 egg mixed in, cooked in butter 2-3 minutes a side over medium; 2 slices toasted bread, 2 tsp sugar, 1-2 tbsp ketchup, optional mustard); Korean Bapsang uses 3-4 oz cabbage per egg, cooked about 3 minutes then 2 minutes after flipping, bread toasted 1-2 minutes a side, sugar and ketchup to taste
+ok  Cabbage is 125 g a sandwich, between Maangchi's 140-170 g and Korean Bapsang's 85-115 g; sugar is 1 1/2 tsp a sandwich, a little under Maangchi's 2 tsp, since Korean Bapsang leaves it to taste. Both cook the patty on both sides until set, so the egg is cooked through
+
+# rou-jia-mo-xi-an-braised-pork-buns
+src The Woks of Life | https://thewoksoflife.com/chinese-hamburgers-rou-jia-mo/
+src Red House Spice | https://redhousespice.com/chinese-pork-burger/
+ok  Follows The Woks of Life scaled to two-thirds (for 12: 2 lb pork belly blanched then simmered in 3 cups water with 2 tbsp light and 1 tbsp dark soy, 12 g rock sugar, scallions, ginger, star anise, cinnamon, Sichuan pepper and bay 90-120 minutes; buns of 3 1/2 cups flour, 2 tsp yeast, 3/4 tsp salt, 1-1 1/4 cups water, kneaded 10 minutes, risen 1 hour, coiled and griddled covered 2 minutes then uncovered 1 minute a side); Red House Spice braises 1 lb belly at least 1 hour with similar spices and dried chilies and dry-cooks 4 buns from 2 cups flour on low with a lid
+ok  Shaoxing wine is left out of the braise (The Woks of Life uses 1/4 cup, Red House Spice 1 tbsp); the soy and spices carry the flavour without it. The Woks of Life's black cardamom and galangal are left out too; Red House Spice uses neither
+
+# macanese-pork-chop-buns
+src Omnivore's Cookbook | https://omnivorescookbook.com/pork-chop-bun/
+src The Woks of Life | https://thewoksoflife.com/pork-chop-bun/
+ok  Follows Omnivore's Cookbook (2 tbsp light soy, 4 garlic cloves, 1 tsp sugar, 1/4 tsp each pepper and salt, 1/8 tsp five-spice for 4 chops 1 cm thick, marinated 1 hour to overnight, seared in 2 tbsp oil pressed flat; buttered toasted Portuguese rolls, tomato, lettuce); The Woks of Life marinates 6 chops 2 hours to overnight with 1 tbsp soy, 1 garlic clove, 1/2 tsp each sugar and salt, 1/8 tsp five-spice and fries them in a corn-flake crust 2-3 minutes a side, served with sliced onion as ours is
+ok  Shaoxing wine is left out of the marinade (Omnivore's uses 2 tbsp, The Woks of Life 1 tbsp); soy and garlic carry the flavour without it
+fix Cooked to 71°C, Health Canada's temperature for pork; Omnivore's Cookbook takes the chops off at 60°C to rest up to 63-65°C, and The Woks of Life gives no temperature
+
+# durban-chicken-bunny-chow
+src The Cinnamon Jar | https://thecinnamonjar.com/bunny-chow/
+src Great Curry Recipes | https://greatcurryrecipes.net/2022/08/15/bunny-chow-recipe/
+ok  Follows The Cinnamon Jar (1 kg diced chicken thighs, 2 onions, cinnamon, bay, curry leaves, cumin seed, cardamom, 4 tsp Durban masala, 2 tsp garam masala, 1 tsp each turmeric and coriander, a 400 g can of tomatoes, 1 tbsp sugar, 1 1/2-2 tsp salt, 1 1/2-2 cups water, simmered covered about 30 minutes, 2 cm bread walls); Great Curry Recipes uses 900 g thighs with the same whole spices and curry leaves, adds potato and rutabaga, and cooks until the chicken is done and the sauce thick
+ok  The Cinnamon Jar lists 2 loaves but gives the yield as 4 quarter bunnies, which is one loaf; we use one large loaf cut in quarters
+
+# chopped-cheese-sandwiches
+src America's Test Kitchen | https://www.americastestkitchen.com/cookscountry/recipes/11927-chopped-cheese-sandwiches
+src Chef Billy Parisi | https://www.billyparisi.com/chopped-cheese/
+ok  Amounts follow America's Test Kitchen (1 lb 85% beef, 1 onion, 1 tsp each adobo and seasoned salt, cooked about 8 minutes; 4 sub rolls with 1/3 cup mayo and 2 tbsp ketchup, 8 slices American cheese, 2 tomatoes, 2 cups iceberg; wrapped in parchment and cut through it), which melts the cheese on in a 200°C oven
+ok  The cheese is chopped into the beef in the pan as Billy Parisi does (2 lb 80/20 beef with 4 tsp adobo and 2 tsp sazón, 8-10 cheese slices chopped through, rolls toasted with mayo, wrapped in foil), which is how bodegas make it
+
+# musakhan-rolls-palestinian-sumac-chicken-rolls
+src Urban Farm and Kitchen | https://urbanfarmandkitchen.com/musakhan-rolls-crispy-palestinian-sumac-chicken/
+src The Matbakh | https://thematbakh.com/palestinian-sumac-chicken-rolls-musakhan/
+ok  Follows Urban Farm and Kitchen (2 lb chicken thighs with 1 tbsp oil, 2 tbsp lemon, 1 tbsp sumac and 1 tsp seven-spice roasted at 190°C 30-40 minutes; 2 large red onions in 2 tbsp oil 15-20 minutes with 1 tbsp sumac; 2 tbsp pine nuts plus garnish; about 1/2 cup filling per roll, baked 15-20 minutes until crisp)
+ok  The Matbakh boils 3 lb chicken with allspice, cinnamon and cardamom, cooks 9 onions in 1/3 cup olive oil, uses 4 tbsp sumac for 10 rolls and bakes them at 180°C 15-20 minutes until golden
+
+# tortas-de-milanesa-mexican-chicken-cutlet-sandwiches
+src Mama Maggie's Kitchen | https://inmamamaggieskitchen.com/torta-de-milanesa/
+src Mexican Please | https://www.mexicanplease.com/milanesa-torta-baked-chicken-cutlet-sandwich-avocado-pico-de-gallo-chipotle-mayo/
+ok  Follows Mama Maggie's Kitchen (2 chicken breasts halved and pounded; 1 cup flour, 2 eggs, 1 cup breadcrumbs with 1 tsp each salt, oregano, cumin, garlic and onion powder and paprika; fried in 1/2 cup oil 3-4 minutes a side; 4 bolillos with 4 tbsp mayo, pickled jalapeños, lettuce, tomato and avocado); Mexican Please halves and pounds 2 breasts to 6 mm, breads them in 1/2 cup flour, 2 eggs and 1 1/2 cups crumbs and bakes them at 200°C 15-20 minutes, served with avocado, pico de gallo and chipotle mayo
+ok  Mama Maggie's lists 1/2 tsp ground chile de árbol as optional in the crumbs; we leave it out for a kid-friendlier cutlet, with heat from the jalapeños

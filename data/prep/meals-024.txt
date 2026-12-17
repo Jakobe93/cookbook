@@ -1,0 +1,98 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+chacarero-chilean-steak-and-green-bean-sandwich | keeps 2 ; ahead 2 @1: Blanch the green beans and refrigerate
+
+portuguese-bean-soup | keeps 4 ; freezes 3 ; ahead 3 @1-4: Make the soup and refrigerate
+
+kimchi-jjigae-korean-kimchi-stew | keeps 3 ; freezes 2 ; ahead 2 @2-4: Make the stew and refrigerate
+
+ribollita-tuscan-bean-and-bread-soup | keeps 3 ; freezes 3 ; ahead 3 @2-4: Make the soup without the bread and refrigerate, adding the bread when reheating
+
+irish-stew | keeps 3 ; ahead 2 @1-5: Make the stew and refrigerate
+
+chicken-paprikash-with-egg-noodles | keeps 3 ; ahead 1 @1-3: Braise the chicken and refrigerate, then add the sour cream when reheating
+
+sinigang-na-baboy-filipino-sour-pork-soup | keeps 3 ; ahead 2 @1-2: Simmer the pork broth and refrigerate, then add the vegetables when reheating
+
+brunswick-stew | keeps 4 ; freezes 3 ; ahead 3 @1-3: Make the stew and refrigerate
+
+stuffed-pepper-soup | keeps 4 ; freezes 3 ; ahead 3 @1-4: Make the soup and rice, store them separately and refrigerate
+
+kapusniak-polish-sauerkraut-soup-with-kielbasa | keeps 3 ; freezes 3 ; ahead 2 @1-5: Make the soup and refrigerate
+
+caldo-de-res-mexican-beef-and-vegetable-soup | keeps 4 ; freezes 3 ; ahead 3 @1-5: Make the soup and refrigerate
+
+nikujaga-japanese-beef-and-potato-stew | keeps 3 ; ahead 2 @1-4: Make the stew and refrigerate
+
+fasolada-greek-white-bean-soup | keeps 4 ; freezes 3 ; ahead 3 @1-3: Make the soup without the lemon and parsley and refrigerate
+
+nasi-lemak-malaysian-coconut-rice-breakfast | keeps 3 ; ahead 3 @3-4: Make the sambal and fry the anchovies
+
+tapsilog-beef-tapa-garlic-rice-and-egg | keeps 3 ; window 4-24h @1: Marinate the beef in the fridge
+
+calentado-colombian-rice-and-bean-breakfast | keeps 2
+
+egg-bhurji-with-pav-indian-spiced-scrambled-eggs | keeps 1
+
+machaca-con-huevo-shredded-beef-and-eggs | keeps 2
+
+sucuklu-yumurta-turkish-sausage-and-eggs | keeps 0
+
+gyeran-bap-korean-egg-rice | keeps 0
+
+banh-mi-op-la-vietnamese-fried-egg-baguette | keeps 0
+
+kedgeree-curried-smoked-haddock-rice | keeps 2
+
+mangu-con-los-tres-golpes-dominican-breakfast | keeps 2
+
+hong-kong-macaroni-soup-with-ham-and-egg | keeps 0
+
+pan-con-chicharron-peruvian-pork-belly-sandwiches | keeps 3 ; ahead 2 @1-2: Roast the pork belly
+
+carrot-cake-overnight-oats | keeps 4 ; window 6-96h @1-2: Mix the jars and chill
+
+pumpkin-pie-overnight-oats | keeps 4 ; freezes 3 ; window 2-96h @1-2: Mix the jars and chill
+
+bircher-muesli | keeps 4 ; window 0.5-96h @1-3: Mix the jars and chill
+
+breakfast-cookies | keeps 5 ; freezes 3 ; ahead 5 @1-5: Bake the cookies
+
+cottage-cheese-egg-bake | keeps 3 ; freezes 2
+
+breakfast-taquitos | keeps 3 ; freezes 2
+
+spinach-feta-breakfast-wraps | keeps 4 ; freezes 3
+
+breakfast-egg-rolls | keeps 3 ; freezes 3 ; ahead 1 @1-2: Make the filling and refrigerate
+
+sausage-kolaches-klobasniki | keeps 3 ; freezes 3
+
+vegan-breakfast-sandwiches | keeps 4 ; freezes 3
+
+ham-and-egg-onigirazu-japanese-rice-sandwiches | keeps 1 ; ahead 1 @2: Cook the eggs and ham
+
+breakfast-stuffed-peppers | keeps 4 ; freezes 3
+
+chicken-tetrazzini | keeps 4 ; freezes 3
+
+pastitsio | keeps 4 ; freezes 3 ; ahead 1 @1: Make the meat sauce and refrigerate
+
+moong-dal-khichdi | keeps 3 ; freezes
+
+dal-makhani-with-rice | keeps 3 ; freezes 3 ; window 8-24h @1: Soak the dal and beans
+
+japanese-beef-curry-kare-raisu | keeps 3 ; freezes 1
+
+chicken-nasi-goreng | keeps 3 ; freezes 3 ; ahead 1 @1: Cook and chill the rice
+
+chicken-mee-goreng | keeps 2
+
+chicken-madras-with-rice | keeps 3 ; freezes 3
+
+hawaiian-shoyu-chicken | keeps 4 ; freezes 3
+
+chicken-afritada | keeps 3 ; freezes 2
+
+arroz-chaufa-peruvian-chicken-fried-rice | keeps 3 ; ahead 1 @1: Cook and chill the rice
+
+kabuli-pulao | keeps 3 ; freezes 3 ; ahead 1 @1-3: Fry the onions, braise the lamb and make the toppings
