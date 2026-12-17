@@ -38,7 +38,7 @@
           "image": "./assets/splash-blank.png",
           "imageWidth": 100,
           "resizeMode": "contain",
-          "backgroundColor": "#141A20",
+          "backgroundColor": "#F6F3EE",
           "dark": {
             "image": "./assets/splash-blank.png",
             "backgroundColor": "#141A20"

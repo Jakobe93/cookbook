@@ -1,4 +1,4 @@
-// The opening animation. The native splash is plain navy (Android crops its image to a small
+// The opening animation, in the app's light or dark look. The native splash is plain (navy or cream) (Android crops its image to a small
 // circle, which would cut the plate off at this size), so the logo fades in here: the clock on
 // the dome's peak with its hands at 12. The clock then glides to the bottom right while its
 // hands sweep into a check, landing on the app icon. Then the logo lifts away and the app
@@ -12,10 +12,15 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { AccessibilityInfo, Animated, Easing, Image, Pressable, StyleSheet, useWindowDimensions } from 'react-native';
 import Svg, { Defs, RadialGradient, Rect, Stop } from 'react-native-svg';
 
-const NAVY = '#141A20';
 const CYAN = '#34C9E8';
-const GLOW_IN = '#242E3A'; // lighter slate behind the logo,
-const GLOW_OUT = '#0C1014'; // falling to deeper navy at the edges
+// Dark mode: navy, a lighter slate glow behind the logo falling to deeper navy at the edges.
+// Light mode: cream, a white glow falling to a deeper cream, with the logo in navy.
+const LOOK = {
+  dark: { bg: '#141A20', glowIn: '#242E3A', glowOut: '#0C1014',
+    base: require('../../assets/intro/base.png'), clock: require('../../assets/intro/clock.png') },
+  light: { bg: '#F6F3EE', glowIn: '#FFFFFF', glowOut: '#E8E1D6',
+    base: require('../../assets/intro/base-light.png'), clock: require('../../assets/intro/clock-light.png') },
+};
 const SIZE = 300; // dp
 const k = SIZE / 1024;
 
@@ -43,9 +48,10 @@ export const exitStyle = (exit: Animated.Value) => ({
   transform: [{ scale: exit.interpolate({ inputRange: [0, 0.25, 1], outputRange: [0.96, 0.96, 1] }) }],
 });
 
-type Props = { reduceMotion: boolean; exit: Animated.Value; onDone: () => void };
+type Props = { dark: boolean; reduceMotion: boolean; exit: Animated.Value; onDone: () => void };
 
-export function IntroSplash({ reduceMotion, exit, onDone }: Props) {
+export function IntroSplash({ dark, reduceMotion, exit, onDone }: Props) {
+  const look = dark ? LOOK.dark : LOOK.light;
   const p = useRef(new Animated.Value(0)).current;
   const enter = useRef(new Animated.Value(0)).current;
   const [loaded, setLoaded] = useState(0);
@@ -135,14 +141,14 @@ export function IntroSplash({ reduceMotion, exit, onDone }: Props) {
   };
 
   return (
-    <Animated.View style={[StyleSheet.absoluteFill, styles.wrap, { opacity: s.navy }]} pointerEvents={skipping ? 'none' : 'auto'}>
+    <Animated.View style={[StyleSheet.absoluteFill, styles.wrap, { backgroundColor: look.bg, opacity: s.navy }]} pointerEvents={skipping ? 'none' : 'auto'}>
       {/* The glow fades in with the logo over the flat navy of the native splash. */}
       <Animated.View style={[StyleSheet.absoluteFill, { opacity: enter }]} pointerEvents="none">
         <Svg width={width} height={height}>
           <Defs>
             <RadialGradient id="glow" cx={width / 2} cy={height / 2} rx={width * 0.75} ry={width * 0.94} gradientUnits="userSpaceOnUse">
-              <Stop offset="0" stopColor={GLOW_IN} />
-              <Stop offset="1" stopColor={GLOW_OUT} />
+              <Stop offset="0" stopColor={look.glowIn} />
+              <Stop offset="1" stopColor={look.glowOut} />
             </RadialGradient>
           </Defs>
           <Rect width={width} height={height} fill="url(#glow)" />
@@ -153,7 +159,7 @@ export function IntroSplash({ reduceMotion, exit, onDone }: Props) {
         style={[styles.box, { opacity: s.logoOpacity, transform: [{ translateY: s.logoLift }, { scale: s.logoScale }] }]}
         pointerEvents="none"
       >
-        <Image source={require('../../assets/intro/base.png')} style={styles.base} fadeDuration={0} onLoad={() => setLoaded((n) => n + 1)} />
+        <Image source={look.base} style={styles.base} fadeDuration={0} onLoad={() => setLoaded((n) => n + 1)} />
         <Animated.View
           style={{
             position: 'absolute',
@@ -164,7 +170,7 @@ export function IntroSplash({ reduceMotion, exit, onDone }: Props) {
             transform: [{ translateX: s.tx }, { translateY: s.ty }, { scale: s.scale }],
           }}
         >
-          <Image source={require('../../assets/intro/clock.png')} style={{ width: face, height: face }} fadeDuration={0} onLoad={() => setLoaded((n) => n + 1)} />
+          <Image source={look.clock} style={{ width: face, height: face }} fadeDuration={0} onLoad={() => setLoaded((n) => n + 1)} />
           <Animated.View style={[StyleSheet.absoluteFill, { transform: [{ translateX: s.px }, { translateY: s.py }] }]}>
             {hand(SHORT, s.shortRot)}
             {hand(LONG, s.longRot)}
@@ -176,7 +182,7 @@ export function IntroSplash({ reduceMotion, exit, onDone }: Props) {
 }
 
 const styles = StyleSheet.create({
-  wrap: { backgroundColor: NAVY, alignItems: 'center', justifyContent: 'center', zIndex: 100, elevation: 100 },
+  wrap: { alignItems: 'center', justifyContent: 'center', zIndex: 100, elevation: 100 },
   box: { width: SIZE, height: SIZE },
   base: { position: 'absolute', width: SIZE, height: SIZE },
 });

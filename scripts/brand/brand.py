@@ -124,6 +124,17 @@ def save(arr, name, size=None, flat=False):
     im.save(os.path.join(ASSETS, name)); print('wrote assets/' + name)
 
 
+def to_light(arr):
+    """Light-mode copy of an RGBA layer: cream and navy swap places, the cyan check stays."""
+    rgb = arr[..., :3].astype(np.float32)
+    navy, cream = NAVY8, np.array([0xF6, 0xF3, 0xEE], np.float32)
+    t = np.clip((rgb.mean(2) - navy.mean())/(cream.mean() - navy.mean()), 0, 1)[..., None]  # 0 navy .. 1 cream
+    swapped = navy*t + cream*(1 - t)
+    cyan = np.clip(((rgb[..., 2] - rgb[..., 0]) - 60)/60, 0, 1)[..., None]
+    out = swapped*(1 - cyan) + rgb*cyan
+    return np.dstack([out.clip(0, 255).round().astype(np.uint8), arr[..., 3]])
+
+
 def inset(arr, px=620):
     art = Image.fromarray(arr, 'RGBA').resize((px, px), Image.LANCZOS)
     c = Image.new('RGBA', (1024, 1024), (0, 0, 0, 0)); o = (1024 - px)//2; c.alpha_composite(art, (o, o))
@@ -146,9 +157,11 @@ def assets():
     s, c = surface(); draw_state(c, plate, 0.0, SPLASH_SHIFT); save(to_array(s), 'splash-icon.png')
     # Intro layers for src/components/IntroSplash.tsx.
     os.makedirs(os.path.join(ASSETS, 'intro'), exist_ok=True)
-    s, c = surface(); c.translate(0, SPLASH_SHIFT); draw_base(c, plate); save(to_array(s), 'intro/base.png')
+    s, c = surface(); c.translate(0, SPLASH_SHIFT); draw_base(c, plate); base = to_array(s)
+    save(base, 'intro/base.png'); save(to_light(base), 'intro/base-light.png')
     R = START[2]; size = int(math.ceil(R*1.12))*2
-    s, c = surface(size*2, size*2); c.scale(2, 2); draw_face(c, size/2, size/2, R); save(to_array(s), 'intro/clock.png')
+    s, c = surface(size*2, size*2); c.scale(2, 2); draw_face(c, size/2, size/2, R); face = to_array(s)
+    save(face, 'intro/clock.png'); save(to_light(face), 'intro/clock-light.png')
 
 
 def preview(out, w=1080, h=1920, fps=30):

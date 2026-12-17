@@ -118,7 +118,7 @@ function Shell({ fontsReady }: { fontsReady: boolean }) {
           <Stack.Screen name="prep" />
         </Stack>
       </Animated.View>
-      {intro && <IntroSplash reduceMotion={state.reduceMotion} exit={exit} onDone={() => setIntro(false)} />}
+      {intro && <IntroSplash dark={c.dark} reduceMotion={state.reduceMotion} exit={exit} onDone={() => setIntro(false)} />}
     </>
   );
 }
