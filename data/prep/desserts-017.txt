@@ -6,3 +6,19 @@ sonhos-portuguese-dream-doughnuts | keeps 0
 majarete-caribbean-corn-pudding | keeps 3 ; window 2-24h @1-4: Make the pudding and chill
 
 pave-de-chocolate-brazilian-chocolate-icebox-dessert | keeps 4 ; window 5-24h @1-4: Make the layers and chill
+
+pets-de-soeur-quebec-brown-sugar-pinwheels | keeps 3 ; freezes 2
+
+hoosier-sugar-cream-pie | keeps 5 ; window 4-48h @1-5: Make the pie and chill
+
+maple-cream-pie | keeps 4 ; freezes 2 ; window 6-48h @1-5: Make the pie and chill
+
+hello-dolly-bars-magic-bars | keeps 5 ; freezes 3
+
+grape-nut-pudding | keeps 4
+
+oatmeal-pie | keeps 4 ; freezes 3
+
+chocolate-dipped-marshmallow-sandwich-cookies | keeps 4 ; freezes 1 ; window 1-24h @1: Make the dough and chill
+
+navajo-fry-bread-with-honey | keeps 0

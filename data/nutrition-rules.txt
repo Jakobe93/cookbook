@@ -328,7 +328,7 @@ granola | 1222
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 rice cereal|crispy rice|crisp rice|rice krispie|puffed rice|murmura|kurmura | 1265
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
-corn flakes|cornflakes|cornflake crumb|corn flake crumb | 1242
+corn flakes|nugget cereal|grape-nuts|bran cereal|cornflakes|cornflake crumb|corn flake crumb | 1242
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 pretzel | 4394 | ml=0.25 each=10
 puri shell|pani puri|golgappa|papdi | 4112 | each=4

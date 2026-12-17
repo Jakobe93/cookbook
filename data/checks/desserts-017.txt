@@ -22,3 +22,55 @@ src Olivia's Cuisine | https://www.oliviascuisine.com/wprm_print/brazilian-choco
 src Receiteria | https://www.receiteria.com.br/receita/pave-de-chocolate/
 ok  Base is Olivia's Cuisine: condensed milk and milk thickened with cornstarch and egg yolks, ladyfingers dipped in hot cocoa milk layered with the cream, chilled overnight, topped with whipped cream (1 pint cream, 1 cup icing sugar for the full pan) and chocolate. Receiteria cooks 1 can condensed milk, 850 ml milk and 3 tbsp cornstarch (no yolks) and layers dipped biscuits with the cream, chilled at least 2 hours.
 fix Left out the Cognac Olivia's Cuisine sprinkles on the ladyfingers. Olivia's quantities (2 cans, 4 cups milk, 2 tbsp cornstarch, 4 yolks, 20 ladyfingers) were for a 15 x 10 inch dish; I scaled to one can with 3 cups milk in the custard (plus 1 cup for dipping), 3 tbsp cornstarch (Receiteria) and 3 yolks for a 23 x 33 cm dish, and used 250 g plain biscuits (Marie) instead of ladyfingers. Added 2 tbsp sugar to the chocolate dipping milk (Olivia's is unsweetened; Receiteria sweetens via cocoa in the custard). Cooked the yolk custard to 74°C. Unsure: the biscuit quantity is my estimate to cover a 23 x 33 cm dish in two layers; add a few more if gaps remain. Serves 12 per both sources.
+
+# pets-de-soeur-quebec-brown-sugar-pinwheels
+src JustAPinch | https://www.justapinch.com/recipes/dessert/other-dessert/pets-de-soeurs.html
+src Food.com | https://www.food.com/recipe/pete-de-soeur-nuns-farts-497772?ref=amp
+fix  JustAPinch (base) makes 12 from 1 cup flour, 4 tbsp softened butter, 3 oz chilled water, 2 tbsp melted butter and only 1 tbsp sugar with 1/4 tsp cinnamon; I doubled the dough (2 cups flour, 1/2 cup butter) for about 24 slices at 375°F. 3 oz of water per cup of flour looks far too wet for a pastry, so I used 6 tbsp for 2 cups, adding a spoonful more only if needed, in line with ordinary pie dough
+ok  Food.com uses 1 lb pastry dough with 1/2 cup brown sugar, 3 tbsp butter and a dash of cinnamon at 375°F, 1/2 inch slices, about 12 minutes; JustAPinch has far less sugar, so I used 1/3 cup sugar and 4 tbsp butter as a middle, and the longer 15 to 20 minute bake of JustAPinch because the slices are 1.5 cm thick
+
+# hoosier-sugar-cream-pie
+src The Recipe Critic | https://therecipecritic.com/sugar-cream-pie/
+src Food Network (Hoosier Mama Pie Company) | https://www.foodnetwork.com/recipes/hoosier-sugar-cream-pie-recipe-1972680.amp
+ok  The Recipe Critic (base) uses a cooked cornstarch, cream and milk filling (4 tbsp cornstarch, 2/3 cup sugar, 1/4 cup butter, 1 1/2 cups cream, 1 cup milk), baked 30 minutes at 325°F and chilled at least 4 hours; I rounded the crust flour up from 1 1/4 to 1 1/3 cups because 1 1/4 cups is tight for a 9-inch crust with a crimped edge
+ok  Food Network (Hoosier Mama) is the baked version with no cornstarch (1 cup sugars, 2 tbsp flour, 2 cups cream, about 40 minutes baked until the edges are set and the center wobbles); it agrees on the wobbly-centre doneness, 2 cups of total dairy-fat-rich liquid and a cool-then-chill finish. Neither source uses eggs, so no custard temperature applies. Food Network gives no clear filling oven temperature and its crust has a printed gap, so I followed The Recipe Critic
+
+# maple-cream-pie
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/maple-cream-pie-recipe
+src House of Nash Eats | https://houseofnasheats.com/maple-cream-pie/
+ok  King Arthur (base) uses a cream cheese crust (6 tbsp butter, 3 oz cream cheese, 1 1/4 cups flour) baked at 375°F, a filling of 2 cups milk, 1 cup cream, 1 cup brown sugar, 1/2 cup maple syrup, 4 yolks, 1/3 cup cornstarch, and a 6 hour minimum chill; I followed all of these
+ok  House of Nash Eats uses a graham crust, 1 1/4 cups maple syrup reduced by half, 4 yolks, 1/4 cup cornstarch, 2 cups milk and 1 cup cream, boiled 1 minute and chilled 3 to 4 hours; it agrees on yolks, milk and cream and on boiling the custard, and its whipped cream topping is 1 cup cream with 3 tbsp icing sugar (I used 2 tbsp, as King Arthur's optional topping does)
+fix  Left out the 2 tsp of bourbon in King Arthur's whipped cream option (no alcohol) and the optional maple flavour and torched-sugar topping. Custard is boiled for a full minute, well past 74°C, which neither source states
+
+# hello-dolly-bars-magic-bars
+src Lil' Luna | https://lilluna.com/hello-dolly-bars/
+src Add a Pinch | https://addapinch.com/?p=76703
+ok  Lil' Luna (base) uses 2 cups graham crumbs, 1/2 cup butter, 1/4 cup sugar, 1 cup each chocolate chips, coconut and pecans and a 14 oz can of condensed milk in a 9x9 pan at 325°F for 25 to 30 minutes
+ok  Add a Pinch uses 350°F for 25 to 30 minutes in a 9x13 pan with 1 1/2 cups crumbs, 1/2 cup butter, 1 cup each chocolate and butterscotch chips, 1 cup coconut, 1/2 cup pecans and the same can; I used 175°C (350°F), a middle between 325°F and 350°F, and Lil' Luna's 9x9 pan for thicker, chewier bars
+
+# grape-nut-pudding
+src New England Today | https://newengland.com/recipe/grape-nut-pudding
+src Food.com | https://www.food.com/amp/recipe/grape-nuts-pudding-43245
+ok  New England Today (base) uses 4 cups milk, 1 cup cereal, 4 eggs, a scant 1/2 cup sugar, 2 1/2 tsp vanilla, 1/4 tsp salt and 1/2 tsp nutmeg, cooled 15 minutes, baked at 350°F in a water bath 50 to 60 minutes until the center is nearly set, rested 20 minutes
+ok  Food.com uses 1 quart milk, 1 cup cereal, 4 eggs, 1/2 cup sugar and 1 tbsp vanilla, baked at 350°F in a water bath with no bake time given; it agrees on the amounts, so I used a full 1/2 cup sugar and kept the lower vanilla
+fix  Added "reaches 74°C", Health Canada's temperature for egg dishes, since neither source gives one. The simmering step is from New England Today (Food.com scalds the milk and soaks 5 minutes)
+
+# oatmeal-pie
+src Melissa's Southern Style Kitchen | https://www.melissassouthernstylekitchen.com/oatmeal-pie/
+src Taste of Home | https://www.tasteofhome.com/recipes/oatmeal-pie
+ok  Melissa's Southern Style Kitchen (base) uses 1 cup oats, 1 cup coconut, 1/2 cup nuts, 3/4 cup brown sugar, 2 tbsp flour, 1 cup corn syrup, 4 tbsp butter, 4 eggs and 2 tsp vanilla in a deep-dish crust at 350°F for 50 to 60 minutes with foil on the edge at about 30 minutes
+ok  Taste of Home uses 4 eggs, 1 cup brown sugar, 1 cup corn syrup, 2/3 cup sugar, 1/4 cup butter and 1 cup quick oats in a standard crust, 350°F for 40 to 45 minutes; it agrees on 4 eggs, 1 cup corn syrup and 350°F, and is sweeter, so I used Melissa's lower 3/4 cup sugar and its longer bake for the deep dish
+fix  Added "thermometer in the middle reads 74°C", Health Canada's temperature for egg dishes, since neither source gives one. Used quick-cooking oats (both sources allow them) and ground nutmeg; left out Melissa's allspice
+
+# chocolate-dipped-marshmallow-sandwich-cookies
+src Melissa's Southern Style Kitchen | https://www.melissassouthernstylekitchen.com/moon-pies/
+src Cooking Bride | https://cookingbride.com/homemade-moon-pies/
+ok  Melissa's Southern Style Kitchen (base) uses 1 1/4 cups each graham crumbs and flour, 3/4 cup brown sugar, 6 tbsp butter, 2 tbsp honey, 2 tbsp milk, 1 egg, 1 hour chill, 325°F for 10 to 12 minutes, 3-inch rounds rolled 1/4 inch, 7 oz marshmallow cream, frozen 30 minutes, and dipped in melted chocolate with 2 tbsp shortening
+ok  Cooking Bride uses the same 325°F, 10 to 12 minutes, 3-inch rounds and freeze-then-dip method but a richer dough (6 oz butter, cane syrup, no egg) and 12 oz chocolate with 2 tbsp oil for only 6 sandwiches; I kept Melissa's dough and scaled the coating to about 45 g of chocolate per sandwich
+fix  Melissa's listed yield ("about 14") is unclear; her dough makes about 20 rounds, so I wrote 10 sandwiches, and used 300 g marshmallow creme (about 30 g per sandwich, scaled from Cooking Bride's 7 oz for 6) in place of her 7 oz. Chocolate is 450 g rather than her 24 oz. I did not test the exact round count
+
+# navajo-fry-bread-with-honey
+src A Spicy Perspective | https://www.aspicyperspective.com/easy-navajo-fry-bread/
+src Food.com | https://www.food.com/recipe/navajo-fried-bread-187124
+ok  A Spicy Perspective (base) uses 2 cups flour, 3 tsp baking powder, 1 tsp salt, 1/2 cup hot milk and 1/2 cup hot water for 10 pieces, rested 10 minutes, fried in about 1 inch of oil at 375°F for 20 to 30 seconds per side
+fix  Food.com uses 4 cups flour, 1 tbsp baking powder, 1 tsp salt and 1 1/2 cups warm water (a drier, leaner dough, no oil temperature), then dusts with powdered sugar and honey as I do. Because the two disagree on leavening and liquid, I used a middle: 2 tsp baking powder, 3/4 tsp salt and 1/2 cup milk plus 1/3 cup water for 2 cups flour, and a slightly longer 30 to 45 seconds per side because the rounds are thin
