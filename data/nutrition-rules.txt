@@ -328,7 +328,7 @@ pie crust|pie dough|pie shell|tart shell|pastry dough | 3970 | each=270
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 granola | 1222
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
-rice cereal|crispy rice|crisp rice|rice krispie|puffed rice|murmura|kurmura | 1265
+square rice and corn cereal|square cereal|square corn cereal|square rice cereal|chex|rice cereal|crispy rice|crisp rice|rice krispie|puffed rice|murmura|kurmura | 1265
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 corn flakes|nugget cereal|grape-nuts|bran cereal|cornflakes|cornflake crumb|corn flake crumb | 1242
 puri shell|pani puri|golgappa|papdi | 4112 | each=4

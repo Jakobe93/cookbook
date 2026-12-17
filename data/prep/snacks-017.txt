@@ -58,3 +58,19 @@ plum-oat-bars | keeps 5 ; freezes 2
 strawberry-yogurt-phyllo-cups | keeps 0 ; ahead 1 @1-2: Make the cream and slice the berries, and keep chilled
 
 cottage-cheese-blueberry-muffins | keeps 5 ; freezes 3
+
+pepper-jack-cheese-crisps | keeps 2
+
+everything-bagel-crackers | keeps 7
+
+za-atar-pita-chips | keeps 5
+
+garlic-parmesan-pita-chips | keeps 5
+
+pecan-cheese-wafers | keeps 5 ; freezes 3
+
+cajun-snack-mix | keeps 14
+
+buffalo-ranch-snack-mix | keeps 7
+
+everything-bagel-snack-mix | keeps 7

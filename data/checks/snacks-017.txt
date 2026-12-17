@@ -178,3 +178,51 @@ src Greens & Chocolate | https://greensnchocolate.com/blueberry-cottage-cheese-m
 src Hey Nutrition Lady | https://www.heynutritionlady.com/blueberry-cottage-cheese-muffins/
 ok  Base is Greens & Chocolate: 1 cup cottage cheese, 1/4 cup milk, 1/2 cup sugar, 1/4 cup oil, 2 eggs, 1 tsp vanilla, 1/2 tsp each cinnamon and salt, 1 1/2 cups white whole wheat flour, 1 cup blueberries, 375°F for 18 to 20 minutes, 12 muffins; keeps 3 to 4 days at room temperature or a week in the fridge, freezes 3 months. Hey Nutrition Lady uses the same 1 cup cottage cheese and 1 cup blueberries with 2 cups flour (half whole wheat), 1/2 cup honey, 1/4 cup butter and 350°F for 20 minutes; I kept the oil and sugar of the base.
 fix  Leavening changed: Greens & Chocolate uses 1 tsp baking soda alone, Hey Nutrition Lady 2 tsp baking powder plus 1/2 tsp baking soda for 2 cups flour. Cottage cheese is only mildly acidic, so I used 1 tsp baking powder plus 1/2 tsp baking soda for 1 1/2 cups flour to avoid a soapy taste and keep the lift.
+
+# pepper-jack-cheese-crisps
+src Food.com | https://www.food.com/recipe/monterey-cheese-crisps-129456?nav=recipe
+src Hip2Keto | https://hip2keto.com/recipes/easy-cheese-crisps-keto-snack/
+ok  Food.com's Monterey Cheese Crisps bakes cheese with garlic powder and cayenne at 200°C (400°F) for about 10 minutes (1 lb of cheese, 1/4-inch slices); Hip2Keto bakes pepper jack slices cut in four at 200°C (400°F) for 6 minutes plus a few more, for 8 slices serving 4. I used the thin pepper jack slices and the 6 to 8 minute time, scaled the Food.com seasoning down to the 170 g of cheese, and made the cayenne optional because pepper jack is already spicy
+ok  Skipped Hip2Keto's cream cheese topping so they stay a plain crisp. Keeps 2 days, as Hip2Keto says (a day or two on the counter)
+
+# everything-bagel-crackers
+src Cozy Peach Kitchen | https://cozypeachkitchen.com/everything-bagel-crackers/
+src Love and Olive Oil | https://www.loveandoliveoil.com/2021/02/homemade-everything-crackers.html
+fix Cozy Peach Kitchen uses 5 tbsp olive oil for 1 1/4 cups flour (with 4 to 5 tbsp water), which is a lot of fat for about 155 g of flour. Love and Olive Oil uses about 42 g (3 tbsp) of oil for roughly 230 g of flour and about 100 g of water. I used 3 tbsp oil and 5 tbsp water as the middle so the dough rolls thin and bakes crisp
+ok  Cozy Peach Kitchen bakes at 175°C (350°F) for 15 to 20 minutes with 2 tbsp seasoning in the dough; Love and Olive Oil bakes 10 to 14 minutes for very thin crackers and puts the seasoning on top. I did both (2 tbsp in, 1 tbsp on top) and used water, not egg white, to hold it on so they stay vegan. Salt added because the seasoning varies, skip if yours is salty
+
+# za-atar-pita-chips
+src The Lemon Bowl | https://thelemonbowl.com/baked-pita-chips-with-zaatar/?swcfpc=1
+src Food Republic | https://www.foodrepublic.com/recipes/zaatar-dusted-pita-chips-recipe/
+ok  The Lemon Bowl uses 4 large pitas, 2 tbsp olive oil, 3 tbsp za'atar, 1 tsp salt and 1/2 tsp pepper at 175°C (350°F) for 10 to 12 minutes, keeping 5 days; Food Republic uses 4 pitas with 1/4 cup oil brushed on and a homemade blend with only 1/2 tsp salt, baked 8 to 10 minutes (keeps 3 days)
+fix  I used 3 tbsp oil (between the two), 1/2 tsp salt (as Food Republic, since store-bought za'atar is already salty) and 1/4 tsp pepper, and split each wedge into two thin triangles like Food Republic so they crisp evenly. Keeps 5 days as The Lemon Bowl says
+
+# garlic-parmesan-pita-chips
+src From Valerie's Kitchen | https://www.fromvalerieskitchen.com/wprm_print/56496
+src Oatmeal with a Fork | https://www.oatmealwithafork.com/pita-chips/
+ok  From Valerie's Kitchen uses 4 pitas, 1/4 cup Parmesan, 1/2 tsp each garlic powder and parsley, 3 tbsp olive oil, 190°C (375°F) for 6 to 8 minutes; Oatmeal with a Fork uses 2 whole wheat pitas, 3 tbsp oil, 2 tbsp Parmesan and 190°C (375°F) for 10 to 12 minutes
+fix  Used 7 to 10 minutes as the middle of the two bake times, and cut the salt to 1/4 tsp (from 1/2 tsp) because the Parmesan adds salt and Oatmeal with a Fork uses none. Keeps 5 days as the first source says
+
+# pecan-cheese-wafers
+src Grits and Gouda | https://gritsandgouda.com/cheese-wafers-with-pecans/
+src The Food Charlatan | https://thefoodcharlatan.com/cheese-wafers/
+ok  Grits and Gouda: 1/2 cup butter, 225 g (8 oz) cheddar, 1 cup flour, 1 tbsp balls pressed with a pecan half, 175°C (350°F) for 15 minutes, no chilling, makes 32. The Food Charlatan is a double batch (2 cups flour, 1 cup butter, 1 lb cheddar), 1-inch balls baked 18 to 20 minutes, and chilled 2 hours
+fix  Baked 16 to 18 minutes, between the two. Grits and Gouda uses salted butter with no added salt; I used unsalted butter with 1/4 tsp salt. Cayenne is the low end of Food Charlatan's 1/2 to 3/4 tsp halved for this half batch; left out Food Charlatan's Worcestershire sauce, which has anchovies. Keeps 5 days (Grits and Gouda says a week in the fridge, Food Charlatan says serve within 2 days at room temperature), freezes 3 months per Grits and Gouda
+
+# cajun-snack-mix
+src The Cookin Chicks | https://thecookinchicks.com/cajun-snack-mix/
+src Taste of Home | https://www.tasteofhome.com/recipes/cajun-party-mix-snack
+ok  The Cookin Chicks: 1/2 cup butter, 2 tbsp Worcestershire, 1 tbsp Cajun seasoning, 3 cups pretzels, 1/2 cup nuts, 9 cups cereal, 120°C (250°F) for about 1 hour, stirring every 20 minutes, keeps 2 weeks. Taste of Home: 6 1/2 cups cereal, 1 cup pretzels, 1 cup nuts, 1/2 cup butter, garlic powder, 1/4 to 1/2 tsp cayenne, 120°C (250°F) for 40 to 60 minutes, stirring every 15
+fix  Cut the cereal to 8 cups and pretzels to 2 cups, nuts to 1 cup, so the 1/2 cup butter coats a smaller batch evenly (about 11 cups, 12 snack servings). Baked 50 minutes stirring every 15, between the two. Added Taste of Home's garlic powder and cayenne to The Cookin Chicks' Cajun seasoning. Worcestershire contains anchovy, so no Vegetarian tag. Keeps 14 days as The Cookin Chicks says
+
+# buffalo-ranch-snack-mix
+src The Toasty Kitchen | https://thetoastykitchen.com/buffalo-ranch-chex-snack-mix/
+src Life's Ambrosia | https://www.lifesambrosia.com/buffalo-ranch-snack-mix-recipe/
+ok  The Toasty Kitchen: 8 cups cereal, 2 cups cheese crackers, 2 cups pretzels, 1 cup peanuts, 1/4 cup butter, 1/2 cup buffalo sauce, 3 tbsp ranch seasoning, 120°C (250°F) for about 45 minutes, stirring once, about 13 cups. Life's Ambrosia uses the same 1/2 cup sauce with 1 cup peanuts, 4 tbsp butter and herbs (dill, chives, garlic) at 110°C (225°F) for 1 hour, stirring every 20 minutes
+ok  Kept The Toasty Kitchen's 120°C (250°F) and 45 minutes; Life's Ambrosia's lower, longer bake is similar. Keeps 7 days; The Toasty Kitchen says 1 to 2 weeks and Life's Ambrosia says best within a few days
+
+# everything-bagel-snack-mix
+src Nourish and Fete | https://www.nourish-and-fete.com/everything-bagel-chex-mix/
+src Food Network (Ree Drummond) | https://www.foodnetwork.com/recipes/ree-drummond/everything-snack-mix-13402898
+ok  Nourish and Fete: 9 cups cereal, a 10.3 oz can of nuts, 2 cups pretzels, 2 cups bagel chips, 6 tbsp butter, 3 tbsp seasoning, 2 tbsp Worcestershire, 1 tsp salt, 120°C (250°F) for about 1 hour, stirring every 15 minutes, 12 servings. Ree Drummond's bigger mix also uses 120°C (250°F) for about 1 hour with 2 tbsp seasoning and 1 1/2 cups cashews
+fix  Used 1 1/2 cups nuts (Ree Drummond's amount; the 10.3 oz can is nearer 2 cups) and halved the salt to 1/2 tsp because the seasoning, pretzels and bagel chips are already salty. Worcestershire contains anchovy, so no Vegetarian tag. Keeps 7 days (neither source gives a time)
