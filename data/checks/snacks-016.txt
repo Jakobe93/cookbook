@@ -220,3 +220,58 @@ src Rachel Cooks | https://www.rachelcooks.com/2011/11/14/pumpkin-cheddar-muffin
 src Katie at the Kitchen Door | https://katieatthekitchendoor.com/2012/09/20/pumpkin-cheddar-muffins/
 ok  Base is Rachel Cooks: 1 cup pumpkin, 3 tbsp sour cream, 2 eggs, 1/2 cup butter, 2 cups flour, 1 1/2 tsp baking powder, 1/2 cup brown sugar, about 1 1/4 cups cheddar, 12 muffins. Katie at the Kitchen Door uses the same amounts with 5 oz cheese at 375°F for 17 to 20 minutes (Rachel Cooks says 400°F for 20), so I used 375°F for 18 to 20
 fix Dropped the 1/4 tsp cayenne both sources use for kids, cut black pepper from 1 to 1 1/2 tsp down to 1/2 tsp, and salt to 1 tsp (Katie lists none, Rachel 1 1/2 tsp)
+
+# mushroom-walnut-pate
+src It Doesn't Taste Like Chicken | https://itdoesnttastelikechicken.com/vegan-mushroom-walnut-pate/comment-page-3/
+src Tin and Thyme | https://tinandthyme.uk/2019/01/mushroom-pate/
+ok  Base is It Doesn't Taste Like Chicken: 1 cup walnuts, 8 oz mushrooms, 1 onion, 6 garlic cloves, 1/2 cup parsley, 2 tbsp rosemary, 1 tbsp oil, sautéed 4 then 5 to 8 minutes, chilled before serving, keeps 2 to 3 days in the fridge and freezes about 3 months
+ok  Tin and Thyme makes a similar pâté with 50 g walnuts, 175 g mushrooms, thyme and a tin of butter beans, toasted nuts and fried vegetables blended until almost smooth, which supports the method and the texture. I left out its butter beans, vegan wine and tamari to keep the base recipe's version. Rosemary at 2 tbsp is strong; I kept the base amount
+
+# sweet-potato-hummus
+src Cookie and Kate | https://cookieandkate.com/spicy-sweet-potato-hummus/
+src Ambitious Kitchen | https://www.ambitiouskitchen.com/roasted-sweet-potato-hummus/
+ok  Base is Cookie and Kate: one 8 to 14 oz sweet potato baked at 400°F for 45 to 60 minutes, 1/3 cup tahini, 2 garlic cloves, lemon zest and 1/4 cup juice, 1 tsp salt, 1/4 tsp cumin, one 15 oz can of chickpeas, 1 to 3 tbsp water, about 3 cups
+ok  Ambitious Kitchen uses 1 cup of roasted sweet potato, 1/4 cup tahini, the juice of half a lemon and 1/2 tsp salt, roasted at 400°F for 60 minutes. Since it is the smaller batch I took the middle for lemon juice (3 tbsp) and salt (3/4 tsp)
+fix Keeps 4 days, not the 5 to 7 the sources give, because the raw garlic and tahini oil follow Health Canada's 4-day limit for garlic in oil
+
+# roasted-cauliflower-hummus
+src Downshiftology | https://downshiftology.com/recipes/cauliflower-hummus/
+src The Endless Meal | https://www.theendlessmeal.com/creamy-cauliflower-hummus/
+ok  Base is Downshiftology: 1 head of cauliflower, 3 tbsp olive oil (1 tbsp to roast), 1/4 cup tahini, 1 lemon, 1 garlic clove, 1/4 tsp each salt and cumin, a pinch of coriander, 400°F for 20 minutes
+ok  The Endless Meal roasts at 425°F for 20 minutes with about 2 tbsp oil, 4 tbsp tahini, 1/2 tsp salt, 1/4 tsp cumin and 2 garlic cloves. I used 400°F as in the base, and 1/2 tsp salt as that one does since cauliflower is mild
+fix Keeps 3 days, from The Endless Meal's 2 to 3 days, and under Health Canada's 4-day limit for garlic in oil
+
+# sikil-pak-mayan-pumpkin-seed-dip
+src Food Hero | https://foodhero.org/recipes/sikil-pak-mayan-pumpkin-seed-dip
+src Rick Bayless | https://www.rickbayless.com/recipe/pumpkin-seed-dip/
+ok  Base is Food Hero: 1 cup raw pumpkin seeds toasted 3 minutes, a jalapeño, 3 garlic cloves and 1/4 tsp salt cooked about 5 minutes, 1/4 cup cilantro, 1 lime, 1/2 cup canned chopped tomatoes, 1/4 tsp pepper, about 1 1/2 cups
+ok  Rick Bayless is looser, with 1 3/4 cups of toasted salted seeds, fire-roasted tomatoes, orange and lime juice, charred onion and habanero hot sauce, blended to a thick dip. It supports the thick, spreadable texture and the lime and tomato flavour. I did not use its onion, orange juice or habanero
+fix Keeps 3 days in the fridge (neither source says how long); refrigerate leftovers within 2 hours, as Food Hero advises. Unsure of the pan time for the garlic: Food Hero cooks it 5 minutes with no oil
+
+# green-pea-and-mint-dip
+src It's Not Complicated Recipes | https://itsnotcomplicatedrecipes.com/easy-pea-and-mint-dip/comment-page-1/
+src Food Network | https://www.foodnetwork.com/recipes/pea-and-mint-dip-9842891.amp
+ok  Base is It's Not Complicated Recipes: 2 cups thawed frozen peas, 1 garlic clove, 2 tbsp oil, 2 tbsp mint, 2 tbsp tahini, 2 tsp lemon zest, 1 tbsp lemon juice, salt and pepper. Those are Australian 20 ml tablespoons, so I converted them to 15 ml ones (oil 3 tbsp, tahini 2 1/2 tbsp, lemon juice 1 1/2 tbsp, mint 2 tbsp as Food Network uses 1 tbsp per cup of peas)
+ok  Food Network (Mary McCartney) blends 1 cup peas, 1 tbsp mint, 1/2 cup cannellini beans, 1/4 cup oil and the juice of half a lemon until smooth, which agrees with the quick blend and the pea to mint ratio. I did not use its beans
+fix Keeps 4 days (the base's own limit) and no more, because raw garlic is blended into oil. The base notes mint darkens over time, so keep a few fresh leaves for the top
+
+# cashew-herb-cheese-spread
+src Sweet Simple Vegan | https://sweetsimplevegan.com/easy-herbed-cashew-cheese-spread/
+src Food Revolution Network | https://foodrevolution.org/recipes/herbed-cashew-cheese/amp/
+ok  Base is Sweet Simple Vegan: 1 cup raw cashews soaked in hot water 30 minutes, 1/4 cup water, 2 tbsp nutritional yeast, 2 tbsp lemon juice, 1 garlic clove, 1/2 tsp smoked paprika, 1 tbsp dill, 1 tbsp chives, a dash of soy sauce; the base gives no storage time
+ok  Food Revolution Network also uses 1 cup cashews, 1/4 cup water and 2 tbsp nutritional yeast, with the juice of a lemon (more than the base) and 5 tbsp of mixed herbs, so I used a middle amount of chives (2 tbsp). Its cashews soak 4 hours or more, and it freezes up to 30 days, which I kept
+fix Keeps 4 days, not Food Revolution's 5, because raw garlic is in it and Health Canada limits garlic in oil to 4. Soy sauce is 1 tsp where the base says a dash; tamari works if you need it gluten-free, which is why I did not tag it Gluten-free
+
+# zucchini-hummus
+src Mel's Kitchen Cafe | https://www.melskitchencafe.com/zucchini-hummus-2/
+src Feasting at Home | https://www.feastingathome.com/zucchini-hummus
+ok  Base is Mel's Kitchen Cafe: 26 oz zucchini steamed until tender and drained very well, 1/2 cup tahini, 2 garlic cloves, 2 tbsp oil, 1 tbsp lemon juice, 1 tsp each cumin and salt, a pinch of chili powder
+ok  Feasting at Home uses 1 1/2 lb zucchini, 1/4 cup tahini, 1 tbsp lemon juice, 1/2 tsp cumin and 1/2 to 3/4 tsp salt, with no oil in the dip, and cooks the zucchini 15 to 20 minutes. I took the middle for tahini (1/3 cup), cumin (3/4 tsp) and salt (3/4 tsp), and a bit more lemon juice (1 1/2 tbsp)
+fix Keeps 4 days (Feasting at Home's limit) and no longer, because raw garlic is blended with oil. Unsure of the steaming time: Mel's gives about 4 minutes in a microwave without saying how much water; I wrote 6 minutes on the stove, until fork-tender
+
+# hummus-stuffed-mini-peppers
+src I Heart Vegetables | https://iheartvegetables.com/hummus-stuffed-peppers/?swcfpc=1
+src Peas and Crayons | https://peasandcrayons.com/hummus-stuffed-peppers/
+ok  Base is I Heart Vegetables: 10 mini peppers halved and seeded, 1 cup hummus (2 to 3 tsp per half), 1 tbsp parsley, 20 halves, no cooking
+ok  Peas and Crayons uses 5 mini peppers with 1/4 cup hummus and minced red onion, chopped grape tomatoes and optional feta as toppings, which I added in small amounts; hummus per half is a little lower there
+fix I Heart Vegetables says to serve right away or chill up to 1 hour, while Peas and Crayons' author says they stay crisp overnight when the hummus and toppings are not watery. I took the middle: keeps 1 day, best the day they are filled

@@ -610,7 +610,7 @@ cherry tomato|grape tomato | 2460 | each=17
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 plum tomato|roma tomato|^tomato$|^tomatoes|ripe tomato|heirloom tomato|beefsteak | 2460 | each=120
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
-crushed tomato|diced tomato|whole tomato|canned tomato|tomato passata|passata|stewed tomato|fire-roasted tomato|tomatoes with green chil | 4736 | can=1
+crushed tomato|diced tomato|chopped tomato|whole tomato|canned tomato|tomato passata|passata|stewed tomato|fire-roasted tomato|tomatoes with green chil | 4736 | can=1
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 tomato paste | 2258
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
@@ -970,7 +970,7 @@ caramel sauce|caramel topping|salted caramel sauce|dulce caramel | 4143 | use=0.
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 roasted barley tea|barley tea grain|chrysanthemum flower|dried hawthorn|smoked plum|wumei | 0
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
-ice-cold water|cold water|tap water|cooking liquid|bean liquid|aquafaba|liquid from the chickpea can|chickpea liquid|aquafaba|lukewarm water|warm water|hot water|water for|aniseed|anise seed | 0
+ice-cold water|cool water|warm water|cold water|tap water|cooking liquid|bean liquid|aquafaba|liquid from the chickpea can|chickpea liquid|aquafaba|lukewarm water|warm water|hot water|water for|aniseed|anise seed | 0
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 lemonade concentrate|limeade concentrate | 2892
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
