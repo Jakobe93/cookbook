@@ -112,3 +112,11 @@ maple-cinnamon-rolls | keeps 4 ; freezes 3 ; window 8-12h @1-3: Shape the rolls 
 cinnamon-swirl-loaf-cake | keeps 3 ; freezes 2 ; ahead 1 @1-4: Bake and cool the loaf, wrap it, and glaze the next day
 
 strawberry-shortcake-cupcakes | keeps 3 ; freezes 3 ; ahead 1 @1-3: Make the filling and bake the cupcakes, keep them covered, then fill and top the next day
+
+leche-frita-spanish-fried-milk | keeps 2 ; window 4-48h @1-3: Make the milk custard block and chill
+
+bolo-de-rolo-brazilian-guava-roll-cake | keeps 3 ; ahead 3 @1: Make the guava jam and refrigerate
+
+pudim-de-leite-brazilian-caramel-flan | keeps 4 ; window 5-48h @1-4: Bake and chill the pudim
+
+flan-de-coco-coconut-flan | keeps 4 ; window 6-48h @1-5: Bake and chill the flan

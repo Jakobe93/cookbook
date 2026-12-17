@@ -1,0 +1,24 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# flan-de-queso-cream-cheese-flan
+src Isabel Eats | https://www.isabeleats.com/flan-de-queso/
+src House of Nash Eats | https://houseofnasheats.com/flan-de-queso/
+ok  Base is Isabel Eats: 14 oz condensed milk, 12 oz evaporated milk, 8 oz cream cheese, 5 eggs, vanilla, blended and strained over caramel in a 9-inch pan, foil-covered, water bath, 350°F for 1 hour, chilled at least 4 hours. House of Nash Eats uses the same cream cheese, condensed and evaporated milk amounts with 6 eggs.
+fix House of Nash bakes at 325°F for 50-60 minutes; I used Isabel Eats' 350°F (175°C) and added a 74°C check since neither gives one. Caramel: Isabel uses 1 cup dry sugar, House of Nash 1/2 cup plus water, so I used 3/4 cup. Vanilla 1 1/2 tsp is between 1 tsp and 2 tsp. Unsure: this fills a 9-inch pan to near 1.3 L, so I specified a pan at least 5 cm deep (neither source gives depth).
+
+# sonhos-portuguese-dream-doughnuts
+src Leite's Culinaria | https://leitesculinaria.com/print/sonhos-portuguese-doughnuts
+src Recipe Girl | https://www.recipegirl.com/portuguese-doughnuts-sonhos/comment-page-1/
+ok  Base is Leite's Culinaria: 3/4 cup water, 1 tbsp butter, 1 tsp sugar, a large pinch of salt, 1 cup flour, 4 eggs, 30 minutes in the fridge, rounded teaspoon scoops, cinnamon sugar (1/2 cup sugar and 1 tbsp cinnamon). Recipe Girl also uses 1 cup flour and 4 eggs, with 1 cup water and 1/4 cup butter, and the same teaspoon-sized scoops in 3 inches of oil.
+fix Oil temperature: Leite's Culinaria fries at 150°C (300°F) for 6-8 minutes and Recipe Girl at 190°C (375°F) with no time; I used 170°C and 5-7 minutes, my own middle, with a cut-open test. Butter 2 tbsp is between 1 tbsp and 1/4 cup. Used lemon zest instead of Recipe Girl's lemon extract (alcohol). Leite's makes about 24; I called it 8 servings of 3. Unsure: a rounded teaspoon of batter is tiny, so expect about 24 to 30 puffs.
+
+# majarete-caribbean-corn-pudding
+src Goya | https://www.goya.com/en/recipes/corn-pudding-majarete/
+src Global Kitchen Travels | https://globalkitchentravels.com/majarete-dominican-corn-pudding/
+ok  Base is Goya: 2 cups milk steeped with cinnamon sticks and nutmeg, corn and coconut milk blended with 3/4 cup sugar and 1/4 cup cornstarch, strained, thickened, chilled. Global Kitchen Travels blends corn with 13.5 oz coconut milk and uses 2/3 cup sugar, 1 tbsp cornstarch and a 15-minute simmer, plus vanilla and salt, which I added.
+fix Goya uses 2 cans (about 430 g each) of corn; I used 450 g total, closer to Global Kitchen's 3 cobs (about 300 g kernels), so the pudding is not too corn-heavy. Goya simmers only 1 minute; I simmered about 2 minutes after it thickens. Chill 2 hours is between Goya's 45 minutes and Global Kitchen's 4 hours. Unsure: the pudding sets softer than a cornstarch pudding with more starch; it should hold a spoon when cold.
+
+# pave-de-chocolate-brazilian-chocolate-icebox-dessert
+src Olivia's Cuisine | https://www.oliviascuisine.com/wprm_print/brazilian-chocolate-pave
+src Receiteria | https://www.receiteria.com.br/receita/pave-de-chocolate/
+ok  Base is Olivia's Cuisine: condensed milk and milk thickened with cornstarch and egg yolks, ladyfingers dipped in hot cocoa milk layered with the cream, chilled overnight, topped with whipped cream (1 pint cream, 1 cup icing sugar for the full pan) and chocolate. Receiteria cooks 1 can condensed milk, 850 ml milk and 3 tbsp cornstarch (no yolks) and layers dipped biscuits with the cream, chilled at least 2 hours.
+fix Left out the Cognac Olivia's Cuisine sprinkles on the ladyfingers. Olivia's quantities (2 cans, 4 cups milk, 2 tbsp cornstarch, 4 yolks, 20 ladyfingers) were for a 15 x 10 inch dish; I scaled to one can with 3 cups milk in the custard (plus 1 cup for dipping), 3 tbsp cornstarch (Receiteria) and 3 yolks for a 23 x 33 cm dish, and used 250 g plain biscuits (Marie) instead of ladyfingers. Added 2 tbsp sugar to the chocolate dipping milk (Olivia's is unsweetened; Receiteria sweetens via cocoa in the custard). Cooked the yolk custard to 74°C. Unsure: the biscuit quantity is my estimate to cover a 23 x 33 cm dish in two layers; add a few more if gaps remain. Serves 12 per both sources.

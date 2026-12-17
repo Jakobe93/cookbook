@@ -1,0 +1,8 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+flan-de-queso-cream-cheese-flan | keeps 4 ; window 5-48h @1-5: Bake and chill the flan
+
+sonhos-portuguese-dream-doughnuts | keeps 0
+
+majarete-caribbean-corn-pudding | keeps 3 ; window 2-24h @1-4: Make the pudding and chill
+
+pave-de-chocolate-brazilian-chocolate-icebox-dessert | keeps 4 ; window 5-24h @1-4: Make the layers and chill
