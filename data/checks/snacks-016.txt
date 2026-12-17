@@ -364,3 +364,13 @@ ok  Little Sunny Kitchen uses 8 oz dried pasta, 1 tbsp oil, 375°F for 10 to 12 
 src Zardy Plants | https://zardyplants.com/recipes/easy-tofu-fries-recipe-vegan-air-fryer-or-oven/
 src My Quiet Kitchen | https://myquietkitchen.com/tofu-fries/
 ok  Followed Zardy Plants (16 oz tofu, strips 1/4 to 1/2 inch thick, nutritional yeast with onion and garlic powder, 1 1/2 tsp paprika, 370°F for 10 to 14 minutes shaking halfway); I used 375°F and pressed extra-firm tofu 20 minutes (the page says 20 to 30 for firm). My Quiet Kitchen uses a cornflake breading with mustard and ketchup batter in a 425°F oven for 20 to 23 minutes, so it is a different coating; I used it to confirm the 1/2 inch strips, pressing the tofu and the 4 to 5 days fridge keeping.
+
+# cucumber-dill-tea-sandwiches
+src Food Network | https://www.foodnetwork.com/recipes/melissa-darabian/cucumber-and-lemony-dill-cream-cheese-tea-sandwiches-recipe-2010396
+src Dinner Then Dessert | https://dinnerthendessert.com/cucumber-tea-sandwich/
+ok  Base is Food Network (115 g cream cheese, 2 tbsp dill, lemon zest and juice, 6 slices of bread, a third of an English cucumber, quartered for 12 pieces). Dinner Then Dessert uses 1 tbsp lemon juice with 8 oz cream cheese and blots the cucumber, so I used 1 tbsp of juice plus the zest rather than the whole lemon's juice, and blotted the slices.
+
+# fruit-and-cheese-skewers-with-honey-dip
+src Taste of Home | https://www.tasteofhome.com/recipes/fruit-n-cheese-kabobs/
+src University of Minnesota Extension | https://reallifegoodfood.umn.edu/snacks-and-sweets/fruit-and-cheese-kabobs
+ok  Base is Taste of Home (1 cup vanilla yogurt, 1/2 cup sour cream, 2 tbsp honey, 1/2 tsp cinnamon; 2 cups strawberries, 1 1/2 cups grapes, 8 oz cheese, 12 skewers; keeps up to 24 hours chilled). The University of Minnesota version alternates fruit and cheese cubes the same way, starts and ends with a strawberry, and warns about skewers for children under 4, which I added as a note.

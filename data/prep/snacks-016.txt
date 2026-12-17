@@ -116,3 +116,7 @@ crispy-air-fryer-gnocchi-with-marinara | keeps 2
 air-fryer-pasta-chips | keeps 3
 
 air-fryer-tofu-fries | keeps 4
+
+cucumber-dill-tea-sandwiches | keeps 1 ; window 1-24h @1: Make the cream cheese spread and chill
+
+fruit-and-cheese-skewers-with-honey-dip | keeps 1 ; window 1-24h @1-3: Make the dip and skewers, wrap and chill

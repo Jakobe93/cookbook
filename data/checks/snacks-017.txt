@@ -1,0 +1,34 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# mini-monte-cristo-sliders
+src Lil' Luna | https://lilluna.com/monte-cristo-sliders-recipe/
+src The Creme de la Crumb | https://lecremedelacrumb.com/monte-cristo-party-sliders/comment-page-1
+fix Heated through to 74°C because the butter mixture contains raw egg and deli meats should be served hot, especially at showers; neither source gives a temperature.
+ok  Base is Lil' Luna (Dijon, egg and melted butter spooned over, tented 20 minutes then uncovered 10 minutes, 175°C/350°F). Lil' Luna uses 1/2 lb of each meat and 1/2 cup butter for 24 rolls; The Creme de la Crumb uses 12 slices each and 1/2 cup butter for 12 rolls. I chose 150 g of each meat and 6 tbsp butter for 12 rolls, between the two, and took the 10 to 15 minute uncovered time from The Creme de la Crumb.
+
+# cheddar-shortbread-crackers
+src Land O'Lakes | https://www.landolakes.com/recipe/6555/cheddar-shortbread-crackers
+src The View from Great Island | https://theviewfromgreatisland.com/savory-shortbread/
+fix Land O'Lakes uses salted butter plus 1/2 tsp salt; I used unsalted butter with the 1/2 tsp salt, which matches The View from Great Island, so the crackers are not too salty.
+ok  Base is Land O'Lakes (1 cup flour, 1/2 cup butter, 1/8 tsp cayenne, 2 cups/8 oz shredded cheddar; chill 2 hours; 175°C/350°F for 15 to 17 minutes; about 46 crackers). The View from Great Island uses 1 1/4 cups flour, 1/2 cup butter, 1/2 cup cheddar and nuts, baked 15 minutes at 175°C, and slices a log; the same butter and bake time confirm the dough.
+
+# southern-tomato-tea-sandwiches
+src Spend With Pennies | https://www.spendwithpennies.com/classic-tomato-sandwich/
+src The Striped Spatula | https://stripedspatula.com/southern-tomato-sandwich/
+ok  Base is Spend With Pennies (4 slices of bread, 2 large tomatoes, 1/4 cup mayonnaise for 2 sandwiches; 1/2 inch slices, drained on paper towel 1 to 2 minutes). The Striped Spatula uses 2 tbsp mayonnaise per sandwich, which is the same ratio, so I used 1/2 cup for 4 sandwiches. Cutting each sandwich into triangles for tea-sandwich size is my adaptation; the sources halve them.
+
+# veggie-cream-cheese-mini-bagels
+src Center Cut Cook | https://www.centercutcook.com/easy-homemade-veggie-cream-cheese-spread/
+src Wondermom Wannabe | https://wondermomwannabe.com/garden-vegetable-cream-cheese/
+ok  Base is Center Cut Cook (8 oz cream cheese, 1 tbsp milk, 2 tbsp each of carrot, green pepper, red pepper and squeezed cucumber, pinch of salt and pepper, chilled at least 30 minutes, keeps up to 5 days). Wondermom Wannabe uses the same 8 oz of cream cheese with about 1/4 cup peppers, onion, carrot and tomato and seasons with garlic and onion powder; I borrowed a small amount of garlic powder and the green onion that Center Cut Cook's text mentions without giving an amount.
+
+# ham-and-cheddar-frittata-squares
+src Inquiring Chef | https://inquiringchef.com/ham-and-cheese-frittata/
+src Food Network | https://www.foodnetwork.com/recipes/ina-garten/zucchini-and-gruyere-frittata-squares-5505844.amp
+fix Baked until the centre reads 74°C, Health Canada's temperature for egg dishes, since Inquiring Chef says only "just set but still jiggles slightly" and Ina Garten says "just set".
+ok  Base is Inquiring Chef (10 eggs, 2 tbsp milk, 1/2 tsp kosher salt, 8 oz ham, 6 oz cheddar, 8 inch square pan, 175°C/350°F, 30 to 35 minutes). Ina Garten's Food Network squares bake 12 eggs with 3/4 cup half-and-half in a sheet pan at the same temperature for 30 to 35 minutes and cut into 30 squares; I cut ours into 16 snack-sized squares.
+
+# ham-and-cheddar-biscuits-with-honey-dijon-butter
+src Food Network | https://www.foodnetwork.com/recipes/sunny-anderson/sunnys-ham-and-cheese-biscuits-with-honey-dijon-butter-7521143
+src Melissa's Southern Style Kitchen | https://www.melissassouthernstylekitchen.com/ham-stuffed-cream-biscuits-with-honey-dijon-butter/
+fix Sunny Anderson uses 2 cups self-rising flour; self-rising flour is hard to find in Canada, so I used 2 cups all-purpose flour plus 1 tbsp baking powder and 1/2 tsp salt. I divided her 8 biscuits into 12 smaller ones for snack size, so the bake is 18 to 22 minutes at her 200°C (400°F) rather than 20 to 25; that time is my estimate.
+ok  Base is Sunny Anderson (1 cup buttermilk, 1/3 cup cheddar-jack, 3 tbsp frozen butter, 3 slices ham; honey Dijon butter of 8 tbsp butter, 2 tbsp honey, 1 tbsp whole-grain Dijon). Melissa's Southern Style Kitchen bakes 2 1/2 inch biscuits at 230°C (450°F) for 12 minutes and mixes honey and Dijon into butter the same way.

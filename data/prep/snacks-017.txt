@@ -1,0 +1,12 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+mini-monte-cristo-sliders | keeps 3 ; freezes 2
+
+cheddar-shortbread-crackers | keeps 7 ; freezes 3 ; window 2-48h @1-2: Make the dough and chill
+
+southern-tomato-tea-sandwiches | keeps 0
+
+veggie-cream-cheese-mini-bagels | keeps 5 ; window 1-96h @1-2: Make the spread and chill
+
+ham-and-cheddar-frittata-squares | keeps 3 ; freezes 3
+
+ham-and-cheddar-biscuits-with-honey-dijon-butter | keeps 2 ; freezes 2
