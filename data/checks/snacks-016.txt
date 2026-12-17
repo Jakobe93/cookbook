@@ -65,3 +65,110 @@ src Delicious. magazine | https://www.deliciousmagazine.co.uk/recipes/chicken-br
 src Chefadora | https://www.chefadora.com/recipe/moroccan-spiced-chicken-briouats-ramadan-special-3wy6fhsf6e
 ok  Base is Delicious. magazine (125 g thigh and 125 g breast minced, onion, garlic, 100 g dried apricots, saffron, 50 g butter and honey in the filling, 2 eggs, 15 filo sheets cut into 3 strips, layered 3 deep, about 15 briouats, 200°C). Chefadora uses 250 g chicken, 1 tbsp filling per triangle and bakes at 180°C for 20-25 minutes; I baked at 190°C (375°F) for 12 to 15 minutes, between Delicious' 5-8 minutes and Chefadora's 20-25.
 fix Delicious uses 40 g sugar, 1 1/2 tsp each of salt and pepper and clarified butter. I used 2 tbsp sugar (about 25 g), 1 tsp salt and 1/2 tsp pepper, which suits 250 g chicken better, and plain melted butter for brushing. I also set the eggs in the warm filling over low heat and cook the chicken until no pink is left (74°C, Health Canada's temperature for poultry), rather than baking raw egg in the parcels.
+
+# sotteok-sotteok-korean-rice-cake-and-sausage-skewers
+src My Korean Kitchen | https://mykoreankitchen.com/sotteok-sotteok/
+src Sift & Simmer | https://www.siftandsimmer.com/sotteok-skewered-korean-rice-cakes-with-sausages
+ok  Base is My Korean Kitchen: rice cakes boiled 1-2 minutes, ketchup-soy-gochujang glaze simmered about 5 minutes, skewered 3 rice cakes to 2 sausages, fried about 1 minute per side; I halved the batch (24 rice cakes, 16 sausages, 8 skewers).
+ok  Sift & Simmer also uses 3 rice cakes to 2 sausages per skewer, a gochujang glaze and medium-high pan heat, though it cooks 4-5 minutes per side on a grill; I kept the shorter pan-fry because the rice cakes and sausages are already cooked.
+fix Cocktail sausages are already cooked but I added "hot all the way through (74°C)" as the reheating temperature, since neither source gives a doneness temperature.
+
+# odeng-kkochi-korean-fish-cake-skewers-in-broth
+src Stellan Spice | https://stellanspice.com/korean-fish-cake-soup/
+src Tiffy Cooks | https://tiffycooks.com/korean-fish-cake-skewer-soup-eomuk-guk/
+ok  Base is Stellan Spice: anchovy, kelp, radish and onion broth simmered 20 minutes, seasoned with soy sauce and salt, skewers simmered about 10 minutes, soy-gochugaru dipping sauce; scaled down to 4 cups of water (source uses 6) with about 300 g fish cake.
+ok  Tiffy Cooks uses daikon and onion in broth, 20-30 minutes then 10 minutes for the skewers, matching this.
+fix Left out the 2 tsp rice wine (mirin) the base source adds to the broth; the soup works without it. I also dropped its jalapeno from the dipping sauce and added a 74°C hot-through temperature for the fish cake, which neither source gives.
+
+# pajeon-korean-scallion-pancakes
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/pajeon-korean-scallion-pancakes-recipe
+src Just One Cookbook | https://www.justonecookbook.com/korean-pancake
+ok  Base is King Arthur: 350 g scallions, 3/4 cup flour, 1/4 cup cornstarch, 1 cup cold sparkling water, 1/2 cup batter per pancake, 3-4 minutes a side on medium heat, soy-vinegar-gochugaru sauce.
+ok  Just One Cookbook uses a flour and water batter (about 1:1 by volume) with scallions in a medium-high pan, 3 minutes a side, which agrees with the thin, scallion-heavy batter here. Its shrimp and egg are left out.
+
+# dakgangjeong-korean-sweet-soy-garlic-fried-chicken-bites
+src My Korean Kitchen | https://mykoreankitchen.com/dakgangjeong-soy-garlic-fried-chicken/
+src Beyond Kimchee | https://www.beyondkimchee.com/crispy-korean-chicken-nuggets
+ok  Base is My Korean Kitchen: boneless thighs in a cornstarch coating, fried twice at 175°C (4-5 minutes, then 2-3), soy, brown sugar, honey and garlic glaze thickened with a cornstarch slurry; halved to 450 g chicken.
+ok  Beyond Kimchee fries twice too, at 170°C for 2-3 minutes then 190°C for about 2 minutes, with a gochujang glaze; I kept the base's single 175°C temperature, which sits between them.
+fix Left out the rice wine (2 tbsp in the marinade, 2 tbsp in the sauce) and the mirin in Beyond Kimchee; the sauce uses 2 tbsp water in total instead. Added the 74°C poultry temperature that neither source states.
+
+# hobak-jeon-korean-egg-battered-zucchini-rounds
+src Korean Bapsang | https://www.koreanbapsang.com/hobak-jeon-pan-fried-zucchini-in-egg-batter/
+src My Korean Kitchen | https://mykoreankitchen.com/wprm_print/pan-fried-korean-zucchini-hobak-jeon
+ok  Base is Korean Bapsang: zucchini rounds about 1/3 inch thick salted 15-20 minutes, dredged in flour, dipped in 2 eggs per 2 zucchinis, fried about 1 minute per side on medium heat; soy, water and vinegar dipping sauce.
+ok  My Korean Kitchen uses a thinner slice (0.3-0.5 cm), 3 tbsp flour for 185 g zucchini and 2 eggs, cooked 3-4 minutes total on medium to medium-low; I scaled to 450 g zucchini with 3 eggs and 1/4 cup flour and cooked 2-4 minutes total, which is in between.
+
+# chikuwa-isobe-age-seaweed-batter-fried-fish-cake
+src RecipeTin Japan | https://japan.recipetineats.com/chikuwa-fish-cake-tempura-chikuwa-isobe-age/
+src Just One Cookbook | https://www.justonecookbook.com/chikuwa-isobeage
+ok  Base is RecipeTin Japan: 2 thick chikuwa (190 g), batter of 2 tbsp flour, 1 tbsp cornflour, 1 tbsp mayonnaise, 50 ml water and 1 tbsp aonori, oil at 180°C, about 30 seconds a side.
+ok  Just One Cookbook shallow-fries a plainer flour, water and seaweed batter about 1 minute per side and cooks the chikuwa as already cooked; same idea. Neither gives a doneness temperature, so I added 74°C hot-through.
+
+# dan-bing-taiwanese-egg-crepe-rolls
+src What To Cook Today | https://whattocooktoday.com/dan-bing.html
+src Tiffy Cooks | https://tiffycooks.com/wprm_print/dan-bing-15-minute-taiwanese-egg-crepes
+ok  Base is What To Cook Today: crepe batter of flour, cornstarch and water (130 g / 50 g / 480 ml for 10), 3 tbsp batter per crepe, scallion egg mix, soy-vinegar-sugar dipping sauce; halved to make 5 rolls.
+ok  Tiffy Cooks pours the batter, adds a beaten egg on top, and rolls it with ham or cheese, matching the method here, with one egg per two crepes' worth of batter ~ 1 egg per crepe.
+fix The base lists 6 eggs for 10 rolls but also says 1/4 cup egg mix per roll, which doesn't add up; I used 4 eggs for 5 rolls (about 2 1/2 tbsp each), between the two sources.
+
+# kakiage-japanese-mixed-vegetable-tempura-fritters
+src RecipeTin Japan | https://japan.recipetineats.com/kakiage-mixed-vegetable-tempura/
+src No Recipes | https://norecipes.com/kakiage-recipe
+ok  Base is RecipeTin Japan: flour and cold water batter, vegetables spread thin on a spatula and slid into oil, fry about 1 1/2 minutes then 1 minute, two at a time; it fries at 170°C and No Recipes at 180°C, so I used 175°C (350°F).
+ok  No Recipes tosses the vegetables in flour first, then adds cold club soda, matching the batter method; I scaled the flour to about 1/2 cup for 190 g of vegetables, between the two batter ratios.
+fix Burdock root and the dried anchovies are left out (hard to find in Thunder Bay and anchovies keep it from being vegan); onion and extra carrot replace them. The egg in the base batter is skipped, as it says it can be.
+
+# chicken-enchilada-dip
+src I Heart Naptime | https://www.iheartnaptime.net/chicken-enchilada-dip/
+src Well Plated | https://www.wellplated.com/chicken-enchilada-dip/
+ok  Amounts, 190°C (375°F) and the cheese split with a final broil follow I Heart Naptime (8 oz cream cheese, 1 cup enchilada sauce, 1 1/2-2 cups chicken, 4.5 oz can green chiles, 1-1 1/2 cups pepper jack, 20-25 minutes); Well Plated uses 400°F for 25-30 minutes with beans, corn and yogurt added, so I kept the simpler filling
+ok  Chicken is already cooked, so the bake is to reheat it to 74°C in the centre (poultry safe temperature)
+
+# white-queso-blanco-dip
+src Isabel Eats | https://isabeleats.com/queso-blanco
+src The Recipe Critic | https://therecipecritic.com/queso-blanco
+ok  Method (cook onion and garlic in butter, melt cheese into warm milk in batches, stir in green chiles last) follows Isabel Eats, which uses 1 lb cheese, 1 1/2 cups milk and a 4 oz can of chiles; The Recipe Critic uses 1 lb cheese with 1 cup milk, plus pickled jalapeño and cumin, which I added, with milk at 1 1/4 cups as a middle amount
+ok  Dip is for serving warm; reheat gently on low with a splash of milk. Keeps 3 days in the fridge (onion and garlic cooked in butter, kept refrigerated)
+
+# honey-sriracha-wings
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/honey-sriracha-chicken-wings
+src The Woks of Life | https://thewoksoflife.com/2014/03/honey-sriracha-chicken-wings/
+ok  Wings, baking powder, 250°F for 30 minutes then 425°F for 30 minutes and the sriracha-honey-soy-vinegar-butter sauce follow Chili Pepper Madness (2 lb wings; 1/2 cup sriracha and 1/4 cup honey, which I cut to 1/3 cup and 3 tbsp since The Woks of Life uses only 1/4 cup sriracha and 2 tbsp honey for 3 lb)
+ok  The Woks of Life bakes at 400°F for 50 minutes with a butter, soy and hoisin sauce; I left out its Shaoxing wine (alcohol) and cut the cayenne from Chili Pepper Madness
+fix Added "thickest wing reaches 74°C" since poultry must reach 74°C and neither source gives a temperature
+
+# mango-habanero-wings
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/mango-habanero-chicken-wings/
+src Spend With Pennies | https://www.spendwithpennies.com/mango-habanero-wings/
+ok  Wings, baking-powder-and-Cajun coating, 250°F for 30 + 30 minutes then 425°F and the blended mango, habanero, garlic, cayenne, vinegar, lime and honey sauce follow Chili Pepper Madness (2 lb wings)
+ok  Spend With Pennies uses a bottled sauce with 2 tbsp honey and an air fryer at 400°F for 15 minutes or an oven at 425°F; it agrees on the sweet-and-hot honey and mango sauce, and its 425°F oven finish matches ours
+fix Cut the habaneros from 6 to 2 (seeded) so the sauce is hot but not painful, and added "thickest wing reaches 74°C" since neither source gives a temperature for the chicken. Sauce keeps 4 days in the fridge
+
+# cajun-dry-rub-wings
+src A Whole Lotta Yum | https://wholelottayum.com/cajun-dry-rub-wings/
+src Crunch Time Kitchen | https://www.crunchtimekitchen.com/baked-cajun-chicken-wings/
+ok  Method (pat dry, toss with oil, baking powder and Cajun seasoning, bake at 425°F skin up, flip, optional hot wing sauce) follows A Whole Lotta Yum, which uses 2 tbsp Cajun seasoning and 1 tbsp olive oil for 1 1/4 lb (its baking powder variation uses 1 tbsp and 2 tbsp oil)
+ok  Crunch Time Kitchen's rub adds smoked paprika and garlic powder (and brown sugar and salt, which I left out because Cajun blends are already salty) and bakes at 350°F for 45-60 minutes with a ketchup and buffalo sauce drizzle
+fix A Whole Lotta Yum bakes only 15 + 10 minutes at 425°F, too short to cook bone-in wings through, so I bake 40 minutes in total and require 74°C in the thickest wing; Crunch Time Kitchen's 45-60 minutes at 350°F supports a longer bake
+
+# loaded-baked-potato-dip
+src The Recipe Critic | https://therecipecritic.com/loaded-baked-potato-dip/
+src Well Plated | https://www.wellplated.com/loaded-baked-potato-dip/
+ok  Cold dip of sour cream, cream cheese, 2 cups cheddar, chopped bacon, green onions, garlic powder, salt and pepper, chilled 30 minutes, follows The Recipe Critic (16 oz sour cream, 4 oz cream cheese, 1 tsp garlic powder, 1/2 tsp salt)
+ok  Well Plated uses mashed potato, Greek yogurt, sour cream, 3/4 cup cheddar and 8 oz bacon and serves it warm or room temperature; I did not add potato. Bacon amount in grams follows Well Plated (8 oz raw, trimmed to 250 g)
+fix The Recipe Critic says the dip keeps 7 days; I give 4 days refrigerated, the usual limit for dairy dips with cooked bacon, and left out its 30 minutes on the counter before serving. Bacon is cooked to 71°C (pork)
+
+# salsa-verde-chicken-dip
+src Plain Chicken | https://www.plainchicken.com/?p=14206
+src A Gouda Life | https://www.agoudalife.com/?p=4320
+ok  Layered build (cream cheese, taco seasoning and pepper jack; chicken; salsa verde; more cheese), 8 oz cream cheese, 1 cup salsa verde, 1 1/2 cups chicken, 1 1/2 cups pepper jack follow Plain Chicken (350°F for 15-20 minutes)
+ok  A Gouda Life stirs everything together with the juice of half a lime and bakes at 375°F for 20 minutes; I took its lime juice and 20 minutes and kept 350°F as the base recipe
+fix Chicken is already cooked, so the bake is to reheat to 74°C, which neither source states
+
+# hawaiian-chicken-sliders
+src The Food Hussy | https://www.thefoodhussy.com/hawaiian-roll-chicken-sliders/
+src Your Homebased Mom | https://www.yourhomebasedmom.com/hawaiian-chicken-sliders
+ok  Amounts (12 rolls, 1/2 cup barbecue sauce, 1/4 cup mayonnaise, 2 cups pulled chicken, 8 oz can crushed pineapple drained, 5 slices provolone, 3 tbsp butter and 1 tsp Dijon glaze) and 350°F for 20 minutes covered then 5 uncovered follow The Food Hussy; I drained the pineapple to about 1/2 cup
+ok  Your Homebased Mom also bakes at 350°F, covered, with Monterey Jack, red onion, a lime-cilantro mayo and 1 1/2 cups sauce for 4 cups chicken, so the sauce ratio is a little lighter than ours
+fix Chicken is already cooked, so the bake is to reheat the centre to 74°C, which neither source states

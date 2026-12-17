@@ -20,3 +20,35 @@ hawawshi-egyptian-spiced-beef-stuffed-pita | keeps 3 ; freezes 3 ; window 1-24h 
 za-atar-crackers | keeps 14 ; freezes 3
 
 moroccan-chicken-briouats | keeps 2 ; freezes 2 ; ahead 2 @1-2: Make the filling and keep it chilled
+
+sotteok-sotteok-korean-rice-cake-and-sausage-skewers | keeps 2
+
+odeng-kkochi-korean-fish-cake-skewers-in-broth | keeps 2
+
+pajeon-korean-scallion-pancakes | keeps 2
+
+dakgangjeong-korean-sweet-soy-garlic-fried-chicken-bites | keeps 2
+
+hobak-jeon-korean-egg-battered-zucchini-rounds | keeps 3
+
+chikuwa-isobe-age-seaweed-batter-fried-fish-cake | keeps 0
+
+dan-bing-taiwanese-egg-crepe-rolls | keeps 2 ; window 0-24h @1: Make the crepe batter ahead
+
+kakiage-japanese-mixed-vegetable-tempura-fritters | keeps 0
+
+chicken-enchilada-dip | keeps 3 ; ahead 1 @1-2: Mix the dip, spread in the dish, cover and refrigerate, then bake with 5 extra minutes
+
+white-queso-blanco-dip | keeps 3
+
+honey-sriracha-wings | keeps 3 ; freezes 2
+
+mango-habanero-wings | keeps 3 ; freezes 2
+
+cajun-dry-rub-wings | keeps 3 ; freezes 2
+
+loaded-baked-potato-dip | keeps 4 ; window 1-48h @2-3: Mix the dip and chill
+
+salsa-verde-chicken-dip | keeps 3 ; ahead 1 @1-2: Assemble the dip, cover and refrigerate, then bake with 5 extra minutes
+
+hawaiian-chicken-sliders | keeps 2 ; freezes 2 ; ahead 1 @1-3: Assemble the sliders, cover and refrigerate, then bake with 5 extra minutes

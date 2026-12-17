@@ -538,7 +538,7 @@ chicken drumstick | 844
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 chicken breast|chicken tender|chicken cutlet|chicken supreme | 841 | each=200
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
-cooked chicken|rotisserie chicken|shredded chicken|leftover chicken | 919
+cooked chicken|cooked pulled chicken|pulled chicken|rotisserie chicken|shredded chicken|leftover chicken | 919
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ground chicken | 918
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
@@ -824,7 +824,7 @@ green tomato | 2255
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 poha|flattened rice | 4476
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
-seaweed sheet|nori sheet|roasted seaweed|seaweed flake|gim jaban|furikake|^nori | 2499 | each=3
+seaweed sheet|nori sheet|roasted seaweed|seaweed flake|gim jaban|furikake|aonori|^nori | 2499 | each=3
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 gummy worm|gummy bear|gummies | 4174 | each=4
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
@@ -1014,7 +1014,7 @@ gochugaru|korean chili flake | 177
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 dried kelp|kelp | 0
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
-fish cake|eomuk|odeng | 3074 | each=40
+fish cake|eomuk|odeng|chikuwa|kamaboko | 3074 | each=40
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 yellow cake mix|white cake mix|vanilla cake mix|cake mix | 3750
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
