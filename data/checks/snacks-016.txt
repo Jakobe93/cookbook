@@ -172,3 +172,51 @@ src Your Homebased Mom | https://www.yourhomebasedmom.com/hawaiian-chicken-slide
 ok  Amounts (12 rolls, 1/2 cup barbecue sauce, 1/4 cup mayonnaise, 2 cups pulled chicken, 8 oz can crushed pineapple drained, 5 slices provolone, 3 tbsp butter and 1 tsp Dijon glaze) and 350°F for 20 minutes covered then 5 uncovered follow The Food Hussy; I drained the pineapple to about 1/2 cup
 ok  Your Homebased Mom also bakes at 350°F, covered, with Monterey Jack, red onion, a lime-cilantro mayo and 1 1/2 cups sauce for 4 cups chicken, so the sauce ratio is a little lighter than ours
 fix Chicken is already cooked, so the bake is to reheat the centre to 74°C, which neither source states
+
+# ham-and-cheese-muffins
+src She Wears Many Hats | https://shewearsmanyhats.com/ham-cheese-breakfast-muffins-recipe/
+src Taste of Home | https://www.tasteofhome.com/recipes/ham-n-cheese-muffins/
+ok  Base is She Wears Many Hats: 2 cups flour, 1 tbsp baking powder, 1 1/2 cups of milk plus a bit (1 2/3 cups), 2 eggs, 1/3 cup oil, 8 oz ham, 350°F, about 30 minutes for 18 muffins. Taste of Home uses 1 cup ham and 2 cups cheese with baking mix at 425°F for 13 to 15 minutes, so I used 150 g cheese as a middle between its roughly 4 oz and 2 cups
+fix Left out the 1/4 tsp cayenne for kids and cut the salt from 1 1/2 tsp to 1 tsp because ham is already salty; ham must be fully cooked and the muffins baked until hot in the middle
+
+# broccoli-cheddar-muffins
+src One Little Project | https://onelittleproject.com/broccoli-cheddar-muffins/
+src Canada's Food Guide | https://food-guide.canada.ca/en/recipes/savoury-broccoli-cheese-muffins
+ok  Base is One Little Project: 1 1/2 cups flour, 1 tbsp baking powder, 1 tbsp sugar, 1/3 cup butter, 1 cup milk, 1 egg, 375°F for 22 to 25 minutes, 12 muffins. Canada's Food Guide uses 1 1/2 cups broccoli but only 3/4 cup cheese in a yogurt batter at 200°C for about 12 minutes
+fix One Little Project calls for 1 cup broccoli and 3 cups of cheese; I used 150 g of each (about 1 1/2 cups broccoli and 1 1/2 cups cheese), between the two sources, so there are more vegetables and less heavy cheese
+ok  Source says raw broccoli; chopped very small so it softens fully in the bake
+
+# fresh-strawberry-muffins
+src Preppy Kitchen | https://preppykitchen.com/strawberry-muffins/
+src Love and Lemons | https://www.loveandlemons.com/strawberry-muffins/
+ok  Base is Preppy Kitchen: 3 cups flour, 1 tbsp baking powder, 1 cup butter, 1 1/2 cups sugar, 2 eggs, 1 cup milk, 1 3/4 cups strawberries, 375°F for 18 to 20 minutes, 18 muffins. Love and Lemons bakes 12 lighter muffins at 400°F for 17 minutes with 1 1/4 cups berries and less sugar, which fits the same time range
+
+# peach-streusel-muffins
+src Don't Sweat the Recipe | https://www.dontsweattherecipe.com/peach-muffins/
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/just-peachy-peach-muffins-recipe
+ok  Base is Don't Sweat the Recipe: 2 1/2 cups flour, 2 1/2 tsp baking powder, 3/4 cup sugar, 1/2 cup butter, 1 cup buttermilk, 1/3 cup peach preserves, 1 1/2 cups peaches, 425°F for 5 minutes then 350°F for 15 to 20 minutes. King Arthur's larger batch (4 1/2 cups flour, 4 1/2 tsp baking powder, 4 diced peaches, 375°F for 24 to 26 minutes) matches the same flour to baking powder ratio and peach amount per muffin
+fix Left out the optional glaze and almond extract; added the 1/2 tsp cinnamon that the source's method mentions but its ingredient list leaves out (King Arthur also uses cinnamon), and a pinch of salt in the streusel that the method mentions but doesn't list
+
+# apple-cinnamon-oat-bars
+src Idaho Health Matters | https://healthmatters.idaho.gov/recipes/apple-oatmeal-bars/
+src My Everyday Table | https://myeverydaytable.com/healthy-baked-apple-oatmeal-bars/
+ok  Base is Idaho Health Matters: 5 cups oats (1 cup blended), 1 tbsp cinnamon, 2 tsp baking powder, 1 cup applesauce, 2 eggs, 1/2 cup maple syrup, 1 apple, 350°F for about 20 minutes in metal. My Everyday Table uses 3 cups oats, 2 cups apple, honey and butter at 375°F for 20 to 25 minutes, so I baked 20 to 25 minutes at 350°F, in line with both
+ok  Used maple syrup as in the base source rather than honey, so these are fine for toddlers; the base source gives no yield so 24 bars is my estimate
+
+# nut-free-sunflower-butter-oat-bars
+src Eating Bird Food | https://www.eatingbirdfood.com/nut-free-granola-bars
+src The Endless Meal | https://www.theendlessmeal.com/nut-free-granola-bars/
+ok  Base is Eating Bird Food: 2 cups oats, 1/4 cup sunflower seeds, 1/4 cup mini chocolate chips, 2 tbsp chia, 3/4 cup sunflower seed butter, 1/3 cup honey, 1 tsp vanilla, 1/4 tsp salt, pressed into an 8-inch pan and chilled 2 hours, makes 10 bars
+ok  The Endless Meal binds 1 cup oats and 1 cup coconut with 1/2 cup sunflower seed butter and 1/4 cup maple syrup, chilled 30 minutes, which is a similar binder ratio. I cut 12 bars instead of 10 for smaller kid portions; check school rules on seeds
+
+# cheese-stuffed-soft-pretzel-bites
+src Joy Food Sunshine | https://joyfoodsunshine.com/cheesy-pretzel-bites/
+src Love Mommy Love Daddy (lmld.org) | https://lmld.org/cheese-stuffed-soft-pretzels/
+ok  Base is Joy Food Sunshine: 3 cups flour, 2 1/4 tsp yeast, 1 cup warm water, 8 oz cheddar, 16 bites of about 50 g, 4 quarts water with 1/2 cup baking soda, 400°F for 12 to 15 minutes. lmld.org makes 24 bites from 4 cups flour at 425°F for 16 to 18 minutes with a 30-second boil
+fix Boiled 30 seconds per side, between 60 seconds per side (Joy Food Sunshine) and 30 seconds in total (lmld.org); skipped the egg wash (brushed with butter after baking instead); the cheese is very hot straight from the oven, so I added a cooling note
+
+# pumpkin-cheddar-muffins
+src Rachel Cooks | https://www.rachelcooks.com/2011/11/14/pumpkin-cheddar-muffins-book-review-giveaway/
+src Katie at the Kitchen Door | https://katieatthekitchendoor.com/2012/09/20/pumpkin-cheddar-muffins/
+ok  Base is Rachel Cooks: 1 cup pumpkin, 3 tbsp sour cream, 2 eggs, 1/2 cup butter, 2 cups flour, 1 1/2 tsp baking powder, 1/2 cup brown sugar, about 1 1/4 cups cheddar, 12 muffins. Katie at the Kitchen Door uses the same amounts with 5 oz cheese at 375°F for 17 to 20 minutes (Rachel Cooks says 400°F for 20), so I used 375°F for 18 to 20
+fix Dropped the 1/4 tsp cayenne both sources use for kids, cut black pepper from 1 to 1 1/2 tsp down to 1/2 tsp, and salt to 1 tsp (Katie lists none, Rachel 1 1/2 tsp)
