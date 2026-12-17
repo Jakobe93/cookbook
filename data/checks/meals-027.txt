@@ -1,0 +1,384 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# bacalhau-a-bras-portuguese-salt-cod-with-eggs-and-potatoes
+src Food52 | https://food52.com/recipes/75424-bacalhau-a-bras-salt-cod-with-potatoes-and-eggs
+src Leite's Culinaria | https://leitesculinaria.com/print/bacalhau-a-bras-salt-cod-potatoes-eggs
+ok  Food52 is the base, for 4: 1 lb salt cod soaked overnight with the water changed at least twice; 1 large potato in matchsticks fried in 1 cup olive oil 7-10 minutes; 1/4 cup oil with 1 cup onion, 4 garlic and a bay leaf 5-7 minutes; cod 3-5 minutes; 8 eggs; parsley and 2 tbsp olives. I fry the potatoes in vegetable oil (cheaper, same result) and keep olive oil for the onions
+ok  Leite's Culinaria (serves 6: 1 lb cod, 1 1/2 lb potatoes fried in batches about 7 minutes, 8 eggs, parsley, olives) matches the cod-to-egg ratio and fry time; neither gives an oil temperature, so 175°C is my addition
+fix Both sources take the eggs off while soft and creamy; here they are cooked until fully set (74°C), as Health Canada advises for egg dishes
+
+# one-pan-cod-with-chorizo-and-chickpeas
+src Supergolden Bakes | https://www.supergoldenbakes.com/one-pan-cod-with-chorizo-and-chickpeas/
+src Tesco Real Food | https://realfood.tesco.com/recipes/one-pan-cod-chorizo-and-chickpea-bake.html
+ok  Supergolden Bakes is the base, for 4: 4 large cod loins, 400 g cherry tomatoes, a 400 g can of chickpeas, 85 g chorizo ground with 4 garlic cloves, 2 red onions, 2 jarred roasted peppers, 5 tbsp oil, 1/2 tsp paprika, 200°C, vegetables 10 minutes then about 20 with the cod; its "generous splash" of white wine or Marsala is replaced with 3 tbsp broth, since the tomatoes give plenty of juice; the Canadian 540 ml can of chickpeas is a little larger
+ok  Tesco (540 g cod in chunks over 130 g chorizo, onions, a tin of tomatoes and a tin of chickpeas, 200°C) agrees on oven temperature; its chunks need 10 minutes, our whole loins the base's 20
+fix Fish cooked to 70°C, Health Canada's temperature for fish; the sources say only "cooked through"
+
+# coquilles-saint-jacques-scallop-and-mushroom-gratin
+src RecipeTin Eats | https://www.recipetineats.com/coquilles-saint-jacques/
+src Saveur | https://www.saveur.com/article/Recipes/Classic-Gratineed-Scallops/
+ok  RecipeTin Eats is the base, a starter for 4 that I doubled to serve 4 as a main: 220 g scallops, 30 g butter, 1 shallot, 200 g mushrooms, 2 tbsp flour, 1/2 cup each hot milk and cream, 1/4 tsp salt, 1/8 tsp pepper, nutmeg; crust of 3/4 cup panko, 50 g melted butter, 50 g Gruyère; raw scallops baked in the sauce at 200°C for 20 minutes; it uses no wine
+ok  Saveur (a starter for 6) poaches the scallops in dry vermouth and water, makes a Gruyère cream sauce and broils 3 minutes; the vermouth is left out by following RecipeTin's wine-free version, and the same mushroom, Gruyère and cream flavours carry through
+fix Neither source gives a temperature; scallops are cooked to 74°C, Health Canada's temperature for shellfish, with a few extra minutes allowed for a single large dish
+
+# shrimp-saganaki-greek-shrimp-with-tomatoes-and-feta
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/greek-shrimp-saganaki.html
+src America's Test Kitchen | https://www.americastestkitchen.com/cooksillustrated/recipes/6139-greek-style-shrimp-with-tomatoes-and-feta
+ok  Once Upon a Chef is the base, for 4: 1/4 cup oil, 3/4 cup shallots, 4 garlic, a 28 oz can diced tomatoes, 1 1/2 tsp salt, 1 tsp cumin, 1/2 tsp pepper flakes, 1 tbsp honey simmered 15-20 minutes; 1 1/2 lb shrimp, 6 oz feta, 3/4 tsp oregano; baked at 400°F 12-15 minutes, broiled 1-2, rested 5, mint; it uses no wine or ouzo
+ok  America's Test Kitchen (4-6 servings, the same 1 1/2 lb shrimp, 28 oz tomatoes and 6 oz feta) cooks the shrimp on the stovetop until opaque and adds ouzo and white wine; we follow the alcohol-free base. The 796 ml Canadian can is the base's 28 oz can
+fix Shrimp cooked until pink and opaque all through, 74°C, Health Canada's temperature for shellfish
+
+# pescado-a-la-veracruzana-veracruz-style-fish
+src Food Network | https://www.foodnetwork.com/recipes/marcela-valladolid/veracruz-style-tilapia-pescado-a-la-veracruzana-recipe-1921676.amp
+src Maricruz Avalos | https://www.maricruzavalos.com/pescado-a-la-veracruzana/
+ok  Food Network (Marcela Valladolid) is the base, for 4: 3 tbsp oil, four 6 oz tilapia fillets seared 2 minutes a side, 1 small onion, 4 garlic, 1 1/2 cups crushed tomatoes, 1 Anaheim chile, bay leaf, 1 tsp oregano, 1/2 cup green olives, 1/4 cup capers; covered 6 minutes, uncovered 4, baked at 350°F about 5 minutes; no wine. Cubanelle as a stand-in for Anaheim and the salt amount (source says "to taste") are my choices
+ok  Maricruz Avalos (4 servings, 1 lb cod, tomato sauce and diced tomatoes with peppers, 1/3 cup olives, 2 tbsp capers, pickled chiles, fish simmered in the sauce 4-5 minutes) has the same sauce and confirms cod works as well as tilapia; the rice is added so the meal is complete
+fix Fish cooked to 70°C, Health Canada's temperature for fish; the sources say only "cooked through"
+
+# moqueca-brazilian-coconut-fish-stew
+src Feasting at Home | https://www.feastingathome.com/brazilian-fish-stew-aka-moqueca
+src Saveur | https://www.saveur.com/moqueca-brazilian-fish-stew-recipe/
+ok  Feasting at Home is the base, for 4: 1-1 1/2 lb firm white fish (cod is listed) in 5 cm pieces with 1/2 tsp salt and lime zest and juice; 2-3 tbsp coconut or olive oil, onion 2-3 minutes, 1 cup carrot, red pepper, 4 garlic, 1/2 jalapeño 4-5 minutes; 1 tbsp tomato paste, 2 tsp paprika, 1 tsp cumin, 1 cup stock, 1 1/2 cups tomatoes 5 minutes; a 14 oz can coconut milk; fish simmered 4-6 minutes; served over rice
+ok  Saveur (6-8 servings: 1 1/2 lb catfish plus shrimp in lime and garlic, 1 cup stock, 1 cup coconut milk, palm oil, fish boiled 5-7 minutes) agrees on the stock-coconut broth and fish time; palm (dendê) oil is skipped as the base allows coconut or olive oil
+fix Fish cooked to 70°C, Health Canada's temperature for fish; the sources say only "opaque and cooked through"
+
+# british-fish-pie
+src Nicky's Kitchen Sanctuary | https://www.kitchensanctuary.com/wprm_print/fish-pie-recipe
+src National Trust | https://www.nationaltrust.org.uk/recipes/fish-pie
+ok  Kitchen Sanctuary is the base, for 6: 1 kg floury potatoes simmered 15 minutes and mashed with butter and 3 tbsp cream; 600 ml milk with 250 g salmon and 250 g cod or haddock simmered 2-3 minutes, 15 king prawns (about 170 g) for the last minute; sauce of butter, 2 tbsp flour and the poaching milk with half of 150 g cheddar; mash, the rest of the cheese, baked 15-20 minutes at 200°C fan; served with peas and sweetcorn
+ok  National Trust (serves 6: 600 g fish poached in 600 ml milk, a sauce of 50 g butter and 75 g cornflour, 1 kg potato mash and 75 g cheddar, baked 25-30 minutes at 170°C) thickens much more; I took the middle, 2 tbsp butter and 3 tbsp flour for the sauce, and 200°C conventional for 20-25 minutes (the base's 200°C fan is hotter, National Trust's oven cooler)
+fix Pie baked until the centre reaches 74°C, Health Canada's temperature for shellfish and leftovers, with extra time if baked from cold; neither source gives one
+
+# honey-walnut-shrimp
+src Spend With Pennies | https://spendwithpennies.com/honey-walnut-shrimp
+src Well Plated | https://www.wellplated.com/honey-walnut-shrimp/
+ok  Spend With Pennies is the base, for 4: 3/4 cup walnuts candied with 3 tbsp each sugar and water 8-9 minutes; 1 lb shrimp in 2 egg whites, 1/4 cup cornstarch, 1/4 tsp salt, shallow-fried in about 6 mm oil 2 minutes a side; sauce of 1/4 cup mayonnaise, 1 1/2 tbsp condensed milk, 2 tsp lemon juice, 2 tsp honey
+ok  Well Plated (3-4 servings: the same 1 lb shrimp, 2 egg whites, 1/4 cup cornstarch, 1/4 tsp salt, fried 2 minutes then 1-2 in batches; honey-candied walnuts; a Greek yogurt-honey sauce) agrees on the coating and fry times and serves it over rice, which is added here; we keep the base's classic mayo sauce
+fix Shrimp fried until pink and opaque inside, 74°C, Health Canada's temperature for shellfish; neither source gives one
+
+# maple-glazed-salmon
+src The Recipe Critic | https://therecipecritic.com/maple-glazed-salmon/
+src Wholesome Yum | https://www.wholesomeyum.com/maple-salmon/
+ok  The Recipe Critic is the base, for 4: 1/4 cup maple syrup, 2 tbsp soy sauce, 1 tbsp Dijon, 2 garlic, 1 tsp ginger; half the glaze, 400°F for 10 minutes, the rest and 3-5 minutes more, optional 1-2 minute broil, sesame and green onion; it uses 4 oz fillets, which I raised to about 150 g for a dinner portion, as Wholesome Yum's 6 oz fillets
+ok  Wholesome Yum (four 6 oz fillets in 1/4 cup maple syrup, 2 tbsp oil, 2 tsp Dijon, garlic powder, broiled 5-7 minutes) agrees on the glaze balance; rice is added so the meal is complete
+fix Wholesome Yum stops at 57-60°C; here the salmon is cooked to 70°C, Health Canada's temperature for fish
+
+# sambal-udang-malaysian-sambal-shrimp
+src Rasa Malaysia | https://rasamalaysia.com/sambal-udang-prawn-sambal/
+src Great British Chefs | https://www.greatbritishchefs.com/recipes/sambal-udang-recipe
+ok  Rasa Malaysia is the base, for 4: a paste of 10 seeded dried chilies, 10 shallots and 30 g belacan fried in 3 tbsp oil until aromatic; 1.3 lb prawns stir-fried 2-3 minutes; 3/4 cup water and 2 tbsp tamarind pulp in 1/2 cup water brought to a quick boil; 6 lime leaves, 1/2 tsp salt, 2 tsp sugar; served with steamed rice. The 5-6 minute paste time is mine, as the base gives none
+ok  Great British Chefs (4 servings, 1 kg prawns, a sambal belacan of shallots, garlic, belacan, fresh and soaked dried chillies and tamarind, fried until fragrant, 1 cup water, prawns simmered until done, served with rice) agrees on the method; soaking the dried chilies before grinding comes from it
+fix Shrimp cooked until pink and opaque all through, 74°C, Health Canada's temperature for shellfish; neither source gives one
+
+# hambagu-japanese-hamburg-steak-bento
+src Just One Cookbook | https://www.justonecookbook.com/hamburger-steak-hambagu/
+src No Recipes | https://norecipes.com/hamburg-steak-hambagu/
+ok  Patties follow Just One Cookbook (3/4 lb beef-pork mix 2:1, 142 g sautéed onion, 1/3 cup panko, 2 tbsp milk, 1 egg; 4 patties chilled 30 minutes, browned 3 minutes a side, steamed covered 5-7 minutes; sauce of 1 tbsp butter, 3 tbsp each ketchup and tonkatsu sauce, 1-3 tbsp water). No Recipes (500 g beef for 6) browns 3 then 2 minutes and steams with water 5-6 minutes, the same method
+ok  Just One Cookbook's red wine (3 tbsp to steam, 3 tbsp in the sauce) is left out and replaced by beef broth, the swap the recipe itself suggests. Nutmeg is 1/4 tsp, between Just One Cookbook's 1/2 tsp and No Recipes' 1/8 tsp; salt is 1/4 tsp table salt, Just One Cookbook's 1/2 tsp kosher salt converted
+fix Neither gives a temperature; we cook the patties to 71°C, Health Canada's temperature for ground meat. Rice and broccoli amounts are mine (Just One Cookbook suggests serving with rice and steamed broccoli)
+
+# shogayaki-japanese-ginger-pork-bento
+src Just One Cookbook | https://www.justonecookbook.com/ginger-pork-shogayaki
+src RecipeTin Japan | https://japan.recipetineats.com/pork-shogayaki-ginger-pork/
+ok  Doubled from Just One Cookbook (serves 2: 340 g thin pork loin, 2 tbsp each soy sauce, mirin and sake, 1 tsp sugar, 1 tbsp ginger juice split between sauce and pork, 1 tbsp grated onion, 1 tbsp flour; seared in batches, onion 6-8 minutes, simmered with the sauce about 2 minutes). RecipeTin Japan (300 g pork for 2, 1 tbsp each soy and mirin, 2 tbsp sake, 1 tsp sugar, 1 tbsp grated ginger) sears 1-2 minutes a side, the same method
+ok  Both use sake in the sauce and on the pork; it is left out because the dish works without it, with water in its place in the sauce. Mirin stays, since it is the sauce's main sweetness and simmers about 2 minutes
+fix Pork cooked until no pink is left (71°C), Health Canada's temperature, since neither source gives one; rice amount is mine (both serve it with rice and shredded cabbage)
+
+# jjajangmyeon-korean-black-bean-noodles
+src Korean Bapsang | https://www.koreanbapsang.com/?p=146
+src Maangchi | https://www.maangchi.com/recipe/jjajangmyeon
+ok  Follows Korean Bapsang (serves 4: 5 tbsp chunjang fried 2-3 minutes with 2 tbsp oil, 1 tbsp sugar and 1 tbsp oyster sauce; 8-10 oz pork, 1 extra-large onion, 8 oz each cabbage and zucchini; 1 cup stock boiled 3-4 minutes and 1 tbsp starch in 1/4 cup stock). Maangchi (serves 2-3) uses 1/4 cup plus 1 tbsp chunjang fried 1 minute, pork belly, radish and potato, 2 cups water simmered 10 minutes and thickened with potato starch, the same build
+ok  Korean Bapsang's 1 tbsp rice wine in the pork marinade is left out, as the dish works without it
+fix Pork stir-fried until no pink is left (71°C), Health Canada's temperature for pork; Korean Bapsang only says until no longer pink. Noodle weight is its 4 servings of about 6 oz each
+
+# taiwanese-three-cup-chicken-san-bei-ji
+src RecipeTin Eats | https://www.recipetineats.com/taiwanese-three-cup-chicken/
+src The Woks of Life | https://thewoksoflife.com/2019/03/three-cup-chicken-san-bei-ji/
+ok  Follows RecipeTin Eats (serves 4: 600 g thigh, 6 ginger slices, 1 1/2 tbsp garlic, 2 dried chilies, 2 tbsp light and 2 tsp dark soy, 2 tsp sugar, 1 1/2 tbsp sesame oil, 1 cup Thai basil; simmered about 5 minutes to a thin syrup). The Woks of Life uses bone-in wings with 1 tbsp sesame oil, 1 1/2 tbsp light soy, 2 tsp sugar, 1/4 cup each water and Shaoxing wine, covered 15-20 minutes then reduced
+ok  Rice wine left out: we use 1/4 cup low-sodium chicken stock, the alcohol-free swap RecipeTin Eats gives itself
+fix Chicken cooked to 74°C, Health Canada's temperature for poultry, as neither source gives one; rice amount is mine (RecipeTin Eats serves it over white rice)
+
+# lu-rou-fan-taiwanese-braised-pork-rice
+src Red House Spice | https://redhousespice.com/lu-rou-fan/
+src The Woks of Life | https://thewoksoflife.com/2015/06/lu-rou-fan-taiwanese-braised-pork-rice-bowl/
+ok  Follows Red House Spice (serves 4: 450 g skin-on belly in strips, 140 g shallots fried in 250 ml oil about 7 minutes, 5 garlic, 20 g rock sugar or 1 tbsp sugar, 2 tbsp light and 1 tbsp dark soy, 1/2 tsp five-spice, 1/4 tsp white pepper, 5 shiitake with their water, 4 hard-boiled eggs, simmered covered at least 1 hour). The Woks of Life (1 lb belly, 3 tbsp light and 2 tbsp dark soy, 2 cups water, 4 eggs) simmers 1 1/2 hours, then reduces about 5 minutes
+ok  Both use Shaoxing wine (2 tbsp and 1/4 cup); it is left out, as Red House Spice says it can be skipped for an alcohol-free version. Water amount (Red House Spice only says to cover) is checked against The Woks of Life's 2 cups
+fix Egg boiling time (10-12 minutes until firm) and rice amount are mine, as neither source gives them; reheating to 74°C added for packed lunches
+
+# chicken-nanban-japanese-fried-chicken-with-tartar-sauce
+src Just One Cookbook | https://www.justonecookbook.com/chicken-nanban/
+src No Recipes | https://norecipes.com/chicken-nanban/
+ok  Doubled from Just One Cookbook (serves 2: 300 g breast in 2 pounded cutlets, 1 tbsp flour, 1 beaten egg, fried at 170°C about 4 minutes then 30 seconds a side at 180°C to 74°C; nanban sauce 2 tbsp each vinegar, soy and sugar with 1 tbsp mirin; tartar of 1 egg boiled 12 minutes, 50 g each onion and cucumber, 3 tbsp Kewpie, 1 tsp vinegar). Tartar vinegar rounded up from 2 tsp to 1 tbsp to keep the amounts simple
+ok  No Recipes (serves 2: 450 g thighs, flour and egg, fried 6-8 minutes at 170°C; sauce of 2 tbsp each soy, sake, sugar and vinegar boiled 1 minute) confirms the oil temperature and sauce balance; its sake is left out. Mirin stays and is simmered 1 minute, as No Recipes boils its sauce, to cook off its alcohol
+fix Rice amount is mine (Just One Cookbook serves it with rice and cabbage); the tartar egg is boiled 12 minutes until fully set, as Just One Cookbook does, rather than No Recipes' medium-boiled egg
+
+# dakgalbi-korean-spicy-chicken-stir-fry-with-rice
+src Korean Bapsang | https://koreanbapsang.com/dak-galbi/
+src My Korean Kitchen | https://mykoreankitchen.com/dak-galbi/
+ok  Follows Korean Bapsang (serves 4: 1 lb thighs, 8 oz each cabbage and rice cakes soaked 20 minutes, 6 oz sweet potato, 6-8 perilla leaves, 2 scallions; sauce of 2 tbsp gochugaru, 1 tbsp sugar plus 1/2 tbsp syrup, 1 tsp curry powder, 2 tbsp soy, 2 tbsp gochujang, 1 tbsp garlic, 1 tsp ginger, 1 tbsp sesame oil; 5 minutes, then 3-4 more with perilla and scallions). My Korean Kitchen (500 g thighs for 3, 3 tbsp gochujang, 1 tbsp gochugaru) cooks 3-4 minutes then 10-15 on medium, marinating 30 minutes to overnight
+ok  Korean Bapsang's 2 tbsp rice wine is left out (the author says it can be omitted) and replaced with 2 tbsp water; its syrup is replaced with sugar, its own suggestion. Perilla is optional, as it can be hard to find
+fix Chicken cooked to 74°C, Health Canada's temperature for poultry, since neither source gives one; rice amount is mine (both serve it with rice)
+
+# jangjorim-korean-soy-braised-beef-and-eggs-with-rice
+src Maangchi | https://www.maangchi.com/recipe/jangjorim-with-eggs
+src Beyond Kimchee | https://www.beyondkimchee.com/jangjorim-soy-braised-beef/
+ok  Follows Maangchi (1 lb flank or round boiled 50-60 minutes in 4 cups water; 2 cups strained broth, 3/4 cup soy, 1/2 cup garlic, kelp, 2 cups shishitos, 1 tbsp honey, 3 eggs boiled in the sauce 7 + 10 minutes, cracked and cooked 15 more). Beyond Kimchee (560 g beef simmered 30 minutes with aromatics, 3 cups broth, 1/2 cup soy, 1/4 cup mirim, 2-3 tbsp sugar, 6 hard-boiled eggs, 15 minutes plus 5-10 with peppers) agrees on the braise; we use 4 eggs, one per serving, between their 3 and 6
+fix Both sources say it keeps 10 days to 2 weeks; we say 4 days, Health Canada's guide for cooked meat leftovers. Rice is my addition to make it a meal (Maangchi serves it as a side with rice); Maangchi gives no soak time, so 10 minutes is mine
+
+# chicken-inasal-filipino-grilled-chicken-with-rice
+src Hungry Huy | https://www.hungryhuy.com/chicken-inasal/
+src Panlasang Pinoy | https://panlasangpinoy.com/grilled-chicken-inasal-recipe/
+ok  Follows Hungry Huy (serves 5: 3 1/2 lb legs; annatto oil of 1/2 cup oil, 1/2 tbsp garlic, 1/4 tsp lemongrass, 1/2 tbsp annatto, 1 bay leaf steeped 1 hour; marinade of 1/4 cup annatto oil, 1 tbsp each lemongrass, ginger and garlic, 2 tbsp brown sugar, 1 tbsp lime, 2 tbsp cane vinegar, 1 tbsp salt; basted with 4 tbsp butter; grilled low 150-163°C 30-40 minutes, then seared 1-2 minutes). Panlasang Pinoy marinates a quartered chicken in garlic, ginger, lemongrass, calamansi and vinegar and grills to 165°F
+ok  Marinating time is the middle of the two: Hungry Huy says about 8 hours, Panlasang Pinoy at least 3 hours (overnight better, no more than 24)
+fix Hungry Huy pulls the chicken at 71°C before searing; we require 74°C after searing, Health Canada's temperature for poultry pieces, which matches Panlasang Pinoy's 165°F. Extra annatto oil holds garlic, so it is refrigerated and used within 4 days. Rice amount is mine (both serve it with rice)
+
+# pork-giniling-filipino-ground-pork-with-potatoes
+src Panlasang Pinoy | https://panlasangpinoy.com/ground-pork-giniling-recipe/
+src Foxy Folksy | https://www.foxyfolksy.com/pork-giniling-recipe/
+ok  Follows Panlasang Pinoy (serves 6: 1 1/2 lb pork, 1 1/2 cups potatoes, 1 cup carrots, 8 oz tomato sauce, 6 garlic, 1 onion, 1 tsp sugar, 1 pork cube, 4 optional hard-boiled eggs, 3 tbsp oil, 1 cup water; simmered 20 minutes to 71°C, then 10-12 with the vegetables). Foxy Folksy (500 g pork for 6) builds the same tomato sauce, simmers the pork 10 + 10 + 5 minutes and adds carrot, potato, bell pepper, peas, cheese and 6 eggs
+ok  Salt and pepper amounts are mine, as Panlasang Pinoy says "to taste"; the egg boiling time and rice amount are mine too (it serves it with steamed rice). Freeze without the eggs, as Panlasang Pinoy advises
+
+# com-tam-suon-vietnamese-lemongrass-pork-chops-with-broken-rice
+src Cooking Therapy | https://www.cooking-therapy.com/wprm_print/vietnamese-grilled-lemongrass-pork-chop-with-broken-rice-com-suon-nuong
+src Fifteen | https://www.fifteen.net/wprm_print/com-tam-suon-recipe-vietnamese-broken-rice-with-pork-chops
+ok  Doubled from Cooking Therapy (serves 2: 1 lb chops; 2 garlic, 2 lemongrass, 1 shallot, 3 tbsp each fish sauce and soy, 1 tbsp oyster sauce, 3 tbsp oil, 1 tbsp each honey and brown sugar; marinated 3 hours or overnight; baked at 375°F 15 minutes, flipped and brushed, 15 more; 2 tbsp oil poured over green onions). Fifteen marinates in honey, oyster and fish sauce, then bakes at 200°C 10 + 5 + 5 minutes with brushing, and cooks broken rice 1:1 with water 15 minutes
+fix Cooking Therapy takes the pork to 145°F; we use 71°C, Health Canada's temperature for pork. Both serve a fried egg cooked to taste; ours is fried until the yolk is firm. Neither gives amounts for the fish sauce dip, so it is left out and pickled carrots and daikon are suggested as a side
+
+# bistek-tagalog-filipino-beef-steak-and-onions
+src Kawaling Pinoy | https://www.kawalingpinoy.com/bistek/
+src Panlasang Pinoy | https://panlasangpinoy.com/bistek-tagalog/
+ok  Follows Kawaling Pinoy (serves 4: 2 lb top round or sirloin, 1/4 cup lemon juice, 1/4 cup soy, 1 onion sliced plus 1 in rings, 1 head garlic, 1/4 tsp pepper, 3 tbsp oil, 1 cup water; marinated 30 minutes, seared 3-5 minutes a side, simmered covered 40-50 minutes). Panlasang Pinoy (1 1/2 lb sirloin for 5, 5 tbsp soy, 4 calamansi or 1 lemon, 1 cup water) marinates at least 1 hour, sears about 1 minute a side and simmers until tender
+ok  The marinade is brought to a full boil with the beef before simmering, so it is safe to use as the sauce; rice amount is mine (both serve it with rice)
+
+# lomo-saltado-peruvian-beef-stir-fry
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/lomo-saltado/
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/lomo-saltado/
+ok  Follows Tastes Better From Scratch for 5 (1.5 lb beef with garlic, 1 tsp each cumin and oregano and 1 tbsp oil, marinated 10-15 minutes; seared in batches 2-3 minutes on high; onion and yellow pepper 2-3 minutes, tomatoes 1 minute; 1/2 cup soy, 1/4 cup red wine vinegar, 1/4 cup oyster sauce, 1/2 cup broth, 2/3 cup cilantro; 2 lb fries and white rice); its 2 1/2 cups cooked rice is raised to 1 1/4 cups raw (about 3 1/2 cups cooked) for 5 people
+ok  Chili Pepper Madness (1 lb flank for 4) uses the same method: a soy, vinegar, garlic and cumin marinade of at least 10 minutes, onion and pepper 2 minutes, beef 3-4 minutes over medium-high, tomato and sauce 1 minute, then the fries tossed in and served over rice
+fix Beef seared to at least 63°C (145°F), Health Canada's minimum for whole cuts of beef, since neither source gives a temperature
+
+# pastel-de-choclo-chilean-beef-and-corn-pie
+src RecipeTin Eats | https://www.recipetineats.com/pastel-de-choclo-chilean-corn-and-beef-casserole/
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/5085-chilean-shepherds-pie-pastel-de-choclo
+ok  Half of RecipeTin Eats' 8-serving casserole (1 kg beef, 3 large onions, 6 garlic, 1/4 cup flour, 1 1/2 cups stock, 1 1/2 tbsp cumin, 1 tbsp paprika; 1.25 kg frozen corn cooked 5 minutes in 50 g butter, blended with 1/2 cup milk and basil, thickened 5 minutes with 2 tbsp cornmeal; olives, raisins, sugar and paprika on top; 200°C (its card misprints 390°C) for 40-45 minutes, rested 15); baked 35-40 minutes here for the smaller 20 cm dish; its kosher salt (1 1/2 tsp in the filling, 1/2 tsp in the corn) becomes 1/2 tsp and 1/4 tsp table salt for the half batch
+ok  America's Test Kitchen (serves 6) uses the same layers with 1 lb beef plus shredded chicken, cumin and paprika, hard-cooked eggs, olives, raisins, a cream-thickened fresh corn topping and 1-2 tsp sugar, baked at 450°F for 30-35 minutes and rested 15
+ok  RecipeTin Eats uses 2 eggs boiled 8 minutes for the full batch; we keep 2 for the half batch and cook them fully (10 minutes covered off the boil), the way America's Test Kitchen uses hard-cooked eggs
+
+# kiymali-pide-turkish-beef-flatbread-boats
+src Cooking Gorgeous | https://cookingorgeous.com/blog/pide-turkish-kiymali-pide/
+src RecipeTin Eats | https://www.recipetineats.com/pide-turkish-flat-bread/
+ok  Follows Cooking Gorgeous for 4 (400 g bread flour, 1 cup water, 4 g salt, kneaded 4-5 minutes and risen about 1 hour; 300 g beef with a pulsed onion, tomato, 3 Turkish peppers or 1 green pepper, a chili, 2 tbsp tomato paste, 1/2 cup parsley, 1 tsp salt, 1/2 tsp pepper; 160 g pieces rolled 15 x 35 cm, 220°C fan for 20 minutes, brushed with butter)
+ok  Cooking Gorgeous uses only 1/2 tsp yeast for 400 g flour; RecipeTin Eats uses 1 tsp per 2 cups flour (about 1 1/2 tsp for this much), so we use 1 tsp so the dough doubles in about an hour; RecipeTin bakes at 240°C (220°C fan) for 15 minutes with a precooked beef filling, so our raw filling gets 15-20 minutes and must reach 71°C
+
+# prego-rolls-portuguese-garlic-steak-sandwiches
+src Andy Cooks | https://www.andy-cooks.com/blogs/recipes/prego-roll
+src The Cinnamon Jar | https://thecinnamonjar.com/prego-rolls/
+ok  Follows Andy Cooks for 4 (four 200 g sirloins with half of 6 garlic cloves and 2 torn bay leaves, pounded; 2 bird's eye chilies, 2 tbsp parsley, 1 tsp oregano, 1 tbsp tomato paste, 2-3 tbsp peri peri, juice of 1 lemon; at least 30 minutes; seared 3-4 minutes on medium-high; marinade simmered 3-4 minutes; garlic butter with 60 g butter)
+ok  Andy Cooks uses 80 ml red wine and The Cinnamon Jar 60 ml; we leave the wine out and use The Cinnamon Jar's alcohol-free swap of beef stock with a dash of Worcestershire sauce, since the dish works without it
+fix Steak cooked to at least 63°C (145°F), Health Canada's minimum for whole cuts of beef, and the used marinade brought to a full boil before simmering because raw meat sat in it
+
+# bifanas-portuguese-garlic-pork-sandwiches
+src Leite's Culinaria | https://leitesculinaria.com/282255/recipes-bifanas-portuguese-pork-sandwiches.html
+src Honest Cooking | https://honestcooking.com/bifanas-portuguese-pork-sandwiches-recipe/
+ok  Follows Leite's Culinaria for 4 (1 1/2 lb pork pounded under 3 mm; 6 garlic, 2 bay, 1 tbsp white wine vinegar, 1 tbsp sweet paprika, 2 tsp Diamond kosher salt (1 tsp table salt here); 1-1 1/2 hours in the fridge; 3 tbsp lard, about 1 minute per side; marinade reduced by a third in 4-6 minutes, pork simmered back in it; mustard and piri-piri)
+ok  Leite's uses 1 1/2 cups white wine and Honest Cooking 1/2 cup; we leave the wine out and use chicken broth with an extra tablespoon of vinegar, the swap a Leite's reader reports works well; Honest Cooking (1 1/2 lb pork for 4, 2 tbsp vinegar, 2 tbsp paprika, seared 1-2 minutes per side, marinade boiled 2-3 minutes) agrees on the method
+fix Pork cooked to 71°C (160°F), Health Canada's temperature for pork, since neither source gives one
+
+# aji-de-gallina-peruvian-creamy-chili-chicken
+src Great British Chefs | https://www.greatbritishchefs.com/recipes/aji-de-gallina-recipe/print
+src A Cozy Kitchen | https://www.acozykitchen.com/aji-de-gallina
+ok  Follows Great British Chefs (600 g chicken poached 20 minutes in 600 ml stock; 40 ml oil, 1 large onion, 4 garlic, a pinch each of cumin and turmeric, 1 tbsp ají paste; 5 crustless bread slices soaked in 2 cups of the stock and blended, cooked 10 minutes; 60 g walnuts, 50 g parmesan, 170 ml evaporated milk at the end; served with 4 eggs, 60 g olives, 4 boiled potatoes and rice); it gives no serving count, and its 4 eggs and 4 potatoes make it 4 servings
+ok  We serve it over white rice as A Cozy Kitchen does (Great British Chefs says brown rice); A Cozy Kitchen (serves 4) uses the same onion, ají, cumin and turmeric base simmered with toast, evaporated milk and broth about 5 minutes, then blended and served with rice, potato, boiled egg and olives
+fix Chicken poached to 74°C (165°F) and eggs cooked fully, Health Canada's temperatures, since neither source gives one
+
+# pabellon-criollo-venezuelan-shredded-beef-black-beans-and-rice
+src Food Network | https://www.foodnetwork.com/recipes/pabellon-criollo-18158958
+src Bon Viveur | https://www.bonviveur.com/recipes/pabellon-criollo
+ok  Follows Food Network (Heaven Restaurant, Calgary) for 4: 1 kg sirloin or flank seared in 4 tbsp oil and simmered with carrot, onion, 2 celery, 1 tbsp salt, 1 tsp roasted garlic and pepper seasoning, 2 bay and 4 cups water (1 hour, then half heat until it falls apart); sofrito of 2-3 peppers and 1 large onion; 1 cup soaked black beans simmered 1 hour in 8 cups water with onion and bay, then cilantro, cumin, oregano, salt, seasoning, green onions and most of the sofrito
+ok  We serve plain white rice (Bon Viveur) instead of Food Network's coconut rice and leave out the arepas; plantains are pan-fried 3-4 minutes per side, between Bon Viveur's 2 minutes per side in a pan and Food Network's 8-10 minutes deep-fried; Bon Viveur also simmers its meat about 2 hours until tender and mixes it with the sofrito
+ok  Food Network's 1 tbsp salt for the beef broth is cut to 1 1/4 tsp, since only 1-2 cups of that broth goes back into the meat; beans get 1 tsp as in the source
+
+# galinhada-brazilian-chicken-and-rice
+src Olivia's Cuisine | https://www.oliviascuisine.com/galinhada/
+src Two Sleevers | https://twosleevers.com/galinhada-recipe/
+ok  Follows Olivia's Cuisine for 6 (marinade of 1 onion, 3 garlic, 1/2 cup parsley, 1 tbsp turmeric, 1 tbsp cider vinegar, 1/2 cup olive oil, at least 2 hours; 1 1/2 lb thighs, 2 calabresa sausages; sausage 5 minutes, chicken 10, onion and carrot 5; 2 1/2 cups broth simmered 15 minutes covered; 1 cup rice, 2 Romas, 2 bay and the leftover marinade 15 minutes more; rested 10, 1/4 cup parsley)
+ok  Olivia's Cuisine deglazes with 1/2 cup white wine and says it can be left out; we leave it out and deglaze with 1/4 cup extra broth; Two Sleevers (serves 4) browns the chicken, then simmers it with rice, tomatoes, peppers, 1 tsp turmeric and bay leaves in broth 20-25 minutes, the same one-pot method
+fix The leftover marinade held raw chicken, so we boil it before it goes in with the rice; chicken cooked to 74°C (165°F), Health Canada's temperature for poultry, since neither source gives one
+
+# arroz-carreteiro-brazilian-beef-and-bacon-rice
+src Tara's Multicultural Table | https://tarasmulticulturaltable.com/churrasco-cookbook-review-and-arroz-carreteiro-brazilian-wagoners-rice/
+src Camila Made | https://camilamade.com/arroz-carreteiro/
+ok  Half of Tara's Multicultural Table (6-8 servings: 4 cups rinsed rice, 2 thick bacon slices in 3 tbsp oil, 4 cups leftover grilled beef, 4 garlic, 1 onion, 1/2 cup green onions, a pinch of red pepper, 1-2 bouillon cubes, 6 cups hot water, 20 minutes covered on low, rested 2-3 minutes, parsley); we keep the full 2 bacon slices and 1/2 cup green onions for flavour
+ok  Tara's uses leftover grilled beef; we sear 450 g fresh sirloin hard first to get that char, a little more beef than half its amount so it makes a main dish; Camila Made (12 servings) uses about 100 g meat per serving (carne seca, bacon and sausage), fries it with garlic and onion, toasts the rice 3 minutes and cooks it 30 minutes in beef liquid, which matches
+ok  Beef simmers 20 minutes in the rice, so it is cooked well past Health Canada's 63°C minimum for whole cuts
+
+# milanesa-a-la-napolitana-argentine-breaded-steak-with-ham-and-mozzarella
+src Saveur | https://www.saveur.com/article/Recipes/Panfried-Breaded-Beef-Cutlet-with-Tomato-Sauce-Ham-and-Mozzarella/
+src Little Ferraro Kitchen | https://littleferrarokitchen.com/milanesa-napolitana-argentinian-fried-beef-cutlets/
+ok  Follows Saveur for 4 (2 eggs with parsley, garlic and salt; 1 cup fine dry crumbs; 1/2 cup corn oil on medium, 3-4 minutes per side; four 6 oz sirloin cutlets 1/4 inch thick; 2 cups hot tomato sauce with 1/4 cup kept for the top; 2 oz ham and 2 oz mozzarella each; baked at 450° for 10-15 minutes); Saveur prints only "450º", which we read as Fahrenheit (230°C)
+ok  Little Ferraro Kitchen (serves 6) pounds chuck to 1/4 inch, coats it in egg, garlic and parsley, then panko, fries 2-3 minutes per side in 1/2 inch of oil and tops each with 2 tbsp marinara, prosciutto and 2 oz mozzarella under the broiler 2-3 minutes, which matches
+
+# completo-italiano-chilean-avocado-tomato-hot-dogs
+src Nomad Paradise | https://nomadparadise.com/completo-chilean-hot-dog-recipe
+src Tara's Multicultural Table | https://tarasmulticulturaltable.com/completo-italiano-chilean-italian-style-hot-dog/
+ok  Follows Nomad Paradise for 4 (4 buns and frankfurters, about 1 cup finely diced tomato, 2 mashed avocados with salt and pepper, 1/4 cup mayo; sausages simmered about 4 minutes; buns steamed about 1 minute)
+ok  Tara's Multicultural Table (8 hot dogs: 4 tomatoes tossed with 1 tbsp oil and salt, 4 avocados, 1/2 cup mayo, hot dogs simmered about 5 minutes, buns toasted at 350°F) uses the same amounts per hot dog; we take its oil on the tomatoes and the 5-minute simmer
+fix Hot dogs heated until steaming hot (74°C (165°F)), as Health Canada advises for wieners, since neither source gives a temperature
+
+# bocadillo-de-calamares-madrid-fried-squid-sandwich
+src Broadsheet (José Pizarro) | https://broadsheet.com.au/national/food-and-drink/article/recipe-be-transported-spain-and-cure-hangover-jose-pizarros-deep-fried-calamari-sandwich
+src Spanish Sabores | https://spanishsabores.com/fried-calamari-sandwich-recipe/
+ok  Doubles José Pizarro's recipe for 2 (500 g squid rings in 120 g flour with 1 tsp pimentón, salt and pepper; oil at 190°C, fried about 3 minutes until golden; 1 baguette, aioli with garlic and lemon zest); its 240 g flour for the double batch is about 1 3/4 cups
+ok  Spanish Sabores (2 sandwiches) uses 1 lb squid rings, 1/4 cup flour with 1/2 tsp each paprika and pepper, about an inch of oil on medium-high, 1-2 minutes per side, with garlic alioli and lemon wedges, which matches; it soaks the squid in milk first, which we skip as Pizarro does
+fix Both sources make aioli with a raw egg; we use store-bought mayonnaise with the same garlic, lemon zest and juice so there is no raw egg, and fry the squid until opaque (74°C (165°F)), Health Canada's temperature for shellfish
+
+# strapatsada-greek-scrambled-eggs-with-tomato-and-feta
+src The Mediterranean Dish | https://www.themediterraneandish.com/strapatsada-greek-tomato-feta-scrambled-eggs/
+src Caroline's Cooking | https://www.carolinescooking.com/greek-eggs-with-tomato-strapatsada/
+ok  Follows The Mediterranean Dish (serves 2: 5 eggs, 1/2 tsp salt, 1/4 tsp pepper, 2 tbsp olive oil, 1 cup cherry tomatoes cooked 5 minutes over medium, 1 garlic clove, 2 tbsp each tomato paste and water, 1/2 cup feta, 1 tbsp parsley, crusty bread); Caroline's Cooking uses 1 grated tomato, garlic and oregano cooked 3-5 minutes in 1 tbsp oil for 2 eggs, then the eggs over medium-low, topped with 3 tbsp feta
+fix Both sources stop at soft, just-set curds; we cook the eggs until no runny egg is left (74°C), Health Canada's guidance for egg dishes
+
+# tiganites-greek-pancakes-with-honey-and-walnuts
+src My Greek Dish | https://www.mygreekdish.com/?p=3260
+src GreekBoston | https://www.greekboston.com/food/tiganites-recipes/
+ok  Follows My Greek Dish (about 15 pancakes: 2 cups flour, 1 tsp dry yeast, 1/2 tsp salt, 1 tsp sugar, 2 cups lukewarm water, rested 15-20 minutes until bubbling, 1-2 tbsp of batter per pancake fried 3-4 at a time in about 2 tbsp corn oil over medium, served with 1/2 cup warm honey and chopped walnuts); GreekBoston uses the same 1:1 flour-to-water batter without yeast (2 tbsp honey in the batter), 1/4-cup pancakes cooked about 3 minutes then 1-2 minutes after flipping in olive oil over medium
+ok  Neither source gives a walnut amount (we use 1/2 cup) or a time per side for small pancakes; we give about 2 minutes a side, in line with GreekBoston's timing for larger ones
+
+# huevos-rotos-spanish-broken-eggs-with-potatoes-and-jamon
+src Food Network | https://www.foodnetwork.com/fnk/recipes/huevos-rotos-9968623
+src Spanish Sabores | https://spanishsabores.com/huevos-rotos-spanish-broken-eggs-recipe/
+ok  Follows Food Network (serves 2: 1 lb baby potatoes and an onion roasted at 425°F 15-20 minutes with 2 tsp smoked paprika, 1 tsp pepper and 1/3 cup olive oil; 4 slices jamón fried 30 seconds a side in 1/4-1/3 cup oil; 2 eggs basted in the paprika oil; parsley and pepper flakes); Spanish Sabores slow-fries 4 sliced potatoes with onion, green pepper and garlic on low 30 minutes, sets 4 eggs on top under a lid, breaks the yolks and adds chorizo and serrano
+fix Food Network bastes off the heat until the yolks are just barely set; we keep the pan on low and cover it until the yolks are firm, as Health Canada advises for eggs
+
+# batata-wa-bayd-lebanese-potatoes-and-eggs
+src Tara's Multicultural Table | https://tarasmulticulturaltable.com/batata-wa-bayd-mfarakeh-lebanese-potatoes-and-eggs/
+src SBS Food | https://www.sbs.com.au/food/recipe/lebanese-potato-and-egg/qi0dva9rt
+ok  Follows Tara's Multicultural Table (serves 2-4: 1/4 cup olive oil, 1 onion caramelized 20-30 minutes over medium-low, 2 russets in 1/2-inch cubes salted 5 minutes and rinsed, 2 tbsp water, covered about 15 minutes, 1/2 tsp cumin, browned over medium, 4 eggs stirred until set, cilantro); SBS serves 2 with 4 potatoes and 4 eggs cooked in ghee, covered on low with a splash of water until soft, eggs stirred until fully cooked, served with flatbread, pickles and olives
+ok  Tara's says "a little more olive oil" if dry; we list 1 extra tablespoon for that
+
+# pisto-manchego-with-eggs-spanish-vegetable-stew
+src The Mediterranean Dish | https://www.themediterraneandish.com/pisto-spanish-vegetable-stew/
+src Spanish Fiestas | https://www.spanish-fiestas.com/recipes/pisto-manchego-recipe/
+ok  Follows The Mediterranean Dish (serves 4: 1/4 cup olive oil, red onion 5 minutes, red and green peppers 4 minutes, 4 garlic cloves, 1 eggplant 3 minutes, 1 zucchini 3 minutes, 14-oz can diced tomatoes with 1 tsp salt, 1/2 tsp each paprika and cumin for about 10 minutes, then 1 tbsp sherry vinegar and 2 tbsp parsley; topped with fried eggs for a main course)
+ok  Spanish Fiestas uses 1 kg fresh peeled tomatoes and no eggplant, simmered 20-30 minutes, with cumin and a fried egg on each serving and crusty bread; we keep the quicker canned-tomato method
+fix Neither source says how firm to fry the eggs; we cover them until the yolks are firm, as Health Canada advises
+
+# baghrir-moroccan-thousand-hole-pancakes-with-honey-butter
+src The Mediterranean Dish | https://www.themediterraneandish.com/baghrir-moroccan-semolina-pancakes/
+src Caroline's Cooking | https://www.carolinescooking.com/baghrir-moroccan-semolina-pancakes/
+ok  Follows The Mediterranean Dish (16 small pancakes: 2 cups fine semolina, 1/4 cup flour, 2 1/4 tsp instant yeast, 1 tsp baking powder, 1/2 tsp salt, 2 3/4 cups warm water, blended 1 minute, rested 20-30 minutes, 1/8 cup per pancake in a dry pan over medium-low 1-2 minutes without flipping; 3 tbsp each melted butter and honey)
+ok  Caroline's Cooking uses 1 1/2 cups semolina, 1/3 cup flour, 1 tsp yeast, 2 tsp baking powder, 1/4 tsp salt, 1 tbsp sugar and 2 cups water, rests 30 minutes and cooks 1/4-cup pancakes one side only over medium, with the same 3 tbsp butter and 3 tbsp honey
+
+# huevos-a-la-flamenca-spanish-baked-eggs-with-chorizo-and-peas
+src Caroline's Cooking | https://www.carolinescooking.com/flamenco-eggs-huevos-a-la-flamenca
+src The Spanish Chef | https://www.thespanishchef.com/recipes/eggs-chorizo-tomato
+ok  Follows Caroline's Cooking (serves 2: 1/2 red pepper, 1/2 onion, 1 garlic clove, 2 peeled tomatoes, 1 tbsp oil, 2 oz chorizo crisped 1-2 minutes a side, 1 tsp paprika, 4 eggs, 2 slices serrano, 3 tbsp peas, baked at 400°F/200°C about 10 minutes); The Spanish Chef uses canned tomatoes, onion, garlic, chorizo, peas and asparagus, bakes 5 eggs at 180°C 7-8 minutes and serves bread
+fix Caroline's bakes about 10 minutes and says to go longer for firmer yolks; we bake 13-15 minutes until the yolks are firm, as Health Canada advises
+
+# revuelto-de-setas-y-jamon-spanish-scrambled-eggs-with-mushrooms-and-ham
+src Spanish Food Guide | https://www.spanishfoodguide.com/?p=1359
+src Spanish Fiestas | https://www.spanish-fiestas.com/recipes/revuelto-con-setas/
+ok  Follows Spanish Food Guide (serves 4: 500 g mushrooms, 100 g serrano ham, 4-6 eggs, 2 garlic cloves, olive oil; garlic browned, ham a few minutes, mushrooms 5-10 minutes over medium, eggs cracked in whole until the whites set, then yolks broken and stirred); it gives no oil amount, so we use 3 tbsp
+ok  Spanish Fiestas (serves 3-4 as a starter) cooks 200 g wild mushrooms 5-6 minutes in butter with lemon, drains them and stirs them through 8 eggs with milk and butter over gentle heat until set, with crusty bread; we use 6 eggs and cook the mushroom liquid off instead of draining it
+fix Spanish Food Guide allows soft, creamy eggs; we cook them until fully set (74°C), as Health Canada advises
+
+# kiymali-yumurta-turkish-eggs-with-ground-beef-and-tomatoes
+src Turkeys for Life | https://www.turkeysforlife.com/2026/07/minced-beef-eggs-kiymali-yumurta.html
+src Cooking Gorgeous | https://cookingorgeous.com/blog/kiymali-yumurta-turkish-ground-beef-and-eggs/
+ok  Follows Turkeys for Life (serves 2: 150 g lean minced beef, 4 eggs, onion, large tomato, bell pepper, 2 garlic cloves, 2 tsp tomato paste, 1 tsp each allspice, paprika, chilli flakes and dried thyme, 1 tbsp sunflower oil, a splash of water, simmered covered 10 minutes on low); Cooking Gorgeous uses 150 g ground beef or lamb, onion, 2 tomatoes, 1/2 tbsp tomato paste, chili, 1/2 tsp salt and 1/2 cup water, which sets our water amount
+fix Turkeys for Life poaches the eggs about 3 minutes for soft yolks; we follow Cooking Gorgeous's 5-7 minutes covered for fully set eggs, as Health Canada advises
+
+# muhlama-turkish-black-sea-cheese-and-cornmeal
+src Cooking Gorgeous | https://cookingorgeous.com/blog/kuymak-mihlama/
+src SBS Food | https://www.sbs.com.au/food/recipes/muhlama
+ok  Follows Cooking Gorgeous (50 g butter, 3 tbsp medium cornmeal toasted 2-3 minutes, 1/2 cup tap water, 200 g grated cheese stirred in over low heat, 1/4 cup boiling water until glossy, 1/4 tsp salt; served with bread); it calls that 4 servings as part of a Turkish breakfast spread, so we call it 2 as the main dish
+ok  SBS (serves 2) uses 40 g butter and 30 g cornmeal cooked 5 minutes with 110 ml hot water and 100 ml milk, then 200 g of grated kasar and kefalograviera, topped with browned butter, mushrooms and herbs
+
+# mhajeb-algerian-stuffed-semolina-flatbreads
+src But First Chai | https://butfirstchai.com/algerian-mahjouba-recipe/
+src My Cooking Journey | https://mycookingjourney.com/mahjouba-algerian-crepes/
+ok  Follows But First Chai (6 flatbreads: 2 cups fine semolina, salt, about 1 cup water added gradually and kneaded well, oiled balls rested 30+ minutes; filling of 1 tbsp olive oil, 2 small red onions, 2 garlic cloves, 2 tsp tomato paste, 2 tomatoes, 2 tsp harissa, 1/2 tsp each pepper and paprika, 2 tbsp coriander, cooled; stretched paper-thin, 2-3 tbsp filling, cooked 5-8 minutes on a pan preheated on low)
+ok  My Cooking Journey (6 flatbreads, listed as breakfast) uses 1 1/2 cups semolina with 1 tsp salt and 1 tbsp oil kneaded 6-8 minutes, rested 30 minutes, with a canned-tomato, carrot, chili and cumin filling simmered 15-20 minutes and the same envelope fold; neither gives an exact salt amount for 2 cups of semolina, so we scale My Cooking Journey's 1 tsp
+ok  But First Chai keeps the pan on low; we say medium-low so each parcel browns within its 5-8 minutes
+
+# khagineh-persian-saffron-and-cardamom-omelette-in-syrup
+src Food52 | https://food52.com/recipes/18387-khagineh-sugar-omelet
+src Unicorns in the Kitchen | https://www.unicornsinthekitchen.com/persian-homemade-crepe-recipe/
+ok  Follows Food52 doubled for 2 (per 2 eggs: 1/3 cup water, 1 tbsp sugar, 1 tsp cardamom and a pinch of saffron boiled 5 minutes; 1 tbsp butter heated very hot; eggs set 1-2 minutes, flipped, broken up, then cooked 1-2 minutes in the syrup); we keep the cardamom at 1 tsp in total because 2 tsp would overpower 4 eggs
+ok  Unicorns in the Kitchen (serves 4) cooks 3 eggs beaten with 3 tbsp each milk and flour in 2 tbsp olive oil for 5 minutes until set, cuts it up and cooks it 4-5 minutes more in 1/2 cup grape molasses, topped with pistachios and coconut; we borrow its pistachio topping
+
+# pitaya-bowls-dragon-fruit-smoothie-bowls
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/pitaya-bowls
+src Downshiftology | https://downshiftology.com/wprm_print/33626/
+ok  Tastes Better From Scratch: 1 1/4 cups frozen pitaya, 1 frozen banana, 1 1/2 cups frozen pineapple and 1 1/2 cups coconut water for 3 bowls, topped with fruit, granola, coconut flakes, chia and honey; we drizzle maple syrup instead of honey to keep it vegan, and the topping amounts are ours (the sources leave them to taste)
+ok  Downshiftology: 1 cup pitaya, 1 banana, 1 cup frozen berries and 1/4-1/2 cup coconut water for one thicker bowl, same blend-and-top method; freezes the base up to 3 months, as our prep line says
+
+# halloumi-breakfast-bowls-with-quinoa-and-eggs
+src Best Health | https://www.besthealthmag.ca/?p=67163761
+src Drizzle and Dip | https://drizzleanddip.com/2017/11/14/barley-breakfast-bowl-with-halloumi-avocado-egg-tahini-dressing/
+ok  Best Health: 1 cup quinoa simmered in 2 cups water with 1/2 tsp salt for 12-14 minutes, 2 tbsp oil, 10 cherry tomatoes blistered about 3 minutes, 2 cups spinach, 2 fried eggs, 4 thick slices halloumi seared about 1 minute a side, 1 avocado, for 2 bowls
+ok  Drizzle and Dip builds the same bowl on barley, with 30-50 g fried halloumi, half an avocado and a boiled egg each, finished with a squeeze of lemon, which we add; it keeps cooked grains up to 4 days in the fridge
+fix Best Health fries the eggs until the whites are set but the yolks still runny; we flip them and cook until the yolks are firm (74°C), as Health Canada advises
+
+# bostock-french-almond-brioche-toast
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/16964-almond-bostock
+src Barefeet in the Kitchen | https://barefeetinthekitchen.com/bostock-recipe/
+ok  ATK: six 1-inch brioche slices dried at 300°F about 16 minutes; syrup of 3/4 cup sugar, 5 oz warm water, 2 tsp orange zest and 1 tsp orange blossom water; frangipane of 8 tbsp butter, 1/2 cup sugar, 1/2 tsp salt, 1 egg, 1/2 tsp almond extract, 1 cup almond flour, 1 tbsp flour; 1 tbsp syrup a side, 1/4 cup frangipane and 2 tbsp almonds a slice, 375°F for 18-24 minutes, cool 15
+ok  ATK keeps leftovers 24 hours at room temperature or frozen 2 weeks, syrup and frangipane up to a week in the fridge, and assembled slices 24 hours in the fridge
+ok  Barefeet: the same frangipane (1 cup almond meal, 1/2 cup each sugar and butter, 1 egg, 1/2 tsp almond extract), about 3 tbsp on each of 8 slices over thin apricot jam instead of syrup, 400°F for 12-14 minutes; we follow ATK's syrup and its slightly cooler, longer bake for crisper bread
+
+# japanese-pizza-toast
+src Just One Cookbook | https://www.justonecookbook.com/pizza-toast
+src I Am a Food Blog | https://iamafoodblog.com/wprm_print/japanese-pizza-toast
+ok  Just One Cookbook: 1 tbsp oil, 1/4 tsp pepper flakes, 1 garlic clove, 3 tbsp ketchup, 1/8 tsp kosher salt for 3 slices of 3/4-inch shokupan topped with 1/8 onion, 1/8 green pepper, 4 cherry tomatoes, 3 slices ham and 6 tbsp mozzarella, 450°F about 10 minutes; keeps 2 days in the fridge or frozen; we double it (2 slices each) and use 1/8 tsp table salt for the doubled kosher salt
+ok  I Am a Food Blog: pizza sauce, mozzarella, pepperoni, green pepper and red onion on milk bread at 350°F for 5-7 minutes; we follow JOC's hotter oven so the thick bread crisps
+
+# ogura-toast-japanese-red-bean-butter-toast
+src Just One Cookbook | https://www.justonecookbook.com/ogura-toast
+src Pickled Plum | https://pickledplum.com/ogura-toast/
+ok  Just One Cookbook: 3/4-inch shokupan toasted golden, 1 tbsp salted butter and 2 tbsp anko per slice, with whipped cream (1 cup cream and 2 tbsp sugar makes enough for 8-10 toasts) on the side; we make 2 slices each for 2 people and half the cream
+ok  Pickled Plum: 1-inch slices with 2 tbsp salted butter and 3 tbsp anko each, warmed 3 minutes at 180°C; our amounts sit at the lighter, JOC end
+
+# bacon-egg-and-gruyere-puff-pastry-tarts
+src Culinary Ginger | https://culinaryginger.com/bacon-egg-and-tomato-breakfast-tarts/
+src House & Home | https://houseandhome.com/recipe/bacon-egg-breakfast-tarts-recipe/
+ok  Culinary Ginger: 1 sheet puff pastry rolled to a 10-inch square and cut in 4, border scored and brushed with beaten egg, 5 minutes at 425°F, then 1 cup (100 g) Gruyère, 12 cherry tomatoes, 8 slices cooked bacon, 4 tsp chives and an egg in each
+ok  House & Home: 6 tarts from one sheet, 3/4 cup Cheddar or Gruyère with crème fraîche and 12 slices bacon, baked at 400°F about 15 minutes and topped with a separately fried egg; similar amounts per tart
+fix Culinary Ginger bakes about 10 minutes, until the whites are set and the yolks still jiggle; we bake 14 to 18 minutes, until the yolks are firm (74°C), as Health Canada advises, with foil if the pastry darkens
+
+# hummus-and-egg-toast-with-za-atar
+src Two Peas & Their Pod | https://www.twopeasandtheirpod.com/wprm_print/hummus-avocado-and-egg-toasts
+src The Lemon Bowl | https://thelemonbowl.com/wprm_print/hummus-toast-with-scrambled-eggs
+ok  Two Peas & Their Pod: 2 eggs fried to taste (the author likes hers over hard), 2 slices toast, 4 tbsp hummus, 1 medium avocado mashed with salt and pepper, 1/2 cup grape tomatoes; we double it so each person gets two toasts, with the eggs over hard
+ok  The Lemon Bowl: 2 tbsp hummus per toast, tomato, warm eggs and 1/2 tsp za'atar per slice, with optional scallions; we add its za'atar and green onion
+
+# breakfast-bruschetta-with-goat-cheese-and-scrambled-eggs
+src Life As A Strawberry | https://www.lifeasastrawberry.com/breakfast-bruschetta/
+src Just a Taste | https://www.justataste.com/quick-easy-breakfast-bruschetta-recipe/comment-page-2/
+ok  Life As A Strawberry: 4 large slices crusty bread with 2 tbsp oil at 375°F for 8-12 minutes, 3 oz goat cheese, 4 eggs whisked with 1 tsp pesto and 2 tsp milk and scrambled 3-5 minutes on medium-low until fully cooked, topped with a heaping cup of cherry tomatoes and 1/3 cup basil; serves 2-4
+ok  Just a Taste: 8 slices French bread brushed with butter and toasted at 400°F, 4 eggs scrambled with 1/4 cup milk and chives, topped with mashed avocado and diced tomatoes; same method and egg count
+
+# french-breakfast-puffs
+src Taste of Home | https://www.tasteofhome.com/recipes/french-breakfast-puffs
+src Five Heart Home | https://www.fivehearthome.com/french-breakfast-puffs
+ok  Taste of Home: 1/3 cup shortening, 1 cup sugar divided, 1 egg, 1 1/2 cups flour, 1 1/2 tsp baking powder, 1/2 tsp salt, 1/4 tsp nutmeg, 1/2 cup milk, 12 puffs at 350°F about 20 minutes, rolled in 6 tbsp melted butter, then 1/2 cup sugar with 1 tsp cinnamon
+ok  Five Heart Home: a bigger batch with the same ratios made with butter (2/3 cup butter, 1 cup sugar, 2 eggs, 3 cups flour, 1 tbsp baking powder, 1 cup milk) for 18-20 at 350°F for 20-25 minutes, dipped in butter and cinnamon sugar; it stores plain muffins overnight and coats them before serving, as our ahead line does
+
+# cheese-and-bacon-scrolls
+src SBS Food | https://www.sbs.com.au/food/recipe/cheese-and-bacon-scrolls/nf5wy6lx0
+src Woolworths | https://woolworths.com.au/shop/recipes/cheese-and-bacon-scrolls
+ok  SBS: 160 g bacon, 300 g (2 cups) self-raising flour, 1/2 tsp mustard powder, 50 g butter, 25 g Parmesan, 250 ml milk, 100 g cheddar plus 25 g on top, 25 x 30 cm rectangle cut into 12, 190°C for 25-30 minutes; best the same day, or frozen and reheated at 160°C for 10-15 minutes
+ok  Woolworths makes the same yeast-free scone-dough scrolls (500 g scone mix, 240 ml milk, 250 g each cheese and bacon) at 180°C for about 20 minutes, so our temperature and time line up
+ok  The all-purpose flour swap (2 cups flour plus 1 tbsp baking powder) is ours, since self-rising flour can be hard to find; the pinch of salt covers it
+
+# croffles-croissant-waffles
+src I Heart Naptime | https://www.iheartnaptime.net/wprm_print/croffles-recipe-croissant-waffle
+src Modern Honey | https://modernhoney.com/easy-croffle-recipe-croissant-waffle
+ok  I Heart Naptime: 8 oz crescent dough makes 8, rolled wide end to tip, rolled in 2-3 tbsp sugar and cooked about 3 minutes, served with syrup, berries and icing sugar; we use 2 tubes for 4 people
+ok  Modern Honey: croissant dough cooked 3-4 minutes on medium until golden, crisp and cooked through inside; keeps 2 days or freezes 2 months, reheated at 350°F, as our prep line says
+
+# sweet-potato-and-kale-breakfast-bowls
+src Feel Good Foodie | https://feelgoodfoodie.net/wprm_print/eggs-sweet-potato-breakfast-bowl
+src The Roasted Root | https://www.theroastedroot.net/ultimate-healthy-breakfast-bowls
+ok  Feel Good Foodie, per bowl: 1 egg, 1 tbsp oil, 1 small diced sweet potato pan-cooked 15-20 minutes, 1 garlic clove, 3 cups kale wilted about 2 minutes, 1/8 tsp pepper flakes, 1/4 avocado, 1/2 tsp each salt and pepper; keeps 2-3 days; we double it for 2, use two eggs a bowl and halve the black pepper
+ok  The Roasted Root: diced sweet potato pan-cooked 15-20 minutes until crisp and tender, greens wilted about 2 minutes, 6 eggs for 2-3 bowls (2-3 eggs each), so two eggs a bowl fits
+fix Feel Good Foodie soft-boils the egg (5 minutes off the boil); we leave it 12 minutes so the yolk is fully firm, as Health Canada advises

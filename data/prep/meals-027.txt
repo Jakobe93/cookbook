@@ -1,0 +1,116 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+bacalhau-a-bras-portuguese-salt-cod-with-eggs-and-potatoes | keeps 2 ; window 12-48h @1: Soak the salt cod in the fridge, changing the water
+
+one-pan-cod-with-chorizo-and-chickpeas | keeps 2
+
+coquilles-saint-jacques-scallop-and-mushroom-gratin | keeps 1
+
+shrimp-saganaki-greek-shrimp-with-tomatoes-and-feta | keeps 2
+
+pescado-a-la-veracruzana-veracruz-style-fish | keeps 2
+
+moqueca-brazilian-coconut-fish-stew | keeps 2
+
+british-fish-pie | keeps 2 ; freezes 3 ; ahead 1 @1-4: Assemble the pie (unbaked), cover and refrigerate
+
+honey-walnut-shrimp | keeps 1
+
+maple-glazed-salmon | keeps 3 ; ahead 3 @2: Whisk the glaze and refrigerate
+
+sambal-udang-malaysian-sambal-shrimp | keeps 2
+
+hambagu-japanese-hamburg-steak-bento | keeps 3 ; freezes 1 ; ahead 1 @2-3: Shape the patties, cover and refrigerate
+
+shogayaki-japanese-ginger-pork-bento | keeps 3 ; freezes 1
+
+jjajangmyeon-korean-black-bean-noodles | keeps 3 ; freezes 2
+
+taiwanese-three-cup-chicken-san-bei-ji | keeps 3 ; freezes 2
+
+lu-rou-fan-taiwanese-braised-pork-rice | keeps 3 ; freezes 2 ; ahead 3 @1-4: Braise the pork and eggs and refrigerate
+
+chicken-nanban-japanese-fried-chicken-with-tartar-sauce | keeps 2
+
+dakgalbi-korean-spicy-chicken-stir-fry-with-rice | keeps 3 ; window 0-24h @2: Marinate the chicken in the fridge
+
+jangjorim-korean-soy-braised-beef-and-eggs-with-rice | keeps 4 ; ahead 3 @1-4: Braise the beef and eggs and refrigerate in their sauce
+
+chicken-inasal-filipino-grilled-chicken-with-rice | keeps 3 ; freezes 2 ; window 4-24h @2: Marinate the chicken in the fridge
+
+pork-giniling-filipino-ground-pork-with-potatoes | keeps 4 ; freezes 3
+
+com-tam-suon-vietnamese-lemongrass-pork-chops-with-broken-rice | keeps 3 ; window 3-24h @1: Marinate the pork chops in the fridge
+
+bistek-tagalog-filipino-beef-steak-and-onions | keeps 3 ; freezes 3
+
+lomo-saltado-peruvian-beef-stir-fry | keeps 3
+
+pastel-de-choclo-chilean-beef-and-corn-pie | keeps 3 ; freezes 3 ; ahead 1 @1-2: Boil the eggs and make the beef filling
+
+kiymali-pide-turkish-beef-flatbread-boats | keeps 3 ; freezes 2
+
+prego-rolls-portuguese-garlic-steak-sandwiches | keeps 2 ; window 0.5-8h @2: Marinate the steaks in the fridge
+
+bifanas-portuguese-garlic-pork-sandwiches | keeps 3 ; window 1-2h @2: Marinate the pork in the fridge
+
+aji-de-gallina-peruvian-creamy-chili-chicken | keeps 3 ; ahead 1 @1: Poach and shred the chicken
+
+pabellon-criollo-venezuelan-shredded-beef-black-beans-and-rice | keeps 4 ; freezes 3 ; window 8-24h @1: Soak the beans
+
+galinhada-brazilian-chicken-and-rice | keeps 4 ; freezes 3 ; window 2-24h @1: Marinate the chicken in the fridge
+
+arroz-carreteiro-brazilian-beef-and-bacon-rice | keeps 3 ; freezes 2
+
+milanesa-a-la-napolitana-argentine-breaded-steak-with-ham-and-mozzarella | keeps 3
+
+completo-italiano-chilean-avocado-tomato-hot-dogs | keeps 0
+
+bocadillo-de-calamares-madrid-fried-squid-sandwich | keeps 0
+
+strapatsada-greek-scrambled-eggs-with-tomato-and-feta | keeps 0
+
+tiganites-greek-pancakes-with-honey-and-walnuts | keeps 2 ; freezes
+
+huevos-rotos-spanish-broken-eggs-with-potatoes-and-jamon | keeps 0
+
+batata-wa-bayd-lebanese-potatoes-and-eggs | keeps 0
+
+pisto-manchego-with-eggs-spanish-vegetable-stew | keeps 4 ; ahead 3 @1-2: Make the pisto and refrigerate, then reheat until steaming (74°C) before frying the eggs
+
+baghrir-moroccan-thousand-hole-pancakes-with-honey-butter | keeps 2 ; freezes
+
+huevos-a-la-flamenca-spanish-baked-eggs-with-chorizo-and-peas | keeps 0 ; ahead 2 @1-3: Make the tomato-pepper sauce and refrigerate, then warm it before adding the eggs
+
+revuelto-de-setas-y-jamon-spanish-scrambled-eggs-with-mushrooms-and-ham | keeps 0
+
+kiymali-yumurta-turkish-eggs-with-ground-beef-and-tomatoes | keeps 0 ; ahead 2 @1-3: Make the beef sauce and refrigerate, then reheat until bubbling (74°C) before adding the eggs
+
+muhlama-turkish-black-sea-cheese-and-cornmeal | keeps 0
+
+mhajeb-algerian-stuffed-semolina-flatbreads | keeps 2 ; ahead 2 @3: Make the filling and refrigerate
+
+khagineh-persian-saffron-and-cardamom-omelette-in-syrup | keeps 0
+
+pitaya-bowls-dragon-fruit-smoothie-bowls | keeps 0 ; freezes 3 ; ahead 7 @1: Blend the base, freeze it in single portions, then thaw slightly and stir before topping
+
+halloumi-breakfast-bowls-with-quinoa-and-eggs | keeps 0 ; ahead 4 @1: Cook the quinoa and refrigerate
+
+bostock-french-almond-brioche-toast | keeps 1 ; freezes ; ahead 7 @2-3: Make the syrup and frangipane and refrigerate (bring the frangipane to room temperature) ; ahead 1 @1-4: Assemble the slices, cover and refrigerate, then bake in the morning
+
+japanese-pizza-toast | keeps 2 ; freezes
+
+ogura-toast-japanese-red-bean-butter-toast | keeps 0
+
+bacon-egg-and-gruyere-puff-pastry-tarts | keeps 0 ; ahead 1 @1: Cook the bacon and refrigerate
+
+hummus-and-egg-toast-with-za-atar | keeps 0
+
+breakfast-bruschetta-with-goat-cheese-and-scrambled-eggs | keeps 0
+
+french-breakfast-puffs | keeps 1 ; ahead 1 @1-3: Bake the plain puffs, cool and keep airtight, then warm and coat just before serving
+
+cheese-and-bacon-scrolls | keeps 1 ; freezes ; ahead 1 @1: Cook the bacon and refrigerate
+
+croffles-croissant-waffles | keeps 2 ; freezes 2
+
+sweet-potato-and-kale-breakfast-bowls | keeps 2 ; ahead 2 @1-3: Cook the eggs, kale and sweet potato and refrigerate, then reheat the vegetables to 74°C and add the avocado to serve

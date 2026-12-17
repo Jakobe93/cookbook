@@ -299,3 +299,89 @@ src Ricardo | https://ricardocuisine.com/en/recipes/5009-pork-roast-with-yellow-
 src French-Canadian Heritage (KCC) | https://frenchcanadians.kcc.edu/resources/recipes/roastporkandgraissederoti.html
 ok  Ricardo is the base for 6: 2 kg bone-in shoulder with rind, studded with 2 sliced garlic cloves, browned in 1/4 cup (55 g) butter; 2 onions browned with 1 tbsp dry mustard, 1 cup broth or water; covered at 165°C (325°F) about 3 1/2 hours until it falls off the bone; then 8 Yukon Golds simmered covered in the pan juices about 30 minutes; salt amounts are mine (it says salt and pepper)
 ok  The French-Canadian heritage recipe also studs the pork with garlic, roasts it in a cast-iron Dutch oven at 325°F (45 minutes per pound for a 4-5 lb loin) and makes the drippings into a "graisse de rôti" with water, skimming some fat, served with chow-chow and pickles, which agrees with our method and serving
+
+# halloumi-fajitas
+src Taming Twins | https://www.tamingtwins.com/halloumi-fajitas-recipe/
+src Olive Magazine | https://www.olivemagazine.com/recipes/vegetarian/halloumi-fajitas/
+ok  Taming Twins is the base for 4: 500 g halloumi, 4 peppers, 2 onions, 4 tsp Cajun or fajita mix (half on the peppers, half on the halloumi), 2 tsp honey drizzled on at the end, 8 tortillas, peppers cooked in a very hot pan until the edges blacken, halloumi a couple of minutes per side
+ok  Olive Magazine (250 g halloumi for 2, so the same ratio) fries the pepper and onion over high heat until soft and browning, then the halloumi strips a few minutes per side until golden, and uses 1 tbsp oil for its smaller batch; the base's 1 tsp oil is very little for 4 peppers, so I used 1 tbsp. Pepper and halloumi times are taken from Olive Magazine since the base gives none
+
+# tacos-de-papa-crispy-potato-tacos
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/potato-tacos/
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/tacos-de-papa
+ok  Tastes Better From Scratch is the base: 1 lb Yukon Golds boiled 10-15 minutes, mashed with 2 tbsp butter, 1/4 cup sour cream, 1/2 tsp salt, 1/4 tsp each garlic and onion powder, 1/3 cup milk and 1 cup Jack cheese, about 3 tbsp per tortilla, 12 tacos fried in 1/2 inch of oil at 350°F about 2 minutes then 1-2 minutes; it calls this 6 servings of 2 tacos, I call it 4 dinner servings of 3
+ok  Chili Pepper Madness (2 lb potatoes for 12-16 tacos, so a fuller filling) mashes with butter and crema, fries 2-3 minutes per side over medium-high heat until crisp and golden and holds finished tacos in a 200°F oven, which agrees with ours; the holding oven tip comes from it
+
+# enfrijoladas
+src Budget Bytes | https://www.budgetbytes.com/2017/07/enfrijoladas-tortillas-in-black-bean-sauce/
+src Isabel Eats | https://isabeleats.com/enfrijoladas-recipe
+ok  Budget Bytes is the base for 4: two 15 oz cans black beans, 2 chipotles plus about 1 Tbsp adobo, a quarter of a small sweet onion in the sauce and the rest diced with 1/4 bunch cilantro, 1/2 tsp cumin, 1/4 tsp garlic powder, up to 2 cups broth, 12 corn tortillas, 4 oz cheese, baked at 350°F about 15 minutes; Canadian 398 ml cans are close to the 15 oz cans it uses
+ok  Isabel Eats (also 2 cans and 12 tortillas, 1 to 3 chipotles to taste) heats its bean sauce about 5 minutes until bubbling before dipping, so I added that short warm-up so the sauce coats well and the bake starts hot; it serves them straight away with crema and onion, which is where the sour cream topping comes from
+
+# spaghetti-pomodoro
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/pasta-pomodoro/
+src Taste of Home | https://www.tasteofhome.com/article/spaghetti-pomodoro/
+ok  Feel Good Foodie is the base: 1 lb spaghetti, 2 tbsp oil, 1 small onion cooked 5-7 minutes, 4 garlic cloves 30 seconds, 2 lb diced tomatoes with 1 tsp salt, 1/2 tsp pepper and 1/4 tsp flakes simmered uncovered about 20 minutes, 2 tbsp basil plus more and 1/2 cup reserved pasta water; it calls this 8 servings, I call it 6 dinner portions
+ok  Taste of Home uses the same method at half the pasta (8 oz spaghetti, 6 plum tomatoes, onion 4-5 minutes, garlic and flakes 1 minute, 1/2 cup pasta water, 15 basil leaves, 1/4 cup Parmesan) but simmers its seeded tomatoes only 6-8 minutes; the base's unseeded tomatoes need the longer 20 minutes to thicken
+
+# roasted-vegetable-pasta-bake
+src Food Network (Giada De Laurentiis) | https://www.foodnetwork.com/recipes/giada-de-laurentiis/baked-penne-with-roasted-vegetables-recipe-1916906
+src A Family Feast | https://www.afamilyfeast.com/baked-rigatoni-with-roasted-summer-vegetables/
+ok  Giada's Food Network recipe is the base for 6: 2 red peppers, 2 zucchini, 2 summer squash, 4 cremini, 1 onion, 1/4 cup oil, 1 tsp each salt and pepper split, 1 Tbsp dried herbs, roasted at 450°F about 15 minutes; 1 lb penne boiled 6 minutes; 3 cups marinara, 1 cup fontina, 1/2 cup smoked mozzarella, 1 1/2 cups peas, 1/4 cup plus 1/3 cup Parmesan, 2 Tbsp butter; baked in a 9x13 about 25 minutes until golden
+ok  A Family Feast roasts a similar mix at 425°F for 30 minutes, undercooks the pasta and bakes its larger 10-serving version at 350°F for 30 minutes before broiling, which agrees with ours. If the bake goes in cold from the fridge, add about 15 minutes and check it is hot in the centre (74°C)
+
+# spinach-and-ricotta-calzones
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/spinach-ricotta-calzone-recipe
+src Food Network (Dave Lieberman) | https://www.foodnetwork.com/recipes/dave-lieberman/spinach-and-ricotta-calzone-recipe-2040417
+ok  King Arthur is the base, doubled to make 4 instead of 2: per batch 2 cups flour, 1 1/4 tsp instant yeast, 3/4 tsp salt, 1 Tbsp oil, 1/2-3/4 cup water, risen 2-2 1/2 hours, 283 g squeezed cooked spinach, 1 cup ricotta, 1/2 cup Parmesan, 1/4 tsp nutmeg, 1/2 tsp salt, each calzone shaped from a 10-11 inch circle, rested 30 minutes, baked at 450°F for 18-22 minutes until golden
+ok  Food Network also bakes at 450°F (about 25 minutes, rotating halfway) and adds a ball of mozzarella to its spinach-ricotta filling, so I added 200 g shredded mozzarella across the 4; it notes the risen dough keeps overnight in the fridge, which is where the make-ahead window comes from. Three 300 g boxes of frozen spinach squeeze down to roughly the 566 g of dry spinach the doubled base needs
+
+# butternut-squash-risotto
+src Love and Lemons | https://www.loveandlemons.com/butternut-squash-risotto/
+src Jessica Gavin | https://www.jessicagavin.com/butternut-squash-risotto/
+ok  Love and Lemons is the base for 4: 1 Tbsp oil, 1 onion with 1/2 tsp salt for 2-3 minutes, 2 cups squash in 1/4-inch cubes for 6-8 minutes, 2 garlic cloves, 1 tsp rosemary or sage, 1 cup Arborio, 1/2 cup white wine, 4 cups warm broth added 3/4 cup at a time, optional 1/2 cup Parmesan; both sources use wine, which I left out and replaced with an extra 1/2 cup of broth, since the risotto works without it
+ok  Jessica Gavin (2 cups Arborio and 8 cups stock for 8, the same rice-to-liquid ratio) adds the stock gradually for 25-35 minutes until tender with a slight chew and stirs in 1 cup Parmesan off the heat, which matches ours; I made the Parmesan standard rather than optional. Check that the broth is labelled gluten-free
+
+# malai-kofta
+src Swasthi's Recipes (Indian Healthy Recipes) | https://indianhealthyrecipes.com/malai-kofta-recipe/
+src Cook with Manali | https://cookwithmanali.com/malai-kofta
+ok  Swasthi's is the base for 4-6: gravy of 1 1/2 Tbsp ghee, cardamom, 170 g onion 6-8 minutes, 10 g ginger and garlic, 350 g tomatoes, 18 cashews, 3/4 tsp salt covered 8 minutes, 3/4 tsp Kashmiri chili, 1 tsp coriander, 3/4-1 tsp garam masala, blended with 1 cup water, strained into 2 Tbsp butter with 1/2 cup water and simmered 10 minutes, 1 tsp sugar, 1 1/2 tsp kasuri methi, 1/4 cup cream; koftas of 100 g potato, 200 g paneer, 2 1/2 Tbsp cornstarch, 1/2 tsp salt, 12-13 balls deep-fried on medium. Neither source gives an oil temperature; 170°C is my figure for its "medium, sizzles without browning fast" test
+ok  Cook with Manali (4 servings) cooks a near-identical onion-tomato-cashew gravy, blends and strains it into butter with coriander, chili, sugar, kasuri methi and 3 Tbsp cream, and binds 1 cup potato and about 125 g paneer with 1 1/2 Tbsp cornstarch, chopped cashews and raisins, frying until golden; that agrees with ours. The basmati rice is added to make it a full meal
+
+# crispy-black-bean-tacos
+src The Endless Meal | https://www.theendlessmeal.com/crispy-black-bean-tacos/
+src Pinch of Yum | https://pinchofyum.com/crispy-black-bean-tacos-with-cilantro-lime-sauce
+ok  The Endless Meal is the base, doubled from 8 tacos to 16: per batch 2 Tbsp oil (1 for the onion, 1 for the sheet and tortillas), 1 small onion 3 minutes, a 15 oz can of black beans, 1 cup corn, 1 Tbsp taco seasoning, 8 six-inch flour tortillas, 1 cup cheddar, crema of 1/2 cup sour cream, 1/4 cup mayo, 1 Tbsp chili crisp and 1 tsp cider vinegar, baked at 400°F for 10-12 minutes; it lists 2 tacos a serving, I call 16 tacos 6 servings
+ok  Pinch of Yum makes its 6-8 tacos from one can of blended beans with salsa and taco seasoning in small flour tortillas, pan-fried (or air-fried at 375°F for 7 minutes) and says they freeze well, which agrees with ours; the freezer note comes from it
+
+# sweet-and-sour-tofu
+src Omnivore's Cookbook | https://omnivorescookbook.com/sweet-and-sour-tofu
+src The Hidden Veggies | https://thehiddenveggies.com/sweet-and-sour-tofu/
+ok  Omnivore's Cookbook is the base for 4: 450 g extra-firm tofu salted 15-20 minutes, 1 Tbsp oil and 4 Tbsp cornstarch to coat, seared in 1/4 cup oil 4-5 then 3-4 minutes; sauce of 2 Tbsp each ketchup, rice vinegar, soy sauce and water, 3 Tbsp brown sugar and 1/2 Tbsp cornstarch; 2 garlic, 2 tsp ginger, half a small onion and 1 pepper stirred in for about 30 seconds; served over rice. Its 2 Tbsp Shaoxing wine is left out (pineapple juice takes its place), since the sauce works without it
+ok  The Hidden Veggies (8 servings) makes a similar ketchup, vinegar, brown sugar and soy sauce with pineapple juice and adds 1 1/2 cups pineapple to the stir-fry, so I added 1 cup pineapple for 4; it serves over rice (2 cups dry for 8, so 1 1/2 cups for 4 is in line)
+
+# baked-feta-pasta
+src Spend With Pennies | https://www.spendwithpennies.com/baked-feta-pasta/
+src Feasting At Home | https://www.feastingathome.com/baked-feta-pasta/
+ok  Spend With Pennies is the base for 4: 8 oz block feta, 1 lb cherry tomatoes, 1/4 cup oil, 3 garlic, 1/2 tsp Italian seasoning, 1/8 tsp flakes, baked at 400°F 35 minutes then broiled 2-3 minutes, 8 oz penne, up to 1 cup pasta water, 1/4 cup basil, keeps 4 days; Canadian feta blocks are usually 200 g, close to its 8 oz
+ok  Feasting At Home also bakes 6-8 oz feta with 2 cups tomatoes at 400°F for 35 minutes, broils about 5 minutes, and tosses in 8-10 oz pasta with reserved pasta water, which agrees with ours; it also adds peppers and olives, which I left out to keep it kid-friendly
+
+# creamy-roasted-red-pepper-pasta
+src Love and Lemons | https://www.loveandlemons.com/roasted-red-pepper-pasta/
+src Seasons and Suppers | https://www.seasonsandsuppers.ca/creamy-roasted-red-pepper-pasta/
+ok  Love and Lemons is the base for 4: a 16 oz jar roasted peppers (about 2 cups), 1 cup unsweetened almond milk, 3/4 cup basil, 6 sun-dried tomatoes, 3 Tbsp oil, 1 Tbsp lemon, 2 garlic, 1/2 tsp smoked paprika, 1/4 tsp salt, 12 oz rigatoni cooked 3-5 minutes short of al dente and finished 3-5 minutes in the sauce over low heat with 1/4 cup Parmesan; I list regular milk first since the dish already has Parmesan, with almond milk as the base's option
+ok  Seasons and Suppers (3 servings) blends roasted peppers with half-and-half, goat cheese and Parmesan into a smooth sauce and cooks the drained pasta in it for 2 minutes, which agrees with our blended sauce and short finish in the pan
+
+# macher-jhol-bengali-fish-curry
+src Great British Chefs | https://greatbritishchefs.com/recipes/macher-jhol-bengali-fish-curry-recipe
+src NHS Healthier Families | https://www.nhs.uk/healthier-families/recipes/macher-jhol-bengali-fish-curry/
+ok  Great British Chefs is the base, for 6: 1.5 kg cod or halibut rubbed with 1 tsp salt and 1 tsp turmeric for 30 minutes, seared in 5 of 6 tbsp oil, onion-garlic-ginger 2 minutes, 1 tbsp coriander, 1 tsp each cumin and chilli, 3 tbsp tomato purée, 200 g tomatoes, 600 ml warm water, 5 minutes then about 15 to reduce, fish back covered with 1/2 tsp sugar for no more than 5 minutes; scaled by 2/3 for 4
+ok  NHS (4 fish steaks, tomato-mustard paste cooked about 18 minutes, fish fried golden then simmered 2-3 minutes, served with long-grain rice) agrees on searing first and only a short finish in the sauce; the basmati rice is added so the meal is complete
+fix Fish cooked to 70°C, Health Canada's temperature for fish; neither source gives one
+
+# ca-kho-to-vietnamese-caramelized-clay-pot-fish
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/ca-kho-to-14007305
+src Hungry Huy | https://www.hungryhuy.com/ca-kho-to-recipe-vietnamese-braised-fish/
+ok  Food Network Kitchen is the base, for 4: 1 1/2-2 lb catfish steaks marinated 30 minutes with 2 tbsp fish sauce, 3 garlic, 1 small shallot, 1 1/2 tsp sugar and pepper; caramel of 4 1/2 tsp sugar 2-4 minutes then 1 tbsp oil; browned 3-5 minutes a side; 1/4 cup each coconut soda and coconut water, covered 7-10 minutes, then about 20 minutes uncovered to reduce by half; its tip allows all coconut water if coconut soda is hard to find
+ok  Hungry Huy (2 servings, 1 lb catfish fillets, 1 1/2 tbsp fish sauce, 1/2 cup each water and coconut juice, simmered about 30 minutes) uses fillets and a similar braise time, so fillets are offered alongside the base's steaks; basa as the common Canadian catfish is my suggestion
+fix Fish cooked to 70°C, Health Canada's temperature for fish; neither source gives one

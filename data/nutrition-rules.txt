@@ -49,13 +49,14 @@ dry white wine|white wine|sake|mirin|shaoxing|marsala|sherry|vermouth | 2852
 red wine|dry red wine|^port$|port wine | 2850
 coconut water | 0
 apple cider$|apple juice|orange juice|cranberry juice|pomegranate juice|pineapple juice|fruit juice|grape juice | 1616 | ml=1
-ginger ale|ginger beer|lemon-lime soda|\bcola\b|root beer|cream soda|tonic|grenadine | 4318 | ml=0.1
+ginger ale|ginger beer|lemon-lime soda|\bcola\b|root beer|cream soda|coconut soda|tonic|grenadine | 4318 | ml=0.1
 club soda|soda water|seltzer | 0
 coffee|espresso|tea bag|^tea$|black tea|green tea | 0
 
 // Fats and oils
 oil for frying|for deep frying | 451 | use=0.04
 olive oil to cover|oil to cover | 451 | use=0.15
+for shallow-frying|for shallow frying | 451 | use=0.3
 olive oil for poaching | 451 | use=0.2
 olive oil for the marinade|oil for the marinade|marinade oil | 451 | use=0.25
 ^(extra[- ]virgin )?olive oil|^light olive oil | 422
@@ -119,7 +120,7 @@ american cheese|american-style cheese|cheese slice|processed cheese|cheese sauce
 ice cream|gelato | 4163
 whipped cream|whipped topping|cool whip | 54
 // Grains, flour and bread
-all-purpose flour|^flour$|plain flour|^white flour|gluten-free (measure-for-measure |all-purpose |1:1 )?flour|gluten-free flour blend | 4484
+all-purpose flour|self-rising flour|self-raising flour|^flour$|plain flour|^white flour|gluten-free (measure-for-measure |all-purpose |1:1 )?flour|gluten-free flour blend | 4484
 bread flour|pizza flour|00 flour|tipo 00 | 4445
 cake flour|pastry flour | 4446
 whole wheat flour|whole-wheat flour|buckwheat flour | 4500
@@ -134,7 +135,7 @@ wild rice | 4450
 ^cooked .*rice | 4523
 short-grain|arborio|sushi rice|carnaroli|risotto rice | 4476
 glutinous rice|sticky rice|sweet rice | 4424
-jasmine rice|basmati rice|long-grain|white rice|^rice$|parboiled rice|instant rice | 4471
+jasmine rice|broken rice|basmati rice|long-grain|white rice|^rice$|parboiled rice|instant rice | 4471
 cooked quinoa | 5917
 ^quinoa|sorghum|millet | 4495
 couscous | 4420
@@ -171,7 +172,7 @@ brioche|challah|egg bread | 3695 | ml=0.15 each=70
 misal masala|goda masala | 0
 chopped nuts|mixed nuts|nuts or seeds | 2534
 coconut chutney | 2560 | use=0.35
-butterfly pea|dressing mix|dill seed|summer savory|savory$ | 0
+butterfly pea|perilla leaf|perilla|dressing mix|dill seed|summer savory|savory$ | 0
 brown gravy mix|gravy mix | 5351
 stuffing mix | 4070
 dried soybean|dry soybean | 3400 | use=0.7
@@ -439,7 +440,7 @@ soy sauce|tamari|coconut aminos|shoyu | 3329
 teriyaki | 997
 worcestershire | 1133
 mustard|dijon | 4970
-sweet chili sauce|chili sauce|sriracha|hot sauce|pepper sauce|wing sauce|buffalo sauce|gochujang|pepper paste|harissa|ajvar|sambal|chili garlic | 5364
+sweet chili sauce|chili sauce|sriracha|hot sauce|pepper sauce|wing sauce|buffalo sauce|gochujang|korean chili paste|chili crisp|pepper paste|harissa|ajvar|sambal|chili garlic | 5364
 enchilada sauce | 4735
 soft caramel|caramel candy|caramels | 4143 | each=10
 tea biscuit|marie biscuit|arrowroot biscuit|arrowroot cookie | 3803 | each=7
