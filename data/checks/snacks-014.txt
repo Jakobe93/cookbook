@@ -80,3 +80,56 @@ src Kevin Is Cooking | https://keviniscooking.com/texas-toothpicks/
 src Cup of Yum | https://cupofyum.com/recipes/texas-toothpicks
 fix  Neither page gives an oil temperature (both say medium heat), so 190°C (375°F) is set for a 2 minute fry. Glove and handwashing advice for jalapenos is added
 ok  Amounts match on both pages (8 large jalapenos, 1/2 cup buttermilk, 1 egg, 3/4 cup flour, 1 tsp each salt and smoked paprika, 1/2 tsp each garlic, onion powder and pepper, about 1 inch of oil, 2 minutes per batch); both pages share the same recipe, which is a jalapeno-only version of the classic onion and jalapeno toothpicks
+
+# suppli-roman-fried-rice-balls
+src Foreign Fork | https://foreignfork.com/suppli-al-telefono/
+src Manu's Menu | https://www.manusmenu.com/suppli-al-telefono
+ok  Rice, ragù, stock, cheese, egg and mozzarella amounts follow Foreign Fork (2 cups Arborio, 1 cup ragù, 1 cup stock, 1/2 cup cheese, 3 eggs in the rice, 3 for coating, 6 oz mozzarella, 2 cups breadcrumbs, fry at 350°F for 3 to 5 minutes).
+ok  Manu's Menu uses a homemade beef ragù cooked with white wine, 500 g rice for about 20 balls and fries without a stated temperature; wine and homemade ragù left out in favour of Foreign Fork's store-bought ragù, so no raw meat step is needed.
+fix Foreign Fork says centres reach about 150°F (65°C); we say hot in the centre (74°C), Health Canada's temperature for egg dishes, since the rice holds raw egg.
+
+# farinata-ligurian-chickpea-flatbread
+src The Mediterranean Dish | https://www.themediterraneandish.com/farinata-recipe/
+src Food Network | https://www.foodnetwork.com/recipes/farinata-recipe-1910335
+ok  Batter follows The Mediterranean Dish (about 200 g chickpea flour, 1 tsp salt, 600 g water, 1/4 cup olive oil, rested at least 4 hours, baked then broiled 3 to 4 minutes).
+ok  Oven temperature is a middle: The Mediterranean Dish says about 260°C (500°F), or 230°C (450°F) on some ovens, while Food Network bakes a thinner batter (more water per cup of flour) at 200°C (400°F) for 20 to 25 minutes; we use 230°C and a 30 cm skillet (their pan is 35 cm), so the batter is slightly deeper and bakes about 20 minutes.
+
+# salmon-rillettes
+src David Lebovitz | https://www.davidlebovitz.com/salmon-rillette/comment-page-1/
+src Well Seasoned Studio | https://www.wellseasonedstudio.com/salmon-rillettes/
+ok  Follows David Lebovitz: 250 g salmon steamed about 8 minutes, 75 g butter, 1 tbsp olive oil, 1 1/2 tbsp lemon juice, 2 tbsp chives, 125 g smoked salmon, chilled at least 2 hours, keeps 2 days and freezes up to 2 months.
+ok  Well Seasoned Studio uses the same weights of fresh and smoked salmon with 4 tbsp butter plus 2 tbsp sour cream and chilling at least 2 hours; it poaches in a wine broth, which we left out in favour of Lebovitz's steaming. It keeps 3 days; we used the shorter 2 days.
+fix Fish steamed until it flakes (70°C), Health Canada's temperature for fish; neither source gives a temperature. Smoked salmon is cold-smoked and not cooked, so pregnant or immunocompromised guests should skip it.
+
+# mozzarella-in-carrozza-bites
+src Foreign Fork | https://foreignfork.com/mozzarella-in-carrozza/
+src Nigella Lawson | https://www.nigella.com/recipes/mozzarella-in-carrozza
+ok  Follows Foreign Fork: 8 slices bread, 8 slices fresh mozzarella 1/2 inch thick, 2 eggs, 3/4 cup Italian breadcrumbs, shallow oil at 325°F, 1 to 2 minutes a side, then cut and serve with marinara.
+ok  Nigella uses about 125 g mozzarella for 3 sandwiches and a milk, flour and egg coating; we used 200 g of thinner (1 cm) slices for 4 sandwiches as a middle between the two, and kept the breadcrumb coating.
+ok  Neither source gives a doneness cue beyond golden; we say cheese melted. Fresh mozzarella can be made with animal rennet, so vegetarians should check the label.
+
+# mushroom-croquetas
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/100451-mushroom-croquetas
+src Sunset | https://www.sunset.com/recipe/mushroom-croquetas
+ok  Follows America's Test Kitchen: 1 lb mushrooms, 6 tbsp butter, 3/4 cup flour plus 1/2 cup for dredging, 2 1/4 cups milk, 3 cups panko, 3 eggs, frozen solid then fried at 350°F for about 4 minutes; makes about 30.
+ok  Sunset makes a smaller batch with a thinner white sauce (1/3 cup flour for 1 1/2 cups milk), adds spinach and sherry vinegar, shapes 1-inch balls and fries unfrozen at 350°F for about 5 minutes; we kept ATK's thicker sauce and freezing, which suits rolled logs. Frozen logs and dishes are as ATK states.
+
+# piadina-wedges-with-prosciutto-and-arugula
+src Food52 | https://food52.com/recipes/37660-piadina-romagnola
+src Micaela's Kitchen | https://www.micaelaskitchen.com/authentic-piadina-romagnola-recipe/
+ok  Follows Food52: 250 g flour, 30 g olive oil, a pinch of salt, about 1/2 cup water, 30 minute rest, four 85 to 100 g portions rolled about 2 to 3 mm thick, cooked 2 to 3 minutes a side in a skillet over medium heat.
+ok  Micaela's Kitchen makes 6 piadine from 500 g flour with 125 g lard or butter, 1/2 tbsp salt, baking soda, honey, white wine and about 240 ml warm water, with a 20 minute rest; its water per gram of flour matches ours (120 ml per 250 g). Wine, lard and baking soda left out, and salt set to 1/4 tsp per 250 g to match its ratio.
+ok  Prosciutto is a ready-to-eat dry-cured ham; cheese choice follows Food52's suggestion of fontina, with mozzarella as an easy substitute.
+
+# polpette-fritte-fried-italian-meatballs
+src Recipes from Italy | https://www.recipesfromitaly.com/wprm_print/italian-fried-meatballs-polpette-fritte-recipe
+src The Mediterranean Dish | https://www.themediterraneandish.com/polpette-in-sugo-italian-meatballs/
+ok  Follows Recipes from Italy: 300 g beef, 200 g pork, 100 g bread soaked in 100 ml milk, 2 eggs, garlic, parsley, rolled in 1 cup breadcrumbs and fried 8 to 10 minutes.
+ok  The Mediterranean Dish uses 1 lb beef with 2 cups fresh crumbs soaked in 3/4 cup milk, 1 egg and only about 1/4 cup cheese before browning and simmering in sauce; we cut the Parmesan from 100 g to 60 g as a middle and kept 2 eggs, since fried balls need the extra binding. Its optional white wine is left out.
+fix Added an oil temperature of 170°C (340°F), since neither source gives one, and a doneness check of no pink left (71°C), Health Canada's temperature for ground meat and pork, in place of Recipes from Italy's "cooked through". Salt amounts are our own: the sources say only "to taste".
+
+# gnocco-fritto-fried-dough-pillows-with-prosciutto
+src Recipes from Italy | https://www.recipesfromitaly.com/gnocco-fritto-recipe/
+src Inside the Rustic Kitchen | https://www.insidetherustickitchen.com/?p=14616
+ok  Follows Recipes from Italy: 350 g flour, 150 ml milk, 30 g fat, 6 g salt, about 4 g yeast, dough rolled about 5 mm and fried at about 180°C (356°F).
+ok  Inside the Rustic Kitchen uses 500 g flour, 250 ml milk, 70 g lard, 1 tsp instant yeast and rolls to 3 mm, frying 1 to 2 minutes per side; we took a middle on milk (160 ml for 350 g flour versus its roughly 175 ml), 1 tsp instant yeast and a rise of 1 to 1 1/2 hours (sources say 1 and 2 hours), used butter in place of lard and 180°C (350°F).

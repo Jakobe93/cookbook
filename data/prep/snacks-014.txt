@@ -24,3 +24,19 @@ buffalo-chicken-egg-rolls | keeps 3 ; freezes 2
 ketchup-chip-chicken-tenders | keeps 3 ; freezes 2
 
 texas-toothpicks | keeps 1
+
+suppli-roman-fried-rice-balls | keeps 2 ; window 1-24h @1-4: Make, shape and bread the balls, then keep chilled
+
+farinata-ligurian-chickpea-flatbread | keeps 2
+
+salmon-rillettes | keeps 2 ; freezes 2 ; window 2-48h @1-3: Make the rillettes and chill
+
+mozzarella-in-carrozza-bites | keeps 0
+
+mushroom-croquetas | keeps 2 ; freezes 1 ; ahead 7 @1-5: Make, bread and freeze the croquetas
+
+piadina-wedges-with-prosciutto-and-arugula | keeps 2
+
+polpette-fritte-fried-italian-meatballs | keeps 3 ; freezes 2 ; ahead 1 @1-2: Mix and shape the meatballs, keep covered in the fridge
+
+gnocco-fritto-fried-dough-pillows-with-prosciutto | keeps 0

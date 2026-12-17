@@ -49,3 +49,43 @@ lemon-meringue-bars | A buttery shortbread crust with a tangy lemon filling unde
 brown-butter-chocolate-chip-cookies | Nutty, toffee-flavoured chocolate chip cookies with crisp edges and soft centres. Browning the butter and chilling the dough are what make them bakery good.
 
 lemon-cheesecake-bars | A buttery lemon shortbread crust under a dense, creamy cheesecake layer topped with a glossy lemon curd. Chill well for clean slices.
+
+milk-tart-melktert | South Africa's favourite tart: a crisp buttery crust holding a silky, lightly spiced milk custard dusted with cinnamon. Serve chilled in small slices.
+
+maple-syrup-pie | A rich, sticky-sweet Québec classic: pure maple syrup, butter and cream baked into a flaky crust. Very sweet, so cut thin slices.
+
+manchester-tart | The old school-dinner favourite: crisp pastry, a layer of raspberry jam, thick vanilla custard and a coat of toasted coconut. Serve cold in thin wedges.
+
+cottage-pudding-with-vanilla-sauce | A plain, tender butter cake served warm in squares under a glossy vanilla sauce. A comforting old Canadian church-supper pudding.
+
+guyanese-pine-tarts-pineapple-turnovers | Flaky, buttery turnovers filled with spiced pineapple jam, a favourite Guyanese bakery snack. Best the day they are baked.
+
+bougatsa-greek-custard-phyllo-pie | A Greek bakery treat: crisp, buttery phyllo layers around a creamy semolina custard with lemon and vanilla. Serve warm or at room temperature.
+
+buko-pie-filipino-young-coconut-pie | The Philippines' classic double-crust pie: sweet, tender young coconut in a thick creamy filling. Look for frozen or canned young coconut strips at an Asian grocery.
+
+tarte-a-la-farlouche-quebec-raisin-pie | Québec's old molasses and raisin pie, with a sticky spiced filling under a flaky butter crust. Good with whipped cream.
+
+cinnamon-sugar-knots | Soft yeasted knots rolled in butter and cinnamon sugar, baked until golden and drizzled with vanilla icing. Make them for brunch or a snack with coffee.
+
+hungarian-chimney-cakes-kurtoskalacs | Sweet yeasted dough wound around a can and baked until the cinnamon sugar caramelizes into a crisp, golden hollow cylinder. A Hungarian street-food treat you can peel apart while warm.
+
+soan-papdi-indian-flaky-gram-flour-sweet | Fine, flaky threads of roasted gram flour and sugar syrup that melt in the mouth, cut into squares. A Diwali favourite, it needs a candy thermometer and quick hands.
+
+rock-candy | Large sugar crystals grown on a wooden skewer in a jar of cooled sugar syrup over a week. A fun kitchen science project with a sweet payoff.
+
+coconut-barfi | Soft, chewy squares of coconut cooked down with condensed milk, ghee and cardamom, a quick Indian sweet for Diwali and parties.
+
+dutch-letters | Flaky butter pastry rolled around a sweet almond paste filling, shaped into an S and cut into pieces. A Dutch Sinterklaas and Christmas tradition.
+
+pasticciotti-italian-custard-filled-pastries | Little Puglian pies of crumbly sweet pastry filled with lemony vanilla custard. Baked in a muffin tin, they are best the day they are made.
+
+stroopwafels | Thin, crisp Dutch waffle cookies split and sandwiched with warm caramel. They need a thin cookie or pizzelle iron.
+
+almond-butter-brownies | Fudgy, flourless brownies made with almond butter and a little maple syrup, topped with a chocolate drizzle. Naturally gluten-free and best after a chill in the fridge.
+
+chickpea-blondies | Soft, chewy chocolate chip blondies made from chickpeas and almond butter, with no flour, eggs or dairy. You will not taste the chickpeas.
+
+vegan-blueberry-crumb-cake | A tender, lemony vegan cake studded with blueberries under a thick cinnamon crumb topping. Made with soy milk and vegan butter, with no eggs or dairy.
+
+mango-coconut-popsicles | Creamy, tropical popsicles made from frozen mango, coconut milk and a touch of maple syrup. Dairy-free, with only a few ingredients.

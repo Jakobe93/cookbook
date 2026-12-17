@@ -189,6 +189,7 @@ chocolate chip cookie|chocolate-chip cookie | 3813 | each=16
 mars bar|caramel bar|candy bar | 4373 | each=52
 butterscotch chip|semi-sweet|semisweet|chocolate chip|milk chocolate|white chocolate|chocolate$|baking chocolate|chocolate bar|melting wafer|candy melt|white baking chip|baking chip|chocolate mint candy|chocolate mint candies|mint chocolate candy | 4373
 marshmallow | 4183
+young coconut|coconut meat | 2560 | use=0.3
 sweetened shredded coconut|unsweetened dried coconut|dried coconut|sweetened coconut|flaked coconut|coconut flake|shredded coconut|shaved coconut|desiccated coconut|toasted coconut | 2560
 // Salt counts toward sodium (salt "to taste" can't be measured, so it isn't)
 ^salt$|kosher salt|sea salt|flaky salt|table salt|coarse salt|^salt \( | 214
@@ -479,7 +480,7 @@ açaí|acai purée|acai puree | 1705 | each=100
 dragon fruit|pitaya | 1585
 caramel sauce|caramel topping|salted caramel sauce|dulce caramel | 4143 | use=0.8
 roasted barley tea|barley tea grain|chrysanthemum flower|dried hawthorn|smoked plum|wumei | 0
-ice-cold water|cold water|tap water|cooking liquid|bean liquid|aquafaba|lukewarm water|warm water|hot water|water for|aniseed|anise seed | 0
+ice-cold water|cold water|tap water|cooking liquid|bean liquid|aquafaba|liquid from the chickpea can|chickpea liquid|aquafaba|lukewarm water|warm water|hot water|water for|aniseed|anise seed | 0
 lemonade concentrate|limeade concentrate | 2892
 chocolate cake mix|devil's food cake mix | 3757
 wafer paper|rice paper sheet | 0

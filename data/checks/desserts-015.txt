@@ -158,3 +158,131 @@ src Jo Cooks | https://www.jocooks.com/recipes/lemon-cheesecake-bars/
 src Well Plated | https://www.wellplated.com/lemon-cheesecake-bars/
 ok  Base follows Jo Cooks (9 x 13 inch pan; crust 1 cup flour, 1/4 cup each cornstarch and sugar, 1/2 cup butter, 2 tbsp lemon zest, baked 15 minutes at 350°F; 24 oz cream cheese, 3 eggs, 1 cup sugar, 1/2 cup sour cream; 1 1/2 cups lemon curd; chill at least 3 hours)
 ok  Well Plated bakes an 8 x 8 inch pan with the same 350°F, a crust of 3/4 cup flour to 6 tbsp butter (same 2:1 ratio), a cheesecake baked 28 to 32 minutes until the centre is just set, and chills 4 to 8 hours; the smaller pan bakes sooner. Because Jo Cooks says 45 minutes until lightly browned, I wrote 40 to 45 minutes until the centre barely jiggles, and chill 3 hours or more
+
+# milk-tart-melktert
+src African Bites | https://www.africanbites.com/milk-tart/
+src Not Quite Nigella | https://www.notquitenigella.com/2016/12/12/milk-tart-melktert-south-african/print/
+ok  Base follows African Bites: 180 g flour, 40 g icing sugar, 125 g butter and 1 yolk for the crust, frozen then baked at 205°C; 530 ml milk, 2 eggs, 2 tbsp flour and 3 to 4 tbsp cornstarch (I used 3), stovetop-thickened until bubbling, and chilled. Not Quite Nigella uses a similar frozen, baked crust at 200°C and 625 ml milk with 1 cup sugar and a cinnamon stick, which I used to settle sugar at 2/3 cup (African Bites has 1/2 cup) and crust heat at 200°C
+fix Cooked the custard until it bubbles (above 74°C, Health Canada's temperature for egg dishes) and left out the optional almond extract; filling nutmeg cut to 1/4 tsp from 1/2 tsp
+
+# maple-syrup-pie
+src PBS Food | https://www.pbs.org/food/recipes/canadian-maple-syrup-pie/
+src The Bake School | https://bakeschool.com/maple-syrup-pie/
+ok  Follows PBS Food: 1 1/4 cups flour and 1/2 cup butter crust; 1 1/2 cups maple syrup simmered 5 minutes with 6 tbsp butter, 1/2 cup 35% cream, 1 tbsp flour, 1/4 tsp salt and 2 eggs; baked at 175°C (350°F) 50 to 60 minutes, cooled 1 to 2 hours
+ok  The Bake School uses less liquid (250 ml syrup plus 100 g maple sugar, 188 ml milk, 2 eggs) at 190°C for about 50 minutes and cools it 4 hours; I kept PBS's amounts and took the longer 3-hour cool from Bake School because the filling is very runny when warm
+fix Eggs are whisked in after the hot syrup mixture has cooled 5 minutes so they do not scramble, and the pie is baked until the centre is just set (74°C)
+
+# manchester-tart
+src Delicious. magazine | https://www.deliciousmagazine.co.uk/recipes/manchester-tart/
+src Tesco Real Food | https://www.tesco.com/recipes/en-GB/recipe/manchester-tart
+ok  Pastry and filling follow delicious.: 175 g flour, 50 g icing sugar, 90 g butter, 1 yolk and 1 tbsp ice water, 23 cm tin, 6 tbsp raspberry conserve, 50 g toasted coconut, 4 yolks, 5 tbsp sugar, 1 tbsp vanilla; baked blind at 180°C for 25 plus 5 minutes (Tesco uses 190°C for 15 plus 8 to 10 minutes, which I used)
+fix delicious. uses 750 ml milk and 5 tbsp custard powder; Tesco uses 500 ml milk and 30 g cornflour. I used 625 ml milk and 1/4 cup cornstarch (about 32 g, in line with both ratios) because custard powder is not always on shelves here, and cooked it until thick and just boiling (above 74°C). Sugar 1/3 cup (delicious. 5 tbsp, Tesco 60 g)
+
+# cottage-pudding-with-vanilla-sauce
+src The Daily Meal | https://www.thedailymeal.com/recipes/cottage-pudding-vanilla-sauce-recipe/
+src Cupcake Project | https://www.cupcakeproject.com/cottage-pudding-recipe/
+ok  Follows The Daily Meal: 1 1/2 cups flour, 2 tsp baking powder, 1/2 tsp salt, 1/2 cup sugar, 1 egg, 1/2 cup milk and 1/2 cup melted butter in an 8-inch pan; sauce of 1/2 cup sugar, 1 tbsp cornstarch and 1 cup boiling water boiled 5 minutes, then 2 tbsp butter, 1 tsp vanilla and nutmeg
+ok  Cupcake Project makes a larger, richer buttermilk cake (2 1/4 cups cake flour, 1 cup butter) with a cream sauce thickened with 1 tbsp cornstarch and 1 tbsp butter-vanilla; its 1 tbsp cornstarch and plain vanilla sauce match mine. Baking temperature: Daily Meal 200°C for 20 to 25 minutes, Cupcake Project 180°C for 35 to 45 minutes; I used 190°C for 23 to 27 minutes
+
+# guyanese-pine-tarts-pineapple-turnovers
+src Metemgee | https://metemgee.com/guyanese-pine-tart/
+src Alica's Pepperpot | https://www.alicaspepperpot.com/guyanese-pine-tarts/
+ok  Follows Metemgee: 4 cups flour, 1 cup butter plus 1/4 cup shortening, 1/2 cup ice water; 3 cups crushed pineapple, 1 cup sugar and 1 tsp cinnamon simmered to jam; 15 cm circles with 1 1/2 tbsp filling, folded to triangles, egg wash, 175°C (350°F) 20 to 25 minutes; makes 12
+ok  Alica's Pepperpot uses 3 1/2 cups flour with only 1/3 cup each butter and shortening and 1/4 tsp nutmeg and vanilla in the filling at the same 350°F for 25 minutes; I used 3/4 cup butter as a middle fat amount, 3/4 cup mixed sugars and added her nutmeg and vanilla
+fix Metemgee gives no salt amount, so I added 1 tsp for 4 cups flour (as Alica's does); used canned crushed pineapple with its juice rather than grated fresh
+
+# bougatsa-greek-custard-phyllo-pie
+src Preppy Kitchen | https://preppykitchen.com/bougatsa/
+src My Greek Dish | https://www.mygreekdish.com/recipe/bougatsa/
+ok  Follows Preppy Kitchen: 2 eggs, 1/4 cup sugar, 1 1/2 cups milk, 1/4 cup semolina, 1/2 cup butter in the custard, lemon zest and vanilla; 12 phyllo sheets, 1/2 cup melted butter, 8x8 pan, 175°C (350°F) for 45 minutes, icing sugar and cinnamon on top
+ok  My Greek Dish uses a larger tray (20x30 cm) with 1 kg milk, 4 eggs, 120 g flour as thickener and 200 g sugar at 160°C for 45 minutes; scaled to 360 ml milk its eggs, flour and sugar come to about 1.4 eggs, 43 g and 72 g, in line with Preppy's 2 eggs, 46 g semolina and 50 g sugar
+fix Custard is brought to a simmer after the milk goes into the eggs (74°C or hotter, Health Canada's temperature for egg dishes); both sources agree
+
+# buko-pie-filipino-young-coconut-pie
+src Kawaling Pinoy | https://www.kawalingpinoy.com/buko-pie/comment-page-1/
+src Panlasang Pinoy | https://panlasangpinoy.com/coconut-buko-pie-recipe/
+ok  Crust and method follow Kawaling Pinoy (3 cups flour, 1 tsp salt, 6 tbsp water with an acid, double crust, egg wash) with butter and shortening as in Panlasang Pinoy instead of lard; filling uses her cornstarch-in-coconut-water, sugar and cream method
+ok  Panlasang Pinoy uses 2 cups coconut meat, 3/4 cup sugar, 1/2 cup cornstarch, 1/2 cup evaporated milk and bakes at 190°C (375°F) for 45 to 55 minutes; Kawaling Pinoy uses 4 cups coconut meat, 1/3 cup cornstarch, 3/4 cup sugar, 1/2 cup cream and 425°F for 10 minutes then 350°F. I took 2 1/2 cups coconut, 1/3 cup cornstarch and the 190°C bake as a middle
+fix Evaporated milk replaces Kawaling Pinoy's all-purpose cream (Panlasang Pinoy uses it); fat is 1/2 cup butter plus 1/3 cup shortening, a middle between the sources; the pie plate size is 23 cm because the sources do not agree (28 cm deep vs 8-9 inch)
+
+# tarte-a-la-farlouche-quebec-raisin-pie
+src François Lambert | https://www.francoislambert.one/en/blogs/recettes/tarte-a-la-farlouche-recette-traditionnelle-quebecoise
+src Grandma's Molasses | https://grandmasmolasses.com/?p=8041
+ok  Crust follows François Lambert (2 1/2 cups flour, 1 tbsp sugar, 1 tsp salt, 1 cup cold butter, 6 to 8 tbsp ice water, two discs); filling of molasses, brown sugar, raisins, water and cornstarch, cooked and cooled before filling, plus butter and a pinch of nutmeg
+ok  Grandma's Molasses has no brown sugar and a looser filling (2 1/2 cups raisins, 1/2 cup molasses, 2 3/4 cups water, 3 tbsp cornstarch, lemon juice and cinnamon) in a 9-inch pie at 220°C for 40 minutes; I used the middle of the two for raisins, molasses and water and took her lemon juice and cinnamon
+fix François Lambert gives 1 tbsp cornstarch for 1 cup water and bakes at 175°C for 30 to 35 minutes; I used 2 tbsp for 1 3/4 cups water and 190°C for 35 to 40 minutes as a middle between the sources
+
+# cinnamon-sugar-knots
+src I Heart Eating | https://www.ihearteating.com/30-minute-cinnamon-sugar-knots
+src Tutti Dolci | https://tutti-dolci.com/easy-cinnamon-sugar-knots/
+fix I Heart Eating (12 knots, 1 cup milk, 3 to 3 1/2 cups flour, 1/4 cup butter in the dough, 1/4 cup melted butter and 1 cup sugar to coat, 1 cup icing sugar) is the base. It calls for 2 tbsp instant yeast and only a 10-minute rest at 400°F; Tutti Dolci uses one 7 g packet for 3 1/2 cups flour and rises 30 to 40 minutes. I used 1 tbsp yeast, a 30-minute rest and a 190°C (375°F) oven between the two sources' 400°F and 350°F (12 to 15 minutes, between 9-12 and 22).
+ok  Tutti Dolci shapes strips and adds honey-less sugar and cinnamon in the dough; I kept the I Heart Eating rope method with honey. Milk warmed to 40-43°C (105-110°F) matches I Heart Eating (100-110°F).
+
+# hungarian-chimney-cakes-kurtoskalacs
+src Went Here 8 This | https://www.wenthere8this.com/hungarian-chimney-cake-recipe/
+src Jernej Kitchen | https://jernejkitchen.com/recipes/chimney-cake-kurtoskalacs
+ok  Went Here 8 This is the base (2 1/3 cups flour, 2/3 cup milk, 3 egg yolks, 2 1/2 tbsp butter, 2 tbsp icing sugar, 200°C (400°F), 10 to 15 minutes, 4 cakes). Jernej Kitchen has a richer dough (500 g flour, 1 egg, 120 g butter) baked at 230°C (450°F) for 12 minutes, so 200°C is on the safer side.
+fix Went Here 8 This calls for 1 tbsp fresh yeast, which is hard to find; I used 2 tsp active dry yeast (Jernej Kitchen uses 10 g dry yeast per 500 g flour, about 6 g here). The base only coats with 1 1/2 tbsp sugar; Jernej Kitchen uses about 1/3 of the flour weight, so I used 1/4 cup for a proper crust. Cans stand in for a roller so all four cakes bake at once.
+
+# soan-papdi-indian-flaky-gram-flour-sweet
+src Flavor365 | https://eathealthy365.com/authentic-soan-papdi/
+src South Indian Foods | https://southindianfoods.in/homemade-soan-papdi-how-to-make-step-by-step-photos-video.html
+ok  Flavor365 is the base (150 g gram flour and 150 g all-purpose flour, 250 g ghee, 500 g sugar, 360 ml water, 2 tbsp milk, 1 tsp cardamom, hard ball 121-129°C (250-265°F), author prefers 124°C (255°F)); I added 30 g more ghee to grease the pan. South Indian Foods also boils the syrup to the hard-ball stage and has a similar sugar-to-flour ratio (about 1.8 to 1 by weight).
+ok  Corrie Cooks (a third site) uses only 1 cup sugar to 2 cups flour and a one-string syrup, which would not give the flaky texture, so I did not follow it. Store airtight at room temperature, not in the fridge.
+
+# rock-candy
+src Exploratorium | https://annex.exploratorium.edu/cooking/candy/recipe-rockcandy.html
+src One Little Project | https://onelittleproject.com/how-to-make-rock-candy/
+ok  Exploratorium is the base: 4 cups sugar to 2 cups water, rolling boil, cool, then about 7 days undisturbed. One Little Project (10 cups sugar to 4 cups water, 5 to 7 days) uses a slightly stronger syrup and the seed-crystal skewers I used instead of string.
+fix Neither source gives a temperature, so none is listed. I halved the jar to hot-syrup handling by letting it cool before pouring (One Little Project cools 20 to 30 minutes), and used heatproof jars to avoid cracking. Yield is my estimate: 4 cups sugar fills about 2 jars (2 sticks), shared out as a small treat.
+
+# coconut-barfi
+src Veg Recipes of India | https://www.vegrecipesofindia.com/coconut-barfi-recipe/
+src Swasthi's Recipes | https://www.indianhealthyrecipes.com/coconut-burfi-recipe/
+ok  Veg Recipes of India is the base (1 heaped cup desiccated coconut soaked in 3/4 cup warm milk for 1 hour, 3/4 cup condensed milk, 1 tbsp ghee, 1/2 tsp cardamom, cook 20 to 25 minutes). Swasthi's Recipes has a condensed-milk version with 1 3/4 cups coconut and about 5/8 cup condensed milk cooked only 3 to 5 minutes with 1/2 cup milk; I followed the longer 20-minute cook for a firmer set.
+ok  Left out the optional rose water, saffron and extra sugar. Veg Recipes of India says it keeps 1 to 2 days refrigerated, so keeps 2.
+
+# dutch-letters
+src Taste of Home | https://www.tasteofhome.com/recipes/dutch-letters/
+src Coquinaria | https://coquinaria.nl/en/traditional-dutch-banketletter
+ok  Taste of Home is the base (8 oz almond paste, 1 cup sugar, 1 egg and 1/2 tsp lemon extract in the filling; 4 cups flour, 2 cups cold butter, 1 cup ice water; 175°C (350°F), 30 to 35 minutes, 28 pieces). Coquinaria uses 250 g almond paste to 500 g pastry and bakes hotter (240°C (465°F)) with puff or shortcrust pastry, so the filling ratio matches roughly.
+fix I added a 30-minute chill for the butter-heavy dough, which Taste of Home does not mention. The egg in the filling bakes 30 minutes inside the pastry; the leftover yolk is not used, and the beaten white is used for the wash only.
+
+# pasticciotti-italian-custard-filled-pastries
+src Cesarine | https://cesarine.com/en/blog/cesarine-cookbook/pasticciotto-recipe
+src Authentic Food Quest | https://authenticfoodquest.com/authentic-pasticciotto-recipe-leccese/
+ok  Cesarine is the base, halved (250 g flour, 125 g fat, 125 g sugar, 1 egg, 250 ml milk, chill 4 hours, 180°C (350°F), 30 minutes). Authentic Food Quest gives the same pastry (4 cups flour, 1 cup fat, 1 1/4 cups sugar, 2 eggs for double) and 180°C for 30 minutes; custard uses 50 g sugar and 32 g starch per 250 ml milk like Cesarine.
+fix Both sources use lard or margarine and rice starch plus cornstarch; I used butter and cornstarch only (1/4 cup). I cooked the custard to bubbling for 1 minute (above 74°C) as Health Canada's egg safety limit, which neither source gives in degrees. Baking ammonia is left out.
+
+# stroopwafels
+src Cookies and Cups | https://cookiesandcups.com/stroopwafles/
+src Bigger Bolder Baking | https://www.biggerbolderbaking.com/stroopwafel-recipe/
+ok  Cookies and Cups is the base (4 cups flour, 3/4 cup sugar, 1 cup butter, 2 eggs, 2 1/4 tsp yeast, 1/2 cup warm milk; 18 balls, about 1 1/2 minutes; caramel from 2 cups sugar, 1/3 cup water, 2 tbsp corn syrup, 1/2 cup cream, 2 tbsp butter cooked to 330-340°F (165-171°C)). Bigger Bolder Baking has the same ratios (3 cups flour, 3/4 cup butter, 2/3 cup sugar, 2 tsp yeast), rises the balls 1 hour and cooks about 2 minutes.
+fix Cookies and Cups lists the recipe as 16 but says the dough makes 18, so I used 18. Its printed caramel time (10 minutes) disagrees with its body text (15-20 minutes), so I say to go by colour and temperature. Bigger Bolder Baking says 18 waffle halves make 9 filled cookies, which seems off since each ball makes a full waffle that is split into two halves around one filling.
+
+# almond-butter-brownies
+src Ambitious Kitchen | https://www.ambitiouskitchen.com/flourless-almond-butter-brownies/
+src Chocolate Covered Katie | https://chocolatecoveredkatie.com/almond-butter-brownies/
+ok  Base is Ambitious Kitchen: 1 cup almond butter, 1/2 cup brown sugar, 1/4 cup maple syrup, 2 eggs, 1/3 cup cocoa, 1/4 tsp baking soda, 175°C (350°F) for 15 to 20 minutes in an 8 inch pan, cut into 16
+ok  Chocolate Covered Katie also uses 1 cup almond butter and a 15 minute bake that looks underdone, but is egg-free with 2/3 cup maple syrup, 6 tbsp cocoa, oats or almond flour, 1 1/2 tsp baking soda and 325°F, so I followed Ambitious Kitchen's egg version and its smaller amount of baking soda
+ok  Chocolate chips are listed as gluten-free only if the label says so; use dairy-free chips and coconut oil if needed. Eggs are fully baked in the brownie (a few moist crumbs is the sources' doneness test, not a raw batter)
+
+# chickpea-blondies
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/chickpea-blondies-12741340
+src Picky Eater | https://pickyeaterblog.com/vegan-chickpea-blondies/
+ok  Base is Food Network Kitchen: one 15.5 oz can chickpeas plus 1 tbsp can liquid, 1/2 cup almond butter, 1/2 cup maple syrup, 1/2 cup almond flour, 1/2 cup plus 2 tbsp vegan chips, 175°C (350°F) for about 30 minutes in a 9 inch pan, cut into 16
+ok  Picky Eater is similar but uses 1 cup each of oat flour and almond flour, 1 cup maple syrup, only 1/2 cup chickpeas and 190°C (375°F) for 25 to 28 minutes; the two agree on the chickpea, almond butter and maple blondie method, so I followed the Food Network amounts, which are lower in sugar and gluten-free
+ok  A 15.5 oz (about 440 g) can drained is roughly 1 1/2 cups; a 540 ml Canadian can works. Check the chocolate chips are dairy-free and gluten-free
+
+# vegan-blueberry-crumb-cake
+src Nora Cooks | https://www.noracooks.com/wprm_print/blueberry-coffee-cake
+src Tasting Table | https://www.tastingtable.com/1684622/vegan-blueberry-coffee-cake-recipe
+ok  Base is Nora Cooks: 1 1/2 cups flour, 2 tsp baking powder, 1/2 cup vegan butter, 3/4 cup sugar, 1 tsp lemon zest, 1/2 cup yogurt or applesauce, 1 cup soy milk, 1 1/2 cups blueberries, streusel of 1/2 cup flour, 1/4 cup each brown and white sugar, cinnamon and 4 tbsp butter, 175°C (350°F) for 45 to 55 minutes in a 9 inch pan
+ok  Tasting Table is similar (1 cup soy milk, 1 1/2 cups berries, crumb topping, 9x9 pan) but bakes at 190°C (375°F) for 45 to 50 minutes and uses 2 tsp each of baking powder and baking soda with more flour and coconut oil; I did not copy its leavening and kept Nora Cooks' 2 tsp baking powder for 1 1/2 cups flour
+ok  Ingredient list shows the total flour (1 1/2 cups cake plus 1/2 cup streusel; the 1 tbsp for tossing berries comes out of the cake flour), total granulated sugar (3/4 cup plus 1/4 cup) and total vegan butter (1/2 cup plus 1/4 cup). Both sources call it a coffee cake. Cinnamon in the streusel is from Nora Cooks' method (listed 1/2 tsp)
+
+# mango-coconut-popsicles
+src Beaming Baker | https://beamingbaker.com/wprm_print/mango-coconut-popsicles-vegan-gluten-free-dairy-free-paleo-3-ingredient
+src The New Baguette | https://thenewbaguette.com/coconut-mango-popsicles/print/11764/
+ok  Base is Beaming Baker: 3 cups frozen mango, one 13.66 oz can full-fat coconut milk, 1 tbsp maple syrup, 1/2 cup shredded coconut, frozen 6 to 8 hours, makes 8 to 12 pops depending on the mould
+ok  The New Baguette uses fresh mango (about 2 cups per 2 cans coconut milk), 1/2 cup maple syrup for 2 cans and toasted coconut, and gives no freezing time; I used 2 tbsp maple syrup for a bit more sweetness, a middle between the sources (about 1 tbsp vs 2 tbsp per can). 3 cups frozen mango is about 450 g. Salt pinch is from The New Baguette
