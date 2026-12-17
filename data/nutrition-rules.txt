@@ -170,7 +170,7 @@ yogurt|yogourt | 502163
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 cream cheese | 28
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
-cottage cheese|farmer's cheese|dry-curd | 25
+cottage cheese|farmer's cheese|dry-curd|quark|tvorog | 25
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ricotta | 43
 puri shell|pani puri|golgappa|papdi | 4112 | each=4

@@ -21,3 +21,19 @@ oatmeal-pie | A Southern pie that tastes like pecan pie with a chewy oat, coconu
 chocolate-dipped-marshmallow-sandwich-cookies | Southern-style graham cookie sandwiches filled with fluffy marshmallow and dipped in chocolate. Chewy, nostalgic and far better fresh than from a box.
 
 navajo-fry-bread-with-honey | Puffy, golden, slightly chewy fried dough rounds, a Navajo (Diné) staple here served sweet with honey and icing sugar. Best eaten warm, straight from the pan.
+
+zwetschgenkuchen-german-plum-cake | A thin yeast-dough cake covered in rows of tart purple plums and a cinnamon streusel, a late-summer staple in Bavaria. Lovely warm or cold with cream.
+
+kasekuchen-german-quark-cheesecake | A tall, creamy German cheesecake made with quark and a thin buttery crust, lightly tangy with lemon. It is lighter and less sweet than the New York kind.
+
+donauwelle-german-danube-wave-cake | A German party sheet cake: marbled vanilla and chocolate sponge baked with sour cherries, topped with vanilla buttercream and a wavy dark chocolate glaze. It is named for the Danube's waves.
+
+rueblitorte-swiss-almond-carrot-cake | Switzerland's Aargau-style carrot cake: moist and nutty, made with ground almonds and grated carrot instead of flour, with a thin orange glaze. Naturally flour-free.
+
+basler-lackerli-swiss-honey-and-spice-cookies | Chewy Basel honey-and-spice bars packed with almonds and candied peel, finished with a sugar glaze. A Swiss Christmas cookie that keeps for weeks. Made here without the traditional kirsch.
+
+skoleboller-norwegian-school-buns | Norway's beloved bakery buns: soft cardamom dough with a well of vanilla custard, a sugar glaze and a ring of coconut. A lunchbox classic also called skolebrod.
+
+buchteln-austrian-jam-filled-yeast-buns | Soft, slightly sweet Austrian yeast buns with a spoonful of apricot jam inside, baked snug in butter so they pull apart. Dust with icing sugar and serve warm, with vanilla sauce if you like.
+
+boterkoek-dutch-butter-cake | A dense, buttery Dutch cake with a golden crosshatch top, somewhere between shortbread and pound cake. Cut it into thin wedges and serve with coffee.

@@ -22,3 +22,19 @@ oatmeal-pie | keeps 4 ; freezes 3
 chocolate-dipped-marshmallow-sandwich-cookies | keeps 4 ; freezes 1 ; window 1-24h @1: Make the dough and chill
 
 navajo-fry-bread-with-honey | keeps 0
+
+zwetschgenkuchen-german-plum-cake | keeps 3 ; freezes 1
+
+kasekuchen-german-quark-cheesecake | keeps 4 ; freezes 2 ; window 4-48h @1-5: Bake and cool, then chill
+
+donauwelle-german-danube-wave-cake | keeps 3 ; freezes 3 ; ahead 2 @1: Make and chill the pastry cream ; window 1-48h @4-6: Frost, glaze and chill
+
+rueblitorte-swiss-almond-carrot-cake | keeps 4 ; freezes 2
+
+basler-lackerli-swiss-honey-and-spice-cookies | keeps 7 ; freezes 3
+
+skoleboller-norwegian-school-buns | keeps 2 ; ahead 1 @1: Make and chill the custard
+
+buchteln-austrian-jam-filled-yeast-buns | keeps 2 ; freezes 2
+
+boterkoek-dutch-butter-cake | keeps 5 ; freezes 3
