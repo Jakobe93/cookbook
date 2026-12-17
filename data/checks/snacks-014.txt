@@ -235,3 +235,58 @@ src Once Upon a Chef | https://www.onceuponachef.com/recipes/homemade-matzo.html
 src Bigger Bolder Baking | https://www.biggerbolderbaking.com/olive-oil-matzah-cracker-recipe/
 ok  Once Upon a Chef is the base: 2 cups flour, 3/4 tsp salt, 1/3 cup olive oil, 1/2 cup water, oven at 500°F, 2 to 4 minutes then flip for 1 to 2 minutes, 12 crackers, kept airtight 2 days. Bigger Bolder Baking uses the same flour, oil and water with 1/2 tsp salt, bakes at 500°F for 2 to 3 minutes then 1 to 2 minutes, and keeps them a week and freezes 3 months
 fix Shelf life is 3 days, between Once Upon a Chef's 2 days and Bigger Bolder Baking's 1 week. These are not kosher for Passover, as both sources say
+
+# papas-a-la-huancaina-peruvian-potatoes-in-spicy-cheese-sauce
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/papa-a-la-huancaina/
+src A Cozy Kitchen | https://www.acozykitchen.com/papa-a-la-huancaina
+ok  Follows Chili Pepper Madness (8 Yukon potatoes, 3 ají amarillo or 2 tbsp paste, 1 shallot, 3 garlic cloves, 8 oz feta, 1/2 tsp turmeric, 1/4 cup oil, 1/3 cup cream, 3 eggs, olives, lettuce; potatoes simmered 15 to 20 minutes)
+ok  A Cozy Kitchen makes the same sauce with queso fresco (12 oz) and evaporated milk thickened with saltine crackers, served over sliced potatoes with egg and olives, which supports the sauce style; its 1 tbsp ají paste for 4 servings is in line with our 2 tbsp for 8
+fix Neither source gives a time for the eggs; hard-boiled 10 minutes so the yolks are fully set, and the sauce is warmed gently without boiling
+
+# causa-rellena-squares-peruvian-layered-potato-and-chicken
+src South America Wine Guide | https://southamericawineguide.com/ultimate-recipe-for-peruvian-causa-rellena-causa-limena/
+src Peru for Less | https://www.peruforless.com/blog/causa-recipe
+ok  Potato layer matches both (about 1 kg / 2 lb potatoes, 4 tbsp oil, 4 tbsp lime juice, 1 to 2 tbsp ají paste); filling uses 3 tbsp mayonnaise, 2 tsp lime juice, 1/2 red onion, 1/2 tomato and 1 avocado as both do; both chill at least 3 hours
+ok  Chicken amount is Peru for Less (200 g cooked, from about 250 g raw) rather than South America Wine Guide's 500 g, which would overfill a square dish
+fix Neither source cooks the chicken from raw; added poaching to 74°C (Health Canada poultry temperature). Added 3/4 tsp of salt total split between layers because both just say to taste
+
+# saltenas-bolivian-style-baked-chicken-hand-pies
+src Chipa by the Dozen | https://chipabythedozen.com/en/saltenas-bolivian-empanadas/
+src My Latina Table | https://www.mylatinatable.com/bolivian-saltenas
+ok  Follows Chipa by the Dozen (20 small salteñas; 500 g flour, 170 g sugar, 1 egg yolk, 113 g fat, 2 tbsp achiote and 190 g water for the dough; chicken, 3 cups broth, 1 potato, 1/2 cup raisins, 1/4 cup peas, 1 1/2 tbsp gelatin; chilled at least 4 hours; 245°C for 20 minutes; also baked from frozen for about 35 minutes)
+ok  My Latina Table agrees on the method (cooked gelled filling chilled at least 4 hours, sugar and cumin in the filling, boiled egg and olive inside, sealed with a twisted edge, egg wash); it bakes at 260°C (500°F) for 15 minutes with a larger 15 cm circle and uses 1/2 cup sugar and 1 stick butter in the dough, so we stay with the smaller 245°C and 20 minutes
+fix Chicken poached to 74°C (Health Canada poultry temperature) and the filling is simmered about 10 minutes, not 5, so the diced potato is tender; used 1 habanero instead of 2 and made it optional for a milder Canadian snack; eggs are boiled 10 minutes before they go in the filling. Contains gelatin so it is not tagged vegetarian
+
+# bammy-jamaican-cassava-flatbread
+src Chatelaine | https://chatelaine.com/recipe/side-dishes-2/bammy-cassava-cakes-recipe/
+src Food Network | https://www.foodnetwork.com/recipes/bammies-recipe-1911265
+ok  Follows Chatelaine (2 lb cassava grated and squeezed dry, 1 tsp salt, cooked in a skillet 2 to 3 minutes then 2 minutes, soaked in 1/2 can coconut milk 3 to 5 minutes, fried 3 minutes per side)
+ok  Food Network also grates cassava with salt and cooks it in a lightly oiled skillet over medium heat, about 5 minutes per side with a 15 cm round, but adds 2 cups of water instead of squeezing the cassava dry; we keep the squeezed, drier dough and the smaller 7 cm rounds
+fix Neither source gives an oil temperature; fried in a shallow layer at about 175°C (350°F). Cassava is a bit more than 2 lb to allow for peeling loss
+
+# dadinhos-de-tapioca-brazilian-crispy-cheese-tapioca-cubes
+src Culture Cheese Magazine | https://culturecheesemag.com/wprm_print/recipe/43607
+src Eat Rio | https://eatrio.net/portfolio-item/dadinhos-de-tapioca
+ok  Follows Culture Cheese (300 g grated queijo coalho or queso panela, milk boiled and poured over the tapioca, chilled at least 3 hours, cut into 1-inch cubes and deep-fried until golden, served with sweet chili jam)
+ok  Eat Rio agrees on cheese weight (300 g), 500 ml milk, chill at least 3 hours and 170 to 180°C frying; it uses 250 g tapioca where Culture Cheese uses 1 cup plus 1 tbsp (about 150 g), so we use 200 g as the middle
+fix Neither source gives a frying time; 2 to 3 minutes until golden. Halloumi suggested as the easier-to-find stand-in for queijo coalho (Eat Rio) and salt reduced to 1 1/4 tsp from Culture Cheese's 1 3/4 tsp because halloumi is salty
+
+# molotes-de-papa-con-chorizo-mexican-fried-potato-and-chorizo-masa-rolls
+src Spoon Fork Bacon | https://www.spoonforkbacon.com/wprm_print/chorizo-molotes
+src Rick Bayless | https://www.rickbayless.com/recipe/potato-chorizo-sopes/
+ok  Follows Spoon Fork Bacon (1 cup masa harina, 6 baby potatoes, 1 shallot, 2 garlic, 8 oz chorizo, 2 tbsp dough per ball for 12 molotes, oil at 350°F, 3 to 4 minutes per batch, avocado sauce)
+ok  Rick Bayless's potato-chorizo filling matches the method (1/4 inch potato cubes cooked with chorizo and onion until the potatoes brown, chorizo cooked through, lightly mashed so it holds together)
+fix Chorizo cooked until no pink is left (71°C, Health Canada for pork). Spoon Fork Bacon uses 1 cup warm water for 1 cup masa harina, which is wetter than a shapeable dough; we start with 3/4 cup and add a spoonful at a time. Not able to confirm the ratio from a second source (Rick Bayless gives only the filling)
+
+# catibias-dominican-cassava-empanadas
+src Kitchen Frau | https://www.kitchenfrau.com/gluten-free-empanadas-dominican-republic/
+src Dominican Cooking | https://www.dominicancooking.com/72/cativias
+ok  Follows Kitchen Frau (16 empanadas; 2 cups / 280 g cassava flour, 1 tsp salt, 1 tbsp oil, boiling water added 1/2 cup at a time; 450 g beef, onion, garlic, pepper, olives, tomato sauce; oil at 185°C (365°F), 3 minutes per side)
+ok  Dominican Cooking uses the same style (cassava flour dough with boiling water, beef and tomato filling, thin discs folded into half moons, fried until golden); it uses about 1/3 to 1/2 cup water per cup of flour while Kitchen Frau uses 3/4 to 1 cup, so we use 1 1/2 cups for 2 cups as the middle and add more only if the dough is crumbly
+fix Beef cooked until no pink is left (71°C, Health Canada ground meat). Dominican Cooking gives no exact oil temperature or time, so Kitchen Frau's are used
+
+# bolinhos-de-arroz-brazilian-parmesan-rice-fritters
+src Star Tribune | https://www.startribune.com/recipes-brazilian-appetizers/262736551
+src Brit + Co | https://guides.brit.co/guides/make-bolinhos-de-arroz
+ok  Follows Star Tribune (3/4 cup rice with 1 3/4 cups water, 1 egg, 4 green onions, 2/3 cup Parmesan plus extra, 1 tsp salt, 1 tsp baking powder, 1/4 cup flour, parsley, walnut-sized balls, 350°F oil, 2 to 3 minutes; makes 20 to 25)
+ok  Brit + Co makes the same balls from rice, egg, onion, parsley, baking powder and flour at 360°F for 3 to 4 minutes; we use 175°C (350°F) and 2 to 3 minutes since the balls are small
