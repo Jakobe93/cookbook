@@ -200,3 +200,52 @@ src Crayons & Cravings | https://crayonsandcravings.com/rolo-stuffed-chocolate-c
 ok  Base is Two Peas & Their Pod: 2 1/4 cups flour, 3/4 cup cocoa, 1 tsp baking soda, 1/2 tsp salt, 1 cup butter, 1 cup sugar plus extra for rolling, 1 cup brown sugar, 2 eggs, 2 tsp vanilla, one candy per cookie, 350°F for 8 to 10 minutes, 32 cookies; I measured the rolling sugar as 1/4 cup
 ok  Crayons & Cravings uses the same dough (2 1/2 cups flour, no salt) at 375°F for 7 to 10 minutes, 15 minute chill, 48 smaller cookies with 1 tbsp dough per candy; I used 350°F as in the base
 ok  The 30 minute chill is from the base author's comment that chilling helps if the dough is sticky; the source's printed method has no chill
+
+# lime-sherbet
+src Dinner, then Dessert | https://dinnerthendessert.com/lime-sherbet/
+src Love Me Like a Dessert | https://lmld.org/lime-sherbet/
+fix Lime juice is 3/4 cup, between Dinner, then Dessert (1 cup juice, 3/4 cup sugar, 1/2 cup each milk and cream) and Love Me Like a Dessert (1/2 cup juice, 1 cup sugar, 1/2 cup water, 1 cup milk, 1/2 cup cream); sugar, water, zest and cream follow Love Me Like a Dessert and milk is 3/4 cup, again the middle
+ok  Neither source needs colouring, so I left out the optional green drops. Churn 25 to 30 minutes then freeze at least 6 hours matches Love Me Like a Dessert (Dinner, then Dessert freezes only 2 hours); the no-machine beating method is my own simple version of the loaf-pan idea on Dinner, then Dessert
+
+# raspberry-sherbet
+src Dinner, then Dessert | https://dinnerthendessert.com/raspberry-sherbet/
+src A Couple Cooks | https://www.acouplecooks.com/raspberry-sherbet
+fix Raspberries are 400 g, between Dinner, then Dessert (12 oz) and A Couple Cooks (1 lb); sugar is 2/3 cup, between 1/2 cup and 3/4 cup; lemon juice 1 tbsp as at A Couple Cooks (Dinner, then Dessert uses 2 tbsp); milk and cream follow Dinner, then Dessert (1/2 cup each). A Couple Cooks uses 1 cup milk and no cream, so that is a difference in richness only
+ok  Freezing 2 hours matches Dinner, then Dessert; churning 20 to 25 minutes and the 1-week keeping time come from A Couple Cooks. The salt pinch is from A Couple Cooks and the beating method for no machine is my own addition since Dinner, then Dessert does not churn
+
+# watermelon-granita
+src Food Network | https://www.foodnetwork.com/fnk/recipes/watermelon-granita-7151809
+src A Mind Full Mom | https://amindfullmom.com/watermelon-granita/
+fix Sweetener and melon scaled to the middle: Food Network uses 6 cups watermelon, 1/3 cup sugar and the juice of 1 lime or lemon; A Mind Full Mom uses 4 cups, 2 tbsp honey and 2 limes. I use about 5 cups (750 g), 3 tbsp sugar (not honey, so it stays vegan) and 2 limes
+ok  Scraping with a fork every 20 to 30 minutes (Food Network) rather than every couple of hours (A Mind Full Mom); about 4 hours total freezing, matching both. I left out the vodka that Food Network lists as optional
+
+# mango-granita
+src Yummy Tummy | https://www.yummytummyaarthi.com/mango-granita-recipe/
+src Sydney Markets | https://www.sydneymarkets.com.au/recipes-and-produce/recipes/mango-granita.html
+fix Sugar is 3/4 cup, between Yummy Tummy (1/2 cup sugar, 1 cup water, 2 tbsp lemon juice, 2 mangoes) and Sydney Markets (1 cup sugar, 1 cup water, 1 tbsp lime juice, 2 mangoes); lime juice is 2 tbsp as Yummy Tummy uses lemon and Sydney Markets lime
+ok  Boiling the syrup 1 minute and scraping hourly for 2 hours then 3 to 4 hours total matches Sydney Markets; Yummy Tummy says 3 to 4 hours on the steps (its card says 10 hours, which looks like a misprint, so I ignored it)
+
+# chocolate-frozen-custard
+src The View from Great Island | https://theviewfromgreatisland.com/chocolate-frozen-custard-recipe/
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/8467-old-fashioned-chocolate-frozen-custard
+fix Cooked to 74°C (165°F), Health Canada's temperature for egg dishes; The View from Great Island gives no temperature (coats the spoon, about 12 minutes) and America's Test Kitchen cooks to 82°C (180°F)
+ok  Amounts follow The View from Great Island (6 yolks, 1/2 cup sugar, 1/2 cup cocoa, 2 cups cream, 1 cup milk, 1 tsp vanilla, 1/4 tsp salt, about 1 quart); America's Test Kitchen also uses 6 yolks for 1 quart but less cocoa and some bittersweet chocolate. I left out the optional corn syrup in Great Island and America's Test Kitchen's milk powder and corn syrup
+
+# butterscotch-fudge
+src Taste of Home | https://www.tasteofhome.com/recipes/butterscotch-fudge/
+src Crazy for Crust | https://www.crazyforcrust.com/salted-butterscotch-fudge/
+ok  Method and amounts follow Taste of Home (1 2/3 cups sugar, 2/3 cup evaporated milk, 2 cups mini marshmallows, one 10 to 11 oz bag of butterscotch chips, 1/2 cup toasted walnuts, 8 inch pan, boiled 5 minutes); 300 g is a middle for the bag. Crazy for Crust is a condensed milk version using 3 cups of chips for a 9 x 9 inch pan and about 36 pieces, which matches our yield of 36
+ok  Contains regular marshmallows, so it is not tagged Vegetarian. Crazy for Crust's pecans and salt topping left out
+
+# mocha-fudge
+src Premeditated Leftovers | https://premeditatedleftovers.com/mocha-fudge
+src Hershey's Kitchens | https://www.hersheyland.com/recipes/creamy-mocha-fudge.html
+fix Heat is medium-high rather than the source's high, so the sugar does not scorch before it reaches 112°C (234°F)
+ok  Amounts follow Premeditated Leftovers (3/4 cup butter, 2/3 cup evaporated milk, 3 cups sugar, 2 tbsp espresso crystals, 12 oz chocolate chips, 7 oz marshmallow creme, about 3 lb); Hershey's is a condensed milk fudge with 4 tsp instant coffee for about 2 lb, which scales to about the same coffee strength. Hershey's cuts the fudge into 64 small pieces per 2 lb, so 48 for 3 lb is a little larger
+ok  Premeditated Leftovers specifies a 9 x 12 inch pan in the method but a 12 x 9 baking dish in a comment, so I used a standard 9 x 13 inch pan
+
+# hardening-chocolate-shell-ice-cream-topping
+src Brown Eyed Baker | https://www.browneyedbaker.com/homemade-magic-shell-recipe/
+src Jessica Gavin | https://www.jessicagavin.com/how-to-make-magic-shell/
+fix Coconut oil is 1/4 cup per 170 g chocolate. Brown Eyed Baker uses 8 tbsp for 6 oz and Gimme Some Oven (a third check) 2 tbsp for 6 oz; Jessica Gavin uses 1/4 cup for 1 cup chips, which is the middle and sets crisply
+ok  Brown Eyed Baker melts at 50% power and cools before use, as ours does. Jessica Gavin (stays below 38°C, cool about 20 minutes, hardens in 30 to 60 seconds) says store at room temperature for up to 1 month, which I used; Brown Eyed Baker says up to 6 months

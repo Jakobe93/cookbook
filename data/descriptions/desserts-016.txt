@@ -63,3 +63,19 @@ lime-meltaways | Tender, buttery slice-and-bake cookies with fresh lime zest tha
 cornflake-coconut-cookies | Crunchy-chewy oatmeal cookies with cornflakes, coconut and pecans, a classic old-fashioned church-bake-sale cookie.
 
 caramel-stuffed-chocolate-cookies | Fudgy double-chocolate cookies with a gooey chocolate-caramel candy hidden in the middle, finished with flaky salt.
+
+lime-sherbet | A tangy, creamy lime sherbet with just enough milk and cream to soften the citrus bite. Pale green, refreshing and a little lighter than ice cream.
+
+raspberry-sherbet | A vivid pink raspberry sherbet that is fruity and tart, with a little cream for a smooth scoop. Seedless and made in a blender.
+
+watermelon-granita | Fluffy flakes of icy watermelon with a squeeze of lime, scraped by hand with a fork. Three ingredients, no ice cream maker, and a perfect cooler on a hot day.
+
+mango-granita | Sunny mango flakes, lightly sweetened with a lime kick, scraped with a fork into a fluffy, icy dessert. No machine needed.
+
+chocolate-frozen-custard | Old-fashioned frozen custard: a rich, cooked egg-yolk base with plenty of cocoa, churned until thick and smooth. Dense, creamy and deeply chocolatey.
+
+butterscotch-fudge | Smooth, sweet butterscotch fudge made with marshmallows, butterscotch chips and toasted walnuts. No thermometer needed.
+
+mocha-fudge | A big, rich batch of chocolate fudge with a coffee kick, made on the stove with marshmallow creme for a smooth set.
+
+hardening-chocolate-shell-ice-cream-topping | A two-ingredient chocolate coating that pours like a sauce and sets crisp on cold ice cream. Keep a jar ready for sundaes and dipped cones.

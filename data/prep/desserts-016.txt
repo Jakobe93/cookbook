@@ -64,3 +64,19 @@ lime-meltaways | keeps 7 ; ahead 5 @1-2: Make the dough logs, wrap and refrigera
 cornflake-coconut-cookies | keeps 5 ; freezes 3
 
 caramel-stuffed-chocolate-cookies | keeps 3 ; freezes 3
+
+lime-sherbet | keeps 7 ; window 6-48h @1-4: Make, churn and freeze
+
+raspberry-sherbet | keeps 7 ; window 3-48h @1-4: Make, churn and freeze
+
+watermelon-granita | keeps 2 ; freezes 2 ; window 4-48h @1-4: Blend, freeze and scrape
+
+mango-granita | keeps 3 ; freezes 2 ; window 4-48h @1-4: Make, freeze and scrape
+
+chocolate-frozen-custard | keeps 7 ; window 6-48h @1-5: Make the custard, chill, churn and freeze
+
+butterscotch-fudge | keeps 14 ; freezes 3
+
+mocha-fudge | keeps 14 ; freezes 3
+
+hardening-chocolate-shell-ice-cream-topping | keeps 30
