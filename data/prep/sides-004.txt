@@ -116,3 +116,7 @@ tartar-sauce | keeps 4 ; ahead 3 @1-3: Make the sauce and chill
 italian-salsa-verde | keeps 4
 
 mint-sauce | keeps 2 ; window 1-6h @1-3: Make the sauce
+
+peperonata | keeps 4 ; freezes ; ahead 2 @1-5: Make the peperonata and refrigerate
+
+sauteed-rapini-with-garlic-broccoli-rabe | keeps 2

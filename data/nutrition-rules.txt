@@ -56,6 +56,7 @@ coffee|espresso|tea bag|^tea$|black tea|green tea | 0
 // Fats and oils
 oil for frying|for deep frying | 451 | use=0.04
 olive oil to cover|oil to cover | 451 | use=0.15
+olive oil for poaching | 451 | use=0.2
 olive oil for the marinade|oil for the marinade|marinade oil | 451 | use=0.25
 ^(extra[- ]virgin )?olive oil|^light olive oil | 422
 vegetable oil|canola oil|neutral oil|avocado oil|grapeseed oil|sunflower oil|peanut oil|^oil$ | 451
@@ -98,6 +99,14 @@ monterey jack|pepper jack|jack cheese|queso fresco|queso blanco|oaxaca | 34
 ^feta|cotija | 108
 goat cheese|chèvre|chevre | 98
 gruyère|gruyere|comté|emmental|raclette | 32
+leafy greens|dandelion | 2086 | each=200
+escarole|endive|chicory | 2057 | each=400
+medium-grain rice | 4471
+kasha|buckwheat groats | 4412
+freekeh | 4414
+floury potato|starchy potato | 2505
+cream of chicken soup|cream of mushroom soup|cream of celery soup | 933 | can=1.05
+dried dill|fresh chives|^chives | 0
 swiss chard|^chard | 2052 | each=200
 fennel bulb|^fennel$ | 2350 | each=250
 nopal|cactus paddle | 2356 | each=100

@@ -1,0 +1,393 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# roman-style-braised-artichokes-carciofi-alla-romana
+src Food Republic | https://www.foodrepublic.com/1348529/carciofi-alla-romana-roman-style-artichokes-recipe
+src Saveur | https://www.saveur.com/article/Recipes/Braised-Artichoke-Hearts-with-Mint-Carciofi-alla-Romana
+ok  Follows Food Republic (4 artichokes, 1/4 cup each parsley and mint, 4 garlic cloves, 1/2 cup olive oil split between filling and pot, stem-up, covered 30 minutes then 10 uncovered, serves 4); Saveur simmers trimmed hearts 15 to 20 minutes with the same herbs, garlic and 2 tbsp lemon juice
+ok  Both sources braise in white wine (Food Republic 1 cup with 1 cup water); the wine is left out and replaced with water plus 2 tbsp lemon juice (Saveur's amount) for the acidity, since the dish works without it
+fix Leftovers kept 3 days in the fridge (garlic and herbs in oil: Health Canada says refrigerate, at most 4 days); Food Republic gives no time
+
+# gigantes-plaki-greek-baked-giant-beans
+src My Greek Dish | https://www.mygreekdish.com/recipe/gigantes-plaki-greek-baked-giant-beans/print/252060/
+src Olive & Mango | https://www.oliveandmango.com/gigantes-plaki-greek-style-baked-white-beans/
+ok  Follows My Greek Dish (500 g dried gigantes soaked overnight, simmered about 45 minutes, 1/2 cup olive oil, 1 onion, 1 garlic clove, 400 g tomatoes, 1 tsp oregano; 180°C (350°F): onions 15 minutes, beans 30, then 50 to 60 with tomatoes; serves 8); Olive & Mango also uses 1 lb (450 g) dried beans soaked overnight, with oregano, parsley and tomato, slow-baked at 190°C (375°F) for 2 to 2 1/2 hours, close to our total oven time
+ok  My Greek Dish prints only 1/2 tbsp celery, which looks like a misprint; Olive & Mango uses 2 celery ribs, so this uses 1 rib. Fridge 3 to 4 days and freezing 2 to 3 months are from Olive & Mango
+
+# briam-greek-roasted-vegetables
+src Unicorns in the Kitchen | https://www.unicornsinthekitchen.com/briam-greek-roasted-vegetables
+src Diane Kochilas | https://www.dianekochilas.com/briam/
+ok  Follows Unicorns in the Kitchen (1 lb tomatoes, 2 Yukon gold potatoes, 1 zucchini, 1 eggplant, 1 red onion, 6 garlic cloves, 1/2 cup olive oil, 2 tsp oregano; 200°C (400°F), 40 minutes covered then 30 to 40 uncovered; serves 6, fridge 4 days, reheat at 350°F for 20 minutes)
+ok  Diane Kochilas uses the same vegetables (plus green peppers) with 2/3 cup oil, oregano and parsley, baked covered about 40 minutes at 175°C (350°F) and then uncovered until the liquid evaporates, which agrees with the covered-then-uncovered method
+
+# horta-greek-boiled-greens-with-lemon
+src The Greek Foodie | https://thegreekfoodie.com/horta-greek-greens-with-olive-oil-and-lemon
+src The Mediterranean Dish | https://www.themediterraneandish.com/horta-greek-braised-greens-with-lemon-and-garlic/
+ok  Follows The Greek Foodie (2 lb / 900 g trimmed greens, 2 tsp salt split between washing and cooking water, 2 tbsp vinegar in the last rinse, boiled uncovered 10 to 12 minutes or 4 to 6 for chard, 1/4 cup oil and 2 lemons; serves 4; store undressed 3 to 4 days)
+ok  The Mediterranean Dish braises 1 lb greens with garlic in 1/4 cup oil and simmers about 10 minutes, then finishes with 2 to 3 tbsp lemon juice, which agrees on cooking time, oil and lemon
+fix Keeps 3 days undressed, the low end of the base's 3 to 4 days, since dressed greens sit in oil (Health Canada: at most 4 days) and lemon dulls them
+
+# italian-marinated-roasted-peppers-peperoni-arrostiti
+src Coley Cooks | https://coleycooks.com/roasted-red-peppers/
+src She Loves Biscotti | https://www.shelovesbiscotti.com/marinated-roasted-bell-peppers
+ok  Marinade follows Coley Cooks (6 large red peppers, 1/3 cup olive oil plus some for roasting, 1 garlic clove, 1 tbsp parsley, 1 tsp red wine vinegar, 1 tsp salt; steam 15 to 20 minutes, don't rinse); She Loves Biscotti uses 3 peppers with 2 garlic cloves, 1/4 cup parsley and 3 tbsp oil, the same ratio of oil to pepper
+ok  Coley Cooks roasts at 450°F for 10 to 25 minutes; She Loves Biscotti roasts at 200°C (400°F) for 45 to 60 minutes; this uses Coley's 230°C (450°F) with 25 to 35 minutes, turning, the sensible middle for a full char on large peppers. Freezing the peeled peppers up to 3 months is from Coley Cooks
+fix Both sources marinate at room temperature and keep up to a week; here they marinate in the fridge and keep 4 days, since raw garlic and vegetables in oil must be refrigerated and kept at most 4 days (Health Canada)
+
+# italian-sauteed-escarole-with-raisins-and-pine-nuts
+src Cooking with Mamma C | https://cookingwithmammac.com/escarole-raisins-pine-nuts/
+src Food Network (Anne Burrell) | https://www.foodnetwork.com/recipes/anne-burrell/wilted-escarole-with-pine-nuts-and-raisins-recipe-2107212.amp
+ok  Follows Cooking with Mamma C (2 heads escarole about 1 lb each, 1/4 cup olive oil, 2 garlic cloves, 1.5 oz raisins (about 1/4 cup), 3 tbsp pine nuts, 1/4 tsp salt, 1/8 tsp pepper; blanched 1 minute after the water returns to a boil, squeezed, sautéed about 3 + 3 minutes; serves 4)
+ok  Anne Burrell uses 1/4 cup each pine nuts and raisins with garlic in olive oil and wilts the escarole with red wine vinegar instead of blanching, close to the same amounts
+fix Leftovers kept 4 days rather than the base's 5, since these are cooked greens in oil (Health Canada: refrigerate, at most 4 days)
+
+# imam-bayildi-turkish-braised-stuffed-eggplant
+src The Mom 100 | https://themom100.com/recipe/turkish-stuffed-eggplants-imam-bayildi
+src Saveur | https://www.saveur.com/turkish-stuffed-eggplant-imam-bayildi-recipe
+ok  Follows The Mom 100 (6 small eggplants about 2 1/2 lb, 6 tbsp olive oil, 2 onions, 6 garlic cloves, 3 tomatoes, 1 tsp sugar, 1 tsp Aleppo pepper; seared 10 minutes, baked 20 at 375°F, stuffed and baked covered 50 to 60 with 1/2 cup boiling water; serves 6; freezes up to 3 months)
+ok  Saveur also roasts the halved eggplants at 375°F (about 25 minutes) before stuffing them with a tomato, garlic and herb filling with maras pepper, matching the temperature and the pre-softening step
+fix Keeps 4 days, not the base's 5, since it is cooked vegetables in oil (Health Canada: refrigerate, at most 4 days)
+
+# vegetable-tian-tian-provencal
+src RecipeTin Eats | https://www.recipetineats.com/vegetable-tian-recipe/
+src Pardon Your French | https://pardonyourfrench.com/classic-vegetable-tian-from-provence
+ok  Follows RecipeTin Eats (6 tbsp oil, 4 garlic cloves, 2 tbsp tomato paste, 380 g eggplant, 3 zucchini about 540 g, 3 red onions about 420 g, 5 tomatoes about 700 g, 2 tsp kosher salt, herbes de Provence; 30 x 20 cm dish, 200°C (400°F) uncovered 40 minutes; 6 to 8 side servings; fridge 3 days, does not freeze); 2 tsp kosher salt written as 1 tsp table salt
+ok  RecipeTin's card says to drain the salted vegetables 10 minutes and its text says 30, so this says 10 to 30. Pardon Your French uses the same vegetables in a 20 x 28 cm dish but bakes slower, 160°C (320°F) covered 1 hour then 30 to 40 minutes uncovered; this follows the base's hotter, shorter bake
+
+# escalivada-catalan-roasted-vegetables
+src The Mediterranean Dish | https://www.themediterraneandish.com/escalivada-recipe/
+src Saveur | https://www.saveur.com/article/Recipes/Catalan-Roasted-Vegetables
+ok  Follows The Mediterranean Dish (2 eggplants, 2 red peppers, 2 unpeeled onions, 2 tbsp olive oil; 400°F, peppers out at 45 minutes to steam, eggplants and onions 1 hour to 1 hour 15 minutes total; serves 4)
+ok  Saveur roasts the same three vegetables at 500°F (eggplants about 20 minutes, peppers and onions about 50), rests them covered and dresses them with olive oil, salt and raw garlic; the garlic is left out as in the base
+fix The base says it keeps a week; here 4 days, since the vegetables are dressed in oil (Health Canada: refrigerate, at most 4 days)
+
+# spanakorizo-greek-spinach-rice
+src The Mediterranean Dish | https://www.themediterraneandish.com/spanakorizo-greek-spinach-rice
+src Urban Farm and Kitchen | https://urbanfarmandkitchen.com/spanakorizo-recipe-greek-style-rice-with-spinach/
+ok  Follows The Mediterranean Dish (1 cup medium-grain rice soaked 20 minutes, 1/4 cup oil, 1 onion, 1 lb baby spinach, 1 lemon, 2 garlic cloves, 2 tbsp tomato paste, 1 1/2 tsp dried mint, 1 tsp dried dill, 1 1/2 cups water; boiled 3 minutes, covered 20 on low, rested 5 to 10; serves 6; fridge 4 days)
+ok  Urban Farm and Kitchen uses long-grain basmati (1 1/2 cups rice to 2 1/2 cups water) with 300 g frozen spinach, steamed 20 minutes and rested 10, which agrees on timing; freezing up to 2 months is from that source. Feta, optional in the base, is left as a serving suggestion so the recipe stays vegan
+
+# kasha-varnishkes
+src Taste of Home | https://www.tasteofhome.com/recipes/kasha-varnishkes/print
+src Tori Avey | https://toriavey.com/kasha-varnishkes-kasha-and-bows
+ok  Follows Taste of Home (4 cups bow ties, about 300 g; 2 large onions and 1 cup mushrooms browned in 2 tbsp oil about 9 minutes; 1 cup kasha coated in 1 egg and toasted over high heat 2 to 4 minutes; 2 cups hot broth, simmered covered 10 to 12 minutes; serves 8)
+ok  Tori Avey also coats 3/4 cup kasha in egg but dries it in a 165°C (325°F) oven, then simmers it in 3 cups water about 15 minutes with 225 g bow ties and caramelized onions; we keep Taste of Home's 2-to-1 liquid, since Tori Avey notes some readers found 3 cups made the kasha mushy
+ok  Taste of Home uses chicken broth and Tori Avey uses water; we allow vegetable broth so the side can be vegetarian
+
+# tahdig-persian-crispy-rice
+src Silk Road Recipes | https://silkroadrecipes.com/persian-crispy-rice-tahdig/
+src The Mediterranean Dish | https://www.themediterraneandish.com/tahdig-recipe-crispy-persian-rice/comment-page-5/
+ok  Follows Silk Road Recipes (3 cups basmati washed and soaked 30 minutes, parboiled 5 to 7 minutes in 12 cups boiling water, 4 tbsp butter or ghee plus 1 tbsp olive oil, 1/8 tsp ground saffron in 1/4 cup water with 1/2 tsp advieh; crust set 10 to 12 minutes on medium, then 30 minutes on low under a towel-wrapped lid; serves 6). The Mediterranean Dish parboils 2 cups basmati 5 to 6 minutes and crisps it 25 to 30 minutes on low under a towel-wrapped lid, serving 8, so we call our 3 cups 8 side servings
+ok  Salt is only for the soaking and boiling water, which is drained away: Silk Road Recipes uses 2 tbsp in the soak and 1/4 cup in the boil, The Mediterranean Dish 1 to 2 tbsp in 8 cups; we use 1 tbsp and 2 tbsp, and rinse the rice after boiling as Silk Road does
+ok  The Mediterranean Dish layers in dried cherries, orange zest and cinnamon; we keep Silk Road's plain saffron version
+
+# baghali-polo-persian-dill-and-fava-bean-rice
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/baghali-polo-18834552
+src The Mediterranean Dish | https://www.themediterraneandish.com/baghali-polo-persian-dill-rice-with-fava-beans/
+ok  Follows Food Network (1/4 tsp saffron bloomed on ice; 2 cups basmati boiled 6 minutes with 1 tbsp salt, then 1 lb frozen favas and 1 cup fresh dill 1 minute; 1/4 cup oil and 2 sliced potatoes as the crust, 3 tbsp dried dill, about 15 minutes on medium, then 1/4 cup water and 15 to 20 minutes; serves 6)
+ok  The Mediterranean Dish uses the same 2 cups basmati parboiled about 5 minutes with 2 cups (10 oz) favas and lots of fresh dill, but makes a rice crust and steams at least an hour on the lowest heat; it gives the 5-day fridge and 3-month freezer times we use
+
+# greek-farro-salad
+src The Mediterranean Dish | https://www.themediterraneandish.com/farro-salad-recipe/
+src Love and Lemons | https://www.loveandlemons.com/farro-salad/
+ok  Follows The Mediterranean Dish (1 cup farro simmered in 3 cups salted water 20 to 40 minutes, 2 cups arugula, 1 cup cherry tomatoes, 2 green onions, 1 bell pepper, 3/4 cup walnuts, 1/2 cup parsley, 1/4 cup each mint and dill, feta; serves 6; salad keeps 2 to 3 days)
+ok  Its Greek lemon dressing makes about a cup (1/4 cup lemon juice, 3/4 cup oil, oregano, garlic) and the salad uses 5 tbsp; we make just a small batch of about 5 1/2 tbsp (1 1/2 tbsp lemon juice to 1/4 cup oil, close to its 1-to-3 ratio) and add it to taste
+ok  Love and Lemons also cooks 1 cup farro like pasta (pearled 10 to 20 minutes, whole about 45) for 3 cups cooked, with arugula, walnuts, herbs and cheese, and says the farro can be cooked up to 3 days ahead
+
+# lemon-barley-salad
+src A Couple Cooks | https://www.acouplecooks.com/barley-salad/print/131240/
+src Budget Bytes | https://budgetbytes.com/barley-salad
+ok  Follows A Couple Cooks (1 cup pearl barley simmered in 3 cups water 25 to 30 minutes, 1 garlic clove, 1 shallot, 1 cup cherry tomatoes, 1 bell pepper, 1/4 cup herbs, 1/2 cup feta, 2 tbsp lemon juice plus half a lemon's zest, 1 tbsp olive oil, 3/4 tsp salt in all; serves 6; keeps 5 days)
+ok  Budget Bytes uses quick barley (2 cups, 10 minutes plus 5 to stand) with tomatoes, pepper, cucumber, olives and feta in a bigger lemon-mustard vinaigrette, and also keeps it 5 days
+
+# wheat-berry-salad-with-cherries-and-walnuts
+src Taste of Home | https://www.tasteofhome.com/recipes/wheat-berry-salad/print
+src Love and Lemons | https://www.loveandlemons.com/wheat-berry-salad/
+ok  Follows Taste of Home (1 1/2 cups wheat berries covered by 2 inches of water and simmered covered about 1 hour, cooled completely; 2 celery ribs, 1/2 cup each dried cherries and toasted walnuts, 1/4 cup parsley, 1 green onion; 3 tbsp oil, 2 tbsp lemon juice, 1/4 tsp each salt and pepper; serves 6)
+ok  Love and Lemons uses 3 cups cooked wheat berries with walnuts, dried cranberries and parsley (plus roasted squash and kale) for 6, and says the salad can be made up to 2 days ahead
+
+# lemon-saffron-millet-pilaf
+src Common Grains | https://commongrains.com/wprm_print/millet-pilaf-with-lemon-and-saffron-recipe
+src UMass Chan Medical School | https://www.umassmed.edu/nutrition/Cardiovascular/healthy-recipes/grains/millet-pilaf/
+ok  Follows Common Grains (1 1/2 cups millet toasted with 1 onion, 2 garlic cloves and 3 carrots cooked 5 minutes in 1 tbsp oil; 1 tsp coarse salt, 1/2 tsp pepper, 1/4 tsp saffron; 3 1/4 cups broth or water and a lemon's juice, simmered covered about 25 minutes, rested 10, finished with parsley and zest; serves 8)
+ok  UMass also toasts the millet, softens onion with celery and pepper in a little oil and simmers it covered in water or vegetable broth (40 minutes for a larger batch). Common Grains offers chicken broth or water; we say vegetable broth or water so it stays vegan
+
+# kinoko-gohan-japanese-mushroom-rice
+src Just One Cookbook | https://www.justonecookbook.com/japanese-mushroom-rice
+src RecipeTin Japan | https://japan.recipetineats.com/shimeji-gohan-rice-with-shimeji-mushrooms/
+ok  Follows Just One Cookbook (about 7 oz mixed mushrooms on 1 1/2 US cups short-grain rice in 400 ml liquid of dashi plus 2 tbsp each soy sauce, mirin and sake and 1/2 tsp kosher salt, which is 1/4 tsp table salt; soaked 20 to 30 minutes, 10 to 12 minutes to boil, 12 to 15 on low, 15 to steam, butter and chives; serves 4; keeps 2 days or freezes 1 month)
+ok  Sake left out and replaced with the same amount of dashi, since the rice works without it; mirin stays, as it cooks with the rice for over 20 minutes. Just One Cookbook suggests kombu and shiitake dashi for vegetarians, so we use that
+ok  RecipeTin Japan also soaks 360 ml rice 30 minutes and lays shimeji on top without stirring, in 295 ml dashi with sake, light soy and salt, and suggests kombu dashi for a vegetarian version
+
+# curd-rice-thayir-sadam
+src Whisk Affair | https://www.whiskaffair.com/curd-rice-recipe/
+src Swasthi's Recipes (Indian Healthy Recipes) | https://www.indianhealthyrecipes.com/curd-rice-recipe/
+ok  Whisk Affair cooks 1/2 cup rice in 1 1/2 cups water covered on low 20 to 25 minutes, cools it, and mixes in 1/2 cup yogurt, 1/4 cup milk, 2 tbsp carrot and 1 tsp salt, with a tempering of 2 tbsp oil, mustard seeds, 10 to 12 curry leaves, 1 tsp urad dal, 1/2 tsp ginger and a dried chili, topped with cilantro and pomegranate; it says serves 4 and keeps 1 to 2 days in the fridge
+ok  Indian Healthy Recipes uses 1/2 cup rice in 1 1/2 cups water with 1/2 tsp salt and 1 to 1 1/2 cups yogurt for 2, mashed and cooled first, and adds hot milk to the rice so it does not sour. We double the rice and water to 1 cup and 3 cups for 4 proper side servings, use 1 1/2 cups yogurt (between the two) and 1 tsp salt, and keep Whisk Affair's tempering as written
+ok  Neither source's asafoetida is used here (Indian Healthy Recipes lists a pinch; Whisk Affair none), since most asafoetida contains wheat flour and the dish is tagged gluten-free
+
+# matar-pulao-indian-pea-pilaf
+src Swasthi's Recipes (Indian Healthy Recipes) | https://www.indianhealthyrecipes.com/wprm_print/37660
+src Cook With Manali | https://www.cookwithmanali.com/peas-pulao/
+ok  Follows Indian Healthy Recipes (1 1/2 cups basmati soaked 20 to 25 minutes, 1 to 1 1/4 cups peas, 1 onion, 1 to 2 green chilies, 1 tbsp ginger-garlic paste, 1/4 cup mint, 2 tbsp ghee or oil, cashews, whole cumin, cardamom, cloves, bay leaf and cinnamon, 3/4 tsp salt, 2 1/2 to 3 cups hot water; boiled, 7 to 8 minutes partly covered on medium, then 8 to 10 covered on low; serves 3 as a meal, 4 as a side)
+ok  Cook With Manali uses 1 cup soaked basmati to 1 1/2 cups water with 1 1/2 cups peas and the same whole spices, cooked covered on medium 10 to 15 minutes
+
+# freekeh-pilaf-with-herbs-and-yogurt
+src Ottolenghi | https://ottolenghi.co.uk/recipes/freekeh-pilaf
+src Amira's Pantry | https://amiraspantry.com/wprm_print/15394
+ok  Follows Ottolenghi (2 onions browned 15 to 20 minutes in 25 g butter and 1 tbsp oil; 150 g freekeh soaked 5 minutes, simmered with 1/4 tsp each cinnamon and allspice in 270 ml vegetable stock covered on the lowest heat 15 minutes, rested 5 and cooled 5; 100 g Greek yogurt with 1 1/2 tsp lemon juice and 1/2 garlic clove; 10 g each parsley, mint and cilantro; 2 tbsp pine nuts; serves 2 to 4, which we call 4 side servings)
+ok  Amira's Pantry also uses 1 cup (150 g) freekeh with onion and warm spices, making about 4 cups, but soaks it 20 to 30 minutes and simmers it covered about 25 minutes with tomato purée and water; neither page says cracked or whole, so we name cracked (which suits the short simmer) and tell cooks with whole freekeh to check the packet
+
+# tomato-rice-thakkali-sadam
+src Dassana's Veg Recipes of India | https://www.vegrecipesofindia.com/tomato-rice-recipe-easy-tomato-rice/
+src Swasthi's Recipes (Indian Healthy Recipes) | https://www.indianhealthyrecipes.com/thakkali-sadam/
+ok  Follows Veg Recipes of India (1 heaped cup basmati soaked 20 to 30 minutes, 200 g tomatoes, 1 onion, 1 1/2 tsp ginger-garlic paste, mustard and fenugreek seeds, cinnamon, cardamom, cloves, curry leaves, turmeric, chili, pepper, coriander and cumin, mint and cilantro, 2 tbsp oil; 2 cups water for the pan method; serves 3 as a meal, 4 as a side). It gives no time for the pan, so we use about 15 minutes covered on low, the usual for soaked basmati, with its advice to check halfway and add up to 1/4 cup water
+ok  Indian Healthy Recipes cooks a similar onion-tomato masala until the oil separates and folds in rice cooked separately; it keeps the masala 2 to 3 days in the fridge
+
+# fondant-potatoes
+src Kitchen Sanctuary | https://www.kitchensanctuary.com/fondant-potatoes/
+src Spend With Pennies | https://www.spendwithpennies.com/fondant-potatoes/
+ok  Amounts and method follow Kitchen Sanctuary (800-900 g potatoes cut into 5 cm cylinders, 2 tbsp oil, 3 tbsp butter, 2 garlic cloves, 2 thyme sprigs, 240 ml hot stock; seared 5-6 minutes a side, baked 35 minutes plus 5-10 if needed at 200°C (400°F)); it keeps leftovers 2 days and allows searing a day ahead
+ok  Spend With Pennies agrees: 4 large russets, 2 tbsp oil, 2 tbsp butter and 1 cup stock with thyme, browned 6-8 minutes a side and baked 25-30 minutes at a hotter 425°F
+
+# boulangere-potatoes
+src Taming Twins | https://www.tamingtwins.com/boulangere-potatoes
+src Delicious Magazine | https://www.deliciousmagazine.co.uk/recipes/boulangere-potatoes/
+ok  Amounts and method follow Taming Twins (1 kg floury potatoes, 1 onion, 250 ml hot vegetable stock, 1 tbsp thyme, 50 g butter in a 20 x 20 cm dish; 30 minutes covered and 20-30 uncovered at 200°C (400°F)); it keeps 3 days in the fridge and freezes up to 3 months
+ok  Delicious Magazine layers 1.2 kg sliced potatoes with seasoning and 500 ml stock, covers and bakes 1 hour at a lower 180°C, then uncovers for 15 minutes; it adds Gruyère on top, which ours leaves out as the classic version does
+
+# pommes-anna-french-layered-potato-cake
+src RecipeTin Eats | https://www.recipetineats.com/pommes-anna/
+src Not Quite Nigella | https://www.notquitenigella.com/2024/12/21/pommes-anna/
+ok  Amounts and method follow RecipeTin Eats (1.6 kg potatoes sliced 1.5 mm, 160 g butter clarified, 1 tsp salt, 1/4 tsp white pepper; 26 cm skillet, 70 minutes under a parchment cartouche then 30 minutes uncovered at 200°C (400°F), rest 10 minutes); it keeps 3 days and can be reheated in the pan
+ok  Not Quite Nigella uses 1 kg potatoes and 125 g browned butter in a 20 cm pan, pressed under parchment and a weight for 25 minutes then 10 uncovered at 180°C fan, rested 20 minutes; it also warns not to rinse the slices
+
+# aligot-french-cheesy-stretchy-mashed-potatoes
+src Food Network (Geoffrey Zakarian) | https://www.foodnetwork.com/recipes/geoffrey-zakarian/pommes-aligot-22536198
+src The Kitchn | https://www.thekitchn.com/how-to-make-pommes-aligot-cheesy-whipped-potatoes-237559
+ok  Amounts and method follow Food Network (1 1/2 lb Yukon Golds simmered about 20 minutes with thyme, 1 cup cream warmed with garlic and thyme, 8 tbsp butter riced in, 5 oz each Gruyère and Emmental beaten in until stretchy; serves 4-6)
+ok  The Kitchn agrees on method (riced Yukon Golds, then butter and cream over medium heat, then cheese beaten until stringy and elastic) with more cheese per potato: 4 lb potatoes, 2 sticks butter, 1 1/2 cups cream, 2 lb Gruyère and 1 lb mozzarella; it keeps leftovers 3 days
+
+# jeera-aloo-indian-cumin-potatoes
+src Dassana's Veg Recipes | https://www.vegrecipesofindia.com/jeera-aloo-recipe/
+src Swasthi's Recipes | https://www.indianhealthyrecipes.com/jeera-aloo-recipe
+ok  Amounts and method follow Dassana's Veg Recipes (500 g potatoes boiled just fork-tender, 3 tbsp oil, 3 tsp cumin seeds, 1-1.5 tsp green chili, 1/2 tsp each turmeric and red chili powder, 2-3 tsp lemon juice, 1/4 cup cilantro; sautéed 2-3 minutes); it keeps leftovers 1-2 days, so ours says 2
+ok  Swasthi's Recipes uses 400 g potatoes, 2 tbsp oil and 1 1/4 tsp cumin seeds with ginger, ground spices and amchur or lemon, tossed and covered 2-3 minutes, the same method
+
+# aloo-methi-potatoes-with-fenugreek-leaves
+src Cook With Manali | https://www.cookwithmanali.com/aloo-methi/
+src Swasthi's Recipes | https://www.indianhealthyrecipes.com/aloo-methi-recipe-dry-aloo-methi/
+ok  Method follows Cook With Manali and the amounts are its recipe scaled by 1 1/2 to serve 4 (2 tbsp oil, 1/2 tsp cumin, 3-4 garlic cloves, 400 g potatoes, 1 green chili, 75 g methi, 1/4 tsp turmeric, 1/2 tsp salt; potatoes fried 5-6 minutes, then 6-7 minutes with the methi); it confirms frozen methi works
+ok  Swasthi's Recipes uses 250 g potatoes with 1 1/2 cups packed methi, 2 tbsp oil, garlic, chilies and turmeric, covered on low until tender, plus 1/2-3/4 tsp garam masala, which ours leaves out as Cook With Manali does
+
+# syracuse-salt-potatoes
+src Host The Toast | https://hostthetoast.com/syracuse-salt-potatoes/
+src Saveur | https://www.saveur.com/recipes/syracuse-salt-potatoes/
+ok  Amounts and method follow Host The Toast (3 lb new potatoes, 1 gallon water, 1 cup kosher salt dissolved before the potatoes go in, simmered 25-35 minutes, drained and left to form a crust, 4 tbsp melted butter and herbs); the cup of salt is the point of the dish and nearly all of it is drained away
+ok  Saveur is saltier still: 5 lb potatoes boiled 20-25 minutes in water to cover by 2 inches with 2 1/2 cups kosher salt, then buttered
+
+# papas-arrugadas-with-mojo-rojo-canarian-wrinkled-potatoes
+src Delicious Magazine | https://www.deliciousmagazine.co.uk/recipes/papas-arrugadas-con-mojo/
+src Memorie di Angelina | https://memoriediangelina.com/2012/07/08/papas-arrugadas-con-mojo-rojo-salt-boiled-potatoes-with-red-chile-sauce/
+ok  Potatoes and red sauce follow Delicious Magazine (1 kg baby potatoes and 75 g sea salt in water just to cover, boiled uncovered about 20 minutes then rolled over low heat to dry; mojo picón of 4 soaked dried chillies, 50 g bread, 5 garlic cloves, 3 tbsp red wine vinegar, 1/2 tsp each cumin and smoked paprika, 100 ml olive oil); it allows making the sauce 24 hours ahead in the fridge
+ok  Memorie di Angelina agrees: 750 g baby potatoes boiled in water with a fistful of sea salt until the water is gone, with a mojo rojo of soaked dried chiles, garlic, pimentón and olive oil blended smooth
+fix Because the mojo is raw garlic in oil, it is refrigerated and kept at most 4 days (Health Canada); neither source gives a keeping time beyond Delicious Magazine's 24 hours ahead
+
+# brunede-kartofler-danish-caramelized-potatoes
+src Tara's Multicultural Table | https://tarasmulticulturaltable.com/brunede-kartofler-danish-browned-potatoes/
+src The Daring Gourmet | https://www.daringgourmet.com/brunede-kartofler-danish-caramelized-potatoes/
+ok  Amounts and method follow Tara's Multicultural Table (1 kg small new potatoes boiled about 15 minutes, peeled and chilled 1-2 hours; 1/3 cup sugar melted unstirred over medium-low, 3 tbsp butter, optional 1 tbsp water, glazed 10-15 minutes); it allows boiling and peeling the night before
+ok  The Daring Gourmet uses 2 lb waxy potatoes with 1/4 cup sugar and 2 tbsp butter, chilled several hours or ideally overnight, and says they can be made the day before and warmed through
+
+# japanese-potato-salad
+src Just One Cookbook | https://www.justonecookbook.com/japanese-potato-salad/
+src RecipeTin Japan | https://japan.recipetineats.com/japanese-potato-salad/
+ok  Amounts and method follow Just One Cookbook (520 g russets simmered about 15 minutes, seasoned hot with 1 tbsp rice vinegar and pepper; 60 g carrot and 1/4 cup corn boiled 5 minutes; 1 egg simmered 11-12 minutes; 90 g salted cucumber; 54 g ham; 4-6 tbsp Kewpie; chilled 30-60 minutes); its 2 tsp Diamond Crystal salt for the water is about 1 tsp table salt; it keeps 3-4 days, so ours says 3
+ok  RecipeTin Japan uses 800 g potatoes with 90 g each salted cucumber, onion and carrot, 50 g ham, 2 boiled eggs, 6 tbsp Kewpie and 2 tsp Dijon, half-mashed the same way; it keeps 2-3 days
+
+# patatas-a-lo-pobre-spanish-poor-man-s-potatoes
+src Simple Vegan Blog | https://simpleveganblog.com/patatas-a-lo-pobre-poor-mans-potatoes
+src Spanish Sabores | https://spanishsabores.com/recipe-poor-mans-potatoes-papas-a-lo-pobre/
+ok  Amounts and method follow Simple Vegan Blog (1 cup extra-virgin olive oil, 2-3 potatoes sliced 3 mm, 1 onion, 1-2 green peppers, 2 garlic cloves crushed in their skins, cooked 15-20 minutes over medium-low, drained on paper towel); our 600 g is its 3 potatoes
+ok  Spanish Sabores cooks 4-6 sliced potatoes in a good amount of olive oil until they start to soften, then adds 2 onions, 2 green peppers and 3 garlic cloves until soft, drains the oil and seasons, the same dish with the vegetables added later
+
+# parmentier-potatoes
+src Effortless Foodie | https://www.effortlessfoodie.com/easy-parmentier-potatoes/
+src Cake 'n Knife | https://www.cakenknife.com/french-parmentier-potatoes/
+ok  Amounts and method follow Effortless Foodie (1 kg potatoes in 2 cm cubes parboiled 4 minutes, 2 tbsp olive oil heated in the tin, 3 garlic cloves, 1 tbsp each rosemary and thyme, 1 tsp sea salt, 1/4 tsp pepper; 20 minutes then 15-20 more after the garlic and herbs at 200°C); it keeps 3 days and freezes 3 months
+ok  Cake 'n Knife agrees: 2 lb russets in 1-1 1/2 inch cubes parboiled about 5 minutes, 3 tbsp hot oil, roasted 20 minutes at 400°F, then 15 more with 4 garlic cloves and 1 tbsp each thyme and rosemary
+
+# scalloped-corn
+src Taste of Home | https://www.tasteofhome.com/recipes/scalloped-corn/print
+src Spend With Pennies | https://www.spendwithpennies.com/scalloped-corn/
+ok  Taste of Home uses 3 eggs, 1 cup milk, 3 tbsp melted butter, 1 tbsp sugar, 1 tbsp onion, 4 cups corn and 3/4 cup crushed saltines (1/2 cup stirred in, 1/4 cup on top) in a 1 1/2-quart dish at 325°F for 55-65 minutes until a knife comes out clean; we follow it, with the 4 cups of corn given as 600 g
+ok  Spend With Pennies makes a richer version (canned whole and creamed corn, 2 eggs, cheddar, more buttered crackers) in a 2-quart dish at 375°F for 45 minutes; we kept Taste of Home's lower oven and longer bake for an evenly set custard. Fridge 3 days and filling made up to 24 hours ahead with the topping added at baking time come from Spend With Pennies
+
+# creamed-pearl-onions
+src Spend With Pennies | https://www.spendwithpennies.com/creamed-pearl-onions/
+src 40 Aprons | https://40aprons.com/creamed-onions/
+ok  Spend With Pennies uses 1 lb pearl onions (fresh simmered 12-15 minutes, frozen 5-7), 2 tbsp each butter and flour, 1/2 cup each chicken broth and cream, a pinch of nutmeg and 4 tbsp Parmesan (3 in the sauce, 1 on top), baked 20-25 minutes at 350°F; we follow it and give vegetable broth first so the dish is vegetarian
+ok  40 Aprons uses the same 1 lb onions, peeled the same way (boiled 2-3 minutes, ice bath, skins pinched off) and simmered about 10 minutes, in a sauce of 3 tbsp each butter and flour with 1 1/2 cups light cream and Parmesan served from the stove; its optional sherry is left out. Make 2 days ahead, fridge 4 days and freezes 2 months come from 40 Aprons
+
+# carrot-souffle
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/gingered-carrot-souffle.html
+src A Spicy Perspective | https://www.aspicyperspective.com/carrot-souffle/
+ok  Once Upon a Chef uses 2 lb carrots boiled 10-15 minutes, 1/2 cup butter, 1 1/4 tsp salt, 1/4 cup milk, 1/2 cup brown sugar, 1/3 cup bread crumbs, 1 tsp baking powder, 1 1/4 tsp fresh ginger, 1/2 tsp cinnamon and 5 eggs in a 2-quart dish, 350°F for 50-60 minutes; assembling a day ahead is from its Q&A
+ok  A Spicy Perspective uses the same 2 lb carrots and 1/2 cup butter with 1/2 cup sugar, 4 eggs, 5 tbsp flour and 2 tsp baking powder in a 9-inch square dish, 350°F for 45-50 minutes until puffy and golden; leftovers keep 2-3 days
+fix Once Upon a Chef takes it out while the centre still jiggles; we bake until the centre is set and reaches 74°C, Health Canada's temperature for egg dishes, since neither source gives one
+
+# cornbread-dressing
+src Dinner at the Zoo | https://www.dinneratthezoo.com/southern-cornbread-dressing
+src Add a Pinch | https://addapinch.com/southern-cornbread-dressing/
+ok  Dinner at the Zoo uses a 9-inch square cornbread, 5 slices stale bread, 10 tbsp butter (4 for the onion and celery, 6 melted into the broth), 1 large onion, 1 cup celery, 3 1/2 cups broth, 5 eggs, 1 tbsp fresh sage and 2 tbsp parsley in a 9 x 13 pan, 350°F for 45 minutes; it says salt and pepper to taste, so we give a modest 1/2 tsp each because broth is salty
+ok  Add a Pinch makes two 9 x 13 pans from a full cornbread, 3 biscuits, 3 eggs, 4 cups cream of chicken soup and 6 cups stock at 350°F for 30-45 minutes until set; it supports making ahead (up to 2 days unbaked). Freezes 2 months is from Dinner at the Zoo; Add a Pinch keeps leftovers up to a week, we say 4 days
+fix Baked until the centre reaches 74°C, Health Canada's temperature for stuffing and egg dishes, since neither source gives one
+
+# yellow-squash-casserole
+src Well Plated | https://www.wellplated.com/squash-casserole/
+src Southern Bite | https://southernbite.com/squash-casserole/
+ok  Well Plated uses 3 lb yellow squash cooked with 1 onion in 2 tbsp butter about 10 minutes and drained, 2 eggs, 1/2 cup Greek yogurt, 2/3 cup milk, 2/3 cup cheddar and 1/3 cup Swiss, and a sleeve of Ritz with 2 tbsp butter, 350°F for 30-35 minutes; fridge 3 days, freezer 3 months
+ok  Southern Bite uses 2 lb squash cooked in bacon fat, 2 eggs, 8 oz sour cream, 1 1/2 cups cheddar and a sleeve of Ritz with 3 tbsp butter in a 9 x 13, 350°F for 35-40 minutes until browned and bubbly; holding the cracker topping until baking when made ahead is its tip
+fix Well Plated takes it out while the centre is still slightly loose; we bake until set at 74°C, Health Canada's temperature for egg dishes
+
+# parsnip-puree
+src Seasons and Suppers | https://www.seasonsandsuppers.ca/parsnip-puree
+src Food Network | https://www.foodnetwork.com/recipes/tyler-florence/parsnip-puree-recipe2-1942889
+ok  Seasons and Suppers cooks 1 lb parsnips with 1 cup broth, 6 tbsp butter and 1 tsp salt, covered, 15-20 minutes, then purées (2-3 servings); we doubled it for 6 but start with 1 1/2 tsp salt instead of 2 because broth varies, and say to taste; 24 hours ahead, fridge 2-3 days and freezes 3 months are from this source
+ok  Tyler Florence's Food Network version simmers 1 lb parsnips 12-15 minutes in 1/2 cup each milk and cream with garlic and herbs, then purées with 1/2 cup butter, so the same cooking time and a similar amount of butter
+
+# cheesy-hash-brown-casserole-funeral-potatoes
+src Spend With Pennies | https://www.spendwithpennies.com/funeral-potatoes/
+src Brown Eyed Baker | https://www.browneyedbaker.com/cheesy-potato-cornflake-casserole/
+ok  Spend With Pennies uses a 32 oz bag of thawed diced hash browns, 1/2 onion cooked in 4 tbsp butter, 1 1/2 cups sour cream, 2 cans (10.5 oz) cream of chicken soup, 2 1/2 cups cheddar (2 in, 1/2 on top) and 1 1/2 cups corn flakes with 4 tbsp melted butter, 350°F for 40-45 minutes; fridge 4 days, freezes 3 months unbaked without topping. We use two Canadian 284 ml cans and 900 g of hash browns
+ok  Brown Eyed Baker uses the same 32 oz hash browns (from frozen), 21.5 oz soup, 3 cups cheddar, 1 cup sour cream and 2 1/2 cups corn flakes with 1/2 cup butter at 350°F, baking 1 hour then 20 minutes with the topping because the potatoes go in frozen; making it a day ahead is from this source
+
+# spoon-bread
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/1608-southern-spoon-bread
+src Melissa's Southern Style Kitchen | https://www.melissassouthernstylekitchen.com/spoon-bread/
+ok  America's Test Kitchen uses 3 cups half-and-half, 1 tsp salt, 1 cup fine cornmeal, 2-3 tbsp butter and 3 separated eggs (yolks whisked with 1-2 tsp water, whites beaten stiff) in a 1 1/2-quart soufflé dish, 350°F about 45 minutes until golden and risen above the rim
+ok  Melissa's uses 3 cups milk, 4 tbsp butter, 1 1/2 cups self-rising cornmeal and 4 separated eggs with sugar and cream of tartar in a 10-inch skillet, 350°F about 30 minutes until a toothpick in the centre comes out clean; we use its toothpick test, and fridge 3 days and freezer 2 months come from it
+
+# turnip-puff
+src Kitchen Parade | https://kitchenparade.com/2006/11/turnip-puff.php
+src Taste of Home | https://www.tasteofhome.com/recipes/turnip-puff/print/
+ok  Kitchen Parade uses 3 lb (1300 g) rutabaga or turnips boiled soft and mashed with 2 tbsp butter, 3 tbsp flour, 1 tbsp brown sugar, 2 eggs, 1 tsp baking powder, 1 tsp kosher salt, 1/2 tsp white pepper and nutmeg, topped with 1/2 cup crumbs and 2 tbsp butter, 375°F for 30-40 minutes (about 50 from the fridge); the make-ahead step is from it
+ok  Taste of Home's small 3-serving version (3 cups turnip, 1 egg, 4 1/2 tsp flour, 1 1/2 tsp baking powder, 1/4 tsp salt, a dash of pepper) bakes at 375°F for 30-35 minutes and simmers the cubes 10-15 minutes; our boil is longer because rutabaga is denser. We use 3/4 tsp table salt (between Kitchen Parade's kosher salt and Taste of Home's scaled amount) and 1/4 tsp pepper, since Taste of Home uses only a dash
+fix Taste of Home bakes to 160°F (71°C); we bake to 74°C, Health Canada's temperature for egg dishes
+
+# butternut-squash-gratin
+src Well Seasoned Studio | https://www.wellseasonedstudio.com/butternut-squash-gratin/
+src Brooklyn Supper | https://brooklynsupper.com/butternut-squash-gratin
+ok  Well Seasoned Studio uses 2 lb squash sliced 1/8-1/4 inch, 3 tbsp butter, 2 shallots, 3 garlic cloves, 2 tsp herbs, 1 1/4 tsp salt, cinnamon, pepper and nutmeg, 2 cups cream and 5 oz Gruyère mixed with 3/4 cup crumbs, 375°F for 35-45 minutes; make-ahead, fridge 3 days and freezes 2 months (unbaked) are from it
+ok  Brooklyn Supper uses the same 2 lb squash sliced thin with 1 cup cream steeped with onion, garlic, thyme and bay, Emmentaler and Gruyère, baked covered 30 minutes then uncovered 25-30 minutes at 400°F until deeply browned, so a similar total time
+
+# bread-sauce
+src Taming Twins | https://www.tamingtwins.com/bread-sauce/
+src Nigella Lawson | https://nigella.com/recipes/my-mothers-bread-sauce
+ok  Taming Twins uses 400 ml milk heated with a quartered onion, 3 bay leaves and about 15 peppercorns, steeped 30 minutes and strained, then 75 g panko stirred in for 3-5 minutes and 4-6 tbsp double cream; serves 6, keeps 3 days and freezes 1 month
+ok  Nigella's version (1 litre milk and 800 g stale bread for 10-16) studs the onion with cloves and finishes with butter, cream and plenty of nutmeg; we added her cloves, butter and nutmeg to Taming Twins' amounts
+
+# pickled-beets
+src Taste of Home | https://www.tasteofhome.com/recipes/pickled-beets
+src Belly Full | https://bellyfull.net/refrigerator-pickled-beets/
+ok  Taste of Home simmers 8 medium beets 25-30 minutes, then pours over a brine of 1 cup cider vinegar, 1/2 cup sugar, 1 1/2 tsp each whole cloves and allspice and 1/2 tsp salt boiled 5 minutes, chilled at least 1 hour; these are fridge pickles, not for canning
+ok  Belly Full uses 4 roasted beets with 1 cup cider vinegar plus 1 cup water, 1/3 cup sugar and 1 tsp salt, waiting a couple of days for best flavour; we added 1/2 cup water (between the two) so the brine covers the slices, and use its shorter fridge life of 6 weeks (Taste of Home says 3 months)
+
+# southern-vinegar-coleslaw
+src Taste of Home | https://www.tasteofhome.com/recipes/overnight-coleslaw/
+src The View from Great Island | https://theviewfromgreatisland.com/wprm_print/vinegar-slaw-recipe
+ok  Follows Taste of Home's Southern Vinegar Slaw, halved: 12 cups cabbage, 1 green pepper, 1 sweet onion and 2 carrots with a boiled dressing of 1 cup each sugar and white vinegar, 3/4 cup canola oil, 1 tsp each salt, celery seed and ground mustard, chilled 2 to 3 hours
+ok  The View from Great Island's no-mayo slaw is also cabbage and sweet onion in oil, vinegar and celery seed, but with only 1 tsp sugar for a whole head; Taste of Home's halved amount would be 1/2 cup sugar, so we use the middle, 1/3 cup
+ok  Taste of Home says leftovers keep 3 to 4 days; we say 3, inside Health Canada's 4-day limit for vegetables in oil
+
+# broccoli-slaw
+src A Couple Cooks | https://www.acouplecooks.com/broccoli-slaw/
+src Inspired Taste | https://inspiredtaste.net/46373/broccoli-slaw
+ok  Follows A Couple Cooks: 1 1/2 lb broccoli and 2 carrots in 1/2 cup mayonnaise, 2 tbsp each cider vinegar and sugar or maple syrup, 1/2 tsp each dried dill and celery seed, 1 tsp kosher salt, optional sunflower seeds and cranberries, chilled 1 to 2 hours, serves 8
+ok  Inspired Taste dresses 1 lb broccoli with 1 cup mayonnaise, 2 tbsp cider vinegar and 2 tbsp Dijon, so ours is the lighter of the two; both serve it right away or after about an hour's chill
+ok  Storage: A Couple Cooks says 2 to 3 days, Inspired Taste up to 5; we say 3
+fix Added Health Canada's 2-hour limit (1 hour in the heat) for leaving it out at a cookout, since neither source gives one
+
+# grilled-potato-foil-packets
+src Spend With Pennies | https://www.spendwithpennies.com/grilled-potato-packets/
+src Dinner at the Zoo | https://www.dinneratthezoo.com/grilled-potatoes-in-foil/
+ok  Follows Spend With Pennies: 3 lb potatoes sliced 1/4 inch, a small onion, 3 tbsp butter, salt and pepper in greased foil packets, grilled over medium about 30 minutes until soft (or 375°F oven about 40 minutes)
+ok  Dinner at the Zoo grills buttered potato packets over medium 25 to 30 minutes until tender, matching; it uses 1 1/2 lb for 4 where Spend With Pennies uses 3 lb for 4, so our 3 lb (1.4 kg) serves 6. Leftovers keep 2 days per Dinner at the Zoo
+
+# grilled-zucchini-with-lemon-and-parmesan
+src Well Plated | https://www.wellplated.com/grilled-zucchini/
+src The Mediterranean Dish | https://www.themediterraneandish.com/grilled-zucchini-recipe/
+ok  Follows Well Plated: 4 medium zucchini quartered into spears, 1 tbsp oil, 1 tsp Italian seasoning, 1 tsp kosher salt, 1/2 tsp pepper, high heat 400 to 450°F, about 4 minutes cut side then 5 minutes skin side, lemon and 2 tbsp Parmesan
+ok  The Mediterranean Dish grills spears over medium-high about 4 minutes flesh side and 4 to 5 minutes skin side, then a couple more on the other side, with lemon to finish, matching our times
+ok  Storage: Well Plated says 3 days, The Mediterranean Dish 4; we say 3, inside Health Canada's 4-day limit for vegetables in oil
+
+# grilled-romaine-with-lemon-dijon-dressing
+src Spend With Pennies | https://www.spendwithpennies.com/grilled-romaine/
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/grilled-romaine-lettuce/
+ok  Follows Spend With Pennies: 2 romaine hearts halved, oil spray, salt and pepper, high heat 2 to 3 minutes cut side down with a grilled lemon; dressing of 1/4 cup vegetable oil, 3 tbsp lemon juice, 1 1/2 tbsp Dijon, 2 tsp honey and 1 garlic clove, with 1/4 cup Parmesan and 1/2 cup croutons
+ok  Feel Good Foodie also grills halved hearts over high heat, cut side down about 2 minutes until lightly browned, with an olive oil, lemon and Dijon coating and Parmesan; both say serve right away. We brush with 1 tbsp olive oil in place of the spray
+
+# grilled-mushroom-skewers
+src Natasha's Kitchen | https://natashaskitchen.com/grilled-mushrooms-on-skewers/
+src Closet Cooking | https://www.closetcooking.com/balsamic-garlic-grilled-mushroom-skewers
+ok  Follows Natasha's Kitchen: 1 lb baby bellas halved, blended marinade of 1/4 cup each olive oil and lemon juice, parsley, 1 tsp each sugar and salt, 1/4 tsp each pepper and cayenne, 1 to 2 garlic cloves and 1 tbsp balsamic, refrigerated 30 to 45 minutes, grilled at about 300°F about 3 minutes per side until soft
+ok  Closet Cooking marinates mushrooms in balsamic, soy, garlic and thyme for 30 minutes and grills them 2 to 3 minutes per side until just tender with light char, close to our times
+fix Neither source gives storage; we say 3 days, inside Health Canada's 4-day limit for vegetables in oil
+
+# grilled-eggplant-with-garlic-and-herbs
+src Dinner at the Zoo | https://www.dinneratthezoo.com/grilled-eggplant/
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/grilled-eggplant/
+ok  Follows Dinner at the Zoo: 2 large eggplants in 1/2-inch rounds, 5 tbsp oil, 2 tbsp lemon juice, 1 1/4 tsp salt, 1 1/2 tsp each Italian seasoning and garlic, 2 tbsp parsley, marinated in the fridge 20 minutes to 2 hours, grilled medium-high 3 to 4 minutes per side until browned and tender
+ok  Feel Good Foodie also cuts 1/2-inch rounds and grills them over medium-high (about 400°F) 4 to 5 minutes per side until tender, adding the garlic, lemon and herb sauce after grilling, close to our times
+ok  Storage: Dinner at the Zoo says 4 days and Feel Good Foodie a couple of days; we say 3, inside Health Canada's 4-day limit for vegetables in oil
+
+# old-fashioned-cucumber-onion-salad
+src Rachel Cooks | https://www.rachelcooks.com/wprm_print/cucumber-onion-salad
+src Pinch Me, I'm Eating | https://www.pinchmeimeating.com/cucumber-onion-salad/
+ok  Follows Rachel Cooks: 1/2 cup white vinegar, 1/4 cup water, 1 tbsp sugar, 1 1/2 tsp kosher salt, 1/4 tsp pepper, 1 English cucumber, 1/2 red or sweet onion and 2 tbsp dill, chilled 60 minutes, keeps 3 days
+ok  Pinch Me, I'm Eating uses 1/2 cup each vinegar and water, 2 tsp sugar and 1 tsp salt for 1 English cucumber and 1/2 small onion and rests it about an hour, close to ours; it says up to a week, we keep Rachel Cooks' 3 days
+
+# grilled-sweet-potatoes-with-honey-lime-dressing
+src Dinner at the Zoo | https://www.dinneratthezoo.com/grilled-sweet-potatoes
+src Love and Lemons | https://www.loveandlemons.com/grilled-sweet-potatoes
+ok  Follows Dinner at the Zoo: 2 1/2 lb sweet potatoes in 8 wedges each, boiled in salted water 7 to 10 minutes, tossed with 2 tbsp oil, grilled medium-high 3 to 4 minutes per side; dressing of 1/4 cup oil, 3 tbsp lime juice, 2 tsp honey, 1/2 tsp chili powder, 1/4 tsp cumin and 1/4 cup cilantro
+ok  Love and Lemons also boils the sweet potatoes first (whole, 8 to 15 minutes, until just fork-tender) and grills them over medium-high 3 to 5 minutes per side, matching. Leftovers keep 3 days per Dinner at the Zoo, under Health Canada's 4-day limit for vegetables in oil
+
+# grilled-cabbage-wedges
+src Budget Bytes | https://www.budgetbytes.com/grilled-cabbage
+src A Couple Cooks | https://www.acouplecooks.com/grilled-cabbage
+ok  Follows Budget Bytes: 1 head cabbage in 6 wedges, brushed with 3 tbsp olive oil, 1 garlic clove, 1 tsp salt, 1/2 tsp pepper, 1 tsp chili flakes and 2 tbsp Parmesan, grilled at 400°F 5 to 6 minutes per side without moving, optional balsamic glaze and parsley
+ok  A Couple Cooks grills oiled, salted wedges over medium-high (375 to 450°F) 5 to 6 minutes per side until softened with charred edges and finishes with a balsamic drizzle, matching
+fix Neither source gives storage; we say 3 days, inside Health Canada's 4-day limit for vegetables in oil
+
+# dill-pickle-pasta-salad
+src Rachel Cooks | https://www.rachelcooks.com/dill-pickle-pasta-salad/
+src A Couple Cooks | https://www.acouplecooks.com/dill-pickle-pasta-salad/
+ok  Follows Rachel Cooks: 8 oz rotini, 1 cup pickles, 3/4 cup diced cheddar (4 oz), 1/2 cup red onion, 2 celery stalks, 1/4 cup dill; dressing of 1/2 cup mayonnaise, 1/4 cup sour cream or Greek yogurt, 2 tbsp pickle juice and 1/2 tsp garlic powder; chilled at least 30 minutes, keeps up to 4 days
+ok  A Couple Cooks uses the same 8 oz pasta, 1 cup pickles, 1/2 cup mayonnaise, 1/4 cup yogurt or sour cream and 1/2 tsp garlic powder with 1 tbsp pickle juice, swapping cucumber and feta for celery and cheddar; it says 3 to 4 days, and we say 3
+fix Added Health Canada's 2-hour limit (1 hour in the heat) for leaving it out at a cookout, since neither source gives one
+
+# grilled-okra
+src Budget Bytes | https://www.budgetbytes.com/grilled-okra/
+src A Couple Cooks | https://www.acouplecooks.com/grilled-okra/
+ok  Follows Budget Bytes: 1 lb okra soaked 30 minutes in 1/2 cup white vinegar, rinsed and dried, tossed with 1 tbsp oil, 1 tsp each salt and pepper, 1/4 tsp each smoked paprika and garlic powder, grilled 5 to 6 minutes per side until charred and softened, keeps 3 days
+ok  A Couple Cooks grills 12 oz okra tossed in 1 1/2 tbsp oil over medium-high (375 to 450°F) 4 to 5 minutes per side until lightly charred and tender, finished with salt and lemon, close to ours; we take its medium-high heat and lemon wedges since Budget Bytes gives no grill temperature
+
+# chilled-cucumber-yogurt-soup
+src Saveur | https://www.saveur.com/article/Recipes/Cold-Cucumber-Yogurt-Soup
+src delicious. magazine | https://www.deliciousmagazine.co.uk/recipes/chilled-cucumber-and-yogurt-soup/
+ok  Saveur is the base: 1 lb (450 g) peeled, seeded cucumbers blended with 1 1/4 cups Greek yogurt, 1/4 cup lemon juice, 1/4 cup mint, 2 tbsp chives, 2 tbsp olive oil and 1/4 tsp salt, serves 4; we left out its frozen lemon-mint ice cubes
+ok  delicious. blends 2 cucumbers with 500 g Greek yogurt, the juice of 1/2 lemon, mint, a garlic clove and about 250 ml water, then chills it; we took the optional garlic and a little water from it, and used 3 tbsp lemon juice as the middle of the two
+ok  Neither page gives a storage time; we list 2 days for a fresh yogurt soup
+
+# curried-sweet-potato-soup
+src Blue Jean Chef | https://bluejeanchef.com/recipes/sweet-potato-soup/
+src Love and Lemons | https://www.loveandlemons.com/?p=6713
+ok  Blue Jean Chef is the base: 2 tbsp butter and 1 tbsp oil, 1/2 onion cooked 5 to 7 minutes, 5 to 6 sweet potatoes cooked 6 to 8 minutes with 1 tbsp curry powder, 4 cups stock simmered 20 minutes, 3/4 cup orange juice, puréed, 1/2 tsp salt, sour cream and parsley, serves 6; we weighed the sweet potatoes as 1.2 kg (about 5 medium)
+ok  Love and Lemons uses the same 1 tbsp curry powder with 2 sweet potatoes in coconut milk and 2 to 4 cups broth, simmered 20 to 30 minutes, which agrees with our spice level and simmer time
+ok  Neither page gives storage; we list 4 days in the fridge and 3 months frozen as for other puréed vegetable soups, freezing it without the sour cream
+
+# zucchini-basil-soup
+src The Little Epicurean | https://www.thelittleepicurean.com/zucchini-basil-soup/
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/zucchini-and-basil-soup-5196701.amp
+ok  The Little Epicurean is the base: 2 lb (900 g) zucchini, 1 cup onion, 3 garlic cloves, 3 tbsp olive oil, 3 1/2 cups water simmered 10 to 15 minutes, 1/2 cup packed basil blended in, serves 4, warm or chilled; we skipped its blanched-skin garnish
+ok  Food Network uses the same 3 1/2 cups liquid as vegetable broth, cooks the onion 3 to 5 minutes and blends in 1 cup basil; we allow broth, cook the onion about 3 minutes (the base gives only 30 to 45 seconds) and used 3/4 cup basil as the middle
+ok  Neither page gives storage; we list 3 days in the fridge and 3 months frozen as for other puréed vegetable soups

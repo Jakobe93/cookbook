@@ -359,3 +359,17 @@ src Fuss Free Flavours | https://fussfreeflavours.com/mint-sauce/
 src Kitchen Sanctuary | https://www.kitchensanctuary.com/homemade-mint-sauce/
 ok  Fuss Free Flavours chops a handful of mint with 1 1/2 tbsp sugar, adds 3 tbsp boiling water, then 2 tbsp white wine vinegar, and lets it stand about an hour; best the same day. We follow its method
 ok  Kitchen Sanctuary uses about 30 g mint steeped in boiling water, then 2 tsp sugar, 2 tbsp malt vinegar and a pinch of salt, stood 20 to 30 minutes, and says it keeps 2 to 3 days in the fridge; we went between the two on sugar at 1 tbsp and kept its pinch of salt
+
+# peperonata
+src The Mediterranean Dish | https://www.themediterraneandish.com/peperonata-recipe
+src She Loves Biscotti | https://www.shelovesbiscotti.com/italian-bell-pepper-stew-recipe-aka-peperonata/
+ok  Follows The Mediterranean Dish (1/4 cup olive oil, 2 lb / about 6 peppers, 1 onion, 1 fennel bulb, 2 garlic cloves, 1 cup tomato sauce, 1 tbsp capers, 2 tbsp balsamic; about 25 minutes softening then 10 with the sauce, serves 6); She Loves Biscotti also uses 6 peppers and 1 onion for 6 servings, softened covered about 10 minutes then simmered 5 to 10, so the cooking times agree
+ok  She Loves Biscotti adds 3/4 cup red wine; this follows the base recipe, which has no wine
+fix Stored 4 days, not the sources' 5 days to 1 week, since it is cooked vegetables in oil (Health Canada: refrigerate, at most 4 days). She Loves Biscotti says it freezes
+
+# sauteed-rapini-with-garlic-broccoli-rabe
+src Love and Lemons | https://www.loveandlemons.com/broccoli-rabe-recipe/
+src Food Network (Ina Garten) | https://www.foodnetwork.com/recipes/ina-garten/broccoli-rabe-with-garlic-recipe.html
+ok  Method follows Love and Lemons (2-minute blanch in salted water, ice bath, garlic 30 seconds in oil, pepper flakes, sauté 3 to 5 minutes, lemon to finish; 1 bunch with 1 tbsp oil, 2 garlic cloves and 1/4 tsp flakes, serves 4)
+ok  Ina Garten uses 2 bunches for 4 to 5 servings with 1/2 tsp pepper flakes and cooks 5 to 10 minutes until the stems are tender, so the amount is doubled to 2 bunches with oil, garlic and flakes doubled from the base (1/2 tsp flakes matches Ina's)
+ok  Ina cuts the rapini into 5 cm (2 inch) pieces, used here; Love and Lemons says it can be made a day ahead but is best fresh, so keeps 2

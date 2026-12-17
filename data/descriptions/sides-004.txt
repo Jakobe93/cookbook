@@ -115,3 +115,7 @@ tartar-sauce | Creamy, tangy homemade tartar sauce with capers, sweet relish, sh
 italian-salsa-verde | A punchy, uncooked Italian green sauce of parsley, lemon, capers, garlic and olive oil, with a little anchovy for depth. Brightens grilled meat, fish and potatoes.
 
 mint-sauce | The sharp, sweet-sour British sauce of fresh chopped mint, sugar and vinegar that goes with roast lamb. Far brighter than the jarred kind.
+
+peperonata | Sweet bell peppers and fennel stewed slowly in olive oil with tomato, capers and a splash of balsamic until silky. Great next to grilled meat or fish, or spooned onto bread.
+
+sauteed-rapini-with-garlic-broccoli-rabe | Bitter, peppery rapini blanched to tame it, then tossed with golden garlic, chili flakes and a squeeze of lemon. A classic Italian side for sausages, pork or pasta.

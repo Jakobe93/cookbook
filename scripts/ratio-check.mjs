@@ -11,7 +11,7 @@ const KCAL_MAX = { meal: 1300, side: 700, snack: 600, dessert: 900, drink: 700 }
 const out = [];
 // Looked at and fine: soups, pasta salads and bites use less pasta; cornbread's flour is half cornmeal;
 // Beatty's chocolate cake really uses 2 tsp soda; fruit leather dries at a low oven.
-const REVIEWED = new Set(['johnnycakes', 'air-fryer-pasta-chips', 'oven-dried-pineapple-rings', 'sfouf-lebanese-turmeric-cake', 'corn-dog-bites', 'chickpea-noodle-soup', 'taco-pasta-salad', 'sopa-de-fideo', 'spaghetti-pie', 'mac-and-cheese-bites', 'italian-pasta-salad', 'macaroni-salad', 'corn-dog-muffins', 'mini-corn-muffins', 'classic-chocolate-layer-cake', 'black-forest-cake', 'cornbread', 'homemade-fruit-leather',
+const REVIEWED = new Set(['kasha-varnishkes', 'dill-pickle-pasta-salad', 'johnnycakes', 'air-fryer-pasta-chips', 'oven-dried-pineapple-rings', 'sfouf-lebanese-turmeric-cake', 'corn-dog-bites', 'chickpea-noodle-soup', 'taco-pasta-salad', 'sopa-de-fideo', 'spaghetti-pie', 'mac-and-cheese-bites', 'italian-pasta-salad', 'macaroni-salad', 'corn-dog-muffins', 'mini-corn-muffins', 'classic-chocolate-layer-cake', 'black-forest-cake', 'cornbread', 'homemade-fruit-leather',
   // Rich but right: coconut curry with peanuts and potatoes, fried curds, wings, poutine, full sushi rolls, cheesy quesadillas.
   'massaman-beef-curry', 'fried-cheese-curds', 'cheesy-quesadilla-triangles', 'hot-wing-platter', 'homemade-maki-platter', 'poutine-bar',
   // A real milkshake: 1 1/2 cups ice cream and cookies per glass.

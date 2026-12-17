@@ -1,0 +1,58 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# curried-parsnip-soup
+src delicious. magazine | https://www.deliciousmagazine.co.uk/recipes/curried-parsnip-soup/
+src Fuss Free Flavours | https://fussfreeflavours.com/curried-parsnip-soup/
+ok  delicious. is the base: 750 g parsnips, 2 tbsp oil, 1 large onion fried 7 to 8 minutes, 2 garlic cloves, 1 tsp coriander, 1/4 tsp turmeric, 1 1/2 tsp ginger, 1/2 tsp chilli powder, 2 bay leaves and 1.3 litres stock simmered 30 minutes, serves 6; we left out its baked parsnip crisps and put their 1/4 tsp cumin into the soup
+ok  UK chilli powder is plain ground chilli, not the Canadian chili powder blend, so we used cayenne at half the amount (1/4 tsp) plus a pinch to serve
+ok  Fuss Free Flavours also uses 750 g parsnips (roasted with 3 tsp curry powder) and finishes with 3 tbsp cream, which we made optional; both say 6 months frozen and 3 to 4 days chilled; we list 4 days and 3 months frozen, without the cream
+
+# watercress-and-potato-soup
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/watercress-and-potato-soup-4697782.amp
+src Fuss Free Flavours | https://fussfreeflavours.com/watercress-soup/
+ok  Food Network is the base: 2 tbsp butter, 1 cup shallot cooked 3 to 5 minutes, 1 cup peeled potato, 1 garlic clove, thyme, 1/2 tsp salt, 3 1/2 cups chicken broth simmered 15 minutes, 1 cup packed watercress, 1/4 to 1/2 cup cream, almonds and chives, serves 4 to 6; we used vegetable broth (Fuss Free allows either)
+ok  Fuss Free Flavours uses 200 g potato and 150 g watercress, wilted off the heat to keep it green; we used its 200 g potato, 100 g watercress as the middle, and cooked it only 2 to 3 minutes instead of Food Network's 5
+ok  Storage follows Fuss Free Flavours: 3 days chilled, 3 months frozen, frozen without the cream
+
+# cream-of-celery-soup
+src The Daring Gourmet | https://www.daringgourmet.com/homemade-cream-celery-soup/
+src Taste of Home | https://www.tasteofhome.com/recipes/cream-of-celery-soup
+ok  The Daring Gourmet is the base: 1/4 cup butter, 1 cup onion, 2 cups finely chopped celery and a garlic clove cooked 5 to 7 minutes, 1/3 cup flour, 1 1/2 cups each chicken broth and whole milk, 1 tsp salt, 1/2 tsp sugar, simmered uncovered 15 minutes, serves 4
+ok  Taste of Home thickens its celery soup the same way with 1/2 cup flour for about 4 1/3 cups liquid (close to our ratio) and boils it 2 minutes; it says dairy soups separate when frozen, so we left freezing out although The Daring Gourmet freezes it
+ok  Keeps 3 days, inside both pages' 2 to 4 days
+
+# cucumber-avocado-salad
+src Natasha's Kitchen | https://natashaskitchen.com/avocado-cucumber-salad-recipe/
+src Spend With Pennies | https://www.spendwithpennies.com/cucumber-avocado-salad/
+ok  Natasha's Kitchen is the base: 2 English cucumbers, 1 large avocado, 1/3 cup green onion, 2 tbsp each lime juice and olive oil, 3/4 tsp table salt and 1/8 tsp pepper, serves 4; it says to salt just before serving so the cucumbers do not go watery
+ok  Spend With Pennies uses 1 cucumber and 2 avocados with 2 tbsp lemon juice tossed on the avocado first, red onion and 1/4 cup dill; we added a little of its dill as optional; it says the salad is best within a couple of hours once the avocado is in, so keeps 0
+
+# shaved-brussels-sprout-salad
+src Recipe Runner | https://reciperunner.com/lemon-parmesan-shaved-brussels-sprouts-salad/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/shaved-brussels-sprouts-salad-parmesan-walnuts-lemon-mustard-dressing.html/comment-page-8
+ok  Recipe Runner is the base: 16 oz (450 g) shredded sprouts, 1/2 cup shaved Parmesan, 1/3 cup toasted sliced almonds, zest of 1 lemon, 1/4 cup lemon juice, 1 tbsp each Dijon, honey and olive oil, serves 4; salad and dressing can be made a day ahead and kept apart
+ok  Once Upon a Chef dresses its sprout and kale salad with 1/4 cup lemon juice to 1/2 cup oil and rests it 30 minutes; the base's 1 tbsp oil is very sharp, so we used 3 tbsp as the middle; leftovers keep 3 days per Once Upon a Chef
+
+# wild-rice-salad-with-cranberries-and-apple
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/wild-rice-salad-with-dried-cranberries-apples-orange-vinaigrette.html
+src Taste of Home | https://www.tasteofhome.com/recipes/cranberry-wild-rice-salad/
+ok  Once Upon a Chef is the base: 1 cup wild rice simmered in 4 cups water with 3/4 tsp salt 50 to 60 minutes and drained, dressing of 1/2 tsp orange zest, 1/4 cup orange juice, 1/4 cup oil, 3 tbsp cider vinegar, 2 tbsp honey, 1 tsp Dijon, then 1 cup toasted pecans, 1/2 cup cranberries, 1/2 cup parsley, 2 celery stalks, 1 apple, 1/4 cup pepitas and 2 scallions, serves 6
+ok  Taste of Home uses 4 cups cooked wild rice (about what 1 cup raw makes) with 1/2 cup each dried cranberries and celery, dressed and chilled overnight, so a day ahead works; Once Upon a Chef says it holds about a week, we list 4 days so the apple and nuts stay crisp
+
+# wakame-seaweed-salad
+src Food Network | https://www.foodnetwork.com/recipes/alton-brown/wakame-seaweed-salad-9873525.amp
+src olive magazine | https://www.olivemagazine.com/recipes/quick-and-easy/wakame-seaweed-salad
+ok  Food Network (Alton Brown) is the base: 3/4 cup dried cut wakame soaked about 10 minutes, dressing of 1 1/2 tbsp rice vinegar, 2 tbsp soy, 1 tsp ginger, 1/2 tsp sugar, salt and 1 1/2 tbsp sesame oil, chilled 30 minutes to overnight, then avocado tossed with the last 1 1/2 tsp vinegar, carrot and 4 radishes, serves 4
+ok  Its 3/4 tsp kosher salt is written as 1/2 tsp table salt (table salt is saltier); olive magazine uses 20 g wakame for 2 with sesame oil, soy, rice vinegar and sesame seeds, so we added its sesame seeds; olive keeps the dressed wakame 3 days, but with avocado we list 1
+
+# zucchini-ribbon-salad
+src Well Plated | https://www.wellplated.com/zucchini-salad/
+src Love and Lemons | https://www.loveandlemons.com/zucchini-salad/
+ok  Well Plated is the base: 1 1/2 lb (680 g) zucchini peeled into ribbons, salted with 1/2 tsp and drained 15 minutes, 1/4 cup Parmesan, 1/4 tsp pepper, 2 tbsp chives or basil, 1 tbsp oil, juice of 1 small lemon (2 1/2 tbsp), 1/3 cup toasted almonds, serves 4
+ok  Love and Lemons peels 3 zucchini into ribbons and dresses them with lemon vinaigrette, pine nuts, chives, basil and Parmesan, and says to peel ahead and toss just before serving; Well Plated keeps leftovers 3 days but says it is best right away, so we list 1
+
+# tuscan-white-bean-salad
+src An Oregon Cottage | https://anoregoncottage.com/tuscan-white-bean-salad/
+src Foodie With Family | https://www.foodiewithfamily.com/white-bean-salad
+ok  An Oregon Cottage is the base: 3 to 4 cups white beans (about two 540 ml cans), 1 small onion, 1/2 cup roasted red pepper, 1/2 cup oil-packed dried tomatoes, 1/4 cup basil, 1/4 cup olive oil, 2 tbsp balsamic, 1/4 tsp each salt and pepper, 1/2 cup Parmesan, serves 8; we cut its 1 tbsp (4 cloves) raw garlic to 2 cloves so it does not overpower a side
+ok  Foodie With Family soaks the onion in its vinegar and salt 5 minutes first (we borrowed this) and dresses 2 cans of beans with 1/3 cup each oil and vinegar
+fix Kept to 4 days in the fridge, Health Canada's limit for garlic and vegetables in oil; An Oregon Cottage says a week and Foodie With Family 5 days

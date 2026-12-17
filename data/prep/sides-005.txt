@@ -1,0 +1,122 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+roman-style-braised-artichokes-carciofi-alla-romana | keeps 3
+
+gigantes-plaki-greek-baked-giant-beans | keeps 4 ; freezes 3 ; window 8-24h @1: Soak the beans
+
+briam-greek-roasted-vegetables | keeps 4 ; ahead 1 @1-4: Bake the briam, refrigerate and reheat at 175°C (350°F) about 20 minutes
+
+horta-greek-boiled-greens-with-lemon | keeps 3 ; ahead 2 @1-3: Wash, boil and drain the greens, then refrigerate undressed
+
+italian-marinated-roasted-peppers-peperoni-arrostiti | keeps 4 ; freezes 3 ; window 1-72h @1-4: Roast, peel and marinate the peppers in the fridge
+
+italian-sauteed-escarole-with-raisins-and-pine-nuts | keeps 4
+
+imam-bayildi-turkish-braised-stuffed-eggplant | keeps 4 ; freezes 3 ; ahead 1 @1-6: Make the eggplants and refrigerate
+
+vegetable-tian-tian-provencal | keeps 3
+
+escalivada-catalan-roasted-vegetables | keeps 4 ; ahead 1 @1-6: Make the escalivada and refrigerate
+
+spanakorizo-greek-spinach-rice | keeps 4 ; freezes 2
+
+kasha-varnishkes | keeps 3
+
+tahdig-persian-crispy-rice | keeps 3
+
+baghali-polo-persian-dill-and-fava-bean-rice | keeps 5 ; freezes 3
+
+greek-farro-salad | keeps 3 ; ahead 3 @1: Cook the farro
+
+lemon-barley-salad | keeps 5
+
+wheat-berry-salad-with-cherries-and-walnuts | keeps 3 ; ahead 2 @1-3: Make the salad
+
+lemon-saffron-millet-pilaf | keeps 4
+
+kinoko-gohan-japanese-mushroom-rice | keeps 2 ; freezes 1
+
+curd-rice-thayir-sadam | keeps 2
+
+matar-pulao-indian-pea-pilaf | keeps 3
+
+freekeh-pilaf-with-herbs-and-yogurt | keeps 3
+
+tomato-rice-thakkali-sadam | keeps 3
+
+fondant-potatoes | keeps 2 ; ahead 1 @1-3: Sear and baste the potatoes, then cool and refrigerate
+
+boulangere-potatoes | keeps 3 ; freezes 3
+
+pommes-anna-french-layered-potato-cake | keeps 3 ; ahead 1 @1-4: Bake the cake, chill it in the pan, then reheat in the pan at 180°C (350°F) for 20 to 30 minutes and flip out
+
+aligot-french-cheesy-stretchy-mashed-potatoes | keeps 3
+
+jeera-aloo-indian-cumin-potatoes | keeps 2
+
+aloo-methi-potatoes-with-fenugreek-leaves | keeps 2
+
+syracuse-salt-potatoes | keeps 3
+
+papas-arrugadas-with-mojo-rojo-canarian-wrinkled-potatoes | keeps 3 ; ahead 1 @1: Make the mojo and refrigerate (garlic in oil: keep at most 4 days, never at room temperature)
+
+brunede-kartofler-danish-caramelized-potatoes | keeps 2 ; window 2-24h @1-2: Boil, peel and chill the potatoes
+
+japanese-potato-salad | keeps 3 ; window 1-24h @1-5: Make the salad and chill
+
+patatas-a-lo-pobre-spanish-poor-man-s-potatoes | keeps 2
+
+parmentier-potatoes | keeps 3 ; freezes 3
+
+scalloped-corn | keeps 3 ; ahead 1 @1-2: Mix the corn filling, cover and chill, then add the crumb topping just before baking
+
+creamed-pearl-onions | keeps 4 ; freezes 2 ; ahead 2 @1-3: Make the creamed onions, cover and chill, then bake a few minutes longer from cold
+
+carrot-souffle | keeps 3 ; ahead 1 @1-4: Make the carrot mixture, pour it into the dish, cover and chill, then bake before serving
+
+cornbread-dressing | keeps 4 ; freezes 2 ; ahead 1 @1-3: Assemble the dressing, cover and chill, then bake from cold for about 10 minutes longer
+
+yellow-squash-casserole | keeps 3 ; freezes 3 ; ahead 1 @1-4: Make the squash filling in the dish, cover and chill, then add the buttered crackers just before baking
+
+parsnip-puree | keeps 3 ; freezes 3 ; ahead 1 @1-3: Make the purée, chill, and reheat gently on low heat
+
+cheesy-hash-brown-casserole-funeral-potatoes | keeps 4 ; freezes 3 ; ahead 1 @2-3: Assemble the potatoes without the corn flake topping, cover and chill, then add the topping and bake a little longer
+
+spoon-bread | keeps 3 ; freezes 2
+
+turnip-puff | keeps 3 ; ahead 1 @1-2: Boil and mash the rutabaga, then cover and chill, and bake about 50 minutes from cold
+
+butternut-squash-gratin | keeps 3 ; freezes 2 ; ahead 1 @1-4: Assemble the gratin, cover and chill, then bake from cold for 5 to 10 minutes longer
+
+bread-sauce | keeps 3 ; freezes 1 ; ahead 3 @1-3: Make the sauce, cool and chill, then reheat gently with a splash of milk
+
+pickled-beets | keeps 42 ; window 1-168h @1-4: Make the pickles and chill
+
+southern-vinegar-coleslaw | keeps 3 ; window 2-24h @1-4: Make the slaw and chill
+
+broccoli-slaw | keeps 3 ; ahead 1 @1-2: Prep the vegetables and dressing, stored separately, and toss on the day
+
+grilled-potato-foil-packets | keeps 2
+
+grilled-zucchini-with-lemon-and-parmesan | keeps 3
+
+grilled-romaine-with-lemon-dijon-dressing | keeps 0 ; ahead 1 @1: Make the dressing
+
+grilled-mushroom-skewers | keeps 3 ; window 0.5-1h @3: Marinate the mushrooms in the fridge
+
+grilled-eggplant-with-garlic-and-herbs | keeps 3 ; window 0.3-2h @1-2: Marinate the eggplant in the fridge
+
+old-fashioned-cucumber-onion-salad | keeps 3 ; window 1-24h @1-3: Make the salad and chill
+
+grilled-sweet-potatoes-with-honey-lime-dressing | keeps 3
+
+grilled-cabbage-wedges | keeps 3
+
+dill-pickle-pasta-salad | keeps 3 ; window 0.5-24h @1-4: Make the salad and chill
+
+grilled-okra | keeps 3
+
+chilled-cucumber-yogurt-soup | keeps 2 ; window 1-24h @1-3: Make the soup and chill
+
+curried-sweet-potato-soup | keeps 4 ; freezes 3
+
+zucchini-basil-soup | keeps 3 ; freezes 3
