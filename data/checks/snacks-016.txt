@@ -1,0 +1,19 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# spicy-rosemary-roasted-mixed-nuts
+src Food Network (Marc Murphy) | https://www.foodnetwork.com/recipes/marc-murphy/spiced-rosemary-nuts-3364839.amp
+src Cookie and Kate | https://cookieandkate.com/roasted-party-nuts-recipe/comment-page-1/
+ok  Base (Marc Murphy): 3 cups salted mixed nuts, 2 tbsp melted butter, 2 tbsp chopped rosemary, 2 tbsp brown sugar, 1/2 tsp cayenne, 175°C (350°F) for about 10 minutes.
+ok  Cookie and Kate uses 2 tbsp butter and 1/4 tsp cayenne for 5 1/2 cups of raw nuts and seeds (2 tbsp rosemary, 2 tbsp maple) and roasts raw nuts at 160°C (325°F) for 23-26 minutes, which is why pre-roasted nuts need only 10 minutes. Cayenne is 1/2 tsp in Murphy and about 1/4 tsp per 5 cups in Cookie and Kate; I used 1/4 tsp, and you can add more. Cookie and Kate keeps them sealed for up to 2 months; I wrote 14 days because of the butter.
+
+# fried-moong-dal-namkeen
+src Hebbar's Kitchen | https://hebbarskitchen.com/haldiram-moong-dal-namkeen-recipe/
+src My Ginger Garlic Kitchen | https://www.mygingergarlickitchen.com/moong-dal-namkeen/
+ok  Base (Hebbar's Kitchen): 1 cup moong dal soaked 4-5 hours, dried on a towel 30 minutes, fried in batches, then tossed hot with 1/2 tsp Kashmiri chili, 1/2 tsp chaat masala and 1/4 tsp salt.
+ok  My Ginger Garlic Kitchen soaks 1/2 cup with 1/4 tsp baking soda (so I used 1/2 tsp for 1 cup) for 5-6 hours, dries 30-60 minutes and fries in batches for 7-8 minutes; I used a 5-hour soak and about 7 minutes.
+fix Neither source gives an oil temperature or amount; I added about 160°C (325°F) and 750 ml oil with the never-leave-hot-oil-alone warning. Both say it keeps for months; I wrote 30 days.
+
+# crispy-roasted-quinoa
+src The Mediterranean Dish | https://www.themediterraneandish.com/crispy-quinoa/
+src Fit Men Cook | https://fitmencook.com/recipes/quinoa-crisps/
+ok  Base (The Mediterranean Dish): 1 cup quinoa with 1 1/2 cups water (13-15 min, 10 min steam), 2 cups cooked quinoa tossed with 1 tbsp oil and 1/2 tsp salt, baked at 190°C (375°F) for 25-30 minutes, turning every 10 minutes.
+ok  Fit Men Cook bakes at 175°C (350°F) for 25-35 minutes with 1 cup quinoa and a thin layer, and seasons with garlic powder and smoked paprika (1/2 tsp each per 4 cups cooked, so I used 1/4 tsp each); I kept 190°C. The Mediterranean Dish says a week at room temperature and Fit Men Cook says 3 days; I wrote 3.

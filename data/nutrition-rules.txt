@@ -242,7 +242,7 @@ jasmine rice|basmati rice|long-grain|white rice|^rice$|parboiled rice|instant ri
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 cooked quinoa | 5917
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
-^quinoa | 4495
+^quinoa|sorghum|millet | 4495
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 couscous | 4420
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
@@ -326,7 +326,7 @@ pie crust|pie dough|pie shell|tart shell|pastry dough | 3970 | each=270
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 granola | 1222
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
-rice cereal|crispy rice|crisp rice|rice krispie | 1265
+rice cereal|crispy rice|crisp rice|rice krispie|puffed rice|murmura|kurmura | 1265
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 corn flakes|cornflakes|cornflake crumb|corn flake crumb | 1242
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
@@ -920,7 +920,7 @@ tofu puff | 501799 | each=10
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 french fr | 2505
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
-fava bean | 2023
+fava bean|broad bean | 2023
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 farro | 4441
 puri shell|pani puri|golgappa|papdi | 4112 | each=4

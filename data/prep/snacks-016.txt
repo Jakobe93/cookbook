@@ -1,0 +1,6 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+spicy-rosemary-roasted-mixed-nuts | keeps 14
+
+fried-moong-dal-namkeen | keeps 30 ; window 5-24h @1: Soak the dal
+
+crispy-roasted-quinoa | keeps 3 ; ahead 2 @1-2: Cook and cool the quinoa

@@ -348,3 +348,33 @@ src Mel's Kitchen Cafe | https://www.melskitchencafe.com/cranberry-brie-bites/
 src Well Plated | https://www.wellplated.com/brie-bites/
 ok  24 bites from one sheet, 8 oz brie, about 1 tsp cranberry sauce per bite, 190°C (375°F) for 18 to 20 minutes follow Mel's Kitchen Cafe; store-bought sauce is used instead of her homemade one
 ok  Well Plated makes 48 bites from 2 sheets with the same 8 oz brie (so it is thinner there), freezes the brie first, pricks the pastry, and gives 18 to 20 minutes at the same temperature. Her 3-day fridge make-ahead and 2-month freezer note are used for keeps/freezes; Mel's warns assembled bites get soggy, so make-ahead is held to 1 day. Brie is shown as 225 g (Mel's) not Well Plated's thinner pieces
+
+# crispy-roasted-fava-beans
+src Nutriciously | https://nutriciously.com/roasted-broad-beans
+src Fearless Dining | https://www.fearlessdining.com/roasted-fava-beans-recipe
+ok  Base (Nutriciously): 2 cans fava beans, 3 tbsp lemon juice, 2 tbsp nutritional yeast, 2 tsp each paprika, garlic powder and salt, 1 tsp pepper, 200°C (400°F) for 25 min, coat, then 15 min more; serves 6. Oil-free as in the base.
+ok  Fearless Dining uses fresh shelled favas at 190°C (375°F) for 20-22 min with 1/2 tbsp oil and keeps them 4 days; I kept the canned-bean method and 200°C, and used 4 days (Nutriciously says about 5).
+
+# spiced-popped-sorghum
+src Bob's Red Mill | https://www.bobsredmill.com/recipes/how-to-make/popped-sorghum/
+src Zestful Kitchen | https://zestfulkitchen.com/spiced-sorghum-popcorn/
+ok  Base (Bob's Red Mill): 1/4 cup sorghum per batch in a dry covered pot over medium heat, shake, pour off popped grains when about 2/3 has popped, stop when pops are more than 10 seconds apart. Zestful Kitchen agrees (two 1/4 cup batches, medium-high, about 3 cups popped) and supplies the seasoning amounts as written.
+fix Zestful Kitchen seasons with cooking spray, with no amount; I replaced it with 1 tsp of oil. Neither source gives a storage time; keeps 2 days is my conservative estimate for a dry popped grain.
+
+# murmura-chivda-spiced-puffed-rice-mix
+src Whisk Affair | https://www.whiskaffair.com/murmura-namkeen-recipe/
+src My Ginger Garlic Kitchen | https://www.mygingergarlickitchen.com/murmura-chivda-recipe-murmura-namkeen/
+ok  Base (Whisk Affair): 2 tbsp oil, 1/4 cup each peanuts and cashews, 20-25 curry leaves, 1/2 tsp each salt, black salt, turmeric and chili, 3 cups puffed rice, 7-8 min on low, then 1/2 tsp amchur and 1 tsp powdered sugar off the heat; makes about 4 cups.
+ok  My Ginger Garlic Kitchen uses 6 cups puffed rice with 4 tbsp oil and 1 cup peanuts (same ratios, plus dals) and a pinch of hing; Whisk Affair gives 1/2 tsp hing, so I used 1/4 tsp. Whisk Affair says 2-3 weeks at room temperature and the other says 1-2 months; I wrote 14 days.
+
+# herbed-gluten-free-oat-crackers
+src Salted Plains | https://saltedplains.com/savory-oat-crackers/
+src The Pretty Bee | https://theprettybee.com/easy-oatmeal-crackers-gluten-free-and-vegan/
+ok  Base (Salted Plains): 3/4 cup each oat flour and brown rice flour, 3/4 tsp salt, 1/4 tsp pepper, 1 tbsp sugar, 1/2 tsp baking powder, 1 tsp dried herbs, 4 tbsp cold vegan butter, 6 tbsp ice water, 200°C (400°F) for 13-15 min, about 45 crackers, keeps 4-5 days.
+ok  The Pretty Bee also uses 200°C (400°F), 13-16 min and 4-5 days of storage, but rolls to 1/8 inch; Salted Plains says 1/16 inch. I rolled to about 2 mm, the middle. Butter (or vegan butter) is both fine; I only tagged Vegetarian since either is allowed. Check the oats are certified gluten-free.
+
+# garlic-and-smoked-paprika-sunflower-seeds
+src A Sweet Alternative | https://www.asweetalternative.com/wprm_print/spiced-sunflower-seeds-recipe
+src Bites of Wellness | https://bitesofwellness.com/spiced-sunflower-seeds/
+ok  Base (A Sweet Alternative): 1 cup raw shelled sunflower seeds, 1 tbsp olive oil, 1/2 tsp each garlic powder, smoked paprika and thyme, 1/4 tsp salt, stirred over medium heat 4-5 minutes, cooled; 8 servings; fridge 7 days.
+ok  Bites of Wellness also uses 1 cup of shelled seeds and 8 servings, roasting them in the oven at 200°C (400°F) for 5 minutes (a sweet maple version); seasoning differs, timing agrees. It stores seeds in a jar for 1-2 weeks, so 7 days is within both.
