@@ -5,7 +5,7 @@ baked-carrot-cheddar-bites | keeps 3 ; freezes 2
 
 chocolate-beet-muffins | keeps 3 ; freezes 3
 
-labneh-balls-in-olive-oil | keeps 7 ; window 48-72h @1: Strain the yogurt in the fridge
+labneh-balls-in-olive-oil | keeps 4 ; window 48-72h @1: Strain the yogurt in the fridge
 
 htipiti-greek-roasted-red-pepper-and-feta-dip | keeps 4 ; ahead 3 @1-2: Make the dip and keep it chilled, drizzle with oil before serving
 

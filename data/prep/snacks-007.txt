@@ -107,7 +107,7 @@ marinated-cheese | keeps 3 ; window 8-48h @1-3: Assemble the cheese and marinate
 
 chinese-tea-eggs | keeps 4 ; window 24-72h @1-5: Cook the eggs and steep them in the fridge
 
-chili-crisp | keeps 30 ; freezes 3 ; ahead 7 @1-5: Make the chili crisp, which tastes best after a day
+chili-crisp | keeps 4 ; freezes 3 ; ahead 7 @1-5: Make the chili crisp, which tastes best after a day
 
 sambal-oelek-indonesian-chili-paste | keeps 14 ; freezes 6 ; ahead 7 @1-3: Make the sambal
 

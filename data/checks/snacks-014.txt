@@ -133,3 +133,105 @@ src Recipes from Italy | https://www.recipesfromitaly.com/gnocco-fritto-recipe/
 src Inside the Rustic Kitchen | https://www.insidetherustickitchen.com/?p=14616
 ok  Follows Recipes from Italy: 350 g flour, 150 ml milk, 30 g fat, 6 g salt, about 4 g yeast, dough rolled about 5 mm and fried at about 180°C (356°F).
 ok  Inside the Rustic Kitchen uses 500 g flour, 250 ml milk, 70 g lard, 1 tsp instant yeast and rolls to 3 mm, frying 1 to 2 minutes per side; we took a middle on milk (160 ml for 350 g flour versus its roughly 175 ml), 1 tsp instant yeast and a rise of 1 to 1 1/2 hours (sources say 1 and 2 hours), used butter in place of lard and 180°C (350°F).
+
+# nam-prik-noom-thai-green-chili-dip
+src Hungry in Thailand | https://hungryinthailand.com/nam-prik-noom/
+src Saveur | https://www.saveur.com/article/Recipes/Green-Chile-Sauce-
+ok  Base is Hungry in Thailand: roast the chilies 8-10 minutes and the garlic and shallots about 5 minutes on a medium-heat dry pan, pound with 1 tsp salt (it uses 11 small Thai chilies, 6 garlic, 8 shallots; I use 8 larger Anaheim-type chilies, 6 garlic and 6 shallots for a 6-serving dip)
+ok  Saveur's version (4 poblanos, 2 garlic, 2 shallots, plus roasted eggplant, cilantro, 1-2 tsp fish sauce and lime juice, blended to about 1 1/2 cups) confirms the char-and-peel method and a chili-heavy ratio; I left out its fish sauce and extras to keep this the vegan northern-style version
+ok  Neither source gives a fridge life; kept to 3 days since it has no oil or acid to preserve it
+
+# zhoug-yemeni-cilantro-chili-dip
+src The Mediterranean Dish | https://www.themediterraneandish.com/zhoug-spicy-cilantro-pesto-recipe
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/zhug/
+ok  Base is The Mediterranean Dish: 6 jalapeños, 2 garlic, 1 packed cup cilantro, 1/2 cup parsley, 1/2 tsp each cumin, coriander and cardamom, 1/2 cup olive oil and the juice of 1 lemon, pulsed to a paste
+ok  Chili Pepper Madness uses 1 cup each of cilantro and parsley, 4 garlic and about 1 tsp salt, with 1/2 cup oil and 1 lemon; I took the middle on parsley (3/4 cup), garlic (3) and salt (1/2 tsp)
+fix Fridge life cut to 5 days. The Mediterranean Dish says 2 weeks and Chili Pepper Madness says 5-7 days in the text and "a couple weeks" on the card; raw garlic in oil is best kept short, so I used the shorter figure. Freezing 3 months is from The Mediterranean Dish
+
+# boondi-raita
+src Veg Recipes of India | https://www.vegrecipesofindia.com/boondi-raita/
+src Swasthi's Recipes | https://indianhealthyrecipes.com/boondi-raita/
+ok  Base is Veg Recipes of India (1 cup yogurt, 1/2 cup boondi soaked 9-12 minutes in warm water, 1/2 tsp roasted cumin, 1/4 tsp chili powder, 1/4-1/2 tsp chaat masala, 1-2 tbsp coriander); everything here is doubled for 4 servings
+ok  Indian Healthy Recipes uses 1 cup yogurt with 1/3 cup boondi, the same 1/2 tsp cumin and 1/4 tsp chili, and only a 5-minute soak for 3/4 cup of boondi; I took 1/2 cup boondi per cup of yogurt and a middle soak of 8 minutes. I left out the optional fennel powder
+ok  Both sources say to serve it chilled or at room temperature and eat it fresh; kept to 1 day because the boondi soften further overnight
+
+# salsa-macha
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/salsa-macha-17121893
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/salsa-macha
+ok  Base is Food Network Kitchen, halved: it uses 1 3/4 cups olive oil, 6 guajillo, 4 ancho, 4 arbol, 8 garlic, 1/4 cup each peanuts and pepitas, 2 tbsp sesame, 1 tbsp brown sugar, 1 tbsp cider vinegar and 1/2 tsp salt (about 2 1/2 cups); same method of toasting chiles 15-30 seconds, garlic 2-3 minutes, then seeds off the heat for 4-5 minutes
+ok  Chili Pepper Madness fries the garlic, peanuts and sesame in the oil about 5 minutes, adds the chopped chiles off the heat, then 1 tsp vinegar and 1/2 tsp salt and pulses, so the vinegar and salt proportions are in line with ours
+fix Fridge life cut to 3 days (freezes 3 months) because both sources keep it as long as 3-4 weeks, or give none, but homemade garlic in oil can grow botulism bacteria if kept; the batch is also halved so it gets used fast. Please check this against Health Canada guidance on garlic-in-oil before the app ships it
+
+# acuka-turkish-walnut-and-red-pepper-dip
+src Give Recipe | https://www.giverecipe.com/acuka-the-walnut-sauce/
+src Sous Chef | https://www.souschef.co.uk/blogs/the-bureau-of-taste/spiced-walnut-and-red-pepper-dip-acuka-recipe
+ok  Base is Give Recipe: 200 g walnuts, 75 g each tomato and pepper paste, 2 garlic, 1 tsp each cumin, pul biber and oregano, 1/4 tsp black pepper, 60 ml olive oil, with extra oil to drizzle, walnuts chopped chunky and stirred in last
+ok  Sous Chef uses the same 200 g walnuts but only 3 tbsp of each paste (about 50 g), 3 garlic, 1/2 tsp each cumin and oregano and 6 tbsp oil; I took the middle on the pastes (60 g), cumin (3/4 tsp) and oil (90 ml in total, split 60 ml mixed in and 30 ml drizzled), and kept the reserved walnuts for the top from Sous Chef
+fix Fridge life set to 5 days: Give Recipe says up to 2 weeks and Sous Chef says 4-5 days, so I used the shorter one. This is close to the existing Muhammara in the app but the base is tomato and pepper paste with no breadcrumbs or pomegranate molasses; delete it if you think it is too close
+
+# bessara-moroccan-fava-bean-dip
+src Taste of Maroc | https://tasteofmaroc.com/bessara-fava-bean-dip-or-soup/
+src UCHealth Today | https://www.uchealth.org/today/legumes-recipes-bessara-moroccan-dried-fava-bean-dip-or-soup/
+ok  Base is Taste of Maroc: 12 oz (340 g) dried split fava beans soaked 8 hours, simmered about 1 hour in 6 1/2 cups water with 1/3 cup olive oil, 6-7 garlic cloves, 2 tsp each paprika and cumin and 1 1/2 tsp salt, puréed with the saved liquid, with 1-2 tbsp lemon juice
+ok  UCHealth uses 1 lb whole dried favas, simmered 2 hours or more, with 6 garlic, 1/3 cup oil, 2 tsp each paprika and cumin, 1/2 tsp turmeric, the juice of 2 lemons and 1 tbsp salt; the longer cook is because those are whole beans, so I kept Taste of Maroc's split beans and 1-hour simmer, and used 1 1/2 tbsp lemon juice. I left out the turmeric and the 3 tbsp salt in the soak
+ok  Neither source gives storage; kept to 4 days in the fridge, and reheat until steaming hot
+
+# everything-bagel-cheese-ball
+src Fifteen Spatulas | https://www.fifteenspatulas.com/everything-bagel-cheese-ball-recipe/
+src Will Cook for Smiles | https://www.willcookforsmiles.com/everything-bagel-cheese-ball
+ok  Base is Fifteen Spatulas: 8 oz white cheddar, 8 oz cream cheese, 1/4 cup chives, 1/4 tsp each chipotle and cayenne, rolled in 2 tbsp everything bagel seasoning, chilled 1 hour, and can be made up to 3 days ahead with the coating added at serving
+ok  Will Cook for Smiles uses a softer ball (16 oz cream cheese, 1/2 cup sour cream, 4 oz cheddar, 2 oz Parmesan) with 4 tbsp seasoning mixed in and extra for coating, chilled at least 2 hours; I kept the firmer Fifteen Spatulas mix and used 3 tbsp for the coating, between the two, so the ball is fully covered. Fifteen Spatulas gives no fridge life beyond 3 days ahead, so I set 4 days in total
+
+# baked-pesto-and-sun-dried-tomato-dip
+src The Cozy Plum | https://thecozyplum.com/wprm_print/pesto-and-sun-dried-tomato-dip
+src Mr. Food | https://www.mrfood.com/Appetizers/Baked-Tomato-Pesto-Dip
+ok  Base is The Cozy Plum: 8 oz cream cheese mixed with a jar of pesto, 1/2 cup mozzarella and 1/4 cup Parmesan, topped with blended sun-dried tomatoes, baked at 190°C (375°F) for 20 minutes and served with garlic-rubbed toasted baguette; the pesto jar is about 1/2 cup here
+ok  Mr. Food bakes 2 blocks of cream cheese with 1/2 cup Parmesan, mayonnaise, lemon, 10 sun-dried tomatoes and basil at 175°C (350°F) for 25-30 minutes until heated through; the 190°C for 20 minutes follows the base and lands in the same range. I left out Mr. Food's mayonnaise and walnuts
+
+# namak-pare-crispy-indian-diamond-snacks
+src Swasthi's Recipes | https://indianhealthyrecipes.com/namak-para-recipe-namak-pare-nimki
+src Veg Recipes of India | https://www.vegrecipesofindia.com/namak-paare-recipe
+ok  Swasthi's Recipes is the base: 2 cups atta, 1 tsp ajwain, 1/2 to 3/4 tsp pepper, 3/4 to 1 tsp salt, stiff dough, diamonds fried on medium heat, kept airtight about 2 weeks. Veg Recipes of India uses 2 cups mixed flours, 1 tsp ajwain, 1/2 tsp salt, 3 to 4 mm thick, same stiff dough and 2 week keeping
+fix Oil for the dough is 4 tbsp, between Swasthi's 5 tbsp (atta) and Veg Recipes' 2 tbsp for the same 2 cups of flour. Neither source gives an oil temperature, so frying is set at 160°C (320°F) with the dough-piece test, which keeps the inside cooking through; I added a 30 minute rest from Veg Recipes of India and skipped the baking soda and cumin
+
+# khari-biscuits-indian-puff-pastry-biscuits
+src Indiaphile | https://indiaphile.info/khari-biscuit
+src Herbivore Cucina | https://herbivorecucina.com/khari-biscuits/
+ok  Indiaphile is the base: one puff pastry sheet, spices pressed in with a rolling pin, cut into 2 x 1/2 inch rectangles, baked at 400°F about 15 minutes until golden and flaky. Herbivore Cucina also bakes at 400°F for 12 to 15 minutes, brushes with butter and says airtight storage keeps them about a week
+fix Neither source gives spice amounts (Indiaphile says "roughly ground cumin", Herbivore Cucina "a handful"), so 1 tsp cumin and 1/4 tsp pepper for one sheet is my own amount. Shelf life set to 5 days, shorter than Herbivore Cucina's week, because puff pastry softens. Tarla Dalal's from-scratch version has no printed ingredient amounts, so it was not used
+
+# benne-wafers-charleston-sesame-wafers
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/benne-wafers-9843886.amp
+src Pinch Me I'm Eating | https://www.pinchmeimeating.com/benne-wafers/
+ok  Food Network Kitchen is the base: 1/2 cup sesame seeds, 1 1/4 cups brown sugar, 1 stick butter, 1 egg, 1 cup flour, 1/4 tsp each baking powder and salt, 350°F for 8 to 10 minutes, about 48 wafers. Pinch Me I'm Eating also bakes at 350°F for 7 to 9 minutes, with the same flour to sugar ratio, and says they keep at least a week airtight
+fix I toast the seeds in a skillet (Pinch Me's method) instead of the oven for 8 to 10 minutes, which is quicker. A third recipe (She Wears Many Hats) lists only 1/2 cup flour for 1 cup sugar, well below both of these, so I did not use its amounts
+
+# spiced-bar-nuts-with-rosemary
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/union-square-cafe-bar-nuts.html
+src RecipeTin Eats | https://www.recipetineats.com/nigellas-bar-nuts/
+ok  Once Upon a Chef is the base: 2 1/2 cups mixed nuts, 2 tbsp rosemary, 1/2 tsp cayenne, 2 tsp dark brown sugar, 1 tsp kosher salt, 1 tbsp butter, 350°F, kept airtight 5 days or frozen 3 months. RecipeTin Eats uses about the same proportions per 500 g of nuts (2 tbsp butter, 1 tbsp sugar, 1/2 tsp cayenne), 180°C for 10 minutes with a toss halfway
+fix Once Upon a Chef toasts for about 5 minutes (or 10 for raw nuts) while RecipeTin Eats toasts 10 minutes; I use 10 minutes with a stir since the nuts are listed raw. RecipeTin Eats says its nuts last weeks, but I kept the 5 days from the base recipe
+
+# almond-flour-crackers
+src Mama Knows Gluten Free | https://www.mamaknowsglutenfree.com/almond-flour-crackers/
+src Minimalist Baker | https://minimalistbaker.com/almond-flour-crackers-1-bowl/
+ok  Mama Knows Gluten Free is the base: 1 cup (112 g) almond flour, 1 tbsp ground flax, 1/2 tsp salt, 2 tbsp water, 1 tbsp olive oil, rolled to 1/8 inch, 350°F for 12 to 15 minutes, about 24 crackers; keeps a week and freezes 2 months. Minimalist Baker uses 3/4 cup almond flour plus 2/3 cup tapioca starch, 325°F for 17 to 22 minutes, rolled thinner at 1/16 inch, and keeps 5 days at room temperature
+fix Minimalist Baker's tapioca starch and thinner roll were not used, as Mama Knows' almond-only dough is the simpler gluten-free version; I used the base recipe's thickness, temperature and time, and cut the squares to about 3 cm myself since the base says only "small"
+
+# besan-sev-crispy-chickpea-flour-noodles
+src Veg Recipes of India | https://www.vegrecipesofindia.com/besan-sev-recipe/
+src Spice Up the Curry | https://www.spiceupthecurry.com/sev-recipe/comment-page-1/
+ok  Veg Recipes of India is the base: 1 cup besan, 1/2 tsp chili powder, pinch of hing, 1/4 tsp ajwain, 1/2 tsp salt, 2 tbsp hot oil, medium heat with a dough-piece test, fried until both sides are golden and bubbling stops. Spice Up the Curry uses 1 cup besan, 1 tbsp hot oil, turmeric and pepper, and fries medium heat with the same test, with storage of 2 to 3 weeks
+fix Water is 1/4 cup, between Veg Recipes of India's 2 tbsp and Spice Up the Curry's 1/3 cup for the same 1 cup of besan, adding it slowly to a soft dough. Neither source gives an oil temperature, so I set 170°C (340°F) using Spice Up the Curry's 1 to 2 second rise test. Shelf life is 14 days, the shorter of the two sources' claims
+
+# methi-thepla-gujarati-fenugreek-flatbread
+src Swasthi's Recipes | https://www.indianhealthyrecipes.com/methi-thepla-recipe/
+src Veg Recipes of India | https://www.vegrecipesofindia.com/methi-thepla-gujarati-methi-thepla
+ok  Swasthi's Recipes is the base: 1 1/2 cups atta, 3 to 4 tbsp besan, 1 to 1 1/4 cups chopped methi, 4 tbsp curd, 1 tbsp oil in the dough, 20 minute rest, 8 portions rolled to about 8 inches, cooked on a medium-high tawa; kept 2 to 3 days in the fridge. Veg Recipes of India uses 1 cup methi, 4 to 5 tbsp yogurt, 3/4 tsp salt, 1 tbsp oil in the dough, 7 to 8 inch rounds and says they freeze for up to 1 month
+fix I left out the bajra and jowar millet flours that Veg Recipes of India uses (Swasthi's lists them as optional), and used 3/4 tsp salt from Veg Recipes since Swasthi's 1/2 tsp is for a smaller amount of flour; neither source gives a time per side, so about 1 minute a side is my estimate from their visual cues. This is cooked on a griddle, not baked, and is soft rather than crunchy
+
+# homemade-matzo-crackers
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/homemade-matzo.html
+src Bigger Bolder Baking | https://www.biggerbolderbaking.com/olive-oil-matzah-cracker-recipe/
+ok  Once Upon a Chef is the base: 2 cups flour, 3/4 tsp salt, 1/3 cup olive oil, 1/2 cup water, oven at 500°F, 2 to 4 minutes then flip for 1 to 2 minutes, 12 crackers, kept airtight 2 days. Bigger Bolder Baking uses the same flour, oil and water with 1/2 tsp salt, bakes at 500°F for 2 to 3 minutes then 1 to 2 minutes, and keeps them a week and freezes 3 months
+fix Shelf life is 3 days, between Once Upon a Chef's 2 days and Bigger Bolder Baking's 1 week. These are not kosher for Passover, as both sources say
