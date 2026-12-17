@@ -61,7 +61,7 @@ coconut oil | 420
 sesame oil | 451
 ^ghee | 17
 ^(cold |unsalted |salted |vegan )?butter$|^butter \(|^unsalted butter|^butter or |^butter for |^butter, for | 118
-shortening | 446
+shortening|vegetable suet|suet | 446
 ^lard | 464
 // Eggs and dairy
 quail egg | 125 | each=9

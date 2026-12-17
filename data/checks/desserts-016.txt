@@ -96,3 +96,54 @@ ok  Sift and Simmer (base): 250 ml almond milk, 25 g sugar, 1/2 tsp agar, 1/2 ts
 src Hungry Huy | https://www.hungryhuy.com/che-ba-mau/
 src Cooking Therapy | https://www.cooking-therapy.com/che-ba-mau/
 ok  Hungry Huy (base): 1/2 cup split mung beans soaked overnight and cooked 40 minutes in a rice cooker with 3/4 cup water and 3 tbsp sugar; jelly of 1 tbsp agar, 2 cups water, 3 tbsp sugar and 1/4 tsp pandan extract; canned sweet red beans; 7 oz coconut cream with 2 tbsp sugar, 1/3 tsp salt and 1/2 tsp tapioca starch. Cooking Therapy simmers mung beans just 10 minutes, uses 1 tbsp agar in 2 cups water with 3 tbsp sugar, cooks adzuki from scratch, and 1 can coconut milk with 2 tsp tapioca starch. I simmer on the stove for 20 minutes (between the two) and used 3/4 tsp starch (between 1/2 tsp and 1 tsp per 200 ml). The soak water is included in the 1.5 l water; red beans use a can as in Hungry Huy.
+
+# far-breton-french-prune-custard-cake
+src David Lebovitz | https://www.davidlebovitz.com/wprm_print/far-breton
+src Sunday Baker | https://sundaybaker.co/far-breton/
+ok  Base is David Lebovitz: 22-24 prunes, 500 ml milk, 2 eggs plus 2 yolks, 100 g sugar, 60 g melted butter, 90 g flour, 200°C, 45-50 minutes. Sunday Baker uses 225 g prunes, 480 ml milk, 3 eggs, 100 g sugar, 60 g butter, 90 g flour, 200°C, 35-45 minutes, so I baked 40-45 minutes
+ok  Lebovitz rests the batter at least 4 hours; Sunday Baker does not rest it. I chose a shorter 1-hour rest (longer is fine)
+fix Left out the 80 ml of Armagnac/brandy that both sources soak the prunes in and used hot black tea instead (alcohol-free). Soaked the prunes instead of simmering them. Baked until just set in the middle, which is how both sources judge doneness (this is a baked egg custard)
+
+# irish-barmbrack-tea-fruit-loaf
+src Irish Examiner (Ballymaloe) | https://www.irishexaminer.com/recipe-content/recipe-11041.html
+src Almanac | https://almanac.com/recipe/irish-tea-barmbrack
+ok  Base is Ballymaloe: 330 g mixed dried fruit, 50 g cherries, 300 ml hot tea, 225 g self-raising flour, 175 g brown sugar, 50 g peel, 1 tsp mixed spice, 1 egg, 180°C, about 1 1/2 hours, sugar-water bun wash. Almanac uses 250 g fruit, 300 ml tea, 250 g flour, 200 g sugar, 2 eggs, 180°C, 1 1/2 hours, so the ratios are close
+fix Ballymaloe allows 50 ml Irish whiskey in place of some tea; I used tea only (300 ml, which both sources also allow). Self-raising flour is hard to find in Canada, so I used all-purpose flour with baking powder and a little salt (about 1 tsp baking powder per cup). Scaled the sugar glaze down to what is needed for brushing. Tin size is my choice (Ballymaloe says 450 g tin, which looks too small for this much batter)
+
+# irish-apple-cake-with-custard-sauce
+src Cooking Classy | https://www.cookingclassy.com/irish-apple-cake-custard-sauce/comment-page-3/
+src The View from Great Island | https://theviewfromgreatisland.com/irish-apple-cake/
+ok  Base is Cooking Classy: 3 cups flour, 1 tbsp baking powder, 3/4 cup cold butter, 1 cup plus 2 tbsp sugar, about 1 1/2 lb Granny Smith apples, 3/4 cup milk, 2 eggs, 190°C (375°F), 45-50 minutes; custard of 6 yolks, 1 1/2 cups milk, 1/2 cup sugar. The custard matches The View from Great Island (6 yolks, 1 1/2 cups milk, 6 tbsp sugar)
+ok  The View from Great Island makes a creamed butter cake with sliced apples and oat streusel at 175°C for 50-60 minutes, a different style, so I used it only to check the apple weight (about 450-680 g), custard ratios and that 45-60 minutes is right
+fix Neither source gives a temperature for the custard; I cooked it to 74°C, Health Canada's temperature for egg dishes
+
+# dundee-cake
+src Delicious magazine | https://www.deliciousmagazine.co.uk/recipes/dundee-cake/
+src The Daring Gourmet | https://www.daringgourmet.com/dundee-cake/
+ok  Base is Delicious magazine: 300 g raisins/currants/sultanas, 100 g glace cherries, 150 g butter, 150 g light brown sugar, 3 eggs, 225 g flour, 1 tsp baking powder, 1 tsp nutmeg, 25 g ground almonds, 25 g chopped almonds, 160°C, about 2 hours. The Daring Gourmet uses 3/4 cup butter, 1 cup brown sugar, 3 eggs, 1 1/2 cups flour, 1 tsp baking powder, about 2 1/2 cups dried fruit, 150°C (300°F), 100-120 minutes in a similar-size tin
+fix Delicious soaks the fruit in 6 tbsp whisky and feeds the cake with more; I left out all alcohol (The Daring Gourmet says traditional Dundee cake has none) and used 3 tbsp orange juice. Delicious mentions candied peel in the method but not the ingredient list, so I added about 50 g. Delicious calls for 100 g whole almonds on top; I used 40 g, about 30 almonds, which covers the top. Without the whisky feeding, the keeping time is 1 week at room temperature rather than weeks
+
+# banbury-cakes
+src Little Sugar Snaps | https://www.littlesugarsnaps.com/banbury-cakes/
+src Downton Abbey Cooks | https://downtonabbeycooks.com/banbury-cakes/
+ok  Base is Little Sugar Snaps: 180 g currants, 60 g peel, 30 g brown sugar, 1 tsp nutmeg, 1/2 tsp mixed spice, 30 g melted butter, egg-white and caster-sugar glaze, 200°C (400°F), about 20 minutes, makes 8. It uses homemade quick puff pastry; I used store-bought puff pastry, as Downton Abbey Cooks does
+ok  Downton Abbey Cooks uses 1 cup currants, 1/2 cup peel, 1/2 cup brown sugar, 1/4 cup butter, 232°C (450°F) for 10-15 minutes. I took a middle of the sugar and butter amounts and kept 200°C so the pastry cooks through
+fix Both sources put 15 ml rum or 1 tbsp port/sherry/rum in the filling; I used orange juice instead (alcohol-free). Eight 12 cm circles from a 400 g package is my estimate; I was unsure whether one package gives exactly eight
+
+# jam-roly-poly
+src National Trust | https://nationaltrust.org.uk/discover/food/recipes/cakes-bakes-desserts/jam-roly-poly
+src Baking with Granny | https://bakingwithgranny.co.uk/recipe/jam-roly-poly/
+ok  Base is the National Trust: 275 g self-raising flour, 150 g vegetable suet, 35 g caster sugar, 175 ml water, 175 g jam, loaf tin, covered with foil, 170°C for 30-45 minutes. Baking with Granny uses 250 g flour, 50 g suet plus 50 g fat, 50 g sugar, 150 ml milk, 150 g jam, wrapped in foil at 180°C for 50-60 minutes
+ok  I used the National Trust amounts but baked at 180°C (the temperature Baking with Granny uses) for 40-45 minutes, a middle between the two. I was unsure whether vegetable suet is easy to find in Thunder Bay (British import shelves or online); cold grated butter works but gives a slightly different texture, so I did not use it. Water measured as 175 ml (about 3/4 cup)
+
+# ile-flottante-floating-island
+src Food Network (Rachel Khoo) | https://www.foodnetwork.com/recipes/iles-flottantes-2126390.amp
+src Saveur (Daniel Boulud) | https://www.saveur.com/recipes/ile-flottante/
+ok  Base is Rachel Khoo (Food Network): 500 ml milk, 4 yolks, 80 g sugar, vanilla, chill 4 hours; praline of 75 g sugar and 50 g almonds; meringues poached 2-3 minutes. Saveur uses 2 cups milk, 6 yolks, 1/4 cup sugar and poaches meringues 3-4 minutes, and spins caramel on top, which I left out
+fix Neither source gives a custard temperature; I cooked it to 74°C, Health Canada's temperature for egg dishes. Khoo's 2 egg whites with 45 g icing sugar make very small islands (Saveur uses about 1 white per island); I used 3 whites and 1/2 cup icing sugar for 6 islands. Vanilla extract in place of a pod, and I left out the pepper in Khoo's custard. The custard keeps about 3 days but the assembled dessert is best the same day
+
+# apple-charlotte
+src Sainsbury's Magazine | https://www.sainsburysmagazine.co.uk/recipes/desserts/apple-charlotte-pudding
+src Olive Magazine | https://olivemagazine.com/recipes/family/apple-charlotte
+ok  Base is Sainsbury's Magazine: 550 g cooking apples, 650 g eating apples, 100 g sugar, 2 tbsp cornflour, 300 ml apple juice, 150 g butter, 150 g golden syrup, 350 g thick white bread, 180°C for 25-30 minutes. It is a topped pudding rather than a lined mould
+ok  Olive Magazine lines a 16 cm basin with clarified-butter bread and fills it with about 5 apples puréed; it bakes at a very high heat for about 37 minutes, so I used it only to confirm the apple-to-bread ratio and that the buttered bread should bake to a deep golden colour. The 8 servings is my choice for a 1.8 L dish (Sainsbury's says 6-8)
