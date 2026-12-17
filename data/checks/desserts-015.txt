@@ -286,3 +286,52 @@ src Beaming Baker | https://beamingbaker.com/wprm_print/mango-coconut-popsicles-
 src The New Baguette | https://thenewbaguette.com/coconut-mango-popsicles/print/11764/
 ok  Base is Beaming Baker: 3 cups frozen mango, one 13.66 oz can full-fat coconut milk, 1 tbsp maple syrup, 1/2 cup shredded coconut, frozen 6 to 8 hours, makes 8 to 12 pops depending on the mould
 ok  The New Baguette uses fresh mango (about 2 cups per 2 cans coconut milk), 1/2 cup maple syrup for 2 cans and toasted coconut, and gives no freezing time; I used 2 tbsp maple syrup for a bit more sweetness, a middle between the sources (about 1 tbsp vs 2 tbsp per can). 3 cups frozen mango is about 450 g. Salt pinch is from The New Baguette
+
+# oat-flour-banana-bread
+src The Big Man's World | https://thebigmansworld.com/oat-flour-banana-bread/?load_all_comments=1
+src Detoxinista | https://detoxinista.com/oat-flour-banana-bread
+ok  Base is The Big Man's World: 2 cups oat flour, 2 tsp baking powder, 3 mashed bananas, 1 tsp vanilla, 1/2 cup walnuts, 175-180°C (350°F) in a 9 x 5 pan, 40-45 minutes, and its listed flax-egg swap (2 tbsp ground flax + 6 tbsp water for 2 eggs) so the loaf is vegan; Detoxinista uses 1 3/4 cups oat flour, 3 eggs, 1/4 cup oil, 1 cup coconut sugar, 1 tsp cinnamon and bakes 45-50 minutes
+ok  Where they differ I took the middle: oil 1/3 cup (1/2 cup vs 1/4 cup), sugar 3/4 cup (1/2 cup vs 1 cup), 1 tsp cinnamon from Detoxinista, bake about 45 minutes. Gluten-free only if the oat flour is made from certified gluten-free oats
+
+# aquafaba-chocolate-mousse
+src Alexandra's Kitchen | https://alexandracooks.com/2016/09/23/vegan-chocolate-mousse-aquafaba-almond-milk/comment-page-1/
+src PETA | https://www.peta.org/recipes/easy-chocolate-mousse-aquafaba-vegan/
+ok  Base is Alexandra's Kitchen: 200 ml aquafaba, 1/4 tsp cream of tartar, 1/4 tsp salt, 1/4 cup icing sugar, 200 g dark chocolate melted with 1/3 cup almond milk, folded together and chilled at least 2 hours; serves 8 to 10 in small dishes
+ok  PETA whips about 1 1/2 cups aquafaba with 1 cup sugar, 2 tsp vanilla and 170 g chocolate (no milk), also chilled at least 2 hours, whipping 12-15 minutes like ours. Its much higher sugar is not used; I added 1 tsp vanilla from it, scaled down. Aquafaba mousses contain no egg, so no cooking step is needed. Check the dark chocolate label for no milk
+
+# avocado-brownies
+src Well Plated | https://www.wellplated.com/avocado-brownies/
+src Detoxinista | https://detoxinista.com/avocado-brownies
+src The Big Man's World | https://thebigmansworld.com/avocado-brownies/
+fix Well Plated lists 1 tsp baking soda for only 1/2 cup almond flour (about double the usual limit); Detoxinista uses 1 tsp baking powder with no flour and The Big Man's World uses no leavening at all, so I cut it to 1/2 tsp
+ok  Base is Well Plated: 1 large avocado, 2 eggs, 1/3 cup coconut sugar, 1/4 cup maple syrup, 3 tbsp fat (coconut oil for dairy-free), 1/2 cup + 2 tbsp cocoa, 1/2 cup almond flour, 1/2 cup chips, 8-inch pan at 175°C (350°F) for 25-30 minutes, chill 4 hours; Detoxinista bakes 35-40 minutes at 163°C (325°F) with 1 cup sugar and Big Man's World 22-25 minutes at 180°C (350°F) with 1 1/2 cups sugar, so I kept the lower sugar of the base. Not vegan, since it has eggs. Chocolate chips must be dairy-free to carry the Dairy-free tag
+
+# chocolate-tart-with-walnut-date-crust
+src Walnuts.org (California Walnuts) | https://walnuts.org/recipe/vegan-chocolate-tart-with-walnut-date-crust/?mode=print
+src Chocolate-Covered Katie | https://chocolatecoveredkatie.com/wprm_print/vegan-chocolate-tart
+ok  Base is California Walnuts: 2 cups walnuts, 10 Medjool dates, 2 tbsp cocoa, 2 tbsp water, pinch salt; filling of 1 can coconut milk, 10 oz (about 1 2/3 cups) chocolate chips, 1/4 cup maple syrup, 1 tsp vanilla; chilled at least 4 hours; serves 8
+ok  Chocolate-Covered Katie uses 2 cups nuts, 1 cup dates, 3 tbsp cocoa and 1 cup coconut milk to 1 cup chips (about the same chocolate-to-milk ratio as ours), chilled until firm. I serve 10 slices rather than 8. Chocolate chips must be dairy-free
+
+# vegan-vanilla-pudding
+src It Doesn't Taste Like Chicken | https://itdoesnttastelikechicken.com/easy-vegan-vanilla-pudding/
+src Ela Vegan | https://elavegan.com/wprm_print/recipe/14515
+ok  Base is It Doesn't Taste Like Chicken: 1/2 cup sugar, 1/4 cup cornstarch, pinch of salt, 2 1/2 cups plant milk, 2 tbsp vegan butter, 2 tsp vanilla, whisk 3-5 minutes after it simmers, chill at least 2 hours; serves 4
+ok  Ela Vegan thickens 2 cups of milk with 4 tbsp cornstarch, 1/4 cup sugar and 1 tbsp vanilla, chilled at least 1 hour. I took the middle: 5 tbsp cornstarch, 1/3 cup sugar and 1 tbsp vanilla. Use soy milk (not oat) for the Gluten-free tag
+
+# silken-tofu-chocolate-mousse
+src Nora Cooks | https://www.noracooks.com/tofu-chocolate-mousse/
+src Full of Plants | https://fullofplants.com/silken-tofu-chocolate-mousse/
+ok  Base is Nora Cooks: 12 oz silken tofu, 1 1/2 cups dairy-free chocolate chips (about 255 g) melted and blended with 1/4 cup plant milk, 1/2 cup sugar, 1 tsp vanilla, 1/8 tsp salt, chilled about 1 hour; makes 6
+ok  Full of Plants uses 340 g tofu with only 127 g dark chocolate, 3 tbsp powdered sugar, 2 tbsp cocoa and chills at least 6 hours. The two disagree on chocolate, sugar and chilling, so I took the middle: 200 g chocolate, 1/4 cup sugar, 1 tbsp cocoa, about 3 tbsp milk and at least 2 hours of chilling. Makes 4 generous servings; check that the chocolate has no milk
+
+# avocado-lime-ice-pops
+src Crazy for Crust | https://www.crazyforcrust.com/wprm_print/avocado-popsicles-recipe
+src Apricot Lane Farms | https://www.apricotlanefarms.com/recipe/avocado-and-bearss-lime-popsicles/
+ok  Base is Crazy for Crust: 1 cup water, 1/2 cup sugar, 1 medium avocado, 1/4 cup lime juice, 1 tsp vanilla, blended and frozen at least 4 hours; makes 6 pops. Its tip of serving in tequila is left out (no alcohol)
+ok  Apricot Lane Farms is a different, richer version (2 avocados, 1 cup coconut milk, dates and honey for 7 pops, frozen 12 hours), so it was only used to confirm the avocado-to-lime balance and that avocado pops are frozen until fully solid; amounts follow Crazy for Crust. Unsure whether 1 avocado is enough for 6 pops; use a large one
+
+# coconut-flour-chocolate-chip-cookies
+src Well Plated | https://www.wellplated.com/coconut-flour-cookies/
+src Eating Bird Food | https://www.eatingbirdfood.com/coconut-flour-cookies/
+ok  Base is Well Plated: 1/2 cup peanut butter, 2 tbsp coconut oil, 1/2 cup coconut sugar, 2 eggs, 1 1/2 tsp vanilla, 1/2 tsp baking soda, 1/4 tsp each cinnamon and salt, 1/2 cup coconut flour, 1/2 cup chips; 175°C (350°F), about 7 minutes, makes 16 small cookies
+ok  Eating Bird Food has no peanut butter (1/4 cup coconut oil and 1/4 cup honey instead) and bakes 12-14 minutes for 12 cookies, so the bake times are not directly comparable; I took 8 to 10 minutes for the nut-butter dough and say to look for golden edges. Baking soda is 1/2 tsp per 1/2 cup coconut flour in both. Chips must be dairy-free to carry the Dairy-free tag

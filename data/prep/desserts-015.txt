@@ -90,3 +90,19 @@ chickpea-blondies | keeps 3 ; freezes 3
 vegan-blueberry-crumb-cake | keeps 3 ; freezes 3
 
 mango-coconut-popsicles | keeps 0 ; freezes 3 ; window 6-720h @1-4: Make and freeze the pops
+
+oat-flour-banana-bread | keeps 4 ; freezes 3
+
+aquafaba-chocolate-mousse | keeps 3 ; window 2-48h @1-4: Make the mousse and chill
+
+avocado-brownies | keeps 7 ; freezes 4 ; window 4-72h @1-5: Make the brownies and chill
+
+chocolate-tart-with-walnut-date-crust | keeps 5 ; freezes 2 ; window 4-72h @1-3: Make the tart and chill
+
+vegan-vanilla-pudding | keeps 4 ; window 2-48h @1-3: Make the pudding and chill
+
+silken-tofu-chocolate-mousse | keeps 4 ; window 2-48h @1-3: Make the mousse and chill
+
+avocado-lime-ice-pops | keeps 0 ; freezes 1 ; window 5-720h @1-4: Make and freeze the pops
+
+coconut-flour-chocolate-chip-cookies | keeps 5 ; freezes 3
