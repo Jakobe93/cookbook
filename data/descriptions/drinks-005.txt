@@ -9,3 +9,51 @@ orange-cream-soda | A creamy orange soda in the style of an Italian cream soda, 
 sparkling-lemonade | Fresh lemonade with fizz: a sweet-tart lemon syrup topped up with club soda right in the glass, so every sip is bubbly.
 
 orange-spritzer | Equal parts orange juice and sparkling water over ice. A light, fizzy non-alcoholic drink for brunch or for any table.
+
+cappuccino | The coffee-shop classic at home: a double shot of espresso under hot milk and a thick cap of foam, finished with a dusting of cocoa.
+
+cortado | A small, strong Spanish coffee: a double shot of espresso "cut" with an equal amount of silky steamed milk.
+
+flat-white | Australia's café favourite: a double shot of espresso with velvety, lightly frothed milk and only a thin layer of foam, stronger and smoother than a latte.
+
+honey-lavender-latte | A floral, softly sweet latte made with homemade honey lavender syrup, espresso and frothy steamed milk. The syrup keeps 2 weeks in the fridge.
+
+hazelnut-latte | A nutty, lightly sweet coffee-shop latte: espresso stirred with hazelnut syrup and topped with frothy steamed milk.
+
+espresso-tonic | Bitter, bubbly and refreshing: chilled tonic water over ice with a double shot of espresso floated on top and a twist of citrus.
+
+pineapple-ginger-smoothie | A bright, tangy breakfast smoothie of fresh pineapple, banana and vanilla yogurt with a warm kick of fresh ginger.
+
+coffee-banana-smoothie | Breakfast and your morning coffee in one glass: frozen banana, Greek yogurt and honey blended thick with a shot of instant coffee.
+
+blueberry-muffin-smoothie | A thick purple breakfast smoothie that tastes like a blueberry muffin, with wild blueberries, toasted oats, a spoonful of cookie butter and a hint of lemon and vanilla.
+
+chai-banana-smoothie | A creamy, spiced banana smoothie that tastes like a chai latte, made by blending chai tea leaves right in with frozen banana, yogurt and almond milk.
+
+strawberry-cheesecake-smoothie | Tastes like a slice of strawberry cheesecake through a straw: frozen strawberries, vanilla yogurt and cream cheese blended thick and topped with graham crumbs.
+
+raspberry-smoothie | A frosty, bright pink smoothie of frozen raspberries and banana, made creamy with a little Greek yogurt and just sweet enough with maple syrup.
+
+sekanjabin-persian-mint-vinegar-cooler | Iran's old-fashioned summer cooler: a sweet-sour mint and vinegar syrup stirred into ice water with grated cucumber. Bright, tangy and very refreshing; the syrup is also a classic dip for crisp lettuce leaves.
+
+bandung-malaysian-rose-syrup-milk | Malaysia and Singapore's favourite pink drink: homemade rose syrup stirred into cold water and evaporated milk over ice. Sweet, creamy and floral. The extra syrup keeps for weeks in the fridge.
+
+sujeonggwa-korean-cinnamon-ginger-punch | Korea's festive cinnamon and ginger punch, served ice cold after a holiday meal. Spicy, sweet and warming all at once, with a few pine nuts floating on top.
+
+jamaican-carrot-juice | The creamy carrot drink sold all over Jamaica: fresh carrot juice sweetened with condensed milk and spiced with nutmeg, vanilla and a little ginger. A Sunday and holiday favourite.
+
+chapman-nigerian-party-punch | Nigeria's favourite party drink: orange and lemon-lime sodas with blackcurrant and fresh lime, poured over ice and loaded with cucumber, citrus and mint. Fizzy, fruity and deep ruby red.
+
+masala-soda-indian-spiced-lime-soda | India's street-stall fizz: a tangy, salty-sweet paste of mint, lime, ginger, chaat masala and black salt topped up with ice-cold soda. Spicy, sour and very refreshing on a hot day.
+
+taiwanese-hot-soy-milk-doujiang | Fresh homemade soy milk the way Taiwanese breakfast shops serve it: soaked soybeans blended, simmered and strained into a silky, lightly sweet hot drink. Lovely with a fried cruller for dunking.
+
+lebanese-white-coffee-ahweh-bayda | Lebanon's caffeine-free after-dinner drink: no coffee at all, just boiling water scented with orange blossom water and sweetened to taste. Light, floral and soothing.
+
+sbiten-russian-spiced-honey-drink | Russia's old winter warmer, sold hot on the street long before tea arrived: honey boiled with water, warm spices and bay leaf, darkened with a little caramel. Sweet, spicy and alcohol-free.
+
+butterfly-pea-flower-lemonade | A colour-changing lemonade from Thailand: sweet tea of dried butterfly pea flowers turns from deep blue to violet and pink the moment the lemon juice goes in. Kids love pouring their own.
+
+limonada-de-coco-colombian-coconut-limeade | The frosty coconut limeade served all along Colombia's Caribbean coast: coconut milk, fresh lime and sugar blended with ice into a creamy, tangy slush.
+
+orange-and-lemon-barley-water | An old-fashioned British summer cooler: pearl barley simmered in water, steeped with orange and lemon zest, then finished with the fresh juice and a little honey. Lightly sweet, soft and silky.

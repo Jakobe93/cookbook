@@ -33,3 +33,142 @@ src Honest Cooking | https://honestcooking.com/orange-spritzer-drink-up
 src Shweta in the Kitchen | https://shwetainthekitchen.com/orange-spritzer
 ok  Follows Honest Cooking exactly (2 cups 100% orange juice, 2 cups sparkling water, orange slices, ice, stirred gently and served immediately; 4 servings)
 ok  Shweta in the Kitchen makes a larger party version (4 cups orange juice, 2 cups lemonade, 2 cups lemon-lime soda, 2 to 3 cups sparkling water, 1/2 tsp salt for 8) which confirms that the orange juice to bubbles ratio is about 1 to 1 or a bit juicier; I did not use its extra lemonade or soda
+
+# cappuccino
+src A Couple Cooks | https://www.acouplecooks.com/how-to-make-cappuccino
+src Taste of Home | https://www.tasteofhome.com/recipes/easy-cappuccino/
+ok  Per cup A Couple Cooks uses 2 shots (2 oz) espresso and 1/2 cup whole milk heated to about 150°F and frothed until doubled, aiming for equal thirds; Taste of Home uses 1/3 cup espresso and 1/2 cup milk microwaved about 1 minute and whisked to 1/3 cup foam. We follow A Couple Cooks
+ok  Both pour the hot milk in first and spoon the foam on top, as ours does
+
+# cortado
+src Homegrounds | https://www.homegrounds.co/cortado-recipe/
+src Diethood | https://diethood.com/cortado-coffee/
+ok  Homegrounds pulls a 2 oz double shot per drink and adds 2 oz lightly steamed whole milk (1:1) in a 4-5 oz glass; Diethood makes 2 with 2 tbsp instant espresso powder in 4 oz hot water and 4 oz milk heated very hot but not boiling, then frothed. Both are 2 oz espresso and 2 oz milk per glass, as ours is
+ok  Diethood's instant espresso option is kept as the no-machine method, and its cinnamon topping as an option; its liqueur variation is left out
+
+# flat-white
+src A Couple Cooks | https://www.acouplecooks.com/flat-white
+src The Cookie Rookie | https://www.thecookierookie.com/flat-white/
+ok  A Couple Cooks uses 2 shots (2 oz) espresso and 4 oz milk per drink, heated to about 150°F and frothed lightly, rested 30 seconds to 1 minute and swirled; The Cookie Rookie uses 1 shot and 1/4 cup milk heated until steaming. Both are 1 part espresso to 2 parts milk, as ours is; the optional syrup is The Cookie Rookie's half pump of vanilla or caramel per drink
+
+# honey-lavender-latte
+src Picky Eater Blog | https://pickyeaterblog.com/lavender-latte/
+src The Hungry Bluebird | https://thehungrybluebird.com/honey-lavender-latte/
+ok  Syrup follows Picky Eater Blog (1/2 cup water, 1/4 cup honey, 2 tsp dried culinary lavender, boiled 3 minutes and steeped 1 hour, keeps 2 weeks in the fridge); The Hungry Bluebird uses 1 cup water, 2 tbsp lavender and 1/2 cup each honey and sugar, steeped about an hour, the same strength
+ok  Per latte Picky Eater Blog uses 1 shot, 1 cup milk and 1-2 tbsp syrup; The Hungry Bluebird uses 6 oz strong coffee, 4 oz milk and 2 tbsp syrup. We use a double shot, 3/4 cup milk and 1 1/2 tbsp syrup, between the two
+
+# hazelnut-latte
+src Texanerin Baking | https://www.texanerin.com/wprm_print/hazelnut-latte
+src Whisk Affair | https://www.whiskaffair.com/hazelnut-latte-recipe/
+ok  Per latte Texanerin uses 2 tbsp (1 oz) hazelnut syrup, 1/4 cup espresso and 1/2 cup steamed whole milk, syrup in first; Whisk Affair uses 1 oz syrup, 1 oz espresso and 5 oz frothed hot milk. Ours follows Texanerin
+ok  Both use store-bought hazelnut syrup (Whisk Affair names Monin), so ours does too
+
+# espresso-tonic
+src A Couple Cooks | https://www.acouplecooks.com/espresso-tonic
+src Zestful Kitchen | https://zestfulkitchen.com/espresso-tonic-recipe/
+ok  A Couple Cooks uses a 2 oz double shot, cooled slightly, and 4 oz tonic in an ice-filled 8 oz glass with a lemon or orange wedge; Zestful Kitchen uses 2 oz chilled espresso and 6-8 oz tonic in a tall glass. Ours follows A Couple Cooks
+ok  Both pour the tonic first and the espresso gently on top to stop it foaming over, as ours does
+
+# pineapple-ginger-smoothie
+src Gimme Some Oven | https://www.gimmesomeoven.com/pineapple-ginger-smoothie
+src Little Sugar Snaps | https://www.littlesugarsnaps.com/wprm_print/ginger-and-pineapple-smoothie
+ok  Amounts follow Gimme Some Oven (1 1/2 cups diced fresh pineapple, 1 banana, 1/2 cup vanilla Greek yogurt, 1 tbsp grated ginger, 1/2 cup ice, 1/2 cup pineapple juice or water, about 2 cups); Little Sugar Snaps uses 250 g pineapple and 15 g fresh ginger for 2, with oranges, coconut water and honey in place of the banana and yogurt
+
+# coffee-banana-smoothie
+src Belly Full | https://bellyfull.net/banana-breakfast-smoothie/
+src Well Plated | https://www.wellplated.com/coffee-smoothie/
+ok  Amounts follow Belly Full (3/4 cup milk, 1 1/2 cups plain Greek yogurt, 2 tbsp honey, 2 tsp instant coffee, 2 large frozen bananas, 1/2 cup optional ice for 2); Well Plated makes 1 with a frozen banana and 1/2 cup brewed coffee, sweetened with dates and thickened with oats and nut butter
+
+# blueberry-muffin-smoothie
+src Food Network | https://www.foodnetwork.com/recipes/blueberry-muffin-smoothies-17088434
+src Whole Foods Market | https://www.wholefoodsmarket.com/recipes/blueberry-muffin-smoothie
+ok  Amounts follow Molly Yeh on Food Network (1/4 cup toasted oats, 1 1/2 cups frozen wild blueberries, 2 oz baby spinach, 1 1/2 cups milk, 1/4 cup Greek yogurt, 1/4 cup cookie butter or nut butter, 1-2 tbsp brown sugar, cinnamon, lemon, vanilla and almond extract for 2); we left out her mini-muffin garnish and made the spinach optional
+ok  Whole Foods makes 2 with 1 cup frozen blueberries, 1/2 cup oats soaked 10 minutes, 1/2 tsp cinnamon, vanilla soy milk and orange juice
+
+# chai-banana-smoothie
+src Gimme Some Oven | https://www.gimmesomeoven.com/banana-chai-smoothie/print-recipe/63593/
+src One Lovely Life | https://www.onelovelylife.com/chai-spice-banana-smoothie/
+ok  Amounts follow Gimme Some Oven (2 frozen bananas, 1 cup almond milk, 1/2 cup plain Greek yogurt, 2 tsp dry chai tea from 1-2 bags, 1 tsp vanilla, 1/4 tsp cinnamon, optional 1 tsp maple syrup); One Lovely Life uses 2 frozen bananas and 1-1 1/2 cups almond milk with 1 tsp homemade chai spice and 2 tbsp almond butter
+
+# strawberry-cheesecake-smoothie
+src Lil' Luna | https://lilluna.com/strawberry-cheesecake-smoothie/
+src Budget Bytes | https://www.budgetbytes.com/strawberry-cheesecake-smoothie/
+ok  Amounts follow Lil' Luna (1/2 cup milk, 1/2 cup vanilla yogurt, 1 cup frozen strawberries, 1/2 cup ice, 4 tbsp softened cream cheese, 2 tbsp sugar, graham crumbs on top, for 2); Budget Bytes makes 2 with 1 1/4 cups frozen strawberries, 1 cup milk, a frozen banana and 1/4 cup cottage cheese in place of cream cheese, topped with whipped cream and cookie crumbs
+
+# raspberry-smoothie
+src A Couple Cooks | https://www.acouplecooks.com/raspberry-smoothie
+src Dinner at the Zoo | https://www.dinneratthezoo.com/raspberry-smoothie
+ok  Amounts follow A Couple Cooks (2 cups frozen raspberries, 1 banana, 1/4 cup Greek yogurt, 1/2 cup each water and milk, 1 tbsp maple syrup or honey, 1/2 cup ice, for 2); Dinner at the Zoo makes 2 with 1 1/2 cups frozen raspberries, 1 banana, 3/4 cup vanilla Greek yogurt, 1 1/2 cups apple juice and 1 tbsp honey
+
+# sekanjabin-persian-mint-vinegar-cooler
+src Unicorns in the Kitchen | https://www.unicornsinthekitchen.com/wprm_print/sekanjabin-recipe
+src Piper Cooks | https://www.pipercooks.com/sekanjabin-persian-mint-vinegar-syrup-drink/
+ok  Syrup follows Unicorns in the Kitchen (2 cups each sugar and water boiled 15 minutes, then 1/2 cup white vinegar and 1 cup mint added off the heat, covered and cooled at least 1 hour, strained; 1 to 2 tbsp per large glass of ice water with grated cucumber; keeps a month)
+ok  Piper Cooks uses the same 2 cups sugar, 2 cups water and 1/2 cup vinegar but simmers the vinegar in 20 to 30 minutes, steeps the mint as it cools, and serves 1/4 cup syrup to 1 cup water with cucumber; we use 3 tbsp per cup, between the two, and its shorter 2-week fridge life
+
+# bandung-malaysian-rose-syrup-milk
+src Singaporean Malaysian Recipes | https://singaporeanmalaysianrecipes.com/sirap-bandung-rose-syrup-with-milk/
+src Authentic Food Quest | https://authenticfoodquest.com/bandung-recipe-rose-milk-syrup-drink/
+ok  Follows Singaporean Malaysian Recipes (rose syrup of 250 ml water and 500 g sugar brought to a gentle boil, simmered 5 minutes, coloured red, cooled 10 minutes and finished with 3 tbsp rose water; each drink 75 ml syrup, 150 ml water and 75 ml evaporated milk; the mixed drink keeps 2 days in the fridge)
+ok  Authentic Food Quest pours 2 to 3 tbsp of store-bought rose syrup per glass over ice and tops it with evaporated milk, water and condensed milk; we use 1/4 cup syrup per glass, between the two, and leave out the condensed milk as the base does
+
+# sujeonggwa-korean-cinnamon-ginger-punch
+src Beyond Kimchee | https://www.beyondkimchee.com/korean-cinnamon-ginger-punch-sujeonggwa/
+src My Korean Kitchen | https://mykoreankitchen.com/wprm_print/sujeonggwa-korean-cinnamon-punch
+ok  Follows Beyond Kimchee (70 g cinnamon sticks and 56 g sliced ginger simmered covered in separate pots of 6 cups water for 30 minutes, strained together, sweetened with 1 to 2 cups brown or muscovado sugar, chilled, garnished with pine nuts; serves 12; keeps up to 2 weeks)
+ok  My Korean Kitchen uses the same 70 g cinnamon but 100 g ginger and 22 cups water for 20 servings, simmers each 40 minutes and boils in 2 1/2 cups sugar; our 1 1/2 cups sits in the middle of the base's range, and we say 7 days in the fridge, inside the base's 2 weeks
+
+# jamaican-carrot-juice
+src African Bites | https://www.africanbites.com/wprm_print/jamaican-carrot-juice
+src My Forking Life | https://www.myforkinglife.com/jamaican-style-carrot-juice-recipe/
+ok  Follows African Bites (2 lb carrots blended with 4 cups water, strained and squeezed, then pulsed with 1 can condensed milk, 1/2 tsp nutmeg, 1 tsp vanilla and 1/2 tsp ginger; chilled); its optional rum is left out
+ok  My Forking Life blends 2 lb carrots with 5 cups water, strains, and stirs in a 14 oz can of condensed milk, 1 tsp vanilla and 1/2 tsp nutmeg, keeping it no more than 2 days; we use 4 1/2 cups water, between the two, a 300 ml Canadian can, and its 2-day fridge life
+
+# chapman-nigerian-party-punch
+src Dash of Jazz | https://www.dashofjazz.com/?p=49775
+src Global Table Adventure | https://globaltableadventure.com/recipe/nigerian-chapman-cocktail/
+ok  Follows Dash of Jazz (12 oz each orange soda and lemon-lime soda, 8 oz blackcurrant juice, 2 oz lime juice, cucumber, lemon and mint garnish; serves 6; not made ahead)
+ok  Global Table Adventure mixes equal orange and lemon-lime soda with grenadine or cassis (about 6 tbsp per 2 cups soda) and lime and orange slices, so the equal sodas and citrus garnish match; if you swap grenadine for the blackcurrant juice, use about 1/3 cup
+fix Left out the Angostura bitters both sources add, since aromatic bitters are made with alcohol; the drink is fruity enough without them
+
+# masala-soda-indian-spiced-lime-soda
+src Whisk Affair | https://www.whiskaffair.com/masala-soda-recipe/
+src Hebbars Kitchen | https://hebbarskitchen.com/masala-soda-recipe-masala-nimbu-soda/
+ok  Follows Whisk Affair (1/2 cup mint, 1 tsp ginger, 2 tbsp lime juice, 1/2 cup sugar, 1 tsp roasted cumin, 1 tbsp chaat masala, 1/2 tsp pepper, 2 tsp black salt and 1/2 cup water blended and strained, 4 to 5 tbsp per glass topped with club soda; serves 4; the mixture keeps 4 days in the fridge or 3 months frozen)
+ok  Hebbars Kitchen blends mint, ginger, cumin, chaat masala, sugar, lemon juice and salt into a thicker paste and uses 1 tbsp per glass of chilled soda, served right away, as ours is
+
+# taiwanese-hot-soy-milk-doujiang
+src The Woks of Life | https://thewoksoflife.com/how-to-make-soy-milk/
+src Rasa Malaysia | https://rasamalaysia.com/?p=19279
+ok  Follows The Woks of Life (285 g soybeans soaked overnight, boiled in 12 cups water then 10 minutes more on medium, blended smooth, simmered 40 minutes, 1/8 tsp salt and sugar to taste, strained through cheesecloth; serves 8; keep only a few days)
+ok  Rasa Malaysia blends soaked beans raw with water (750 g to 15 cups), boils and simmers 5 to 10 minutes, strains and sweetens to taste, keeping 5 days; we keep the base's longer cooking, pick 1/2 cup sugar since both say to taste, and say 3 days
+
+# lebanese-white-coffee-ahweh-bayda
+src Taste of Beirut | https://tasteofbeirut.com/white-coffee-ahweh-bayda
+src Plant Based Folk | https://plantbasedfolk.com/wprm_print/cafe-blanc-lebanese-white-coffee
+ok  Follows Taste of Beirut (about 2 oz boiling water poured over about 1 tsp orange blossom water in a demitasse cup, sugar optional; commenters suggest starting with 1/2 tsp)
+ok  Plant Based Folk uses 1 demitasse of boiling water with 1 tsp orange blossom water stirred in off the boil, never boiled, and 1 tsp honey or sugar served on the side, as ours does
+
+# sbiten-russian-spiced-honey-drink
+src The Moscow Times | https://www.themoscowtimes.com/2025/01/25/on-a-cold-day-try-a-warming-blast-from-the-past-mulled-honey-drink-a87738
+src Food.com | https://www.food.com/recipe/sbiten-spiced-honey-drink-175653
+ok  Follows The Moscow Times (4 tbsp sugar caramelized dark and dissolved in 150 ml water; 150 g honey boiled 20 minutes in the rest of 1 litre water, then 1 tsp cinnamon, 1/2 tsp each cloves and ginger, cardamom and 2 bay leaves boiled 5 minutes more, strained; serves 5 to 6)
+ok  Food.com steeps 1/2 cup each sugar and honey in 1 quart water with 2 whole cloves, 4 cardamom pods, ginger slices, a cinnamon stick, lemon zest and mint for 15 to 20 minutes off the boil; we cut the base's ground cloves to 1/4 tsp, nearer that milder amount; neither gives a fridge life, so we say 3 days
+
+# butterfly-pea-flower-lemonade
+src Simply Suwanee | https://www.simplysuwanee.com/?p=5365
+src Rachel Cooks Thai | https://rachelcooksthai.com/butterfly-pea-lemonade/
+ok  Follows Simply Suwanee (6 cups boiling water over 1/4 cup dried flowers and 1/3 cup sugar, steeped 15 minutes, strained, cooled and chilled 30 to 60 minutes, 1 to 2 tbsp lemon or lime juice per glass; serves 4 to 6; the tea keeps 4 days)
+ok  Rachel Cooks Thai steeps 1/4 cup dried flowers in 6 cups just-boiled water with 1 cup sugar, chills about 2 hours and adds 2 tbsp lemon juice per glass, keeping juice and tea apart until serving; we use 1/2 cup sugar, between the two, and 2 tbsp juice per glass
+
+# limonada-de-coco-colombian-coconut-limeade
+src Smitten Kitchen | https://smittenkitchen.com/2014/06/limonada-de-coco/
+src Dobbernation Loves | https://dobbernationloves.com/food-drink/limonada-de-coco-lime-and-coconut-drink-recipe/
+ok  Follows Smitten Kitchen (2 1/2 cups crushed ice, 1 cup coconut milk, 1/3 cup lime juice and 3 tbsp sugar blended to taste, about four 8-oz glasses)
+ok  Dobbernation Loves blends 400 ml unsweetened coconut milk (not cream of coconut), 3/4 cup lime juice, 5 tbsp sugar and 3 cups ice for 4 and serves it at once; same method, tarter and bigger, so we keep the base amounts
+
+# orange-and-lemon-barley-water
+src Tesco Real Food | https://realfood.tesco.com/recipes/orange-and-lemon-barley-water.html
+src Delicious Magazine | https://www.deliciousmagazine.co.uk/recipes/homemade-lemon-barley-water/
+ok  Follows Tesco Real Food (75 g pearl barley soaked 15 minutes, simmered 20 minutes in 1.5 litres water, steeped 20 minutes with the pared zest of a large lemon and a large orange, strained and cooled, then the juices and 3 tbsp honey stirred in; serves 6); we stir the honey in while warm so it dissolves
+ok  Delicious Magazine steeps 125 g rinsed pearl barley in 1.2 litres boiling water with the zest of 2 lemons and 50 g sugar, adds the juice once cool, strains and chills; neither gives a fridge life, so we say 3 days

@@ -1,0 +1,301 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# spinach-oat-pancakes-green-pancakes
+src A Couple Cooks | https://www.acouplecooks.com/spinach-pancakes
+src Joyfoodsunshine | https://joyfoodsunshine.com/spinach-oatmeal-pancakes/
+ok  A Couple Cooks: 2 cups old-fashioned oats, 4 cups (about 120 g) baby spinach, 2 eggs, 3/4 cup milk, 2 tbsp butter, 2 tbsp maple syrup, 2 tsp vanilla, 2 tsp baking powder, 1/2 tsp kosher salt, 1/4 tsp cinnamon, blended and rested 5 min; 1/3 cup per pancake 2-3 min then 1-2 min; makes 8-9. We follow it
+ok  Joyfoodsunshine blends 1 1/4 cups oats with 1 cup spinach, 1 egg, 3/4 cup milk, yogurt and applesauce and cooks 1/4 cup portions on a 175°C (350°F) griddle 3-5 min then 3-4 min. A Couple Cooks says low heat (its FAQ says medium), so we use medium-low as the middle. Both keep 5 days in the fridge and freeze (2-3 months)
+
+# bacon-pancake-dippers
+src Just a Taste | https://www.justataste.com/bacon-pancake-dippers-recipe/
+src Cookies and Cups | https://cookiesandcups.com/bacon-pancake-dippers/
+ok  Just a Taste: 1 1/2 cups flour, 2 tsp baking powder, 1/2 tsp soda, 1 tbsp sugar, 1/4 tsp salt, 1 cup milk, 1/2 cup sour cream, 1 egg, 2 tbsp melted butter, 12 slices cooked bacon; batter spooned around and over each slice on a buttered griddle over medium heat, flipped once bubbles form at the edges. We follow its batter and method
+ok  Cookies and Cups bakes 450 g bacon at 200°C (400°F) 15-20 min until crisp (Just a Taste gives no bacon method, so we use this) and pours 1/4 cup of batter over each slice on a medium-low griddle until the edges set, then flips; we use 1/4 cup per strip and medium to medium-low heat, between the two
+
+# waffle-breakfast-sandwiches
+src Dizzy Busy and Hungry | https://dizzybusyandhungry.com/simple-waffle-breakfast-sandwiches/
+src Tasty | https://tasty.co/recipe/waffle-breakfast-sandwich
+ok  Dizzy Busy and Hungry (serves 4): 4 eggs beaten with 4 tbsp bacon pieces, cooked in greased egg rings (about 1 min to seal, then until nearly set, rings off and flipped), 4 slices American cheese, 8 waffles; egg rounds can be made ahead and refrigerated. We follow it, on medium rather than medium-high heat so the rounds cook through before browning
+ok  Tasty builds the same stack (toasted frozen waffle, 2 slices cheddar, sausage patty, egg, waffle) with a whisked egg microwaved until set; both cook the egg through, as we do
+
+# banana-bread-waffles
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/banana-bread-waffles-19106912
+src Diethood | https://diethood.com/banana-bread-waffles
+ok  Food Network Kitchen: 1 1/4 cups flour, 1/4 cup brown sugar, 1 tsp baking powder, 1 tsp cinnamon, 1/2 tsp soda, 1/4 tsp salt, 2 eggs, 1/2 cup buttermilk, 1 tsp vanilla, 1 cup mashed overripe bananas, 4 tbsp melted butter; iron on medium, heaping 1/3 cup per waffle 5-6 min until deep golden, kept warm in a 120°C (250°F) oven. We follow it
+ok  Diethood makes a bigger, leaner batch (2 cups flour, 1 tbsp baking powder, 1 egg, 1 1/2 cups milk, 2 mashed bananas, 1 tbsp oil, cinnamon and nutmeg), cooked until the iron signals done; it says waffles keep 3 days in the fridge and freeze, which we use since Food Network gives no storage
+
+# cornflake-crusted-french-toast
+src Girl Versus Dough | https://www.girlversusdough.com/crunchy-french-toast/
+src Simply Scratch | https://www.simplyscratch.com/cornflake-crusted-french-toast/
+ok  Girl Versus Dough: 4 eggs, 1/3 cup milk plus 1/3 cup cream (or 2/3 cup whole milk), 1 tsp vanilla, 1 1/2 tsp cinnamon, pinch of salt, 4 cups coarsely crushed corn flakes, 10 slices French bread; griddle at 175°C (350°F) or medium skillet, 3-4 min a side until cooked through, kept warm at 93°C (200°F); leftovers keep 2 days and it advises against freezing. We follow it with the all-milk option
+ok  Simply Scratch: 3 eggs, 1 cup milk, vanilla, cinnamon, nutmeg and 6 cups crushed corn flakes for 16 thick slices, griddle at 150°C (300°F) or a skillet over medium, about 3-4 min per side until golden; same method and times
+
+# peanut-butter-and-jelly-french-toast
+src Cooking with Carlee | https://cookingwithcarlee.com/peanut-butter-and-jelly-french-toast/
+src Simply Scratch | https://www.simplyscratch.com/peanut-butter-and-jelly-stuffed-french-toast/
+ok  Cooking with Carlee (serves 4): 8 slices brioche, 1/3 cup raspberry jam, 1/3 cup creamy peanut butter made into 4 sandwiches, dipped in 3 eggs, 1/2 cup milk and 1/2 tsp vanilla, fried in 2 tbsp butter over medium heat about 3 min per side, two at a time, drained and halved. We follow it
+ok  Simply Scratch (serves 6) stuffs a pocket cut in 1-inch challah slices with 3 tbsp peanut butter and 2 tbsp jam in all, dips in 2 eggs, 1/2 cup milk, 1/2 tsp vanilla and salt, and fries in 4 tbsp butter 2-3 min per side; times agree, and we keep Carlee's fuller filling
+
+# breakfast-egg-boats
+src Home Cooking Adventure | https://www.homecookingadventure.com/recipes/egg-boats
+src Crunchy Creamy Sweet | https://www.crunchycreamysweet.com/cheesy-egg-boats-recipe/
+ok  Home Cooking Adventure (serves 3): 2 demi baguettes, 4 eggs, 2 tbsp cream, 100 g bacon, 50 g cheddar, 25 g parmesan, 2 spring onions, baked at 180°C (350°F) 20-25 min until golden and fully set, cooled 5 min. We scale it by 1.5 to feed 4
+ok  Crunchy Creamy Sweet fills one baguette with 4 eggs, 1 tbsp milk, 1 cup cheese and chopped vegetables and bakes at 200°C (400°F) 12-15 min until set, then rests 5-10 min; we keep the lower heat so the deeper filling sets before the crust burns
+fix Both sources only say "set"; we add 74°C in the centre, Health Canada's temperature for egg dishes
+
+# sausage-egg-and-cheese-breakfast-pockets
+src Running to the Kitchen | https://www.runningtothekitchen.com/homemade-breakfast-hot-pockets/
+src Taste of Home | https://www.tasteofhome.com/recipes/breakfast-pockets/print
+ok  Running to the Kitchen (makes 6): 2 sheets puff pastry, 2 tbsp butter, 4 breakfast sausage links, 1 red pepper, 1/4 red onion, 6 eggs scrambled with 1 cup cheddar and cooled, 1 green onion, a 7th egg for the wash; second sheet rolled about 4 inches larger, sealed with a fork, slashed, baked at 220°C (425°F) 25-30 min, cooled 10 min; freezes up to 2 months. We follow it, using pork links cooked to 71°C
+ok  Taste of Home fills 14 yeast-dough pockets with 450 g pork sausage cooked until no longer pink, 7 eggs cooked until completely set, hash browns and 3 cups cheddar, baked at 175°C (350°F) 15-20 min until golden; it agrees on fully cooked sausage and eggs inside a sealed crust
+
+# chocolate-peanut-butter-oatmeal
+src The Lemon Bowl | https://thelemonbowl.com/chocolate-peanut-butter-banana-oatmeal/?swcfpc=1
+src Fit Foodie Finds | https://fitfoodiefinds.com/wprm_print/chocolate-oatmeal-with-peanut-butter-swirl
+ok  The Lemon Bowl (serves 4): 2 cups old-fashioned oats, 2 cups milk, 2 cups water, 3 tbsp cocoa, 1 tsp vanilla, 1 tsp cinnamon, 1/2 tsp salt; oats added when the milk bubbles, brought to a low boil and cooked on low 5-6 min; 1/4 cup peanut butter melted 30 s and drizzled, banana on top. We follow it
+ok  Fit Foodie Finds (serves 2): 1 cup oats in 2 cups almond milk with 2 tbsp cocoa, 2 tbsp peanut butter, 1 tbsp maple syrup, cinnamon, vanilla and a mashed banana, cooked about 10 min until thick; keeps 5 days in the fridge. The Lemon Bowl adds no sweetener, so we add 2 tbsp maple syrup for 4, the same ratio as Fit Foodie Finds
+
+# pizza-omelette
+src Food.com | https://www.food.com/recipe/pepperoni-pizza-omelet-255682
+src NoobCook | https://noobcook.com/pepperoni-pizza-omelette/print/
+ok  Food.com (one omelette): 2 eggs, 2 tbsp milk, 1/4 tsp Italian seasoning, 1 1/2 tbsp butter over medium heat, edges lifted as they set, 3 tbsp pizza sauce, 1/4 cup mozzarella and 8 pepperoni on one half, folded and rested until the cheese melts; we make two
+ok  NoobCook (two omelettes): 2 eggs each in a 20 cm nonstick pan with butter, edges pulled in as they set, cheese and pepperoni added, then covered on medium-low about 1 min to melt the cheese; we borrow its lid step
+fix Food.com folds while the egg is only partly set; we cook until no runny egg is left on top, then cover on low until the inside is set (74°C), Health Canada's temperature for egg dishes
+
+# chocolate-chip-muffins
+src Natasha's Kitchen | https://natashaskitchen.com/chocolate-chip-muffins/
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/bakery-style-chocolate-chip-muffins/print/67365/
+ok  Natasha's Kitchen (12 muffins): 2 1/2 cups flour, 2 tsp baking powder, 1/2 tsp soda, 1/2 tsp salt, 1 cup buttermilk, 2 eggs, 1/2 cup each white and brown sugar, 1/2 cup melted butter, 1 1/2 tsp vanilla, 1 cup mini chips (2 tbsp kept for the tops); 5 min at 220°C (425°F) then 15-17 min at 175°C (350°F); keeps 3 days at room temperature, freezes 3 months. We follow it
+ok  Sally's Baking Addiction uses the same two-step bake (220°C/425°F for 5 min, then 175°C/350°F about 15 min for standard muffins) with 3 cups flour, 1 tbsp baking powder, 1/2 tsp soda, 2 eggs, 1 cup milk plus 1/3 cup sour cream and 1 1/2 cups chips; also freezes 3 months
+
+# ackee-and-saltfish-with-boiled-green-bananas
+src My Forking Life | https://www.myforkinglife.com/ackee-and-saltfish/
+src African Bites | https://www.africanbites.com/jamaican-ackee-and-saltfish/
+ok  My Forking Life: 8 oz salt cod soaked overnight then boiled and drained (or boiled 2-3 times), 2 tbsp oil, 1 onion, 2 scallions, 2 sprigs thyme, 1 Scotch bonnet, 1 Roma tomato and a 15 oz can of ackee warmed 3-4 minutes; it suggests boiled green bananas to serve, so we add them; it gives no boiling times, so the 15-minute cod boil and 20-minute banana boil are ours
+ok  African Bites: 1/2 lb cod soaked overnight, a 19 oz (540 ml) can of ackee folded in for about 3 minutes, plus garlic, bell pepper and 2 tomatoes, which we take; we leave out its bacon garnish
+fix Both sources say canned ackee is already cooked and only needs warming; we say canned only (never fresh, which is toxic unless fully ripe and properly boiled) and boil the cod until it flakes (70°C, Health Canada's temperature for fish)
+
+# jamaican-cornmeal-porridge
+src Whisk Affair | https://www.whiskaffair.com/cornmeal-porridge-recipe/
+src African Bites | https://www.africanbites.com/wprm_print/jamaican-cornmeal-porridge
+ok  Whisk Affair: 1 cup fine cornmeal whisked into 1 cup of the water first, 1 1/2 cups more water and 2 cups coconut milk brought to a boil, cooked 15-20 minutes on low, then 4 tbsp condensed milk, 1/4 tsp each cinnamon and nutmeg and 1/2 tsp vanilla; serves 4
+ok  African Bites: 1 cup cornmeal into 2 cups water and 2-3 cups carton coconut milk with a cinnamon stick, simmered about 15 minutes, then 1/2 cup condensed milk, 1/2 tsp nutmeg, 1 tsp vanilla and 1/2 tsp salt; we take its carton coconut milk and add a little of its salt, and keep Whisk Affair's smaller amount of condensed milk with a note to add more to taste
+
+# sada-roti-with-tomato-choka
+src Twisted | https://twistedfood.co.uk/recipes/riaz-phillips-sada-roti-tomato-choka-and-murtani
+src Eat Ah Food | https://eatahfoodtt.com/recipes/simplylocal/sada-choka/
+ok  Twisted (Riaz Phillips): 600 g (about 4 cups) flour, 2 tbsp baking powder, 1 tsp instant yeast, 1 tsp salt, 300 ml warm water and 1 tbsp oil, rested 30 then 20 minutes, 8 balls rolled 18-20 cm and cooked about 40 seconds a side; choka of 6 tomatoes, 1/2 onion, 1-3 Scotch bonnets and 3 garlic roasted at 180°C, mashed and finished with 4 tbsp oil sizzled with 1/2 tsp cumin seeds; serves 4
+ok  Eat Ah Food: 4 cups flour, 2 tbsp baking powder, 1 tsp yeast and up to 1 1/2 cups water, rolled 1/4 inch and cooked 1-2 minutes a side; tomatoes roasted at 350° for 20-25 minutes; Twisted's 300 ml of water is dry for a soft dough, so we allow up to Eat Ah Food's 1 1/2 cups, and use its longer roast because 10-15 minutes rarely chars the skins
+ok  Choka (garlic in oil) is kept in the fridge and eaten within 4 days, per Health Canada
+
+# ugandan-rolex-chapati-egg-rolls
+src Boston Medical Center | https://www.bmc.org/recipes/ugandan-rolex
+src Eat Well Abi | https://eatwellabi.com/home-made-ugandan-rolex-recipe/
+ok  Boston Medical Center: chapati dough of 3 1/4 cups (500 g) flour, 3/4 cup (200 ml) water, 1 1/4 tsp sugar, 1/4 tsp table salt and 2 tsp oil kneaded 10 minutes and rested 30, cut into 6, rolled 6-8 inches and cooked 1-2 minutes a side in 2 tsp oil; omelette poured into 1 tbsp oil, chapati pressed on, flipped and cooked 1 minute more, then topped with carrot, cabbage, pepper and tomato slaw and rolled; dough keeps 3 days chilled or 3 months frozen
+ok  BMC uses 3 eggs per rolex and serves half a rolex each; Eat Well Abi uses 2 eggs per rolex (4 eggs, 2 chapati, serves 2) with finely shredded cabbage, onion and coriander in the egg, so we make all 6 chapati into rolexes with 2 eggs each, one per person
+fix BMC cooks the egg 1 minute after flipping and Eat Well Abi says to cook it through; we cook until no liquid egg is left, as Health Canada asks for egg dishes
+
+# boiled-yam-and-egg-sauce
+src My Active Kitchen | https://www.myactivekitchen.com/yam-and-egg-sauce/
+src All Nigerian Foods | https://allnigerianfoods.com/egg-sauce-2
+ok  My Active Kitchen: yam cut in about 1-inch pieces boiled with 1 tsp salt until fork-tender; sauce of 4-6 eggs whisked with 1/2 tsp salt, 2 tomatoes, 1-2 Scotch bonnets, 1 red bell pepper and 1 small onion fried 4-5 minutes in 1/3 cup oil with a seasoning cube, 1/2 tsp curry and 1/2 tsp thyme, then the eggs set 1 minute and scrambled; serves 4
+ok  All Nigerian Foods (serves 2): 3 eggs, 2 cups tomatoes, 1 cup onions and sliced peppers fried 10-15 minutes before the beaten eggs go in, left a minute and broken into crumbs; we cook the vegetables 6-8 minutes, between the two
+fix Neither source gives a yam boiling time or how long the eggs cook; we boil 15-20 minutes until fork-tender and cook the eggs until no runny egg is left, as Health Canada asks for egg dishes
+
+# firfir-ethiopian-spiced-injera
+src BitterSweet | https://bittersweetblog.com/2025/09/12/firfir-for-real/
+src Fun Times Magazine | https://funtimesmagazine.com/?p=31286
+ok  BitterSweet: 2-4 tbsp olive oil, 1 onion, 4 garlic cloves, 1 inch ginger, 2 Roma tomatoes and 1-2 jalapeños sautéed 6-8 minutes, 1 1/2 tbsp berbere and 1/2 tsp salt toasted 1-2 minutes, 1/2 cup tomato sauce simmered 4-5 minutes, then 6 oz (170 g) torn injera for 1-2 minutes; serves 2-3, which we call 2 breakfast servings
+ok  Fun Times Magazine: 4 injera, 2 tbsp oil, 1 onion, 2 garlic cloves and 1 tbsp berbere toasted 1 minute, 1 cup diced tomatoes simmered 5-7 minutes, then the injera folded in for 2-3 minutes; same method and spice level per serving
+ok  Teff injera from shops often contains wheat flour, so we do not tag it gluten-free
+
+# twarozek-on-rye-polish-farmer-s-cheese-spread
+src Where Is My Spoon | https://whereismyspoon.co/polish-cottage-cheese-spread-with-chives-and-radishes/
+src Polana | https://www.polana.com/blogs/recipes/summertime-twarozek
+ok  Where Is My Spoon: 400 g cottage cheese (twaróg) crushed with a fork, 4 tbsp sour cream or yogurt, a bunch of chives, 10 radishes and salt, spread on dark rye; keeps 3-4 days in the fridge
+ok  Polana: a package of twaróg with 2-3 radishes, 1/4 cucumber, chives, dill, mint, 2 tbsp Greek yogurt or sour cream, garlic salt and pepper, on a thick slice of bread with butter under it for breakfast; we take its optional cucumber, dill, pepper and butter
+
+# brazilian-tapioca-crepes-with-cheese-and-eggs
+src Easy and Delish | https://easyanddelish.com/brazilian-breakfast-and-tapioca-crepes-with-cheese
+src Laylita's Recipes | https://www.laylita.com/recipes/brazilian-tapioca-crepes/
+ok  Easy and Delish: 1/2 cup tapioca flour and a pinch of salt per crepe, about 3 tbsp water rubbed in until damp crumbs, sieved into a hot 5 1/2 inch non-stick pan, cooked 15-30 seconds on medium, flipped, then buttered and filled with mozzarella or scrambled eggs; we make 4
+ok  Laylita's soaks the starch in water for an hour, drains and sieves it, then cooks 2-3 tbsp (more for thicker) in a hot pan a few minutes until it lifts, and fills with butter and cheese; we keep Easy and Delish's quicker hydrating method and allow up to a minute in the pan for the larger crepe
+fix Eggs scrambled until fully set, as Health Canada asks for egg dishes
+
+# desayuno-chapin-guatemalan-breakfast-plate
+src Tasty | https://tasty.co/recipe/guatemalan-desayuno-chapin
+src Fundación Hogar Canada | https://www.fhcanada.org/blog/breakfast-of-champions-desayuno-chapin
+ok  Tasty: 2 ripe plantains in 1/2 inch slices fried in 1 cup oil at 160°C (325°F) 2-3 minutes a side; tortillas of 2 cups (250 g) Maseca, 1/4 tsp salt and 1 1/2 cups warm water (up to 1/2 cup more) cooked about 30 seconds a side; a 15 oz can refried black beans with 3 tbsp water; 4 eggs scrambled about 5 minutes until fully cooked; served with queso fresco and crema; serves 4
+ok  Fundación Hogar Canada plates the same breakfast: eggs fried or scrambled, corn tortillas, refried black beans, sour cream, queso fresco and fried plantains or bananas with fresh fruit, which is why we pair it with fruit salad; we allow up to a minute a side for the tortillas
+ok  Canned refried beans can contain lard, so we say vegetarian ones
+
+# lecso-with-eggs-hungarian-pepper-and-tomato-scramble
+src Sunset | https://sunset.com/recipe/hungarian-peppers-eggs
+src Xpatloop | https://xpatloop.com/channels/2017/08/recipe-of-the-week--hungarian-lecso-with-eggs.html
+ok  Sunset: 3/4 lb yellow banana or bell peppers, 1 Hungarian wax pepper or 2 Fresno chilies, 1/2 lb tomatoes (half cooked, half for garnish), 1 tbsp olive oil and 1 onion cooked over high heat 7-9 minutes, then 8 eggs beaten with 2 tbsp water, 1/2 tsp salt and 1/8 tsp pepper; serves 4
+ok  Xpatloop: onions, bell peppers and tomatoes simmered covered until soft, then 8 eggs stirred in and cooked covered 5 minutes, served with fresh bread; we keep Sunset's quicker, drier method and Xpatloop's bread
+fix Sunset cooks the eggs 1-2 minutes until softly set; we cook them 3-4 minutes until fully set, as Health Canada asks for egg dishes
+
+# oladi-ukrainian-kefir-pancakes
+src No Frills Kitchen | https://nofrillskitchen.com/oladi-recipe/
+src Vikalinka | https://vikalinka.com/wprm_print/kefir-pancakes-oladi
+ok  No Frills Kitchen: 185 g (1 1/2 cups) flour, 2 tbsp sugar, 1/2 tsp baking soda, a pinch of salt, 1 cup kefir or buttermilk, 2 eggs and 1/2 cup raisins, cooked in 1-2 tbsp oil over medium heat 3-5 minutes a side; makes about 15
+ok  Vikalinka: 2 cups kefir, 1 egg, 2 tbsp sugar, 1/2 tsp salt, 350 g flour and 1/2 tsp baking soda, rested 15 minutes and fried over medium heat in oil 1 cm deep, served with sour cream and fruit; we keep No Frills Kitchen's thin film of oil, which is safer and less greasy
+
+# bolon-de-verde-with-fried-eggs-ecuadorian-plantain-dumplings
+src Laylita's Recipes | https://www.laylita.com/recipes/bolon-de-verde-green-plantain-dumplings/
+src Tropical Cheese | https://tropicalcheese.com/recipes/lunch/bolon-de-verde
+ok  Laylita's: 4 green plantains cooked about 40 minutes in 4-5 tbsp butter or lard, seasoned with 1 tbsp chili powder, 1 tsp cumin and salt, mashed hot, shaped into 8 balls stuffed with 1 cup grated cheese, fried in 2 tbsp oil until crisp; suggested for breakfast with a fried egg
+ok  Tropical Cheese: 4 green plantains fried in oil until soft, mashed with 4 tbsp butter, salt and pepper, stuffed with 4 oz (115 g) crumbled fresh cheese and fried golden, served with eggs; we use its cheese amount
+fix Neither source says how the eggs are cooked; we fry them until the yolks are firm, as Health Canada asks for egg dishes
+
+# slow-cooker-chicken-and-stuffing
+src Spend With Pennies | https://www.spendwithpennies.com/crockpot-chicken-and-stuffing/
+src Bless This Mess | https://www.blessthismessplease.com/slow-cooker-chicken-and-stuffing/
+ok  Follows Spend With Pennies for 4: 1 1/2 lb chicken breasts seasoned with 1 tsp garlic powder, 1/2 tsp onion powder and 1/4 tsp each salt and pepper; 2 cups frozen vegetables; a 6 oz (170 g) box of stuffing mix; one 10.5 oz can of cream of chicken soup whisked with 1 cup broth and 1/2 cup milk, poured over and not stirred; LOW 3 to 4 hours to 165°F (74°C); keeps 4 days, freezes 3 months
+ok  Bless This Mess layers 2 1/2 lb breasts (serves 6) under 2 cans of soup with sour cream, frozen peas and carrots and a 6 oz box of stuffing tossed with butter, LOW 6 to 7 hours or HIGH 3 to 4; we keep the base's shorter LOW time for the smaller amount of chicken and check it with a thermometer
+
+# slow-cooker-salisbury-steak
+src Spend With Pennies | https://www.spendwithpennies.com/slow-cooker-salisbury-steak/
+src Dinner at the Zoo | https://www.dinneratthezoo.com/slow-cooker-salisbury-steak/
+ok  Follows Spend With Pennies for 6: 6 oz mushrooms and half an onion under the patties; 1 1/2 lb lean beef, 1 egg yolk, 1/4 cup minced onion, 1/3 cup panko, 3 tbsp milk, 1 garlic clove, 3/4 tsp salt, 1/4 tsp pepper; browned about 3 minutes a side; 1 1/2 cups broth, 1 oz gravy mix, 2 tbsp ketchup, 1 tsp Dijon, 2 tbsp parsley; LOW 5 hours, then 2 tbsp cornstarch in 4 tbsp cold water on HIGH to thicken
+ok  Dinner at the Zoo matches: 2 lb beef with egg, panko and milk in 6 patties seared 4 to 5 minutes a side in 1 tbsp oil (we add the oil it lists), 8 oz mushrooms and an onion, store-bought gravy plus 1/2 cup broth, LOW 4 to 6 hours, thickened with cornstarch on HIGH
+ok  Both say it freezes well without giving a time; we say 3 months. Spend With Pennies reheats in a covered skillet with 1 to 2 tbsp broth
+
+# slow-cooker-pepper-steak
+src Spend With Pennies | https://www.spendwithpennies.com/slow-cooker-pepper-steak/
+src Jo Cooks | https://www.jocooks.com/recipes/slow-cooker-pepper-steak/
+ok  Follows Spend With Pennies for 4: 1 1/2 lb flank or sirloin sliced 1/2 inch thick, 3 peppers, 1 onion, 1 tbsp ginger, 1 cup broth, 1/4 cup soy sauce, 2 tbsp honey, 1 tbsp Worcestershire, 1 tsp garlic powder, 1/4 tsp pepper flakes; LOW 5 to 6 hours or HIGH 3; 1/4 cup each cornstarch and water stirred in on HIGH 20 to 30 minutes; keeps 4 days, freezes up to 4 months
+ok  Jo Cooks matches: 1 1/2 lb beef, 2 peppers, an onion and 1 3/4 cups broth with teriyaki sauce, LOW 5 to 6 hours or HIGH 3 1/2, thickened with cornstarch, freezes 3 months (we say 3)
+ok  Both say to serve over rice without amounts; the rice (1 1/2 cups jasmine to 2 1/4 cups water) is ours
+
+# slow-cooker-kalua-pork-with-rice
+src The Kitchen Magpie | https://www.thekitchenmagpie.com/slow-cooker-hawaiian-style-kalua-pork/
+src Savory Simple | https://www.savorysimple.net/kalua-pork-recipe/
+ok  Follows The Kitchen Magpie scaled to 3/4 (a 3 lb roast for 6 instead of 4 lb for 8): pierced all over, 1 tbsp hickory liquid smoke and 1 tbsp pink or red Hawaiian salt for 4 lb, covered with foil under the lid, LOW 8 to 10 hours or HIGH 6 to 7, shredded in the cooker with its juices
+ok  Savory Simple uses 3/4 tsp coarse salt per pound (2 1/4 tsp for our 3 lb, matching), studs the pork with garlic over a layer of bacon and cooks it LOW 15 to 16 hours (8 to 10 also works); keeps 4 days and freezes several months, so we say 3
+ok  Neither gives rice amounts (both suggest rice or tacos); the rice is ours
+
+# one-pot-lemon-pepper-chicken-and-orzo
+src Budget Bytes | https://www.budgetbytes.com/lemon-pepper-chicken/
+src The Mediterranean Dish | https://www.themediterraneandish.com/lemon-chicken-orzo
+ok  Follows Budget Bytes for 4: 4 bone-in thighs, 2 tbsp lemon pepper, 1 tbsp oil, browned skin side down 6 to 8 minutes over medium then flipped; 2 garlic cloves on low 1 minute; 2 cups broth, 1 1/2 cups orzo, 1/4 cup parsley split, chicken on top, covered, brought to a boil then simmered on low about 15 minutes; 2 oz feta
+ok  The Mediterranean Dish uses 1 1/2 lb boneless breasts seared 3 minutes a side and simmered with 1 cup orzo in 1 1/2 cups broth plus lemon juice about 5 minutes to 165°F (74°C), finishing with peas, milk and spinach, and says not to freeze it; bone-in thighs need the base's longer simmer
+fix Budget Bytes gives no temperature, so we check the thighs reach 74°C next to the bone and give a few more covered minutes if needed
+
+# slow-cooker-apricot-chicken
+src Dinner at the Zoo | https://www.dinneratthezoo.com/slow-cooker-apricot-chicken
+src The Recipe Critic | https://therecipecritic.com/crockpot-apricot-chicken/
+ok  Follows Dinner at the Zoo for 6: 6 bone-in thighs seared 4 to 5 minutes a side in 2 tsp oil, an onion softened about 5 minutes, 1 cup apricot preserves, 2 tbsp soy sauce, 1 tbsp Dijon, 1 tsp ginger, parsley; served over rice; freezes 2 months
+ok  Times disagree: Dinner at the Zoo says LOW 6 to 8 hours or HIGH 3 to 4, The Recipe Critic (6 bone-in thighs, 1 1/2 cups preserves with Russian dressing and onion soup mix) says LOW 3 to 4 hours to 165°F; we use the middle, LOW 4 to 5 hours, checked at 74°C. Recipe Critic keeps it 4 to 5 days; we say 4
+ok  Neither gives rice amounts; the rice is ours
+
+# one-pan-tomato-and-basil-linguine
+src Food52 | https://food52.com/recipes/30147-martha-stewart-s-one-pan-pasta/amp
+src PureWow | https://www.purewow.com/recipes/one-pot-tomato-basil-pasta
+ok  Follows Martha Stewart's recipe on Food52 for 4: 12 oz linguine, 12 oz cherry tomatoes, 1 sliced onion, 4 sliced garlic cloves, 1/2 tsp pepper flakes, 2 basil sprigs plus leaves to garnish, 2 tbsp oil, 2 tsp coarse salt, 1/4 tsp pepper and 4 1/2 cups water boiled over high about 9 minutes, turning often, until al dente and nearly all the water is gone; served with oil and Parmesan
+ok  PureWow matches the method with 1 lb spaghetti in 4 cups vegetable broth, 2 cups cherry tomatoes, an onion, 2 garlic cloves, basil and 1/2 tsp pepper flakes, covered over medium 13 to 15 minutes until the liquid is absorbed; the Parmesan amount (40 g) is ours
+
+# slow-cooker-turkey-breast-with-gravy
+src RecipeTin Eats | https://www.recipetineats.com/juicy-slow-cooker-turkey-breast/
+src Skinnytaste | https://www.skinnytaste.com/?p=21724
+ok  Follows RecipeTin Eats scaled to a 1.5 kg breast (it uses 2 kg for 8 to 10): rub of garlic powder, onion powder, paprika, salt, pepper and oil; set on halved garlic, onion and thyme; LOW only, 165°F (75°C) at the thickest part; its chart gives 4 to 5 hours for 1 kg and 5 to 6 for 2 to 3 kg, so we say 4 1/2 to 5 1/2 checking from 4; rested 20 minutes and broiled 3 to 5 minutes; gravy of 2 cups strained liquid topped up with broth, 4 tbsp butter and 1/4 cup flour
+ok  Skinnytaste cooks a 5 lb bone-in breast on LOW 5 to 7 hours to 165°F (done in about 5), rests it 20 minutes and makes gravy from the strained liquid; keeps 4 days and freezes sliced turkey with a little gravy 3 months, which we use
+
+# slow-cooker-brisket-with-onions-potatoes-and-carrots
+src The Kitchn | https://www.thekitchn.com/how-to-cook-classic-beef-brisket-in-the-slow-cooker-248238
+src Spend With Pennies | https://www.spendwithpennies.com/slow-cooker-brisket/
+ok  Amounts and method follow The Kitchn for 6 to 8: a 3 lb flat-cut brisket salted with 1 tsp salt, not browned; 3 sweet onions cooked 8 minutes in 3 tbsp oil with 6 garlic cloves, smoked paprika, pepper, thyme, oregano (1 tsp each) and the rest of the salt; 2 cups broth, 1/2 cup each ketchup and brown sugar, 1 tbsp tomato paste; 1 lb each potatoes and carrots added partway; sliced across the grain; made up to 3 days ahead, keeps 5 days (we say 4)
+ok  Times disagree: The Kitchn cooks LOW 6 to 8 hours, then 6 to 8 more with the vegetables (shorter end for slicing); Spend With Pennies has a 4 lb brisket fork-tender on LOW in 7 to 9 hours (never HIGH) and freezes it 4 months; we use the middle, 6 hours then about 4 more with the vegetables, and say to keep going until tender
+
+# jamaican-brown-stew-chicken-with-rice
+src A Spicy Perspective | https://www.aspicyperspective.com/jamaican-brown-stew-chicken/
+src African Bites | https://www.africanbites.com/jamaican-browned-chicken-stew/
+ok  Follows A Spicy Perspective scaled to 3/4 (3 lb chicken for 6 instead of 4 lb for 8): marinade of bouillon, scallions, habanero (1 instead of 1 1/2), garlic, thyme, ginger, smoked paprika and pepper, refrigerated at least 2 hours or overnight; browned in oil in a Dutch oven over medium; onion, carrots and bell pepper 5 minutes; ketchup, brown sugar, browning, 2 bay leaves and water (3 cups), covered 20 minutes, then uncovered about 10 to thicken; keeps 4 days, freezes 2 months
+ok  African Bites matches: a whole chicken in pieces marinated 1 hour to overnight with bouillon, ginger, garlic, thyme, paprika and green onion, seared, then onion, peppers, 2 to 3 tbsp ketchup, 1 tbsp brown sugar and 1 to 2 tsp browning with 1 to 2 cups broth, covered about 25 minutes until no pink at the bone; served with rice and peas
+fix Neither source gives a temperature, so we check 74°C next to the bone; the plain rice (2 cups to 3 cups water) is ours
+
+# one-pot-french-onion-chicken-and-rice
+src 12 Tomatoes | https://12tomatoes.com/one-pot-french-onion-chicken-rice-skillet
+src Sustainable Cooks | https://www.sustainablecooks.com/wprm_print/skillet-french-onion-chicken-and-rice-casserole
+ok  Follows 12 Tomatoes: 1 packet onion soup mix split between the chicken and the rice, 1 lb thighs browned 2 to 3 minutes a side in 2 of the 4 tbsp oil, a large onion cooked about 10 minutes with 1 tsp thyme, 1 1/2 cups long-grain rice, 2 cups low-sodium beef broth, 1/3 cup cream, covered on medium-low 20 to 25 minutes until absorbed and cooked through; it says 6 servings but we call it 4 hearty ones with 1 lb chicken
+ok  Sustainable Cooks bakes 1 1/4 cups rice in 2 1/2 cups hot beef broth under 1 1/2 lb chicken with sour cream and 4 cups slowly browned onions (covered 25, uncovered 20 minutes at 350°F) with Gruyère; its wetter ratio is why we add a splash of water if the rice is still firm
+fix Neither source gives a temperature, so we check the chicken reaches 74°C
+
+# slow-cooker-creamy-italian-chicken
+src I Heart Naptime | https://www.iheartnaptime.net/wprm_print/crockpot-creamy-italian-chicken
+src Together as Family | https://togetherasfamily.com/slow-cooker-creamy-italian-chicken/
+ok  Follows I Heart Naptime for 6: 4 chicken breasts, a 0.7 oz (20 g) packet of dry Italian dressing mix, a 10.5 oz can of cream of chicken soup and 8 oz cream cheese, LOW 5 to 6 hours or HIGH 3 to 4, shredded and loosened with 1/4 to 1/2 cup broth or milk, served over noodles or rice with parsley
+ok  Together as Family (for 8) adds 1 cup broth and 1 cup bottled Italian dressing, cooks LOW 7 to 8 hours and stirs in the cream cheese for the last 30 minutes; keeps 3 to 4 days and doesn't recommend freezing it with cream cheese, so we leave out freezing
+fix Neither source gives a temperature, so we check the chicken reaches 74°C
+
+# pate-chinois-quebec-beef-corn-and-potato-pie
+src Food Bloggers of Canada | https://www.foodbloggersofcanada.com/classic-quebec-pate-chinois/
+src Club House | https://www.clubhouse.ca/en-ca/recipes/entrees/traditional-pate-chinois
+ok  Food Bloggers of Canada is the base for 6: 1.2 kg potatoes boiled 15-20 minutes and mashed with 60 g butter and 125 ml warm milk; 675 g lean beef browned with 1 onion, 2 garlic, 1 tbsp butter, 1 tbsp each Worcestershire and tomato paste, 125 ml broth, simmered 5 minutes; a 398 ml can of cream corn and a 341 ml can of kernels; baked at 190°C 25-30 minutes, optional 2-3 minute broil, rested 5-10 minutes
+ok  Club House (450 g beef, 450 g potatoes, one can of cream corn in a 23 cm square dish) bakes the same beef-corn-potato layers at 204°C for 35-40 minutes until lightly browned, which agrees with ours; the base gives no dish size, so the 23 x 33 cm dish for its larger amounts is my choice, as are the salt amounts (both say "to taste") and the reheating note for a pie assembled ahead
+
+# nova-scotia-hodge-podge
+src Kelly Neil | https://kellyneil.com/nova-scotia-hodge-podge/
+src Taste of Nova Scotia | https://tasteofnovascotia.com/recipes/hodge-podge/
+ok  Kelly Neil is the base: 4 cups new potatoes, 3 cups carrots, 1 1/2 cups each green and yellow beans, 1 cup peas, cooked in stages in about 5 L water with 1 tbsp salt (potatoes 6-7 min, carrots 5-7, beans 4-5, peas 1-2), drained, then 2 cups 10% cream, 2/3 cup salted butter, 1/4 tsp salt and 1/4 tsp pepper warmed 2-3 minutes; 45 minutes total; it calls that 8 servings as a side, we call it 4 as a main
+ok  Taste of Nova Scotia (serves 4 as a main, 4 potatoes, 1 cup each green and yellow beans, 1 cup peas, 10 baby carrots, 1/2 cup butter, 1/2 cup each cream and milk) simmers everything together about 45 minutes; we keep Kelly Neil's staged boil so the vegetables stay bright, with similar volumes; gram weights for the cup measures are my conversion
+
+# bison-burgers-with-caramelized-onions
+src Taste of Home | https://tasteofhome.com/?p=2050062
+src Ask Chef Dennis | https://www.askchefdennis.com/bison-burgers-recipe
+ok  Taste of Home is the base: 2 onions in 2 tbsp butter 20-25 minutes, then 1 tbsp balsamic, 1/2 tsp salt, 1/4 tsp pepper and 15-20 minutes more; 1 lb bison with 1 tbsp Dijon, 1 tsp salt, 1 tsp garlic powder, 1/2 tsp onion powder, 1/4 tsp cayenne; 4 patties 1/2 in thick, 3-4 minutes a side in 1 tbsp oil over medium to 160°F, Swiss melted under a lid; buns, arugula, 2 tbsp mayo
+fix Ask Chef Dennis (1 lb bison, 4 quarter-pound patties with Worcestershire, garlic powder, minced onion and thyme, 6-8 minutes a side in a pan) cooks to 145°F; we keep Taste of Home's 71°C (160°F), Health Canada's temperature for ground meat, since bison is ground
+
+# ragout-de-boulettes-quebec-pork-meatball-stew
+src Metro | https://metro.ca/en/recipes-occasions/recipes/meatball-stew
+src Saveur | https://www.saveur.com/recipes/ragout-boulettes-pattes-meatball-pork-trotter-stew/
+ok  Metro is the base: 2 slices sourdough soaked in 1/2 cup milk, 1 cup shallots softened in 1 tbsp butter, 2 lb pork, 1/4 cup parsley, 2 tsp salt, 1/2 tsp pepper, 1 tsp mustard powder, 2-inch balls browned in the rest of the butter, deglazed with 1 cup of 3 3/4 cups broth, simmered partly covered 1 hour, then 1/2 cup toasted flour shaken with 3/4 cup cold water and simmered 20 minutes; its method mentions allspice but gives no amount, so 1/4 tsp is my choice
+ok  Saveur's traditional version (2 lb pork, pigs' trotter broth, a cinnamon-clove-nutmeg spice mix, meatballs rolled in oven-toasted flour and simmered about 2 hours, gravy thickened with toasted flour, served with boiled or mashed potatoes) agrees on the toasted-flour gravy and the potatoes; we add the potatoes it serves alongside
+
+# newfoundland-cod-au-gratin
+src Rock Recipes | https://www.rockrecipes.com/wprm_print/15897
+src Chatelaine | https://Www.Chatelaine.com/recipe/main-dishes/cod-au-gratin/
+ok  Rock Recipes is the base for 6: 3 lb cod in a greased 9x9 dish; sauce of 3 tbsp each butter and flour cooked 2 minutes, 2 cups scalded whole milk, 2 tbsp Dijon, 1 tsp lemon zest, 1 tsp savory, 1/2 cup parmesan; topped with 1 1/2 cups mild cheddar and 1 cup cracker crumbs tossed with 1 tbsp oil and 1/2 tsp more savory; 350°F for 45-60 minutes until bubbling and browned
+ok  Chatelaine (1.5 lb cod in an 8x8 dish, 3 tbsp butter-flour roux with 2 cups milk, lemon zest, three cheeses, buttered crumbs) also bakes at 350°F for 45 minutes until brown and bubbly and rests it before serving (it says 20 minutes, we say 10); its tip to thaw and pat frozen cod dry is in our step 2
+
+# montreal-steak-spice-grilled-steaks
+src House & Home | https://houseandhome.com/recipe/montreal-spiced-steaks/
+src The Daring Gourmet | https://www.daringgourmet.com/montreal-steak-seasoning/
+ok  House & Home is the base for 6 steaks: 2 tbsp 4-peppercorn blend, 1 tbsp each coriander and dill seed, 1/2 tsp hot pepper flakes ground, then 2 tbsp coarse sea salt and 1 tbsp each garlic and onion powder; pressed on generously and grilled over medium-high 4-6 minutes a side; it gives no steak weight, so 1.5 kg (six 250 g steaks) is mine
+ok  The Daring Gourmet's blend (2 tbsp peppercorns, 1 tbsp coriander, 2 tsp each dill and mustard seed, 2 tbsp each dried garlic and onion, 2 tbsp coarse salt, paprika, chili flakes) is applied generously over medium-high heat and uses about 1 tbsp per pound, which matches our 1 1/2 tsp per side; neither gives a doneness temperature, so the 63°C minimum and the 5-minute rest are mine
+
+# quebec-salmon-pie-pate-au-saumon
+src Grow a Good Life | https://growagoodlife.com/?p=12853
+src Food.com | https://www.food.com/recipe/quebec-salmon-pie-129179
+ok  Grow a Good Life is the base for one 9-inch pie: pastry of 2 cups flour, 1/2 tsp kosher salt, 2/3 cup cold butter or lard, 6-7 tbsp cold water, egg wash; filling of 2 lb russets boiled about 12 minutes and mashed, 1/4 cup onion in 2 tbsp butter 5 minutes, 1/2 cup water, 1 lb salmon covered about 5 minutes until opaque, 1/2 tsp kosher salt, 1/4 tsp pepper; 400°F for 30-35 minutes, cooled 10 minutes; we use 1/4 tsp table salt for each 1/2 tsp kosher; it calls this 8 servings, we call it 6 as a dinner
+ok  Food.com's Quebec Salmon Pie (one 15 1/2 oz can salmon, 2 1/2-3 cups mashed potatoes, 1/2 cup onion, 3 tbsp butter, 1/2 tsp salt, 1/4 tsp savory, in a 9-inch deep pie plate) bakes at 400°F for 25-30 minutes until golden, which agrees; we add its 1/4 tsp savory
+
+# cracker-crusted-lake-erie-perch
+src Taste of Home | https://www.tasteofhome.com/recipes/cracker-coated-fried-perch/print
+src alive | https://alive.com/recipe/pan-fried-lake-perch-with-parsley-sauce-and-oven-crisped-potatoes
+ok  Taste of Home is the base: 2 eggs and 1/2 cup milk, 2 cups butter-flavored cracker crumbs with 1/2 tsp garlic salt, 1/4 tsp each oregano, tarragon and pepper, for 1 lb perch serving 4, fried in oil over medium heat until it flakes; we scale it by 1 1/2 to 680 g perch for a dinner portion (rounding the oregano, tarragon and pepper up to 1/2 tsp)
+ok  alive uses 1 1/2 lb perch for 4, dredged in seasoned flour and fried in butter and oil over medium-high 2-3 minutes on the first side and about 1 minute on the second; our 2-3 minutes a side over medium suits the thicker cracker crust; neither gives an oil amount, so 1/2 cup in batches is mine
+
+# acadian-chicken-fricot-chicken-stew-with-dumplings
+src Flavour Network | https://www.flavournetwork.ca/recipe/traditional-acadian-chicken-fricot/
+src Tourism New Brunswick | https://tourismnewbrunswick.ca/acadian-chicken-fricot-fricot-au-poulet
+ok  Flavour Network is the base for 6: 3 lb chicken simmered uncovered in 10 cups water 1 hour, meat pulled; 1/2 cup onion in butter, 2 garlic, 2 cups carrots, 6 cups potatoes, 1 1/2 cups celery, 2 tbsp summer savory, 1 tsp salt, simmered about 30 minutes; dumplings of 1 1/2 cups flour, 2 tsp baking powder, 3/4 cup milk, covered 15 minutes; it lists 3 tbsp butter "divided" but its method uses 1 tbsp, so we list 1 tbsp
+ok  Tourism New Brunswick (A Taste of Acadie, serves 6: chicken pieces, 12 cups water, 1 tbsp savory, 5 cups potatoes, 2 cups carrots, 1 cup celery; dumplings of 1 cup flour, 1/2 tsp salt, 1 tbsp baking powder, 1/2 cup water) agrees on the stew and says not to lift the lid; we take its 1/2 tsp salt for the dumplings since the base does not give the dumpling salt; the 82°C check is Health Canada's for whole poultry
+
+# vancouver-terimayo-hot-dogs
+src Glebe Kitchen | https://glebekitchen.com/?p=6012
+src Two Plaid Aprons | https://twoplaidaprons.com/japanese-hot-dog/
+ok  Glebe Kitchen is the base for 6: teriyaki of 1/4 cup each soy and mirin, 3 tbsp brown sugar, 1/2 tsp sesame oil simmered 10 minutes and thickened with 1 1/2 tsp cornstarch; 3 onions caramelized in 4 tbsp oil over medium; 6 large hot dogs grilled, buns toasted; 6 tbsp Kewpie mayo, nori, green onions, sesame seeds, optional shichimi
+ok  Two Plaid Aprons (6 hot dogs, teriyaki of 1/4 cup each soy and mirin with 3 tbsp sugar simmered 3-4 minutes, hot dogs grilled 5-7 minutes, Kewpie, nori, sesame, green onion) matches; its note that the sauce keeps 2 weeks in the fridge supports our 7-day make-ahead; the mirin is simmered 10 minutes and is part of the classic teriyaki, so we keep it; 74°C for reheated hot dogs is Health Canada's
+
+# salmon-with-old-fashioned-egg-sauce
+src The Kilted Chef | https://kiltedchef.ca/?p=6354
+src Ricardo | https://ricardocuisine.com/en/recipes/3090-salmon-with-egg-sauce
+ok  The Kilted Chef is the base for 4: fillets seasoned with 1/2 tsp each salt and pepper, seared skin side down in 2 tbsp oil, flipped briefly, then baked at 400°F with the juice of 1/2 lemon; sauce of 2 tbsp each butter and flour cooked 2-3 minutes, 1 tsp Dijon, 1 1/2 cups whole milk, 1/4 cup cream, 3 chopped hard-boiled eggs folded in off the heat, garnished with 3 green onions; it lists 1/4 cup white wine but never uses it in the method, so we leave it out
+ok  The Kilted Chef bakes 15 minutes and Ricardo (four 170 g fillets) broils 6-7 minutes, so we say 10 to 15 minutes and check for 70°C; Ricardo's sauce (butter-flour roux with broth, 4 chopped hard-cooked eggs) agrees, but we do not use its raw yolk and cream liaison; the egg-boiling method is mine since neither gives one
+
+# roti-de-porc-aux-patates-jaunes-quebec-pork-roast-with-potatoes
+src Ricardo | https://ricardocuisine.com/en/recipes/5009-pork-roast-with-yellow-potatoes
+src French-Canadian Heritage (KCC) | https://frenchcanadians.kcc.edu/resources/recipes/roastporkandgraissederoti.html
+ok  Ricardo is the base for 6: 2 kg bone-in shoulder with rind, studded with 2 sliced garlic cloves, browned in 1/4 cup (55 g) butter; 2 onions browned with 1 tbsp dry mustard, 1 cup broth or water; covered at 165°C (325°F) about 3 1/2 hours until it falls off the bone; then 8 Yukon Golds simmered covered in the pan juices about 30 minutes; salt amounts are mine (it says salt and pepper)
+ok  The French-Canadian heritage recipe also studs the pork with garlic, roasts it in a cast-iron Dutch oven at 325°F (45 minutes per pound for a 4-5 lb loin) and makes the drippings into a "graisse de rôti" with water, skimming some fat, served with chow-chow and pickles, which agrees with our method and serving

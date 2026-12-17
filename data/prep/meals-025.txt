@@ -118,3 +118,5 @@ tuna-and-white-bean-salad-tonno-e-fagioli | keeps 3
 you-po-mian-chinese-hot-oil-noodles | keeps 0
 
 salmon-salad-sandwiches | keeps 3
+
+birthday-sprinkle-pancakes | keeps 5 ; freezes 3

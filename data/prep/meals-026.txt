@@ -1,0 +1,94 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+spinach-oat-pancakes-green-pancakes | keeps 5 ; freezes 3
+
+bacon-pancake-dippers | keeps 3 ; freezes 2 ; ahead 2 @1: Bake the bacon and refrigerate
+
+waffle-breakfast-sandwiches | keeps 0 ; ahead 3 @1-2: Cook the egg rounds, wrap and refrigerate, then microwave until steaming hot (74°C)
+
+banana-bread-waffles | keeps 3 ; freezes
+
+cornflake-crusted-french-toast | keeps 2
+
+peanut-butter-and-jelly-french-toast | keeps 0
+
+breakfast-egg-boats | keeps 2
+
+sausage-egg-and-cheese-breakfast-pockets | keeps 3 ; freezes 2 ; ahead 1 @1: Make the filling and refrigerate
+
+chocolate-peanut-butter-oatmeal | keeps 5
+
+pizza-omelette | keeps 0
+
+chocolate-chip-muffins | keeps 3 ; freezes 3
+
+ackee-and-saltfish-with-boiled-green-bananas | keeps 2 ; window 8-24h @1: Soak the salt cod in the fridge
+
+jamaican-cornmeal-porridge | keeps 3
+
+sada-roti-with-tomato-choka | keeps 3 ; ahead 1 @3-4: Make the choka and keep it in the fridge
+
+ugandan-rolex-chapati-egg-rolls | keeps 1 ; ahead 3 @1: Make the dough, wrap and chill ; freezes
+
+boiled-yam-and-egg-sauce | keeps 2
+
+firfir-ethiopian-spiced-injera | keeps 1
+
+twarozek-on-rye-polish-farmer-s-cheese-spread | keeps 3 ; ahead 3 @1-2: Make the spread and keep it covered in the fridge
+
+brazilian-tapioca-crepes-with-cheese-and-eggs | keeps 0
+
+desayuno-chapin-guatemalan-breakfast-plate | keeps 1
+
+lecso-with-eggs-hungarian-pepper-and-tomato-scramble | keeps 1
+
+oladi-ukrainian-kefir-pancakes | keeps 2 ; freezes
+
+bolon-de-verde-with-fried-eggs-ecuadorian-plantain-dumplings | keeps 0
+
+slow-cooker-chicken-and-stuffing | keeps 4 ; freezes 3
+
+slow-cooker-salisbury-steak | keeps 4 ; freezes 3
+
+slow-cooker-pepper-steak | keeps 4 ; freezes 3
+
+slow-cooker-kalua-pork-with-rice | keeps 4 ; freezes 3
+
+one-pot-lemon-pepper-chicken-and-orzo | keeps 3
+
+slow-cooker-apricot-chicken | keeps 4 ; freezes 2
+
+one-pan-tomato-and-basil-linguine | keeps 2
+
+slow-cooker-turkey-breast-with-gravy | keeps 4 ; freezes 3
+
+slow-cooker-brisket-with-onions-potatoes-and-carrots | keeps 4 ; freezes 3 ; ahead 3 @1-6: Cook the brisket and refrigerate it in its gravy
+
+jamaican-brown-stew-chicken-with-rice | keeps 4 ; freezes 2 ; window 2-24h @1: Marinate the chicken in the fridge
+
+one-pot-french-onion-chicken-and-rice | keeps 3
+
+slow-cooker-creamy-italian-chicken | keeps 3
+
+pate-chinois-quebec-beef-corn-and-potato-pie | keeps 4 ; freezes 3 ; ahead 1 @1-3: Assemble the pie, cover and refrigerate
+
+nova-scotia-hodge-podge | keeps 2
+
+bison-burgers-with-caramelized-onions | keeps 3 ; ahead 3 @1: Caramelize the onions and refrigerate
+
+ragout-de-boulettes-quebec-pork-meatball-stew | keeps 4 ; freezes 3 ; ahead 2 @1-4: Make the stew and reheat it to 74°C
+
+newfoundland-cod-au-gratin | keeps 2
+
+montreal-steak-spice-grilled-steaks | keeps 3 ; ahead 7 @1: Mix the steak spice
+
+quebec-salmon-pie-pate-au-saumon | keeps 3 ; freezes 3 ; ahead 2 @1: Make the pastry and keep it chilled
+
+cracker-crusted-lake-erie-perch | keeps 2
+
+acadian-chicken-fricot-chicken-stew-with-dumplings | keeps 3 ; ahead 2 @1-2: Make the broth and pull the chicken, then refrigerate both
+
+vancouver-terimayo-hot-dogs | keeps 0 ; ahead 7 @1: Make the teriyaki sauce and refrigerate
+
+salmon-with-old-fashioned-egg-sauce | keeps 2 ; ahead 3 @1: Hard-boil and peel the eggs
+
+roti-de-porc-aux-patates-jaunes-quebec-pork-roast-with-potatoes | keeps 4 ; freezes 3

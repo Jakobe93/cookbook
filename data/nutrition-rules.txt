@@ -171,6 +171,14 @@ brioche|challah|egg bread | 3695 | ml=0.15 each=70
 misal masala|goda masala | 0
 chopped nuts|mixed nuts|nuts or seeds | 2534
 coconut chutney | 2560 | use=0.35
+butterfly pea|dressing mix|dill seed|summer savory|savory$ | 0
+brown gravy mix|gravy mix | 5351
+stuffing mix | 4070
+dried soybean|dry soybean | 3400 | use=0.7
+injera | 4066 | each=100
+canned ackee|ackee | 1511 | can=0.55 each=300
+frozen waffle|toaster waffle | 3998 | each=35
+rainbow sprinkles|sprinkles | 4318 | use=1
 curry roux|japanese curry | 5351
 taro|gabi | 2505 | each=80
 thin flatbread|lavash|markook | 4049 | each=45
@@ -260,7 +268,7 @@ silken tofu|soft tofu | 4911
 tempeh | 3321
 hummus | 4870
 // Meat
-lean ground beef|extra-lean ground beef|ground beef|ground sirloin | 2683
+lean ground beef|extra-lean ground beef|ground beef|ground sirloin|ground bison|bison | 2683
 ground chuck | 2690
 flank steak|skirt steak|flank or skirt | 6022
 ribeye|rib-eye|rib eye|prime rib|beef rib | 6066 | each=300
@@ -324,7 +332,7 @@ squid|calamari | 3125
 octop | 3117
 // Vegetables
 green onion|scallion|spring onion | 2144
-red onion|yellow onion|white onion|sweet onion|^onion|pearl onion|cipollini | 2401
+red onion|cooking onion|yellow onion|white onion|sweet onion|^onion|pearl onion|cipollini | 2401
 shallot | 2326 | each=30
 leek | 2396
 garlic | 2394 | each=45
@@ -365,7 +373,7 @@ romaine lettuce$|head of lettuce | 2116 | each=500
 lettuce leaf|romaine leaf|lettuce leaves | 2116 | each=10
 iceberg|butter lettuce | 2398 | each=400
 romaine|lettuce|mixed green|spring mix|salad green|mesclun|endive|radicchio|watercress | 2116
-green bean|string bean|snap bean|haricot | 2370
+green bean|wax bean|string bean|snap bean|haricot | 2370
 snow pea|snap pea|sugar snap | 2146
 frozen peas and carrot|peas and carrot|mixed vegetable|frozen vegetable|stir-fry vegetable | 2155
 split pea | 3392

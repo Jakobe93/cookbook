@@ -10,3 +10,51 @@ orange-cream-soda | keeps 0 ; window 1-72h @1-2: Make the orange syrup and chill
 sparkling-lemonade | keeps 0 ; window 1-72h @1-2: Make the lemon syrup and chill it
 
 orange-spritzer | keeps 0
+
+cappuccino | keeps 0
+
+cortado | keeps 0
+
+flat-white | keeps 0
+
+honey-lavender-latte | keeps 0 ; ahead 7 @1-2: Make the lavender syrup and refrigerate
+
+hazelnut-latte | keeps 0
+
+espresso-tonic | keeps 0
+
+pineapple-ginger-smoothie | keeps 0
+
+coffee-banana-smoothie | keeps 0 ; ahead 7 @1: Slice and freeze the bananas
+
+blueberry-muffin-smoothie | keeps 0
+
+chai-banana-smoothie | keeps 0 ; ahead 7 @1: Slice and freeze the bananas
+
+strawberry-cheesecake-smoothie | keeps 0
+
+raspberry-smoothie | keeps 0
+
+sekanjabin-persian-mint-vinegar-cooler | keeps 14 ; ahead 7 @1-3: Make the syrup and refrigerate
+
+bandung-malaysian-rose-syrup-milk | keeps 2 ; ahead 7 @1-3: Make the rose syrup and refrigerate
+
+sujeonggwa-korean-cinnamon-ginger-punch | keeps 7 ; ahead 3 @1-4: Make the punch and chill
+
+jamaican-carrot-juice | keeps 2 ; ahead 1 @1-4: Make the juice and chill
+
+chapman-nigerian-party-punch | keeps 0
+
+masala-soda-indian-spiced-lime-soda | keeps 0 ; ahead 4 @1-2: Make the mint mixture and refrigerate (or freeze it in an ice cube tray)
+
+taiwanese-hot-soy-milk-doujiang | keeps 3 ; window 8-16h @1: Soak the soybeans
+
+lebanese-white-coffee-ahweh-bayda | keeps 0
+
+sbiten-russian-spiced-honey-drink | keeps 3 ; ahead 2 @1-5: Make the sbiten, chill and reheat to serve
+
+butterfly-pea-flower-lemonade | keeps 4 ; ahead 3 @1-3: Make the blue tea and chill
+
+limonada-de-coco-colombian-coconut-limeade | keeps 0
+
+orange-and-lemon-barley-water | keeps 3 ; ahead 2 @1-5: Make the barley water and chill
