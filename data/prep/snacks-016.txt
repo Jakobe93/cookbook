@@ -100,3 +100,19 @@ focaccia-barese-bari-tomato-and-olive-focaccia | keeps 2 ; freezes
 kalitsounia-cretan-cheese-pies | keeps 3 ; freezes
 
 tarte-flambee-bites-alsatian-bacon-and-onion-flatbread | keeps 3
+
+fried-ricotta-stuffed-zucchini-blossoms | keeps 0 ; window 1-6h @1-2: Fill the blossoms and chill
+
+air-fryer-jalapeno-fries | keeps 2
+
+air-fryer-za-atar-chickpeas | keeps 3
+
+queso-frito-colombian-fried-cheese | keeps 0
+
+air-fryer-parmesan-asparagus-fries | keeps 1
+
+crispy-air-fryer-gnocchi-with-marinara | keeps 2
+
+air-fryer-pasta-chips | keeps 3
+
+air-fryer-tofu-fries | keeps 4

@@ -324,3 +324,43 @@ src The Kitchn | https://www.thekitchn.com/recipe-flammenkeuche-from-alsace-tart
 src Sprinkles and Sprouts | https://www.sprinklesandsprouts.com/flammekueche-alsatian-bacon-and-onion-tart/
 ok  Follows The Kitchn (2 cups flour, 3 tbsp oil, 1 tsp salt, 2/3 cup water, 1 onion, 4 oz bacon, 1/2 cup crème fraîche, nutmeg, 260°C (500°F), about 20 minutes, no rise); I use olive oil, which it allows, and left out the optional mushrooms and Emmental
 ok  Sprinkles and Sprouts (summary only, its full text is not to be copied) uses 200 g flour, about 125 g water, 100 g onion, 150 g bacon, fromage blanc with crème fraîche, and a very hot oven for a short bake; amounts match, but it bakes only about 5 minutes, so I kept The Kitchn's longer time and say to look for crisp bacon. Unsure of the right time in a home oven: check the bacon is crisp and cooked through
+
+# fried-ricotta-stuffed-zucchini-blossoms
+src Well Seasoned Studio | https://www.wellseasonedstudio.com/fried-stuffed-squash-blossoms/
+src Food Network (Debi Mazar) | https://www.foodnetwork.com/recipes/fried-squash-blossoms-2106656.amp
+fix Followed Well Seasoned Studio (10 blossoms, 3/4 cup ricotta, 3 tbsp Parmesan, 2 tbsp sage, lemon zest, 3/4 cup flour, 10 oz club soda, oil at 190-205°C, 1-2 min per side). Left out its raw egg yolk because the quick fry might not cook it to 74°C; the filling holds from the 1-hour chill and Food Network's version has no egg either (ricotta only, about 2 min total fry). Food Network's batter uses lager beer and gives no oil temperature; I kept club soda (no alcohol) and chose 190°C, the low end of Well Seasoned's range.
+
+# air-fryer-jalapeno-fries
+src Amanda's Cookin' | https://amandascookin.com/air-fryer-jalapeno-fries/
+src H-E-B | https://heb.com/recipe/recipe-detail/air-fried-buttermilk-soaked-jalapenos
+ok  Followed Amanda's Cookin' (8 large jalapenos, 1/2 cup buttermilk, 1 cup flour, 1 tsp garlic salt, 1 tsp pepper, 4 egg whites, 1 1/2 cups panko, 360°F for 5 minutes, flip, 5 more); I converted 8 jalapenos to about 300 g and cut the yield to 4 snack servings (the page says 36). H-E-B's version uses pickled jalapenos, a buttermilk soak of 10+ minutes, corn flour and 400°F for 14 minutes, so it is a different coating and I only used it to confirm the buttermilk-soak-then-crisp approach and the high heat.
+
+# air-fryer-za-atar-chickpeas
+src Two Sleevers | https://twosleevers.com/air-fryer-chickpeas/
+src Fork To Spoon | https://forktospoon.com/wprm_print/air-fryer-zaatar-spiced-chickpeas
+ok  Two Sleevers uses 1 can chickpeas, 4 tbsp olive oil, 4 tbsp za'atar, salt, 400°F for 18 minutes tossing twice; Fork To Spoon uses 15 oz, 1 tbsp oil, about 1 tsp za'atar plus 2 tsp thyme, 375°F for 12 minutes. I took the middle on oil (2 tbsp), za'atar (2 tbsp) and time (15 minutes) and used 375°F. The patting dry is from Fork To Spoon; the second round of za'atar while hot is from Two Sleevers.
+
+# queso-frito-colombian-fried-cheese
+src My Colombian Recipes | https://www.mycolombianrecipes.com/queso-frito-fried-cheese
+src Salima's Kitchen | https://salimaskitchen.com/queso-frito/
+ok  Followed My Colombian Recipes (1-inch slices of queso de freir, 1/4 cup arepa flour, about 2 minutes per side, drained on paper towels). That page gives no oil amount or temperature, so the 160°C (320°F) comes from Salima's Kitchen (320°F in the recipe, 4 cups oil, cheese patted dry), though its tips mention 350°F; I picked 320°F and a shallower 2 cups of oil in a pot for pieces this size. Salima's skips the cornmeal and fries cubes, and I left out its guava sauce.
+
+# air-fryer-parmesan-asparagus-fries
+src Skinnytaste | https://www.skinnytaste.com/parmesan-asparagus-fries
+src Kitchen at Hoskins | https://www.kitchenathoskins.com/wprm_print/air-fryer-asparagus-fries
+ok  Followed Skinnytaste (1 lb asparagus, 2/3 cup panko, 2/3 cup Parmesan, 2 tbsp flour, 2 eggs, 380°F for 6 to 7 minutes flipping halfway). Kitchen at Hoskins uses 400°F for 6 to 8 minutes, 1 cup panko with 6 tbsp Parmesan, 3 tbsp flour and extra seasoning; I used 385°F as the middle and added a little garlic powder and salt from that version.
+
+# crispy-air-fryer-gnocchi-with-marinara
+src Belly Full | https://bellyfull.net/wprm_print/air-fryer-gnocchi
+src Chef Savvy | https://chefsavvy.com/air-fryer-gnocchi
+ok  Followed Belly Full (17.5 oz shelf-stable gnocchi straight from the package, 400°F for 12 to 15 minutes shaking every 5 minutes, Parmesan and marinara). Chef Savvy agrees on 1 lb gnocchi, 400°F and 12 to 15 minutes; it uses 1 tbsp oil plus 1 tbsp butter and 1 tsp each garlic and onion powder, so I took the middle (1 1/2 tbsp oil, 1/2 tbsp butter, 3/4 tsp powders). I used 1/2 tsp paprika and oregano as in both.
+
+# air-fryer-pasta-chips
+src Little Sunny Kitchen | https://littlesunnykitchen.com/pasta-chips/
+src The Slow Roasted Italian | https://www.theslowroasteditalian.com/?p=110391
+ok  Little Sunny Kitchen uses 8 oz dried pasta, 1 tbsp oil, 375°F for 10 to 12 minutes shaking the basket; The Slow Roasted Italian uses 8 oz, 3 tbsp oil, 400°F for 8 to 10 minutes and rinses the cooked pasta in cold water. I took the middle: 2 tbsp oil, 385°F, 10 minutes per batch, with the cold rinse. Parmesan 3 tbsp sits between 1/4 cup and 2 tbsp.
+
+# air-fryer-tofu-fries
+src Zardy Plants | https://zardyplants.com/recipes/easy-tofu-fries-recipe-vegan-air-fryer-or-oven/
+src My Quiet Kitchen | https://myquietkitchen.com/tofu-fries/
+ok  Followed Zardy Plants (16 oz tofu, strips 1/4 to 1/2 inch thick, nutritional yeast with onion and garlic powder, 1 1/2 tsp paprika, 370°F for 10 to 14 minutes shaking halfway); I used 375°F and pressed extra-firm tofu 20 minutes (the page says 20 to 30 for firm). My Quiet Kitchen uses a cornflake breading with mustard and ketchup batter in a 425°F oven for 20 to 23 minutes, so it is a different coating; I used it to confirm the 1/2 inch strips, pressing the tofu and the 4 to 5 days fridge keeping.
