@@ -152,26 +152,43 @@ def assets():
 
 
 def preview(out, w=1080, h=1920, fps=30):
-    plate = plate_surface(); k = float(os.environ.get('SCALE', 600/1024))   # 240 dp on a 2.5x phone
-    hold0, move, hold1, fade, tail = 0.6, 1.2, 0.5, 0.35, 1.0              # same timing as the app
-    total = hold0 + move + hold1 + fade + tail
-    home = os.environ.get('HOME_SHOT')                     # optional screenshot to fade into
+    """Mirrors src/components/IntroSplash.tsx at 300 dp on a 2.5x phone: navy, logo fades in,
+    glide + sweep, rest, then the logo lifts away and the app settles in (HOME_SHOT, optional)."""
+    plate = plate_surface(); k = float(os.environ.get('SCALE', 750/1024))
+    blank, enter, hold, move, rest, exit_, tail = 0.4, 0.2, 0.15, 1.2, 0.45, 0.65, 1.0
+    t_move = blank + enter + hold; t_exit = t_move + move + rest
+    total = t_exit + exit_ + tail
+    home = os.environ.get('HOME_SHOT')
     home_s = cairo.ImageSurface.create_from_png(home) if home else None
+    def ease_cubic(x):
+        x = min(max(x, 0.0), 1.0); return 4*x**3 if x < 0.5 else 1 - (-2*x + 2)**3/2
+    def lerp_pts(x, pts):                                   # piecewise-linear like RN interpolate
+        for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
+            if x <= x1: return y0 + (y1 - y0)*min(max((x - x0)/(x1 - x0), 0.0), 1.0)
+        return pts[-1][1]
     s, c = surface(w, h)
     p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', f'{w}x{h}',
                           '-r', str(fps), '-i', '-', '-c:v', 'libx264', '-crf', '18', '-preset', 'veryfast',
                           '-pix_fmt', 'yuv420p', '-movflags', '+faststart', out + '.tmp.mp4'], stdin=subprocess.PIPE)
     for i in range(int(total*fps)):
         t = i/fps
+        e = ease_cubic((t - t_exit)/exit_)
         c.set_operator(cairo.OPERATOR_SOURCE); c.set_source_rgb(*NAVY); c.paint(); c.set_operator(cairo.OPERATOR_OVER)
-        f = ease_io((t - hold0 - move - hold1)/fade)
-        if home_s and f > 0:
-            c.save(); c.scale(w/home_s.get_width(), h/home_s.get_height()); c.set_source_surface(home_s, 0, 0); c.paint(); c.restore()
+        if home_s and e > 0:                                   # the app settles in underneath
+            a = lerp_pts(e, [(0, 0), (0.25, 0.35), (1, 1)]); sc = lerp_pts(e, [(0, 0.96), (0.25, 0.96), (1, 1)])
+            c.save(); c.translate(w/2, h/2); c.scale(sc, sc); c.translate(-w/2, -h/2)
+            c.scale(w/home_s.get_width(), h/home_s.get_height()); c.set_source_surface(home_s, 0, 0); c.paint_with_alpha(a); c.restore()
+        navy = lerp_pts(e, [(0, 1), (0.3, 1), (1, 0)])
         c.push_group()
         c.set_source_rgb(*NAVY); c.paint()
-        c.save(); c.translate((w - 1024*k)/2, (h - 1024*k)/2); c.scale(k, k)
-        draw_state(c, plate, min(max((t - hold0)/move, 0.0), 1.0), SPLASH_SHIFT); c.restore()
-        c.pop_group_to_source(); c.paint_with_alpha(1 - f)
+        logo = min(max((t - blank)/enter, 0.0), 1.0) * lerp_pts(e, [(0, 1), (0.4, 0)])
+        if logo > 0:
+            c.push_group()
+            lift, grow = lerp_pts(e, [(0, 0), (0.4, -25)]), lerp_pts(e, [(0, 1), (0.4, 1.08)])
+            c.translate(w/2, h/2 + lift); c.scale(grow*k, grow*k); c.translate(-512, -512)
+            draw_state(c, plate, min(max((t - t_move)/move, 0.0), 1.0), SPLASH_SHIFT)
+            c.pop_group_to_source(); c.paint_with_alpha(logo)
+        c.pop_group_to_source(); c.paint_with_alpha(navy)
         s.flush(); p.stdin.write(bytes(s.get_data()))
     p.stdin.close()
     if p.wait() == 0: os.replace(out + '.tmp.mp4', out); print('wrote', out)

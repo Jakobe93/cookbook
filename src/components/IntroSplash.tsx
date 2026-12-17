@@ -1,17 +1,19 @@
-// The opening animation. It starts on exactly the native splash image (the clock on the
-// dome's peak, hands at 12), then the clock glides to the bottom right while its hands sweep
-// into a check, landing on the app icon, and fades into the app. Plays once per cold start;
-// a tap skips it, and with reduce motion on it just fades.
+// The opening animation. The native splash is plain navy (Android crops its image to a small
+// circle, which would cut the plate off at this size), so the logo fades in here: the clock on
+// the dome's peak with its hands at 12. The clock then glides to the bottom right while its
+// hands sweep into a check, landing on the app icon. Then the logo lifts away and the app
+// settles in underneath. Plays once per cold start; a tap skips it, and with reduce motion on
+// it just fades.
 //
 // The layers come from scripts/brand/brand.py (assets/intro/*). Keep the numbers below in step
 // with that script: everything is in its 1024-unit icon space.
 import * as SplashScreen from 'expo-splash-screen';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { AccessibilityInfo, Animated, Easing, Image, Pressable, StyleSheet, View } from 'react-native';
+import { AccessibilityInfo, Animated, Easing, Image, Pressable, StyleSheet } from 'react-native';
 
 const NAVY = '#141A20';
 const CYAN = '#34C9E8';
-const SIZE = 240; // dp: must match imageWidth of expo-splash-screen in app.json
+const SIZE = 300; // dp
 const k = SIZE / 1024;
 
 const SHIFT = -14;
@@ -23,29 +25,36 @@ const SHORT = 0.36, LONG = 0.62, WIDTH = 0.3;
 const SHORT_END = 315, LONG_END = 360 + 38;
 const PIVOT_END = { x: -0.06, y: 0.16 };
 
-const HOLD = 150, MOVE = 1200, REST = 500, FADE = 350;
+const ENTER = 200, HOLD = 150, MOVE = 1200, REST = 450, EXIT = 650;
 
 const easeIO = (x: number) => x * x * (3 - 2 * x);
 const sweep = (p: number) => easeIO(p) + 0.05 * Math.sin(Math.PI * Math.min(Math.max((p - 0.72) / 0.28, 0), 1));
 const STEPS = Array.from({ length: 41 }, (_, i) => i / 40);
+const track = (f: (p: number) => number) => ({ inputRange: STEPS, outputRange: STEPS.map(f) });
+const turn = (f: (p: number) => number) => ({ inputRange: STEPS, outputRange: STEPS.map((q) => `${f(q)}deg`) });
 
-function track(f: (p: number) => number) {
-  return { inputRange: STEPS, outputRange: STEPS.map(f) };
-}
+// The exit runs on one 0..1 value: the logo lifts and fades first (to 0.4), then the navy clears
+// while the app underneath settles from slightly small to full size.
+export const exitStyle = (exit: Animated.Value) => ({
+  opacity: exit.interpolate({ inputRange: [0, 0.25, 1], outputRange: [0, 0.35, 1] }),
+  transform: [{ scale: exit.interpolate({ inputRange: [0, 0.25, 1], outputRange: [0.96, 0.96, 1] }) }],
+});
 
-export function IntroSplash({ reduceMotion, onDone }: { reduceMotion: boolean; onDone: () => void }) {
+type Props = { reduceMotion: boolean; exit: Animated.Value; onDone: () => void };
+
+export function IntroSplash({ reduceMotion, exit, onDone }: Props) {
   const p = useRef(new Animated.Value(0)).current;
-  const fade = useRef(new Animated.Value(1)).current;
+  const enter = useRef(new Animated.Value(0)).current;
   const [loaded, setLoaded] = useState(0);
   const [skipping, setSkipping] = useState(false);
   const started = useRef(false);
 
   const finish = (ms: number) => {
     setSkipping(true);
-    Animated.timing(fade, { toValue: 0, duration: ms, easing: Easing.out(Easing.quad), useNativeDriver: true }).start(() => onDone());
+    Animated.timing(exit, { toValue: 1, duration: ms, easing: Easing.inOut(Easing.cubic), useNativeDriver: true }).start(() => onDone());
   };
 
-  // Hand over from the native splash once both layers have drawn (or after a short wait).
+  // Start once both layers have drawn (or after a short wait), hiding the native splash.
   useEffect(() => {
     const t = setTimeout(() => setLoaded(2), 700);
     return () => clearTimeout(t);
@@ -58,13 +67,17 @@ export function IntroSplash({ reduceMotion, onDone }: { reduceMotion: boolean; o
     AccessibilityInfo.isReduceMotionEnabled()
       .catch(() => false)
       .then((systemReduce) => {
-        if (reduceMotion || systemReduce) return finish(250);
+        if (reduceMotion || systemReduce) {
+          enter.setValue(1);
+          return finish(350);
+        }
         anim = Animated.sequence([
+          Animated.timing(enter, { toValue: 1, duration: ENTER, easing: Easing.out(Easing.quad), useNativeDriver: true }),
           Animated.delay(HOLD),
           Animated.timing(p, { toValue: 1, duration: MOVE, easing: Easing.linear, useNativeDriver: true }),
           Animated.delay(REST),
         ]);
-        anim.start(({ finished }) => finished && finish(FADE));
+        anim.start(({ finished }) => finished && finish(EXIT));
       });
     return () => anim?.stop();
   }, [loaded]); // eslint-disable-line react-hooks/exhaustive-deps -- runs once, when the layers are ready
@@ -79,17 +92,21 @@ export function IntroSplash({ reduceMotion, onDone }: { reduceMotion: boolean; o
         m,
       };
     };
-    const R = START.r;
+    const lift = { inputRange: [0, 0.4], extrapolate: 'clamp' as const };
     return {
       tx: p.interpolate(track((q) => (at(q).x - START.x) * k)),
       ty: p.interpolate(track((q) => (at(q).y - START.y) * k)),
       scale: p.interpolate(track((q) => at(q).r / START.r)),
-      px: p.interpolate(track((q) => R * PIVOT_END.x * at(q).m * k)),
-      py: p.interpolate(track((q) => R * PIVOT_END.y * at(q).m * k)),
-      shortRot: p.interpolate({ ...track((q) => SHORT_END * sweep(q)), outputRange: STEPS.map((q) => `${SHORT_END * sweep(q)}deg`) }),
-      longRot: p.interpolate({ ...track((q) => LONG_END * sweep(q)), outputRange: STEPS.map((q) => `${LONG_END * sweep(q)}deg`) }),
+      px: p.interpolate(track((q) => START.r * PIVOT_END.x * at(q).m * k)),
+      py: p.interpolate(track((q) => START.r * PIVOT_END.y * at(q).m * k)),
+      shortRot: p.interpolate(turn((q) => SHORT_END * sweep(q))),
+      longRot: p.interpolate(turn((q) => LONG_END * sweep(q))),
+      logoOpacity: Animated.multiply(enter, exit.interpolate({ ...lift, outputRange: [1, 0] })),
+      logoScale: exit.interpolate({ ...lift, outputRange: [1, 1.08] }),
+      logoLift: exit.interpolate({ ...lift, outputRange: [0, -10] }),
+      navy: exit.interpolate({ inputRange: [0, 0.3, 1], outputRange: [1, 1, 0] }),
     };
-  }, [p]);
+  }, [p, enter, exit]);
 
   const face = FACE * k;
   const R = START.r * k;
@@ -114,9 +131,12 @@ export function IntroSplash({ reduceMotion, onDone }: { reduceMotion: boolean; o
   };
 
   return (
-    <Animated.View style={[StyleSheet.absoluteFill, styles.wrap, { opacity: fade }]} pointerEvents={skipping ? 'none' : 'auto'}>
-      <Pressable style={StyleSheet.absoluteFill} onPress={() => !skipping && finish(200)} accessibilityLabel="Skip intro" />
-      <View style={styles.box} pointerEvents="none">
+    <Animated.View style={[StyleSheet.absoluteFill, styles.wrap, { opacity: s.navy }]} pointerEvents={skipping ? 'none' : 'auto'}>
+      <Pressable style={StyleSheet.absoluteFill} onPress={() => !skipping && finish(350)} accessibilityLabel="Skip intro" />
+      <Animated.View
+        style={[styles.box, { opacity: s.logoOpacity, transform: [{ translateY: s.logoLift }, { scale: s.logoScale }] }]}
+        pointerEvents="none"
+      >
         <Image source={require('../../assets/intro/base.png')} style={styles.base} fadeDuration={0} onLoad={() => setLoaded((n) => n + 1)} />
         <Animated.View
           style={{
@@ -134,7 +154,7 @@ export function IntroSplash({ reduceMotion, onDone }: { reduceMotion: boolean; o
             {hand(LONG, s.longRot)}
           </Animated.View>
         </Animated.View>
-      </View>
+      </Animated.View>
     </Animated.View>
   );
 }

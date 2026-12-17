@@ -10,10 +10,10 @@ import { ShareIntentProvider, useShareIntentContext } from 'expo-share-intent';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
 import * as SystemUI from 'expo-system-ui';
-import { useEffect, useMemo, useState } from 'react';
-import { Alert } from 'react-native';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { Alert, Animated, StyleSheet } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
-import { IntroSplash } from '@/components/IntroSplash';
+import { exitStyle, IntroSplash } from '@/components/IntroSplash';
 import { AppProvider, useApp, useTheme } from '@/lib/store';
 import { allJobs } from '@/lib/getAhead';
 import { scheduleGroceryReminder, schedulePrep } from '@/lib/reminders';
@@ -53,6 +53,8 @@ function Shell({ fontsReady }: { fontsReady: boolean }) {
 
   // The intro takes over from the native splash once the app is ready, and hides it.
   const [intro, setIntro] = useState(true);
+  const exit = useRef(new Animated.Value(0)).current;
+  const reveal = useMemo(() => exitStyle(exit), [exit]);
 
   // Keep the weekly grocery-day reminder in step with Settings.
   const { reminder, groceryDay, reminderHour } = state.planSettings;
@@ -103,18 +105,22 @@ function Shell({ fontsReady }: { fontsReady: boolean }) {
   return (
     <>
       <StatusBar style={c.dark ? 'light' : 'dark'} />
-      <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: c.bg }, animation: motion }}>
-        <Stack.Screen name="(tabs)" />
-        <Stack.Screen name="onboarding" options={{ animation: 'fade', gestureEnabled: false }} />
-        <Stack.Screen name="recipe/[id]" />
-        <Stack.Screen name="prices" />
-        <Stack.Screen name="import" />
-        <Stack.Screen name="cook/[id]" options={{ animation: 'fade' }} />
-        <Stack.Screen name="pantry" />
-        <Stack.Screen name="history" />
-        <Stack.Screen name="prep" />
-      </Stack>
-      {intro && <IntroSplash reduceMotion={state.reduceMotion} onDone={() => setIntro(false)} />}
+      <Animated.View style={[styles.app, intro && reveal]}>
+        <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: c.bg }, animation: motion }}>
+          <Stack.Screen name="(tabs)" />
+          <Stack.Screen name="onboarding" options={{ animation: 'fade', gestureEnabled: false }} />
+          <Stack.Screen name="recipe/[id]" />
+          <Stack.Screen name="prices" />
+          <Stack.Screen name="import" />
+          <Stack.Screen name="cook/[id]" options={{ animation: 'fade' }} />
+          <Stack.Screen name="pantry" />
+          <Stack.Screen name="history" />
+          <Stack.Screen name="prep" />
+        </Stack>
+      </Animated.View>
+      {intro && <IntroSplash reduceMotion={state.reduceMotion} exit={exit} onDone={() => setIntro(false)} />}
     </>
   );
 }
+
+const styles = StyleSheet.create({ app: { flex: 1 } });
