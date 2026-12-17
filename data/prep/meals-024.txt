@@ -96,3 +96,27 @@ chicken-afritada | keeps 3 ; freezes 2
 arroz-chaufa-peruvian-chicken-fried-rice | keeps 3 ; ahead 1 @1: Cook and chill the rice
 
 kabuli-pulao | keeps 3 ; freezes 3 ; ahead 1 @1-3: Fry the onions, braise the lamb and make the toppings
+
+liege-waffles | keeps 2 ; freezes 3 ; ahead 1 @1-3: Make the dough and let it rise overnight in the fridge, then let it warm up before adding the sugar
+
+churro-waffles | keeps 2
+
+pumpkin-waffles | keeps 3 ; freezes 3
+
+cinnamon-roll-pancakes | keeps 5 ; freezes 3
+
+red-velvet-pancakes | keeps 3 ; freezes
+
+carrot-cake-pancakes | keeps 4 ; freezes 3
+
+sourdough-discard-pancakes | keeps 3 ; freezes
+
+sheet-pan-pancakes | keeps 3 ; freezes
+
+hong-kong-french-toast | keeps 0
+
+banana-bread-french-toast | keeps 3
+
+buckwheat-crepes-with-caramelized-apples | keeps 2
+
+crepes-suzette | keeps 0

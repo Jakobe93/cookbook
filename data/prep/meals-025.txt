@@ -1,0 +1,120 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+turkey-sausage-patties-with-scrambled-eggs | keeps 3 ; freezes 3 ; ahead 1 @1: Mix and shape the patties and refrigerate, covered
+
+almond-flour-pancakes | keeps 4 ; freezes 3
+
+cottage-cheese-scrambled-eggs | keeps 0
+
+smoked-salmon-egg-wraps | keeps 1
+
+portobello-baked-eggs | keeps 0
+
+breakfast-stuffed-sweet-potatoes | keeps 0 ; ahead 3 @1: Bake the sweet potatoes, cool and refrigerate, then microwave until hot before stuffing
+
+greek-yogurt-waffles | keeps 3 ; freezes 3
+
+egg-white-oatmeal | keeps 0
+
+huevos-a-la-mexicana | keeps 0
+
+microwave-mug-omelette | keeps 0
+
+breakfast-salad-with-fried-eggs | keeps 0 ; ahead 1 @1: Chop the cucumber, tomatoes and pepper and refrigerate unsalted (add the avocado fresh)
+
+gyeran-jjim-korean-steamed-eggs | keeps 0
+
+chickpea-flour-frittata | keeps 3 ; ahead 2 @1-4: Bake, cool and refrigerate, then serve cold or warm slices through
+
+champorado-filipino-chocolate-rice-porridge | keeps 3
+
+sabudana-khichdi-tapioca-pearls-with-potato-and-peanuts | keeps 1 ; window 6-12h @1: Rinse and soak the sabudana overnight
+
+kinche-ethiopian-cracked-wheat-porridge | keeps 3
+
+buckwheat-kasha-with-milk | keeps 3 ; ahead 3 @1-2: Cook the buckwheat and refrigerate, then warm it in the milk in the morning
+
+creamy-vanilla-millet-porridge | keeps 4 ; freezes 1 ; ahead 3 @1-4: Make and refrigerate, then reheat with a splash of milk or water as it firms up when cold
+
+pesarattu-andhra-green-mung-bean-crepes | keeps 3 ; window 4-12h @1: Soak the mung beans and rice ; ahead 3 @2: Make the batter and refrigerate it
+
+thalipeeth-maharashtrian-multigrain-flatbread | keeps 2
+
+misal-pav-spicy-sprouted-bean-curry-with-buns | keeps 4 ; freezes 1 ; ahead 3 @1-4: Make the curry and refrigerate, then reheat until steaming (74°C) and add the toppings when serving
+
+lablabi-tunisian-chickpea-and-bread-soup | keeps 4 ; freezes 3 ; ahead 3 @1,3-4: Make the soup and refrigerate it without the bread, then reheat until steaming (74°C) and pour over fresh toast
+
+fattet-hummus-crispy-pita-with-chickpeas-and-garlicky-yogurt | keeps 2 ; ahead 1 @1: Bake the pita chips and keep them in an airtight container at room temperature
+
+bubur-kacang-hijau-indonesian-mung-bean-coconut-porridge | keeps 2 ; window 4-14h @1: Soak the mung beans ; ahead 2 @2-4: Make and refrigerate, then reheat gently with a splash of water and a drizzle of coconut milk
+
+breakfast-poutine | keeps 0
+
+toad-in-the-hole | keeps 3 ; ahead 1 @1: Make the batter, cover and chill
+
+galette-complete-buckwheat-crepes-with-ham-cheese-and-egg | keeps 0 ; window 2-24h @1-2: Make the batter and chill it
+
+newfoundland-fish-and-brewis | keeps 2 ; window 8-24h @1: Soak the salt cod and hard bread in the fridge
+
+ham-and-cheddar-egg-bread-bowls | keeps 0
+
+new-zealand-bacon-and-egg-pie | keeps 3
+
+impossible-ham-and-cheese-pie | keeps 3
+
+masala-french-toast-savoury-indian-egg-toast | keeps 0
+
+huevos-motulenos-yucatan-eggs-with-beans-ham-and-peas | keeps 0 ; ahead 2 @1-2: Make the tomato sauce and beans, then reheat them
+
+montreal-smoked-meat-hash-with-eggs | keeps 0 ; ahead 3 @1: Make the chile sauce and keep it in the fridge
+
+breakfast-lasagna | keeps 4 ; freezes 3 ; ahead 1 @1-3: Assemble, cover and refrigerate, then bake in the morning
+
+sausage-and-egg-breakfast-braid | keeps 2
+
+roasted-vegetable-and-halloumi-couscous | keeps 3
+
+pasta-alla-norma | keeps 3 ; ahead 3 @1: Roast the eggplant
+
+koshari-egyptian-lentils-rice-and-pasta | keeps 3 ; ahead 1 @2: Make the tomato sauce
+
+pav-bhaji-mumbai-vegetable-mash-with-buttered-buns | keeps 2 ; freezes 1
+
+matar-paneer-with-basmati-rice | keeps 2
+
+vegetable-biryani | keeps 2
+
+gemista-greek-stuffed-tomatoes-and-peppers | keeps 3 ; ahead 1 @3: Make the filling
+
+tempeh-kecap-indonesian-sweet-soy-tempeh-with-rice | keeps 3
+
+dubu-jorim-korean-braised-tofu-with-rice | keeps 3
+
+tortang-talong-filipino-eggplant-omelette-with-rice | keeps 3
+
+vegetable-maqluba-palestinian-upside-down-rice | keeps 3
+
+revithia-greek-lemon-chickpea-soup | keeps 4 ; freezes 2
+
+pasta-al-limone-lemon-parmesan-spaghetti | keeps 3
+
+pasta-al-tonno-tuna-and-tomato-pasta | keeps 3
+
+pastina-with-egg-and-parmesan | keeps 2
+
+wafu-pasta-japanese-butter-soy-mushroom-spaghetti | keeps 3
+
+egg-fried-noodles | keeps 3
+
+gochujang-butter-noodles | keeps 3
+
+tomato-and-egg-stir-fry-xihongshi-chao-jidan | keeps 2
+
+oyakodon-japanese-chicken-and-egg-rice-bowl | keeps 2
+
+smash-burger-tacos | keeps 0
+
+tuna-and-white-bean-salad-tonno-e-fagioli | keeps 3
+
+you-po-mian-chinese-hot-oil-noodles | keeps 0
+
+salmon-salad-sandwiches | keeps 3

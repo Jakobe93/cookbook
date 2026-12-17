@@ -59,10 +59,10 @@ olive oil to cover|oil to cover | 451 | use=0.15
 olive oil for poaching | 451 | use=0.2
 olive oil for the marinade|oil for the marinade|marinade oil | 451 | use=0.25
 ^(extra[- ]virgin )?olive oil|^light olive oil | 422
-vegetable oil|canola oil|neutral oil|avocado oil|grapeseed oil|sunflower oil|peanut oil|^oil$ | 451
+vegetable oil|vegetable or olive oil|olive or vegetable oil|canola oil|neutral oil|avocado oil|grapeseed oil|sunflower oil|peanut oil|^oil$ | 451
 coconut oil | 420
 sesame oil | 451
-^ghee | 17
+^ghee|niter kibbeh | 17
 ^(cold |unsalted |salted |vegan )?butter$|^butter \(|^unsalted butter|^butter or |^butter for |^butter, for | 118
 shortening|vegetable suet|suet | 446
 ^lard | 464
@@ -131,13 +131,14 @@ rolled oats|quick oats|old-fashioned oats|large-flake oats|quick-cooking oats|st
 cooked (jasmine |basmati |white |long-grain |short-grain |brown )?rice|day-old rice|leftover rice|^rice, cooked | 4523
 brown rice | 4496
 wild rice | 4450
+^cooked .*rice | 4523
 short-grain|arborio|sushi rice|carnaroli|risotto rice | 4476
 glutinous rice|sticky rice|sweet rice | 4424
 jasmine rice|basmati rice|long-grain|white rice|^rice$|parboiled rice|instant rice | 4471
 cooked quinoa | 5917
 ^quinoa|sorghum|millet | 4495
 couscous | 4420
-bulgur | 4414
+bulgur|cracked wheat | 4414
 pearl barley|^barley | 4411
 rice noodle|rice vermicelli|vermicelli|rice stick|pad thai noodle|wide fresh rice noodle|flat rice noodle|glass noodle|sweet potato noodle|cellophane|mung bean noodle|bean thread | 4888 | ml=0.4
 instant ramen|ramen noodle|ramen$ | 4512 | each=85
@@ -167,6 +168,9 @@ bagel | 3671 | ml=0.3
 english muffin | 3900
 croissant|crescent roll dough|crescent dough|crescent roll | 3882
 brioche|challah|egg bread | 3695 | ml=0.15 each=70
+misal masala|goda masala | 0
+chopped nuts|mixed nuts|nuts or seeds | 2534
+coconut chutney | 2560 | use=0.35
 curry roux|japanese curry | 5351
 taro|gabi | 2505 | each=80
 thin flatbread|lavash|markook | 4049 | each=45
@@ -277,7 +281,7 @@ pork shoulder|pork butt|boston butt|carnitas | 1813
 back rib|spare rib|pork rib|^ribs | 1893
 pork chop|pork loin|pork cutlet|^pork | 1777
 peameal|back bacon|canadian bacon | 1981
-bacon|pancetta|guanciale | 1936 | use=0.6 each=25
+bacon|salt pork|fatback|pancetta|guanciale | 1936 | use=0.6 each=25
 prosciutto|serrano | 501502
 ham|capicola|capocollo | 1148
 salami|soppressata|chorizo, cured|cured chorizo | 1200
@@ -324,10 +328,10 @@ red onion|yellow onion|white onion|sweet onion|^onion|pearl onion|cipollini | 24
 shallot | 2326 | each=30
 leek | 2396
 garlic | 2394 | each=45
-yukon gold|taro|lotus root|russet|baby potato|baby gold potato|gold potato|red potato|new potato|fingerling|yellow-fleshed potato|yellow potato|^potato|hash brown|tater tot|frozen fry|fries | 2505
+yukon gold|mini potato|taro|lotus root|russet|baby potato|baby gold potato|gold potato|red potato|new potato|fingerling|yellow-fleshed potato|yellow potato|^potato|hash brown|tater tot|frozen fry|fries | 2505
 sweet potato|yam | 2240
 cherry tomato|grape tomato | 2460 | each=17
-plum tomato|roma tomato|^tomato$|^tomatoes|ripe tomato|heirloom tomato|beefsteak | 2460 | each=120
+plum tomato|roma tomato|^tomato$|^tomatoes|ripe tomato|firm tomato|heirloom tomato|beefsteak | 2460 | each=120
 crushed tomato|diced tomato|chopped tomato|whole tomato|whole peeled tomato|peeled tomato|canned tomato|tomato passata|passata|stewed tomato|fire-roasted tomato|tomatoes with green chil | 4736 | can=1
 tomato paste | 2258
 tomato purée|tomato puree | 2259
@@ -525,7 +529,7 @@ orgeat | 4318 | use=0.8
 blue cura[cç]ao|flavoured syrup|flavored syrup | 4318 | use=0.8
 cream of coconut | 2564
 tonkatsu sauce|okonomiyaki sauce | 1133 | use=1.6
-fine sev|thin sev|nylon sev|^sev$|boondi | 4886 | use=1.4
+fine sev|thin sev|nylon sev|^sev$|boondi|thick sev|snack mix | 4886 | use=1.4
 yuca|cassava|manioc | 2045 | each=500
 veggie stick|vegetable stick|crudit | 2380 | use=0.6
 gochugaru|korean chili flake | 177

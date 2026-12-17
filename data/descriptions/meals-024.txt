@@ -95,3 +95,27 @@ chicken-afritada | A cozy Filipino tomato stew of chicken, potatoes, carrots, be
 arroz-chaufa-peruvian-chicken-fried-rice | Peru's beloved Chinese-style fried rice with ginger-garlic chicken, ham, omelette strips and green onions in soy sauce. It packs well for work; sprinkle with water and microwave to 74°C, and squeeze on the lime at lunch.
 
 kabuli-pulao | Afghanistan's national dish: fluffy basmati rice steamed over tender spiced lamb, topped with sweet sautéed carrots, raisins and toasted almonds. It reheats well for lunch; sprinkle with water and microwave to 74°C.
+
+liege-waffles | Chewy, brioche-like yeasted waffles from Liège in Belgium, studded with pearl sugar that caramelizes into crunchy pockets on the iron. They are sweet enough to eat warm and plain, no syrup needed. Look for pearl sugar in the baking aisle or online.
+
+churro-waffles | Crisp churro-style waffles made from a real churro dough, brushed with butter and rolled in cinnamon sugar, with a warm chocolate dipping sauce. Leftovers re-crisp in a 150°C (300°F) oven in 4 to 6 minutes.
+
+pumpkin-waffles | Crisp, fluffy pumpkin spice waffles with brown sugar and maple in the batter, topped with warm maple syrup and toasted pecans. Leftover waffles freeze well and reheat in the toaster.
+
+cinnamon-roll-pancakes | Fluffy pancakes with a brown sugar cinnamon swirl cooked right in, drizzled with a cream cheese glaze, so they taste like a cinnamon roll without the rising time. Makes about 8.
+
+red-velvet-pancakes | Tender, lightly chocolatey red velvet pancakes with a fluffy cream cheese glaze and fresh raspberries. A fun Valentine's Day or Christmas morning breakfast. Makes about 16.
+
+carrot-cake-pancakes | Soft, warmly spiced pancakes full of grated carrot, topped with a maple cream cheese spread and toasted nuts, like carrot cake for breakfast. Makes 11 or 12.
+
+sourdough-discard-pancakes | Big, fluffy pancakes with a gentle sourdough tang that use up a full cup of starter discard straight from the fridge, no waiting. Makes about 8 large pancakes.
+
+sheet-pan-pancakes | One big fluffy pancake baked in a sheet pan and cut into squares, so the whole family eats at once and nobody stands at the stove. Top it with berries, chocolate chips or sliced banana before baking.
+
+hong-kong-french-toast | The Hong Kong café classic: thick milk bread layered with peanut butter, dipped in egg and fried until crisp and golden, then topped with butter and sweetened condensed milk. Rich and best shared with a cup of milk tea. Contains peanuts.
+
+banana-bread-french-toast | Slices of day-old banana bread dipped in cinnamon egg and pan-fried until caramelized and golden, topped with fresh banana, walnuts and maple syrup. A great way to use up the app's Banana Bread or a bakery loaf.
+
+buckwheat-crepes-with-caramelized-apples | Thin, nutty crêpes made with buckwheat flour as in Brittany, folded and topped with apples cooked in a salted butter caramel. Naturally wheat-free; check your buckwheat flour is labelled gluten-free if that matters.
+
+crepes-suzette | The French classic: thin, orange-scented crêpes folded into quarters and warmed in a buttery fresh orange and lemon sauce. Made without the usual orange liqueur, so it is family-friendly and nothing is set alight.

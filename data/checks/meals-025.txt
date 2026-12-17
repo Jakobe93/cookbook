@@ -1,0 +1,383 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# turkey-sausage-patties-with-scrambled-eggs
+src Taste of Home | https://www.tasteofhome.com/recipes/turkey-breakfast-sausage-patties/print
+src Well Plated | https://www.wellplated.com/turkey-sausage/
+ok  Taste of Home: 1 lb (450 g) lean ground turkey, 1 tsp sage, 1/2 tsp each salt, fennel and thyme, 1/8 tsp garlic powder and pepper and dashes of warm spice, shaped into 8 patties and cooked 4-6 min a side over medium until no longer pink; we follow its seasoning and patty count and make its 1-hour chill optional (ahead)
+ok  Well Plated: 1 lb turkey with 1 tbsp maple syrup, 1 tsp sage, 1 tsp kosher salt (about 1/2 tsp table salt, as we use), 1/4 tsp chili flakes and nutmeg, cooked about 3 + 2 min to 165°F, keeps 4 days and freezes 3 months; we borrow its maple and chili flakes
+ok  The 6 scrambled eggs are our addition to make a full breakfast, cooked until no runny egg is left
+
+# almond-flour-pancakes
+src Love and Lemons | https://www.loveandlemons.com/almond-flour-pancakes/
+src Wholesome Yum | https://www.wholesomeyum.com/keto-almond-flour-pancakes-recipe/comment-page-1/
+ok  Love and Lemons: 1 1/3 cups almond flour, 1 tsp baking powder, 1/4 tsp salt, 1/4 cup almond milk, 2 eggs, 1 tbsp maple syrup and 1 tsp vanilla for 6 small pancakes serving 2, 1/4-cup portions over medium-low, 1-2 min a side; ours is that recipe doubled
+ok  Wholesome Yum: 1 cup almond flour, 1 tsp baking powder, 2 eggs and 1/3 cup almond milk, cooked over medium-low about 1 1/2-2 min then 1-2 min after flipping; keeps a week in the fridge and freezes 3 months (we say 4 days)
+
+# cottage-cheese-scrambled-eggs
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/scrambled-eggs-with-cottage-cheese/
+src Well Plated | https://www.wellplated.com/cottage-cheese-eggs/
+ok  Feel Good Foodie: 4 eggs, 1/2 cup cottage cheese and 1 tbsp butter for 2, cooked over medium 3-5 min by pushing the edges in, served with toast and chives; we follow its amounts with less butter
+ok  Well Plated: 3 eggs, 1/2 cup low-fat cottage cheese and 1/2 tbsp butter, turned to low once the butter melts, 3-5 min, no added salt because the cottage cheese is salty; we use its butter, low heat and only a pinch of salt
+fix Both take the eggs off while still a little wet; we cook until no runny egg is left, as Health Canada advises for egg dishes
+
+# smoked-salmon-egg-wraps
+src Eggland's Best | https://www.egglandsbest.com/recipes/egg-wraps-with-smoked-salmon
+src Killing Thyme | https://www.killingthyme.net/egg-white-smoked-salmon-wrap/
+ok  Eggland's Best: 4 eggs seasoned with paprika, salt and pepper make 4 thin wraps cooked on both sides until cooked through, each filled with 1 tbsp cream cheese, 1 oz smoked salmon, furikake and arugula; we follow it but brush the pan with 2 tsp oil in all instead of up to 4 tbsp, and serve 2 wraps each
+ok  Killing Thyme: a thin egg-white omelette per wrap, cooked about 2 min then flipped until fully set, with 2 oz smoked salmon, goat cheese, spinach and everything bagel seasoning per person; it backs up our 2 oz (57 g) salmon a serving, and we use its everything bagel seasoning in place of furikake
+
+# portobello-baked-eggs
+src Healthy Food Guide | https://www.healthyfood.com/healthy-recipes/eggs-baked-in-portobello-mushrooms/
+src Inspired Taste | https://inspiredtaste.net/6216/roasted-portobello-with-eggs
+ok  Healthy Food Guide: 4 portobellos with gills scooped out, 2 tbsp oil, 4 eggs, 4 tbsp mozzarella and 3 tbsp parmesan, baked at 180°C 15 min until set, with a salsa of 2 avocados, 3-4 tomatoes, sweet chilli sauce and coriander for 4; we keep the mushrooms, eggs and cheese, halve the salsa and use 1 tbsp oil, for 2 hungry people
+ok  Inspired Taste roasts the oiled caps alone at 190°C (375°F) about 25 min until tender and juicy before adding eggs; we take its idea and pre-roast 10 minutes, pouring off the juice so the eggs don't sit in liquid
+fix Neither source gives a firm yolk (Inspired Taste serves them runny); we bake 18-22 minutes until the yolks are firm, as Health Canada advises for egg dishes
+
+# breakfast-stuffed-sweet-potatoes
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/loaded-breakfast-sweet-potatoes/
+src Damn Delicious | https://damndelicious.net/?p=1654
+ok  Feel Good Foodie: 2 sweet potatoes baked at 220°C (425°F) 40-50 min, 4 eggs scrambled with 2 tbsp milk in 1 tbsp butter, topped with salsa, avocado and sour cream, for 2; we double the potatoes, eggs and milk
+ok  Damn Delicious: 4 sweet potatoes baked at 200°C (400°F) about 1 hour, filled with scrambled eggs, sausage, tomatoes and 1 cup cheddar for 4; we add half its cheddar and swap the sour cream for Greek yogurt to keep it lighter
+fix Feel Good Foodie stops the eggs with a little liquid egg left; we cook until no runny egg is left, as Health Canada advises
+
+# greek-yogurt-waffles
+src Creme De La Crumb | https://www.lecremedelacrumb.com/greek-yogurt-waffles
+src The Stay At Home Chef | https://thestayathomechef.com/greek-yogurt-waffles
+ok  Creme De La Crumb: 2 eggs, 1 3/4 cups milk, 1/2 cup Greek yogurt, 1 tbsp sugar or maple syrup, 2 cups flour, 1 1/2 tbsp baking powder and 1/4 tsp salt for 4, cooked as the iron directs; we follow it and add vanilla and a yogurt-berry topping
+ok  The Stay At Home Chef uses the same eggs, milk, yogurt and flour with 1 tbsp baking powder plus 1/2 tsp baking soda and 1 tsp vanilla, about 1/2 cup batter per Belgian waffle for 4-6 min, held at 93°C (200°F); waffles keep 3 days and freeze 3 months
+
+# egg-white-oatmeal
+src Eating Bird Food | https://www.eatingbirdfood.com/wprm_print/40570
+src Live Eat Learn | https://www.liveeatlearn.com/egg-white-oatmeal/
+ok  Eating Bird Food: per serving 1/2 cup oats, 1/2 banana, 1/2 tsp cinnamon, a pinch of salt and 1 cup water or milk cooked 6-7 min over medium-high, then 1/4 cup egg whites stirred in constantly 1-2 min, topped with peanut butter; ours is that doubled
+ok  Live Eat Learn: per serving 1/2 cup oats and 1 cup water with 2 egg whites (about 1/3 cup) stirred into the hot oats, plus an extra 30 seconds of cooking for food safety; it matches our amounts
+fix We stir the whites over the heat a minute longer than Eating Bird Food, until no glossy white is left and it reaches 74°C, and use pasteurized carton whites, as Health Canada advises for egg dishes
+
+# huevos-a-la-mexicana
+src Rick Bayless | https://rickbayless.com/recipe/scrambled-eggs-with-mexican-flavors
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/huevos-a-la-mexicana/
+ok  Rick Bayless: 3 tbsp fat, 3 serranos or 1 jalapeño, 1 small onion, 1 medium-large tomato, 8 eggs and a scant 1 tsp salt, vegetables 5 min over medium, eggs scrambled over medium-low; we follow it with 2 tbsp oil and 3/4 tsp salt
+ok  Chili Pepper Madness: 6 eggs, 1/2 small onion, 1-2 serranos and 1-2 Roma tomatoes (cooked 2-3 min to drive off liquid), eggs 2-3 min on medium-low, served with warm tortillas, beans and salsa, for 3; we take its tomato step and serving
+fix Both stop at soft, moist curds; we cook until no runny egg is left, as Health Canada advises
+
+# microwave-mug-omelette
+src MyPlate | https://www.myplate.gov/recipes/veggie-omelet-mug
+src Spend With Pennies | https://www.spendwithpennies.com/microwave-omelette/
+ok  MyPlate: per 12 oz (350 ml) mug 2 eggs, 2 tbsp milk, a pinch of salt and pepper, 1/4 cup chopped mushrooms and 2 tbsp cheddar, 45 seconds on high, stir, then 60-90 seconds until puffed and set; we follow its amounts and times
+ok  Spend With Pennies: 2 eggs, 1 tsp butter and 2 tbsp cheddar per mug, 45 seconds then 35-45 seconds more after stirring in the mix-ins; we take its tip of adding the vegetables once the eggs are part set so they don't sink
+
+# breakfast-salad-with-fried-eggs
+src The Endless Meal | https://www.theendlessmeal.com/healthy-breakfast-salad/
+src Wholesome Yum | https://www.wholesomeyum.com/breakfast-salad/
+ok  The Endless Meal: for 2, 1 1/2 cups cucumber, 1 cup cherry tomatoes, 1 red pepper, 1 avocado, 1/4 cup each basil, parsley and toasted cashews, 1 tbsp olive oil and 1/4 tsp each salt and pepper, each plate topped with one egg fried 3-5 min over medium in butter; we follow the salad and fry in olive oil
+ok  Wholesome Yum: 2 fried eggs per serving over greens, tomatoes and avocado with lemon wedges, flipped for over-easy if you like; we use its 2 eggs a person so the salad is a full meal
+fix Both suggest a runny yolk; we flip and cook until the yolks are firm, as Health Canada advises
+
+# gyeran-jjim-korean-steamed-eggs
+src Maangchi | https://www.maangchi.com/?p=17388
+src Food Network | https://www.foodnetwork.com/recipes/gyeranjjim-korean-steamed-eggs-21670485
+ok  Maangchi: 4-5 eggs, 1 cup salted chicken broth (or water with fish sauce), 1 green onion and 2 tsp sesame oil, covered with a dome-shaped bowl over medium-low 8-10 min in stainless steel or 12-13 in earthenware until steam escapes, served with rice; we follow it with 5 eggs
+ok  Food Network (Esther Choi): 5 eggs, 1 tbsp Korean salted shrimp and 1 1/2 cups dashi in a 3-cup ttukbaegi, stirred early as it sets then finished 2 min under an upside-down bowl on low; it backs up our egg-to-liquid ratio and we take its early stirring so the bottom doesn't scorch
+
+# chickpea-flour-frittata
+src Vegan Richa | https://www.veganricha.com/chickpea-flour-frittata-vegan-frittata/
+src The Plant Based School | https://theplantbasedschool.com/vegan-frittata/
+ok  Follows Vegan Richa (1 1/2 cups chickpea flour, 1 1/2 cups water, 1/4 cup plant yogurt, 1/4 tsp kala namak, turmeric, cayenne, 1 tbsp oil, 2 cups chopped vegetables plus greens, 23 cm pie pan at 190°C for 45-50 minutes, rest 10 minutes); we picked broccoli, red pepper and spinach from her list of vegetables
+ok  The Plant Based School uses the same equal flour-to-water batter (1 cup each) with oil and kala namak, but bakes a thinner layer in a 23 cm square pan at 200°C for about 18 minutes, so the longer bake suits our deeper pie plate
+
+# champorado-filipino-chocolate-rice-porridge
+src The Little Epicurean | https://www.thelittleepicurean.com/wprm_print/champorado-filipino-chocolate-rice-porridge
+src Kawaling Pinoy | https://www.kawalingpinoy.com/champorado/comment-page-1/
+ok  Follows The Little Epicurean (1 cup glutinous rice, 6 cups water, pinch of salt, 1/4 cup Dutch cocoa, 85 g dark chocolate, 1/4 cup brown sugar; simmered uncovered 15-20 minutes, then chocolate stirred in 2-3 minutes; 6 servings, evaporated or coconut milk on top)
+ok  Kawaling Pinoy matches: 1 cup glutinous rice in 5 cups water with 4 tablea discs and 1/2 cup sugar, cooked until translucent and drizzled with 1/2 cup evaporated milk; both say it keeps 3 days in the fridge; we don't mark it freezable because The Little Epicurean advises against freezing. Reheat with a splash of water or milk, as it thickens when cold
+
+# sabudana-khichdi-tapioca-pearls-with-potato-and-peanuts
+src Veg Recipes of India | https://www.vegrecipesofindia.com/sabudana-khichdi-navratri-vrat-recipe
+src Cook with Manali | https://www.cookwithmanali.com/sabudana-khichdi/
+ok  Amounts follow Veg Recipes of India for 3 servings (1 cup sabudana, 2 medium potatoes, 1/2 cup roasted crushed peanuts tossed with the pearls, 1 tsp cumin, 1 green chili, 3 tbsp ghee or peanut oil, 1/2-1 tsp sugar, lemon and cilantro; pearls stirred 3-5 minutes on low until translucent)
+ok  Soaking uses Cook with Manali's exact 1 cup of water overnight (Veg Recipes of India covers by 1-2 inches for 3-5 hours and says to drain very well); like Manali we fry diced raw potatoes until tender instead of boiling them first, and add her curry leaves
+
+# kinche-ethiopian-cracked-wheat-porridge
+src Brundo | https://www.brundo.com/blogs/recipes/how-to-cook-ethiopian-kinche-cracked-wheat
+src Yewoin's Family Recipes | https://yewoinsfamilyrecipes.blogspot.com/2008/03/ethiopian-cracked-wheat-cereal-yesinde.html
+ok  Follows Brundo (1 cup cracked wheat rinsed, toasted 2-3 minutes in 1 tbsp niter kibbeh, 2 1/2 cups water and 1/2 tsp salt, covered simmer 15-20 minutes, rest 5 minutes, 2 more tbsp niter kibbeh stirred in, optional mitmita or berbere)
+ok  Yewoin's family recipe uses a similar ratio (2 cups cracked wheat in 3 cups water plus 1 1/2 cups milk), 1-2 tbsp niter kibbeh with another stirred in at the end, and about 20 minutes until the liquid is absorbed and the grains are soft
+
+# buckwheat-kasha-with-milk
+src Peter's Food Adventures | https://petersfoodadventures.com/buckwheat-kasha-with-milk/
+src Natasha's Kitchen | https://natashaskitchen.com/?p=33825
+ok  Follows Peter's Food Adventures (1 cup roasted groats, 2 cups boiling water, 1 tbsp butter, covered simmer about 15 minutes, then 1/2 tsp salt, another tbsp butter, 2 tsp honey and 2-3 cups milk warmed through; 2 servings); we use the lower 2 cups of milk
+ok  Natasha's Kitchen matches closely: 1 cup toasted groats, 1 3/4 cups water, 1-2 tbsp butter and 1/2 tsp salt, covered on low 18-20 minutes, and toasting raw groats 4-5 minutes in a dry pan first
+
+# creamy-vanilla-millet-porridge
+src Minimalist Baker | https://minimalistbaker.com/creamy-vanilla-millet-porridge/
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/7320-millet-porridge-with-maple-syrup
+ok  Follows Minimalist Baker (1 cup millet, 2 cups water, 2 cups unsweetened dairy-free milk, covered simmer about 20 minutes until tender, optional blending, 1-2 tbsp maple syrup, 1 tsp vanilla, 1/2 tsp cinnamon; 4 servings; keeps 3-4 days, freezes 1 month)
+ok  America's Test Kitchen matches: 1 cup rinsed millet simmered covered 20 minutes in 1 1/2 cups water with a pinch of salt and cinnamon, then 3/4 cup milk for 10 minutes more and 2 tbsp maple syrup; we add its pinch of salt
+
+# pesarattu-andhra-green-mung-bean-crepes
+src Veg Recipes of India | https://www.vegrecipesofindia.com/moong-dal-dosa-pesarattu-a-cripsy-dosa-made-from-moong-dal/
+src Hebbar's Kitchen | https://hebbarskitchen.com/pesarattu-recipe-moong-dal-dosa-recipe/
+ok  Doubles Veg Recipes of India (1/2 cup whole green moong and 2 tbsp rice soaked 4-6 hours or overnight, ground with ginger, green chili, cilantro, cumin, hing and salt in 1/3-1/2 cup water, no fermentation; cooked thin on low to medium-low heat with onion and cilantro pressed on, flipped about 1 minute, folded; served with coconut chutney)
+ok  Hebbar's Kitchen matches: 1 cup moong with 2 tbsp each rice and chana dal soaked 6 hours, ground with chilies, ginger and cumin, 1/2 tsp salt and about 1/2 cup water, topped with onion and roasted on low-medium until golden and crisp; the batter keeps 3 days in the fridge (keeps 3 here means the batter)
+
+# thalipeeth-maharashtrian-multigrain-flatbread
+src Veg Recipes of India | https://www.vegrecipesofindia.com/thalipeeth-recipe/
+src Hebbar's Kitchen | https://hebbarskitchen.com/thalipeeth-recipe/
+ok  Follows Veg Recipes of India (1/2 cup jowar, 1/2 cup bajra, 1/4 cup each atta, besan and rice flour, ajwain, turmeric, chili, cumin, coriander, 1 tbsp sesame, onion, ginger, chili, cilantro, 1 tsp oil and about 3/4 cup water; 12 patted on damp muslin about 6 mm thick with holes, covered 2-3 minutes then flipped; served with butter, curd or pickle)
+ok  Hebbar's Kitchen matches the method and mix with a little more jowar (1 cup jowar, 1/4 cup each besan, atta, bajra and rice flour, 2 tsp sesame), patted on oiled paper, covered and cooked on medium, flipped; served with butter, pickle and curd
+
+# misal-pav-spicy-sprouted-bean-curry-with-buns
+src Swasthi's Recipes | https://www.indianhealthyrecipes.com/misal-pav-recipe
+src Veg Recipes of India | https://www.vegrecipesofindia.com/misal-pav-recipe
+ok  Follows Swasthi's Recipes for 4 (2 cups/250 g matki sprouts, 3-4 tbsp oil, mustard, cumin, curry leaves, hing, 1 cup onion, garlic-ginger-coconut paste with 2 tbsp coconut, 3/4 cup tomato, turmeric, chili powder, 2-4 tbsp misal or goda masala, jaggery and tamarind; 8 buttered toasted pav, onion, cilantro, farsan and lemon); keeps 4-5 days, freezes 1-2 months
+ok  Water: Swasthi lists 4-5 cups but also says about 1 cup per tbsp of masala; Veg Recipes of India boils the sprouts in 3 cups and adds 3/4-1 cup to the gravy, so we use 3 cups as a middle
+fix Swasthi simmers raw sprouts only 5-8 minutes and Veg Recipes of India pressure-cooks them first; we simmer 12-15 minutes until tender all the way through, since Health Canada advises cooking sprouts thoroughly
+
+# lablabi-tunisian-chickpea-and-bread-soup
+src The Mediterranean Dish | https://www.themediterraneandish.com/lablabi-tunisian-chickpea-stew
+src Caroline's Cooking | https://www.carolinescooking.com/lablabi-tunisian-chickpea-soup-stew
+ok  Follows The Mediterranean Dish (2 cans chickpeas with liquid plus water to cover by 1 inch, simmered about 30 minutes; half a loaf of bread torn and broiled about 1 minute; onion, 3-4 garlic cloves, 1 tsp cumin, 1/2 tsp each coriander and paprika in 2 tbsp oil; 1 tbsp harissa, juice of 1 lemon, 1/2 cup parsley, green onions; serves 4; the site says leftovers freeze well, kept apart from the bread)
+ok  Caroline's Cooking matches the flavours (cumin, garlic, harissa, lemon, olive oil over stale bread) from 1 cup dried chickpeas cooked in 3 cups water. Both suggest a soft poached egg on top; we leave it out to keep the dish vegan and avoid a runny yolk
+
+# fattet-hummus-crispy-pita-with-chickpeas-and-garlicky-yogurt
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/16842-fattet-hummus-crispy-pita-with-garlicky-yogurt-and-chickpeas
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/fattet-hummus/
+ok  Follows America's Test Kitchen (3 pitas baked at 190°C/375°F for 15-18 minutes with 1/4 cup oil and 1/2 tsp salt; 6 tbsp lemon juice and 4 tsp garlic split between two bowls; 2/3 cup yogurt, 1/3 cup tahini, mint, 1 tbsp pomegranate molasses; 2 cans chickpeas simmered 5 minutes, cumin 1 1/2 tsp; pine nuts, pomegranate and parsley; serves 4-6, pita keeps 24 hours)
+ok  Feel Good Foodie layers the same way (2 cans chickpeas simmered with cumin and tahini, pita toasted until crisp, garlic yogurt, pine nuts, parsley) but uses a whole 900 g tub of warmed yogurt for 6; we keep ATK's thicker yogurt-tahini sauce. Leftovers (keeps 2 here) go soft; store the pita apart as both say
+
+# bubur-kacang-hijau-indonesian-mung-bean-coconut-porridge
+src Singaporean Malaysian Recipes | https://www.singaporeanmalaysianrecipes.com/bubur-kacang-hijau-recipe/
+src Daily Cooking Quest | https://dailycookingquest.com/bubur-kacang-hijau-mung-bean-sweet-porridge.html
+ok  Follows Singaporean Malaysian Recipes (200 g mung beans soaked overnight or at least 4 hours, 1 1/2 l cooking water, 2 pandan leaves, 100 g gula melaka and 60 g white sugar, simmered 1-1 1/2 hours, 250 ml of a 400 ml can of coconut milk and a pinch of salt for 10 minutes, the rest drizzled on top; keeps about 2 days)
+ok  Daily Cooking Quest uses the same proportions (100 g mung beans in 1 l water or coconut milk and water, 75 g sugar, simmered 45-60 minutes until the beans burst) and says her family ate it for breakfast
+
+# breakfast-poutine
+src Get Cracking | https://www.getcracking.ca/breakfast-poutine
+src The Redhead Baker | https://www.theredheadbaker.com/breakfast-poutine/
+ok  Get Cracking: 2 1/2 cups julienned skin-on russets fried at 190°C (375°F) and tossed with garlic, chili, mustard and onion powder, 1 cup each bacon and grated cheddar, 4 poached eggs and a maple hollandaise of 1/4 cup butter, 2 eggs and 1 tbsp each maple syrup and lemon juice whisked about 6 minutes over low heat; it says 4 servings but plates it on two plates with two eggs each, so we call it 2 hearty servings
+ok  The Redhead Baker builds the same stack on hash browns with sausage, 1 cup cheddar, fried eggs and a classic hollandaise poured over the eggs, which backs up the cheese amount and the finish
+fix Neither source says how long to poach the eggs or how hot the hollandaise gets; we poach until the yolks are set and cook the sauce to 74°C (165°F), Health Canada's temperature for egg dishes
+
+# toad-in-the-hole
+src RecipeTin Eats | https://www.recipetineats.com/toad-in-the-hole/
+src PBS Food | https://www.pbs.org/food/recipes/toad-in-the-hole
+ok  RecipeTin: 700 g (8) pork sausages browned but still raw inside, a batter of 1 cup eggs (4-5), 1 cup flour, 3/4 cup milk, 1/4 cup water and 1 tbsp mayonnaise poured into 1/4 cup very hot drippings in a 23 x 33 cm pan, baked 25 min at 220°C (425°F) without opening the door for 20 min; onion gravy of 2 onions, 3 tbsp flour and 2 cups beef stock; we use butter for the gravy, which RecipeTin allows
+ok  PBS uses a similar flour, milk and egg batter (1 cup flour, 1 cup milk, 1 egg) with about 450 g sausages and also gets the fat to 220°C (425°F) before adding the batter, but then bakes it slowly at 150°C (300°F) for 40 minutes; we keep RecipeTin's hotter, shorter bake
+fix RecipeTin leaves the sausages raw inside after browning and gives no temperature; we bake until they reach 71°C (160°F)
+
+# galette-complete-buckwheat-crepes-with-ham-cheese-and-egg
+src Mission Food | https://mission-food.com/wprm_print/galette-complete-ham-egg-and-cheese-buckwheat-crepe
+src Food52 | https://food52.com/recipes/77747-ham-egg-gruyere-galette-complete
+ok  Mission Food: 1 cup (120 g) buckwheat flour, 3/4 tsp kosher salt (our 1/2 tsp table salt), 2 eggs, 1 cup milk and 1 tbsp melted butter, chilled 2 hours to overnight and thinned with about 6 tbsp water, making 8 crêpes of a scant 1/3 cup; per galette 1 slice (30 g) ham, 30-55 g Emmental, Gruyère or Comté and 1 egg, cheese melted about 5 minutes
+ok  Food52 uses a water-based buckwheat batter also rested 2 hours or overnight and the same build: crêpe crater side down in butter, ham, grated Gruyère and a fried egg, edges folded into a square
+fix Mission Food cooks the egg to your liking and Food52 slides it on with the white nearly set; we cover it until the yolk is fully set
+
+# newfoundland-fish-and-brewis
+src Rock Recipes | https://www.rockrecipes.com/?p=50238
+src Bonita's Kitchen | https://www.bonitaskitchen.com/recipe/fish-brewis-traditional-newfoundland/
+ok  Rock Recipes: 1 lb boneless salt cod soaked overnight, 3 large potatoes simmered 5 min then 10 min more with 6 soaked hard tack biscuits, cod simmered 15 min, 1 cup diced salt pork fat rendered crisp with three-quarters of the fat poured off, 3 small onions cooked 15 min, broiled 5-10 min, parsley and lemon; serves 4
+ok  Bonita's Kitchen: 1 lb salt cod and 2 pieces hard bread soaked overnight, 4 potatoes, about 1/4 cup fat pork fried with 2 onions, cod boiled 10-15 min, serves 6; hard bread amounts differ (6 biscuits vs 2 pieces), so we use 4 pieces, between the two
+fix Neither source says where to soak; we soak in the fridge and cook the cod until it flakes (70°C), Health Canada's temperature for fish
+
+# ham-and-cheddar-egg-bread-bowls
+src Get Cracking (Les Oeufs) | https://www.lesoeufs.ca/recipes/baked-egg-bread-bowls
+src Just a Taste | https://www.justataste.com/baked-eggs-bread-bowls-recipe
+ok  Les Oeufs: 4 kaiser rolls hollowed to a 1 cm wall, a slice of Black Forest ham and an egg in each, 1/2 cup cheddar in all, 20-25 min at 180°C (350°F) with the tops added for the last 5 min, finished with 1/4 cup roasted red pepper salsa
+ok  Just a Taste: 6 dinner rolls with cheese and an egg in each, also 20-25 min at 350°F with the tops toasted for the last 5 min, finished with chives
+fix Both bake until the whites are set and leave the yolks to taste; we bake up to 30 minutes until the yolks are firm (74°C)
+
+# new-zealand-bacon-and-egg-pie
+src RNZ | https://www.rnz.co.nz/collections/recipes/best-bacon-and-egg-pie
+src Egg Producers Federation of NZ | https://eggs.org.nz/recipes/bacon-and-egg-pie/
+ok  RNZ: 400 g puff pastry, 50 g grated tasty (aged) cheese, 6 slices bacon, 9 whole eggs plus 1 to glaze, 4-5 tbsp parsley and basil and 2 tomatoes in a 24 cm tin, baked on a preheated tray 45-50 min at 210°C and rested 20 min; serves 8, we cut 6
+ok  The Egg Producers Federation uses 350 g puff pastry, 300 g bacon and 12 eggs in a larger 40 x 30 cm dish, 12-15 min at 200°C then 30-40 min at 180°C until the egg is set; we bake at 200°C (400°F), between the two
+fix RNZ judges doneness by the pastry only; we also check that no runny egg is left in the centre (74°C)
+
+# impossible-ham-and-cheese-pie
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/7287-impossible-ham-and-cheese-pie
+src Simply Stacie | https://www.simplystacie.net/ham-swiss-impossible-pie/
+ok  America's Test Kitchen: 8 oz Gruyère, 4 oz ham, 4 scallions, 1/2 cup flour, 3/4 tsp baking powder, 1 cup half-and-half, 4 eggs, 2 tbsp melted butter, 2 tsp Dijon and a Parmesan-coated 9-in plate, baked 30-35 min at 350°F on the lowest rack and cooled 15 min; serves 8, we cut 6
+ok  Simply Stacie uses 3/4 cup flour, 1 1/2 cups milk, 3 eggs, 1 tsp baking powder, 1 tbsp Dijon and 1 cup each ham and Swiss in a 9-in plate, 35-40 min at 350°F until a knife in the centre comes out clean, which backs up the bake time and doneness test
+
+# masala-french-toast-savoury-indian-egg-toast
+src Swasthi's Recipes (Indian Healthy Recipes) | https://indianhealthyrecipes.com/savory-french-toast
+src My Ginger Garlic Kitchen | https://mygingergarlickitchen.com/masala-french-toast
+ok  Indian Healthy Recipes: 4 thick slices, 2 eggs, 1/4 cup milk, 2-3 tbsp onion, 1-2 green chilies, 2 tbsp coriander, 1/8 tsp turmeric, 1/4-1 tsp chili flakes, 1/3 tsp each roasted cumin, garam masala and salt, 1 1/2 tbsp butter over medium heat, chaat masala to finish; serves 2
+ok  My Ginger Garlic Kitchen uses 2 eggs and 1/2 cup milk for 3 slices with the same onion, chili, coriander, turmeric, garam masala and cumin, extra batter spooned on top and about 1 minute a side over medium heat; we cook 2-3 minutes a side so the egg on top sets
+fix Neither source gives a doneness for the egg; we cook until no wet egg is left
+
+# huevos-motulenos-yucatan-eggs-with-beans-ham-and-peas
+src Maricruz Avalos | https://www.maricruzavalos.com/huevos-motulenos-the-authentic-recipe/
+src Saveur | https://www.saveur.com/article/Recipes/Mexico-Eggs-Tortillas-Ham-Peas/
+ok  Maricruz Avalos: 5 tomatoes, garlic, 1 habanero and 2 cups water simmered about 10 min with sautéed onion; 2 cups black beans blended with 1/2 cup water, strained and simmered with epazote 5 min; 8 eggs, 8 lightly fried tortillas, 1 cup ham, 1/2 cup peas, queso fresco and 2 fried plantains for 4; sauce and beans can be made a day or two ahead
+ok  Saveur also serves 4 with 8 tortillas, a black bean, habanero and epazote paste, a tomato-habanero salsa reduced about 10 min, ham, peas, cheese (2 oz Gouda or Edam plus 1/4 cup Cotija) and fried plantain; it uses 1 egg each between two tortillas, and we keep Maricruz's 2 eggs each; neither gives a cheese amount we could copy for queso fresco, so we use 100 g
+fix Maricruz leaves the yolks runny and Saveur fries them over easy; we cover the eggs until the yolks are set
+
+# montreal-smoked-meat-hash-with-eggs
+src Food Network | https://www.foodnetwork.com/recipes/montreal-smoked-meat-hash-with-chile-sauce-2126583
+src Safeway | https://www.safeway.ca/recipes/smoked-meat-hash-poached-eggs/
+ok  Food Network (Nadia G): 1 1/2 lb diced mini potatoes cooked 15-20 min over medium after 3 min of garlic, 1/2 onion and 1/2 red pepper, 1 lb diced smoked meat, 4 fried eggs, and a blended sauce of 2 tbsp citrus champagne vinegar (our white wine vinegar), ginger, chipotle, 6 cherry peppers, 4 San Marzano tomatoes, garlic, green onion and the other 1/2 red pepper
+ok  Safeway makes a quicker smoked meat hash with 2 large parboiled potatoes, 3 oz smoked meat, green pepper and shallot, topped with 4 poached eggs for 4; it backs up one egg each over browned potatoes, and we keep Food Network's larger amount of meat
+fix Food Network cooks the eggs until the whites are set and Safeway poaches them to taste; we cover them until the yolks are set
+
+# breakfast-lasagna
+src Cheerful Cook | https://cheerfulcook.com/breakfast-lasagna/
+src Laughing Spatula | https://laughingspatula.com/breakfast-lasagna/
+ok  Cheerful Cook: 9-12 no-boil noodles, 24 oz sausage, 1 onion, 1 red pepper, 2 cups hash browns, 8 eggs, 2 1/2 cups milk and 8 oz each cheddar and mozzarella in a 9 x 13 in dish, 30 min covered then 15-20 min uncovered at 375°F, rested 10 min, keeps 3-4 days and freezes 3 months; we halve it for a 20 cm (8 in) square dish
+ok  Laughing Spatula also layers no-boil noodles, 1 lb sausage, 2 cups hash browns, 8 eggs, 1 1/2 cups milk and cheddar three deep (plus ricotta and spinach), bakes 50 min covered at 375°F and rests 10 min; both say it can be assembled the night before
+
+# sausage-and-egg-breakfast-braid
+src Spiced | https://spicedblog.com/sausage-and-egg-breakfast-braid/
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/stuffed-breakfast-crescent-recipe
+ok  Spiced: 10 eggs scrambled with 1/2 cup milk, 1/2 cup onion, 1 red pepper and 1/4 cup green onion, 2 oz cream cheese stirred in, 9.6 oz cooked breakfast sausage and 1 cup provolone in two 12-in puff pastry squares, braided, brushed with egg, Italian seasoning and Parmesan and baked 24-26 min at 400°F; serves 8, we call it 6
+ok  King Arthur's stuffed breakfast braid fills a yeast dough with 12 oz cooked sausage, 5 eggs and 3/4 cup cheese the same way (filling down the centre, side strips folded across) and bakes 35-38 min at 375°F, longer because it is bread dough; it backs up the cooked-filling-then-braid method
+
+# roasted-vegetable-and-halloumi-couscous
+src Scrummy Lane | https://scrummylane.com/one-pan-greek-couscous-with-halloumi/
+src e-retete | https://www.e-retete.ro/en/recipes/couscous-with-roasted-vegetables-and-grilled-halloumi
+ok  Follows Scrummy Lane for 4: 3 peppers, 1 zucchini and 1 onion tossed in 3 tbsp oil and roasted 20 minutes at 190°C (375°F), or 180°C fan; 1 1/2 cups cherry tomatoes and 3/4 cup olives 10 minutes more; 3/4 cup couscous, 1 1/2 tsp oregano and 1 cup broth covered with foil 10 minutes; dressed with 2 tbsp each oil and vinegar and 1 tbsp lemon juice; about 250 g halloumi pan-fried a couple of minutes a side
+ok  e-retete (for 3) roasts similar vegetables at 200°C for 30 minutes in all and grills 250 g halloumi sliced 1 cm thick in a dry pan about 2 minutes a side over couscous with a lemon dressing, which matches
+ok  Scrummy Lane says leftovers are good cold in a lunch box or microwaved but gives no fridge time; we say 3 days
+
+# pasta-alla-norma
+src Love and Lemons | https://www.loveandlemons.com/pasta-alla-norma/
+src RecipeTin Eats | https://www.recipetineats.com/pasta-alla-norma/
+ok  Follows Love and Lemons for 4: 2 lb eggplant in half-moons roasted with 4 tbsp oil at 425°F 25 to 35 minutes; one 28 oz can whole tomatoes crushed by hand and simmered 10 minutes with 1 tbsp oil, 3 garlic cloves, 1 tsp oregano, 1/4 tsp pepper flakes, 2 tbsp tomato paste and 1/4 tsp salt; 12 oz rigatoni; 1/2 cup ricotta salata or pecorino stirred in, more on top
+ok  RecipeTin Eats for 4 uses the same proportions (800 g eggplant, 700 g passata, 300 g pasta, parmesan or ricotta salata) but roasts hotter, 240°C for 25 minutes; we keep Love and Lemons' 220°C. RecipeTin's 1/4 cup white wine is optional and left out, as Love and Lemons uses none
+ok  Love and Lemons keeps the roasted eggplant and the sauce 3 days each in the fridge; we say 3 days for the finished pasta
+
+# koshari-egyptian-lentils-rice-and-pasta
+src The Mediterranean Dish | https://www.themediterraneandish.com/egyptian-koshari-recipe/
+src Saveur | https://www.saveur.com/recipes/egyptian-koshari/
+ok  Follows The Mediterranean Dish for 4-6: 1 large onion floured and fried in 1/2 cup oil 15-20 minutes; sauce of 1 grated small onion, 4 garlic, 1 tsp coriander, 1/2-1 tsp pepper flakes and a 28 oz can tomato sauce simmered 15 minutes with 1-2 tbsp vinegar; 1 1/2 cups brown lentils boiled 15-17 minutes, then cooked with 1 1/2 cups soaked medium-grain rice and about 3 cups water 20 minutes plus 5 resting; 2 cups elbow pasta; one 15 oz can chickpeas (we use a Canadian 540 ml can)
+ok  Saveur (6-8) uses the same parts: a tomato sauce simmered about 15 minutes with garlic and 3 tbsp vinegar, onions browned in 1/2 cup oil about 20 minutes, lentils simmered 15-17 minutes until cooked but not soft, 1 1/2 cups medium-grain rice, chickpeas and elbow macaroni; it keeps the sauce 1 day ahead in the fridge
+
+# pav-bhaji-mumbai-vegetable-mash-with-buttered-buns
+src Swasthi's Recipes (Indian Healthy Recipes) | https://www.indianhealthyrecipes.com/pav-bhaji-recipe-how-to-make-pav-bhaji-step-
+src Dassana's Veg Recipes | https://www.vegrecipesofindia.com/pav-bhaji-recipe-mumbai-pav-bhaji/
+ok  Follows Swasthi's Recipes for 4: 300 g potatoes, 75 g peas, 100 g cauliflower, 75 g carrot cooked in 1 1/2 cups water and mashed; 125 g onion, 2 tomatoes, 1/2 cup capsicum, 1 tbsp ginger-garlic paste, 1 tbsp each oil and butter, 1-1 1/2 tsp Kashmiri chili, 1/4 tsp turmeric, 1-1 1/2 tbsp pav bhaji masala, 1 tsp salt, 1/2-3/4 cup more water simmered 3-5 minutes; 8 pav toasted in 1 tbsp butter, 2 tbsp butter to serve
+ok  Dassana (serves 5) uses the same method with more butter (3 tbsp) and 2-3 tbsp masala, says the vegetables can be boiled in a pot instead of pressure cooked, and keeps the bhaji 1-2 days; Swasthi says 2 days in the fridge or 4-6 weeks frozen
+
+# matar-paneer-with-basmati-rice
+src Swasthi's Recipes (Indian Healthy Recipes) | https://www.indianhealthyrecipes.com/?p=15448
+src Dassana's Veg Recipes | https://www.vegrecipesofindia.com/dhaba-style-matar-paneer/
+ok  Curry follows Swasthi's Recipes for 4: 1 tbsp oil, cardamom, 3/4 tsp cumin, 3 garlic, 1 inch ginger, 110 g onion 5-6 minutes, 340 g tomatoes, 12 cashews and 1/2 tsp salt blended smooth; 1 1/2 tbsp ghee, 1/4 tsp turmeric, 3/4-1 tsp each chili powder and garam masala, 1/2-3/4 tsp coriander; 160 g peas and 1-1 1/4 cups water simmered 10-12 minutes; 250 g paneer heated 1-2 minutes with 1 tsp kasuri methi and optional sugar and 1/4 cup cream. We leave out its optional yogurt
+ok  Dassana's dhaba-style version for 4 uses the same tomato, onion and cashew paste, 1 cup peas, 1-1 1/4 cups water and 250-300 g paneer added just to heat through, and keeps it 1-2 days in the fridge; we say 2
+ok  Neither source cooks the rice (both suggest serving with basmati); we use the usual absorption method, 1 1/2 cups rice to 2 1/4 cups water
+
+# vegetable-biryani
+src Swasthi's Recipes (Indian Healthy Recipes) | https://www.indianhealthyrecipes.com/veg-biryani/
+src Dassana's Veg Recipes | https://www.vegrecipesofindia.com/vegetable-biryani/
+ok  Follows Swasthi's one-pot stovetop version for 2, doubled: per cup of basmati soaked 20-30 minutes, 1/2 cup onion fried deep golden with whole spices in 1 1/2-2 tbsp ghee, 1/3 cup each potato, carrot and peas, 1 small tomato, 3 tbsp yogurt, 2 tbsp each mint and cilantro, 1/2 tsp chili powder, 1/4 tsp turmeric, 3/4-1 tsp garam masala, 2 cups lightly salted boiling water; cooked covered on low 15-20 minutes and rested 15
+ok  Dassana's restaurant-style version for 4 par-boils 1 1/2 cups basmati and layers it over a vegetable gravy of 2 cups fried onions and 1 cup yogurt, steamed on low 25-30 minutes and rested 5-7; same spices and vegetables, a longer method. We keep Swasthi's one pot. Dassana keeps it 1-2 days; we say 2
+
+# gemista-greek-stuffed-tomatoes-and-peppers
+src My Greek Dish | https://www.mygreekdish.com/recipe/gemista/
+src Supergolden Bakes | https://www.supergoldenbakes.com/gemista-greek-stuffed-tomatoes/
+ok  Follows My Greek Dish scaled to three-quarters for 6: it uses 8 tomatoes, 4 peppers, 1-2 eggplants, 5-6 potatoes, 2 red onions, 1 zucchini, 500 g arborio, a 400 g can of tomatoes plus 2 cups water simmered 5 minutes, herbs, 2 tbsp tomato paste, 2 tsp sugar, 2 tbsp butter and 5-6 tbsp oil in the sauce, then 3 cups water in the tray, baked covered at 180°C (350°F) 60-75 minutes with the foil off halfway. We dice one eggplant into the filling rather than stuff eggplants too
+ok  Supergolden Bakes (8) stuffs 4 peppers and 4 tomatoes with 1 cup arborio and bakes at 200°C (400°F), 1 hour covered and 30 minutes uncovered, from uncooked rice; we keep My Greek Dish's part-cooked rice and 180°C. Both serve it with feta, warm or at room temperature, and keep it 3 days
+
+# tempeh-kecap-indonesian-sweet-soy-tempeh-with-rice
+src Rainbow Plant Life | https://rainbowplantlife.com/tempeh-kecap
+src Daily Cooking Quest | https://dailycookingquest.com/tempeh-kecap-fried-tempeh-in-sweet-soy-sauce.html
+ok  Follows Rainbow Plant Life: two 8 oz blocks tempeh in small matchsticks pan-fried in 1/4 cup oil over medium-high 10-12 minutes; 3 shallots, 6 garlic, 3 Fresno chiles (1 for mild) 2-3 minutes, then lemongrass, 4 lime leaves and a bay leaf 1 minute; 2 bell peppers 2-3 minutes; 3/4 cup peanuts; sauce of 3 1/2 tbsp kecap manis, 1 1/2 tbsp brown sugar and 1 tbsp soy sauce. It says 5 servings; served over rice we call it 4 lunches
+ok  Daily Cooking Quest (serves 4) deep-fries 300 g tempeh matchsticks at 170°C, then tosses it with a shallot, garlic and galangal paste, lemongrass, bay leaves, 2 chilies, 1 tbsp palm sugar and 3 tbsp kecap manis, served with white rice; same dish. Rainbow Plant Life keeps it about 3 days (Daily Cooking Quest says up to a week); we say 3
+ok  Neither source cooks the rice; we use the usual absorption method
+
+# dubu-jorim-korean-braised-tofu-with-rice
+src Korean Bapsang | https://www.koreanbapsang.com/dubu-jorim-korean-braised-tofu/
+src Maangchi | https://www.maangchi.com/recipe/dubu-jorim
+ok  Follows Korean Bapsang, doubled: per 18 oz block of firm tofu cut 1/2 inch thick, 1 tbsp oil, seared 3-4 minutes a side; sauce of 3 tbsp each soy sauce and water, 1 tbsp sesame oil, 1 tsp each sugar, gochugaru, sesame seeds and garlic, 2 scallions, simmered 3-4 minutes then 1-2 more after flipping. Its 4 servings are side-dish portions, so two Canadian 454 g blocks feed 4 as a lunch
+ok  Maangchi uses 510 g tofu fried crisp in 3 tbsp oil 7-8 minutes a side, then braised about a minute in 1 tbsp soy, 1 tsp salt, 1 tbsp gochugaru, 1 tsp sugar and 1/2 cup water with onion, garlic and green onion; same flavours. Bapsang keeps it 4-5 days and Maangchi 3-4; we say 3 because of the rice
+ok  Neither source cooks the rice (both serve it with rice); we use the usual absorption method
+
+# tortang-talong-filipino-eggplant-omelette-with-rice
+src Kawaling Pinoy | https://www.kawalingpinoy.com/tortang-talong/
+src Panlasang Pinoy | https://panlasangpinoy.com/eggplant-omelette/
+ok  Follows Kawaling Pinoy for 4: 4 long eggplants charred over a high flame 10-15 minutes (or 400°F 30-40 minutes), peeled, flattened with a fork, dipped in egg with salt and pepper and fried in 1/4 cup oil over medium 2-3 minutes a side; keeps 3 days and does not freeze well
+ok  Kawaling Pinoy uses 4 eggs for 4 eggplants; Panlasang Pinoy uses 3 eggs with 1/4 tsp each garlic powder and salt for one eggplant, cooked 3-5 minutes then 3 more. We use 6 eggs as a middle ground so each eggplant is well coated, and add Panlasang's garlic powder
+ok  Neither source cooks the rice (Kawaling Pinoy serves it with steamed rice and banana ketchup); we use the usual absorption method
+
+# vegetable-maqluba-palestinian-upside-down-rice
+src Plant Based Folk | https://plantbasedfolk.com/maqlouba/
+src Lin's Food | https://www.linsfood.com/vegetable-maqluba-recipe-vegan-makloubeh
+ok  Follows Plant Based Folk for 6: 1 large potato, 1 eggplant and 1 capsicum sliced 1 cm and roasted in 1 tbsp oil at 200°C about 30 minutes; 1 1/2 cups basmati mixed with 1 tbsp oil and 1/2 tbsp each turmeric, allspice and cinnamon; layered with 1 onion and a head of garlic; 2 3/4 cups stock poured to cover the rice by 1.5 cm; 5 minutes to a boil, rest 10, flip and rest 10; 1/4 cup each pine nuts and almonds browned in 1 tbsp oil
+ok  Lin's Food (4-6) layers roasted cauliflower, marinated vegetables and 100 g chickpeas under 250 g rice with 400 ml stock and cooks it 40 minutes on low; Plant Based Folk cooks only 15 minutes on low. We add Lin's chickpeas and use 20 minutes as a middle ground, checking that the rice is tender
+ok  Neither source gives a fridge time; we say 3 days
+
+# revithia-greek-lemon-chickpea-soup
+src The Mediterranean Dish | https://www.themediterraneandish.com/greek-chickpea-soup-revithosoupa/
+src The Greek Foodie | https://thegreekfoodie.com/greek-chickpea-lemon-soup-recipe/
+ok  Follows The Mediterranean Dish with its canned-chickpea option: 4 tbsp oil, onion 5-7 minutes, 1/2 cup celery, 1 cup carrot, 2 garlic; 3 x 15 oz cans chickpeas simmered in 8 cups broth 20-25 minutes; 2 tbsp tahini simmered uncovered 15-20 minutes; 2 cups blended; 1/4 cup lemon juice, 1 tsp oregano, 2 tbsp dill. Two Canadian 540 ml cans hold a little less chickpeas, so we use 7 cups broth for 6; its 1 tsp kosher salt is 1/2 tsp table salt here
+ok  The Greek Foodie's canned shortcut uses 2 cans chickpeas (one blended), onion, oregano, bay leaf, olive oil and the juice of a lemon, simmered 10 minutes; same flavours, faster. It keeps the soup 4 days in the fridge and 2 months frozen, which we follow
+
+# pasta-al-limone-lemon-parmesan-spaghetti
+src Well Plated | https://www.wellplated.com/pasta-al-limone/
+src Food Network | https://www.foodnetwork.com/recipes/spaghetti-al-limone-spaghetti-with-lemon-sauce-1-1961364.amp
+ok  Follows Well Plated doubled (per 8 oz spaghetti: 3 tbsp butter, 2 garlic cloves cooked 30 seconds, zest and juice of 1 lemon, 1/2 cup Parmesan, tossed with 1/2 cup pasta water over medium-high about a minute). Well Plated calls 8 oz four servings; doubled to 1 lb for 4 lunches it matches Food Network's David Rocco version (1 lb spaghetti, juice of 2 lemons, 1 cup Parmigiano for 4), which uses olive oil instead of butter
+ok  Well Plated uses whole wheat spaghetti; we use regular, as Food Network does
+
+# pasta-al-tonno-tuna-and-tomato-pasta
+src Sip and Feast | https://www.sipandfeast.com/pasta-al-tonno
+src Food Network | https://www.foodnetwork.com/recipes/spaghetti-con-pomodoro-e-tonno-recipe-2013154
+ok  Follows Sip and Feast (1 lb pasta, 1/4 cup olive oil, 6 sliced garlic cloves and 3 anchovies cooked 2 to 3 minutes, 2 tbsp capers, 1/4 cup black olives, 1/2 tsp chili flakes, 10 to 12 oz oil-packed tuna, a 24 oz jar of passata; pasta cooked 1 minute short and finished in the sauce; serves 4). Food Network's Joan Tucci version also serves 4 with 1 lb spaghetti and oil-packed tuna in tomato, but simmers whole canned tomatoes about 30 minutes
+ok  Sip and Feast uses rigatoni and soaks oil-cured olives to tame their salt; we use spaghetti (as Food Network does) so it fits a 20-minute lunch, and Kalamata olives, which need no soaking
+
+# pastina-with-egg-and-parmesan
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/perfect-pastina-18930516.amp
+src Seasons and Suppers | https://www.seasonsandsuppers.ca/pastina-egg-recipe/
+ok  Follows Food Network Kitchen (4 cups broth, 1 cup pastina, 1 tsp salt, about 6 minutes until the broth is nearly absorbed; 1 egg whisked with 1/2 cup Pecorino or Parmesan, 2 tbsp butter, olive oil drizzle). It calls this 4 servings; we call it 2 lunch bowls. Seasons and Suppers uses the same broth-to-pasta ratio at half scale (2 cups broth, 1/2 cup pastina, 1 egg, 1 tbsp butter) and tempers the egg first, which we borrow
+fix Both sources cook the egg only with the pasta's own heat; we keep the pot on low, stirring, until it thickens and reaches 74°C, Health Canada's temperature for egg dishes
+
+# wafu-pasta-japanese-butter-soy-mushroom-spaghetti
+src No Recipes | https://norecipes.com/butter-soy-sauce-pasta/
+src RecipeTin Japan | https://japan.recipetineats.com/wafu-mushroom-pasta-japanese-style-mushroom-pasta/
+ok  Follows No Recipes (225 g spaghetti cooked 1 minute short in a small amount of salted water, 300 g mixed mushrooms, 1 tbsp olive oil, 2 large garlic cloves, 2 tbsp each butter and soy sauce emulsified with pasta water; serves 2). RecipeTin Japan is close at 200 g spaghetti, 250 g mushrooms, 2 tbsp soy sauce and 1 tbsp butter for 2, and supplies the nori strip topping
+ok  RecipeTin Japan also stirs in 1 tbsp mirin at the end (not cooked off) and optional bacon; we leave both out, as No Recipes' version works without them
+
+# egg-fried-noodles
+src Rasa Malaysia | https://rasamalaysia.com/egg-fried-noodles/
+src Red House Spice | https://redhousespice.com/egg-fried-rice-noodles/
+ok  Follows Rasa Malaysia (5 oz rice vermicelli soaked as the package says, 4 eggs, 3 garlic cloves, 2 oz ground pork, 1 1/2 tbsp oil split in two, 2 oz gai lan leaves, 1 1/2 tbsp each soy and oyster sauce, eggs scrambled beside the noodles). It calls this 3 servings; we call it 2 lunch plates. Red House Spice's egg fried rice noodles use a similar 160 g noodles for 2 with 2 eggs and 2 tbsp oil, also scrambling the egg in the hot wok
+
+# gochujang-butter-noodles
+src Sprinkles and Sprouts | https://www.sprinklesandsprouts.com/gochujang-buttered-noodles/
+src Land O'Lakes | https://landolakes.com/recipe/11097/gochujang-buttered-noodles
+ok  Follows Sprinkles and Sprouts (12 oz pasta, 1/3 cup salted butter, 10 sliced garlic cloves softened about 2 minutes, 1/4 cup gochujang, 2 tbsp each honey and rice vinegar simmered 2 to 3 minutes, 1/4 cup pasta water, Parmesan to finish; serves 4, 20 minutes). Land O'Lakes uses the same 1/4 cup gochujang with 1/4 cup each honey and vinegar, 1/4 cup butter and 1/3 cup garlic for 1 lb linguine, simmered 3 to 4 minutes
+
+# tomato-and-egg-stir-fry-xihongshi-chao-jidan
+src The Woks of Life | https://thewoksoflife.com/stir-fried-tomato-and-egg/
+src Red House Spice | https://redhousespice.com/tomato-egg-stir-fry/
+ok  Follows The Woks of Life (500 g tomatoes, 1 scallion, 4 eggs, 3/4 tsp salt split, 1/4 tsp white pepper, 1/2 tsp sesame oil, 3 tbsp oil split, 2 tsp sugar, 1/4 cup water, covered 1 to 2 minutes; serves 2 with rice). Red House Spice uses the same 4 eggs and 1/4 cup water for 2 with 310 g tomatoes, garlic and only a pinch of sugar
+ok  The Woks of Life beats 1 tsp Shaoxing wine into the eggs; we leave it out, as Red House Spice makes the dish without it
+
+# oyakodon-japanese-chicken-and-egg-rice-bowl
+src Just One Cookbook | https://justonecookbook.com/oyakodon
+src No Recipes | https://norecipes.com/oyakodon-recipe
+ok  Follows Just One Cookbook (1/2 cup dashi, 2 tbsp each soy sauce and mirin, 2 tsp sugar, half an onion, 10 oz chicken thigh simmered uncovered about 5 minutes on medium-low, 3 to 4 eggs added in two pours, over 2 bowls of short-grain rice). No Recipes uses the same 1/2 cup dashi with 200 g chicken and 3 eggs for 2, and browns the chicken first
+ok  Both sources coat the chicken in a little sake; we leave it out, since the simmering sauce carries the flavour. The mirin stays, as it simmers with the chicken and egg
+fix Both sources leave the egg soft to taste; we cover the pan until it is fully set, as Health Canada advises for egg dishes (No Recipes notes fully cooked egg works too)
+
+# smash-burger-tacos
+src Budget Bytes | https://www.budgetbytes.com/smash-burger-tacos/
+src Spend With Pennies | https://www.spendwithpennies.com/smash-burger-tacos/
+ok  Follows Budget Bytes (1 lb 80/20 beef with 1/4 cup minced onion, 1 tsp Worcestershire, 1/2 tsp salt, 1/4 tsp each garlic powder and pepper, pressed onto 6 small flour tortillas, cooked meat side down 2 to 3 minutes over medium, then flipped with American cheese about 2 minutes; lettuce, pickles and Thousand Island; holds in a 200°F oven). Spend With Pennies uses the same 1 lb beef on 6 tortillas, 2 to 3 minutes then 1 to 2 minutes, over medium-high
+ok  Budget Bytes lists 30 minutes cooking one at a time in a medium skillet; cooking 2 at a time in a large skillet brings it to about 20, close to Spend With Pennies' 15
+
+# tuna-and-white-bean-salad-tonno-e-fagioli
+src Sip and Feast | https://www.sipandfeast.com/italian-tuna-white-bean-salad/
+src Leite's Culinaria | https://leitesculinaria.com/234738/recipes-tuna-salad-white-beans.html
+ok  Follows Sip and Feast (two 7 oz cans oil-packed tuna, two 15 oz cans cannellini, 1/2 cup diced red onion, 4 oz baby arugula, 1/4 cup parsley, 3 tbsp lemon juice; serves 4; keeps 3 days). Leite's Culinaria makes half as much (one 5 oz can tuna in olive oil, one 15 oz can beans, red onion, parsley, optional lemon) and suggests soaking sharp onion, which we borrow
+ok  Sip and Feast adds 1/2 cup olive oil while Leite's Culinaria uses 1 to 2 tbsp for half the amount; we use the middle, 1/4 cup, since the tuna's oil adds richness too
+
+# you-po-mian-chinese-hot-oil-noodles
+src The Woks of Life | https://thewoksoflife.com/hot-oil-noodles-you-po-mian/
+src SBS Food | https://www.sbs.com.au/food/the-cook-up-with-adam-liaw/recipe/hot-oil-noodles/rn8vrigi4
+ok  Follows The Woks of Life doubled for 2 (per bowl: 4 oz dried wheat noodles, a handful of greens blanched in the noodle pot, 1 tsp each light and dark soy sauce, 1/2 tsp black vinegar, chili flakes, scallion, cilantro, 2 minced garlic cloves and 2 1/2 tbsp oil heated until shimmering). Adam Liaw's version on SBS uses about 1 1/3 tbsp oil and 1 tsp each garlic and chili per bowl, heated until smoking and poured over the same way
+ok  The Woks of Life gives chili flakes "to taste"; we use 1 tsp for 2 bowls, in line with SBS's 1 tsp chili per bowl
+
+# salmon-salad-sandwiches
+src A Couple Cooks | https://www.acouplecooks.com/salmon-salad-sandwich/
+src Taste of Home | https://www.tasteofhome.com/recipes/salmon-salad-sandwiches/
+ok  Follows A Couple Cooks (one 5 oz can salmon, 1 celery rib, 2 tbsp red onion, 1 dill pickle, 1 tbsp capers, 1 tbsp mayonnaise, 1/4 cup Greek yogurt, 1 tbsp Dijon, 1/4 tsp salt, on 4 slices of bread for 2). Taste of Home uses a 6 oz can of pink salmon for 2 sandwiches bound with cream cheese, mayonnaise and lemon, and keeps the filling 3 to 4 days
+ok  Canadian salmon cans are 213 g, a little more than the sources' 5 to 6 oz, so we raise the mayonnaise from 1 to 2 tbsp to keep it creamy
