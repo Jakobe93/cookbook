@@ -202,3 +202,51 @@ src Spain on a Fork | https://spainonafork.com/baked-tuna-empanadas
 ok  Dough, filling, 16 empanadillas, 200°C (400°F) and the 10 plus 10 minute bake follow The Mediterranean Dish; I left out its optional hard-boiled egg.
 ok  Spain on a Fork fills six 3-inch turnovers with 2 tins of tuna, tomato, onion, pepper and parsley and bakes at 210°C for 15 to 18 minutes; its dough uses white wine, which I skipped as The Mediterranean Dish uses only water and oil.
 fix The Mediterranean Dish prints 2 cans of 12 ounces of tuna (680 g, written as 680 g here); Spain on a Fork uses about 37 g per turnover versus about 42 g here, so the amount is in line, but the can size is unusual and worth a check. I added "hot all the way through (70°C)", Health Canada's temperature for fish, since neither source gives one.
+
+# tuna-and-white-bean-dip
+src It's Not Complicated Recipes | https://itsnotcomplicatedrecipes.com/tuna-and-cannellini-bean-dip
+src Food.com | https://www.food.com/amp/recipe/herbed-white-bean-and-tuna-dip-65136
+ok  Base follows It's Not Complicated (185 g tuna in oil, 425 g can cannellini beans, 1 garlic clove, 1/2 tsp cayenne, 2 green onions, 2 tbsp mayonnaise, 2 tsp parsley, 1 tbsp lemon juice, 1/2 tsp zest, blended smooth); Food.com uses a 15 oz can of beans with a 6 oz can of tuna, 3 tsp lemon juice and 4 tsp olive oil, so the proportions of about one can of each match
+ok  Kept for up to 3 days chilled as the base says; the olive oil is only the garnish, as in the base. Canned tuna is ready to eat so nothing needs cooking. Food.com's thyme and rosemary were left out
+
+# sardine-toasts-with-lemon-dill-and-tomato
+src The Mediterranean Dish | https://www.themediterraneandish.com/sardine-toast
+src Mashed | https://www.mashed.com/1512146/sardine-and-blistered-tomato-toasts-recipe/
+ok  Base follows The Mediterranean Dish (one 6 to 7 oz can sardines, 1/4 cup dill, 1/2 to 1 tsp Aleppo or red pepper flakes, zest and juice of 1 lemon, bread brushed with oil and broiled until crisp and charred, topped with tomato and cucumber); 200 g is the middle of that can size and Mashed's 2 x 4 oz cans over 4 slices of sourdough
+ok  Both sources agree on 4 slices of bread. The optional sumac onions and chermoula from the base and Mashed's fried garlic and blistered tomatoes were left out to keep it a quick snack. Canned sardines are ready to eat
+
+# whipped-cottage-cheese-herb-dip
+src Budget Bytes | https://www.budgetbytes.com/garlic-herb-whipped-cottage-cheese-dip/
+src Well Plated | https://www.wellplated.com/cottage-cheese-dip/
+ok  Base follows Budget Bytes (1 cup cottage cheese, 1 tsp dried parsley, 1/2 tsp each oregano and basil, 1/4 tsp each garlic powder, onion powder and salt, 1 tsp lemon juice, up to 1 Tbsp water, blended smooth); Budget Bytes says it keeps about 5 days and Well Plated says 4 days, so 4 days is used
+ok  Budget Bytes serves it right away or chilled and Well Plated chills at least 1 hour, so 30 minutes is the middle. Budget Bytes' step text says 1 Tbsp dried parsley but its ingredient list says 1 tsp, which matches the proportions of Well Plated's seasoning, so 1 tsp is used
+
+# curried-deviled-eggs
+src Well Plated | https://www.wellplated.com/curried-deviled-eggs
+src Food Network | https://www.foodnetwork.com/recipes/curried-deviled-eggs-1961087.amp
+ok  Base follows Well Plated (6 large eggs, 1/3 cup Greek yogurt, 2 tsp Dijon, 1 tsp white vinegar, 3/4 tsp curry powder, 1/4 tsp mustard powder, 1/8 tsp cayenne, 1/4 tsp salt in the filling, 1 tbsp salt in the boiling water, eggs boiled 14 minutes); the tablespoon of salt goes in the water only, as Well Plated warns
+ok  Food Network uses mayonnaise (1/2 cup for 12 eggs), 1/2 tsp curry powder and 1/4 tsp cayenne per 12 eggs, and stands the eggs 12 minutes off the heat; both give the same flavour balance and fully cooked yolks. Well Plated's 14 minutes of boiling and its 2 day keep time are used
+
+# egg-salad-cucumber-bites
+src Honey & Birch | https://www.honeyandbirch.com/egg-salad-cucumber-canape/
+src Sunset | https://sunset.com/recipe/deviled-cucumber-cups
+ok  Base follows Honey & Birch (6 hard-boiled eggs, 1/2 cup mayonnaise, 1/2 cup diced celery, dill, 1 tsp Dijon, 2 large cucumbers, about 1 tablespoon of egg salad per slice); its 1 to 1.5 inch slices are cut thinner (2 cm) to match Sunset's 3/4 inch rounds with the centre scooped out
+ok  Sunset boils the eggs by standing them 14 minutes off the heat and says to blot the cucumbers dry and keep the filling and cups apart for up to 1 day, which is used here. Honey & Birch gives no salt amount ("to taste"), so 1/4 tsp salt and pepper were added as a starting point
+
+# smoked-salmon-pinwheels
+src Savor the Best | https://savorthebest.com/smoked-salmon-pinwheels
+src Ambitious Kitchen | https://ambitiouskitchen.com/smoked-salmon-pinwheels
+ok  Base follows Savor the Best (3 oz cream cheese beaten with lemon juice and salt, folded with 2 tbsp each dill and chives and 1 tsp zest, spread on 8 to 10 oz overlapping cold-smoked salmon, rolled in plastic wrap, chilled about 1 hour, sliced 1/2 inch); frozen up to 3 months as the base says
+ok  Savor the Best uses 2 tbsp lemon juice with only 3 oz cream cheese, which seems loose, and Ambitious Kitchen uses 4 to 6 oz cream cheese with no lemon juice for 4 to 6 oz salmon, so the middle (90 g cream cheese, 1 tbsp lemon juice, 250 g salmon) is used. Smoked salmon is ready to eat; the salmon and cream cheese must stay refrigerated until serving
+
+# ricotta-and-roasted-tomato-toasts
+src Midwest Foodie | https://midwestfoodieblog.com/tomato-toast-with-ricotta/
+src New England Today | https://newengland.com/food/appetizers/oven-roasted-tomato-and-ricotta-toasts
+ok  Base follows Midwest Foodie (425°F, bread brushed with oil and roasted 8 to 10 minutes then flipped for 5, 1 pint grape tomatoes tossed with 1/4 cup oil, 4 sliced garlic cloves and 1 tsp oregano, topped on ricotta); the toasted bread is 1.5 cm thick as listed
+fix Midwest Foodie spreads 15 oz ricotta over 6 to 8 slices, but New England Today uses only 1 cup (about 250 g) for about 20 smaller toasts, so 1 cup is used for 8 toasts, with New England Today's lemon zest in the ricotta. The roasted tomatoes and garlic sit in oil, so the make-ahead note says to refrigerate them and use within 3 days (Health Canada: garlic in oil, max 4 days)
+
+# shrimp-salad-endive-bites
+src Inspired Taste | https://inspiredtaste.net/2674/shrimp-salad-on-endive-appetizers
+src Recipe Girl | https://recipegirl.com/endive-with-shrimp-salad
+ok  Base follows Inspired Taste (1 lb shrimp roasted at 400°F with 2 tbsp olive oil, 1/2 tsp salt and 1/8 tsp pepper for 5 to 10 minutes until pink, 2 tbsp lime juice, a dressing of 1/2 cup sour cream, 2 tbsp mayonnaise, lime zest and 1 tbsp juice, 1 tbsp tarragon, 2 tsp mint and 3 tbsp parsley, over 3 endive); Recipe Girl uses about 8 oz finely chopped cooked shrimp for 20 leaves and also keeps the mixture a day ahead
+fix Inspired Taste says to toss the warm shrimp straight into the dressing; the shrimp are cooled for 10 minutes first so the sour cream dressing stays cold, and the roasting is stated as until pink and opaque (74°C, Health Canada's temperature for shellfish).
