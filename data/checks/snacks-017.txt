@@ -277,3 +277,52 @@ src Lil' Luna | https://lilluna.com/pesto-chicken-meatballs/
 src Hungry Happens | https://hungryhappens.net/easy-chicken-pesto-meatballs/
 ok  Lil' Luna is the base: 1 lb ground chicken, 1 shallot, 3/4 cup panko, 1/4 cup Parmesan, 1/4 cup pesto, 1 egg, salt and pepper, baked at 200°C (400°F) for 20 to 25 minutes to 74°C (165°F); freezes raw or cooked 3 months and keeps 2 to 3 days in the fridge
 ok  Hungry Happens uses the same 1 lb chicken, 1/4 cup each pesto and Parmesan and 1 egg with 1/2 cup panko and half an onion, bakes at 200°C (400°F) for 20 to 22 minutes; I took the middle for panko (2/3 cup)
+
+# vegetable-momos-nepali-steamed-dumplings
+src Veg Recipes of India | https://www.vegrecipesofindia.com/veg-momos-recipe-vegetable-momos/
+src Not Quite Nigella | https://www.notquitenigella.com/2015/05/28/momo-dumpling-recipe-vegan/print/
+ok  Dough (1 cup flour, 1/4 tsp salt, 1/2 tsp oil, 2 to 3 tbsp water, 30 minute rest), the mixed vegetable filling stir-fried with soy sauce and pepper, 2 to 3 tsp filling per circle and 15 momos follow Veg Recipes of India
+ok  Veg Recipes of India steams 5 to 7 minutes and Not Quite Nigella about 8 minutes; I used 7 minutes. Not Quite Nigella uses a 1 tsp filling, softer dough with more water and adds ginger and turmeric, which I left out. The chili-garlic dipping sauce, fridge life and freezing are my own suggestions, neither source gives them
+
+# steamed-vegetable-bao-shiitake-and-bok-choy-buns
+src The Woks of Life | https://thewoksoflife.com/steamed-vegetable-buns/
+src Pickled Plum | https://pickledplum.com/vegetable-bao-buns-recipe/
+ok  Follows The Woks of Life (450 g bok choy, 8 shiitakes, 115 g dried bean curd, 300 g flour, 2 tbsp cornstarch, 3/4 cup water, 1 tsp instant yeast, 1 hour rise, 14 buns, 20 minute rest before steaming). Pickled Plum has 12 larger buns from 2 1/2 cups flour and 1 cup water, a napa cabbage and bamboo shoot filling, 2 heaping tbsp filling per bun and steams 12 to 14 minutes, same 5 minute rest
+ok  The Woks of Life steams 10 minutes and Pickled Plum 12 to 14, so I used 12 minutes for the 10 cm buns. "Dried bean curd" is the firm five-spice pressed tofu sold in Asian grocers; ordinary extra-firm tofu pressed dry can replace it. Fridge life and freezing are not given by either source (Woks of Life says refrigerate or freeze leftovers, re-steam 6 to 8 minutes); the 3 days is my estimate
+ok  The Woks of Life says to steam on stovetop heat only, so the rise is at room temperature in a warm spot, no oven proofing
+
+# kuku-sibzamini-persian-potato-patties
+src Unicorns in the Kitchen | https://www.unicornsinthekitchen.com/?p=13103
+src Food52 | https://food52.com/recipes/56935-kuku-sibzamini-persian-style-saffron-potato-fritters
+ok  Follows Unicorns in the Kitchen (4 russet potatoes, 2 eggs, 1 tsp salt, 1/4 tsp pepper, 1/4 tsp turmeric, 4 tbsp flour added gradually, 1/4 cup oil, optional dried mint, 3 to 5 minutes per side, 3 to 4 days in the fridge)
+fix Unicorns in the Kitchen boils whole halved potatoes 25 to 35 minutes and Food52 boils quartered potatoes 10 to 15 minutes, so I cut chunks and boil 15 to 20 minutes. Food52 is a loose batter fried 30 seconds a side with 5 eggs, baking powder and saffron, which I did not follow. I added the oil temperature (neither gives one beyond the toothpick test) and the 74°C doneness for the egg-based patties
+
+# kothimbir-vadi-maharashtrian-coriander-fritters
+src Spice Up the Curry | https://www.spiceupthecurry.com/kothimbir-vadi-recipe/
+src Hebbar's Kitchen | https://hebbarskitchen.com/maharashtrian-kothimbir-vadi-recipe/
+ok  Follows Spice Up the Curry (90 g cilantro, 2 chilies, ginger, 2 garlic cloves, 1 cup besan, 1/4 cup rice flour, 1/8 tsp baking soda, 1/2 tsp chili, 1/4 tsp turmeric, 1/2 tsp coriander, 2 tsp sesame, 4 tbsp water, 17 to 18 minutes steaming, 3 to 4 tbsp oil per batch). Hebbar's Kitchen uses 1 cup besan with 2 cups cilantro, no rice flour, and steams 15 to 20 minutes, then shallow or deep fries until crisp and golden
+fix Neither source gives a frying temperature or time, only "golden and crisp", so I added 175°C (350°F) and 2 to 3 minutes per side. The 3 day fridge life is my estimate. Archana's Kitchen (not used) toasts the slices in a seasoned oil instead of frying
+
+# ganmodoki-japanese-tofu-and-vegetable-fritters
+src RecipeTin Japan | https://japan.recipetineats.com/fried-tofu-patties-ganmodoki/
+src Japanese Taste | https://japanesetaste.com/blogs/japanese-taste-recipes/how-to-make-ganmodoki-japanese-fried-tofu-patties-recipe
+ok  Follows RecipeTin Japan (600 g momen tofu pressed to about 400 g, 50 g carrot, 40 g edamame, 1 egg used by half, 2 tbsp cornstarch, 1/2 tsp salt, 8 patties, oil 2 to 2.5 cm deep, 160°C, 2.5 to 3 minutes per side, soy sauce and ginger). Japanese Taste uses 700 g tofu, 40 g shiitake, ginkgo nuts and hijiki, 1 tsp sugar, 2 tsp soy, 12 patties, 160 to 170°C for 6 to 7 minutes in total, and presses at least 4 hours
+fix I replaced RecipeTin's hijiki with Japanese Taste's shiitake (hard to find hijiki locally) and used 165°C, the middle of the two sources' 160 to 170°C. Soy sauce and ginger amounts for dipping are mine. Cooked until the egg is set and the centre is hot
+
+# rakakat-jibneh-lebanese-cheese-rolls
+src Hadia's Lebanese Cuisine | https://hadiaslebanesecuisine.com/blog/cheese-rolls-rkakat-jibneh/
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/crispy-cheese-rolls/
+ok  Follows Hadia's Lebanese Cuisine (400 g mozzarella melted into a flour and milk sauce, 3 tbsp oil and 2 tbsp flour, 1 cup milk, flour and water paste, freeze 40 minutes, fry at 177°C / 350°F, about 20 rolls). Feel Good Foodie uses 3 1/2 cups of shredded akawi and mozzarella plus parsley and pepper with no sauce, 2 tbsp per wrapper, 350°F for 2 to 3 minutes
+fix Hadia's gives no frying time, so I used Feel Good Foodie's 2 to 3 minutes. I added Feel Good Foodie's parsley and pepper, and the paste is 3 tbsp flour to 1/4 cup water, between Hadia's equal parts (1/3 cup each) and Feel Good Foodie's thin 1 tbsp in 1 cup. Feel Good Foodie also bakes (220°C / 425°F, 15 to 20 minutes), which I left out. Fridge and freezer times are my estimates
+
+# gyeran-mari-korean-rolled-vegetable-omelette
+src Food Network | https://www.foodnetwork.com/recipes/gyeran-mari-korean-rolled-omelet-18572638
+src Drive Me Hungry | https://drivemehungry.com/gyeran-mari-korean-rolled-egg-omelet
+ok  Scaled up from Food Network (4 eggs, 2 tbsp each carrot, onion and scallion, 1/2 tsp salt in the eggs plus 1/4 tsp for the vegetables, 1/2 tbsp oil, 2 minutes softening the vegetables, two pours, 3/4 inch slices) to 6 eggs. Drive Me Hungry uses 5 eggs, 2 1/2 tbsp each of carrot, ham and green onion, 1 2/3 tbsp water, 1/2 tsp salt, 1 tbsp oil for wiping, medium heat, three or more layers and 1 inch slices
+fix Both sources roll while the egg is still wet (Drive Me Hungry says about 70% cooked), so I added a final 1 to 2 minutes per side to cook the roll through to 74°C and use one extra egg layer instead. I added 1 tbsp water from Drive Me Hungry; the 3 day fridge life is mine
+
+# kisir-turkish-bulgur-salad-lettuce-cups
+src The Mediterranean Dish | https://www.themediterraneandish.com/kisir-bulgur-salad/
+src Hungry Paprikas | https://www.hungrypaprikas.com/kisir/
+ok  Follows The Mediterranean Dish (2 cups fine bulgur and 2 cups boiling water, 3 tbsp olive oil, 1/4 cup tomato paste, 3 tbsp red pepper paste, 1 tsp pepper flakes, 1/2 tsp cumin, 6 green onions, 3 Roma tomatoes, 1 cup parsley, 15 minute soak, 30 minute chill). Hungry Paprikas also uses 2 cups bulgur and 2 cups boiling water, but only 5 to 10 minutes of soaking, 2 tbsp each of the pastes and 1/4 cup each of oil, pomegranate molasses and lemon juice, with mint, cucumber and bell pepper
+ok  The sources disagree on pomegranate molasses (2 tbsp vs 1/4 cup) and lemon (juice of half a lemon vs 1/4 cup); I used 3 tbsp and 2 tbsp. Lettuce cups are suggested by both. Fine bulgur contains wheat, so it is not gluten-free

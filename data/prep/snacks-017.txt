@@ -90,3 +90,19 @@ peanut-butter-protein-balls | keeps 14 ; freezes 3 ; window 1-72h @4: Chill to f
 pizza-turkey-meatballs | keeps 3 ; freezes 3
 
 baked-pesto-chicken-meatballs | keeps 3 ; freezes 3
+
+vegetable-momos-nepali-steamed-dumplings | keeps 3 ; freezes ; ahead 1 @2: Cook the filling and keep it chilled
+
+steamed-vegetable-bao-shiitake-and-bok-choy-buns | keeps 3 ; freezes ; ahead 1 @1: Make the filling and keep it chilled
+
+kuku-sibzamini-persian-potato-patties | keeps 3
+
+kothimbir-vadi-maharashtrian-coriander-fritters | keeps 3 ; ahead 2 @1-3: Steam, cool and slice the logs, then refrigerate
+
+ganmodoki-japanese-tofu-and-vegetable-fritters | keeps 2 ; window 4-24h @1: Press the tofu in the fridge under a weight
+
+rakakat-jibneh-lebanese-cheese-rolls | keeps 2 ; freezes 2 ; window 1-24h @1-3: Make, roll and freeze the rolls
+
+gyeran-mari-korean-rolled-vegetable-omelette | keeps 3
+
+kisir-turkish-bulgur-salad-lettuce-cups | keeps 4 ; ahead 1 @1-3: Make the salad and keep it chilled
