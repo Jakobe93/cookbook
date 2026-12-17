@@ -568,7 +568,7 @@ puri shell|pani puri|golgappa|papdi | 4112 | each=4
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 tuna steak|sushi-grade tuna|ahi | 3079
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
-^tuna|canned tuna|tuna in | 3081 | each=120
+^tuna|canned tuna|tuna in|oil-packed tuna|packed tuna | 3081 | each=120
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 anchov | 3021 | each=4
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
@@ -610,7 +610,7 @@ cherry tomato|grape tomato | 2460 | each=17
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 plum tomato|roma tomato|^tomato$|^tomatoes|ripe tomato|heirloom tomato|beefsteak | 2460 | each=120
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
-crushed tomato|diced tomato|chopped tomato|whole tomato|canned tomato|tomato passata|passata|stewed tomato|fire-roasted tomato|tomatoes with green chil | 4736 | can=1
+crushed tomato|diced tomato|chopped tomato|whole tomato|whole peeled tomato|peeled tomato|canned tomato|tomato passata|passata|stewed tomato|fire-roasted tomato|tomatoes with green chil | 4736 | can=1
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 tomato paste | 2258
 puri shell|pani puri|golgappa|papdi | 4112 | each=4

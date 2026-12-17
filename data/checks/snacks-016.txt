@@ -275,3 +275,52 @@ src Peas and Crayons | https://peasandcrayons.com/hummus-stuffed-peppers/
 ok  Base is I Heart Vegetables: 10 mini peppers halved and seeded, 1 cup hummus (2 to 3 tsp per half), 1 tbsp parsley, 20 halves, no cooking
 ok  Peas and Crayons uses 5 mini peppers with 1/4 cup hummus and minced red onion, chopped grape tomatoes and optional feta as toppings, which I added in small amounts; hummus per half is a little lower there
 fix I Heart Vegetables says to serve right away or chill up to 1 hour, while Peas and Crayons' author says they stay crisp overnight when the hummus and toppings are not watery. I took the middle: keeps 1 day, best the day they are filled
+
+# pan-bagnat-bites-provencal-tuna-sandwich-bites
+src The Mediterranean Dish | https://www.themediterraneandish.com/pan-bagnat/
+src Skinnytaste | https://www.skinnytaste.com/pan-bagnat
+ok  Amounts follow The Mediterranean Dish, halved to one baguette (2 baguettes there use 3/4 lb tomatoes, 4 radishes, 4 green onions, 4 eggs, 5 oz tuna, 5 tbsp oil, 3 tbsp red wine vinegar, 2 garlic cloves, 6 anchovies); 30 minutes to 1 hour wrapped in the fridge as there
+ok  Skinnytaste agrees on hard-boiled eggs, tuna, olives, anchovies, a scooped-out loaf and a pressed rest of at least 1 hour (it also says up to overnight and 3 days); I kept the shorter rest and 2-day keep because the vinaigrette has raw garlic in oil, so it stays in the fridge
+
+# rissois-de-camarao-portuguese-shrimp-turnovers
+src Food.com | https://www.food.com/recipe/riss-is-de-camar-o-portuguese-shrimp-turnovers-369873
+src We Travel Portugal | https://wetravelportugal.com/portuguese-rissoles/
+ok  Dough, filling, egg-and-breadcrumb coating and 175°C (350°F) oil follow Food.com (2 cups milk, 4 tbsp butter, 2 cups flour; 1 cup milk, 2 tbsp cornstarch, 1/2 lb shrimp; rolled 3 mm, 3 1/2 to 4 inch rounds); We Travel Portugal also boils milk and butter then adds all the flour at once, rolls 2 mm, cuts 10 cm rounds, makes about 15 and fries at 180°C, so I used 9 cm rounds for about 16
+fix Food.com uses already cooked shrimp; I cook raw shrimp in the sauce until pink and opaque (as We Travel Portugal does, about 3 minutes), the Health Canada doneness for shrimp. The filling goes in cold, and I added "wet the edge" from We Travel Portugal. Food.com's printed oil temperature line is garbled, so 175°C (350°F) from its method is used; the 5°C gap to the other source is fine
+
+# empanada-gallega-squares-galician-tuna-pie
+src Caroline's Cooking | https://www.carolinescooking.com/empanada-gallega/
+src Spanish Sabores | https://spanishsabores.com/baked-tuna-empanada-recipe-empanada-de-atun/
+ok  Dough, filling and shaping follow Caroline's Cooking (1 3/4 cups flour, 1/4 cup olive oil, 1/2 tsp paprika, 1 can tuna, 1 large onion, 1 large red pepper, 2 tomatoes, 1 hard-boiled egg, 190°C (375°F), about 40 minutes); Spanish Sabores bakes at 175°C for 40 minutes with a tomato sauce filling, and cooks the vegetables down in the same way
+fix Caroline's uses 3 tbsp white wine in the dough (Spanish Sabores uses cider or wine); I replaced it with water to keep all alcohol out. I added the salt for the filling and split the dough rest so it overlaps the filling. The egg wash is baked until deep golden. Squares cut from the smaller pie, 2 per serving
+
+# koulouri-greek-sesame-bread-rings
+src Dimitra's Dishes | https://www.dimitrasdishes.com/koulouria-thessalonikis-greek-sesame-bread-rings/
+src My Greek Dish | https://www.mygreekdish.com/recipe/greek-sesame-bread-rings-recipe-koulouri-thessalonikis/print/252118/
+ok  Dough follows Dimitra's Dishes (4 cups flour, 1 1/2 cups water, 1/4 cup olive oil, 1 1/2 tsp yeast, 2 tsp sugar, 1 cup sesame, water brushed on, 10 rings, 230°C for 15 to 20 minutes); My Greek Dish uses 500 g flour, 300 g water, 8 g yeast, 3 tbsp oil, 2 tsp salt, 12 rings, 200°C for 15 minutes, so the water-to-flour ratio matches
+fix I made 20 smaller rings (15 cm ropes) instead of 10, so the bake is shorter, and used 220°C (425°F) as a middle between 230°C and 200°C. I used 2 tsp yeast and 1 1/2 tsp salt, between the two sources. Greek Boston's page gave 1 1/4 cups water to 2 cups flour, which looked too wet, so I ignored it. Unsure of the exact bake time for the smaller rings: look for golden
+
+# sfincione-squares-sicilian-focaccia-pizza
+src The Mediterranean Dish | https://www.themediterraneandish.com/sfincione-sicilian-style-pizza/
+src MasterClass | https://www.masterclass.com/articles/sicilian-style-pizza-recipe
+ok  All amounts, the 1 hour rise, 30 minute rest in the pan, 200°C (400°F) and 40 to 45 minute bake follow The Mediterranean Dish (3 cups 00 flour, 1 cup semolina, 2 1/2 tsp yeast, 8 anchovies, 28 oz tomatoes, 3/4 cup pecorino); the sauce is made as it says
+ok  MasterClass bakes a thinner all-purpose dough pizza at 230°C (450°F) for about 25 minutes with a 30 minute pan rise and dimpled dough, which agrees on the rise, pan oiling and crisp golden finish but is a different dough; I kept the thicker dough and longer bake. Source cuts 8 pieces; I cut 24 small squares for snack servings
+
+# focaccia-barese-bari-tomato-and-olive-focaccia
+src Food Network | https://www.foodnetwork.com/recipes/focaccia-barese-19458622
+src Delicious. magazine | https://deliciousmagazine.co.uk/recipes/focaccia-barese-tomato-and-olive-focaccia
+ok  Dough and topping follow Food Network (Gabriele Bertaccini): 1 potato, 1 cup water, 1 tsp yeast, 1 1/4 cups each semolina and 00 flour, 11 tbsp olive oil in total, 2 hours or more rise, a 12 inch skillet, tomatoes and olives dressed with oil and oregano; I list 12 tbsp so there is a little extra to oil the bowl
+ok  Delicious. uses a plain white dough in a 23 cm tin with 250 g cherry tomatoes, 40 g olives and a 1 1/2 hour pan rise, baked 20 to 25 minutes at 240°C fan; Food Network bakes at 260°C (500°F) for about 22 minutes, and Taste of Home at 190°C (375°F) for 30 to 35 minutes, so I used 230°C (450°F) and 23 to 25 minutes as a middle. I used 200 g of tomatoes, between the two sources. Unsure how the middle oven temperature browns the base: check it is deep golden underneath
+
+# kalitsounia-cretan-cheese-pies
+src Saveur | https://www.saveur.com/cretan-cheese-pies-thyme-honey-recipe
+src Authentic Food Quest | https://authenticfoodquest.com/kalitsounia-recipe-cretan-cheese-pies/
+ok  Dough, filling, shaping and bake follow Saveur (3 3/4 cups flour, 1 cup water, 3 tbsp oil, 1 tbsp vinegar, 12 oz ricotta salata, 5 oz feta, 1 tsp mint, twenty 4 inch squares, 350°F for 22 to 25 minutes)
+ok  Authentic Food Quest uses 2 1/2 cups flour to 2/3 cup water (the same ratio), 5 tbsp oil, ricotta and feta with an egg and mint, 1 tbsp filling per round, and bakes at 180°C for 20 to 25 minutes, so the sources agree on dough and bake; I used 175°C. Its optional tsikoudia (a spirit) in the dough is left out; Saveur's vinegar is kept in the dough
+fix Saveur names Cretan mizithra and tiromalama, hard to find in Canada, so I wrote ricotta salata and feta, the substitutes it gives for the first. The raw egg is only a wash on the outside and the pies bake until golden
+
+# tarte-flambee-bites-alsatian-bacon-and-onion-flatbread
+src The Kitchn | https://www.thekitchn.com/recipe-flammenkeuche-from-alsace-tarte-flambee-246241
+src Sprinkles and Sprouts | https://www.sprinklesandsprouts.com/flammekueche-alsatian-bacon-and-onion-tart/
+ok  Follows The Kitchn (2 cups flour, 3 tbsp oil, 1 tsp salt, 2/3 cup water, 1 onion, 4 oz bacon, 1/2 cup crème fraîche, nutmeg, 260°C (500°F), about 20 minutes, no rise); I use olive oil, which it allows, and left out the optional mushrooms and Emmental
+ok  Sprinkles and Sprouts (summary only, its full text is not to be copied) uses 200 g flour, about 125 g water, 100 g onion, 150 g bacon, fromage blanc with crème fraîche, and a very hot oven for a short bake; amounts match, but it bakes only about 5 minutes, so I kept The Kitchn's longer time and say to look for crisp bacon. Unsure of the right time in a home oven: check the bacon is crisp and cooked through
