@@ -31,3 +31,52 @@ src Whisk Affair | https://www.whiskaffair.com/sprouts-salad-recipe/
 ok  Veg Recipes of India uses 2 cups sprouted moong for 2 to 3 servings with 1 onion, 1 tomato, 1 boiled potato, 1/4 tsp red chili powder, 1/2 to 1 tsp chaat masala, 1 tsp lemon juice, optional chutneys, 3 to 4 tbsp sev and 4 to 6 crushed papdis, served right away; ours follows this
 ok  Whisk Affair uses 1 cup sprouts with 1/4 cup each onion, tomato and cucumber, 1/2 tsp each black salt and chaat masala and 1 tbsp lemon juice, and says it keeps about a day; I took the cucumber from it and a middle lemon amount of 2 tsp
 fix  Changed from the sources: the sprouts are always steamed 12 to 15 minutes (the second source's optional steaming time; the first says steam or boil with no time) because raw sprouts are a food-safety risk; used 250 g sprouts to make four snack-sized bowls
+
+# corn-dog-bites
+src Buns In My Oven | https://www.bunsinmyoven.com/corn-dog-bites/
+src Cooking Bride | https://cookingbride.com/mini-corn-dogs/comment-page-2
+ok  Batter follows Buns In My Oven (1 cup flour split 2/3 cup batter and 1/3 cup dredge, 1/4 cup cornmeal, 1/4 cup sugar, 1 tbsp baking powder, 1 cup milk, 8 hot dogs in thirds, fried 3-4 minutes); Cooking Bride has the same batter with 4 tbsp sugar, 24 bites and 3-5 minutes
+ok  Frying temperature is the middle of Buns In My Oven (175°C / 350°F) and Cooking Bride (190°C / 375°F), so 180°C (350°F); the 95°C oven to keep them warm is from Buns In My Oven; hot dogs are sold fully cooked, so frying only needs to brown the batter
+
+# fried-dill-pickle-chips
+src Taste of Home | https://www.tasteofhome.com/recipes/fried-dill-pickles/print/
+src Food Network (Alton Brown) | https://www.foodnetwork.com/recipes/alton-brown/deep-fried-pickles-recipe-1950674.amp
+fix  Taste of Home's coating is for a whole 32 oz jar, so every amount is halved for 400 g of pickles. Its 1 tbsp cayenne (1 1/2 tsp after halving) is cut to 1 tsp so it is not too hot; garlic salt, paprika and flour/cornmeal ratio are kept
+ok  Base is Taste of Home (1 cup buttermilk, 2 tbsp hot sauce, 1 cup each flour and cornmeal, 375°F oil, 2-3 minutes per side, 1 cm slices); Alton Brown dips in buttermilk and straight cornmeal twice and fries at 390-400°F for about 2 minutes, so 190°C (375°F) is the lower and safer end
+ok  Pickles are already salty, so no extra salt is added beyond the garlic salt
+
+# coconut-chicken-tenders
+src Le Creme de la Crumb | https://www.lecremedelacrumb.com/crispy-coconut-chicken-tenders
+src The Recipe Critic | https://therecipecritic.com/oven-fried-coconut-chicken-tenders
+fix  Baked rather than pan-fried, using Le Creme de la Crumb's baking option (220°C / 425°F, about 15 minutes); The Recipe Critic bakes at 200°C (400°F) for 18 to 20 minutes with a broil at the end, so 15 to 18 minutes at 220°C is the middle. Added the 74°C poultry doneness check, which neither source gives
+ok  Coating follows Le Creme de la Crumb (1 lb chicken, 1/2 cup flour, 1/2 tsp each chili powder and salt, 2 eggs, 2/3 cup each coconut and panko, sweet chili sauce) scaled to 450 g; The Recipe Critic uses 1/2 cup coconut with 1 cup panko and a fuller spice mix
+
+# fried-pimento-cheese-bites
+src The Restless Chipotle | https://www.restlesschipotle.com/pimento-cheese-bites/
+src The Buttered Home | https://thebutteredhome.com/fried-pimento-cheese/
+fix  Both sources start from 1 to 2 cups of ready-made pimento cheese. A small homemade mix (cheddar, cream cheese, mayonnaise, pimentos) is added because store-bought pimento cheese is hard to find in Thunder Bay; those proportions are standard, not from either page
+ok  Coating follows The Restless Chipotle (1 inch balls frozen 30-60 minutes, flour, 2 eggs, 1 cup panko with garlic powder and paprika, oil 350°F, 1-2 minutes); The Buttered Home freezes 1 hour, adds Parmesan to the panko and fries 2-3 minutes, so 1 1/2 to 2 minutes is the middle
+
+# meatball-sliders
+src Taste of Home | https://www.tasteofhome.com/recipes/cheesy-meatball-sliders/print/
+src Picky Palate | https://picky-palate.com/baked-meatball-sliders/
+fix  Taste of Home shapes 12 large meatballs and bakes them about 35 minutes; here the same beef mix makes 24 smaller meatballs (2 per slider) baked 22 to 25 minutes, closer to Picky Palate's small meatballs. Ground beef is cooked to 71°C (160°F), which Taste of Home also gives
+ok  Base is Taste of Home (900 g lean beef, 1 cup crumbs, 3 tbsp pesto, 1 egg, 24 oz pasta sauce, 12 sweet rolls, 12 slices mozzarella, 20 minutes covered then 10-15 uncovered at 350°F); Picky Palate bakes 15-20 minutes with provolone and a garlic butter brush (its meatballs are pre-cooked, so it needs less time)
+
+# buffalo-chicken-egg-rolls
+src 40 Aprons | https://40aprons.com/wprm_print/oven-baked-buffalo-chicken-egg-rolls
+src Taste of Home | https://www.tasteofhome.com/recipes/buffalo-chicken-egg-rolls
+fix  40 Aprons only says "cooked, shredded chicken", so a poaching step is added for 600 g of raw breast (about 3 cups shredded) cooked to 74°C. A light brush of oil on the rolls is also added for browning; neither source calls for it
+ok  Filling follows 40 Aprons (3 cups chicken, 1/2 cup celery, 1/4 cup green onion, 1/2 cup buffalo sauce, 12 wrappers with 1/4 cup each, 425°F for 15-20 minutes); Taste of Home slow-cooks 1 1/2 lb chicken with ranch mix and wing sauce, adds butter, feta and mozzarella, uses 3 tbsp per wrapper and bakes at 425°F for 15-20 minutes
+
+# ketchup-chip-chicken-tenders
+src Taste of Home | https://www.tasteofhome.com/recipes/crispy-bbq-chip-tenders/
+src Sugar and Soul | https://www.sugarandsoul.co/potato-chip-chicken-tenders/
+fix  Neither source uses ketchup chips: Taste of Home uses barbecue chips (2 1/2 cups for 1 1/2 lb) and Sugar and Soul honey barbecue chips mixed with panko. Ketchup chips are swapped in and the brown sugar cut from 2 tbsp to 1 tbsp because ketchup chips are already sweet, which means the coating may brown faster, so check at 12 minutes. Poultry doneness 74°C added
+ok  Base is Taste of Home (1/4 cup flour, 2 eggs, 400°F, rack, 12-15 minutes, chive sour cream sauce, sauce halved here); Sugar and Soul bakes thicker strips at 425°F for 25-30 minutes or pan-fries 3-4 minutes per side, so 200°C suits tenderloins
+
+# texas-toothpicks
+src Kevin Is Cooking | https://keviniscooking.com/texas-toothpicks/
+src Cup of Yum | https://cupofyum.com/recipes/texas-toothpicks
+fix  Neither page gives an oil temperature (both say medium heat), so 190°C (375°F) is set for a 2 minute fry. Glove and handwashing advice for jalapenos is added
+ok  Amounts match on both pages (8 large jalapenos, 1/2 cup buttermilk, 1 egg, 3/4 cup flour, 1 tsp each salt and smoked paprika, 1/2 tsp each garlic, onion powder and pepper, about 1 inch of oil, 2 minutes per batch); both pages share the same recipe, which is a jalapeno-only version of the classic onion and jalapeno toothpicks
