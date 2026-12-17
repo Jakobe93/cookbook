@@ -177,7 +177,7 @@ cinnamon sugar|^sugar$|granulated sugar|white sugar|caster sugar|superfine|sugar
 maple syrup|^maple$|pure maple | 4326
 ^honey|runny honey|liquid honey|raw honey | 4294
 corn syrup|golden syrup|glucose | 4323
-molasses | 4299
+molasses|browning|date syrup|silan | 4299
 agave|simple syrup | 4323
 jam|preserve|marmalade|jelly | 4295
 cocoa powder|cocoa$|cacao powder | 4223

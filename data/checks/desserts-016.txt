@@ -1,0 +1,6 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# sfouf-lebanese-turmeric-cake
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/sfouf
+src Hungry Paprikas | https://www.hungrypaprikas.com/sfouf/
+ok  Feel Good Foodie: 1 1/2 cups fine semolina, 1/2 cup flour, 1 tbsp turmeric, 1 1/2 tsp baking powder, 1 cup sugar, 1 cup milk, 1/2 cup oil, 1/4 cup pine nuts, 9x9 pan at 175°C (350°F) for 30-35 minutes, 16 pieces. Hungry Paprikas is roughly double in a 13x9 pan (2 1/2 cups semolina, 1 1/2 cups flour, 2 cups sugar, 3/4 cup butter, milk and water, 2 tbsp each baking powder and turmeric), baked 35-37 minutes and topped with sesame and honey; ratios of sugar and liquid to dry ingredients agree
+ok  Used oil, not butter, and pine nuts, from the first source; Hungry Paprikas notes oil or plant milk for a vegan version

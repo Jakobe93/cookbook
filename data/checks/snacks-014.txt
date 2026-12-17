@@ -290,3 +290,55 @@ src Star Tribune | https://www.startribune.com/recipes-brazilian-appetizers/2627
 src Brit + Co | https://guides.brit.co/guides/make-bolinhos-de-arroz
 ok  Follows Star Tribune (3/4 cup rice with 1 3/4 cups water, 1 egg, 4 green onions, 2/3 cup Parmesan plus extra, 1 tsp salt, 1 tsp baking powder, 1/4 cup flour, parsley, walnut-sized balls, 350°F oil, 2 to 3 minutes; makes 20 to 25)
 ok  Brit + Co makes the same balls from rice, egg, onion, parsley, baking powder and flour at 360°F for 3 to 4 minutes; we use 175°C (350°F) and 2 to 3 minutes since the balls are small
+
+# baked-sweet-potato-tots
+src Half Baked Harvest | https://www.halfbakedharvest.com/sweet-potato-parmesan-tater-tots/
+src Minimalist Baker | https://minimalistbaker.com/wprm_print/35893
+ok  Half Baked Harvest is the base: 4 medium sweet potatoes (about 900 g), 1 cup Parmesan, 1 clove garlic, panko with chili powder, tots shaped from 1 tablespoon of mash, baked 15 minutes, flipped, then 10 to 15 more. Minimalist Baker's sweet cinnamon version also uses about 1 tablespoon per tot and flips them halfway, which matches.
+ok  Half Baked Harvest roasts at 220°C (425°F) and bakes the tots hot; Minimalist Baker roasts at 204°C (400°F) and bakes the tots at 190°C (375°F) for 40 minutes. I used 200°C (400°F) for both stages as the middle, 50-60 minutes for roasting as both sources say.
+ok  Left out Half Baked Harvest's herb butter drizzle to keep them simple for kids, used 1 tsp chili powder instead of 2 tsp so they stay mild, and used 1 1/2 cups panko instead of 2 cups (Minimalist Baker coats 30 tots with 1 cup).
+
+# egg-in-a-hole
+src Julie's Eats & Treats | https://www.julieseatsandtreats.com/egg-in-hole
+src Dinner, then Dessert | https://dinnerthendessert.com/egg-in-a-hole/
+fix Both sources leave the yolk runny (Dinner, then Dessert flips after 2 minutes and cooks 1 minute more; Julie's Eats & Treats goes up to 3 minutes only for "over hard"). Because it is a kids' snack I cook the egg until the yolk is firm, following Health Canada's advice to cook eggs until firm.
+ok  Dinner, then Dessert is the base: 4 slices bread, 2 tbsp butter, 4 eggs, 1/4 tsp each salt and pepper, a 5 cm (2 inch) cutter, medium-high heat. Julie's Eats & Treats uses medium heat and 2 tbsp butter for one slice; I used medium so the bread does not burn while the yolk sets.
+
+# hidden-veggie-turkey-meatballs
+src The Slow Roasted Italian | https://www.theslowroasteditalian.com/wprm_print/munchkin-meatballs-baked-turkey-and-vegetable-meatballs
+src Yummy Toddler Food | https://www.yummytoddlerfood.com/hidden-veggie-toddler-meatballs
+fix Cooked to 74°C, Health Canada's temperature for poultry; The Slow Roasted Italian gives no internal temperature and Yummy Toddler Food only mentions 165°F (74°C) in its turkey-swap note.
+ok  The Slow Roasted Italian is the base: 450 g (16 oz) lean ground turkey, 1 grated carrot, 1 grated zucchini, 1/2 cup Italian bread crumbs, 2 tbsp ketchup, 1 egg, 2 tsp onion powder, 1 tsp garlic powder, 1 tsp salt, 1/2 tsp pepper, 1 tablespoon scoops, 350°F for 20 minutes (48 meatballs).
+ok  Yummy Toddler Food uses a similar ratio (1 lb beef, 1/2 cup Italian crumbs, 1 egg, a little milk and Parmesan, vegetables blitzed in a processor) but shapes 2-tablespoon meatballs baked at 190°C (375°F) for 22 to 25 minutes, so larger meatballs would need longer. I added the squeeze of the zucchini, which neither source states.
+
+# cheesy-veggie-pancake-bites
+src Baby Foode | https://babyfoode.com/blog/kid-requested-easy-cheesy-savory-vegetable-pancakes/
+src Weelicious | https://weelicious.com/veggie-pancakes/comment-page-1/
+ok  Baby Foode is the base: 1 1/2 cups flour, 3 tsp baking powder, 1/4 tsp salt, 2 tbsp melted butter, 1 egg, 1 1/2 cups milk, 1/3 cup each carrot, zucchini and corn, 1/2 cup cheddar, medium to medium-low heat, 2 to 3 minutes then 2 minutes (15 pancakes at 3 tbsp batter).
+ok  Weelicious has a thicker veggie pancake (1 cup flour, 1 tsp baking powder, 1/2 cup milk, 2 eggs, 1 cup each zucchini and carrot, 1 tablespoon per pancake, 3 minutes a side over medium heat), so it only confirms the heat and the time per side. I made the pancakes 2 tablespoons so they are bite-sized (about 20 instead of 15).
+
+# spinach-banana-muffins
+src Yummy Toddler Food | https://www.yummytoddlerfood.com/super-green-banana-spinach-muffins
+src Haute & Healthy Living | https://hauteandhealthyliving.com/spinach-banana-muffins/
+fix Used maple syrup in place of the honey Yummy Toddler Food calls for (the same amount, 1/4 cup), so the muffins are safe for babies under one; Haute & Healthy Living also uses maple syrup. Left out the optional chocolate chips for the same reason.
+ok  Yummy Toddler Food is the base: 1 cup sliced banana, 2 cups spinach, 3/4 cup milk, 2 tbsp butter, 2 eggs, 1 cup oats, 1 cup whole wheat flour, 1 tsp baking soda, 12 muffins. Its 190°C (375°F) for 18 to 20 minutes and Haute & Healthy Living's 175°C (350°F) for 21 to 25 minutes differ, so I used 180°C (350°F) for 20 to 22 minutes.
+ok  Baking soda 1 tsp is the most the guide allows for 1 cup of flour (plus 1 cup oats); Haute & Healthy Living uses 2 tsp baking powder and 1/2 tsp baking soda for 2 cups of flour, so the amount is in the normal range.
+
+# cheesy-cauliflower-breadsticks
+src Taste of Home | https://www.tasteofhome.com/recipes/cheesy-cauliflower-breadsticks/print/
+src Jo Cooks | https://www.jocooks.com/wprm_print/recipe/13862
+ok  Taste of Home is the base: 1 medium head of cauliflower (about 6 cups of florets), 1/2 cup each mozzarella, Parmesan and cheddar, fresh basil and parsley, 1 garlic clove, 425°F, 20 to 25 minutes, then topped with the reserved cheese for 10 to 12 minutes, 12 breadsticks. Jo Cooks microwaves 4 cups of riced cauliflower for 10 minutes, then bakes at 425°F for about 25 minutes plus 5 minutes with the cheese, which matches.
+fix Taste of Home uses only 1 egg and Jo Cooks uses 4 eggs for 4 cups of riced cauliflower, so I used 2 eggs for a firmer breadstick that holds together; cheese is given in grams (about 1/2 cup each).
+
+# tamagoyaki-japanese-rolled-omelette
+src Just One Cookbook | https://www.justonecookbook.com/wprm_print/199886
+src No Recipes | https://norecipes.com/wprm_print/tamagoyaki-japanese-rolled-omelette
+fix Both sources stop while the egg is "still wet" or just not runny. I cook the last layer until the roll is firm in the middle and no wet egg is left, to reach Health Canada's 74°C for egg dishes.
+ok  Norecipes is the base: 4 eggs, 2 tsp sugar, 1/2 tsp light soy sauce, 1/8 tsp salt, thin layers rolled over medium-low heat. Just One Cookbook uses 3 eggs with 1 1/2 tsp sugar, 1 tsp soy sauce, a pinch of salt and optional water over medium heat, so I took 1 tsp soy sauce for 4 eggs and left out the water.
+ok  A round or square non-stick pan works if there is no tamagoyaki pan; Just One Cookbook uses 3 to 4 layers, Norecipes keeps layering until the egg is used up.
+
+# no-bake-peanut-butter-oat-squares
+src Sarah Remmer | https://sarahremmer.com/no-bake-peanut-butter-oat-bars/
+src Taste of Home | https://www.tasteofhome.com/recipes/no-bake-peanut-butter-oatmeal-bars/print/
+fix Sarah Remmer (1/2 cup peanut butter, 1/4 cup maple syrup, 2 tbsp coconut oil, 1 2/3 cups oats, quinoa and nuts) and Taste of Home (1 cup peanut butter, 3/4 cup honey, 3 cups oats) differ a lot, so I took 1 cup peanut butter, 1/2 cup maple syrup and 3 cups quick oats as a middle. I left out the quinoa, nuts and coconut oil and used maple syrup in place of Taste of Home's honey, so the bars are safe for babies under one.
+ok  Sarah Remmer's method matches (melt peanut butter and syrup with salt over medium-low heat, stir in vanilla, oats and raisins, press firmly into a lined 8-inch pan); she freezes 20 to 30 minutes and Taste of Home chills 1 hour, so I chill in the fridge for 1 hour.
