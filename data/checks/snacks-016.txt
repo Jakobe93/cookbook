@@ -17,3 +17,51 @@ src The Mediterranean Dish | https://www.themediterraneandish.com/crispy-quinoa/
 src Fit Men Cook | https://fitmencook.com/recipes/quinoa-crisps/
 ok  Base (The Mediterranean Dish): 1 cup quinoa with 1 1/2 cups water (13-15 min, 10 min steam), 2 cups cooked quinoa tossed with 1 tbsp oil and 1/2 tsp salt, baked at 190°C (375°F) for 25-30 minutes, turning every 10 minutes.
 ok  Fit Men Cook bakes at 175°C (350°F) for 25-35 minutes with 1 cup quinoa and a thin layer, and seasons with garlic powder and smoked paprika (1/2 tsp each per 4 cups cooked, so I used 1/4 tsp each); I kept 190°C. The Mediterranean Dish says a week at room temperature and Fit Men Cook says 3 days; I wrote 3.
+
+# nigerian-meat-pies
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/nigerian-meat-pies-12514128
+src Dash of Jazz | https://www.dashofjazz.com/nigerian-meat-pies/
+ok  Base is Food Network Kitchen (8 oz beef, 1/2 cup mixed vegetables, 1 tsp each bouillon and curry, 2 cups flour, 1/2 tsp baking powder, 4 tbsp butter, 1/2 cup warm water, 12 pies from 4-inch rounds, 400°F for about 20 minutes). Dash of Jazz uses a richer all-butter crust, a diced potato and broth in the filling, 350°F for about 30 minutes, which I used only to pick the middle oven setting: 190°C (375°F) for 22-25 minutes.
+fix Ground beef is cooked until no pink is left (71°C), Health Canada's temperature for ground meat, since Food Network only says until fully browned.
+
+# harcha-moroccan-semolina-griddle-rounds
+src Food.com | https://www.food.com/recipe/moroccan-harcha-harsha-semolina-pan-fried-flatbread-504398
+src Amira's Pantry | https://amiraspantry.com/moroccan-harchaharsha-bread
+ok  Base is Food.com (2 cups fine semolina, 1/2 cup soft butter, 2 tsp baking powder, 1/2 to 3/4 cup milk, rolled in coarse semolina, 1/4 inch thick, cooked over low heat). Amira's Pantry uses 2 cups fine semolina with 1/2 cup oil, a yeast-and-1/2-tsp-baking-powder dough and about 5 minutes per side; I followed that cooking time.
+ok  Sugar: Food.com uses 3 tbsp and Amira's 1 tbsp, so I used 2 tbsp. Food.com's 7 to 10 minutes per side is for a thicker, larger disc, so small 6 mm rounds get 5 to 6 minutes per side.
+
+# cypriot-halloumi-bread
+src Taste from Cyprus | https://tastefromcyprus.beehiiv.com/p/halloumi-bread
+src Greek City Times | https://greekcitytimes.com/2021/08/31/halloumi-bread-recipe-2
+ok  Base is Taste from Cyprus (500 g plain flour, 80 ml olive oil, 90 ml milk, 90 ml tepid water, cubed halloumi, 2 tbsp dried mint, two 1-hour rises in a warm place). Greek City Times uses 600 g flour, 250 g halloumi and a 200°C oven for 45 minutes; I used 200 g halloumi (between 150 g and 250 g per 500 g flour) and 210°C for 30 to 35 minutes, between the sources' 230°C for 30 minutes and 200°C for 45 minutes.
+fix Taste from Cyprus prints 20 g yeast and 15 g salt for 500 g flour, which is far too much; Greek City Times uses 7 g yeast per 600 g flour. I used 7 g (2 1/4 tsp) instant yeast and 10 g (2 tsp) salt, and 120 ml water (30 ml more than printed) because the extra water suits that flour amount.
+
+# maltese-pea-qassatat
+src Maltese Recipes | https://malteserecipes.pages.dev/recipes/qassatat-tal-pizelli/
+src Anna Sultana's recipe (blog) | https://imturning60help.blogspot.com/2011/04/anna-sultanas-qassatat-tal-pizelli.html
+ok  Base is Maltese Recipes (250 g dried split peas soaked overnight and simmered 30-40 minutes, onion, garlic, curry powder, 1/2 tsp cumin, 400 g flour with 200 g cold fat, about 120 ml cold water, 10 rounds of 14-15 cm, 180°C). Anna Sultana's version uses the same 400 g flour to 200 g fat, a pea and onion filling and rounds of 18 cm, which fits.
+ok  Bake time: Maltese Recipes says 25-30 minutes at 180°C and Anna Sultana's says 45 minutes at 375 (unit not stated), so I used 28 to 32 minutes at 180°C. I used butter, as Maltese Recipes allows butter or margarine. Neither source gives an amount of salt, so 1 1/2 tsp total is my own seasoning.
+
+# somali-sambusa
+src 12 Tomatoes | https://12tomatoes.com/somali-sambusas/
+src Gimme Delicious | https://gimmedelicious.com/beef-sambusa/
+ok  Base is 12 Tomatoes (1/2 lb lean beef, 1 medium onion, 2 tsp curry powder, 1 tsp cumin, 1 tsp salt, 1/2 tsp pepper, egg roll wrappers halved into strips, fried at 365°F for 1-2 minutes per side). Gimme Delicious uses 1 lb meat with fresh herbs, jalapeño and a flour-and-water seal, and 350°F oil; I used its flour paste and chose 180°C (350°F), between the two oil temperatures.
+fix Gimme Delicious fries 6 to 7 minutes, which suits its thicker wrappers; I used 2 to 3 minutes total to match 12 Tomatoes' thin egg roll wrappers. Beef is cooked to no pink (71°C), Health Canada's temperature for ground meat. 12 Tomatoes' 'about 24' sambusas comes from 12 wrappers cut in half.
+
+# hawawshi-egyptian-spiced-beef-stuffed-pita
+src Tara's Multicultural Table | https://tarasmulticulturaltable.com/hawawshi-egyptian-stuffed-bread/
+src The Matbakh | https://thematbakh.com/hawawshi-recipe-authentic-egyptian-food-recipes/
+ok  Base is Tara's Multicultural Table (450 g non-lean ground beef, onion, garlic, seeded tomato, 1/2 green pepper, 1/4 cup parsley, 1 tsp salt, 1/2 tsp each allspice and paprika, 6 breads with 1/4-1/3 cup filling, brushed with butter, 400°F for 20-25 minutes). The Matbakh also bakes at 400°F (205°C) for about 20 minutes with 1/4 cup filling per half, which matches.
+fix I left out Tara's pinches of cinnamon and nutmeg and its 1/4 tsp each of cardamom, and raised the cumin to 1 tsp and coriander to 1 tsp (Tara's has 1/4 tsp cumin and 1/2 tsp coriander; The Matbakh uses far more, 1 tbsp coriander and 2 tbsp cumin for 900 g meat) so the cumin shows. Meat is cooked until no pink is left (71°C), Health Canada's temperature for ground meat.
+
+# za-atar-crackers
+src Maureen Abood | https://maureenabood.com/zaatar-crackers/
+src Chatelaine | https://chatelaine.com/recipe/snack/zaatar-crackers/
+ok  Base is Maureen Abood (3 cups flour, 1 cup lukewarm water, 1/4 cup olive oil, 1 tbsp honey, 3 tbsp za'atar divided, rolled 1/8 inch, cut about 3 x 1 inch, 12-15 minutes, makes about 50). Chatelaine uses 3 cups flour (half whole wheat) and 1/2 tsp salt with za'atar in the dough, rolled very thin and baked at 400°F for 11-12 minutes, so I used 200°C (400°F) instead of Maureen's 450°F.
+fix Maureen's 2 tsp kosher salt is more than Chatelaine's 1/2 tsp (plus flaky salt), and za'atar is already salty, so I used 1 1/2 tsp. Maureen bakes the halves one after the other; I bake both pans at once and swap racks, which should take about the same time.
+
+# moroccan-chicken-briouats
+src Delicious. magazine | https://www.deliciousmagazine.co.uk/recipes/chicken-briouats/
+src Chefadora | https://www.chefadora.com/recipe/moroccan-spiced-chicken-briouats-ramadan-special-3wy6fhsf6e
+ok  Base is Delicious. magazine (125 g thigh and 125 g breast minced, onion, garlic, 100 g dried apricots, saffron, 50 g butter and honey in the filling, 2 eggs, 15 filo sheets cut into 3 strips, layered 3 deep, about 15 briouats, 200°C). Chefadora uses 250 g chicken, 1 tbsp filling per triangle and bakes at 180°C for 20-25 minutes; I baked at 190°C (375°F) for 12 to 15 minutes, between Delicious' 5-8 minutes and Chefadora's 20-25.
+fix Delicious uses 40 g sugar, 1 1/2 tsp each of salt and pepper and clarified butter. I used 2 tbsp sugar (about 25 g), 1 tsp salt and 1/2 tsp pepper, which suits 250 g chicken better, and plain melted butter for brushing. I also set the eggs in the warm filling over low heat and cook the chicken until no pink is left (74°C, Health Canada's temperature for poultry), rather than baking raw egg in the parcels.
