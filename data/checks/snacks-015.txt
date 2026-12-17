@@ -103,3 +103,53 @@ src We Eat At Last | https://weeatatlast.com/baked-celeriac-chips-or-fries/
 src Fuss Free Flavours | https://fussfreeflavours.com/celeriac-chips-celery-root-fries/
 ok  Follows We Eat At Last (450 g celeriac, 2 tbsp olive oil, 1 1/2 tsp sweet paprika, 1 tsp salt, fingers 0.6 to 1 cm, 200°C for 30 to 35 minutes); Fuss Free Flavours uses 800 g to 1 kg with 1 tbsp oil and 1 tbsp paprika, 1 cm slices, 200°C fan for about 30 minutes, turned halfway
 ok  Salt trimmed from 1 tsp to 3/4 tsp and added after roasting, since Fuss Free Flavours says to salt after cooking
+
+# burek-balkan-meat-pie-spiral
+src Manu's Menu | https://www.manusmenu.com/bosnian-burek
+src Olive Magazine | https://www.olivemagazine.com/recipes/meat-and-poultry/burek/
+ok  Manu's Menu: 500 g ground beef, 1 onion, 2 garlic, 3 tbsp parsley, 9 filo sheets in 3 stacks of 3, 50 g melted butter, egg wash, sesame, 190°C (375°F), 20 to 30 minutes, which is what I wrote. Its 3/4 tbsp paprika is 2 1/4 tsp, I used 2 tsp.
+ok  Olive Magazine also uses 500 g beef with onion and garlic cooked until browned, then a 180°C bake of 25 to 30 minutes; I kept Manu's 190°C. Olive brushes layers with an egg and oil mix and adds sparkling water; I used butter and egg wash as Manu does.
+fix Beef is cooked to no pink left (71°C), Health Canada's temperature for ground meat, in the filling step; wedges cut as snack portions (12), not the 4 servings both sources list.
+
+# draniki-belarusian-potato-pancakes
+src International Cuisine | https://www.internationalcuisine.com/draniki/
+src Foreign Fork | https://foreignfork.com/potato-pancakes/
+ok  International Cuisine: 2 lb russet potatoes, 1/2 onion, 1 egg, salt, about 1 tablespoon of mixture per fritter, fried until golden each side, served with sour cream; I matched that. Foreign Fork uses 6 potatoes and 1 egg with a squeeze-and-return-the-starch step, which I used.
+fix International Cuisine fries in pork fat; I used vegetable oil at 175°C (350°F), since neither source gives an oil temperature (Foreign Fork only gives a chopstick test). Their prep and cook times add to 40 minutes, matching mine.
+
+# speka-piragi-latvian-bacon-buns
+src Belly Rumbles | https://bellyrumbles.com/piragi-latvian-bacon-buns/
+src Latvian Eats | https://latvianeats.com/piragi/
+ok  Belly Rumbles (base): 350 g bacon, 2 onions, 440 g (3 1/2 cups) flour, 190 ml milk, 60 ml water, 60 g butter, 1 tbsp sugar, 1 egg, 2 tsp instant yeast, 2 tsp salt, yolk and oil wash, rise about 1 1/2 hours, makes 40 buns, bake 180°C 12 to 15 minutes. Latvian Eats uses 180°C for 15 to 17 minutes, a bacon and onion filling and a 1 to 1 1/2 hour warm rise, with 1 teaspoon of filling per 6 cm circle.
+ok  Bacon is cooked through in the filling pan before it goes into the dough, as both sources do. Belly Rumbles' 1/2 tsp pepper wasn't a set amount ("to taste"); I chose 1/2 tsp, and left out its optional pinch of salt since the bacon is salty.
+
+# banitsa-bulgarian-cheese-pie-coil
+src The Modern Nonna | https://themodernnonna.com/banitsa/
+src Taras Multicultural Table | https://tarasmulticulturaltable.com/banitsa-bulgarian-cheese-pie
+ok  The Modern Nonna: 454 g phyllo, 1 cup butter, 5 eggs, 350 g feta, 1 1/2 cups yogurt, 1/2 tsp soda, 400°F for 45 to 50 minutes. Taras: 450 g phyllo, 3/4 cup (170 g) butter, 4 eggs, 340 g feta, 2 cups (450 g) thick yogurt, 1/2 tsp soda, 375°F for 45 to 60 minutes.
+ok  Where they differ I took the middle: 4 eggs, 170 g butter (Taras), 1 1/2 cups plain yogurt (Modern Nonna, since Taras's is thicker), 190°C (375°F) for 45 to 50 minutes, which is between 190°C and 200°C. Wedges are snack-sized, so serves 12 (sources say 6).
+
+# belyashi-russian-fried-meat-pies
+src Natasha's Kitchen | https://natashaskitchen.com/meat-piroshki-belyashi/
+src Alyona's Cooking | https://www.alyonascooking.com/classic-piroshki-belyashi-recipe/
+ok  Natasha's Kitchen (base): 4 cups plus 2 tbsp flour, 15 oz warm water, 1 tbsp active dry yeast, 1 tsp salt, 1 lb each turkey and beef, 1/2 onion, 1 carrot, 3 tbsp dill, 2 tbsp mayo, fried in oil to 330°F (165°C), halfway up the sides. Alyona's Cooking uses a different dough (milk, egg, 2 tsp yeast for 4 1/2 cups flour, rise 30 to 45 minutes) with a potato and liver filling, fried 2 to 3 minutes a side in 2 inches of oil; I used it only to check the flour amount, rise and fry time.
+fix Fry step now says to cook until no pink is left (71°C), Health Canada's temperature for ground meat; sources only say deep golden. Natasha's card says 20 servings but the 3/4 inch pieces she describes with a heaping tablespoon of filling each give about 30 pies, so I wrote about 30 and serves 15 (two each). The total flour (4 1/2 cups) includes about 6 tbsp for the board.
+
+# kibinai-lithuanian-meat-pies
+src Chefadora | https://www.chefadora.com/recipe/kibinai-traditional-karaite-meat-pies-gepfhbogyy
+src TableJourney | https://tablejourney.com/dish/kibinai/
+ok  Chefadora (base): 500 g flour, 100 g butter, 150 g sour cream, 2 eggs, 1/2 tsp salt, 450 g beef and 1 onion, about 50 ml water, 200°C (400°F) for 30 minutes, 6 servings of 2 pies. TableJourney: 500 g flour, 200 g butter, 100 ml sour cream, 1 egg in the dough, 400 g minced lamb, 2 tbsp water, 15 cm circles, 200°C for 25 to 30 minutes.
+ok  Both agree on 200°C (400°F) and 25 to 30 minutes, which I used. I kept Chefadora's dough and beef; the third egg is the egg wash TableJourney also uses. Salt and pepper are "to taste" in Chefadora so I chose 1 tsp and 1/2 tsp as TableJourney does.
+fix Chefadora's meat is cubed and its page doesn't say how done the filling should be; I used ground beef and say to bake until no pink is left (71°C), Health Canada's temperature for ground meat. Smaller 10 cm pies than TableJourney's 15 cm, so about 16 pies serve 8.
+
+# breaded-feta-stuffed-roasted-peppers-punjene-paprike
+src The Balkan Hostess (stuffed) | https://thebalkanhostess.com/stuffed-roasted-peppers-with-feta-punjene-pecene-paprike-sa-fetom/
+src Give Recipe | https://www.giverecipe.com/stuffed-roasted-red-bell-pepper
+ok  The Balkan Hostess (base): 6 to 8 roasted peppers with a feta, sour cream (3 tbsp) and kajmak or cream cheese (1 to 2 tbsp) filling, floured, egged and crumbed, baked at 175°C (350°F) for 35 to 40 minutes. Give Recipe fills 5 peppers with 2 cups crumbled feta and 6 tbsp Greek yogurt and bakes at 220°C (420°F) for 10 minutes without breading, which supports about 300 g feta for 6 peppers.
+fix The base lists 500 to 750 g feta and 3 cups each of flour and crumbs for 6 to 8 peppers, far more than they can hold, so I scaled to 300 g feta, 1/2 cup flour, 2 eggs and 1 cup crumbs for 6 peppers. I used cream cheese for kajmak and left out the optional garlic. Neither source is a snack-sized portion; I cut each pepper in half so the rolls are bite-sized.
+
+# mushroom-julienne-toasts-russian-zhulyen
+src All That's Jas | https://www.all-thats-jas.com/russian-mushroom-julienne
+src Food52 | https://food52.com/recipes/70955-russian-mushroom-julienne
+ok  All That's Jas: 16 oz (450 g) mushrooms, 1/2 cup sliced onion, 2 garlic, 3 tbsp butter, 1 cup sour cream, 1 cup shredded mozzarella, 190°C (375°F) for 10 minutes. Food52 prints the identical quantities and method, so the two sites agree but are not independent (they look like the same recipe).
+fix Both sources use 1/4 cup white wine; I left it out (no alcohol) and used 1/4 cup vegetable broth instead, simmered the same 2 minutes. Salt and pepper are only "to taste" in both; I chose 1/2 tsp and 1/4 tsp. Baguette toasts are my serving suggestion (both say crusty bread).

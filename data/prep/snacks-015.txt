@@ -30,3 +30,19 @@ endive-cups-with-goat-cheese-pear-and-walnuts | keeps 0
 baked-rutabaga-fries | keeps 3
 
 baked-celeriac-fries | keeps 2
+
+burek-balkan-meat-pie-spiral | keeps 2 ; freezes 2 ; ahead 1 @1-2: Cook and chill the filling
+
+draniki-belarusian-potato-pancakes | keeps 1
+
+speka-piragi-latvian-bacon-buns | keeps 3 ; freezes 2 ; ahead 1 @1: Cook and chill the filling
+
+banitsa-bulgarian-cheese-pie-coil | keeps 3 ; freezes 2
+
+belyashi-russian-fried-meat-pies | keeps 2 ; freezes 2
+
+kibinai-lithuanian-meat-pies | keeps 3 ; freezes 2 ; ahead 1 @1-2: Make the dough and chill
+
+breaded-feta-stuffed-roasted-peppers-punjene-paprike | keeps 2 ; freezes 2 ; ahead 1 @1-3: Fill, coat and refrigerate before baking
+
+mushroom-julienne-toasts-russian-zhulyen | keeps 2
