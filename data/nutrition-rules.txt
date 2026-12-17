@@ -98,6 +98,10 @@ monterey jack|pepper jack|jack cheese|queso fresco|queso blanco|oaxaca | 34
 ^feta|cotija | 108
 goat cheese|chèvre|chevre | 98
 gruyère|gruyere|comté|emmental|raclette | 32
+swiss chard|^chard | 2052 | each=200
+fennel bulb|^fennel$ | 2350 | each=250
+nopal|cactus paddle | 2356 | each=100
+callaloo|amaranth leaves | 1984 | each=300
 swiss cheese|^swiss | 47
 provolone|manchego|fontina|havarti|gouda|halloumi|paneer|juustoleip|bread cheese|squeaky cheese | 42
 ^brie|camembert | 20
@@ -176,6 +180,7 @@ rice flour|mochiko|joshinko|shiratamako|glutinous rice flour|sweet rice flour | 
 brown sugar|piloncillo|jaggery|panela|demerara|turbinado|coconut sugar|palm sugar | 4317
 icing sugar|powdered sugar|confectioners | 4319
 sugar for the soaking syrup | 4318 | use=0.5
+sugar for the brine | 4318 | use=0.35
 cinnamon sugar|^sugar$|granulated sugar|white sugar|caster sugar|superfine|sugar for |fine sugar|^sugar \(|^sugar or|cane sugar|coarse sugar|pearl sugar|sanding sugar|cinnamon sugar | 4318
 maple syrup|^maple$|pure maple | 4326
 ^honey(?!dew)|runny honey|liquid honey|raw honey | 4294

@@ -47,3 +47,29 @@ tzatziki-sauce | keeps 4 ; window 1-96h @1-2: Make the tzatziki and chill
 mint-chutney | keeps 3
 mushroom-gravy | keeps 4 ; freezes
 hollandaise-sauce | keeps 0
+
+garlic-sauteed-swiss-chard | keeps 3
+
+braised-leeks-with-lemon-and-thyme | keeps 4
+
+butter-glazed-turnips | keeps 4
+
+green-beans-amandine | keeps 3 ; ahead 1 @1-2: Blanch, dry and chill the beans
+
+creamed-kale | keeps 3 ; ahead 2 @1-2: Blanch, squeeze and chill the kale
+
+roasted-fennel-with-parmesan | keeps 4
+
+peas-with-pancetta | keeps 3
+
+braised-celery | keeps 2
+
+roasted-cherry-tomatoes | keeps 4 ; freezes
+
+harvard-beets | keeps 3 ; freezes 3
+
+cauliflower-gratin | keeps 4 ; ahead 2 @1-3: Assemble the gratin without the crumbs, cover and chill (add 5 to 10 minutes to the bake)
+
+mashed-rutabaga | keeps 4 ; freezes 3 ; ahead 2 @1-4: Make the mash, cool and chill, then reheat
+
+kongnamul-muchim-korean-soybean-sprout-salad | keeps 3

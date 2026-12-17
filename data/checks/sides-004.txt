@@ -1,0 +1,361 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# sigeumchi-namul-korean-seasoned-spinach
+src Maangchi | https://www.maangchi.com/recipe/sigumchi-namul
+src Korean Bapsang | https://www.koreanbapsang.com/wprm_print/sigeumchi-namul-korean-spinach-side-dish
+ok  Maangchi's amounts doubled for 4 (her recipe: 8 oz spinach, 1 garlic clove, 1 green onion, 1 1/2 tsp each soy sauce and sesame oil, 2 tsp sesame seeds, blanched 30 seconds to 1 minute); Korean Bapsang uses 10 oz spinach for 2 with 2 tsp soup soy sauce, 1 tsp each garlic, sesame oil and seeds and 1/2 tsp sugar, blanched 20 to 30 seconds
+ok  Kept 3 days since it is dressed with garlic and sesame oil; neither source gives a keeping time
+
+# gamja-jorim-korean-soy-braised-potatoes
+src Beyond Kimchee | https://www.beyondkimchee.com/korean-potato-side-dish-gamja-jorim/
+src My Korean Kitchen | https://mykoreankitchen.com/gamja-jorim-korean-braised-potatoes/
+ok  Follows Beyond Kimchee (1 lb Yukon potato in 1/2-inch cubes soaked 10 minutes, 2 tbsp soy sauce, 2 to 3 tbsp rice or corn syrup, 6 tbsp water, kelp out after 2 minutes, simmered 5 to 7 minutes); My Korean Kitchen browns 1 kg baby potatoes first and braises about 30 minutes in 5 tbsp soy sauce, 2 tbsp brown sugar and 2 tbsp honey, the same soy-to-sweet balance per weight of potato
+ok  My Korean Kitchen also adds rice wine; Beyond Kimchee has none, so ours has none
+ok  Kept 4 days, as My Korean Kitchen says 3 to 4 days (Beyond Kimchee says up to a week); neither freezes it
+
+# musaengchae-korean-spicy-radish-salad
+src Korean Bapsang | https://www.koreanbapsang.com/mu-saengchae-spicy-korean-radish-salad/
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/musaengchae-9544729
+ok  Follows Korean Bapsang (1 lb radish, 1 tsp salt for 20 minutes then drained, 2 tbsp gochugaru, 2 tsp garlic, 1/2 tsp ginger, 1 tbsp fish sauce, 1 tsp sugar, 1 or 2 scallions, 1 tsp sesame seeds); Food Network also salts 1 lb radish with 1 tsp salt for 20 minutes and uses 3 tbsp gochugaru, 2 tbsp fish sauce, 1 tbsp rice vinegar, 1/2 tsp sugar and 4 garlic cloves
+ok  Kept 7 days as Food Network says; Korean Bapsang says 2 to 3 weeks, so we used the shorter time
+
+# spinach-gomae-japanese-sesame-spinach
+src Just One Cookbook | https://www.justonecookbook.com/spinach-with-sesame-sauce
+src RecipeTin Japan | https://japan.recipetineats.com/japanese-spinach-salad-dressed-in-white-sesame-spinach-goma-ae/
+ok  Follows Just One Cookbook (3 tbsp sesame seeds toasted and partly ground, 1 tbsp each soy sauce and sugar, 8 oz spinach for 4, stems 20 seconds then 30 to 45 seconds more, 1 minute in ice water); RecipeTin Japan matches with 250 to 300 g spinach, 3 tbsp sesame, 1 tbsp soy sauce and 2/3 to 1 tbsp sugar
+ok  1 tsp Diamond Crystal kosher salt for the blanching water is written as 1/2 tsp table salt, as Just One Cookbook says to halve it; kept 2 days because both sources say 2 to 3 days but best the next day
+
+# sunomono-japanese-cucumber-salad
+src Just One Cookbook | https://www.justonecookbook.com/sunomono-with-cucumber-and-wakame/
+src RecipeTin Japan | https://japan.recipetineats.com/cucumber-and-seaweed-sunomono-vinegar-dressing/
+ok  Follows Just One Cookbook (300 g cucumbers, 1 tbsp dried wakame soaked 5 minutes, dressing of 4 tbsp rice vinegar, 2 tbsp sugar, 1/2 tsp soy sauce; serves 4). Its 1 1/2 tsp Diamond Crystal kosher salt is written as 3/4 tsp table salt, as the page says to halve it; RecipeTin Japan also uses 1/2 tsp salt to massage its cucumbers
+ok  RecipeTin Japan's dressing adds mirin and dashi; we kept Just One Cookbook's mirin-free dressing. Kept 2 days since Just One Cookbook says up to 3 but the cucumbers get watery
+
+# garlic-stir-fried-lettuce
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/17787-stir-fried-lettuce
+src The Woks of Life | https://thewoksoflife.com/cooked-lettuce-with-oyster-sauce-garlic/
+ok  Follows America's Test Kitchen (1 head iceberg, 2 tbsp oyster sauce, 2 tsp soy sauce, 1/4 tsp sugar, 1/8 tsp salt, 1 tbsp oil, 4 garlic cloves, garlic 30 seconds then lettuce 1 to 2 minutes over high heat; serves 4); The Woks of Life blanches 10 oz romaine 20 seconds and pours over a sauce of 4 garlic cloves, 1 tbsp each oyster sauce and soy sauce, so the seasoning is close
+
+# stir-fried-water-spinach-with-garlic-ong-choy
+src Omnivore's Cookbook | https://omnivorescookbook.com/stir-fried-water-spinach/
+src Saveur | https://www.saveur.com/stir-fried-water-spinach-with-garlic-and-chiles-recipe
+ok  Follows Omnivore's Cookbook's garlic version scaled up a third for 4 (its recipe: 10 oz trimmed water spinach for 2 to 4, 1 to 2 tbsp oil, 2 to 3 dried chilies, 6 garlic cloves added half at the start and half at the end, 1/4 tsp salt, stems 1 minute before the leaves); Saveur cooks 1 bunch for 4 with 4 garlic cloves, 2 Thai chilies, soy sauce and vinegar, covered 3 to 4 minutes until just wilted
+ok  Omnivore's Cookbook uses 2 tbsp Shaoxing wine or stock; we use vegetable stock, which the source gives as the swap, so there is no alcohol
+
+# do-chua-vietnamese-pickled-carrots-and-daikon
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/12582-daikon-carrot-pickle-do-chua
+src Hungry Huy | https://www.hungryhuy.com/vietnamese-pickled-daikon-carrot-recipe-do-chua/
+ok  Follows America's Test Kitchen (12 oz daikon, 3 carrots, 1 tsp plus 1/3 cup sugar, 1 1/4 tsp salt, 3/4 cup vinegar, 1/2 cup water, 30 minutes to wilt and 30 minutes in brine; keeps 1 week in the fridge)
+ok  Hungry Huy uses 1/2 lb each of daikon and carrot salted 15 minutes and rinsed, with 5 tbsp sugar, 4 tbsp vinegar and 1/2 cup water, then leaves the jars on the counter 2 to 5 days; we kept America's Test Kitchen's quick fridge method instead
+
+# atchara-filipino-pickled-green-papaya
+src Kawaling Pinoy | https://kawalingpinoy.com/atchara
+src Foxy Folksy | https://www.foxyfolksy.com/atchara-green-papaya-relish/
+ok  Follows Kawaling Pinoy (1 large papaya salted with about 2 tbsp salt for 1 hour and squeezed, brine of 1 1/2 cups vinegar, 1 cup sugar and 1 tsp salt with ginger, onion, 4 garlic cloves and 1 tbsp peppercorns, then carrot, peppers and 1/4 cup raisins; chilled 1 to 2 days, keeps 2 weeks, serves 8); Foxy Folksy uses 1.5 kg papaya, 2 cups cane vinegar, 3/4 cup sugar and 1 tbsp salt and jars it hot
+ok  Kawaling Pinoy does not say whether the brine cools first, so we pour it hot as Foxy Folksy does. 2 tbsp salt is right here because it only draws water out and most is squeezed away; Foxy Folksy also uses 2 tbsp
+
+# ajad-thai-cucumber-relish
+src Hungry in Thailand | https://hungryinthailand.com/thai-cucumber-salad-for-satay/
+src She Simmers | https://shesimmers.com/2010/09/cucumber-relish-for-satay-ajat-ajad-achad-อาจาด.html
+ok  Vegetables follow Hungry in Thailand doubled to serve 4 (its recipe for 2: 1 cup cucumber, 1/2 cup shallots, 1 Thai chili; dressing of 5 tbsp vinegar, 1/2 cup sugar and 1/2 tsp salt simmered about 5 minutes and cooled completely; leftovers keep 2 days)
+ok  She Simmers uses equal parts sugar and vinegar plus a quarter part water, boiled just until the sugar dissolves. Doubling Hungry in Thailand would mean a full cup of sugar, so we used the middle: 3/4 cup sugar, 2/3 cup vinegar, 2 tbsp water, simmered 3 minutes
+
+# sinangag-filipino-garlic-fried-rice
+src Kawaling Pinoy | https://www.kawalingpinoy.com/sinangag/
+src Saveur | https://www.saveur.com/recipes/sinangag-filipino-garlic-rice
+ok  Follows Kawaling Pinoy (4 cups cold cooked rice, 1/4 cup oil, 1 head garlic fried golden over low heat and lifted out, 1 to 2 tbsp oil left for the rice over high heat in 45-second bursts, three quarters of the garlic stirred in, salt and pepper to taste; serves 4)
+ok  Saveur fries 1/2 cup sliced garlic in oil about 3 minutes at medium heat until light golden and stirs garlic chips and 3 tbsp garlic oil into freshly cooked rice with 1 1/2 tsp kosher salt; Kawaling Pinoy gives no salt amount, so we use 1/2 tsp table salt to start
+
+# jamaican-rice-and-peas
+src The Forked Spoon | https://theforkedspoon.com/rice-and-peas
+src Food Network | https://foodnetwork.com/recipes/food-network-kitchen/jamaican-rice-and-peas-19549684
+ok  Amounts and method follow The Forked Spoon (2 tbsp oil, 1 onion, 4 garlic cloves, 1 tsp each ginger, thyme, salt and pepper, 1/2 tsp allspice, 1 3/4 cups water plus a 13.5 oz can coconut milk, 2 cups rice cooked covered on low, two 15 oz cans kidney beans folded in, 5 minute rest); it gives no rice time, so we used 20 minutes, the length of its stated cook time.
+ok  Food Network Kitchen cooks dried kidney beans from scratch (about 1 hr 45) with scallions, pimento berries and a WHOLE Scotch bonnet that is removed before serving; we took the whole-pepper option from it so the dish stays mild unless you dice it.
+
+# arroz-con-gandules
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/arroz-con-gandules-21409622
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/arroz-con-gandules
+ok  Method follows Food Network Kitchen (achiote oil, 1 cup diced ham browned 4 to 5 min, 1/2 cup sofrito, 2 tbsp tomato paste, 2 cups rice, 1/2 cup sliced olives, 2 tsp sazón, boiled uncovered 5 min then covered on lowest heat 20 to 25 min). We use store-bought sofrito and sazón and olive oil (which Chili Pepper Madness also allows) instead of its homemade achiote oil, sofrito and sazón.
+ok  Food Network simmers 1 cup frozen gandules in 2 cups water for 10 min and adds them with their liquid plus 2 more cups water; we use drained canned peas with 3 1/2 cups water to give about the same total liquid. Its 1 tbsp plus 1 tsp is KOSHER salt; we use 1 1/2 tsp table salt because store-bought sazón is already salted.
+ok  Chili Pepper Madness uses the same order (pork browned 5 min, onion, pepper and sofrito 5 min, then peas, olives, capers, rice, tomato paste and 2 cups broth, boiled 5 min and covered 20 to 30 min, rested 5 min) and describes the pegao the same way.
+
+# ensalada-de-nopales-mexican-cactus-salad
+src Mexican Made Meatless | https://mexicanmademeatless.com/ensalada-de-nopales-cactus-salad-recipe/
+src Rick Bayless | https://www.rickbayless.com/recipe/nopal-cactus-salad/
+ok  Follows Mexican Made Meatless (3 large paddles boiled with 1/2 tsp salt, rinsed cold; 3 Roma tomatoes, 1/2 cup onion, 1 to 2 serranos, 1/2 cup cilantro; dressing of 1 tsp salt, 1/8 tsp pepper, 1/2 tsp oregano, 3 tbsp lime juice and 3 tbsp olive oil). It gives no boil time, so we used 10 to 12 minutes to match its 10-minute cook time.
+ok  Rick Bayless cooks 1 lb of strips with 1 tbsp oil, onion and 1/2 tsp salt, covered 5 min then uncovered about 5 min (also about 10 min total), and dresses them with tomato, serrano, cilantro, lime and salt, as we do. We left out both sources' optional queso fresco/cotija to keep it vegan.
+ok  Mexican Made Meatless says it keeps up to 3 days but is best the same day as the nopales weep; we list 2 days.
+
+# brazilian-farofa-toasted-cassava-flour
+src Foreign Fork | https://foreignfork.com/farofa/
+src Easy and Delish | https://www.easyanddelish.com/farofa-cassava-flour/
+ok  Follows Foreign Fork (2 slices bacon, 3 tbsp salted butter, 1/2 white onion, 3 garlic cloves, 1 cup coarse cassava flour stirred constantly 10 to 15 min until browned, salt and pepper; keeps 5 days, freezes 2 months).
+ok  Easy and Delish uses 1 cup cassava flour with 4 tbsp butter and 4 strips bacon, plus pepper, carrot, egg and parsley, but toasts only 1 to 2 min on medium-low, which suits flour sold already toasted. We toast raw flour about 10 minutes on medium-low (the low end of Foreign Fork's time) and note the shorter time for pre-toasted flour; parsley is from Easy and Delish. We list 4 days in the fridge, between its 3 to 4 days and Foreign Fork's 5.
+
+# curtido-salvadoran-cabbage-slaw
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/curtido/
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/curtido-salvadoran-cabbage-slaw/
+ok  Follows Tastes Better From Scratch (1/2 head cabbage scalded with 4 cups boiling water then rinsed and pressed, 2 carrots, 1/2 red onion, 1 jalapeño, 1/2 tsp oregano, 1/2 cup vinegar, salt to taste, best after several hours, keeps 1 week). It gives no salt amount, so we used 1 tsp.
+ok  Chili Pepper Madness pickles the raw vegetables in 1 cup cider vinegar with 3 tbsp salt and a bay leaf for 3 days, and suggests blanching (5 min) or a hot brine for a softer slaw you can eat sooner. We kept the quick scald and much lighter salt of Tastes Better From Scratch.
+
+# moros-y-cristianos-cuban-black-beans-and-rice
+src Goya | https://www.goya.com/en/recipes/moros-y-cristianos
+src A Sassy Spoon | https://asassyspoon.com/moros-y-cristianos-arroz-congri/
+ok  Follows Goya (3 tsp oil split 2 for cooking and 1 to drizzle, small onion and 1/2 cup green pepper cooked 10 min, 4 garlic cloves, 1 tsp each adobo and sugar, 1/2 tsp oregano, bean liquid topped up to 2 cups with water, 1 cup rice, covered 25 min on medium-low, 1 tsp vinegar and a 5 minute rest). Goya's can is 15.5 oz; a Canadian 540 ml can has a few more beans, and the liquid is still measured to 2 cups.
+ok  A Sassy Spoon's canned version (1 cup rice, a 15 oz can undrained plus 1 cup water, 1/2 tsp each cumin and oregano, bay leaf, covered 30 min then 5 to 10 uncovered) matches closely; we added its 1/2 tsp cumin, left out its bacon to keep it vegan, and took its note that it can be made 2 days ahead.
+
+# calabacitas-mexican-zucchini-and-corn
+src The Novice Chef | https://thenovicechefblog.com/calabacitas-recipe-mexican-squash/
+src Muy Bueno | https://muybuenoblog.com/?p=186
+ok  Follows The Novice Chef (1 tbsp oil, 1/2 cup onion 3 min, 2 garlic cloves, jalapeño and salt with the tomatoes 5 min, 1 cup corn and 3 large squash covered 15 min without stirring, topped with 1/4 cup each cilantro, queso fresco and crema). It uses 6 Roma tomatoes and Muy Bueno uses 2, so we went in the middle with 4. We cut its 1 1/2 tsp salt to 1 tsp and say to taste at the end, since the cheese adds salt.
+ok  Muy Bueno cooks onion 2 min, tomatoes 2 min, garlic 1 min, then zucchini and corn covered about 10 min before stirring in crema, and says it keeps 5 days but doesn't freeze well; we list 4 days and no freezing.
+
+# salsa-criolla-peruvian-onion-relish
+src Lin's Food | https://www.linsfood.com/?p=534859
+src Beyond Mere Sustenance | https://beyondmeresustenance.com/salsa-criolla/
+ok  Dressing and amounts follow Lin's Food (1 medium red onion about 120 g, 4 ají amarillo chiles seeded and sliced lengthwise, cilantro, 6 tbsp lime juice whisked with 2 tbsp light olive oil and a pinch of salt, rested 30 min). Fresh ají amarillo is rare in Thunder Bay, so we list 2 ají amarillo or Fresno chiles (Beyond Mere Sustenance also allows Fresno or jalapeño).
+ok  The salted ice-water soak (15 to 30 min) and keeping 3 days come from Beyond Mere Sustenance; Lin's makes the soak optional and keeps it 5 days. We kept 3 days because it holds vegetables in oil. Lin's uses one sprig of cilantro and Beyond Mere Sustenance 1 cup with tomatoes added; we used 1/4 cup and no tomato, as in Lin's.
+
+# couve-a-mineira-brazilian-garlicky-collard-greens
+src Umami Girl | https://umamigirl.com/how-to-make-collard-greens-mineira-recipe/
+src Easy and Delish | https://www.easyanddelish.com/pan-fried-collard-greens/
+ok  Follows Umami Girl (1 bunch collards about 1 lb in 1/8 inch ribbons, 3 slices center-cut bacon in 1/4 inch pieces crisped over medium-high in a 12 inch skillet, 6 garlic cloves, greens stirred 1 to 2 min, juice of 1/2 lemon).
+ok  Easy and Delish uses 2 bunches with 6 strips bacon and 4 garlic cloves, scalds the ribbons with boiling water first and fries them 2 to 3 min. It keeps them 3 days in the fridge where Umami Girl says a week; we list 3 days.
+
+# habichuelas-guisadas-puerto-rican-stewed-beans
+src Salima's Kitchen | https://salimaskitchen.com/habichuelas-guisadas/
+src Goya | https://www.goya.com/en/recipes/habichuelas-guisadas
+ok  Follows Salima's Kitchen (1 tbsp oil, 3 tbsp sofrito, 1 tsp each sazón and adobo, 2 bay leaves, 1 cup tomato sauce, 2 cups water, 1 1/2 cups cubed squash, two 16 oz cans beans, 10 sprigs culantro or cilantro, covered at least 30 min, optional mash to thicken). We cut its 1 tsp salt to 1/2 tsp and taste at the end, because the adobo and sazón are already salted.
+ok  Goya uses 2 cans small red beans with onion, pimientos, green pepper, garlic, 1/2 cup tomato sauce, 1 tbsp recaito, sazón, oregano and cumin, 3 cups water, simmered about 10 minutes, seasoned with adobo to taste, with squash as an option; same base, shorter simmer because it has no squash to cook.
+
+# yuca-con-mojo-cuban-cassava-with-garlic-citrus-sauce
+src A Sassy Spoon | https://asassyspoon.com/yuca
+src Food Network | https://www.foodnetwork.com/recipes/yucca-with-garlic-sauce-yucca-con-mojo-recipe-1909318.amp
+ok  Follows A Sassy Spoon (2 lb yuca simmered covered about 30 min until fork-tender; 1/3 cup oil, 1 small white onion cooked 5 min, 6 garlic cloves 30 seconds, 1/4 cup sour orange juice, about 1/4 tsp salt in the mojo, poured over hot yuca and rested 10 to 15 min; the yuca can be cooked a day ahead and dressed later). Without sour orange, use the juice of 1 orange plus 1/2 lime, as A Sassy Spoon says.
+ok  Food Network (Maricel Presilla) boils about 5 lb yuca with 1 tbsp salt in the water for about 30 min until tender but holding its shape, and pours over a mojo of 1/2 cup olive oil, 2 onions, 12 garlic cloves, cumin and 1/3 cup bitter orange juice; we took its salted cooking water, scaled to our 900 g.
+ok  Keeps 3 days in the fridge because the garlic and onion sit in oil (Health Canada limit is 4).
+
+# jamaican-callaloo
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/callaloo/
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/sauteed-jamaican-callaloo-18572553
+ok  Follows Chili Pepper Madness (1.5 lb callaloo soaked 10 min; 1 tbsp oil, onion and bell pepper 5 min; 5 garlic cloves, 4 scallions, tomato, Scotch bonnet, thyme 2 to 3 min; greens wilted in batches; 1 to 2 cups stock; simmered 10 to 20 min; keeps 5 days, Swiss chard as a substitute). We used 1 cup stock and cut its 1 tbsp adobo to 2 tsp, since adobo is mostly salt, which matches Food Network's 2 tsp bouillon powder.
+ok  Food Network Kitchen blanches 5 oz frozen callaloo 3 min, then sautés it with onion, garlic, red and yellow peppers, scallions, Scotch bonnet, thyme and bouillon about 11 min over medium to medium-low until dark green, the same flavourings and doneness. We list 4 days in the fridge.
+
+# bhindi-masala
+src Swasthi's Recipes | https://www.indianhealthyrecipes.com/bhindi-masala-recipe/
+src Dassana's Veg Recipes | https://www.vegrecipesofindia.com/?p=20664
+ok  Follows Swasthi's Recipes scaled 1 1/2 times (250 g okra for 3 seared in 1 1/2 tbsp oil 5-7 min; 1/2 tsp cumin, 1 cup onion, 3/4 tbsp ginger-garlic paste, 1 cup tomato, 1/4 tsp turmeric, 3/4-1 tsp garam masala, 3/4 tsp coriander, 6 tbsp water, covered on low then uncovered 2-3 min)
+ok  Dassana's Veg Recipes also uses 250 g okra sauteed separately then folded into the masala, with 3 tbsp oil and 1/2 tsp each turmeric and Kashmiri chili, 1 tsp coriander; turmeric rounded to 1/2 tsp between the two
+
+# cabbage-thoran
+src Dassana's Veg Recipes | https://www.vegrecipesofindia.com/cabbage-thoran/
+src Swasthi's Recipes | https://indianhealthyrecipes.com/cabbage-thoran
+ok  Method follows Dassana's Veg Recipes (coconut oil, 1 tsp each mustard and cumin seeds, onion, green chili, 10-12 curry leaves, 1/2 tsp turmeric, covered on low until tender, 1/2 cup coconut for 1 medium cabbage); the optional asafoetida is left out since many brands contain wheat
+ok  Dassana gives "1 medium cabbage" with no weight; Swasthi's Recipes uses 400 g cabbage and 3/4 cup (90 g) coconut for 4 and stir-fries 4-5 min, so we use a middle 500 g with 3/4 cup coconut
+
+# moroccan-carrot-salad
+src The Mediterranean Dish | https://www.themediterraneandish.com/moroccan-carrot-salad/
+src Saveur | https://www.saveur.com/article/Recipes/Moroccan-Carrot-Salad-/
+ok  Follows The Mediterranean Dish (2 lb carrots for 6, 3/4 tsp harissa spice, 1/2 tsp each cumin, coriander and paprika, 1-2 garlic cloves, 1 celery stalk, 1/2 cup cilantro, 1-2 tbsp lemon, 3 tbsp olive oil, dressed warm, keeps 3-4 days); its one listed celery entry is used (a commenter flagged the second as a duplicate)
+ok  The Mediterranean Dish boils the carrots about 20 minutes; Saveur boils sliced carrots only 6-8 minutes with cumin, paprika, cayenne, lemon and olive oil, so we use 8-10 minutes for carrots that are tender but hold their shape
+
+# sukuma-wiki-kenyan-collard-greens
+src The Foreign Fork | https://foreignfork.com/sukuma-wiki/
+src We Eat At Last | https://weeatatlast.com/authentic-kenyan-sukuma-wiki-recipe/
+ok  Follows The Foreign Fork (8 cups finely shredded collards for 4, 2 tbsp oil, 1/2 red onion browned, 1 large tomato simmered covered 5 min, greens cooked uncovered on low about 5 min with no water, keeps 3 days); its optional beef bouillon cube is left out so the dish stays vegan
+ok  We Eat At Last uses about 700 g collards for 3 with 2 tomatoes and 1 small onion, covered 5-7 min, and also says no water; 450 g (1 large bunch) matches the 8 cups in the base
+
+# gomen-ethiopian-collard-greens
+src The Daring Gourmet | https://www.daringgourmet.com/gomen-ethiopian-collard-greens/
+src Saveur | https://www.saveur.com/article/Recipes/Yeabesha-Gomen-Ethiopian-Collard-Greens
+ok  Amounts follow The Daring Gourmet (3 tbsp + 1 tbsp niter kibbeh, 1 large onion 5-7 min, 2 garlic cloves, 1 1/2 tsp ginger, 1 tsp each cumin and coriander, 1/2 tsp salt, 12 oz collards); niter kibbeh is hard to find, so we use plain butter warmed with fenugreek and cardamom, the way Saveur flavours its butter (4 tbsp butter with 1/8 tsp each fenugreek, cardamom and nigella)
+ok  The Daring Gourmet cooks the greens only 5-7 minutes (still crisp); Saveur uses 1 1/2 lb collards and 1 1/3 cups water and simmers 50-55 minutes; we take a middle 450 g with 1/2 cup water for about 15 minutes, until tender
+
+# kosambari-moong-dal-cucumber-salad
+src Dassana's Veg Recipes | https://www.vegrecipesofindia.com/kosambari-recipe-moong-dal-kosambari
+src Fun FOOD Frolic | https://www.funfoodfrolic.com/kosambari-salad-recipe/
+ok  Follows Dassana's Veg Recipes for 4 (1/4 cup moong dal soaked 1-2 hours or 30 min in hot water, 1 1/2 cups cucumber, 3 tbsp coconut, 2 tbsp coriander; tempering of 2 tsp oil, 1/2 tsp mustard seeds, 5-6 curry leaves, optional dried chili; salt added just before serving, best eaten soon); its optional pinch of asafoetida is left out since many brands contain wheat
+ok  Dassana adds lemon "about 1/2 tsp, to taste" and Fun FOOD Frolic uses 2 tbsp for double the dal (it also soaks 1 hour and briefly boils the dal, or soaks 5-6 hours to use it raw), so we start with 2 tsp lemon
+
+# lebanese-vermicelli-rice
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/lebanese-rice/
+src The Mediterranean Dish | https://www.themediterraneandish.com/lebanese-rice-with-vermicelli/
+ok  Follows Feel Good Foodie (2 cups long-grain rice, 1/2 cup vermicelli toasted deep golden in 2 tbsp olive oil, boiled then covered on low 15 min, rested 5 min, optional toasted nuts, keeps 5-7 days, freezes 3 months)
+ok  Feel Good Foodie's card uses 4 cups water with unsoaked rice but its article suggests a soak; The Mediterranean Dish soaks 15-20 min, uses 3 1/2 cups water for 2 cups rice, cooks 15-20 min and rests 10-15, which we follow for the water and rest
+ok  Feel Good Foodie's 1/2 tsp salt is low for 2 cups rice; The Mediterranean Dish just says "salt", so we use 1 tsp; we use wheat vermicelli as The Mediterranean Dish does (Feel Good Foodie's rice vermicelli would make it gluten-free)
+
+# atkilt-wat-ethiopian-cabbage-and-potatoes
+src Vegan Richa | https://veganricha.com/atakilt-wat-ethiopian-cabbage-potato/
+src Capital Area Food Bank | https://www.capitalareafoodbank.org/cafb-recipe/atkilt-wot-ethiopian-cabbage/
+ok  Follows Vegan Richa doubled (per batch: 2 tsp oil, 2 garlic cloves, 1 tsp ginger, 1/2 cup onion, 1/4 tsp each cumin, fenugreek, cardamom and cinnamon, 1/2-3/4 tsp turmeric, 1/8 tsp cloves, 3/4 cup carrots, 2 potatoes, 1/2 head cabbage; covered 15 min then 15 min more with a splash of water); doubled it serves 6 as a side
+ok  Capital Area Food Bank uses 2 tbsp oil, 2 tsp turmeric, 1 tsp each cumin and black pepper with 1/2 cup water and covers only about 10 min; we keep the base's 30 minutes so the bigger batch of potatoes cooks through, with 1/4 cup water added at the halfway stir
+
+# chakalaka
+src Food Network (Hawa Hassan) | https://www.foodnetwork.com/fnk/recipes/chakalaka-spicy-vegetable-relish-10034821.amp
+src Food.com | https://www.food.com/recipe/south-african-chakalaka-149455?ref=amp
+ok  Follows Food Network's Hawa Hassan recipe as written (2 tbsp oil, 1 jalapeño, 1 tbsp ginger, 2 tsp turmeric, 1 tsp each cumin and coriander, red and yellow peppers, 3 carrots, 1/2 small cabbage, 28 oz crushed tomatoes, uncovered 30 min, 2 tbsp vinegar, makes about 6 cups, keeps a week)
+ok  Food.com uses the same base of onion, garlic, ginger, chili, tomatoes, pepper, grated carrot and 1/2 head cabbage simmered 15-20 min, flavoured with curry powder and with a small can of beans in tomato sauce added; it also serves it hot or cold
+
+# loubieh-bi-zeit-lebanese-braised-green-beans
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/lebanese-green-beans/
+src Alphafoodie | https://www.alphafoodie.com/green-bean-stew/
+ok  Follows Feel Good Foodie (2 lb flat green beans for 6, 2 onions cooked 10 min, 4 garlic cloves, 3 tbsp tomato paste, 1/2 tsp each cinnamon and cumin, 1/2 tsp pepper, 6 Roma tomatoes, 1/2 cup water, covered 15-20 min, keeps 5 days); we start with 1 1/2 tsp salt instead of its 2 tsp, to taste
+ok  Feel Good Foodie uses 2 tbsp oil and Alphafoodie 1/2 cup oil for the same 2 lb beans, simmered covered 25-30 min; we use a middle 1/4 cup oil (the dish is named for its oil) and 20-25 minutes
+
+# taktouka-moroccan-pepper-and-tomato-salad
+src The Mediterranean Dish | https://www.themediterraneandish.com/taktouka-moroccan-tomato-and-roasted-bell-pepper-salad/
+src Food.com | https://www.food.com/recipe/taktouka-moroccan-tomato-and-pepper-salad-538951
+ok  Follows The Mediterranean Dish (2 large green peppers roasted at 450°F 25-40 min or over a gas flame about 15 min, steamed 10 min; 2 tbsp oil, 3 garlic cloves, a 15 oz can of tomatoes, 1/2 tsp each paprika, pepper flakes and coriander simmered 10 min, peppers added 5 min, 1/4 cup each parsley and cilantro, up to 1 tsp vinegar, keeps 5 days and freezes)
+ok  Food.com also uses 2 green peppers charred on a hot grill, with 3 tbsp oil, 4 fresh tomatoes, 1 tsp paprika and cumin, simmered 10 min then 10 min more with the peppers; times match closely
+
+# south-african-yellow-rice-geelrys
+src International Cuisine | https://www.internationalcuisine.com/south-african-yellow-rice/
+src Caroline's Cooking | https://carolinescooking.com/south-african-yellow-rice
+ok  Follows International Cuisine (1 cup basmati for 4 toasted in 1 tbsp butter, 1/4 cup sultanas, 1 tsp turmeric, 1/2 tsp curry powder, 1 tbsp brown sugar, 2 cups water, covered on low 20-25 min)
+ok  Caroline's Cooking uses the same 1 cup basmati to 2 cups water and 1 tsp turmeric, with 2 tsp oil, 1/2 tbsp sugar and 2 tbsp raisins, simmered about 10 min; we simmer a middle 15 minutes then rest 5 covered
+
+# home-fries
+src Spend With Pennies | https://www.spendwithpennies.com/easy-home-fries/
+src A Couple Cooks | https://www.acouplecooks.com/home-fries/
+ok  Amounts and method follow Spend With Pennies (3 medium russets about 1 3/4 lb, 3 tbsp butter used in stages, 1 onion, 1 tbsp olive oil, 1/2 tsp seasoned salt; parboiled 4-6 minutes from cold water, then browned 15-20 minutes and the onion returned for 2-3 minutes)
+ok  A Couple Cooks agrees: 2 lb potatoes in 3/4-inch cubes boiled 6-7 minutes, steamed dry 2 minutes, browned in 2 tbsp each butter and oil about 15 minutes; it keeps leftovers 3 days, as ours does
+
+# cheese-grits
+src Spend With Pennies | https://www.spendwithpennies.com/cheese-grits/
+src Budget Bytes | https://www.budgetbytes.com/cheese-grits/
+ok  Follows Spend With Pennies (2 cups chicken broth, 2 cups water or milk, 1/2 tsp garlic powder, 1 cup regular grits, 1 1/2 cups cheddar, 1/4 cup butter; 18-20 minutes on low; keeps 4 days) using milk as its readers suggest
+ok  Budget Bytes matches the 2 cups broth and 2 cups milk to 1 cup grits with 4 oz cheddar, 2 tbsp butter and 1/4 tsp each salt and pepper (quick grits, about 5 minutes); salt is cut from SWP's 1/2 tsp to Budget Bytes' 1/4 tsp since the broth and cheese are salty, with a taste at the end
+
+# homemade-english-muffins
+src Natasha's Kitchen | https://natashaskitchen.com/english-muffins-recipe/
+src Preppy Kitchen | https://preppykitchen.com/english-muffins/
+ok  Follows Natasha's Kitchen (1 1/2 cups milk minus 1 tbsp, 2 tbsp each butter and honey, 1 tsp yeast, 2 3/4 cups bread flour plus 1/4 cup whole wheat or more bread flour, 1 1/2 tsp salt; 2-hour rise, 20-minute rest, about 6 minutes covered then 4-5 uncovered on low to 200°F; 14 muffins); we round the milk up by that 1 tbsp and use all bread flour, as Natasha allows
+ok  Preppy Kitchen agrees closely: 3 cups flour, 1 1/4 cups milk and water, 1 hour rise then 30 minutes after cutting, cooked covered on medium-low 6-8 minutes a side; 14 muffins, freezes 3 months
+
+# crumpets
+src RecipeTin Eats | https://www.recipetineats.com/crumpet-recipe/
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/crumpets-recipe
+ok  RecipeTin Eats doubled (150 g flour, 200 ml water, 1/2 tsp cooking salt or 1/4 tsp table salt, 1/2 tsp sugar, 1 tsp baking powder, 1 tsp yeast in 1 tbsp water per 6 crumpets; 15-30 minute rest; 1 1/2 min high, 1 min medium, 2 1/2-4 min medium-low, 20-30 seconds flipped; 9 cm rings; fridge 4 days, freezes 3 months)
+ok  King Arthur uses 420 g flour, 2 1/2 tsp yeast, 1 tsp baking powder and 1 1/4 tsp table salt for 20, rested 1 hour and cooked about 15 minutes on a 325°F griddle; salt is set between the two at 3/4 tsp table salt
+
+# irish-potato-farls
+src Bigger Bolder Baking | https://www.biggerbolderbaking.com/authentic-irish-potato-farls/
+src Jo Cooks | https://www.jocooks.com/recipes/irish-potato-cakes-potato-farls/
+ok  Follows Bigger Bolder Baking (650 g potatoes, 3/4 cup/115 g flour, 1/2 tsp pepper, 1/4 cup butter split between dough and pan; 8-inch round cut in 6; about 5 minutes then 4-5 minutes a side; fridge 3 days, freezes uncooked)
+ok  Jo Cooks matches the ratio (2 lb potatoes, 1 cup flour, 3 tbsp butter in the dough and 3 for frying, 4-5 minutes a side) with 1/2 tsp salt plus salted cooking water, so salt is cut from BBB's 1 1/2 tsp sea salt to 1 tsp; Jo Cooks freezes them 3 months
+
+# tomatoes-provencal
+src The Good Life France | https://thegoodlifefrance.com/tomates-a-la-provencale-provencal-tomatoes-recipe/
+src Lana's Cooking | https://www.lanascooking.com/tomatoes-provencal/
+ok  Method follows The Good Life France (salted halves drained cut side down 15 minutes, garlic, breadcrumbs, parsley and thyme on top, olive oil, 400°F for 20 minutes); its 8 tomatoes for 4 are scaled to 6 tomatoes for 6, and thyme cut from its 2 tbsp to 1 tbsp so it doesn't overpower
+ok  Lana's Cooking bakes at 400°F for 20-30 minutes with 1/2 tsp oil per half (ours is 1/2 tsp per half, more than Good Life France's 1 tbsp for 16 halves) and keeps leftovers 4 days, not frozen; we say 3 days since the garlic is in oil
+
+# homemade-bagels
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/homemade-bagels/
+src Love and Lemons | https://www.loveandlemons.com/bagel-recipe/
+ok  Follows Sally's (1 1/2 cups warm water, 2 3/4 tsp yeast, 1 tbsp sweetener, 4 cups/520 g bread flour, 2 tsp salt; 1 1/2-2 hour rise; boiled 1 minute a side in 2 quarts water with 1/4 cup malt syrup or honey; egg-white wash; 425°F for 20-25 minutes; 8 bagels; 4 days at room temperature, freezes 3 months)
+ok  Love and Lemons matches (540 g bread flour, 1 1/4 cups water, 2 1/4 tsp yeast, 2 tsp salt, 1 minute a side in 2 quarts sweetened water, 8 bagels) but proofs overnight and bakes hotter and shorter at 450°F for 14-18 minutes
+
+# johnnycakes
+src Cooking Classy | https://www.cookingclassy.com/johnny-cakes-hoecakes/
+src Preppy Kitchen | https://preppykitchen.com/johnny-cakes/
+ok  Follows Cooking Classy (1 cup each flour and fine cornmeal, 1 tbsp sugar, 1 tbsp baking powder, 1/2 tsp salt, 3/4 cup buttermilk, 2/3 cup milk, 2 eggs, 1/4 cup drippings or butter, 3 1/2 tbsp oil; 1/4 cup per cake on medium-low cast iron; 7 servings)
+ok  Preppy Kitchen matches the 1 cup flour, 1 cup cornmeal, 2 eggs, 1/4 cup melted butter and 1/4 cup per cake, cooked about 12 minutes on medium; neither gives a per-side time, so 2-3 minutes a side is our estimate with a golden, cooked-through check; storage (fridge 4 days, freezes 3 months) is from Preppy Kitchen
+
+# cinnamon-raisin-bread
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/cinnamon-raisin-bread-recipe
+src Food Network | https://www.foodnetwork.com/recipes/cinnamon-raisin-bread-recipe-1955618.amp
+ok  Follows King Arthur (3/4 cup milk, 2 tbsp butter, 1/2 cup each raisins and oats, 1/4 cup brown sugar, 1 1/4 tsp salt, 1 tsp cinnamon in the dough, 2 1/2 tsp instant yeast, 1/4-1/3 cup water, 3 cups/360 g flour; 2-hour rise, 1 1/2-2 hour pan rise in an 8 1/2 x 4 1/2 pan; brushed and topped with cinnamon sugar; 350°F for 40-45 minutes to 190°F; keeps 5 days); KA gives no amount for the cinnamon sugar, so 1 tbsp sugar with 1/2 tsp cinnamon is ours
+ok  Food Network (Amy Scherber) agrees on a 2-2 1/2 hour first rise and 1 1/2-2 1/2 hour pan rise to 1 inch over the rim, with 1 1/2 tsp cinnamon and raisins rolled into a 9x5 loaf, but bakes hotter (15 minutes at 450°F, then 20-30 at 375°F); we keep KA's single 350°F bake
+
+# challah
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/challah.html
+src The Mediterranean Dish | https://www.themediterraneandish.com/easy-challah-bread-recipe/
+ok  Follows Once Upon a Chef (4 1/4 cups flour, 1 tbsp instant yeast, 2 tsp salt, 3/4 cup water, 6 tbsp each oil and honey, 2 eggs plus 1 yolk in the dough and 1 egg for the wash; 2-3 hour rise, four 9 oz strands, 1-2 hour proof, 350°F for 25-35 minutes on a doubled sheet to 190-200°F; overnight braided make-ahead; freezes 3 months); the leftover white goes into the egg wash instead of being wasted
+ok  The Mediterranean Dish agrees: 4 cups flour, 2 1/4 tsp yeast, 1 cup water, 6 tbsp oil, egg yolks and 1/4 cup sugar, 1 1/2-2 hour rise, braided, 350°F for 20-25 minutes until golden
+
+# honey-oat-bread
+src Brown Eyed Baker | https://www.browneyedbaker.com/honey-oatmeal-sandwich-bread/
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/honey-oatmeal-bread-recipe
+ok  Follows Brown Eyed Baker (1 1/4 cups boiling water, 1 cup oats, 2 tbsp butter, 1 1/2 tsp salt, 1/4 cup honey, 1 cup whole wheat and 1 2/3 cups all-purpose flour, 1/4 cup dry milk, 2 tsp instant yeast; 1-hour rise, 1-1 1/2 hour pan rise in a 9x5, 350°F about 45 minutes tented after 20 to 190°F, brushed with melted butter and oats)
+ok  King Arthur's honey oatmeal loaf agrees on the soaked oats, 1 1/2 tsp salt, honey, about 2 1/2 tsp instant yeast, a 2-hour then 1 3/4-2 hour rise and 350°F for 45-50 minutes tented after 20 to 190°F; it adds applesauce and potato flakes, which we leave out
+
+# angel-biscuits
+src A Spicy Perspective | https://www.aspicyperspective.com/angel-biscuits/
+src Melissa's Southern Style Kitchen | https://www.melissassouthernstylekitchen.com/angel-biscuits/
+ok  Half of A Spicy Perspective (4 1/2 tsp yeast in 3 tbsp water, 5 1/2 cups regular flour or 6 White Lily, 1/3 cup sugar, 1 tbsp baking powder, 1 tsp soda, 1 1/2 tsp salt, 1/2 cup each cold butter and shortening, 2 cups buttermilk; 2-inch cutter, 45-60 minute rise in a skillet, 400°F for 15-20 minutes; overnight chill option; keeps 3 days, freezes 3 months); the yeast water is 2 tbsp as in Melissa's half-batch (1/4 cup for 2 packets)
+ok  Melissa's matches (5 cups flour, 1/3 cup sugar, 2 tsp baking powder, 1 tsp soda, 3/4 cup butter, 1/2 cup shortening, 2 cups buttermilk; 1-hour rise, 400°F for 13-15 minutes) but rolls 1/2 inch thick; A Spicy Perspective's printed thickness is inconsistent, so we pat to 2 cm, between the two
+
+# carrot-raisin-salad
+src Taste of Home | https://www.tasteofhome.com/recipes/carrot-raisin-salad/
+src Jo Cooks | https://www.jocooks.com/recipes/carrot-raisin-salad/
+ok  Taste of Home uses 4 cups shredded carrots, 3/4 to 1 1/2 cups raisins, 1/4 cup mayonnaise, 2 tbsp sugar and 2 to 3 tbsp milk, chilled at least 30 minutes; Jo Cooks uses the same 4 cups carrots and 1/4 cup mayonnaise with 1 cup raisins, 2 tbsp honey, 1 tbsp lemon juice and 1/4 tsp salt, chilled 30 to 60 minutes
+ok  We follow Taste of Home and add Jo Cooks' tablespoon of lemon juice and pinch of salt for balance; keeps 3 days in the fridge per Jo Cooks
+
+# shaved-fennel-and-orange-salad
+src Not Quite Nigella | https://www.notquitenigella.com/2021/09/03/shaved-fennel-orange-salad/
+src Feasting at Home | https://www.feastingathome.com/fennel-orange-salad/
+ok  Not Quite Nigella segments 2 oranges over one 500 g fennel bulb shaved on a mandoline, with a dressing of 1/3 cup olive oil, 4 tsp honey, 2 tsp Dijon, 2 garlic cloves and the juice squeezed from the peels; serves 4
+ok  Feasting at Home dresses one fennel bulb with only 3 tbsp oil, so we went between at 1/4 cup and scaled the honey (1 tbsp), mustard (1 1/2 tsp) and garlic (1 clove) down with it; leftovers keep up to 24 hours per Feasting at Home, which also adds greens and mint that we left out
+
+# classic-wedge-salad
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/wedge-salad.html
+src Spend With Pennies | https://www.spendwithpennies.com/classic-wedge-salad/
+ok  Once Upon a Chef bakes 8 slices of bacon at 205°C (400°F) for 14 to 18 minutes and makes the dressing from 2/3 cup buttermilk, 3/4 cup mayonnaise, 1/2 cup sour cream, 2 tbsp cider vinegar, 1 garlic clove, 1/2 tsp salt, 1 tsp pepper, 3/4 cup blue cheese and chives, for 4 quartered wedges with 2 cups tomatoes; we follow it
+ok  Spend With Pennies builds it the same way (1/2 cup mayo, 1/3 cup buttermilk, 1/4 cup sour cream, 1/4 cup red wine vinegar, 1/4 cup blue cheese in the dressing plus 1/2 cup on top, about 1 lb bacon for 8 wedges)
+fix Dressing made at most 3 days ahead, not Once Upon a Chef's week, because it holds raw garlic in an oil-based (mayonnaise) sauce and Health Canada's limit for that is 4 days
+
+# green-papaya-salad-som-tam
+src Inquiring Chef | https://inquiringchef.com/green-papaya-salad-som-tam/
+src Eating Thai Food | https://www.eatingthaifood.com/thai-green-papaya-salad-recipe/
+ok  Inquiring Chef uses 4 heaping cups shredded papaya, 2 garlic cloves, 1 to 3 bird's eye chilies, 1 tbsp palm sugar, 1/4 cup peanuts, 1 cup long beans, 5 cherry tomatoes and up to 2 tbsp optional dried shrimp, pounded in that order and served at once; serves 4 as a small side
+ok  Inquiring Chef seasons with 2 tsp each fish sauce and lime juice, while Eating Thai Food uses 1 tbsp fish sauce and the juice of 1 to 2 limes for a single plate, so we went between at 1 1/2 tbsp fish sauce and 2 tbsp lime juice and say to taste and adjust
+
+# classic-pea-salad
+src Jessica Gavin | https://www.jessicagavin.com/pea-salad-with-bacon/
+src Downshiftology | https://downshiftology.com/recipes/pea-salad/
+ok  Jessica Gavin uses 4 cups thawed frozen peas, 8 slices bacon fried crisp about 3 minutes a side, 1 cup cubed sharp cheddar, 1/3 cup red onion and a dressing of 1/2 cup sour cream, 1/3 cup mayonnaise, 1 tbsp honey, 2 tsp vinegar, 1/2 tsp salt and 1/4 tsp pepper; keeps 4 days. We follow it (4 cups frozen peas is about 560 g)
+ok  Downshiftology uses 1 lb peas, 6 slices bacon, 4 oz cheddar, 1/4 cup each mayonnaise and sour cream and 1 tbsp vinegar, chilled at least 30 minutes before serving, as ours is
+
+# celeriac-remoulade
+src Fuss Free Flavours | https://fussfreeflavours.com/celeriac-remoulade/
+src Olive Magazine | https://www.olivemagazine.com/recipes/quick-and-easy/celeriac-remoulade-2/
+ok  Fuss Free Flavours uses an 800 g celeriac grated coarsely into lemon water, then a dressing of 5 tbsp mayonnaise, 1 tbsp Dijon and 1 tbsp of the lemon juice thinned to pouring cream, for 6; keeps 4 days. We follow it
+ok  Olive Magazine cuts a small celeriac into matchsticks tossed in lemon juice and uses 6 tbsp mayonnaise with 1 tbsp Dijon plus wholegrain mustard and cream, also for 6, and agrees it softens and mellows after a few hours
+
+# japanese-clear-soup-hibachi-style
+src CopyKat | https://copykat.com/japanese-clear-soup/
+src A Spicy Perspective | https://www.aspicyperspective.com/japanese-clear-soup-recipe/
+ok  CopyKat browns 6 garlic cloves in 2 tsp oil and discards them, caramelizes 1 large onion and 2 carrots, then simmers 4 cups each chicken stock, beef stock and water for 45 minutes, salts with 2 to 3 tsp and tops each bowl with fried onions, scallions and thin raw mushrooms; we halved it for 6 small cups
+ok  A Spicy Perspective uses the same chicken and beef broths with water, onion, carrot and garlic (plus ginger), simmered at least an hour, and says it keeps 5 days and freezes
+
+# cream-of-asparagus-soup
+src Spend With Pennies | https://www.spendwithpennies.com/creamy-asparagus-soup/?adt_ei=*%7CEMAIL%7C*
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/cream-of-asparagus-soup-recipe-2011392.amp
+ok  Spend With Pennies cooks a small onion and 1 garlic clove in 1 tbsp butter, adds 1 1/2 lb asparagus for 5 minutes, simmers it in 2 1/4 cups chicken broth 10 to 15 minutes, purées and finishes with 1/2 cup cream and 1/2 tsp lemon juice, for 4; keeps 4 days and should be frozen before the cream goes in. We follow it
+ok  Food Network Kitchen uses 2 lb asparagus with a flour-thickened vegetable base and the same 1/2 cup cream for 4 to 6 first-course servings; its tablespoon of dry vermouth is left out, since the soup works without it
+
+# pea-and-mint-soup
+src Fuss Free Flavours | https://fussfreeflavours.com/pea-mint-soup/
+src Tesco Real Food | https://realfood.tesco.com/recipes/green-pea-and-mint-soup.html
+ok  Fuss Free Flavours softens an onion, 3 spring onions and 2 garlic cloves in 1 tbsp each butter and oil, then simmers 750 g peas in 750 ml (3 cups) stock with a handful of mint for only 4 to 5 minutes, blends and adds 1 tbsp lemon juice, for 4; keeps 3 days and freezes 6 months. We follow it
+ok  Fuss Free Flavours thaws frozen peas in hot water first; Tesco Real Food adds 450 g peas straight from frozen to 1.1 l stock (with onion and potato), brings it back to the boil and simmers 5 minutes, so we skip the thaw and add them frozen
+
+# tartar-sauce
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/tartar-sauce.html
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/tartar-sauce/
+ok  Once Upon a Chef mixes 1 cup mayonnaise, 2 tbsp chopped capers, 1 1/2 tbsp minced shallot, 2 tsp lemon juice, 2 tbsp sweet relish, 3/4 tsp Worcestershire, 1/2 tsp Dijon and 1/4 tsp pepper and chills 30 minutes; makes about 1 1/3 cups (10 to 11 servings of 2 tbsp). We follow it
+ok  Tastes Better From Scratch builds it the same way (mayonnaise with yogurt, capers, chopped pickle, Dijon, Worcestershire and lemon)
+fix Keeps 4 days rather than Once Upon a Chef's week (Tastes Better From Scratch says 2 weeks), because raw shallot sits in an oil-based sauce and Health Canada's limit for vegetables in oil is 4 days
+
+# italian-salsa-verde
+src Feasting at Home | https://www.feastingathome.com/italian-salsa-verde
+src Lemons and Anchovies | https://lemonsandanchovies.com/2010/03/italian-salsa-verde/
+ok  Feasting at Home blends 1 to 2 anchovies, 2 garlic cloves, 1/2 cup olive oil and 2 tbsp lemon juice, then pulses in 1 tbsp lemon zest and 1 cup packed parsley and stirs in 2 to 3 tbsp capers, 1/4 tsp each salt and pepper and optional chili flakes; makes about 1 cup. We follow it
+ok  Lemons and Anchovies uses the same 1/2 cup oil with 2/3 cup parsley, 2 1/2 tbsp capers, 1 to 2 garlic cloves and the juice of half a lemon, with more anchovy (6 fillets) and a little Dijon
+fix Keeps 4 days in the fridge rather than Feasting at Home's 5, because it is raw garlic and herbs in oil and Health Canada's limit is 4 days
+
+# mint-sauce
+src Fuss Free Flavours | https://fussfreeflavours.com/mint-sauce/
+src Kitchen Sanctuary | https://www.kitchensanctuary.com/homemade-mint-sauce/
+ok  Fuss Free Flavours chops a handful of mint with 1 1/2 tbsp sugar, adds 3 tbsp boiling water, then 2 tbsp white wine vinegar, and lets it stand about an hour; best the same day. We follow its method
+ok  Kitchen Sanctuary uses about 30 g mint steeped in boiling water, then 2 tsp sugar, 2 tbsp malt vinegar and a pinch of salt, stood 20 to 30 minutes, and says it keeps 2 to 3 days in the fridge; we went between the two on sugar at 1 tbsp and kept its pinch of salt

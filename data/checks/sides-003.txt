@@ -1,0 +1,84 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# garlic-sauteed-swiss-chard
+src Downshiftology | https://downshiftology.com/recipes/garlic-sauteed-swiss-chard/
+src Taste of Home | https://www.tasteofhome.com/recipes/swiss-chard-with-onions-garlic/
+ok  Method follows Downshiftology (1 tbsp oil, 3 garlic cloves 30 seconds over medium, 1/4 cup water with the stems 1 to 2 minutes, then leaves 4 to 5 minutes); Taste of Home also cooks the garlic briefly and the chard 4 to 6 minutes and says to start the stems first, as ours does
+ok  Downshiftology uses 1 bunch for 4 and Taste of Home 2 bunches (about 16 cups) for 6; we use the middle, about 1 1/2 bunches (500 g) for 4, with a little more oil to match. Taste of Home's onions, white balsamic and walnuts are left out
+ok  Keeps 3 days in the fridge (Downshiftology says 3 to 4), within Health Canada's 4-day limit for vegetables in oil
+
+# braised-leeks-with-lemon-and-thyme
+src The Mediterranean Dish | https://www.themediterraneandish.com/braised-leeks
+src Feasting at Home | https://www.feastingathome.com/braised-leeks/
+ok  Follows The Mediterranean Dish (3 medium leeks, 1/4 cup oil divided 3 tbsp and 1 tbsp, 1/2 tsp sugar, sear cut side down 5 to 6 minutes over medium with lemon slices, then covered on low about 15 minutes, sauce finished with lemon juice and chives); Feasting at Home also sears the leeks in oil and braises them in broth with fresh thyme until very tender
+ok  The Mediterranean Dish braises in 1/4 cup white wine plus 1/4 cup broth and says the wine can be replaced with more broth; we use 1/2 cup broth and no wine, which the dish does not need (Feasting at Home uses broth only)
+ok  Keeps 4 days in the fridge (The Mediterranean Dish says 5, Feasting at Home 4), within Health Canada's 4-day limit for vegetables in oil. Leave out the feta to make it vegan
+
+# butter-glazed-turnips
+src Riverford | https://rc.riverford.co.uk/recipes/glazed-turnips-with-parsley
+src Food.com | https://www.food.com/amp/recipe/glazed-turnips-13767
+ok  Follows Riverford (2 tbsp butter, 1 tbsp sugar, 200 ml stock and 4 turnips for 2, simmered covered about 15 minutes, then uncovered on high heat until glazed, finished with a splash of vinegar and parsley), doubled for 4 with a little less butter; Food.com uses 2 lb turnips, 3 tbsp sugar, 1 tbsp butter and 1 to 1 1/2 cups bouillon simmered 20 to 30 minutes then boiled down to a thick syrup, which matches our 900 g, 2 tbsp sugar and 1 1/2 cups stock
+ok  Food.com blanches the turnips and browns them in oil first; we skip that, as Riverford does
+
+# green-beans-amandine
+src Coley Cooks | https://coleycooks.com/green-beans-amandine/
+src Taste of Home | https://www.tasteofhome.com/recipes/green-beans-amandine
+ok  Follows Coley Cooks (1 lb haricots verts blanched about 2 minutes then iced, almonds toasted then browned in butter 3 to 5 minutes over medium, garlic 30 seconds, lemon zest and 1 to 2 tbsp juice); Taste of Home uses 1 lb beans, 1/4 cup almonds browned in 2 tbsp butter and 1 tsp lemon juice
+ok  Coley Cooks uses 4 tbsp butter and 1/2 cup almonds for 6; Taste of Home 2 tbsp butter and 1/4 cup almonds for 4. We use the middle, 3 tbsp butter and 1/3 cup almonds for 4. Taste of Home steams the beans 10 to 15 minutes; we keep Coley Cooks' short blanch for crisp beans
+ok  Keeps 3 days in the fridge (Taste of Home says 2 to 4, Coley Cooks 4); Coley Cooks says the beans can be blanched a day ahead
+
+# creamed-kale
+src Budget Bytes | https://www.budgetbytes.com/creamed-kale/
+src The Mom 100 | https://themom100.com/recipe/creamed-kale
+ok  Follows Budget Bytes (2 bunches kale blanched 3 minutes then iced, 2 tbsp butter, 1/2 onion, 1 clove garlic, 1/4 tsp pepper flakes, 1/8 tsp nutmeg, half-and-half simmered about 5 minutes until saucy, then kale and 3 tbsp Parmesan for about 5 minutes); The Mom 100 boils 1 lb kale about 5 minutes, squeezes it dry, and simmers it in 1 1/2 cups cream reduced by half with 1/2 cup Parmesan
+ok  Budget Bytes uses 1/2 cup half-and-half and 3 tbsp Parmesan; The Mom 100 ends with about 3/4 cup reduced cream and 1/2 cup Parmesan for a similar amount of kale. We use the middle, 3/4 cup half-and-half and 30 g Parmesan, and add The Mom 100's squeeze so the sauce isn't watery
+ok  Keeps 3 days in the fridge (both say 3); The Mom 100 says the kale can be blanched and squeezed up to 2 days ahead
+
+# roasted-fennel-with-parmesan
+src The Mediterranean Dish | https://www.themediterraneandish.com/roasted-fennel/
+src Food Network (Ina Garten) | https://www.foodnetwork.com/recipes/ina-garten/roasted-fennel-with-parmesan-recipe-1915679.amp
+ok  Follows The Mediterranean Dish (3 bulbs in 8 wedges each, 4 tbsp oil, herbs, lemon zest, 1 tsp salt, 200°C (400°F) for 15 minutes, then 1/3 to 1/2 cup Parmesan and 10 to 15 minutes more); Ina Garten also roasts at 400°F with 1/4 cup oil for 2 bulbs, but slices them 1/2 inch thick and roasts about an hour; our thicker wedges are tender in 25 to 30 minutes
+ok  Keeps 4 days in the fridge, Health Canada's limit for vegetables in oil; neither source gives a fridge time
+
+# peas-with-pancetta
+src Coley Cooks | https://coleycooks.com/pancetta-peas/
+src The Forked Spoon | https://theforkedspoon.com/peas-and-pancetta/
+ok  Follows Coley Cooks (1 tbsp oil, 3 oz pancetta 6 to 8 minutes over medium, 1 shallot 2 to 3 minutes, 1/3 cup chicken stock, 12 oz frozen peas covered 3 to 4 minutes then uncovered 1 to 2, herbs, oil to finish); The Forked Spoon uses 4 oz pancetta, 2 shallots and 10 oz peas cooked 4 to 5 minutes with mint, a close match
+ok  Coley Cooks suggests white wine as an optional swap for the stock; we use stock only, no wine. Keeps 3 days in the fridge, as Coley Cooks says
+
+# braised-celery
+src Fuss Free Flavours | https://fussfreeflavours.com/easy-braised-celery-recipe/
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/braised-celery-recipe-2103675.amp
+ok  Follows Fuss Free Flavours (butter and oil over low heat, garlic, 1/2 cup stock with a bay leaf for 1 head, covered gentle simmer 30 to 40 minutes, then reduced by half until syrupy, celery leaves and parsley on top); Food Network braises 1 bunch peeled celery in 1 cup broth, covered about 20 minutes, then boils the liquid down and stirs in more butter and parsley
+ok  Fuss Free Flavours says 1 head serves 2 and Food Network 1 bunch serves 4; we use 1 large head (700 g) for 4 with 3/4 cup stock, the middle of their 1/2 and 1 cup, and simmer 25 to 30 minutes, between their 20 and 30 to 40. Fuss Free Flavours' optional white wine is left out
+ok  Keeps 2 days in the fridge, as Fuss Free Flavours says
+
+# roasted-cherry-tomatoes
+src Spend With Pennies | https://www.spendwithpennies.com/roasted-cherry-tomatoes/
+src Inspired Taste | https://inspiredtaste.net/54516/roasted-tomatoes
+ok  Follows Spend With Pennies (2 pints tomatoes, 2 garlic cloves, 3 tbsp oil, 2 tbsp balsamic, 1/2 tsp each dried basil and oregano, 220°C (425°F) about 15 minutes, optional broil 1 to 2 minutes); Inspired Taste roasts whole cherry tomatoes with garlic and oil at 450°F for 20 to 30 minutes until burst, so we give 15 to 20 minutes and use its tip about non-aluminum pans
+ok  Keeps 4 days in the fridge, Health Canada's limit for garlic and vegetables in oil (Inspired Taste says 5); both sources say they freeze
+
+# harvard-beets
+src Taste of Home | https://www.tasteofhome.com/recipes/quick-harvard-beets
+src A Family Feast | https://www.afamilyfeast.com/harvard-beets/
+ok  Follows Taste of Home (3 cups sliced raw beets boiled 15 to 20 minutes, 1/2 cup sugar, 1 tbsp flour, 1/2 cup white vinegar, 1/4 cup cooking liquid cooked until thick, then beets, 1/2 tsp salt and 2 tbsp butter simmered 10 minutes); A Family Feast boils 2 1/2 lb beets 15 minutes and thickens 1 cup sugar and 3/4 cup vinegar with cornstarch and reserved beet water, with 6 tbsp butter for 8
+ok  Keeps 3 days in the fridge and freezes up to 3 months, as Taste of Home says. For gluten-free, swap the flour for 2 tsp cornstarch as A Family Feast thickens with cornstarch
+
+# cauliflower-gratin
+src Preppy Kitchen | https://preppykitchen.com/cauliflower-gratin/
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/cauliflower-gratin-recipe-2011420.amp
+ok  Follows Preppy Kitchen (1 large head, 3 tbsp butter and 2 tbsp flour with 2 cups warm milk, 1 1/4 cups Gruyère and 1/2 cup Parmesan, 375°F for 20 minutes, then buttered crumbs from 2 tbsp butter and 5 minutes more); Food Network uses a similar roux sauce with 2 1/2 cups milk and about 3 oz Gruyère, baked at 400°F for 20 to 25 minutes with buttered crumbs
+ok  Preppy Kitchen boils the florets about 10 minutes and Food Network 4 to 5; we use the middle, 6 to 8 minutes, since they bake another 25. Preppy Kitchen rests it 15 minutes and Food Network 5; we say 10. Food Network's Cognac is left out
+ok  Preppy Kitchen says it can be assembled up to 48 hours ahead without the crumbs; it keeps 4 days in the fridge (Preppy Kitchen says 5) and does not freeze well
+
+# mashed-rutabaga
+src Spend With Pennies | https://www.spendwithpennies.com/mashed-rutabaga/
+src Running to the Kitchen | https://www.runningtothekitchen.com/mashed-rutabaga
+ok  Follows Spend With Pennies (3 lb rutabaga with 2 carrots in cold salted water, simmered uncovered until fork tender about 15 minutes, mashed with 1/4 cup melted butter and up to 1/3 cup warm cream, for 8), scaled to 1.1 kg for 6; Running to the Kitchen boils 1 large rutabaga for 6 for 20 to 25 minutes and mashes it with 2 tbsp butter and milk
+ok  We simmer about 20 minutes, between the two. Spend With Pennies says it can be made 2 days ahead and describes freezing the mash; keeps 4 days in the fridge (Running to the Kitchen says up to a week)
+
+# kongnamul-muchim-korean-soybean-sprout-salad
+src Maangchi | https://www.maangchi.com/recipe/kongnamul-muchim
+src Korean Bapsang | https://www.koreanbapsang.com/kongnamul-muchim-seasoned-soybean
+ok  Follows Maangchi (1 lb sprouts, 1 tsp salt and 1/2 cup water, covered 10 minutes; 2 garlic cloves, 1 green onion, 1/2 tsp gochugaru, 1 tsp fish sauce, 1 tsp sesame seeds, 2 tsp sesame oil); Korean Bapsang also uses 1 lb for 4 servings with the lid kept on, but cooks only 3 to 4 minutes in 1 cup water. We keep Maangchi's longer 10 minutes so the sprouts are fully cooked
+ok  Kept 3 days in the fridge since it is dressed with garlic and sesame oil; neither source gives a keeping time

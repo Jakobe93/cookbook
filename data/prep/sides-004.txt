@@ -1,0 +1,118 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+sigeumchi-namul-korean-seasoned-spinach | keeps 3
+
+gamja-jorim-korean-soy-braised-potatoes | keeps 4
+
+musaengchae-korean-spicy-radish-salad | keeps 7
+
+spinach-gomae-japanese-sesame-spinach | keeps 2
+
+sunomono-japanese-cucumber-salad | keeps 2
+
+garlic-stir-fried-lettuce | keeps 0
+
+stir-fried-water-spinach-with-garlic-ong-choy | keeps 0
+
+do-chua-vietnamese-pickled-carrots-and-daikon | keeps 7
+
+atchara-filipino-pickled-green-papaya | keeps 14 ; window 24-336h @1-5: Make the atchara and chill
+
+ajad-thai-cucumber-relish | keeps 2 ; ahead 7 @1-2: Make the syrup and keep it in a jar in the fridge
+
+sinangag-filipino-garlic-fried-rice | keeps 1 ; ahead 1 @1: Cook the rice and chill it overnight
+
+jamaican-rice-and-peas | keeps 3 ; freezes 3
+
+arroz-con-gandules | keeps 3 ; freezes 3
+
+ensalada-de-nopales-mexican-cactus-salad | keeps 2
+
+brazilian-farofa-toasted-cassava-flour | keeps 4 ; freezes 2
+
+curtido-salvadoran-cabbage-slaw | keeps 7 ; window 2-72h @1-3: Make the curtido and let it marinate in the fridge
+
+moros-y-cristianos-cuban-black-beans-and-rice | keeps 3 ; freezes 3 ; ahead 2 @1-5: Make the moros and refrigerate
+
+calabacitas-mexican-zucchini-and-corn | keeps 4
+
+salsa-criolla-peruvian-onion-relish | keeps 3 ; window 1-24h @1-4: Make the salsa and chill
+
+couve-a-mineira-brazilian-garlicky-collard-greens | keeps 3
+
+habichuelas-guisadas-puerto-rican-stewed-beans | keeps 4 ; freezes 3
+
+yuca-con-mojo-cuban-cassava-with-garlic-citrus-sauce | keeps 3 ; ahead 1 @1-2: Peel and boil the yuca and refrigerate it without the mojo
+
+jamaican-callaloo | keeps 4 ; freezes 3
+
+bhindi-masala | keeps 2
+
+cabbage-thoran | keeps 3
+
+moroccan-carrot-salad | keeps 4 ; ahead 2 @1-3: Make the salad and refrigerate, then let it come to room temperature
+
+sukuma-wiki-kenyan-collard-greens | keeps 3
+
+gomen-ethiopian-collard-greens | keeps 4 ; freezes 3
+
+kosambari-moong-dal-cucumber-salad | keeps 0 ; window 2-6h @1: Soak the dal
+
+lebanese-vermicelli-rice | keeps 4 ; freezes 3
+
+atkilt-wat-ethiopian-cabbage-and-potatoes | keeps 4
+
+chakalaka | keeps 7 ; freezes 3
+
+loubieh-bi-zeit-lebanese-braised-green-beans | keeps 5 ; ahead 2 @1-5: Make the beans and refrigerate
+
+taktouka-moroccan-pepper-and-tomato-salad | keeps 5 ; freezes 3 ; ahead 3 @1-5: Make the taktouka and refrigerate
+
+south-african-yellow-rice-geelrys | keeps 4 ; freezes 3
+
+home-fries | keeps 3
+
+cheese-grits | keeps 4
+
+homemade-english-muffins | keeps 5 ; freezes 3
+
+crumpets | keeps 4 ; freezes 3
+
+irish-potato-farls | keeps 3 ; freezes 3
+
+tomatoes-provencal | keeps 3
+
+homemade-bagels | keeps 4 ; freezes 3
+
+johnnycakes | keeps 4 ; freezes 3
+
+cinnamon-raisin-bread | keeps 5 ; freezes 3
+
+challah | keeps 3 ; freezes 3 ; ahead 1 @1-3: Braid the loaf, cover with greased plastic wrap and chill overnight, then let it sit about 1 hour at room temperature until puffy before glazing and baking
+
+honey-oat-bread | keeps 4 ; freezes 3
+
+angel-biscuits | keeps 3 ; freezes 3 ; ahead 1 @1-4: Cut the biscuits into the pan, cover and chill overnight, then let them puff at room temperature 60 to 90 minutes before baking
+
+carrot-raisin-salad | keeps 3 ; window 0.5-24h @1-3: Make the salad and chill
+
+shaved-fennel-and-orange-salad | keeps 1
+
+classic-wedge-salad | keeps 0 ; ahead 3 @2: Make the dressing
+
+green-papaya-salad-som-tam | keeps 0
+
+classic-pea-salad | keeps 4 ; window 0.5-24h @1-4: Make the salad and chill
+
+celeriac-remoulade | keeps 4
+
+japanese-clear-soup-hibachi-style | keeps 5 ; freezes ; ahead 3 @1-3: Make the broth, then strain and reheat it to serve
+
+cream-of-asparagus-soup | keeps 4 ; freezes
+
+pea-and-mint-soup | keeps 3 ; freezes 6
+
+tartar-sauce | keeps 4 ; ahead 3 @1-3: Make the sauce and chill
+
+italian-salsa-verde | keeps 4
+
+mint-sauce | keeps 2 ; window 1-6h @1-3: Make the sauce
