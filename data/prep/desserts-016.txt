@@ -96,3 +96,19 @@ vanilla-poached-peaches | keeps 4 ; window 1-96h @1-5: Poach and chill in the sy
 plum-almond-tart | keeps 2 ; freezes 2
 
 chocolate-hazelnut-tart | keeps 4 ; ahead 2 @1-3: Make and bake the tart shell, keep it covered at room temperature ; window 3-48h @4-5: Fill the tart and chill
+
+lemon-raspberry-cupcakes | keeps 4 ; freezes 2 ; ahead 1 @1-3: Bake and fill the cupcakes, keep them covered, then frost the next day
+
+churro-cupcakes | keeps 3 ; freezes 3 ; ahead 1 @1-3: Bake the cupcakes, keep them covered, and top them the next day
+
+pistachio-cupcakes-with-mascarpone-frosting | keeps 4 ; freezes 3
+
+marble-loaf-cake | keeps 3 ; freezes 3 ; ahead 1 @1-5: Bake and cool the loaf, wrap it, and glaze the next day
+
+orange-sweet-rolls | keeps 4 ; freezes 3 ; window 1-18h @1-3: Shape the rolls in the pan, cover and refrigerate, then let sit 1 hour at room temperature and finish from step 4
+
+maple-cinnamon-rolls | keeps 4 ; freezes 3 ; window 8-12h @1-3: Shape the rolls in the pan, cover tightly and refrigerate, then rise on the counter 1 to 2 hours and bake
+
+cinnamon-swirl-loaf-cake | keeps 3 ; freezes 2 ; ahead 1 @1-4: Bake and cool the loaf, wrap it, and glaze the next day
+
+strawberry-shortcake-cupcakes | keeps 3 ; freezes 3 ; ahead 1 @1-3: Make the filling and bake the cupcakes, keep them covered, then fill and top the next day

@@ -298,3 +298,53 @@ src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitc
 src The View from Great Island | https://theviewfromgreatisland.com/chocolate-hazelnut-tart/
 ok  Base Food Network Kitchen: hazelnut crust (1/2 cup nuts, 1 cup flour, 6 tbsp butter, 1 egg), 175°C (350°F) blind bake 20 + 15-20 minutes, filling of 2 cups cream, 3/4 cup chocolate-hazelnut spread and 2 tbsp cornstarch boiled 2 minutes, chilled about 1 hour
 ok  The View from Great Island uses an Oreo crust and a ganache of 340 g chocolate chips with 1 1/4 cups cream and ground hazelnuts, chilled at least 3 hours, so it only confirms the 175°C (350°F) crust temperature and that a chocolate-hazelnut tart needs a long chill; I chilled 2 hours as the middle. Its optional Frangelico was not used
+
+# lemon-raspberry-cupcakes
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/raspberry-lemon-cupcakes/
+src Live Well Bake Often | https://www.livewellbakeoften.com/lemon-cupcakes-raspberry-buttercream/
+ok  Cupcakes follow Sally's Baking Addiction (1 1/2 cups flour, 2 tsp baking powder, 1/2 cup butter, 1 cup sugar, 2 eggs, 1/2 cup milk, 1/4 cup lemon juice, 1 tbsp zest; 18-21 min at 177°C, which I wrote as 175°C), jam-filled and finished with jam buttercream; Live Well Bake Often uses the same 2 tsp baking powder, 1 cup sugar, 1/2 cup butter, 2 eggs and 15-20 min at 350°F
+ok  Both keep the frosted cupcakes about 4 days in the fridge and freeze them (Sally 2 months unfrosted, Live Well 3 months); I used the shorter 2 months. Live Well colours its frosting with freeze-dried raspberries instead of jam, which I did not use
+
+# churro-cupcakes
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/churro-cupcakes.html
+src The Recipe Critic | https://therecipecritic.com/churro-cupcakes
+ok  Batter and frosting follow The Recipe Critic (1 1/2 cups flour, 1 1/2 tsp cinnamon, 1 1/2 tsp baking powder, 1/2 cup butter, 1 cup sugar, 2 eggs, 1/4 cup oil, 1/2 cup milk; 4 oz cream cheese, 4 tbsp butter, 2 cups icing sugar, 1 tsp cinnamon); the cinnamon-sugar dip (butter, sugar, cinnamon) uses Once Upon a Chef's amounts halved, since The Recipe Critic gives none
+fix Once Upon a Chef bakes its larger batch 23-25 min at 350°F; The Recipe Critic says 14-16 min with the liners only half full, which is too little batter for 12 cupcakes, so I filled two-thirds and set 18-22 minutes with the toothpick test
+ok  The Recipe Critic's printed cook time (20 min) disagrees with its method (14-16 min), so I did not use either. Storage: Once Upon a Chef says cupcakes keep a day in the fridge and freeze up to 3 months unfrosted; I wrote 3 days for frosted cream cheese cupcakes kept in the fridge
+
+# pistachio-cupcakes-with-mascarpone-frosting
+src Live Well Bake Often | https://www.livewellbakeoften.com/pistachio-cupcakes/
+src Cooking Classy | https://www.cookingclassy.com/?p=25346
+ok  Follows Live Well Bake Often (145 g ground salted pistachios, 1 1/2 cups cake flour, 1 1/2 tsp baking powder, 1/2 cup butter, 1 cup sugar, 3 egg whites, 3/4 cup buttermilk; 350°F for 16-20 min, makes 18). I left out the optional green food colouring
+ok  Cooking Classy makes 12 with 1 1/2 cups flour, 1 1/2 tsp baking powder, 1/2 cup butter, 3/4 cup sugar, 2 eggs and chopped pistachios, baked 18-22 min at 350°F; same baking powder ratio and bake time as ours. It relies on pistachio flavouring, which is hard to find, so I used the ground nuts as Live Well does
+ok  Keeps 4 days in the fridge and freezes 3 months, as Live Well says. The egg whites are only folded into batter that is baked fully, and the frosting has no eggs
+
+# marble-loaf-cake
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/marble-loaf-cake
+src The Happy Foodie (Mary Berry) | https://thehappyfoodie.co.uk/recipes/chocolate-and-vanilla-marble-loaf/
+ok  Follows Sally's Baking Addiction: 2 cups flour, 3/4 cup butter, 1 1/4 cups sugar, 3 eggs, 1 cup buttermilk, 1/4 cup cocoa, 177°C (written as 175°C) for 65-75 min, with 4 oz chocolate and 6 tbsp cream ganache. Her baking soda (1/2 tsp) and baking powder (1 tsp) are modest for 2 cups flour
+ok  Mary Berry's loaf (225 g butter, 275 g flour, 4 eggs, 160°C for 50-60 min in a smaller 900 g tin) is a bigger-butter, one-bowl cake, so the bake time differs; the marbling method (alternating dollops, not stirred together) and the chocolate-on-top finish match. Sally's espresso powder is kept, as it deepens the chocolate
+
+# orange-sweet-rolls
+src Preppy Kitchen | https://preppykitchen.com/orange-rolls/
+src Spend With Pennies | https://www.spendwithpennies.com/orange-cinnamon-rolls/
+ok  Follows Preppy Kitchen (4 1/4 cups flour, 1/2 cup orange juice, 1/2 cup milk, 1/4 cup sugar, 1 egg, 2 1/4 tsp yeast, 1/4 cup butter in the dough; 3/4 cup sugar, 2 tbsp zest and 6 tbsp butter in the filling; 22-25 min at 350°F). It has no cinnamon, so I named the dish Orange Sweet Rolls
+ok  Spend With Pennies makes a wetter, richer dough (3 eggs, 4 1/2 cups flour, 1/2 cup orange juice and 1/2 cup water) and fills with cinnamon sugar, baking small rolls at 400°F for 10 min; the yeast amount (2 1/4 tsp), orange glaze with zest, and the two-rise method match. Preppy Kitchen's 2-hour total was shorter than its own steps add up to, so I added the rise, shaping and bake times
+
+# maple-cinnamon-rolls
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/melt-in-your-mouth-maple-cinnamon-rolls
+src Dinner, then Dessert | https://dinnerthendessert.com/maple-cinnamon-rolls/
+ok  Follows Sally's Baking Addiction (1 cup milk, 2/3 cup sugar, 2 packets / 1 1/2 tbsp instant yeast, 1/2 cup butter, 2 eggs, 4 1/2 cups flour; filling of 1/2 cup butter, 1/4 cup maple syrup, 1/4 cup sugar, 1 tbsp cinnamon; 375°F for about 25 min). Her yeast is on the high side, but Dinner, then Dessert also uses 2 packets, for 6 1/2 cups flour
+ok  Dinner, then Dessert makes 18 larger rolls with maple in the dough and a cream cheese maple icing, baked at 350°F for 18-20 min; I kept Sally's simple maple glaze. It proofs in a warmed oven, which I replaced with a warm spot as Sally does. Sally keeps rolls 2 days at room temperature or 5 in the fridge; Dinner, then Dessert says 1 week in the fridge, so I wrote 4
+
+# cinnamon-swirl-loaf-cake
+src Tutti Dolci | https://tutti-dolci.com/cinnamon-swirl-loaf-cake/
+src Of Batter and Dough | https://ofbatteranddough.com/cinnamon-swirl-loaf-cake/
+ok  Follows Tutti Dolci (1 1/2 cups flour, 1/2 cup butter, 3/4 cup sugar, 1 egg, 1/2 cup yogurt, 1/3 cup buttermilk, 1/2 tsp baking powder and 1/4 tsp baking soda; 350°F for 42-45 min; 1/4 cup sugar with 3/4 tsp cinnamon; vanilla glaze). Their 12 slices became 10 thicker ones
+ok  Of Batter and Dough makes an oil-based loaf (1 3/4 cups flour, 3 eggs, 1 cup sugar, 1/2 cup oil, 1/2 cup yogurt) baked 40-45 min at 350°F with 1/2 cup sugar and 1 1/2 tbsp cinnamon in the swirl; the oven temperature, bake time and layering of cinnamon sugar between batter match. I kept Tutti Dolci's lighter cinnamon amount, and did not use its optional almond extract
+
+# strawberry-shortcake-cupcakes
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/strawberry-shortcake-cupcakes/
+src Preppy Kitchen | https://preppykitchen.com/strawberry-shortcake-cupcakes/
+ok  Follows Sally's Baking Addiction (15 cupcakes: 1 2/3 cups flour, 1 tsp baking powder, 1/4 tsp baking soda, 1 cup sugar, 1/2 cup melted butter, 2 egg whites, 1/4 cup sour cream, 3/4 cup milk; 177°C, written as 175°C, for 20-22 min; cooked strawberry filling with 1 1/2 tbsp cornstarch, 6 tbsp sugar, 300 g berries; strawberry whipped cream with 1 1/2 cups cream and 3 tbsp sugar)
+ok  Preppy Kitchen uses the same 1 2/3 cups flour, 1 cup sugar, 1/2 cup butter and 350°F for 18-23 min (12 cupcakes, whole eggs, uncooked chopped berries with jam, 2 cups cream). Keeping: Sally says assembled cupcakes keep 5 days, Preppy Kitchen 2 days; I wrote 3
