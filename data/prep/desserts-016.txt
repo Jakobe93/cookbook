@@ -1,2 +1,18 @@
 // Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
 sfouf-lebanese-turmeric-cake | keeps 4 ; freezes 3
+
+pumpkin-whoopie-pies | keeps 4 ; freezes 2
+
+lemon-poke-cake | keeps 4 ; window 4-24h @1-5: Make the cake and chill
+
+apple-upside-down-cake | keeps 3 ; freezes 3
+
+peach-upside-down-cake | keeps 3
+
+blueberry-crisp | keeps 3
+
+butterscotch-blondies | keeps 5 ; freezes 3
+
+pumpkin-bundt-cake | keeps 4 ; freezes 3
+
+raspberry-cobbler | keeps 2

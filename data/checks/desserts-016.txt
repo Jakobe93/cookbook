@@ -4,3 +4,53 @@ src Feel Good Foodie | https://feelgoodfoodie.net/recipe/sfouf
 src Hungry Paprikas | https://www.hungrypaprikas.com/sfouf/
 ok  Feel Good Foodie: 1 1/2 cups fine semolina, 1/2 cup flour, 1 tbsp turmeric, 1 1/2 tsp baking powder, 1 cup sugar, 1 cup milk, 1/2 cup oil, 1/4 cup pine nuts, 9x9 pan at 175°C (350°F) for 30-35 minutes, 16 pieces. Hungry Paprikas is roughly double in a 13x9 pan (2 1/2 cups semolina, 1 1/2 cups flour, 2 cups sugar, 3/4 cup butter, milk and water, 2 tbsp each baking powder and turmeric), baked 35-37 minutes and topped with sesame and honey; ratios of sugar and liquid to dry ingredients agree
 ok  Used oil, not butter, and pine nuts, from the first source; Hungry Paprikas notes oil or plant milk for a vegan version
+
+# pumpkin-whoopie-pies
+src Cooking Classy | https://www.cookingclassy.com/?p=65421
+src Brown Eyed Baker | https://www.browneyedbaker.com/pumpkin-whoopie-pies-maple-cream-cheese-frostin/
+ok  Follows Cooking Classy (1 3/4 cups flour, 1 cup brown sugar, 1 1/4 cups pumpkin, 1/2 cup oil, 1 egg; 1 1/2 tbsp scoops, 350°F, 14-16 minutes; filling of 6 oz cream cheese, 6 tbsp butter, 1 3/4 cups icing sugar), which makes 16 pies
+fix Brown Eyed Baker prints 3 cups pumpkin with 3 cups flour and 2 eggs (a commenter on that page questions it), too wet next to Cooking Classy's ratio of about 1 cup pumpkin per 1 1/2 cups flour, so I used Cooking Classy's amounts; its 350°F and tops-set test match ours (it bakes smaller tablespoon cookies 10-12 minutes)
+ok  Cream cheese filling and chilling the assembled pies match both; Cooking Classy keeps them 4 days in the fridge and freezes them up to 2 months
+
+# lemon-poke-cake
+src Delicious Little Bites | https://deliciouslittlebites.com/lemon-poke-cake/
+src Well Plated | https://www.wellplated.com/lemon-poke-cake/
+ok  Follows Delicious Little Bites (432 g lemon cake mix, 1 1/3 cups milk, 1/3 cup oil, 2 eggs plus 3 yolks; 175°C (350°F) 40 minutes; 2 cups milk whisked with a 96 g box of instant lemon pudding poured over; 225 g whipped topping; chilled 4 hours, keeps 4 days)
+ok  Well Plated is a different version: lemon gelatin in the batter and a lemon-juice icing sugar glaze, baked at 190°C (375°F) for 25-30 minutes; the box-mix batter, poking while warm and soaking the cake match. I chose the pudding version, which has no gelatin, so it stays Vegetarian. Brand mixes vary in size; check that the box is gelatin-free
+
+# apple-upside-down-cake
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/buttery-caramel-apple-upside-down-cake
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/apple-upside-down-cake-recipe
+ok  Follows Sally's (6 tbsp butter and 1/2 cup brown sugar topping, 2 apples, 1 1/2 cups flour, 1 1/2 tsp baking powder, 6 tbsp milk, 2 eggs; 177°C (350°F), 40-46 minutes, invert after 15 minutes); I rounded 177°C to 175°C
+ok  King Arthur is an oil-and-boiled-cider cake with a corn-syrup caramel, baked 50-55 minutes at 350°F; its 350°F, cooling 5-15 minutes before flipping and the toothpick test match. Sally's says the whole cake does not freeze well, so freeze individual slices only
+
+# peach-upside-down-cake
+src Taste of Home | https://www.tasteofhome.com/recipes/fresh-peach-upside-down-cake/
+src Spend With Pennies | https://www.spendwithpennies.com/peach-upside-down-cake/
+ok  Follows Taste of Home (1/3 cup butter, 1/2 cup brown sugar, 2 cups sliced peaches, 1/3 cup shortening, 1 cup sugar, 1 egg, 1 1/3 cups flour, 2 tsp baking powder, 2/3 cup milk; 350°F, flip after 10 minutes)
+fix Taste of Home bakes 45-50 minutes while Spend With Pennies (9-inch round pan, 3/4 cup sugar, 1 1/2 cups flour, buttermilk) bakes 32-36 minutes; I wrote 40-45 minutes with a toothpick test, between the two. Taste of Home says 6 servings; a 9-inch square cuts into 8 normal slices, as Spend With Pennies also serves 8
+
+# blueberry-crisp
+src Averie Cooks | https://averiecooks.com/blueberry-crisp
+src Taste of Home | https://www.tasteofhome.com/recipes/blueberry-fruit-crisp
+ok  Follows Averie Cooks (4 cups blueberries, 1/2 cup sugar, 2 tbsp each lemon juice and cornstarch; 6 tbsp butter, 1/2 cup each brown sugar, oats and flour; 350°F, 45-50 minutes, cooled 15 minutes)
+ok  Taste of Home's Maple Blueberry Crisp also uses 4 cups of berries and 2 tbsp cornstarch, with maple syrup instead of sugar and lemon, no oats, in an 8-inch square dish at 375°F for 35-40 minutes; it also puts a sheet under the dish, and I kept Averie's oven temperature and time
+
+# butterscotch-blondies
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/2018/07/13/butterscotch-blondies/
+src The Novice Chef | https://thenovicechefblog.com/butterscotch-blondies
+ok  Follows Sally's (14 tbsp melted butter, 1 1/2 cups brown sugar, 1 egg plus 1 yolk, 1 tbsp vanilla, 2 cups plus 2 tbsp flour, 1 tsp baking powder, 1/2 tsp salt, 1 cup butterscotch morsels; 9-inch pan, 350°F, 28-31 minutes, 16 squares); I wrote the flour as 2 1/8 cups
+ok  The Novice Chef makes a bigger 9 x 13 pan with browned butter, both sugars and 3 eggs, baked 35-40 minutes at 350°F; its 350°F, toothpick test and cooling in the pan match. Sally's keeps them 1 week at room temperature and freezes 3 months; I wrote 5 days
+
+# pumpkin-bundt-cake
+src Sugar Spun Run | https://sugarspunrun.com/pumpkin-bundt-cake/
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/pumpkin-bundt-cake-recipe
+ok  Follows Sugar Spun Run (1 cup butter, 1 cup each sugar and brown sugar, 4 eggs, 425 g pumpkin, 1 cup sour cream, 3 cups flour, 1 tsp each baking powder, baking soda and salt; 350°F, 60 minutes, cooled 30 minutes in the pan; cream cheese glaze)
+ok  Sally's is an oil-based version with 2 3/4 cups flour, 1 cup oil, 4 eggs, 1 can pumpkin and 1 3/4 cups sugar, baked 55-70 minutes at 350°F; its oven temperature, pumpkin amount, egg count and bake time are consistent with ours. Sally's cools the cake in the pan 2 hours, but Sugar Spun Run's 30 minutes is enough with a sour-cream cake
+ok  Freezing: Sally's says the cooled cake freezes up to 3 months; wrap it unglazed if freezing
+
+# raspberry-cobbler
+src Beyond the Chicken Coop | https://www.beyondthechickencoop.com/raspberry-cobbler/
+src Sugar Salt Magic | https://www.sugarsaltmagic.com/raspberry-cobbler/
+ok  Follows Beyond the Chicken Coop (6 cups raspberries, 1/3 cup sugar, 2 tbsp cornstarch, 1 tsp lemon juice; 1 cup flour, 1 tbsp sugar, 1 1/2 tsp baking powder, 4 tbsp salted butter, 1/2 cup milk, 1/2 tsp sugar sprinkled; 8 x 8 dish, 375°F, 30-35 minutes)
+ok  Sugar Salt Magic uses 5 cups of berries, 1/4 cup sugar and 1 1/2 tbsp cornstarch with a 1 1/2 cup flour, 85 g butter and cream biscuit topping in a 9-inch dish at 350°F for 35-40 minutes; its filling thickener, topping style and 35-minute bake agree with ours
