@@ -111,6 +111,7 @@ puri shell|pani puri|golgappa|papdi | 4112 | each=4
 oil for frying|for deep frying | 451 | use=0.04
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 olive oil to cover|oil to cover | 451 | use=0.15
+olive oil for the marinade|oil for the marinade|marinade oil | 451 | use=0.25
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 ^(extra[- ]virgin )?olive oil|^light olive oil | 422
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
@@ -353,7 +354,7 @@ cinnamon sugar|^sugar$|granulated sugar|white sugar|caster sugar|superfine|sugar
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 maple syrup|^maple$|pure maple | 4326
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
-^honey|runny honey|liquid honey|raw honey | 4294
+^honey(?!dew)|runny honey|liquid honey|raw honey | 4294
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 corn syrup|golden syrup|glucose | 4323
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
@@ -538,6 +539,7 @@ puri shell|pani puri|golgappa|papdi | 4112 | each=4
 chicken drumstick | 844
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 chicken breast|chicken tender|chicken cutlet|chicken supreme | 841 | each=200
+chicken gizzard|gizzard | 841
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 cooked chicken|cooked pulled chicken|pulled chicken|rotisserie chicken|shredded chicken|leftover chicken | 919
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
@@ -581,7 +583,7 @@ scallop | 3213
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 mussel | 3115
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
-clam | 3109
+clam|conch | 3109
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 crab|imitation crab|surimi | 3098
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
@@ -747,7 +749,7 @@ banana | 1704 | each=118
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 strawberr | 1749
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
-blueberr|saskatoon|wild blueberr | 1705
+blueberr|saskatoon|wild blueberr | 1705 | each=1.5
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 raspberr | 1747
 puri shell|pani puri|golgappa|papdi | 4112 | each=4

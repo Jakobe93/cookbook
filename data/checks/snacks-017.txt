@@ -83,3 +83,98 @@ src Feasting at Home | https://www.feastingathome.com/tlayudas-de-oaxaca/
 src Authentic Food Quest | https://authenticfoodquest.com/oaxaca-tlayudas-recipe/
 ok  Base is Feasting at Home's vegan tlayudas: 4 large tortillas toasted directly on the racks at 135°C (275°F) for about 20 minutes, a can of refried black beans loosened with 1/4 cup water and seasoned with salt and cumin, a lime-dressed cabbage slaw, cheese melted under the broiler.
 ok  Authentic Food Quest tops its tlayudas with bean paste and Oaxaca cheese (about 50 g per tlayuda; low-moisture mozzarella as a substitute) and chorizo, which I left out to keep this vegetarian; I used 150 g cheese across four tortillas. The slaw and avocado quantities are scaled down from Feasting at Home.
+
+# trinidadian-aloo-pies-fried-potato-hand-pies
+src Caribbean Pot | https://caribbeanpot.com/trinbago-aloo-pie-recipe/
+src Trini Gourmet | https://www.trinigourmet.com/trinidad-aloo-pies-recipe
+ok  Dough, filling and shaping follow Caribbean Pot (1 3/4 cups flour, a pinch of yeast, 1/2 to 3/4 cup water, 4 potatoes, garlic, geera, 2 to 3 minutes per side); Trini Gourmet uses 2 cups flour with baking powder and water, and the same potato and cumin filling
+fix Neither source gives an oil temperature (Caribbean Pot says medium-high heat); I set 175°C (350°F). Fried pies are small, so I made 8 per batch of dough (Caribbean Pot makes 4 to 5 large ones, Trini Gourmet 9)
+
+# saltfish-buljol-on-crackers
+src Simply Trini Cooking | https://www.simplytrinicooking.com/saltfish-buljol/
+src Uncommon Caribbean | https://www.uncommoncaribbean.com/trinidad/saltfish-buljol-recipe/
+ok  Amounts follow Simply Trini Cooking (1/2 lb saltfish, 1 onion, chive, 3 tomatoes, 2 tbsp olive oil, lemon or lime, hot pepper, boil 15 to 30 minutes then squeeze); Uncommon Caribbean uses 1/2 lb cod, 1 large tomato, 1/2 tsp hot pepper, 1 onion and 2 tbsp olive oil, so I used 2 tomatoes as the middle and 1/2 tsp pepper
+fix Fish simmered until hot through (70°C), Health Canada's temperature for fish, since neither source gives one. Kept 2 days since it is vegetables in oil (Health Canada: refrigerate, at most 4 days). Served on crackers as the brief asks; both sources serve it with bake or bread
+
+# bahamian-conch-fritters
+src A Spicy Perspective | https://www.aspicyperspective.com/bahamian-conch-fritters/
+src Garlic & Zest | https://garlicandzest.com/island-style-conch-fritters
+ok  Follows A Spicy Perspective (1 lb conch, 1 1/2 cups flour, 1 tsp baking powder, thyme, 1 habanero, 360°F oil, 4 to 5 minutes, about 40 fritters); Garlic & Zest uses the same flour and conch with eggs, curry powder and 350°F oil for 5 to 7 minutes
+fix Left out the beer both sources use (club soda only, as A Spicy Perspective allows), since alcohol is not allowed. Conch cooked to 74°C (Health Canada's temperature for shellfish), which neither source states. A Spicy Perspective uses 1 1/2 tbsp scoops; I used 1 tbsp for snack size, so the fritters are smaller and the oil temperature stays at 180°C
+
+# suya-spiced-roasted-peanuts
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/suya-spice/
+src Cooking With Carlee | https://cookingwithcarlee.com/spiced-peanuts/
+ok  Spice blend adapted from Chili Pepper Madness suya spice (cayenne, smoked paprika, garlic and onion powder, ginger, salt); method follows Cooking With Carlee (toss with 1 tbsp oil and part of the spices, bake at 350°F, toss with the rest). Chili Pepper Madness suggests suya blend on roasted nuts
+fix I left out the ground peanuts, white pepper, cloves and bouillon from the suya blend to keep it simple. Cooking With Carlee uses pre-roasted salted peanuts for 5 minutes; I used raw peanuts and 15 to 20 minutes at 350°F, which is what Food Network Kitchen's spicy peanuts use (fetched, not listed as a source), and added salt. Contains peanuts
+
+# trinidadian-baigan-choka-roasted-eggplant-dip
+src Cooking with Ria | https://cookingwithria.com/2012/08/baigan-choka-recipe/
+src That Girl Cooks Healthy | https://thatgirlcookshealthy.com/baigan-choka-roasted-eggplant-dip/
+ok  Follows Cooking with Ria (2 lb eggplant, garlic tucked into slits, onion and hot pepper fried in oil and poured over); That Girl Cooks Healthy uses 2 eggplants, 2 tbsp oil and 190°C for about 25 minutes. I used 3 tbsp oil, between their 4 tbsp and 2 tbsp
+fix Roasted at 190°C (375°F) for 30 minutes until fully collapsed: Cooking with Ria says 350°F for 20 minutes, That Girl Cooks Healthy 190°C for 25, so I took the higher heat and longer time. Kept 3 days because it holds garlic and onion in oil (Health Canada: refrigerate, at most 4 days)
+
+# nigerian-egg-rolls
+src Afrolems | https://www.afrolems.com/2015/06/25/nigerian-egg-roll/
+src Nigerian Lazy Chef | https://www.nigerianlazychef.com/easyrecipe-print/611-0/
+ok  Dough follows Afrolems (2 cups flour, butter, baking powder, sugar, salt, warm water) and Nigerian Lazy Chef (adds pepper and cayenne); I used 3 tbsp butter and 2 tbsp sugar, between Afrolems (2 1/2 tbsp, 1/4 cup) and Nigerian Lazy Chef (4 tbsp, 1 1/2 tbsp)
+fix Neither source gives an oil temperature or frying time; I set 175°C (350°F) and 5 to 6 minutes. Eggs fully hard-boiled (10 minutes; Afrolems says 8 to 10). 6 eggs per 2 cups of flour so the dough wraps thinly (Afrolems 4 eggs, Nigerian Lazy Chef 8). Chilled 30 minutes rather than Nigerian Lazy Chef's 1 hour
+
+# southern-pickled-shrimp
+src Food Network | https://www.foodnetwork.com/fnk/recipes/southern-pickled-shrimp-7151750.amp
+src Peel with Zeal | https://www.peelwithzeal.com/pickled-shrimp/
+ok  Follows Food Network (1 lb shrimp, 2 tbsp Old Bay in 2 quarts water, 2 to 3 minutes until pink, 1/3 cup lemon juice, 1 cup olive oil, allspice, celery seed, at least 3 hours chilling); Peel with Zeal uses 2 lb shrimp, 1 1/2 cups cider vinegar, 1 cup oil, cooked 2 to 3 minutes and chilled 24 hours
+fix Added 1/4 cup cider vinegar (Peel with Zeal's acid) for a safer, tangier marinade, and used 4 bay leaves instead of Food Network's 12. Old Bay scaled to 1 tbsp per litre of water, the same ratio as Food Network. Kept 3 days because it holds garlic and onion in oil (Health Canada: refrigerate, at most 4 days; Food Network says 4 to 6 days, Peel with Zeal 3 to 4)
+
+# nigerian-peppered-gizzards
+src Low Carb Africa | https://lowcarbafrica.com/peppered-gizzard/
+src The Pretend Chef | https://thepretendchef.com/nigerian-peppered-gizzard/?amp=1
+ok  Follows Low Carb Africa (boil, drain dry, fry until crisp, fry onion then blended red pepper and habanero, simmer gizzards in the sauce 5 to 10 minutes); The Pretend Chef fries boiled gizzards, then folds them into a fried pepper and onion sauce
+fix Both sources just say boil until soft or give 15 minutes, so I set 45 minutes' simmering until tender and 74°C, Health Canada's temperature for poultry. Left out the seasoning cubes and bouillon, and cut the scotch bonnets to half a habanero for a milder sauce (The Pretend Chef uses 5 to 8)
+
+# baked-pear-chips
+src Cuisinart | https://www.cuisinart.com/recipes/appetizers/pear-chips-recipe.html
+src For the Love of Cooking | https://fortheloveofcooking.net/2018/05/baked-cinnamon-sugar-pear-chips.html
+fix  The two sources disagree widely on oven temperature and time: Cuisinart bakes ribbon-cut pears at 150°C (300°F) for 1 to 1 1/4 hours, For the Love of Cooking bakes mandoline slices at 107°C (225°F) for 2 1/2 to 3 hours. I chose the middle, 120°C (250°F) for about 1 1/2 hours, with one flip, because round 2 mm slices dry at a rate between the two. Times will vary with how juicy the pears are, so the step says to bake until dry rather than by the clock alone.
+ok  Pears and cinnamon-sugar: Cuisinart uses 2 pears with 2 tsp cinnamon and 2 tsp sugars, For the Love of Cooking uses 2 pears with 1 tbsp sugar and 1/2 tsp cinnamon. I used 2 pears (about 400 g) with 1 tbsp sugar and 1 tsp cinnamon, between the two.
+
+# apple-cinnamon-baked-oat-cups
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/apple-cinnamon-baked-oatmeal-cups/comment-page-9/
+src The Roasted Root | https://www.theroastedroot.net/apple-baked-oatmeal-cups
+ok  Base is Sally's Baking Addiction: 1 1/2 cups milk, 2 eggs, 1/2 cup maple syrup, 1/2 cup applesauce, 3 cups oats, 1 tsp baking powder, 1 1/2 tsp cinnamon, 1/4 tsp nutmeg, 1 heaping cup (120 g) chopped apple, 350°F for 28 to 30 minutes, 12 cups. The Roasted Root is flourless too and gives 350°F for 22 to 30 minutes for 12 cups with 2 cups oats, 1 cup applesauce and only 2 tbsp maple syrup (it adds almond butter); I kept Sally's amounts. I left out Sally's optional walnuts and pecans so the cups are nut-free for lunchboxes. The eggs are baked until the tops are set.
+ok  Keeps 7 days in the fridge and freezes 3 months, matching both sources. The batter soaks up the liquid, so it is not made ahead.
+
+# raspberry-chia-jam-toast-bites
+src The Roasted Root | https://www.theroastedroot.net/how-to-make-raspberry-chia-jam
+src Two Spoons | https://www.twospoons.ca/easy-raspberry-chia-seed-jam-how-to-make
+ok  Jam amounts are scaled between the two sources per cup of raspberries: The Roasted Root uses 3 cups berries, 3 tbsp maple syrup, 1 tbsp lemon juice, 1 1/2 tbsp chia (1 tbsp syrup, 1 1/2 tsp chia per cup); Two Spoons uses 1 cup berries, 1 to 2 tbsp maple syrup, 1 tsp chia. I used 1 1/2 cups berries with 2 tbsp syrup and 2 tsp chia. Roasted Root simmers 10 to 15 minutes then 8 to 10 minutes with the chia, Two Spoons 5 minutes then 10 minutes; mine is 5 to 7 minutes then 8 to 10.
+fix  Neither source makes toast bites: the toast, cream cheese and cutting into squares is my own simple assembly on top of the jam recipe. The jam keeps 5 days chilled (Two Spoons; The Roasted Root says up to 3 weeks, I used the shorter time), so the jar is marked make-ahead up to 5 days.
+
+# peaches-and-cream-yogurt-pops
+src Skinnytaste | https://www.skinnytaste.com/peaches-and-cream-popsicles
+src The Speckled Palate | https://www.thespeckledpalate.com/wprm_print/peaches-and-cream-popsicles
+ok  Base is Skinnytaste: 3 medium peaches, 1/2 cup Greek yogurt, 1/3 cup sugar, 1/3 cup milk (it uses vanilla almond milk, I use milk), 1/4 tsp almond extract, 1/8 tsp salt, 1 diced peach half stirred in, 6 pops, frozen at least 5 to 6 hours. The Speckled Palate freezes 4 to 6 hours after the first hour for 8 pops, with 1 cup peach nectar to 6 oz (about 3/4 cup) Greek yogurt and a fresh peach; it is yogurtier, and I kept Skinnytaste's lighter ratio.
+
+# honeydew-lime-pops
+src Vitacost | https://www.vitacost.com/blog/homemade-popsicle-recipe-honeydew-mint
+src Gelson's | https://www.gelsons.com/recipes/view/honeydew-popsicles
+fix  Lime juice cut to 1/4 cup from Vitacost's 2/3 cup for 4 cups of melon, which would be very tart for kids. Gelson's squeezes only half a lime over about 2 1/2 cups of honeydew and a third source, Meatified, uses about 6 tbsp lime juice for 2 cups of melon plus avocado, so the sources vary a lot; mine is milder than all of them per cup of melon, so taste and add more lime if you like.
+ok  Base is Vitacost: 4 cups (about 600 g) honeydew, 1/4 cup water, 8 to 10 mint leaves, 1 to 2 tbsp maple syrup or monk fruit, frozen at least 4 hours, 9 pops. Gelson's freezes 2 to 3 hours in 12 smaller molds and sweetens with 2 tsp honey; I used maple syrup so the pops are fine for babies, and the 4 hour freeze for larger pops. I dropped Vitacost's optional cayenne for kids.
+
+# plum-oat-bars
+src Veggie Desserts | https://veggiedesserts.com/plum-bars/
+src Farming My Backyard | https://farmingmybackyard.com/plum-oat-bars/
+ok  Base is Veggie Desserts: 1 1/2 cups flour, 1 1/2 cups oats, 1/2 cup brown sugar, 1/3 cup sugar in the crumb, 1 tsp each baking powder and ginger, 1/2 tsp salt, 3/4 cup cold butter, 5 diced plums with 1/3 cup sugar, 1/4 cup water, cornstarch and lemon juice, 23 cm pan, 180°C (350°F) for 45 minutes, 16 bars, fridge 5 to 6 days, freezer 2 months.
+ok  Farming My Backyard uses 2 cups flour, 1 1/2 cups oats, 3/4 cup brown sugar, 1/4 cup white sugar, 1 tsp salt and 3/4 cup cold butter, also 350°F with 1 cup of crumbs kept for the topping. It uses ready-made plum jam, pre-bakes the base 14 minutes, then bakes 9 minutes after filling; I used one 45 minute bake as in Veggie Desserts since the plum filling here is fresh and loose. Both use 3/4 cup butter and keep back 1 cup of crumbs for the top.
+
+# strawberry-yogurt-phyllo-cups
+src Caroline's Cooking | https://www.carolinescooking.com/wprm_print/berry-phyllo-cups-with-lemon-cheesecake-cream
+src eatinglove.com | https://eatinglove.com/recipe-depth/3376/Greek-Yogurt-and-Strawberry-Phyllo-Cups-Recipe
+ok  Base is Caroline's Cooking: 15 ready-made mini phyllo cups, 1/4 cup each of cream cheese and Greek yogurt, zest of 1/2 lemon, 1 tbsp lemon juice, 1 tbsp honey, 6 strawberries, 30 blueberries, filled 3/4 full and eaten the same day. I used the zest of the whole lemon (half would not give enough zest for a visible lemon taste; juice 1 tbsp comes from the same lemon).
+ok  The second page (eatinglove.com) only lists amounts: 1 cup plus 2 tbsp Greek yogurt, 3/4 cup chopped strawberries and 1/4 cup honey for 4 servings, with the method missing, so it only confirms the pairing of yogurt, strawberries and honey; Caroline's is considerably less sweet. I did not use its fresh phyllo sheets, store-bought shells keep the recipe quick and are what Caroline's uses.
+
+# cottage-cheese-blueberry-muffins
+src Greens & Chocolate | https://greensnchocolate.com/blueberry-cottage-cheese-muffins/
+src Hey Nutrition Lady | https://www.heynutritionlady.com/blueberry-cottage-cheese-muffins/
+ok  Base is Greens & Chocolate: 1 cup cottage cheese, 1/4 cup milk, 1/2 cup sugar, 1/4 cup oil, 2 eggs, 1 tsp vanilla, 1/2 tsp each cinnamon and salt, 1 1/2 cups white whole wheat flour, 1 cup blueberries, 375°F for 18 to 20 minutes, 12 muffins; keeps 3 to 4 days at room temperature or a week in the fridge, freezes 3 months. Hey Nutrition Lady uses the same 1 cup cottage cheese and 1 cup blueberries with 2 cups flour (half whole wheat), 1/2 cup honey, 1/4 cup butter and 350°F for 20 minutes; I kept the oil and sugar of the base.
+fix  Leavening changed: Greens & Chocolate uses 1 tsp baking soda alone, Hey Nutrition Lady 2 tsp baking powder plus 1/2 tsp baking soda for 2 cups flour. Cottage cheese is only mildly acidic, so I used 1 tsp baking powder plus 1/2 tsp baking soda for 1 1/2 cups flour to avoid a soapy taste and keep the lift.
