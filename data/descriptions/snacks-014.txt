@@ -103,3 +103,19 @@ cheesy-cauliflower-breadsticks | Flour-free cheesy breadsticks made from riced c
 tamagoyaki-japanese-rolled-omelette | A soft, lightly sweet rolled Japanese omelette made in thin layers. Slices are a staple of bento lunchboxes and easy for small hands.
 
 no-bake-peanut-butter-oat-squares | Chewy no-bake squares of oats held together with peanut butter and maple syrup. No oven, and they use maple syrup, not honey, so they suit toddlers too. Contains peanuts, so not for peanut-free schools.
+
+beef-koobideh-skewers-persian-ground-beef-kabobs | Thin, juicy skewers of seasoned ground beef, grilled until browned and served with a squeeze of lemon and a dusting of sumac. Finger food for the grill.
+
+cevapi-balkan-grilled-beef-and-pork-finger-sausages | Little skinless sausages of beef and pork, grilled until browned and tucked into warm flatbread with raw onion and ajvar. A classic from Serbia and Bosnia.
+
+bifteki-bites-mini-greek-beef-patties | Tender little Greek beef patties with grated onion, tomato, parsley and oregano, baked until browned and topped with feta. Easy to pick up with a toothpick.
+
+chicken-seekh-kebabs-spiced-indian-chicken-skewers | Juicy skewers of ground chicken with ginger, garlic, chili, fresh herbs and warm spices, broiled until browned. Great with mint chutney or yogurt for dipping.
+
+filipino-pork-bbq-skewers | Sweet and savoury Filipino street-food skewers: pork marinated in soy, citrus and lemon-lime soda, then grilled and brushed with a sticky ketchup glaze.
+
+gai-yang-chicken-skewers-thai-lemongrass-grilled-chicken | Chicken thigh skewers in a garlicky lemongrass and fish sauce marinade, grilled until golden. Dip in sweet chili sauce with a squeeze of lime.
+
+xinjiang-cumin-beef-skewers-chuan-r | Smoky, spicy cumin beef skewers in the style of Xinjiang street grills, with Sichuan pepper and chili. Squeeze lemon over just before eating.
+
+gai-tod-wings-thai-fried-chicken-wings | Crispy Thai fried wings with a garlic, cilantro and white pepper paste and a thin rice-flour coat. Served with sweet chili sauce and cucumber.

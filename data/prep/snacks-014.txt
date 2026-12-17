@@ -104,3 +104,19 @@ cheesy-cauliflower-breadsticks | keeps 3 ; freezes 2
 tamagoyaki-japanese-rolled-omelette | keeps 2
 
 no-bake-peanut-butter-oat-squares | keeps 5 ; freezes 3 ; window 1-48h @1-4: Make the squares and chill
+
+beef-koobideh-skewers-persian-ground-beef-kabobs | keeps 3 ; freezes ; window 1-24h @1-2: Mix the meat and chill
+
+cevapi-balkan-grilled-beef-and-pork-finger-sausages | keeps 3 ; freezes ; window 4-24h @1-2: Mix the meat and chill
+
+bifteki-bites-mini-greek-beef-patties | keeps 3 ; freezes 3
+
+chicken-seekh-kebabs-spiced-indian-chicken-skewers | keeps 3 ; freezes ; window 0.5-4h @1-2: Mix and chill
+
+filipino-pork-bbq-skewers | keeps 3 ; freezes ; window 4-8h @1-2: Marinate the pork in the fridge
+
+gai-yang-chicken-skewers-thai-lemongrass-grilled-chicken | keeps 3 ; freezes ; window 3-24h @1-2: Marinate the chicken in the fridge
+
+xinjiang-cumin-beef-skewers-chuan-r | keeps 3 ; freezes ; window 0.5-24h @1: Marinate the beef in the fridge
+
+gai-tod-wings-thai-fried-chicken-wings | keeps 3 ; freezes ; window 0.5-5h @1-2: Rub and coat the wings, then chill

@@ -342,3 +342,51 @@ src Sarah Remmer | https://sarahremmer.com/no-bake-peanut-butter-oat-bars/
 src Taste of Home | https://www.tasteofhome.com/recipes/no-bake-peanut-butter-oatmeal-bars/print/
 fix Sarah Remmer (1/2 cup peanut butter, 1/4 cup maple syrup, 2 tbsp coconut oil, 1 2/3 cups oats, quinoa and nuts) and Taste of Home (1 cup peanut butter, 3/4 cup honey, 3 cups oats) differ a lot, so I took 1 cup peanut butter, 1/2 cup maple syrup and 3 cups quick oats as a middle. I left out the quinoa, nuts and coconut oil and used maple syrup in place of Taste of Home's honey, so the bars are safe for babies under one.
 ok  Sarah Remmer's method matches (melt peanut butter and syrup with salt over medium-low heat, stir in vanilla, oats and raisins, press firmly into a lined 8-inch pan); she freezes 20 to 30 minutes and Taste of Home chills 1 hour, so I chill in the fridge for 1 hour.
+
+# beef-koobideh-skewers-persian-ground-beef-kabobs
+src The Delicious Crescent | https://www.thedeliciouscrescent.com/kabob-koobideh-minced-meat-kebab/
+src Kalyn's Kitchen | https://kalynskitchen.com/?p=21551
+ok  Method follows The Delicious Crescent (grated and squeezed onion, 2 tsp salt, 1 tsp pepper, 1/2 tsp turmeric per 2 lb meat, kneaded 5 minutes, 4-5 minutes per side on the grill or broiler, basted); scaled down to 600 g and salt reduced to 1 1/4 tsp. Kalyn's Kitchen uses 1.3 lb beef and cooks to 160°F (71°C), matching the 71°C here
+fix  The base uses half lamb and half beef; I used all beef (as Kalyn's does) to match the brief. Dropped the pinch of baking soda, and used turmeric rather than saffron. Skewer count and sizes are mine for snack portions
+
+# cevapi-balkan-grilled-beef-and-pork-finger-sausages
+src Wandercooks | https://www.wandercooks.com/cevapi-balkan-homemade-sausage-recipe/
+src Chasing the Donkey | https://www.chasingthedonkey.com/balkan-food-best-cevapi-recipe-bosnian-cevapi/
+ok  Wandercooks uses 1 kg beef with 1 tsp each salt, pepper and paprika, 1 tsp baking soda in 50 ml cold water, garlic, then shapes and cooks on medium heat until browned; Chasing the Donkey uses 600 g beef plus 300 g lamb or pork, 1 tsp salt, 3 cloves garlic, chilled overnight. I used 600 g beef plus 300 g pork (900 g total) as Chasing the Donkey suggests
+fix  Cooked to 71°C because both sources say only "until browned" (Wandercooks even allows a slightly pink centre for beef), and Health Canada's temperature for ground meat is 71°C. Baking soda cut to 1/2 tsp and water to 3 tbsp for 900 g meat (Wandercooks uses 1 tsp and 50 ml per 1 kg). Left out the parsley
+
+# bifteki-bites-mini-greek-beef-patties
+src Food by Maria | https://www.foodbymaria.com/bifteki/comment-page-1
+src The Mediterranean Dish | https://www.themediterraneandish.com/biftekia-baked-greek-beef-patties/
+ok  Patty mixture follows Food by Maria (1 1/2 lb beef, 1 grated onion, 2 grated tomatoes, 1 egg, 3/4 cup breadcrumbs, 1 1/2 tbsp oil, 1/4 cup parsley, 2 tsp salt, 1/2 tsp pepper; baked at 190°C (375°F)); The Mediterranean Dish adds oregano, mint and garlic, uses 1 tsp salt per 2 lb, bakes at 200°C (400°F) and checks for 71°C (160°F), so I used 1 1/2 tsp salt, 1 tsp oregano and 2 garlic cloves. I used 1 tomato and left out the potatoes
+fix  Both sources make full-sized burger patties baked 30 minutes or more; I made mini patties (about 30 g) so the bake time of 16 to 18 minutes is my estimate, backed by the 71°C check. Please taste-test the time
+
+# chicken-seekh-kebabs-spiced-indian-chicken-skewers
+src Indian Healthy Recipes | https://indianhealthyrecipes.com/chicken-seekh-kabab
+src Spice Cravings | https://spicecravings.com/chicken-seekh-kebab
+ok  Based on Spice Cravings (1 lb ground chicken, 1 tbsp ginger-garlic paste, 1 tbsp garam masala, 1 tsp chili powder, 1 tsp salt, 2 tsp lime juice; 8 skewers; broil 6-7 minutes, flip, 3-4 minutes more); Indian Healthy Recipes uses 450 g chicken, 1 to 1 1/2 tsp garam masala, 1 1/2 tsp coriander powder, 3/4 tsp cumin, 1 tsp chaat masala, 3/4 to 1 tsp salt and says to chill 30 minutes to 4 hours and cook to 74°C (165°F)
+fix  Garam masala set at 2 tsp as a middle between 1 tbsp and 1 to 1 1/2 tsp. Left out the optional nuts and carrot. Both sources give 74°C (165°F) for chicken, which I use; ground chicken is also 74°C. Fresh onion is squeezed dry as Indian Healthy Recipes suggests
+
+# filipino-pork-bbq-skewers
+src Manila Spoon | https://www.manilaspoon.com/wprm_print/filipino-barbecue-pork-skewers
+src Hungry Huy | https://www.hungryhuy.com/filipino-bbq-pork-skewers/
+ok  Marinade follows Manila Spoon (2 cups soda, 1/2 cup soy sauce, 1/4 cup calamansi or lemon juice, 2 tbsp oyster sauce, 1 tbsp fish sauce, 1 head garlic, 3 tbsp brown sugar and 1 tsp salt for 2-3 lb pork; ketchup, oyster sauce, sugar and oil for the glaze), scaled to 700 g. Hungry Huy uses banana ketchup, soda, soy, vinegar and oyster sauce, marinates 6 to 8 hours and glazes in the last minutes
+fix  Cooked to 71°C, the Health Canada temperature for pork; Hungry Huy cooks to 145°F (63°C) and Manila Spoon gives no temperature. Marinate time of 4 to 8 hours is the overlap of the sources (3+ hours and 6 to 8 hours). Garlic reduced to 6 cloves (Hungry Huy uses a full cup). The marinade is thrown away, not used for basting. Hungry Huy's sesame oil in the glaze left out. Skewer count is mine
+
+# gai-yang-chicken-skewers-thai-lemongrass-grilled-chicken
+src RecipeTin Eats | https://www.recipetineats.com/thai-grilled-chicken-gai-yang/
+src The Woks of Life | https://thewoksoflife.com/thai-grilled-chicken-gai-yang/
+ok  Marinade follows RecipeTin Eats (1 kg chicken thighs, 1 lemongrass stalk, 4 garlic cloves, 2 1/2 tbsp fish sauce, 1 tbsp light soy, 2 tsp dark soy, 3 tbsp brown sugar, 2 tbsp oil; marinate 3 hours to overnight; start on high, then medium heat), scaled to 600 g. The Woks of Life adds cilantro and shallot, marinates 12+ hours and uses a whole bird with a nam jim jaew dip
+fix  Both sources cook thighs or a whole chicken in big pieces; I cut the chicken into strips for skewers, so the 3 to 4 minutes per side is my estimate, backed by the 74°C check (neither source gives a temperature). Served with sweet chili sauce (one of RecipeTin Eats' suggestions) instead of nam jim jaew. The marinade is not reused
+
+# xinjiang-cumin-beef-skewers-chuan-r
+src Food Network | https://www.foodnetwork.com/recipes/uyghur-spicy-beef-skewers-2125283
+src SBS Food | https://www.sbs.com.au/food/recipes/beef-skewers
+ok  Both sources use sirloin in 2.5 cm (1 inch) cubes with the same spice set (cumin, chili flakes, coriander, ginger, paprika, nutmeg, Sichuan pepper, garlic, salt, light soy sauce), marinate 30 minutes to overnight, and grill 3 minutes per side over medium-high heat, basting with oil and sprinkling with chili and cumin; I scaled the 1 kg (2 1/4 lb) of beef down to 600 g
+fix  Food Network lists cumin twice; SBS lists it once in the marinade and once for sprinkling, so I used 1 tsp in each place. Spices reduced to 3/4 tsp for the smaller quantity of meat. Grilled 3 to 4 minutes per side to 63°C, Health Canada's temperature for whole cuts of beef, since neither source gives a temperature. Whole-muscle beef cubes, not ground, so not 71°C; please confirm this is the temperature you want
+
+# gai-tod-wings-thai-fried-chicken-wings
+src Simply Suwanee | https://www.simplysuwanee.com/gai-tod/
+src Rachel Cooks Thai | https://rachelcooksthai.com/thai-fried-chicken-2/
+ok  Paste and coating follow Simply Suwanee (3 lb wings, 5 garlic cloves, 1/3 cup cilantro stems, 1/2 to 1 tsp white pepper, 1 1/2 tbsp fish sauce, 2 tbsp seasoning sauce, 1/4 cup rice flour with 2 tbsp water, marinate 30 minutes to 5 hours, deep-fry); scaled to 1.2 kg wings. Rachel Cooks Thai fries a rice-flour batter for 12 to 15 minutes, so I used 10 to 12 minutes, between her time and Simply Suwanee's 7 to 10
+fix  Neither source gives a frying temperature or an internal temperature; I added 175°C (350°F) oil (Rachel Cooks Thai's older recipe mentions 350°F) and 74°C for poultry. Used oyster sauce for the seasoning sauce, as Simply Suwanee allows. Frying 1.2 kg wings in 3 batches adds to the time listed. The 1 l of oil is an estimate

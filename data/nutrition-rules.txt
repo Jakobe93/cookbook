@@ -400,7 +400,7 @@ soy sauce|tamari|coconut aminos|shoyu | 3329
 teriyaki | 997
 worcestershire | 1133
 mustard|dijon | 4970
-sweet chili sauce|chili sauce|sriracha|hot sauce|pepper sauce|wing sauce|buffalo sauce|gochujang|pepper paste|harissa|sambal|chili garlic | 5364
+sweet chili sauce|chili sauce|sriracha|hot sauce|pepper sauce|wing sauce|buffalo sauce|gochujang|pepper paste|harissa|ajvar|sambal|chili garlic | 5364
 enchilada sauce | 4735
 soft caramel|caramel candy|caramels | 4143 | each=10
 tea biscuit|marie biscuit|arrowroot biscuit|arrowroot cookie | 3803 | each=7
