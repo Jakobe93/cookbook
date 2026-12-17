@@ -11,7 +11,7 @@ import { AccessibilityInfo, Animated, Easing, Image, Pressable, StyleSheet, View
 
 const NAVY = '#141A20';
 const CYAN = '#34C9E8';
-const SIZE = 160; // dp: must match imageWidth of expo-splash-screen in app.json
+const SIZE = 240; // dp: must match imageWidth of expo-splash-screen in app.json
 const k = SIZE / 1024;
 
 const SHIFT = -14;

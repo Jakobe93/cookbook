@@ -152,7 +152,7 @@ def assets():
 
 
 def preview(out, w=1080, h=1920, fps=30):
-    plate = plate_surface(); k = float(os.environ.get('SCALE', 400/1024))   # 160 dp on a 2.5x phone
+    plate = plate_surface(); k = float(os.environ.get('SCALE', 600/1024))   # 240 dp on a 2.5x phone
     hold0, move, hold1, fade, tail = 0.6, 1.2, 0.5, 0.35, 1.0              # same timing as the app
     total = hold0 + move + hold1 + fade + tail
     home = os.environ.get('HOME_SHOT')                     # optional screenshot to fade into
