@@ -38,3 +38,19 @@ skoleboller-norwegian-school-buns | keeps 2 ; ahead 1 @1: Make and chill the cus
 buchteln-austrian-jam-filled-yeast-buns | keeps 2 ; freezes 2
 
 boterkoek-dutch-butter-cake | keeps 5 ; freezes 3
+
+sekerpare-turkish-semolina-cookies-in-syrup | keeps 4 ; window 3-24h @4: Soak the cookies in the syrup
+
+sholeh-zard-persian-saffron-rice-pudding | keeps 3 ; window 2-72h @5: Chill the pudding
+
+nan-e-berenji-persian-rice-flour-cookies | keeps 4 ; window 4-48h @1-2: Make the dough and chill
+
+ghotab-persian-walnut-almond-crescents | keeps 5 ; freezes 3
+
+portokalopita-greek-orange-phyllo-cake | keeps 5 ; window 1-24h @5: Soak the cake and let it rest
+
+makrout-algerian-date-filled-semolina-cookies | keeps 14 ; freezes 3
+
+chebakia-moroccan-sesame-honey-cookies | keeps 14 ; freezes 3
+
+kunafa-cheese-and-shredded-phyllo-pastry | keeps 3

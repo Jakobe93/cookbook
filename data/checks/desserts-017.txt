@@ -124,3 +124,52 @@ src Sunday Baker | https://sundaybaker.co/boterkoek/
 src Baking Sense | https://baking-sense.com/2020/03/26/boterkoek-dutch-butter-cake
 ok  Sunday Baker is the base: 230 g butter, 200 g sugar, 285 g flour, 1 egg plus vanilla in the dough, an egg-and-water wash, a 24 cm springform; Baking Sense uses 225 g butter, 225 g sugar, 285 g flour and 1 egg, pressed in a 9 in pan and brushed with egg
 fix Baked at 190°C (375°F) for 25 to 30 minutes, the middle of Sunday Baker (175°C, 30 minutes) and Baking Sense (200°C, 20 to 25 minutes); sugar set at 1 cup, between the two; the pan is a 23 cm (9 in) springform, as in Baking Sense
+
+# sekerpare-turkish-semolina-cookies-in-syrup
+src Give Recipe | https://www.giverecipe.com/wprm_print/sekerpare-recipe
+src Cooking Gorgeous | https://cookingorgeous.com/blog/sekerpare-turkish-semolina-cookies/
+ok  Base is Give Recipe (16 cookies, 113 g butter, 1/4 cup oil, 70 g icing sugar, 1 egg, 30 g semolina, 350 g flour, 2 tsp baking powder, 500 ml water to 300 g sugar syrup, 20 to 25 min at 180°C, soak 3 to 4 hours). Cooking Gorgeous makes 24 smaller cookies from the same 350 g flour with 150 g butter, 400 g sugar to 480 ml water, 175°C fan and the same 20 to 25 minutes and 3 to 4 hour soak
+ok  Syrup simmered 10 minutes (Give Recipe) rather than 15 (Cooking Gorgeous); both agree the syrup must be cold and the cookies hot. Dropped the optional hazelnut topping; the egg count is one whole egg plus one yolk for the wash
+ok  Keeps 4 days is my estimate (neither source gives a shelf life for the soaked cookies; Give Recipe only says they do not freeze well once soaked)
+
+# sholeh-zard-persian-saffron-rice-pudding
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/shole-zard-12470116
+src Family Spice | https://familyspice.com/persian-saffron-rice-pudding-sholeh-zard/
+ok  Base is Food Network (1 cup short- or medium-grain rice, 8 cups water, 4 tbsp butter, 1/2 tsp ground saffron, 3 cardamom pods, 1/4 cup rose water, rice simmered until mushy then sugar, saffron and cardamom, rose water last, chilled at least 1 hour, keeps 3 days). Family Spice agrees on 8 cups water, 1/4 cup rose water, saffron steeped in hot water and the pudding chilled until set
+fix  Sugar set at 1 3/4 cups: Food Network uses 2 cups per cup of rice and Family Spice 2 1/2 cups per 1 1/2 cups rice (about 1 2/3 per cup), so I took the middle. Servings 8 (Food Network says 6 big bowls, Family Spice 16 small ones). Added a pinch of salt and skimming from Family Spice; the rest of the time (about 50 minutes for the rice) sits between Food Network's 45 to 60 minutes and Family Spice's 30. No alcohol; rose water is a flavouring
+
+# nan-e-berenji-persian-rice-flour-cookies
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/nan-e-berenji-9968996
+src The Delicious Crescent | https://www.thedeliciouscrescent.com/persian-rice-cookies/
+ok  Base is Food Network (2/3 cup icing sugar, 1/2 cup butter, 2 yolks, 2 tsp rose water, 1 tsp cardamom, 2 cups rice flour, chilled 4 to 6 hours, 165°C (325°F), 24 cookies, keeps 4 days). The Delicious Crescent also uses 2 cups rice flour, 2 yolks, 1 tsp cardamom and 24 cookies, but with ghee, oil and a sugar syrup instead of icing sugar and no chilling
+ok  Bake time: Food Network says 8 to 10 minutes at 165°C (325°F) until the edges brown, The Delicious Crescent 10 to 15 minutes at 175°C (350°F) until fine cracks form and the cookies stay white; I used 165°C (325°F) for 10 to 12 minutes. The dough has raw yolks, so it is not for tasting; baked cookies are fine. Rose water is a flavouring, not alcohol
+
+# ghotab-persian-walnut-almond-crescents
+src Ahead of Thyme | https://www.aheadofthyme.com/2016/03/ghotab-qottab-pastry-traditional-iranian-walnut-filled-crescents
+src Unicorns in the Kitchen | https://www.unicornsinthekitchen.com/walnut-filled-persian-pastry-qottab/
+ok  Base is Ahead of Thyme (1/3 cup oil, 1/3 cup yogurt, 2 yolks, 1 1/3 cups flour, 1 tsp baking powder, 1/4 cup icing sugar; filling 1/2 cup walnuts, 1/4 cup almonds, 1/4 cup sugar, 1/4 tsp cardamom, 1/2 tsp cinnamon; keeps 5 days, freezes 3 months). Unicorns in the Kitchen has 1 1/2 cups flour, 1/2 cup yogurt, 1/2 cup melted butter and a walnut filling with rose water, and rolls the pastries in powdered sugar
+fix  Baked instead of fried, which both sources allow: 175°C (350°F) for 15 to 20 minutes turning halfway (Unicorns says 15 to 18, Ahead of Thyme says 15 to 20). Dough rolled 3 mm (Unicorns, 1/8 in) rather than the 1.5 mm for frying, with 1 teaspoon of filling (Unicorns 1/2 to 1, Ahead of Thyme 1 1/2); rest of 1 hour in the fridge (Unicorns) instead of 2 hours at room temperature. Yield 30 is Unicorns' count; Ahead of Thyme says 24
+
+# portokalopita-greek-orange-phyllo-cake
+src The Mediterranean Dish | https://www.themediterraneandish.com/portokalopita-greek-orange-cake/
+src Supergolden Bakes | https://www.supergoldenbakes.com/?p=57752
+ok  Base is The Mediterranean Dish (450 g phyllo dried in the oven, 5 eggs, 3/4 cup sugar, 1 tbsp baking powder, 1 cup olive oil, 1 cup yogurt, zest of 2 oranges, 1 1/4 cups orange juice, honey-orange syrup, 12 pieces, keeps 5 days). Supergolden Bakes uses 450 g phyllo, 4 eggs, 1 cup sugar, 1 cup oil, 1 cup Greek yogurt, 3 tsp baking powder plus 1 tsp baking soda, bakes 40 to 50 minutes at 180°C and gets 16 squares
+ok  Bake 45 to 50 minutes (The Mediterranean Dish 45 to 60, Supergolden 40 to 50) until a skewer comes out clean; syrup poured cold onto the hot cake as both do. Phyllo dried at 180°C like the base (Supergolden dries it at 90°C, or air-dries it). Not frozen because The Mediterranean Dish advises against it while Supergolden says it freezes
+
+# makrout-algerian-date-filled-semolina-cookies
+src Gateau et Cuisine Rachida | https://gateauetcuisinerachida.com/en/wprm_print/makrouts-semolina-date-and-honey-cookies
+src Eat Healthy 365 | https://eathealthy365.com/authentic-algerian-makrout/
+ok  Dough follows Gateau et Cuisine Rachida scaled to half (semolina 2 parts coarse to 1 fine, fat one third of the semolina weight, equal parts water and orange blossom water, rubbed in then rested, never kneaded, 175°C oil, dipped in warm honey, keeps about 2 weeks at room temperature, freezes). Eat Healthy 365 uses 3 cups semolina to 1 cup ghee and 1/2 cup each orange blossom water and water, fries 4 to 6 minutes at 175°C (350°F) and gets 30 pieces
+fix  Scaled quantities down from Gateau's 50 cookies to about 30 and set the ghee at 190 g and the liquid at 1/3 cup each, between the two sources. Rest is 1 hour (Eat Healthy 365: 30 minutes or more, Gateau: overnight). Date filling is 200 g (Gateau 350 g for 50, Eat Healthy 365 250 g for 30). Honey is 500 g rather than Gateau's 1.5 kg because only a coating is needed. Left out the optional sesame seeds and cloves. Orange blossom water is not alcohol
+
+# chebakia-moroccan-sesame-honey-cookies
+src Amira's Pantry | https://amiraspantry.com/wprm_print/chebakia-moroccan-sesame-cookie
+src Hilda's Kitchen Blog | https://hildaskitchenblog.com/wprm_print/30089
+ok  Base is Amira's Pantry (2 cups flour, 1/4 cup toasted ground sesame, 1/4 cup almond meal, 1/2 tsp baking powder, 1/2 tsp each anise, fennel and cinnamon, 1/4 cup butter, 1 tbsp olive oil, 3 tbsp oil, 1 yolk, 2 tsp vinegar, 1 tbsp orange blossom water with saffron, 10 minute rest, fry then dip in 1 to 1 1/2 cups honey, drain 2 to 4 hours, 34 cookies). Hilda's Kitchen uses the same 2 cups flour, 1/4 cup butter, 1 tbsp orange blossom water and vinegar with ground sesame, egg and a sugar-honey syrup, fries at 175°C and gets 30
+fix  Amira's Pantry gives only "medium heat" for frying, so I used 175°C (350°F), the temperature Hilda's Kitchen gives. Honey set at 1 1/2 cups (top of Amira's range). Ground almonds are optional in the source; I kept them. Shape follows Amira's strip method, simplified; I trimmed the rectangle to 16 cm wide to get about 8 strips per piece (the source gives only the 42 to 45 cm length and 2 cm strips), unsure of the exact width. Yield 32, between 34 and 30. Orange blossom water is not alcohol; I did not use Hilda's anise extract, which may contain alcohol
+
+# kunafa-cheese-and-shredded-phyllo-pastry
+src Amira's Pantry | https://amiraspantry.com/knafeh/
+src Unicorns in the Kitchen | https://www.unicornsinthekitchen.com/kunafa-recipe
+ok  Base is Amira's Pantry (1 lb kataifi pulsed in a processor, ghee rubbed in, cornstarch milk filling plus sweet cheese, 175°C (350°F), about 30 minutes then moved up 10 to 15 minutes, syrup poured cold on hot kunafa, 10 minute rest, inverted). Unicorns in the Kitchen uses 1 lb kataifi, 3/4 cup butter and only mozzarella, bakes 30 to 35 minutes at 175°C and pours the syrup over the hot pastry
+fix  Syrup is 1 1/2 cups sugar to 1 cup water, between Amira's 2 cups to 1 1/4 cups (with honey) and Unicorns' 1 1/2 cups to 3/4 cup. Butter is 3/4 cup (Unicorns) against Amira's 1 cup ghee. Cornstarch 3 tbsp for the pudding (Amira's 3 to 4 tbsp, 4 if no cheese) and 225 g mozzarella (Amira's 8 oz sweet cheese) since the filling is milk pudding and cheese, not Unicorns' mozzarella only. Serves 12 (Amira 15, Unicorns 12); unsure about keeping time (3 days is my estimate; sources only give the syrup and filling shelf lives)
