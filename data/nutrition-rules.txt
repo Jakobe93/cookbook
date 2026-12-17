@@ -298,7 +298,7 @@ red onion|yellow onion|white onion|sweet onion|^onion|pearl onion|cipollini | 24
 shallot | 2326 | each=30
 leek | 2396
 garlic | 2394 | each=45
-yukon gold|russet|baby potato|baby gold potato|gold potato|red potato|new potato|fingerling|yellow-fleshed potato|yellow potato|^potato|hash brown|tater tot|frozen fry|fries | 2505
+yukon gold|lotus root|russet|baby potato|baby gold potato|gold potato|red potato|new potato|fingerling|yellow-fleshed potato|yellow potato|^potato|hash brown|tater tot|frozen fry|fries | 2505
 sweet potato|yam | 2240
 cherry tomato|grape tomato | 2460 | each=17
 plum tomato|roma tomato|^tomato$|^tomatoes|ripe tomato|heirloom tomato|beefsteak | 2460 | each=120
@@ -344,7 +344,7 @@ corn on the cob|corn kernel|^corn$|sweet corn|frozen corn|whole kernel corn|cann
 asparagus | 1990
 beet | 2500
 parsnip | 2406
-rutabaga|turnip | 2444 | each=600
+rutabaga|turnip|celeriac|celery root | 2444 | each=600
 radish|daikon | 2196
 portobello | 4973 | each=80
 mushroom|cremini|shiitake|oyster mushroom|enoki|chanterelle|porcini|morel | 4974 | each=18

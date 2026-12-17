@@ -1,0 +1,32 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+churro-popcorn | keeps 3
+
+maple-pecan-popcorn | keeps 5
+
+chocolate-chip-scones | keeps 3 ; freezes ; window 1-24h @3-4: Shape, brush and chill the wedges, covered, ahead
+
+pumpkin-scones | keeps 2 ; freezes
+
+peanut-butter-granola-clusters | keeps 14
+
+pumpkin-snack-cake | keeps 4 ; freezes
+
+cherry-almond-fruit-and-nut-bars | keeps 7 ; freezes 3 ; window 1-72h @1-4: Make the bars and chill
+
+pumpkin-spice-granola | keeps 14 ; freezes 3
+
+roasted-grape-and-brie-crostini | keeps 1
+
+oven-dried-pineapple-rings | keeps 14 ; freezes 3 ; ahead 2 @1-4: Dry the rings a day or two before you need them
+
+lotus-root-chips-renkon-chips | keeps 1
+
+mucver-turkish-zucchini-fritters | keeps 2 ; freezes 1
+
+palak-pakora-indian-spinach-fritters | keeps 1
+
+endive-cups-with-goat-cheese-pear-and-walnuts | keeps 0
+
+baked-rutabaga-fries | keeps 3
+
+baked-celeriac-fries | keeps 2
