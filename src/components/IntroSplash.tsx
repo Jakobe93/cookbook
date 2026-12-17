@@ -9,10 +9,13 @@
 // with that script: everything is in its 1024-unit icon space.
 import * as SplashScreen from 'expo-splash-screen';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { AccessibilityInfo, Animated, Easing, Image, Pressable, StyleSheet } from 'react-native';
+import { AccessibilityInfo, Animated, Easing, Image, Pressable, StyleSheet, useWindowDimensions } from 'react-native';
+import Svg, { Defs, RadialGradient, Rect, Stop } from 'react-native-svg';
 
 const NAVY = '#141A20';
 const CYAN = '#34C9E8';
+const GLOW_IN = '#242E3A'; // lighter slate behind the logo,
+const GLOW_OUT = '#0C1014'; // falling to deeper navy at the edges
 const SIZE = 300; // dp
 const k = SIZE / 1024;
 
@@ -48,6 +51,7 @@ export function IntroSplash({ reduceMotion, exit, onDone }: Props) {
   const [loaded, setLoaded] = useState(0);
   const [skipping, setSkipping] = useState(false);
   const started = useRef(false);
+  const { width, height } = useWindowDimensions();
 
   const finish = (ms: number) => {
     setSkipping(true);
@@ -132,6 +136,18 @@ export function IntroSplash({ reduceMotion, exit, onDone }: Props) {
 
   return (
     <Animated.View style={[StyleSheet.absoluteFill, styles.wrap, { opacity: s.navy }]} pointerEvents={skipping ? 'none' : 'auto'}>
+      {/* The glow fades in with the logo over the flat navy of the native splash. */}
+      <Animated.View style={[StyleSheet.absoluteFill, { opacity: enter }]} pointerEvents="none">
+        <Svg width={width} height={height}>
+          <Defs>
+            <RadialGradient id="glow" cx={width / 2} cy={height / 2} rx={width * 0.75} ry={width * 0.94} gradientUnits="userSpaceOnUse">
+              <Stop offset="0" stopColor={GLOW_IN} />
+              <Stop offset="1" stopColor={GLOW_OUT} />
+            </RadialGradient>
+          </Defs>
+          <Rect width={width} height={height} fill="url(#glow)" />
+        </Svg>
+      </Animated.View>
       <Pressable style={StyleSheet.absoluteFill} onPress={() => !skipping && finish(350)} accessibilityLabel="Skip intro" />
       <Animated.View
         style={[styles.box, { opacity: s.logoOpacity, transform: [{ translateY: s.logoLift }, { scale: s.logoScale }] }]}
