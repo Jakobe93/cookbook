@@ -173,3 +173,158 @@ src Amira's Pantry | https://amiraspantry.com/knafeh/
 src Unicorns in the Kitchen | https://www.unicornsinthekitchen.com/kunafa-recipe
 ok  Base is Amira's Pantry (1 lb kataifi pulsed in a processor, ghee rubbed in, cornstarch milk filling plus sweet cheese, 175°C (350°F), about 30 minutes then moved up 10 to 15 minutes, syrup poured cold on hot kunafa, 10 minute rest, inverted). Unicorns in the Kitchen uses 1 lb kataifi, 3/4 cup butter and only mozzarella, bakes 30 to 35 minutes at 175°C and pours the syrup over the hot pastry
 fix  Syrup is 1 1/2 cups sugar to 1 cup water, between Amira's 2 cups to 1 1/4 cups (with honey) and Unicorns' 1 1/2 cups to 3/4 cup. Butter is 3/4 cup (Unicorns) against Amira's 1 cup ghee. Cornstarch 3 tbsp for the pudding (Amira's 3 to 4 tbsp, 4 if no cheese) and 225 g mozzarella (Amira's 8 oz sweet cheese) since the filling is milk pudding and cheese, not Unicorns' mozzarella only. Serves 12 (Amira 15, Unicorns 12); unsure about keeping time (3 days is my estimate; sources only give the syrup and filling shelf lives)
+
+# blackberry-crumble-bars
+src The Domestic Rebel | https://thedomesticrebel.com/2021/02/22/best-blackberry-crumble-bars/
+src Dinner, then Dessert | https://dinnerthendessert.com/blackberry-crumb-bars/
+ok  The Domestic Rebel (base) uses a 9x13 pan, 375°F, 3 cups flour, 1 cup butter, 1 egg, 1 cup sugar in the dough, 4-5 cups blackberries, 1/2 cup sugar, 3 Tbsp cornstarch, lime juice and zest, 38-45 min; I used 4 cups of berries
+ok  Dinner, then Dessert is exactly half the size (8x8 pan, 1 1/2 cups flour, 1/2 cup butter, 2 cups berries, 1/2 cup sugar in the dough plus 1/4 cup in the filling, 375°F, 40-45 min) and uses lemon with 1 Tbsp cornstarch per 2 cups berries; ratios match mine, the 3 Tbsp cornstarch for 4 cups is the base's (a little more thickener than the second site, for juicy berries)
+
+# mango-crisp
+src Garlic & Zest | https://www.garlicandzest.com/mango-crisp/
+src Taste of Home | https://www.tasteofhome.com/recipes/mango-fruit-crisp/print/
+fix The Garlic & Zest recipe makes a full batch of topping (1 cup flour, 3/4 cup brown sugar, 8 Tbsp butter, 3/4 cup oats, 1/2 cup coconut) and says only about half is needed on the fruit, so the topping here is that half; the page's own dish is a 1-quart dish for 6 mangoes, which looks too small, so I used a 23 cm square dish (about 2.5 L)
+ok  Garlic & Zest (base): 6 mangoes, 1 tsp ginger, lime, 1/3 cup sugar, 2 Tbsp cornstarch, 375°F, 20-25 min; Taste of Home bakes a similar volume of fruit (3 mangoes + 4 peaches) in an 11x7 dish for 30-35 min with a thin flour/brown sugar/butter topping (1/2 cup flour, 1/3 cup sugar, 3 Tbsp butter), so I used 25-30 min as the middle
+
+# orange-bars
+src Self Proclaimed Foodie | https://selfproclaimedfoodie.com/orange-bars/
+src Crazy for Crust | https://www.crazyforcrust.com/orange-dream-bars/
+ok  Self Proclaimed Foodie (base): 1 cup butter, 2 cups flour + 1/2 cup sugar + 1/4 tsp salt + 1 tsp zest in the crust (20-25 min at 350°F); filling of 4 eggs, 1 1/2 cups sugar, 2/3 cup orange juice, 1/2 tsp zest, 1/4 cup + 1 Tbsp flour, 1/4 tsp baking powder, 25 min
+ok  Crazy for Crust has the same crust (18 min) and filling of 4 eggs, 1 1/2 cups sugar, 1/2 cup juice, 1/4 cup flour, 1/2 tsp baking powder, baked 20-23 min until it no longer jiggles; I kept the base's juice and flour amounts, took 20-22 min for the crust and 22-25 min for the filling, and said to bake until set (the egg filling is cooked through at 74°C)
+
+# spiced-pear-crumble-bars
+src The View from Great Island | https://theviewfromgreatisland.com/pear-crumble-bars
+src Blue Bowl | https://bluebowlrecipes.com/insanely-good-pear-crumble-bars/
+ok  The View from Great Island (base): 9-inch square pan, 350°F, 2 cups flour, 1/2 cup brown sugar, 1 cup butter, 1 tsp vanilla, 1/4 cup walnuts, 2 cups diced pear, about two-thirds of the dough as the base, 40-45 min; spices and amounts as printed
+ok  Blue Bowl uses the same 2 cups flour and 350°F with 11 Tbsp butter and 2/3 cup brown sugar, with sliced pears and a caramel layer, baking 10-12 min then 22-25 min; so its flour, butter and temperature agree with mine, and I did not add its caramel or pre-bake. Neither source thickens the pears, so I left the filling plain; unsure whether the bars are juicy with very ripe pears, which is why the recipe says firm pears
+
+# meyer-lemon-bars
+src Baking Sense | https://www.baking-sense.com/2021/03/11/meyer-lemon-bars/
+src Fresh April Flours | https://freshaprilflours.com/meyer-lemon-bars/
+ok  Baking Sense (base): 13x9 pan, crust of 2 cups flour, 1 cup sugar, 1/2 tsp salt, 1 cup (8 oz) butter baked 15-20 min at 375°F; filling of 1 1/4 cups sugar, 3 Tbsp flour, zest of 2 Meyer lemons, 1/4 tsp salt, 4 eggs, 1 cup juice at 325°F for about 20 min until set
+ok  Fresh April Flours is a smaller pan (8x8 or 9x9, 16 bars) with a heavier, sweeter filling (4 eggs, 2 1/4 cups sugar, 3/4 cup juice, 3/4 cup flour) baked at 350°F for 42-48 min, so I did not follow its filling ratios; it agrees on 4 eggs, a shortbread crust baked first and bars set with a slight jiggle (it quotes 77°C, above the 74°C safe point), and it suggests 2 parts lemon to 1 part orange when Meyer lemons are not available, which I used for the substitute
+
+# lemon-blueberry-cookies
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/lemon-blueberry-cookies/
+src The Picky Eater | https://pickyeaterblog.com/lemon-blueberry-cookies/
+ok  Sally's Baking Addiction (base): 1 3/4 cups flour, 1 1/2 tsp cornstarch, 1/2 tsp baking soda, 1/2 cup butter, 3/4 cup sugar, 2 Tbsp lemon zest, 1 egg, 1 Tbsp lemon juice, chill at least 2 hours, 350°F for 11-13 min, 18-20 cookies; blueberry cream cheese frosting with 1/2 cup freeze-dried blueberries ground to about 2 Tbsp powder
+ok  The Picky Eater makes a plainer cookie (2 cups flour, 3/4 cup butter, 3/4 cup sugar, 2 Tbsp zest, 1 Tbsp juice, 1 egg, 1 cup fresh blueberries folded in) baked at 350°F for about 10 min; the dough amounts and temperature agree with mine, but it puts the blueberries in the dough rather than in a frosting, so it only checks the lemon dough (its butter is higher and it has baking powder instead of soda). Frosted cookies are stored in the fridge for 5 days, as Sally's says
+
+# strawberry-crumb-bars
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/lemon-strawberry-crumb-bars
+src Sugar Spun Run | https://sugarspunrun.com/strawberry-crumb-bars/
+ok  Sally's Baking Addiction (base): 9x13 pan, 350°F, 3 cups flour, 1 tsp baking powder, 1 cup butter, 1 egg + 1 yolk, 1 cup brown sugar, 4 cups strawberries, 1/3 cup sugar, 1 1/2 Tbsp cornstarch, lemon glaze, 45-50 min; 2 cups of crumb reserved for the top (I say about 2 cups, so the base layer is the rest)
+ok  Sugar Spun Run uses the same pan and 350°F with 3 1/4 cups flour, 1 cup butter, 1 yolk and 5 cups strawberries (cooked first with 1/2 cup sugar and 2 Tbsp cornstarch), baking 50-60 min and cooling 1-2 hours; I kept Sally's uncooked filling and 45-50 min, since the berries are not pre-cooked
+
+# apricot-oatmeal-cookies
+src Tutti Dolci | https://tutti-dolci.com/oatmeal-apricot-cookies/
+src Gimme Some Oven | https://www.gimmesomeoven.com/oatmeal-cookies-with-dried-apricots-and-white-chocolate/
+ok  Tutti Dolci (base): 3/4 cup flour, 1 cup rolled oats, 1/2 tsp baking soda, 1/4 cup butter, 3/4 cup brown sugar, 1 egg, 3/4 cup chopped dried apricots, 350°F for 11-12 min, 20-22 cookies, keeps 3 days
+ok  Gimme Some Oven is a bigger, richer version (1 1/2 cups each flour and oats, 1 cup butter, 1 1/4 cups sugar, 2 eggs, 1 1/2 cups apricots, white chocolate, cinnamon) baked at 350°F for 11-14 min; the temperature, bake time and apricot-to-dry ratio agree, but its butter is much higher, so I am unsure the base's small 1/4 cup of butter gives a chewy rather than dry cookie; keeps up to 1 week there, so I used 4 days
+
+# chocolate-orange-loaf-cake
+src Emma Duckworth Bakes | https://emmaduckworthbakes.com/wprm_print/chocolate-orange-loaf-cake
+src Food.com | https://www.food.com/recipe/chocolate-orange-loaf-cake-439000
+ok  Base is Emma Duckworth's loaf: 150 g sugar rubbed with the zest of 2 oranges, 2 eggs, 240 g Greek yogurt, 120 ml oil, 220 g flour, 45 g cocoa, 1 tsp baking powder, 180°C for 45-50 minutes in a 23 x 14 cm pan, and a ganache of 120 ml cream, 100 g dark chocolate and 1 tbsp butter
+ok  Food.com is a butter-based cocoa loaf (1 cup flour, 3 tbsp cocoa, 2 eggs, orange zest and juice, 163°C for about 45 minutes); it agrees on the cocoa-to-flour ratio, the orange zest amount and the moderate oven
+ok  Emma's orange-flavoured chocolate pieces are swapped for plain semi-sweet chocolate because orange chocolate is hard to find here, and the orange extract stays to keep the orange flavour
+
+# chocolate-cherry-cake
+src Veena Azmanov | https://veenaazmanov.com/moist-chocolate-cherry-cake-recipe/
+src Natasha's Kitchen | https://natashaskitchen.com/chocolate-cherry-cake-recipe/
+ok  Base is Veena Azmanov's cake: 190 g flour, 50 g cocoa, 1 1/2 tsp baking powder, 1/2 tsp baking soda, 200 g sugar, 120 ml oil, 240 ml buttermilk, 2 eggs, 200 g cherries and 90 g chips, baked at 175°C (350°F) for 40-45 minutes in a 9-inch pan
+ok  Natasha's Kitchen is a much richer sponge layer cake with cream cheese frosting, but it also bakes at 175°C (350°F) for 20-25 minutes per layer and pairs about 1/2 cup cocoa with 1 cup flour; our cocoa and bake temperature sit in line with it
+ok  Veena's optional 2 tbsp kirsch (and Natasha's 1/3 cup kirsch in the syrup) are left out because the cake works without alcohol
+
+# chocolate-olive-oil-cake
+src The Mediterranean Dish | https://www.themediterraneandish.com/chocolate-olive-oil-cake/
+src Mel's Kitchen Cafe | https://www.melskitchencafe.com/amazing-chocolate-olive-oil-cake/
+ok  Base is The Mediterranean Dish: 167 g flour, 1/2 tsp baking soda, 1 tsp kosher salt, 106 ml hot water, 42 g cocoa, 1/2 tsp cinnamon, 3 eggs, 193 ml olive oil, 1 cup sugar, 325°F for 35-40 minutes in a 9-inch pan, with a Greek yogurt whipped cream
+ok  Mel's Kitchen Cafe uses 1 1/4 cups flour, 2/3 cup cocoa in 1 cup boiling water, 1 tsp baking soda with 1 tsp vinegar, a 1/2 cup oil, 325°F for 40-45 minutes; same flour, oven temperature and oil-cake method, with a longer bake, so we use 40 minutes as the upper end of the base
+ok  Mel's 1 tsp baking soda is paired with vinegar and more cocoa, so the base's 1/2 tsp is kept
+
+# double-chocolate-banana-bread
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/double-chocolate-banana-bread
+src Natasha's Kitchen | https://natashaskitchen.com/chocolate-banana-bread/
+ok  Base is Sally's Baking Addiction: 1 1/4 cups flour, 1/2 cup cocoa, 1 tsp baking soda, 3/4 cup sugar, 1/2 cup butter, 2 eggs, 1/4 cup yogurt, 345 g mashed banana, 135 g chips plus 22 g on top, 175°C (350°F) for 60-65 minutes in a 9 x 5 pan
+ok  Natasha's Kitchen uses 1 cup flour, 1/3 cup cocoa, 1 tsp baking soda, 2/3 cup sugar, 1/2 cup butter, 2 eggs, about 1 3/4 cups mashed banana, 1 cup chips and bakes 55-65 minutes at 175°C (350°F); it agrees on temperature, time and the baking soda amount
+
+# chocolate-peanut-butter-pie
+src Rachel Cooks | https://www.rachelcooks.com/chocolate-peanut-butter-pie
+src CopyKat | https://copykat.com/chocolate-peanut-butter-pie/
+ok  Base is Rachel Cooks: 25 chocolate sandwich cookies and 6 tbsp butter, 8 oz cream cheese, 1 cup creamy peanut butter, 1 cup plus 3 tbsp icing sugar, 1 1/2 cups whipped cream, 6 oz chocolate melted into 3/4 cup cream, chilled at least 4 hours
+ok  CopyKat uses a baked graham crust, 8 oz cream cheese, 1 1/4 cups peanut butter, 1 cup cream, 6 oz chocolate with 1/2 cup cream and about an hour of chilling; it agrees on the cream cheese, peanut butter and chocolate amounts, and Rachel's longer 4-hour chill is kept so the ganache is firm enough to slice
+ok  Rachel's optional 10-minute bake of the crust is left out so the pie stays no-bake
+
+# chocolate-rice-pudding
+src Lynn's Kitchen Adventures | https://www.lynnskitchenadventures.com/chocolate-rice-pudding/
+src Baked Bree | https://bakedbree.com/chocolate-rice-pudding
+ok  Base is Lynn's Kitchen Adventures: 1 cup long-grain rice cooked in 2 cups water, 4 1/2 cups milk, 2/3 cup sugar, 2 tbsp cocoa, 1/2 cup chocolate chips, 1 tsp vanilla, simmered 45-50 minutes after the milk goes in
+ok  Baked Bree is a small stovetop batch (1 cup cooked rice, 2 tbsp sugar, 2 tsp cocoa, milk and cream, about 10 minutes); its cocoa works out to the same 2 tbsp for our 3 cups of cooked rice, and it also uses no eggs; it is much looser because it uses less rice per cup of liquid
+
+# chocolate-pecan-pie
+src Well Plated | https://www.wellplated.com/chocolate-pecan-pie/
+src The Recipe Critic | https://therecipecritic.com/chocolate-pecan-pie/
+ok  Base is Well Plated's maple version: 2 cups pecans, 6 tbsp butter, 3 eggs, 1 cup maple syrup, 1/2 cup brown sugar, 2 tbsp flour, blind-baked 9-inch crust, filling baked 40-50 minutes until set with a slight jiggle
+ok  The Recipe Critic uses 4 eggs, 1 cup corn syrup, 1 cup brown sugar, 1 cup chocolate and bakes 15 minutes at 190°C (375°F) then 35-40 at 175°C (350°F); we take its two-stage oven for a more even set
+ok  The sources disagree on chocolate: Well Plated uses 1/3 cup chips melted in, the Recipe Critic 1 cup scattered in; we use 1/2 cup melted in as a middle
+fix  Baked until the centre reads at least 74°C, Health Canada's temperature for egg dishes; Well Plated's own doneness mark is about 93°C (200°F), and the pie only needs to be set with a slight jiggle
+
+# mexican-chocolate-cookies
+src Hola Jalapeno | https://www.holajalapeno.com/mexican-chocolate-cookies-recipe/
+src Lil' Luna | https://lilluna.com/mexican-hot-chocolate-cookies/
+ok  Base is Hola Jalapeno: 8 tbsp butter, 1/2 cup each sugar and brown sugar, 1 egg, 2 tsp vanilla, 1 cup flour, 2/3 cup cocoa, 1 tsp cinnamon, 1/2 tsp nutmeg, 1/4 tsp cayenne, rolled in 1/2 cup turbinado sugar, chilled an hour, baked at 175°C (350°F) for 10-12 minutes
+ok  Lil' Luna's hot chocolate version uses 1/2 cup cocoa and 1/2 tsp cayenne with 2 1/4 cups flour, rolled in cinnamon sugar and baked 10-12 minutes at 190°C (375°F); it agrees on the bake time and the cinnamon-and-cayenne flavour
+fix  Baking soda lowered from 1 tsp to 3/4 tsp: Hola Jalapeno's 1 tsp is at the limit for only 1 cup of flour, and Lil' Luna uses 1 tsp for 2 1/4 cups
+
+# rava-kesari
+src Veg Recipes of India | https://www.vegrecipesofindia.com/rava-kesari-recipe/
+src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/rava-kesari/
+ok  Amounts follow Veg Recipes of India (1 cup fine rava, 6 tbsp ghee, 2 1/2 cups water, 3/4 to 1 cup sugar, saffron and cardamom; hot syrup poured into roasted rava); Indian Healthy Recipes uses the same 1 cup rava, 2 1/2 cups liquid, 5 tbsp ghee and 1 cup sugar, adding the sugar to cooked rava instead
+ok  I used 3/4 cup sugar (both allow 3/4 to 1 cup), left out the optional orange colour and camphor, and the serving count of 5 sits between the sources' 4 and 6
+
+# milk-peda
+src Veg Recipes of India | https://www.vegrecipesofindia.com/peda-recipe/
+src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/peda-doodh-peda-recipe/
+ok  Follows Veg Recipes of India (200 g khoya, 1/2 cup sugar, 1/2 tsp cardamom, 2-3 tbsp milk, about 12 pedas); Indian Healthy Recipes's mawa version uses 180-200 g mawa with condensed milk instead of sugar, cooked until it turns into a mass, then shaped the same way
+ok  Neither page gives a cook time per step, so the 10 minutes is my estimate from "about 15 minutes overall" on Veg Recipes of India; the sources say the pedas are done when the mixture holds together and leaves the pan
+
+# sandesh
+src Tarla Dalal | https://tarladalal.com/Sandesh-2008r
+src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/sandesh/
+ok  Follows Tarla Dalal (6 cups milk, 2 tbsp vinegar, 1 tbsp cornflour, 1/4 cup powdered sugar, 12 pieces, 2 minutes cooking); Indian Healthy Recipes uses 3.5 cups milk for 1/2 cup chenna with 2 1/2 tbsp sugar, cooked 4-5 minutes, chilled 2 hours, which is a similar sugar-to-chenna ratio
+ok  Cardamom is 1/8 tsp in Tarla Dalal and 1/4 tsp per half cup of chenna in Indian Healthy Recipes, so I used 1/4 tsp; chill is 30 minutes (Tarla Dalal 15 minutes, Indian Healthy Recipes 2 hours). I left out the rose petals
+ok  The vinegar is added to simmering milk as Tarla Dalal says, and curds are rinsed since vinegar was used (Indian Healthy Recipes rinses only for lemon juice)
+
+# semiya-payasam
+src Veg Recipes of India | https://www.vegrecipesofindia.com/semiya-payasam-recipe/
+src Whisk Affair | https://www.whiskaffair.com/semiya-payasam-recipe/
+ok  Method and ghee, nuts, raisins and cardamom follow Veg Recipes of India (1 cup vermicelli, 3 1/2 cups milk, 4 tbsp sugar); Whisk Affair uses 1/2 cup (75 g) vermicelli, 4 cups milk and 1/4 cup sugar and adds 1 cup of water
+ok  I used 3/4 cup vermicelli and 4 cups milk (between the two) and no extra water; the Whisk Affair card says 4 cups milk but its method text says 1 litre, which agrees
+
+# malpua
+src Veg Recipes of India | https://www.vegrecipesofindia.com/malpua-recipe-malpua-rabdi/
+src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/easy-malpua-recipe/
+ok  Batter follows Veg Recipes of India (1 cup flour, 1 tsp fennel, 3 pinches baking soda, 3 tbsp milk powder or khoya, 3 tbsp curd, 4 tbsp ghee, 30-40 minute rest, syrup of 1/2 cup sugar to 1/4 cup water, 2-3 tbsp batter per malpua); Indian Healthy Recipes uses 1 1/4 cups flour and 1 1/2 cups milk for a thinner batter, 16 malpua, and 2 tsp lemon juice in the syrup
+ok  I used milk powder in place of khoya and 3/4 cup water so the batter is between the two sources, 1 tsp lemon juice, and left out the optional rabdi
+fix Neither source gives a ghee or syrup temperature (only "low to medium heat" and "one-string"); I added about 160°C (320°F) for the ghee and about 105°C (220°F) for the syrup, and the hot-fat warning
+
+# kokis
+src Hungry Lankan | https://www.hungrylankan.com/recipes/sri-lankan-kokis/
+src Travel Food Atlas | https://travelfoodatlas.com/sri-lankan-kokis-recipe
+ok  Follows Hungry Lankan (200 g rice flour, 30 g all-purpose flour, 2 cups coconut milk, 1 tsp salt, 1/4 tsp sugar, 1/2 tsp turmeric, 1/4 cup water, oil at 160-175°C); Travel Food Atlas uses 2 cups rice flour, 1 cup thick coconut milk and 1 egg, oil 175°C, and a 20-30 second mould preheat
+ok  I used 170°C, between the sources' ranges, and left out Travel Food Atlas's egg so the batter is vegan; both sources make about 20
+ok  The 20-piece yield is from both pages' 20 servings (one kokis each); my 20-30 minute fry time is an estimate, since neither gives a total fry time
+
+# double-ka-meetha
+src Veg Recipes of India | https://www.vegrecipesofindia.com/double-ka-meetha-recipe
+src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/double-ka-meetha/
+ok  Method follows Veg Recipes of India (3 slices bread to 1/2 cup condensed milk and 1 1/2 cups milk, ghee-toasted bread, nuts fried in 1 tsp ghee, rose water); I doubled the bread and used 2 1/2 cups of liquid in total for 6 slices because Indian Healthy Recipes uses about 3/4 cup evaporated milk plus syrup for 4 slices, a drier result
+ok  Cardamom is 3/4 tsp in Veg Recipes of India and 1/4 tsp in Indian Healthy Recipes, so I used 1/2 tsp; the bread is fried in ghee until crisp as both say, though Indian Healthy Recipes air-dries it first
+
+# sri-lankan-love-cake
+src Great British Chefs | https://www.greatbritishchefs.com/recipes/love-cake-recipe
+src Travel Food Atlas | https://travelfoodatlas.com/sri-lankan-love-cake-recipe
+ok  Method and flavourings follow Great British Chefs (150 g butter, 350 g sugar, 6 eggs, 3 tbsp honey, 2 tbsp rose water, 250 g semolina, 200 g cashews, 20 x 30 cm pan, 150°C for 1 hour); Travel Food Atlas uses 250 g butter, 150 g sugar, 150 g semolina, 200 g cashews, 160°C for 35-45 minutes
+ok  The two sources differ a lot on butter, sugar and semolina, so I used the middle (200 g butter, 250 g sugar, 200 g semolina), 155°C, and about 50 minutes; I cut 16 fingers as Travel Food Atlas does and left out the glace cherries, ginger and vanilla (vanilla extract contains alcohol and the cake works without it)
+fix Set the doneness at 74°C in the centre for the egg batter, Health Canada's temperature for egg dishes, since neither source gives one

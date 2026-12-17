@@ -32,3 +32,54 @@ src Food Network | https://www.foodnetwork.com/recipes/sunny-anderson/sunnys-ham
 src Melissa's Southern Style Kitchen | https://www.melissassouthernstylekitchen.com/ham-stuffed-cream-biscuits-with-honey-dijon-butter/
 fix Sunny Anderson uses 2 cups self-rising flour; self-rising flour is hard to find in Canada, so I used 2 cups all-purpose flour plus 1 tbsp baking powder and 1/2 tsp salt. I divided her 8 biscuits into 12 smaller ones for snack size, so the bake is 18 to 22 minutes at her 200°C (400°F) rather than 20 to 25; that time is my estimate.
 ok  Base is Sunny Anderson (1 cup buttermilk, 1/3 cup cheddar-jack, 3 tbsp frozen butter, 3 slices ham; honey Dijon butter of 8 tbsp butter, 2 tbsp honey, 1 tbsp whole-grain Dijon). Melissa's Southern Style Kitchen bakes 2 1/2 inch biscuits at 230°C (450°F) for 12 minutes and mixes honey and Dijon into butter the same way.
+
+# mini-beef-chimichangas
+src Taste of Home | https://www.tasteofhome.com/recipes/mini-chimichangas
+src Cupcake Diaries | https://www.cupcakediariesblog.com/mini-shredded-beef-chimichangas/
+ok  Base follows Taste of Home: 1 lb ground beef, 1 onion, 1 envelope taco seasoning (about 3 tbsp), 3/4 cup water, 3 cups Jack, 1 cup sour cream, 4 oz green chiles, 14 egg roll wrappers at 1/3 cup each, fried at 190°C (375°F) about 1 1/2 minutes a side. Cupcake Diaries also uses egg roll wrappers with cheese and green chile sauce, fried 1 minute a side in shallow oil (no temperature given).
+fix Sealed the wrappers with water instead of the raw egg white Taste of Home uses, and gave beef 71°C (Health Canada's ground meat temperature) since neither source gives one.
+
+# crispy-chicken-flautas
+src I Heart Naptime | https://www.iheartnaptime.net/chicken-flautas
+src The Forked Spoon | https://theforkedspoon.com/chicken-flautas/
+ok  Base follows I Heart Naptime: 3 cups shredded chicken, 1 cup Jack, 1/2 cup salsa, 1/4 cup sour cream, 4 oz green chiles, 1 tsp chili seasoning, 12 six-inch tortillas at 3 tbsp each, oven at 95°C (200°F) to keep warm.
+ok  Oil temperature: I Heart Naptime fries at 190°C (375°F) for 2 to 4 minutes, The Forked Spoon at 180°C (350°F) for 3 to 4 minutes; I used 180°C (350°F) and 3 to 4 minutes so the filling heats through without over-browning.
+fix Added that the chicken must be cooked to 74°C before it goes in the filling, since the flautas are only fried briefly.
+
+# jalapeno-cheddar-bread
+src Taste of Home | https://www.tasteofhome.com/recipes/jalapeno-cheese-bread
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/jalapeno-cheddar-bread-recipe
+ok  Base is Taste of Home's two-loaf recipe halved to one loaf: 1 packet yeast, 1 cup warm water, 1/4 cup sugar, 2 tbsp oil, 3 to 3 1/2 cups flour, 2 cups cheddar, 1/2 cup jalapeños, one rise about 1 hour, a second rise about 40 minutes in the pan, 175°C (350°F) for 30 to 35 minutes. King Arthur also uses about 60 to 64% water to flour and cheddar plus jalapeño mixed into the dough.
+fix Salt raised from Taste of Home's 1/2 tsp for the whole recipe to 3/4 tsp for the half batch: King Arthur's salt is about 2.2% of the flour weight, and 1/4 tsp would be far too low. Chopped fresh jalapeño replaces King Arthur's pickled jalapeños to keep Taste of Home's method.
+
+# chili-lime-pepitas
+src Minimalist Baker | https://minimalistbaker.com/chili-lime-roasted-pepitas-5-ingredients/
+src Grit | https://www.grit.com/food/recipes/lime-and-chili-pumpkin-seeds/
+ok  Base follows Minimalist Baker: 1 cup pepitas, 1 1/2 tbsp lime juice, 1 1/2 tsp maple syrup, 2 tsp chili powder, 1/4 tsp salt, optional cayenne, 150°C (300°F), stirring halfway.
+ok  Bake time: Minimalist Baker says 7 to 12 minutes, Grit says 20 minutes (with 3 tbsp lime juice and oil, so wetter); I used 12 to 15 minutes, the middle, until browned and dry.
+
+# southwestern-egg-rolls
+src Dinner at the Zoo | https://www.dinneratthezoo.com/southwestern-egg-rolls
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/southwest-egg-rolls/
+ok  Base is Dinner at the Zoo halved (10 of its 21 wrappers): peppers, corn, beans, green onion, jalapeño, spinach, Jack and chicken in the same ratios, 2 tsp chili powder per full batch, avocado ranch sauce, fried at 180°C (350°F).
+ok  Tastes Better From Scratch uses the same black bean, corn, pepper, chicken and cheese filling with 1/3 cup per wrapper and also deep fries at 180°C (350°F); it browns in about 90 seconds, Dinner at the Zoo says 3 to 4 minutes per side, so I used 2 to 3 minutes per side, until golden.
+fix Added that the chicken must be fully cooked to 74°C beforehand, since neither source says so.
+
+# baked-taco-meatballs
+src Dinner Then Dessert | https://dinnerthendessert.com/taco-meatballs/
+src Food Network Kitchen | https://www.foodnetwork.com/fnk/recipes/taco-meatballs-7997755
+ok  Base is Dinner Then Dessert halved: 1 packet-size (3 tbsp) taco seasoning, 1 tbsp tomato paste, 2 tbsp green chiles, 1 egg, 3/8 cup crumbs rounded to 6 tbsp, cilantro, 1 lb beef, 1-inch balls, 200°C (400°F). It bakes 20 to 22 minutes; Food Network bakes larger 1-ounce meatballs at 190°C (375°F) for 18 to 20 minutes, same tomato paste and egg ratios, so I used 18 to 20 minutes.
+fix Added 71°C, Health Canada's ground beef temperature; neither source gives an internal temperature.
+
+# chicken-tinga-tostadas
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/tostadas-de-tinga/
+src The Daring Gourmet | https://www.daringgourmet.com/chicken-tostadas
+ok  Base is Chili Pepper Madness halved (1 lb thighs for 6 tostadas): onion, jalapeño, garlic, tomato sauce blended with chipotles in adobo, oregano and cumin, simmered about 30 minutes, tostadas spread with refried beans. I used 2 chipotles for the half batch (the original calls for half a 7 oz can, which is milder to taste).
+ok  The Daring Gourmet also blends tomatoes with 3 chipotles and finishes with refried beans, lime and crumbled cheese on shells, but simmers breasts for 90 minutes with chorizo; I kept the shorter simmer and added chicken thighs until 74°C.
+fix Gave the chicken 74°C (Health Canada, poultry); the simmer time is a guide, not the test. Keep the tinga (not assembled tostadas) in the fridge up to 4 days.
+
+# crispy-tlayuda-squares
+src Feasting at Home | https://www.feastingathome.com/tlayudas-de-oaxaca/
+src Authentic Food Quest | https://authenticfoodquest.com/oaxaca-tlayudas-recipe/
+ok  Base is Feasting at Home's vegan tlayudas: 4 large tortillas toasted directly on the racks at 135°C (275°F) for about 20 minutes, a can of refried black beans loosened with 1/4 cup water and seasoned with salt and cumin, a lime-dressed cabbage slaw, cheese melted under the broiler.
+ok  Authentic Food Quest tops its tlayudas with bean paste and Oaxaca cheese (about 50 g per tlayuda; low-moisture mozzarella as a substitute) and chorizo, which I left out to keep this vegetarian; I used 150 g cheese across four tortillas. The slaw and avocado quantities are scaled down from Feasting at Home.

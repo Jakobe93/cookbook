@@ -74,7 +74,11 @@ export function loadNutrition(root) {
     return 1;
   };
   const fallbacks = new Map();
-  const eachGrams = (id, opt, name) => {
+  const eachGrams = (id, opt, name, orig = '') => {
+    // "small=" / "large=" / "xl=" on a rule weigh a sized item ("Small flour tortillas | 8").
+    if (opt.xl && /^extra[- ]large\b/i.test(orig)) return opt.xl;
+    if (opt.large && /^large\b/i.test(orig)) return opt.large;
+    if (opt.small && /^small\b/i.test(orig)) return opt.small;
     if (opt.each) return opt.each;
     const ms = measures.get(id) ?? [];
     if (/slice/.test(name)) return ms.find((x) => /^1 (medium |thin |regular )?slice/.test(x.m))?.g ?? 25;
@@ -114,7 +118,7 @@ export function loadNutrition(root) {
         // "Black beans (540 ml can) | 1": a can, weighed by its size (drained, for beans).
         // Also "Cake mix, 432 g box | 1" and "Pineapple, 540 ml can | 1".
         const can = /(\d+)\s*(ml|g)\s+(cans?|tins?|box(?:es)?|jars?|packages?|bags?|tubs?)\b/i.exec(ing.name);
-        g = ing.amount * (!rule.id ? 0 : can ? Number(can[1]) * (can[2].toLowerCase() === 'g' ? 1 : rule.opt.can ?? 0.9) : eachGrams(rule.id, rule.opt, b));
+        g = ing.amount * (!rule.id ? 0 : can ? Number(can[1]) * (can[2].toLowerCase() === 'g' ? 1 : rule.opt.can ?? 0.9) : eachGrams(rule.id, rule.opt, b, ing.name));
       }
       known += g;
       if (!rule.id) continue;

@@ -290,7 +290,8 @@ corn tortilla|taco shell|tostada | 3997 | each=25
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 mandarin pancake | 4049 | each=15
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
-flour tortilla|tortilla|wrap$ | 4049 | each=60
+burrito-size tortilla|burrito size tortilla | 4049 | each=72
+flour tortilla|tortilla|wrap$ | 4049 | each=60 small=32 large=72 xl=90
 puri shell|pani puri|golgappa|papdi | 4112 | each=4
 pita|lavash|flatbread | 3708 | each=60
 puri shell|pani puri|golgappa|papdi | 4112 | each=4

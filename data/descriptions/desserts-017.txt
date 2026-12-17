@@ -53,3 +53,51 @@ makrout-algerian-date-filled-semolina-cookies | Diamond-shaped semolina pastries
 chebakia-moroccan-sesame-honey-cookies | Crisp, flower-shaped Moroccan cookies spiced with anise and cinnamon, fried and glazed with honey and sesame. Traditional for Ramadan.
 
 kunafa-cheese-and-shredded-phyllo-pastry | A golden crunchy shredded-phyllo shell around a warm, stretchy cheese and milk-pudding filling, drenched in light syrup. Best eaten fresh.
+
+blackberry-crumble-bars | Buttery shortbread-style crust and crumble around a jammy layer of fresh blackberries with a bright hit of lime. Slices cleanly once cooled.
+
+mango-crisp | Sweet ripe mango tossed with lime and ginger under a crisp coconut-oat topping. A tropical twist on fruit crisp, lovely with vanilla ice cream.
+
+orange-bars | Buttery shortbread crust under a sunny, sweet-tart orange custard layer, like a lemon bar with a mellower citrus flavour. Dust with icing sugar just before serving.
+
+spiced-pear-crumble-bars | A tender, spiced shortbread base and walnut crumble sandwiching soft diced pear. Warm cloves, nutmeg and ginger make it taste like fall.
+
+meyer-lemon-bars | Sweet, floral Meyer lemon curd baked over a buttery shortbread crust. Gentler and more perfumed than regular lemon bars.
+
+lemon-blueberry-cookies | Soft, zesty lemon sugar cookies with a pale purple blueberry cream cheese frosting. Freeze-dried berries give big flavour without making the frosting runny.
+
+strawberry-crumb-bars | Brown sugar crumb crust and topping around fresh strawberries, finished with a tangy lemon glaze. Tastes like strawberry shortcake in bar form.
+
+apricot-oatmeal-cookies | Chewy oatmeal cookies studded with tangy dried apricots. A lighter, fruitier change from raisin oatmeal cookies.
+
+chocolate-orange-loaf-cake | A tender, deeply chocolatey yogurt loaf scented with fresh orange zest, topped with a glossy dark chocolate ganache. Keeps well in a tin, so it suits a make-ahead tea-time slice.
+
+chocolate-cherry-cake | A simple one-bowl chocolate cake dotted with juicy cherries and chocolate chips. It is moist and not too sweet, so it works with a dusting of icing sugar or a spoonful of whipped cream.
+
+chocolate-olive-oil-cake | A moist, fudgy chocolate cake made with olive oil instead of butter, with a faint hint of cinnamon and almond. A cloud of yogurt cream and fresh berries is all it needs.
+
+double-chocolate-banana-bread | A rich cocoa quick bread packed with mashed banana and melty chocolate chips. It slices neatly once cooled and tastes even better the next day.
+
+chocolate-peanut-butter-pie | A no-bake pie with a chocolate cookie crust, a fluffy peanut butter and cream cheese filling and a layer of dark chocolate ganache. Chill it well and it slices cleanly.
+
+chocolate-rice-pudding | A creamy stovetop rice pudding with cocoa and melted chocolate chips, made with plain pantry ingredients and no eggs. Good warm in a bowl or chilled for dessert the next day.
+
+chocolate-pecan-pie | A Southern pecan pie made with maple syrup and melted chocolate, so the filling is nutty, sticky and not too sweet. Serve with whipped cream or vanilla ice cream.
+
+mexican-chocolate-cookies | Soft chocolate cookies with a warm hint of cinnamon and nutmeg and a little cayenne kick, rolled in crunchy coarse sugar. The heat is mild and builds slowly.
+
+rava-kesari | Golden, saffron-scented semolina pudding cooked in ghee with cashews and raisins, a classic South Indian sweet. Serve warm in small portions.
+
+milk-peda | Soft, fudgy milk sweets from reduced milk solids, scented with cardamom and topped with pistachio. Khoya is sold frozen at Indian grocers.
+
+sandesh | Delicate Bengali sweet of fresh milk curds kneaded with sugar and cardamom, shaped into small saffron-and-pistachio discs. Eat chilled.
+
+semiya-payasam | Creamy South Indian milk pudding of ghee-roasted vermicelli, cardamom, cashews and raisins. Thickens as it cools, so loosen with a splash of milk.
+
+malpua | Crisp-edged, soft-centred fried pancakes flavoured with fennel and cardamom and dipped in sugar syrup. A festival sweet across North India, Pakistan and Bangladesh.
+
+kokis | Crisp, lacy fried rice-flour and coconut milk cookies shaped in a flower mould, served at Sinhala and Tamil New Year. Needs a kokis mould.
+
+double-ka-meetha | Hyderabadi bread pudding: ghee-fried bread soaked in saffron-cardamom milk and topped with nuts. It tastes even better after a night in the fridge.
+
+sri-lankan-love-cake | Dense, moist Sri Lankan semolina and cashew cake perfumed with rose water, cardamom, citrus zest and honey, cut into small fingers.

@@ -54,3 +54,51 @@ makrout-algerian-date-filled-semolina-cookies | keeps 14 ; freezes 3
 chebakia-moroccan-sesame-honey-cookies | keeps 14 ; freezes 3
 
 kunafa-cheese-and-shredded-phyllo-pastry | keeps 3
+
+blackberry-crumble-bars | keeps 4 ; freezes 3 ; window 2-24h @3-4: Bake and cool the bars
+
+mango-crisp | keeps 3 ; freezes 2
+
+orange-bars | keeps 5 ; freezes 2 ; window 2-48h @3-4: Bake and cool the bars
+
+spiced-pear-crumble-bars | keeps 3 ; freezes 3
+
+meyer-lemon-bars | keeps 5 ; freezes 3 ; window 2-48h @3-4: Bake and cool the bars
+
+lemon-blueberry-cookies | keeps 5 ; freezes 2 ; window 2-72h @1-2: Make the dough and chill
+
+strawberry-crumb-bars | keeps 5 ; freezes 3 ; window 3-24h @3-4: Bake and cool the bars
+
+apricot-oatmeal-cookies | keeps 4 ; freezes 3
+
+chocolate-orange-loaf-cake | keeps 4 ; freezes 2
+
+chocolate-cherry-cake | keeps 3 ; freezes 2
+
+chocolate-olive-oil-cake | keeps 3 ; freezes 2
+
+double-chocolate-banana-bread | keeps 4 ; freezes 3
+
+chocolate-peanut-butter-pie | keeps 4 ; freezes 1 ; window 4-48h @1-4: Make the pie and chill
+
+chocolate-rice-pudding | keeps 3
+
+chocolate-pecan-pie | keeps 4 ; freezes 2 ; ahead 1 @1-5: Bake the pie a day ahead and keep it covered in the fridge
+
+mexican-chocolate-cookies | keeps 4 ; freezes 3 ; window 1-24h @1-2: Make the dough and chill
+
+rava-kesari | keeps 3
+
+milk-peda | keeps 4 ; freezes
+
+sandesh | keeps 2 ; window 1-24h @3-4: Cook, shape and chill the sandesh
+
+semiya-payasam | keeps 3
+
+malpua | keeps 2
+
+kokis | keeps 5
+
+double-ka-meetha | keeps 2 ; window 2-24h @1-4: Make and chill
+
+sri-lankan-love-cake | keeps 5 ; freezes 3
