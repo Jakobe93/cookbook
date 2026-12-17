@@ -172,7 +172,7 @@ export default function PlanScreen() {
           <Card style={{ padding: 18, gap: 12 }}>
             <Text style={{ fontFamily: F.display, fontSize: 22, color: c.text }}>PLAN 7 DAYS IN ONE TAP</Text>
             <Body style={{ color: c.muted }}>
-              Mise picks {s.slots.map((x) => SLOT_LABEL[x].toLowerCase()).join(', ') || 'meals'} from your preferences, mixes up proteins, and favours recipes that share fresh ingredients so less goes to waste. Swap or lock anything after.
+              ReadyMade picks {s.slots.map((x) => SLOT_LABEL[x].toLowerCase()).join(', ') || 'meals'} from your preferences, mixes up proteins, and favours recipes that share fresh ingredients so less goes to waste. Swap or lock anything after.
             </Body>
             {s.useSales && area ? <Body style={{ fontSize: 14, color: c.muted }}>{`It also leans on what's on sale near ${area} this week${s.budget ? ` and keeps to your $${s.budget} budget` : ''}.`}</Body> : null}
             <Button label={loadingSales ? 'Checking this week\'s sales…' : 'Plan my week'} icon="calendar" onPress={make} disabled={!s.slots.length || loadingSales} />

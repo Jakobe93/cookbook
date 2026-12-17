@@ -115,7 +115,7 @@ function ReadyAt({ id }: { id: string }) {
   const late = start < Date.now();
   const remind = async () => {
     const ok = await remindStart(start, id, getDish(id)?.name ?? 'dinner').catch(() => false);
-    Alert.alert(ok ? 'Reminder set' : 'Notifications are off', ok ? `We'll remind you at ${hm(start)}.` : 'Turn on notifications for Mise in your phone settings.');
+    Alert.alert(ok ? 'Reminder set' : 'Notifications are off', ok ? `We'll remind you at ${hm(start)}.` : 'Turn on notifications for ReadyMade in your phone settings.');
   };
   return (
     <Card style={{ padding: 14, gap: 10 }}>
@@ -326,7 +326,7 @@ export default function RecipeScreen() {
             <RoundButton icon="chevron-left" label="Back" onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))} />
             <View style={{ flexDirection: 'row', gap: 8 }}>
               {full ? <RoundButton icon="calendar" label="Add to plan" onPress={() => setPlanOpen(true)} /> : null}
-              <RoundButton icon="share-2" label="Share" onPress={() => Share.share({ message: dish.source ? `${dish.name}: ${dish.source}` : `${dish.name} (${minutesLabel(dish.minutes)}, about ${money(dish.cost)} a serving), from Mise` }).catch(() => {})} />
+              <RoundButton icon="share-2" label="Share" onPress={() => Share.share({ message: dish.source ? `${dish.name}: ${dish.source}` : `${dish.name} (${minutesLabel(dish.minutes)}, about ${money(dish.cost)} a serving), from ReadyMade` }).catch(() => {})} />
               <RoundButton icon="bookmark" label={saved ? 'Remove from saved' : 'Save recipe'} onPress={toggleSave} color={saved ? c.accent : '#FFFFFF'} />
             </View>
           </View>

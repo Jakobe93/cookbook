@@ -1,4 +1,4 @@
-// Turns a recipe web page into a Mise recipe. Most recipe blogs embed a machine-readable copy
+// Turns a recipe web page into a ReadyMade recipe. Most recipe blogs embed a machine-readable copy
 // of the recipe (schema.org "Recipe" JSON-LD, the same data Google uses for recipe cards), so
 // this reads that instead of guessing from the page layout. Pure functions, no React Native.
 import type { Dish } from './library';
@@ -320,7 +320,7 @@ const NO_TEXT = /(^|\.)(instagram\.com|facebook\.com|fb\.watch|pinterest\.[a-z.]
 export const isYouTube = (host: string) => /(^|\.)(youtube\.com|youtu\.be)$/i.test(host);
 export const isTikTok = (host: string) => /(^|\.)tiktok\.com$/i.test(host);
 
-/** Links Mise can't read from: they need the user to copy the text or tap through. */
+/** Links ReadyMade can't read from: they need the user to copy the text or tap through. */
 export function unsupportedReason(url: string): string | null {
   const host = hostOf(url);
   if (!host) return 'That doesn\'t look like a web link.';

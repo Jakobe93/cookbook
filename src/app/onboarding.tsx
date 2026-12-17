@@ -81,7 +81,7 @@ export default function Onboarding() {
             <Label>Welcome</Label>
             <Title style={{ fontSize: 48, lineHeight: 46 }}>Let's set up your kitchen</Title>
             <Body>
-              A few quick questions so Mise suggests meals you'll actually cook. It takes under a minute, and you can change any answer later in Settings.
+              A few quick questions so ReadyMade suggests meals you'll actually cook. It takes under a minute, and you can change any answer later in Settings.
             </Body>
             <Body style={{ color: c.muted }}>{`${library.length.toLocaleString()} dishes ready to browse: meals, snacks, desserts, sides and drinks.`}</Body>
           </View>

@@ -92,7 +92,7 @@ export type RawOnline = { name?: string; current_price?: number | null; original
 
 const money = (n: number) => `$${n % 1 ? n.toFixed(2) : n.toFixed(0)}`;
 
-// Flyers near a postal code include restaurants, pharmacies, dollar and pet stores. Mise sticks to groceries.
+// Flyers near a postal code include restaurants, pharmacies, dollar and pet stores. ReadyMade sticks to groceries.
 export const NOT_GROCER = /pizza|subway|harvey'?s|mcdonald|tim horton|a&w|wendy|kfc|burger|starbucks|swiss chalet|boston pizza|dairy queen|popeyes|shoppers drug|rexall|pharmaprix|jean coutu|london drugs|guardian|uniprix|familiprix|dollarama|dollar tree|pet valu|petsmart|global pet|canadian tire|home depot|lowe'?s|rona|staples|best buy|the brick|leon'?s|sport chek|winners|marshalls|michaels/i;
 
 export function toDeals(term: string, flyer: RawFlyer[], online: RawOnline[]): Deal[] {

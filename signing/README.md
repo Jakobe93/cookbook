@@ -2,7 +2,7 @@
 
 Every APK is signed so Android knows updates come from the same developer.
 
-- `release.p12` is Mise's private release key, **locked with the `SIGNING_PASSWORD` repository secret**.
+- `release.p12` is ReadyMade's private release key, **locked with the `SIGNING_PASSWORD` repository secret**.
   It was created on GitHub's runner by the "Create signing key" workflow; it has never been unlocked anywhere else.
   Without the password the file is useless, so it is safe to keep here (and this repo is its backup).
 - `fingerprint.txt` is the key's public SHA-256 certificate fingerprint. Google's Android Developer Console

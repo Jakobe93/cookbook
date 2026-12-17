@@ -6,7 +6,7 @@ import { momentTitle, moments, type Job, type Routine } from './prep';
 
 const TAG = 'mise-grocery-day';
 
-// Cooking timers ring out loud even with Mise open; reminders stay quiet.
+// Cooking timers ring out loud even with ReadyMade open; reminders stay quiet.
 Notifications.setNotificationHandler({
   handleNotification: async (n) => {
     const timer = n.request.content.data?.tag === 'mise-timer';
@@ -36,7 +36,7 @@ export async function scheduleGroceryReminder(on: boolean, groceryDay: number, h
   // The evening before: plan the week. Grocery day morning: the list is ready.
   const before = (groceryDay + 6) % 7;
   await Notifications.scheduleNotificationAsync({
-    content: { title: 'Plan next week', body: `Tomorrow is ${WEEKDAYS[groceryDay]}. Open Mise to plan your meals.`, data: { tag: TAG, open: '/plan' } },
+    content: { title: 'Plan next week', body: `Tomorrow is ${WEEKDAYS[groceryDay]}. Open ReadyMade to plan your meals.`, data: { tag: TAG, open: '/plan' } },
     trigger: { type: Notifications.SchedulableTriggerInputTypes.WEEKLY, weekday: before + 1, hour: 19, minute: 0, channelId: 'reminders' },
   });
   await Notifications.scheduleNotificationAsync({

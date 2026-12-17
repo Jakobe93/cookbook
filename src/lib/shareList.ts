@@ -13,5 +13,5 @@ export function listText(list: ListItem[]) {
     if (!items.length) return '';
     return `${a.toUpperCase()}\n${items.map((i) => `☐ ${i.text}${i.deal ? ` (deal: ${i.deal})` : ''}`).join('\n')}`;
   }).filter(Boolean);
-  return `Grocery list (${left.length} ${left.length === 1 ? 'item' : 'items'})\n\n${parts.join('\n\n')}\n\nFrom Mise`;
+  return `Grocery list (${left.length} ${left.length === 1 ? 'item' : 'items'})\n\n${parts.join('\n\n')}\n\nFrom ReadyMade`;
 }

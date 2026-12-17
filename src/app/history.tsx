@@ -28,7 +28,7 @@ export default function History() {
       <Segmented<Tab> options={[{ id: 'cooked', label: 'Cooked' }, { id: 'loved', label: 'Loved' }, { id: 'not', label: 'Not for us' }]} value={tab} onChange={setTab} />
       <Body style={{ fontSize: 14, color: c.muted }}>
         {tab === 'cooked' ? 'Dishes you marked as cooked. The weekly plan holds these back for two weeks.'
-          : tab === 'loved' ? 'Loved dishes come up more often when Mise plans your week.'
+          : tab === 'loved' ? 'Loved dishes come up more often when ReadyMade plans your week.'
             : 'These never come up in your weekly plan. Open one to change your mind.'}
       </Body>
     </View>

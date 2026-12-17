@@ -76,7 +76,7 @@ export default function Settings() {
   const toggleDay = (key: 'workDays' | 'busyDays', i: number) => setRoutine({ [key]: rt[key].includes(i) ? rt[key].filter((x) => x !== i) : [...rt[key], i].sort() });
   const toggleNudges = async (on: boolean) => {
     if (on && !(await allowReminders().catch(() => false))) {
-      Alert.alert('Notifications are off', 'Turn on notifications for Mise in your phone settings to get get-ahead reminders.');
+      Alert.alert('Notifications are off', 'Turn on notifications for ReadyMade in your phone settings to get get-ahead reminders.');
       return;
     }
     setRoutine({ nudges: on });
@@ -84,7 +84,7 @@ export default function Settings() {
   const toggleSlot = (slot: Slot) => setPlan({ slots: ps.slots.includes(slot) ? ps.slots.filter((x) => x !== slot) : [...ps.slots, slot] });
   const toggleReminder = async (on: boolean) => {
     if (on && !(await allowReminders().catch(() => false))) {
-      Alert.alert('Notifications are off', 'Turn on notifications for Mise in your phone settings to get the grocery-day reminder.');
+      Alert.alert('Notifications are off', 'Turn on notifications for ReadyMade in your phone settings to get the grocery-day reminder.');
       return;
     }
     setPlan({ reminder: on });
@@ -119,7 +119,7 @@ export default function Settings() {
       const b = await pickBackup();
       if (!b) return;
       const when = b.made ? new Date(b.made).toLocaleString('en-CA', { dateStyle: 'medium', timeStyle: 'short' }) : 'an unknown date';
-      Alert.alert('Restore this backup?', `Made ${when}: ${b.summary}.\n\nEverything Mise has on this phone now is replaced by the backup.`, [
+      Alert.alert('Restore this backup?', `Made ${when}: ${b.summary}.\n\nEverything ReadyMade has on this phone now is replaced by the backup.`, [
         { text: 'Cancel', style: 'cancel' },
         { text: 'Restore', style: 'destructive', onPress: () => { restore(b.state); Alert.alert('Restored', 'Your recipes, plans and settings are back.'); } },
       ]);
@@ -136,7 +136,7 @@ export default function Settings() {
     <Screen>
       <ScrollView contentContainerStyle={{ padding: 20, paddingBottom: 40, gap: 22 }}>
         <View style={{ gap: 2 }}>
-          <Label>{`Mise ${currentVersion()} · build ${currentBuild()}`}</Label>
+          <Label>{`ReadyMade ${currentVersion()} · build ${currentBuild()}`}</Label>
           <Title>Settings</Title>
         </View>
 
@@ -334,18 +334,18 @@ export default function Settings() {
           <Row icon="upload" title={backingUp ? 'Making backup…' : 'Back up to a file'} detail="Saves everything (recipes, plans, list, pantry, notes) as one file. Keep it in Google Drive or email it to yourself." onPress={backingUp ? undefined : backup}
             right={backingUp ? <ActivityIndicator color={c.link} /> : undefined} />
           <Divider />
-          <Row icon="download" title="Restore from a backup" detail="Pick a Mise backup file to bring everything back, for example after reinstalling" onPress={restoreFrom} />
+          <Row icon="download" title="Restore from a backup" detail="Pick a ReadyMade backup file to bring everything back, for example after reinstalling" onPress={restoreFrom} />
           <Divider />
           <Row icon="trash" title="Clear grocery list" detail={`${state.list.length} items`} onPress={state.list.length ? () => confirm('Clear the grocery list?', 'Every item on your list will be removed.', 'Clear', () => update({ list: [] })) : undefined} />
           <Divider />
-          <Row icon="rotate-ccw" title="Reset Mise" detail="Erase everything on this phone: preferences, recipes, plans, list and notes" danger
-            onPress={() => confirm('Reset Mise?', 'This erases everything Mise keeps on this phone. It cannot be undone unless you have a backup file.', 'Reset', () => { reset(); router.replace('/onboarding'); })} />
+          <Row icon="rotate-ccw" title="Reset ReadyMade" detail="Erase everything on this phone: preferences, recipes, plans, list and notes" danger
+            onPress={() => confirm('Reset ReadyMade?', 'This erases everything ReadyMade keeps on this phone. It cannot be undone unless you have a backup file.', 'Reset', () => { reset(); router.replace('/onboarding'); })} />
         </Section>
 
         <Section title="About">
           <Row icon="book" title="Recipe library" detail={`${library.length.toLocaleString()} dishes: meals, snacks, desserts, sides and drinks`} />
           <Divider />
-          <Row icon="lock" title="Privacy" detail="Your preferences, plan, list, pantry, notes and saved recipes stay on this phone. Backups are files you save yourself. Mise only sends out the update check and, for prices, your postal code area and ingredient names." />
+          <Row icon="lock" title="Privacy" detail="Your preferences, plan, list, pantry, notes and saved recipes stay on this phone. Backups are files you save yourself. ReadyMade only sends out the update check and, for prices, your postal code area and ingredient names." />
           <Divider />
           <Row icon="tag" title="Prices" detail="Flyer prices from Flipp's flyer search; everyday prices from Walmart.ca. Per-serving costs on recipe cards are estimates." />
           <Divider />

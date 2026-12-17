@@ -88,14 +88,14 @@ function Shell({ fontsReady }: { fontsReady: boolean }) {
     return () => sub.remove();
   }, []);
 
-  // A link shared to Mise from Chrome (or any app) opens the importer with it.
+  // A link shared to ReadyMade from Chrome (or any app) opens the importer with it.
   const { hasShareIntent, shareIntent, resetShareIntent } = useShareIntentContext();
   useEffect(() => {
     if (!ready || !fontsReady || !hasShareIntent) return;
     const url = shareIntent.webUrl ?? shareIntent.text?.match(/https?:\/\/\S+/)?.[0];
     resetShareIntent();
     if (url) router.push({ pathname: '/import', params: { url, auto: '1' } });
-    else Alert.alert('No link found', 'Share a recipe page link to Mise (in Chrome: ⋮ → Share → Mise).');
+    else Alert.alert('No link found', 'Share a recipe page link to ReadyMade (in Chrome: ⋮ → Share → ReadyMade).');
   }, [ready, fontsReady, hasShareIntent, shareIntent, resetShareIntent]);
 
   if (!ready || !fontsReady) return null;

@@ -182,7 +182,7 @@ export default function CookMode() {
         {s.timerMin && lateWarning ? (
           <Pressable onPress={() => askExactAlarms().then((ok) => setLateWarning(!ok))} accessibilityRole="button">
             <Text style={{ fontFamily: F.body, fontSize: 13, lineHeight: 19, color: c.muted }}>
-              With Mise closed, Android may ring timers a little late. <Text style={{ color: c.link, fontFamily: F.bodySemi }}>Allow exact alarms</Text>
+              With ReadyMade closed, Android may ring timers a little late. <Text style={{ color: c.link, fontFamily: F.bodySemi }}>Allow exact alarms</Text>
             </Text>
           </Pressable>
         ) : null}

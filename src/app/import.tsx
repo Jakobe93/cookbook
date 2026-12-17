@@ -22,7 +22,7 @@ async function getPage(url: string, accept = 'text/html,application/xhtml+xml'):
   } finally {
     clearTimeout(timer);
   }
-  if (res.status === 403 || res.status === 429) throw new Error('That site blocked Mise from reading the page. Try another site for the same dish.');
+  if (res.status === 403 || res.status === 429) throw new Error('That site blocked ReadyMade from reading the page. Try another site for the same dish.');
   if (!res.ok) throw new Error(`That page didn't load (error ${res.status}).`);
   return { text: await res.text(), url: res.url || url };
 }
@@ -112,7 +112,7 @@ export default function ImportScreen() {
     router.replace({ pathname: '/recipe/[id]', params: { id: found.dish.id } });
   };
 
-  // Shared from another app (Chrome's Share → Mise): read the page straight away.
+  // Shared from another app (Chrome's Share → ReadyMade): read the page straight away.
   const sharedUrl = useRef('');
   useEffect(() => {
     if (params.auto === '1' && params.url && sharedUrl.current !== params.url) {
@@ -135,7 +135,7 @@ export default function ImportScreen() {
         <Card style={{ padding: 14, gap: 10 }}>
           {mode === 'link' ? (
             <>
-            <Body style={{ fontSize: 14, color: c.muted }}>Paste a link to a recipe page or a YouTube or TikTok video, or in Chrome or YouTube tap Share and pick Mise. Mise reads the recipe and saves a clean copy you can plan, shop and price like any other.</Body>
+            <Body style={{ fontSize: 14, color: c.muted }}>Paste a link to a recipe page or a YouTube or TikTok video, or in Chrome or YouTube tap Share and pick ReadyMade. ReadyMade reads the recipe and saves a clean copy you can plan, shop and price like any other.</Body>
             <View style={{ minHeight: 50, borderRadius: 12, backgroundColor: c.field, borderWidth: 1, borderColor: c.line, paddingHorizontal: 12, flexDirection: 'row', alignItems: 'center', gap: 10 }}>
               <Feather name="link" size={18} color={c.muted} />
               <TextInput

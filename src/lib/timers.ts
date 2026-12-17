@@ -1,5 +1,5 @@
 // Cook-mode timers. Each one is a local notification scheduled for the moment it ends,
-// so it rings even if the phone is locked or Mise is closed.
+// so it rings even if the phone is locked or ReadyMade is closed.
 import * as Notifications from 'expo-notifications';
 import { Platform } from 'react-native';
 import type { CookTimer } from './store';
@@ -21,7 +21,7 @@ async function ensureChannel() {
   channelReady = true;
 }
 
-/** False if notifications are off: the timer still counts down on screen, but can't ring when Mise is closed. */
+/** False if notifications are off: the timer still counts down on screen, but can't ring when ReadyMade is closed. */
 export async function canRing() {
   const now = await Notifications.getPermissionsAsync();
   if (now.granted) return true;

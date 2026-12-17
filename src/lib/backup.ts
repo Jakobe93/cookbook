@@ -16,7 +16,7 @@ export async function shareBackup(state: AppState) {
   file.create();
   await file.write(makeBackup(state));
   if (!(await Sharing.isAvailableAsync())) throw new Error("This phone can't share files.");
-  await Sharing.shareAsync(file.uri, { mimeType: 'application/json', dialogTitle: 'Save your Mise backup' });
+  await Sharing.shareAsync(file.uri, { mimeType: 'application/json', dialogTitle: 'Save your ReadyMade backup' });
 }
 
 /** Null if the user backed out of the picker. */

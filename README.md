@@ -1,4 +1,6 @@
-# Mise
+# ReadyMade
+
+*Made by you. Ready when you are.*
 
 A cookbook and grocery app: 1,000 meals plus snacks, desserts, sides and drinks, a grocery list
 that sorts itself by aisle, and price comparison across Thunder Bay stores.
@@ -83,7 +85,7 @@ Rules, adapted from the nxt-md guides, for everything we add:
   two nights running, spreads cuisines, and reuses fresh ingredients. "Add week to list" merges every recipe into one
   list scaled to the household; re-adding replaces the week's items instead of doubling them.
 - **Reminders** (`src/lib/reminders.ts`): optional weekly notifications, scheduled on the phone.
-- **Sales and budget** (`src/lib/sales.ts`): before planning, Mise checks ~40 common ingredients in flyers near the postal
+- **Sales and budget** (`src/lib/sales.ts`): before planning, ReadyMade checks ~40 common ingredients in flyers near the postal
   code; dishes using them score higher (each deal counts for two meals at most), and a weekly budget steers toward cheaper
   dishes. Each pick can carry a reason ("Chicken thighs on sale at No Frills"). Settings → Weekly plan.
 - **Store split** (`src/lib/storeSplit.ts`): the prices screen totals the list for the best single store and, when it saves at
@@ -110,7 +112,7 @@ Rules, adapted from the nxt-md guides, for everything we add:
   `{pork}`, `{duck}`, `{venison}` or `{fish}` (salmon and trout) where the temperature goes. In chef mode, a step whose
   temperature is below Health Canada's gets a one-line note with their number. Poultry, ground meat and other fish
   stay fixed at the safe temperature.
-- **Share to Mise**: Chrome's or YouTube's Share → Mise opens the importer with the link (expo-share-intent, Android only).
+- **Share to ReadyMade**: Chrome's or YouTube's Share → ReadyMade opens the importer with the link (expo-share-intent, Android only).
 - **Import** (`src/lib/importParse.ts`): recipe pages (JSON-LD), YouTube (the recipe link in the description, else the
   description itself), TikTok (the caption, via oEmbed), and pasted text (`parseRecipeText`).
 - **Backup** (`src/lib/backup.ts`, Settings → Your data): everything as one JSON file the user saves wherever they like;

@@ -32,9 +32,9 @@ export function readBackup(text: string): Backup {
   try {
     data = JSON.parse(text);
   } catch {
-    throw new Error("That file isn't a Mise backup (it couldn't be read).");
+    throw new Error("That file isn't a ReadyMade backup (it couldn't be read).");
   }
-  if (data?.kind !== KIND || typeof data.state !== 'object' || !data.state) throw new Error("That file isn't a Mise backup.");
+  if (data?.kind !== KIND || typeof data.state !== 'object' || !data.state) throw new Error("That file isn't a ReadyMade backup.");
   const s = data.state;
   const arrays = ['saved', 'list', 'plans', 'custom', 'pantry', 'cooked', 'stores', 'hiddenStores', 'freezer', 'prepDone', 'leftovers'];
   const objects = ['prefs', 'planSettings', 'ratings', 'notes', 'routine', 'doneness'];
