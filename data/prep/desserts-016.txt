@@ -48,3 +48,19 @@ jam-roly-poly | keeps 3 ; freezes 3
 ile-flottante-floating-island | keeps 1 ; window 4-24h @1-2: Make the custard and chill
 
 apple-charlotte | keeps 2 ; window 0-48h @1-2: Make the apple filling and refrigerate
+
+potato-chip-cookies | keeps 5 ; freezes 3
+
+cowboy-cookies | keeps 7 ; freezes 3 ; ahead 3 @1-2: Make the dough, cover and refrigerate
+
+peanut-butter-oatmeal-cookies | keeps 5 ; freezes 3
+
+maple-brown-sugar-cookies | keeps 5 ; freezes 3 ; window 2-72h @1-2: Make the dough and chill
+
+chocolate-coated-mint-cookies | keeps 7 ; freezes 3 ; window 1-48h @1-2: Make the dough and chill
+
+lime-meltaways | keeps 7 ; ahead 5 @1-2: Make the dough logs, wrap and refrigerate
+
+cornflake-coconut-cookies | keeps 5 ; freezes 3
+
+caramel-stuffed-chocolate-cookies | keeps 3 ; freezes 3

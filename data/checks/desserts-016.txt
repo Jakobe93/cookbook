@@ -147,3 +147,56 @@ src Sainsbury's Magazine | https://www.sainsburysmagazine.co.uk/recipes/desserts
 src Olive Magazine | https://olivemagazine.com/recipes/family/apple-charlotte
 ok  Base is Sainsbury's Magazine: 550 g cooking apples, 650 g eating apples, 100 g sugar, 2 tbsp cornflour, 300 ml apple juice, 150 g butter, 150 g golden syrup, 350 g thick white bread, 180°C for 25-30 minutes. It is a topped pudding rather than a lined mould
 ok  Olive Magazine lines a 16 cm basin with clarified-butter bread and fills it with about 5 apples puréed; it bakes at a very high heat for about 37 minutes, so I used it only to confirm the apple-to-bread ratio and that the buttered bread should bake to a deep golden colour. The 8 servings is my choice for a 1.8 L dish (Sainsbury's says 6-8)
+
+# potato-chip-cookies
+src Smitten Kitchen | https://smittenkitchen.com/2012/01/potato-chip-cookies/
+src Taste of Home | https://www.tasteofhome.com/recipes/buttery-potato-chip-cookies/
+ok  Base is Smitten Kitchen: 1 cup butter, 1 cup sugar (half in the dough, half for rolling), 2 cups flour, 1/2 cup pecans, 350°F, about 15 minutes, balls flattened with a glass
+ok  Taste of Home uses 2 cups butter, 3 1/2 cups flour, 2 cups chips and walnuts, 10 to 12 minutes at 350°F; scaled to our 1 cup butter its chips come to about 1 cup, so I used 3/4 cup chips (Smitten Kitchen uses 1/2 cup) and gave a 12 to 15 minute range
+ok  Freezing 3 months is my own standard for baked butter cookies; neither source mentions freezing
+
+# cowboy-cookies
+src Sugar Spun Run | https://sugarspunrun.com/wprm_print/cowboy-cookies
+src Rachel Cooks | https://www.rachelcooks.com/wprm_print/cowboy-cookies
+ok  Base is Sugar Spun Run: 1 cup butter, 1 cup dark brown plus 1/2 cup white sugar, 2 eggs, 2 cups flour, 1 tsp baking soda, 3/4 tsp salt, 2 cups oats, 1 1/2 cups each coconut and chips, 1 cup pecans, 350°F for 12 to 14 minutes, 35 cookies
+ok  Rachel Cooks matches on butter, flour, soda, eggs, oats, coconut, pecans and 350°F for 12 to 14 minutes; it uses more chips (2 1/2 cups), 3/4 cup white sugar and makes 48 smaller cookies. Dough keeping 3 days in the fridge is from Sugar Spun Run (up to 5 days)
+
+# peanut-butter-oatmeal-cookies
+src Preppy Kitchen | https://preppykitchen.com/peanut-butter-oatmeal-cookies/
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/peanut-butter-oatmeal-chocolate-chip-cookies/
+ok  Base is Preppy Kitchen: 1 1/2 cups flour, 1 tsp soda, 3/4 tsp salt, 1 cup each butter and peanut butter, 3/4 cup each sugar, 2 eggs, 2 tsp vanilla, 2 1/2 cups oats, 350°F, 12 to 15 minutes, about 24 cookies, no chill
+ok  Sally's version (with chocolate chips, left out here) also uses 1 1/2 cups flour, 1 cup each butter and peanut butter, 2 tsp vanilla, 2 eggs, 350°F and 12 to 14 minutes; it uses 1 cup white and 1/2 cup brown sugar, 2 cups oats, and adds 1 tsp baking powder and chills the dough at least 20 minutes, which I skipped to follow the base
+
+# maple-brown-sugar-cookies
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/maple-brown-sugar-cookies/comment-page-11/
+src Taste of Home | https://www.tasteofhome.com/recipes/maple-sugar-cookies/
+ok  Base is Sally's: 2 1/3 cups flour, 1 tsp soda, 1/2 cup butter, 1 cup dark brown sugar, 1 egg, 1/3 cup maple syrup, 1 tsp each vanilla and maple extract, 1 cup pecans, chill 2 hours, 350°F for 12 to 13 minutes; icing of 2 tbsp butter, 1/3 cup maple syrup and 1 cup icing sugar
+ok  Taste of Home's maple sugar cookies (shortening, 2 eggs, 1/4 cup maple syrup to 3 cups flour, 2 hours chilling, 350°F, 9 to 12 minutes) agree on oven temperature, chilling and syrup-to-flour ratio; its cookies are rolled and cut thinner, so the shorter bake does not apply to our scooped cookies
+ok  Pecans are optional in Sally's recipe; I kept them
+
+# chocolate-coated-mint-cookies
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/homemade-thin-mint-cookies/
+src Sugar Spun Run | https://sugarspunrun.com/copycat-thin-mints/
+ok  Base is Sally's: 3/4 cup butter, 1 cup sugar, 1 egg, 1 tsp vanilla, 1/4 tsp peppermint extract, 1 1/2 cups flour, 3/4 cup cocoa, 1 tsp baking powder, 1/8 tsp salt, chilled at least 1 hour, 350°F for 8 to 10 minutes, 36 rounds; coating of 395 g (14 oz) semi-sweet chocolate, 1/2 tsp oil, 1/4 tsp peppermint extract (I rounded the chocolate to 400 g)
+ok  Sugar Spun Run uses a similar dough (1 cup butter, 1 3/4 cups flour, 2/3 cup cocoa, 1/4 tsp peppermint, 1 hour chill, 350°F for 8 to 9 minutes) with chocolate wafers and shortening for the coating
+ok  Total peppermint extract is 1/2 tsp (1/4 tsp in the dough, 1/4 tsp in the coating), as in Sally's
+
+# lime-meltaways
+src Recipe Girl | https://www.recipegirl.com/lime-meltaways/
+src Our Best Bites | https://ourbestbites.com/lime-meltaways/
+ok  Base is Recipe Girl: 3/4 cup butter, 1 cup icing sugar (1/3 cup in the dough, 2/3 cup for coating), zest of 2 limes, 2 tbsp lime juice, 1 tbsp vanilla, 1 3/4 cups flour, 2 tbsp cornstarch, 1/4 tsp salt, logs 1 1/4 inch thick chilled 1 hour, 6 mm slices, 350°F for about 13 minutes
+ok  Our Best Bites is the same (adds 2 tbsp more flour, rotates the sheet halfway); I kept 1 3/4 cups. It says up to 2 weeks in a tin; I chose 7 days to be cautious. Both sources make about 60 cookies
+ok  Keeps and the 5 day make-ahead for the dough logs are my own conservative choices; neither source gives a dough make-ahead time
+
+# cornflake-coconut-cookies
+src My Baking Addiction | https://www.mybakingaddiction.com/cornflake-cookies/
+src Kylee Cooks | https://www.kyleecooks.com/wprm_print/cornflake-cookie-recipe
+ok  Base is My Baking Addiction: 1/2 cup butter, 1/2 cup each sugar and brown sugar, 1 egg, 1/2 tsp vanilla, 1 cup flour, 1 cup oats, 1 cup cornflakes, 1/2 cup coconut, 1/2 cup pecans, 350°F for 10 to 12 minutes, 30 cookies
+ok  Kylee Cooks agrees (1/2 cup butter, 1 cup flour, 1 cup oats, 1/2 cup coconut, 350°F, 10 to 12 minutes, 30 cookies); it uses a little more cornflakes (1 1/2 heaping cups), 2/3 cup white and 1/3 cup brown sugar, and no pecans or salt, so I kept the base amounts. Freezing and the 5 day keep are my own standard for baked cookies
+
+# caramel-stuffed-chocolate-cookies
+src Two Peas & Their Pod | https://www.twopeasandtheirpod.com/rolo-cookies/
+src Crayons & Cravings | https://crayonsandcravings.com/rolo-stuffed-chocolate-cookies/
+ok  Base is Two Peas & Their Pod: 2 1/4 cups flour, 3/4 cup cocoa, 1 tsp baking soda, 1/2 tsp salt, 1 cup butter, 1 cup sugar plus extra for rolling, 1 cup brown sugar, 2 eggs, 2 tsp vanilla, one candy per cookie, 350°F for 8 to 10 minutes, 32 cookies; I measured the rolling sugar as 1/4 cup
+ok  Crayons & Cravings uses the same dough (2 1/2 cups flour, no salt) at 375°F for 7 to 10 minutes, 15 minute chill, 48 smaller cookies with 1 tbsp dough per candy; I used 350°F as in the base
+ok  The 30 minute chill is from the base author's comment that chilling helps if the dough is sticky; the source's printed method has no chill

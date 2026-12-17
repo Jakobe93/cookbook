@@ -47,3 +47,19 @@ jam-roly-poly | A classic British nursery pudding: a soft suet-pastry roll sprea
 ile-flottante-floating-island | A classic French dessert: soft poached meringue islands floating on cool vanilla custard, topped with crunchy almond praline.
 
 apple-charlotte | A British pudding of spiced apple purée and tender apple chunks under a crisp, buttery golden-syrup bread topping. No lining a mould: the bread just goes on top.
+
+potato-chip-cookies | Buttery, crumbly shortbread-style cookies with crushed potato chips and pecans for a salty crunch. The chips hardly taste like chips, just pleasantly salty.
+
+cowboy-cookies | Loaded chewy cookies packed with oats, coconut, pecans and chocolate chips. A full-on kitchen-sink cookie with a hint of cinnamon.
+
+peanut-butter-oatmeal-cookies | Chewy, tender oatmeal cookies with a big peanut butter flavour and crisp edges. No chilling needed.
+
+maple-brown-sugar-cookies | Soft, chewy brown sugar cookies flavoured with real maple syrup and pecans, drizzled with maple icing. A cozy Canadian favourite.
+
+chocolate-coated-mint-cookies | Crisp chocolate wafers with a mint kick, dipped in dark chocolate, like the famous cookie-box favourite. Chilling the dough makes them easy to cut.
+
+lime-meltaways | Tender, buttery slice-and-bake cookies with fresh lime zest that melt in the mouth, finished in a veil of icing sugar.
+
+cornflake-coconut-cookies | Crunchy-chewy oatmeal cookies with cornflakes, coconut and pecans, a classic old-fashioned church-bake-sale cookie.
+
+caramel-stuffed-chocolate-cookies | Fudgy double-chocolate cookies with a gooey chocolate-caramel candy hidden in the middle, finished with flaky salt.
