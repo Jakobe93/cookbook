@@ -224,6 +224,8 @@ black-eyed pea|cowpea | 3284 | can=0.95
 refried bean | 3314 | can=1.05
 sprouted|moong sprout|mung sprout|bean sprout | 2008
 lentil|urad dal|chana dal|toor dal|moong dal|mung bean|moong bean|^dal$ | 3392 | can=0.6 canid=3393
+dried adzuki|adzuki bean|azuki bean|dried red bean | 3392
+roasted soybean powder|kinako|soy flour | 3392 | use=1.3
 papad|papadum|poppadom | 3392 | each=13
 edamame | 6217
 extra-firm tofu|firm tofu|^tofu|medium tofu | 3418
@@ -363,6 +365,7 @@ peach|nectarine | 1728
 plum$|^plum | 1728
 mango | 1603
 pineapple wedge|pineapple slice|pineapple ring|pineapple spear | 1734 | each=30
+fruit cocktail|canned mixed fruit | 1734 | can=0.6 use=1.2
 pineapple | 1734 | each=900
 orange$|mandarin|clementine|^orange|tangerine | 1616
 grapefruit | 1562

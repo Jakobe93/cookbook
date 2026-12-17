@@ -54,3 +54,45 @@ src Beyond the Chicken Coop | https://www.beyondthechickencoop.com/raspberry-cob
 src Sugar Salt Magic | https://www.sugarsaltmagic.com/raspberry-cobbler/
 ok  Follows Beyond the Chicken Coop (6 cups raspberries, 1/3 cup sugar, 2 tbsp cornstarch, 1 tsp lemon juice; 1 cup flour, 1 tbsp sugar, 1 1/2 tsp baking powder, 4 tbsp salted butter, 1/2 cup milk, 1/2 tsp sugar sprinkled; 8 x 8 dish, 375°F, 30-35 minutes)
 ok  Sugar Salt Magic uses 5 cups of berries, 1/4 cup sugar and 1 1/2 tbsp cornstarch with a 1 1/2 cup flour, 85 g butter and cream biscuit topping in a 9-inch dish at 350°F for 35-40 minutes; its filling thickener, topping style and 35-minute bake agree with ours
+
+# onde-onde-pandan-rice-balls-with-palm-sugar
+src Rasa Malaysia | https://rasamalaysia.com/onde-onde-ondeh-ondeh/comment-page-1/
+src Saveur | https://www.saveur.com/article/recipes/onde-onde-pandan-palm-sugar-and-coconut-dumplings/?cmpid=wrld
+ok  Rasa Malaysia uses 225 g glutinous rice flour, 200 ml pandan juice, 100 g grated coconut, a pinch of salt and 155 g palm sugar, boiling a piece of dough and kneading it back in, resting 15 minutes, then boiling filled balls until they float. Saveur uses 2 cups mochiko with about 3/4 cup pandan water, 1/3 cup palm sugar for 18 balls and 3-4 minutes boiling. I kept Rasa Malaysia's flour and method, used a little less juice (170 ml) because Saveur's dough is drier, and took 100 g palm sugar as the middle of the two (about 5 g a ball). Fresh grated coconut replaced with steamed desiccated coconut as in Saveur.
+
+# kuih-lapis-malaysian-steamed-layer-cake
+src Honest Cooking | https://honestcooking.com/steamed-layer-cake-snack-recipe
+src Nomadette | https://nomadette.com/rainbow-kueh-lapis-recipe/
+fix Honest Cooking prints "1 1/2 cups (350 g)" tapioca flour, but 1 1/2 cups is only about 190 g; Nomadette uses 180 g with 80 g rice flour, so I used 180 g tapioca starch and 90 g rice flour.
+ok  Honest Cooking: 100 g rice flour, 2 cups water, 1 cup (200 g) sugar, 2 cups coconut milk, 4 pandan leaves, a 7 in pan, 1/2 cup per layer, 4 minutes each and 6 for the last, six layers. Nomadette: 300 ml water, 200 g sugar, 370 ml coconut cream, about 100 ml a layer, 5-7 minutes each and 10 for the last, cooled at least 3 hours. I used the middle: 400 ml water and 400 ml coconut milk (Honest Cooking's mixture is thinner, Nomadette's thicker), 5 minutes per layer, 8 for the last and a 2-hour cool.
+
+# pandan-chiffon-cake
+src Viet World Kitchen | https://www.vietworldkitchen.com/wprm_print/pandan-chiffon-cake
+src Saveur | https://www.saveur.com/article/recipes/pandan-chiffon-cake
+ok  Viet World Kitchen (base): 225 g cake flour, 315 g sugar, 2 tsp baking powder, 1/2 tsp salt, 7 yolks and 8 whites, 1/2 cup oil, 1/3 cup coconut milk, 300-360 g frozen pandan, 350°F for 55-60 minutes, cooled upside down. Saveur uses 1 cup cake flour, 1 1/4 cups (250 g) sugar, 1 1/2 tsp baking powder, 8 eggs, 3/4 cup coconut milk, 1/2 cup oil, 325°F for 50-55 minutes in a 10 in tube pan. I kept the flour of the base and took 270 g sugar (between the two), 8 whole eggs (Saveur) and 175°C for 55 minutes. Christine's Recipes uses only 100 g flour for 5 eggs, which supports the Saveur-sized flour being on the low side; I did not use it.
+
+# patbingsu-korean-red-bean-shaved-milk-ice
+src Korean Bapsang | https://www.koreanbapsang.com/patbingsu
+src Maangchi | https://www.maangchi.com/recipe/patbingsu
+ok  Korean Bapsang (base) boils 1 lb adzuki 5 minutes, then simmers about 1 hour and adds 1/3 cup sugar, 1/3 cup honey and 1/2 tsp salt; its rice cake is 1 cup sweet rice flour, 2 tbsp sugar and 3/4 cup water, microwaved 2 + 1 minutes, with milk ice as an option. Maangchi uses 1 cup beans simmered 1 1/2 hours with 1 cup sugar, 1 cup of ice per serving layered with beans, fruit and condensed milk. I halved the rice cake and its microwave time, and used 1 cup of dried beans with 4 tbsp sugar plus 2 tbsp honey (sweeter than Bapsang, far less than Maangchi); adjust to taste.
+
+# taiyaki-japanese-fish-shaped-red-bean-cakes
+src Just One Cookbook | https://www.justonecookbook.com/wprm_print/taiyaki-japanese-fish-shaped-waffle
+src Sudachi | https://sudachirecipes.com/taiyaki-recipe/
+fix Just One Cookbook uses 1 tsp each of baking powder and baking soda, Sudachi 1/2 tsp each; I used 1 tsp baking powder and 1/2 tsp baking soda for roughly 150 g of flour and starch.
+ok  Just One Cookbook (base): 1 1/4 cups cake flour, 1 egg, 3/4 cup milk, 3 tbsp sugar, 8 tbsp anko for 8 pieces, chill 1 hour, medium-low pan, 2-2 1/2 minutes per side. Sudachi: 125 g flour plus 25 g cornstarch, 150 ml milk, 20 g sugar, 40 g anko per fish, chill 30 minutes, 1 1/2-2 minutes per side. I took 125 g flour plus 25 g cornstarch, 175 ml milk, 2 tbsp sugar, 25 g anko per fish, 1 hour chill and 2 minutes per side.
+
+# warabi-mochi-with-kinako-and-kuromitsu
+src Just One Cookbook | https://www.justonecookbook.com/warabi-mochi/
+src Sudachi | https://sudachirecipes.com/wprm_print/11945
+ok  Sudachi (base): 50 g bracken starch, 3 tbsp sugar, 250 ml water, kuromitsu of 25 g dark brown sugar, 25 g white sugar and 50 ml water, kinako with 2 tbsp sugar, chill 30-60 minutes. Just One Cookbook: 3/4 cup starch, 1/2 cup sugar (or 1/3 cup with plenty of syrup), 1 3/4 cups water, about 10 minutes stirring, 20 minutes chill, kinako 1/4 cup for dusting. I used Sudachi's smaller sugar since there is syrup, and JOC's 1/4 cup kinako. Real warabiko gives the softest result; potato or tapioca starch works but is firmer (JOC).
+
+# chinese-almond-jelly-with-fruit
+src Sift and Simmer | https://www.siftandsimmer.com/chinese-almond-jelly
+src What To Cook Today | https://whattocooktoday.com/wprm_print/easy-chinese-almond-jelly-almond-tofu-with-fruit-cocktail
+ok  Sift and Simmer (base): 250 ml almond milk, 25 g sugar, 1/2 tsp agar, 1/2 tsp almond extract, boiled 1-2 minutes, chilled 1-2 hours, served with fruit cocktail. What To Cook Today uses 480 ml almond milk and 720 ml water with 150 g sugar, about 3 g agar (softer) and 1 1/2-2 tsp almond extract. I took the middle: half almond milk and half water, 50 g sugar per 500 ml, 3/4 tsp agar and 3/4 tsp extract. Its metric amounts are internally inconsistent (14 g extract versus 1 1/2-2 tsp), so I followed its teaspoon note. Gelatin versions of both sources were ignored.
+
+# che-ba-mau-vietnamese-three-color-dessert
+src Hungry Huy | https://www.hungryhuy.com/che-ba-mau/
+src Cooking Therapy | https://www.cooking-therapy.com/che-ba-mau/
+ok  Hungry Huy (base): 1/2 cup split mung beans soaked overnight and cooked 40 minutes in a rice cooker with 3/4 cup water and 3 tbsp sugar; jelly of 1 tbsp agar, 2 cups water, 3 tbsp sugar and 1/4 tsp pandan extract; canned sweet red beans; 7 oz coconut cream with 2 tbsp sugar, 1/3 tsp salt and 1/2 tsp tapioca starch. Cooking Therapy simmers mung beans just 10 minutes, uses 1 tbsp agar in 2 cups water with 3 tbsp sugar, cooks adzuki from scratch, and 1 can coconut milk with 2 tsp tapioca starch. I simmer on the stove for 20 minutes (between the two) and used 3/4 tsp starch (between 1/2 tsp and 1 tsp per 200 ml). The soak water is included in the 1.5 l water; red beans use a can as in Hungry Huy.
