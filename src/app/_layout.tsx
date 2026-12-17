@@ -10,9 +10,10 @@ import { ShareIntentProvider, useShareIntentContext } from 'expo-share-intent';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
 import * as SystemUI from 'expo-system-ui';
-import { useEffect, useMemo } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Alert } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
+import { IntroSplash } from '@/components/IntroSplash';
 import { AppProvider, useApp, useTheme } from '@/lib/store';
 import { allJobs } from '@/lib/getAhead';
 import { scheduleGroceryReminder, schedulePrep } from '@/lib/reminders';
@@ -50,9 +51,8 @@ function Shell({ fontsReady }: { fontsReady: boolean }) {
     SystemUI.setBackgroundColorAsync(c.bg).catch(() => {});
   }, [c.bg]);
 
-  useEffect(() => {
-    if (ready && fontsReady) SplashScreen.hideAsync().catch(() => {});
-  }, [ready, fontsReady]);
+  // The intro takes over from the native splash once the app is ready, and hides it.
+  const [intro, setIntro] = useState(true);
 
   // Keep the weekly grocery-day reminder in step with Settings.
   const { reminder, groceryDay, reminderHour } = state.planSettings;
@@ -114,6 +114,7 @@ function Shell({ fontsReady }: { fontsReady: boolean }) {
         <Stack.Screen name="history" />
         <Stack.Screen name="prep" />
       </Stack>
+      {intro && <IntroSplash reduceMotion={state.reduceMotion} onDone={() => setIntro(false)} />}
     </>
   );
 }

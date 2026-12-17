@@ -40,7 +40,7 @@
     "android": "expo run:android",
     "typecheck": "tsc --noEmit",
     "data": "node scripts/build-data.mjs",
-    "icons": "node scripts/make-icons.cjs",
+    "icons": "python3 scripts/brand/brand.py assets",
     "recipes": "node scripts/build-recipes.mjs"
   },
   "private": true

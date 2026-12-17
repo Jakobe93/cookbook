@@ -97,7 +97,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release create "b${BUILD_NUMBER}" "${{ steps.apk.outputs.name }}" \
-            --title "Mise ${{ steps.apk.outputs.version }} (build ${BUILD_NUMBER})" \
+            --title "ReadyMade ${{ steps.apk.outputs.version }} (build ${BUILD_NUMBER})" \
             --notes "$(git log -1 --pretty=%s)"
 
       - name: Copy to a public releases repo (only if this repo goes private)
@@ -107,5 +107,5 @@ jobs:
           if [ -z "$GH_TOKEN" ]; then exit 0; fi
           gh release create "b${BUILD_NUMBER}" "${{ steps.apk.outputs.name }}" \
             --repo Jakobe93/cookbook-releases \
-            --title "Mise ${{ steps.apk.outputs.version }} (build ${BUILD_NUMBER})" \
+            --title "ReadyMade ${{ steps.apk.outputs.version }} (build ${BUILD_NUMBER})" \
             --notes "$(git log -1 --pretty=%s)"
