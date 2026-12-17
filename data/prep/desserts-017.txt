@@ -102,3 +102,19 @@ kokis | keeps 5
 double-ka-meetha | keeps 2 ; window 2-24h @1-4: Make and chill
 
 sri-lankan-love-cake | keeps 5 ; freezes 3
+
+peanut-butter-mug-cake | keeps 0
+
+lemon-mug-cake | keeps 0
+
+vanilla-pudding-cups | keeps 3 ; window 3-48h @4: Chill the pudding cups
+
+pear-cobbler | keeps 3 ; freezes 2
+
+rhubarb-cobbler | keeps 2 ; freezes 2
+
+chocolate-ice-cream-pie | keeps 0 ; freezes 1 ; window 6-72h @1-4: Make the pie and freeze
+
+chocolate-chip-mug-cookie | keeps 0
+
+fruit-cocktail-cake | keeps 3 ; freezes 2

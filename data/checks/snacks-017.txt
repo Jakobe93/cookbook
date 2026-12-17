@@ -226,3 +226,54 @@ src Nourish and Fete | https://www.nourish-and-fete.com/everything-bagel-chex-mi
 src Food Network (Ree Drummond) | https://www.foodnetwork.com/recipes/ree-drummond/everything-snack-mix-13402898
 ok  Nourish and Fete: 9 cups cereal, a 10.3 oz can of nuts, 2 cups pretzels, 2 cups bagel chips, 6 tbsp butter, 3 tbsp seasoning, 2 tbsp Worcestershire, 1 tsp salt, 120°C (250°F) for about 1 hour, stirring every 15 minutes, 12 servings. Ree Drummond's bigger mix also uses 120°C (250°F) for about 1 hour with 2 tbsp seasoning and 1 1/2 cups cashews
 fix  Used 1 1/2 cups nuts (Ree Drummond's amount; the 10.3 oz can is nearer 2 cups) and halved the salt to 1/2 tsp because the seasoning, pretzels and bagel chips are already salty. Worcestershire contains anchovy, so no Vegetarian tag. Keeps 7 days (neither source gives a time)
+
+# spinach-and-feta-egg-bites
+src Once Upon a Chef | https://onceuponachef.com/recipes/spinach-egg-bites.html
+src The Mediterranean Dish | https://www.themediterraneandish.com/spanakopita-egg-muffins
+ok  Method, steam bath, 150°C (300°F), 20 to 25 minutes, 6 eggs, 1 1/4 cups cottage cheese, 2 tbsp cornstarch and the spinach and scallions pressed in after blending follow Once Upon a Chef. It uses 1 1/4 cups Gruyère; I swapped in feta plus a little mozzarella for the Greek flavour
+ok  The Mediterranean Dish uses 1 cup feta and oregano for 12 eggs (half that per 6 eggs) and bakes at 175°C (350°F) for 25 to 30 minutes in a dry oven; I kept the lower, steamed oven and cut the salt to 1/4 tsp since feta is salty
+fix Added "centre at 74°C" because neither source gives a temperature and Health Canada wants egg dishes cooked to 74°C; keeps 3 days is Once Upon a Chef's number (The Mediterranean Dish says 4), freezes 2 months is both
+
+# mediterranean-cottage-cheese-bowls
+src Skinnytaste | https://www.skinnytaste.com/greek-cottage-cheese-bowl/
+src The Wicked Noodle | https://www.thewickednoodle.com/mediterranean-cottage-cheese-bowls/
+ok  Skinnytaste builds one bowl from 1 cup cottage cheese, 1 tbsp dill, 1/4 cup each tomato, cucumber and pepper, 2 tbsp olives and 1 tbsp feta; doubled here for two snack bowls, with the olive oil drizzle optional
+ok  The Wicked Noodle uses more tomato and cucumber (about 1/2 cup each) and 1/4 cup feta for one bowl; I took the middle for tomato and cucumber (1/3 cup per bowl) and 2 tbsp feta per bowl, and left out its tapenade. Both keep the toppings and cottage cheese separate for up to 3 days
+
+# chicken-salad-lettuce-cups
+src The Daily Meal | https://www.thedailymeal.com/chicken-salad-lettuce-cups-recipe/
+src Completely Delicious | https://www.completelydelicious.com/wprm_print/curried-chicken-salad-lettuce-cups
+ok  Poached chicken, grapes, celery, cashews, red onion and a mayo-and-creamy dressing in lettuce leaves follow The Daily Meal (3 breasts of 4 oz, 3/4 cup grapes, 1/2 cup each celery and cashews, 1/2 cup each nonfat sour cream and mayo); I swapped the sour cream for Greek yogurt and used less dressing overall (1/4 cup mayo, 1/2 cup yogurt) since Completely Delicious coats 1 lb chicken with only 1 cup yogurt
+fix Lemon pepper cut from The Daily Meal's 3 tbsp to 1 tbsp because that much seasoning is very salty for 340 g chicken; red onion cut from 1/2 cup to 1/4 cup raw; chicken cooked to 74°C (the source says only "cooked through")
+
+# tuna-stuffed-avocados
+src Kalyn's Kitchen | https://kalynskitchen.com/tuna-stuffed-avocado-salad-recipe-with/
+src This Healthy Table | https://thishealthytable.com/blog/stuffed-avocado-with-tuna/
+ok  Kalyn's Kitchen: one 5 oz (140 g) can tuna, 1 large avocado, 2 tbsp red onion, 1/4 cup cilantro, 2 tsp olive oil, 1 tbsp mayo, 1 tbsp lime juice for 2 servings, filling mashed with the avocado flesh as here
+ok  This Healthy Table uses a 5 oz can of tuna with 1 to 1 1/2 tbsp mayo per avocado, which is in line with our 1 tbsp mayo per half-can, and adds paprika and sumac, which I left out. Canned tuna is already cooked; best eaten the same day since avocado browns (Kalyn's says a few hours ahead at most)
+
+# baked-parmesan-chicken-bites
+src Taste of Home | https://www.tasteofhome.com/recipes/parmesan-chicken-bites
+src Damn Delicious | https://damndelicious.net/2014/12/26/parmesan-chicken-bites/
+ok  Taste of Home is the base: 1 lb chicken in 1 1/2-inch pieces, 1 cup crushed Ritz-style crackers, 1/2 cup Parmesan, 1/4 cup walnuts, thyme, basil, seasoned salt, 1/4 cup melted butter, baked at 200°C (400°F) for 20 to 25 minutes
+ok  Damn Delicious pan-fries chicken coated in flour, egg, 1 cup panko and 1/4 cup Parmesan (1 lb chicken, 1-inch pieces, 3 to 4 minutes per batch); I kept the baked version and 1/2 cup Parmesan. Its author suggests about 175°C (350°F) for baking, but the Taste of Home 200°C (400°F) matches the cracker crust better
+fix Added "centre reaches 74°C" because poultry must reach 74°C and Taste of Home says only "no longer pink"; the 3 days fridge and 3 months freezer times are my own food-safety estimates, neither source gives storage
+
+# peanut-butter-protein-balls
+src Well Plated | https://www.wellplated.com/peanut-butter-protein-balls/
+src The Big Man's World | https://thebigmansworld.com/peanut-butter-protein-balls/
+ok  Well Plated: 3/4 cup peanut butter, 1/3 cup vanilla protein powder, 1/2 cup oats, 1/4 cup flaxseed, 3 tbsp mini chocolate chips, 2 tbsp honey, 1 tbsp chia, water as needed, about 16 balls; stores 2 weeks in the fridge, 3 months frozen
+ok  The Big Man's World uses 3/4 cup peanut butter too (with 1/2 cup protein powder, 1 1/4 cups oats and 1/4 cup maple syrup for 12 balls) and chills at least an hour; Well Plated needs no chill, so I chose 30 minutes. It says 1 month in the fridge and 6 months frozen; I used the shorter Well Plated times
+
+# pizza-turkey-meatballs
+src Food.com | https://www.food.com/recipe/pizza-turkey-meatballs-416073
+src Well Plated | https://wellplated.com/baked-turkey-meatballs/
+ok  Food.com is the base: ground turkey with chopped pepperoni, egg, breadcrumbs and Italian seasoning, a piece of mozzarella rolled into the centre, baked then covered with sauce and baked again. It uses 1 lb turkey, 8 oz pepperoni, 16 oz mozzarella and 3/4 cup crumbs with 2 eggs; I cut the pepperoni to 4 oz, mozzarella to about 7 oz total, crumbs to 1/2 cup and the eggs to 1 since that is too much binder and cheese per pound of meat
+ok  Well Plated (1 lb turkey, 1 egg, 1/3 cup crumbs, 1/3 cup Parmesan, Italian herbs) bakes at 190°C (375°F) for about 15 minutes to 74°C, while Food.com bakes at 175°C (350°F); I took 190°C and added about 20 minutes since ours are stuffed
+fix Food.com gives no doneness temperature; added 74°C for ground poultry (Well Plated's 165°F) and a note to check before topping. I did not add salt because pepperoni and Parmesan are salty
+
+# baked-pesto-chicken-meatballs
+src Lil' Luna | https://lilluna.com/pesto-chicken-meatballs/
+src Hungry Happens | https://hungryhappens.net/easy-chicken-pesto-meatballs/
+ok  Lil' Luna is the base: 1 lb ground chicken, 1 shallot, 3/4 cup panko, 1/4 cup Parmesan, 1/4 cup pesto, 1 egg, salt and pepper, baked at 200°C (400°F) for 20 to 25 minutes to 74°C (165°F); freezes raw or cooked 3 months and keeps 2 to 3 days in the fridge
+ok  Hungry Happens uses the same 1 lb chicken, 1/4 cup each pesto and Parmesan and 1 egg with 1/2 cup panko and half an onion, bakes at 200°C (400°F) for 20 to 22 minutes; I took the middle for panko (2/3 cup)

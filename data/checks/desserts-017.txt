@@ -328,3 +328,52 @@ src Travel Food Atlas | https://travelfoodatlas.com/sri-lankan-love-cake-recipe
 ok  Method and flavourings follow Great British Chefs (150 g butter, 350 g sugar, 6 eggs, 3 tbsp honey, 2 tbsp rose water, 250 g semolina, 200 g cashews, 20 x 30 cm pan, 150°C for 1 hour); Travel Food Atlas uses 250 g butter, 150 g sugar, 150 g semolina, 200 g cashews, 160°C for 35-45 minutes
 ok  The two sources differ a lot on butter, sugar and semolina, so I used the middle (200 g butter, 250 g sugar, 200 g semolina), 155°C, and about 50 minutes; I cut 16 fingers as Travel Food Atlas does and left out the glace cherries, ginger and vanilla (vanilla extract contains alcohol and the cake works without it)
 fix Set the doneness at 74°C in the centre for the egg batter, Health Canada's temperature for egg dishes, since neither source gives one
+
+# peanut-butter-mug-cake
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/peanut-butter-mug-cake/
+src I Am Baker | https://iambaker.net/peanut-butter-mug-cake/
+ok  Base is Tastes Better From Scratch: 1/4 cup flour, 2 1/2 tbsp sugar, 1/4 tsp baking powder, 2 tbsp milk, 1 tbsp oil, 2 tbsp peanut butter, 1 tbsp chips, 70-90 seconds then a 1 minute rest. I Am Baker uses 3 tbsp flour, 3 tbsp peanut butter and 40-55 seconds, a similar size cake, so I kept the base times.
+ok  I Am Baker adds an egg yolk; I left it out as the base recipe has no egg, so there is no raw egg question. Neither page gives wattage, so I said to start at 70 seconds and add 15.
+
+# lemon-mug-cake
+src I Am Baker | https://iambaker.net/lemon-mug-cake/
+src Tasting Table | https://www.tastingtable.com/782443/lemon-mug-cake-recipe/
+ok  Base is I Am Baker: 2 tbsp butter, 2 tbsp sugar, 1 egg yolk, 1 tbsp lemon juice, 1/2 tsp zest, 2 tbsp milk, 1/4 cup flour, 1/4 tsp baking powder, 60-90 seconds. Tasting Table (1 tbsp butter, 3 tbsp milk, 2 tbsp juice, 75 seconds) gives the same 1/4 cup flour and a similar time.
+fix Tasting Table uses 1/2 tsp baking soda for 1/4 cup flour, which is far over the usual limit, so I did not use it and kept I Am Baker's 1/4 tsp baking powder. The yolk is cooked until the cake is fully set, with no wet batter left.
+
+# vanilla-pudding-cups
+src My Baking Addiction | https://www.mybakingaddiction.com/homemade-vanilla-pudding/
+src King Arthur Baking | https://kingarthurbaking.com/recipes/simple-stovetop-vanilla-pudding-recipe
+src Savor the Best | https://savorthebest.com/homemade-vanilla-pudding/
+ok  Base is My Baking Addiction: 3 cups milk, 3 tbsp cornstarch, 3/4 cup sugar, 3 yolks, 1 tbsp butter, 1 tsp vanilla, tempered, serves 6, chilled several hours. Savor the Best matches the ratio (2 cups milk, 3 tbsp cornstarch, 1/2 cup sugar, 3 yolks, 10-12 minutes cooking, 2-4 hours chill).
+fix King Arthur uses 1/2 cup cornstarch for about 3 1/2 cups of liquid with 6 yolks and sweetened condensed milk, a much thicker and richer pudding, so I used the base amounts and checked a third source. Neither main source gives a temperature, so I added that the pudding must simmer (above 74°C) for the yolks.
+
+# pear-cobbler
+src Tasting Table | https://www.tastingtable.com/2296740/classic-pear-cobbler-recipe/
+src Baked Bree | https://bakedbree.com/pear-cobbler
+ok  Base is Tasting Table: 3 Bosc pears (about 500 g), 1 cup flour, 3/4 cup sugar, 2 tsp baking powder, 3/4 cup milk, 1/2 cup butter total in a 9x9 dish, 350°F for 40-50 minutes. Baked Bree uses 4 pears, 1 cup flour, 2 1/2 tsp baking powder, buttermilk and 6 tbsp butter in a 9x13 dish at 350°F for 40-45 minutes, so the ratio of flour to baking powder matches.
+ok  Butter is listed as the total 10 tbsp (2 tbsp for the pears, 8 tbsp in the dish), as the base states; salt total 1/2 tsp (1/4 tsp each place).
+
+# rhubarb-cobbler
+src Smitten Kitchen | https://smittenkitchen.com/2009/05/rhubarb-cobbler/
+src Taste of Home | https://www.tasteofhome.com/recipes/rhubarb-cobbler/
+ok  Base is Smitten Kitchen (from Claudia Fleming): 1 2/3 cups flour, 3 1/2 tbsp sugar, 1 tbsp + 1/2 tsp baking powder, 2 hard-boiled yolks, 6 tbsp butter, 2/3 cup + 1 tbsp cream, 2 lb rhubarb (900 g) with 1/2 cup sugar and 2 tbsp cornstarch, 350°F for 40-45 minutes. Taste of Home is a drop-batter version with 3 cups rhubarb and 1 cup sugar in a 13x9 pan at 350°F for 55-60 minutes; sweetness (about 1/2 cup sugar per 450 g rhubarb) is lower in mine, as Smitten's.
+ok  The vanilla bean in the base is replaced with 1 tsp vanilla extract; I converted amounts of the cream to a 1 cup total (about 11 tbsp in the dough, the rest to brush). Baking powder 4 tsp for 1 2/3 cups flour is just under 2 1/2 tsp per cup, and matches the source.
+
+# chocolate-ice-cream-pie
+src Heart's Content Farmhouse | https://heartscontentfarmhouse.com/chocolate-ice-cream-pie/
+src Food.com | https://www.food.com/recipe/chocolate-ice-cream-pie-399900?nav=recipe
+ok  Base is Heart's Content Farmhouse: 18 chocolate sandwich cookies, 1/4 cup melted butter, chocolate ice cream, 12 oz whipped topping with half stirred into the ice cream, frozen at least 4 hours then 1 hour after the topping, 9-inch plate, 8 slices. Food.com is a baked wafer crust (1 1/2 cups crumbs, 6 tbsp butter, baked at 325°F) with three pints of ice cream; I kept the no-bake crust.
+fix Heart's Content uses only 1 pint of ice cream, which is too little for a full pie when Food.com uses 3 pints; I used 750 ml and 5 tbsp of butter (between 1/4 cup and 6 tbsp). I was unsure of the exact depth of ice cream, since the stirred-in topping adds bulk.
+
+# chocolate-chip-mug-cookie
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/chocolate-chip-cookie-in-a-mug.html
+src Preppy Kitchen | https://preppykitchen.com/cookie-in-a-mug/
+ok  Base is Once Upon a Chef: 1 tbsp butter, 2 tbsp packed dark brown sugar, 1/8 tsp vanilla, pinch of salt, 1 yolk, 3 tbsp flour, pinch of baking soda, 1 heaping tbsp chips, 8 oz mug, about 45 seconds. Preppy Kitchen also uses 1 tbsp butter, 3 tbsp flour, 1 yolk, 2 tbsp chips and 45 seconds to 1 minute in an 8 oz mug.
+ok  Both pages use only an egg yolk and say the cookie is done when it puffs and looks dry; I added that the egg must be cooked through and a 240 ml mug minimum. Neither page gives wattage.
+
+# fruit-cocktail-cake
+src Dinner in 321 | https://www.dinnerin321.com/fruit-cocktail-cake/
+src Crazy for Crust | https://www.crazyforcrust.com/fruit-cocktail-cake/comment-page-1/
+ok  Base is Dinner in 321: one 15 oz can fruit cocktail with syrup, 2 eggs, 2 cups flour, 1 1/2 cups sugar, 2 tsp baking soda, 1/2 tsp salt, 1/2 cup brown sugar and 1 cup coconut on top, a butter, evaporated milk, sugar, brown sugar and pecan topping boiled 1 1/2 minutes, 15 servings. Crazy for Crust uses the same can and 2 eggs with 1 cup sugar, 1 1/4 cups flour, 1/2 cup brown sugar and 1/2 cup coconut and a plain glaze.
+fix Oven: Dinner in 321 says 325°F for 35-40 minutes and Crazy for Crust 350°F for 25-35 minutes, so I used 350°F for 30-35 minutes. Baking soda is 2 tsp for 2 cups flour (1 tsp per cup, at the limit and matching the base); Crazy for Crust's 2 tsp for 1 1/4 cups flour is higher, so I did not follow it. Brown sugar is listed as a total of 1 cup, 1/2 cup on the cake and 1/2 cup in the topping. Sugar is a total of 2 cups, 1 1/2 cups in the batter and 1/2 cup in the topping, as in the base.

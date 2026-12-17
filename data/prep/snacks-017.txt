@@ -74,3 +74,19 @@ cajun-snack-mix | keeps 14
 buffalo-ranch-snack-mix | keeps 7
 
 everything-bagel-snack-mix | keeps 7
+
+spinach-and-feta-egg-bites | keeps 3 ; freezes 2
+
+mediterranean-cottage-cheese-bowls | keeps 0 ; ahead 3 @1: Chop the cucumber, pepper and olives and keep them in one container, cottage cheese in another
+
+chicken-salad-lettuce-cups | keeps 3
+
+tuna-stuffed-avocados | keeps 0
+
+baked-parmesan-chicken-bites | keeps 3 ; freezes 3
+
+peanut-butter-protein-balls | keeps 14 ; freezes 3 ; window 1-72h @4: Chill to firm up
+
+pizza-turkey-meatballs | keeps 3 ; freezes 3
+
+baked-pesto-chicken-meatballs | keeps 3 ; freezes 3
