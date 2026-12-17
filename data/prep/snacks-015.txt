@@ -46,3 +46,19 @@ kibinai-lithuanian-meat-pies | keeps 3 ; freezes 2 ; ahead 1 @1-2: Make the doug
 breaded-feta-stuffed-roasted-peppers-punjene-paprike | keeps 2 ; freezes 2 ; ahead 1 @1-3: Fill, coat and refrigerate before baking
 
 mushroom-julienne-toasts-russian-zhulyen | keeps 2
+
+peynirli-pogaca-turkish-feta-buns | keeps 2 ; freezes
+
+peinirli-greek-cheese-boats | keeps 2 ; freezes
+
+korean-cream-cheese-garlic-bread | keeps 3 ; freezes 1
+
+bacon-cheddar-chive-scones | keeps 3 ; freezes
+
+paneer-kulcha | keeps 2 ; freezes ; window 2-8h @1-2: Make the dough and let it rest
+
+mozzarella-stuffed-breadsticks | keeps 3 ; freezes 3
+
+savoury-cheddar-walnut-rugelach | keeps 3 ; freezes ; window 3-48h @1-2: Make the dough and chill
+
+tuna-empanadillas | keeps 3 ; freezes ; ahead 2 @2: Make the filling and refrigerate it

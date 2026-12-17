@@ -153,3 +153,52 @@ src All That's Jas | https://www.all-thats-jas.com/russian-mushroom-julienne
 src Food52 | https://food52.com/recipes/70955-russian-mushroom-julienne
 ok  All That's Jas: 16 oz (450 g) mushrooms, 1/2 cup sliced onion, 2 garlic, 3 tbsp butter, 1 cup sour cream, 1 cup shredded mozzarella, 190°C (375°F) for 10 minutes. Food52 prints the identical quantities and method, so the two sites agree but are not independent (they look like the same recipe).
 fix Both sources use 1/4 cup white wine; I left it out (no alcohol) and used 1/4 cup vegetable broth instead, simmered the same 2 minutes. Salt and pepper are only "to taste" in both; I chose 1/2 tsp and 1/4 tsp. Baguette toasts are my serving suggestion (both say crusty bread).
+
+# peynirli-pogaca-turkish-feta-buns
+src My Cooking Journey | https://mycookingjourney.com/peynirli-pogaca-turkish-pogaca/
+src Cooking Gorgeous | https://cookingorgeous.com/blog/best-pogaca-recipe-turkish-buns/
+ok  Dough, feta filling, 12 buns, 175°C (350°F) and 20 to 25 minutes follow My Cooking Journey (2 1/2 cups flour, 1/2 tbsp yeast, 1/2 cup milk, 1/4 cup each yogurt and oil, about 3/4 cup feta); I list the feta as 100 g and the milk total as 9 tbsp (1/2 cup for the dough plus 1 tbsp for the topping).
+ok  Cooking Gorgeous makes a larger oilier batch with a similar feta and parsley filling, a 45 to 60 minute proof and a 180°C bake; its printed oven temperatures disagree with each other (200°C card vs 180°C fan), so I used My Cooking Journey's, which matches its 180°C fan figure.
+
+# peinirli-greek-cheese-boats
+src Supergolden Bakes | https://www.supergoldenbakes.com/peinirli/
+src Dimitra's Dishes | https://www.dimitrasdishes.com/peinirli-greek-pizza-boats/
+ok  Yogurt dough (260 g flour, 100 g Greek yogurt, 2 tbsp oil, 1 hour rise), 300 g cheese, 200°C (400°F) and a 15 to 20 minute bake follow Supergolden Bakes; Dimitra's Dishes uses a larger yeasted dough and a feta and mozzarella topping baked at 260°C, which agrees on the boat shape and cheese-heavy filling.
+fix I cut the dough into 8 small boats instead of Supergolden Bakes' 4 for snack-sized servings and left out the optional meat, vegetables and egg variation.
+
+# korean-cream-cheese-garlic-bread
+src My Korean Kitchen | https://mykoreankitchen.com/korean-cream-cheese-garlic-bread/
+src Takes Two Eggs | https://takestwoeggs.com/korean-cream-cheese-garlic-bread/
+ok  Six brioche buns, 350 g cream cheese, 70 g butter, 2 tbsp garlic, 1 egg and a 180°C (350°F) bake follow My Korean Kitchen; Takes Two Eggs makes its own rolls and uses a richer butter, honey and condensed milk custard baked at 177°C (350°F), which agrees on the method.
+fix My Korean Kitchen bakes 10 minutes; I say 10 to 12 and "until the custard is set" so the egg is cooked through (Takes Two Eggs also says to check early), and I cool the garlic butter 3 minutes before adding the egg so it does not scramble. Garlic is cooked in butter, so keep it refrigerated and eat within 3 days. I serve each bun in halves for snack-sized portions.
+
+# bacon-cheddar-chive-scones
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/bacon-cheddar-chive-scones-recipe
+src Well Plated | https://www.wellplated.com/savory-scones-bacon-cheddar-chive/
+ok  Amounts (2 cups flour, 1 tbsp baking powder, 4 tbsp butter, 113 g cheddar, 1/3 cup chives, 227 g bacon, about 3/4 cup plus 2 tbsp cream) and 200°C (400°F) follow King Arthur; I used its mini-scone method (two 5-inch rounds cut into 8 wedges, about 15 minutes) to make 16 snack-sized scones.
+ok  Well Plated makes 16 wedges from a buttermilk dough at 200°C (400°F) for 16 to 18 minutes with cheese on top, which matches the size, temperature and doneness cue. Bacon is cooked crisp before it goes in, and leftovers should be refrigerated.
+
+# paneer-kulcha
+src Veg Recipes of India | https://www.vegrecipesofindia.com/paneer-kulcha-recipe
+src Archana's Kitchen | https://archanaskitchen.com/paneer-kulcha-recipe-cottage-cheese-stuffed-leavened-flat-bread
+ok  Dough (1 cup each whole wheat and all-purpose flour, 1/4 tsp baking soda, 2 tbsp yogurt), 2 hour rest, 200 g paneer filling with chili, coriander, garam masala, ajwain and amchur, and the griddle method follow Veg Recipes of India.
+ok  Archana's Kitchen uses an all-purpose and semolina dough with a 2 hour chill and a cooked onion and paneer filling, then the same stuff-roll-griddle method; neither page gives pan temperatures or cooking times, so I used medium-high heat and about 2 to 3 minutes per side as my own estimate.
+
+# mozzarella-stuffed-breadsticks
+src Berly's Kitchen | https://www.berlyskitchen.com/easy-cheese-stuffed-breadsticks/
+src The Country Cook | https://www.thecountrycook.net/easy-cheese-stuffed-breadsticks/
+ok  Six pieces of 14 oz (400 g) dough, one string cheese each, the butter, salt, garlic powder and Italian seasoning brush, 1/2 cup shredded mozzarella, 220°C (425°F) and 12 to 14 minutes follow Berly's Kitchen.
+ok  The Country Cook uses 32 oz of dough around 16 cheese sticks with garlic butter and shredded cheese at 220°C (425°F) for 12 to 14 minutes, the same ratio and bake; it also adds marinara for serving and says they freeze 3 months and keep 2 to 3 days, so I kept 3 and froze 3 months.
+
+# savoury-cheddar-walnut-rugelach
+src West of the Loop | https://westoftheloop.com/2019/05/13/cheddar-walnut-rugelach-for-shavuot
+src My Jewish Learning | https://www.myjewishlearning.com/the-nosher/cheese-and-herb-rugelach/
+ok  Dough (1 cup flour, 4 oz each cold butter and cream cheese), cheddar, walnut and thyme filling, 12 wedges per disk, 175°C (350°F) and 20 to 25 minutes follow West of the Loop; the page gives no yield, so I counted 24 from two 12-wedge disks.
+ok  My Jewish Learning's cheese and herb rugelach uses the same butter and cream cheese in equal weights (with 2 cups flour for twice the amount of fat), a 350°F bake of 15 to 18 minutes and a thinner rolled-up wedge, which supports the dough ratio and temperature.
+
+# tuna-empanadillas
+src The Mediterranean Dish | https://www.themediterraneandish.com/tuna-empanadillas/
+src Spain on a Fork | https://spainonafork.com/baked-tuna-empanadas
+ok  Dough, filling, 16 empanadillas, 200°C (400°F) and the 10 plus 10 minute bake follow The Mediterranean Dish; I left out its optional hard-boiled egg.
+ok  Spain on a Fork fills six 3-inch turnovers with 2 tins of tuna, tomato, onion, pepper and parsley and bakes at 210°C for 15 to 18 minutes; its dough uses white wine, which I skipped as The Mediterranean Dish uses only water and oil.
+fix The Mediterranean Dish prints 2 cans of 12 ounces of tuna (680 g, written as 680 g here); Spain on a Fork uses about 37 g per turnover versus about 42 g here, so the amount is in line, but the can size is unusual and worth a check. I added "hot all the way through (70°C)", Health Canada's temperature for fish, since neither source gives one.
