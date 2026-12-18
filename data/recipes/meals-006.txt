@@ -136,8 +136,8 @@ Baby potatoes | 600 g | V
 Olive oil | 2/3 cup | S
 Salt and pepper | taste | S
 - Potatoes | 15 | Boil the halved potatoes until tender. Drain and toss with a little oil and salt.
-- Salsa verde | | Finely chop the herbs, capers, anchovies and garlic and mix with the lemon zest, vinegar and most of the oil.
-- Grill | 8 | Brush the swordfish with oil, season and grill over high heat, 3 to 4 minutes a side, until just opaque.
+- Salsa verde | | Finely chop the herbs, capers, anchovies and garlic and mix with the lemon zest, 1 tbsp lemon juice, vinegar and most of the oil.
+- Grill | 8 | Brush the swordfish with oil, season and grill over high heat, 3 to 4 minutes a side, until opaque and 70°C (158°F).
 - Serve | | Serve with the potatoes and plenty of salsa verde.
 
 # honey-sesame-chicken-prep-bowls | 5 | Easy
@@ -193,7 +193,7 @@ Olive oil | 4 tbsp | S
 Salt | taste | S
 - Marinate | 15 | Toss the chicken with 2 tbsp oil, the juice of one lemon, oregano, garlic and salt. 15 minutes works; 2 hours or more in the fridge (up to a day) gives the best flavour.
 - Grains | 30 | Simmer the farro in plenty of salted water until tender. Drain and toss with the rest of the oil and lemon juice.
-- Roast | 22 | Roast the chicken at 220°C (425°F) until charred and cooked through. Slice.
+- Roast | 22 | Roast the chicken at 220°C (425°F) until charred and cooked through to 74°C (165°F). Slice.
 - Pack | | Divide grains, chicken, chopped vegetables, olives and feta among 5 containers with a scoop of hummus. Keeps 4 days.
 
 # beef-and-broccoli-freezer-packs | 8 | Easy
@@ -358,7 +358,7 @@ Salt | taste | S
 - Eat | | Keeps 4 days. Shake into a bowl and toss.
 
 # hearty-vegetable-barley-soup | 8 | Easy
-Pearl barley | 3/4 cup | P
+Pearl barley | 1 cup | P
 Onion | 1 | V
 Carrots | 3 | V
 Celery stalks | 3 | V

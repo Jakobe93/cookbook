@@ -343,7 +343,7 @@ Salt and pepper | taste | S
 - Blind bake | 15 | Heat the oven to 200°C (400°F) and bake the crust with weights, then 5 minutes without.
 - Filling | 2 | Blanch the asparagus pieces for 2 minutes. Scatter in the crust with the ham, green onions and cheese.
 - Custard | | Whisk the eggs, cream, milk, mustard, salt and pepper and pour over.
-- Bake | 35 | Bake at 165°C (325°F) until just set. Rest 15 minutes.
+- Bake | 50 | Bake at 175°C (350°F) until just set and the centre reaches 74°C (165°F). Rest 15 minutes.
 
 # wild-blueberry-pancakes | 4 | Easy
 All-purpose flour | 1 1/2 cup | P

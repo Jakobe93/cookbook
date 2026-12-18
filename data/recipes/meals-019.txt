@@ -194,7 +194,7 @@ Sesame seeds | 1 tsp | P
 Vegetable oil | 1 tbsp | S
 - Marinate | 10 | Mix the gochujang, soy sauce, honey, garlic, ginger and sesame oil and toss with the pork. 10 minutes works; 1 hour or more in the fridge (up to a day) gives the best flavour.
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
-- Stir-fry | 8 | Cook the pork in the oil over high heat until caramelised, then add the sliced onion and zucchini until tender.
+- Stir-fry | 8 | Cook the pork in the oil over high heat until caramelised and cooked through to 71°C (160°F), then add the sliced onion and zucchini until tender.
 - Serve | | Top with green onions and sesame seeds and serve with rice.
 
 # lamb-keema-with-peas | 4 | Easy
@@ -281,7 +281,7 @@ Green onions | 2 | V
 Vegetable oil | 1 tbsp | S
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
 - Glaze | | Mix the hoisin, soy sauce, vinegar, ginger and garlic.
-- Bake | 12 | Brush the salmon with the glaze and bake at 200°C (400°F) with the oiled broccoli on the same pan until the salmon flakes.
+- Bake | 12 | Brush the salmon with the glaze and bake at 200°C (400°F) with the oiled broccoli on the same pan until the salmon flakes and reaches {fish}.
 - Serve | | Sprinkle with sesame seeds and green onions.
 
 # skillet-ravioli-lasagna | 4 | Easy

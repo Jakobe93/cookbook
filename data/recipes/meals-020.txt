@@ -418,7 +418,7 @@ Lemon | 1 | V
 Olive oil | 3 tbsp | S
 Salt and pepper | taste | S
 - Tomatoes | 8 | Heat the oven to 200°C (400°F). Toss the tomatoes, olives, capers, garlic and 2 tbsp oil in a baking dish and roast until the tomatoes start to burst.
-- Fish | 12 | Nestle in the seasoned haddock, drizzle with the rest of the oil and lemon juice and bake until it flakes.
+- Fish | 12 | Nestle in the seasoned haddock, drizzle with the rest of the oil and lemon juice and bake until it flakes and reaches 70°C (158°F).
 - Serve | | Scatter with basil and parsley.
 
 # light-chicken-and-vegetable-curry | 4 | Easy

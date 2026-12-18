@@ -1,0 +1,215 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# gochujang-pork-stir-fry
+src Pork Checkoff | https://pork.org/recipes/30-min-pork-veggie-gochujang-stir-fry/
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/pork-stir-fry/
+ok  Pork Checkoff uses 450 g pork, 3 tbsp gochujang, 3 tbsp soy sauce, 1 tbsp honey and 1 tsp sesame oil for 4; Chili Pepper Madness 680 g pork with 2 tbsp gochujang and 2 tbsp soy sauce. Ours (500 g pork, 3 tbsp gochujang, 2 tbsp soy sauce, 1 tbsp honey, 1 1/2 cups rice to 2 1/4 cups water) is in range.
+fix Stir-fry step now says cook the pork to 71°C (160°F): ours only said "until caramelised"; both sources cook it through (4 to 7 minutes total) and our rule for pork is 71°C
+
+# greek-chicken-grain-bowls
+src Damn Delicious | https://damndelicious.net/2016/11/16/greek-chicken-meal-prep-bowls/
+src Skinnytaste | https://www.skinnytaste.com/greek-chicken-meal-prep-rice-bowls
+ok  Damn Delicious uses 900 g chicken, 1 cup brown rice and 1 1/2 lb tomatoes for 5 bowls; Skinnytaste 680 g chicken and 1 1/4 cups quick brown rice for 4. Ours (900 g thighs, 1 1/2 cups farro, 400 g tomatoes, 1 cup hummus, 150 g feta for 5) agrees, and the 220°C roast for 22 minutes suits boneless thighs.
+fix Roast step now says cooked through to 74°C (165°F): ours only said "cooked through" and chicken must reach 74°C
+
+# greek-lamb-burgers-with-feta
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/greekstyle-lamb-burgers.html
+src Jo Cooks | https://www.jocooks.com/recipes/greek-lamb-burgers/
+ok  Once Upon a Chef uses 680 g lamb for 6 patties with 3 tbsp mint, 1 tsp oregano, 2 cloves garlic; Jo Cooks 680 g for 4 patties with 1 tsp cumin, 1 tbsp oregano and about 5 minutes a side. Ours (600 g for 4 patties, 150 g each, with cumin, oregano, mint, garlic, 8 minutes total) agrees, and it already cooks to 71°C.
+
+# greek-orzo-salad-jars
+src How Sweet Eats | https://www.howsweeteats.com/wprm_print/greek-orzo-salad-in-a-jar
+src Baker by Nature | https://bakerbynature.com/greek-orzo-salad
+ok  Baker by Nature uses 454 g orzo, 1 can chickpeas, 1/2 cup oil, 3 tbsp red wine vinegar and 1 1/2 tbsp lemon juice for 8 servings, cooked 7 to 8 minutes, keeps 5 days; How Sweet Eats uses 1/2 cup oil, 1/4 cup vinegar, 3 tbsp lemon juice and 1 cup chickpeas for 4 jars. Scaled to 5 jars, ours (300 g orzo, 1 can chickpeas, 1/3 cup oil, 2 tbsp vinegar, 2 lemons, 9 minutes, keeps 5 days) agrees.
+
+# greek-salad-wraps
+src The Garden Grazer | https://www.thegardengrazer.com/greek-salad-wrap/
+src Mashed | https://www.mashed.com/2242627/10-minute-greek-salad-wrap-recipe/
+ok  Garden Grazer uses 1/2 cup hummus for 5 wraps with 2 tbsp red wine vinegar and 2 tbsp lemon juice; Mashed uses 1 cup hummus, 4 oz feta, 1 tbsp oil, 1 tbsp vinegar and 1/2 tsp oregano for 4 wraps. Ours (1/2 cup hummus, 100 g feta, 1 tbsp each oil and vinegar, 1/2 tsp oregano for 4) agrees; nothing cooked.
+
+# greek-sheet-pan-chicken-and-potatoes
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/greek-chicken-and-potatoes/
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/greek-sheet-pan-chicken-22117700
+ok  Tastes Better From Scratch uses 900 g potatoes, 5 bone-in thighs, 6 tbsp oil, 425°F and 165°F (74°C); Food Network uses 6 thighs, 5 tbsp oil, 450°F for 40 to 45 minutes, 165°F. Ours (8 thighs, 900 g potatoes, 1/4 cup oil, 220°C (425°F), 45 minutes, 74°C) agrees.
+
+# greek-turkey-meatball-bowls
+src Ambitious Kitchen | https://ambitiouskitchen.com/greek-turkey-meatballs
+src Inquiring Chef | https://inquiringchef.com/greek-turkey-meatballs-with-orzo-and-tzatziki/
+ok  Ambitious Kitchen uses 450 g ground turkey, 1 egg, 1/2 cup breadcrumbs, 1 1/3 cups orzo, bakes at 400°F for 17 to 23 minutes to 165°F; Inquiring Chef 570 g turkey, 1 egg, 1/2 cup panko, 2 cups orzo, 165°F. Ours (600 g, 1 egg, 1/4 cup crumbs, 1 cup orzo, 200°C (400°F), 74°C) agrees.
+
+# greek-yogurt-parfaits
+src Jo Cooks | https://www.jocooks.com/recipes/yogurt-parfait/
+src Chelsea's Messy Apron | https://www.chelseasmessyapron.com/parfait/
+ok  Jo Cooks uses 2 cups yogurt, 1 cup granola, 1 cup berries and 1/4 cup honey for 2; Chelsea's uses 3 cups yogurt, 1 cup granola and 3 cups fruit for 4 (1 1/2 cups yogurt, 1/2 cup granola, 1 1/2 cups fruit per 2). Ours (1 1/2 cups yogurt, 3/4 cup granola, 1 cup berries, 2 tbsp honey for 2, granola added last) agrees.
+
+# green-protein-smoothie
+src Eating Bird Food | https://www.eatingbirdfood.com/hooked-on-green-smoothies-the-green-elvis/
+src Well Plated | https://www.wellplated.com/green-smoothie/
+ok  Eating Bird Food uses 1/2 frozen banana, 1 to 2 tbsp peanut butter, 1 scoop protein and 3/4 cup milk for 1; Well Plated 3/4 cup milk, 2 oz spinach, 1/2 banana, 1/2 cup frozen mango and 1 tbsp nut butter. Ours has the same 3/4 cup milk, 1 tbsp peanut butter, 1/2 cup mango and protein with a whole banana plus yogurt, thicker but with a splash-more-milk note, which is normal variation.
+
+# green-shakshuka
+src The Mediterranean Dish | https://www.themediterraneandish.com/green-shakshuka-recipe/
+src Olive and Mango | https://oliveandmango.com/green-shakshuka
+ok  The Mediterranean Dish uses 4 eggs for 4 over about 500 g greens (kale, spinach) covered 4 minutes; Olive and Mango 4 to 6 eggs, 8 cups greens, a leek, 1/4 cup feta. Ours (6 eggs, 200 g spinach, 2 cups kale, leek, zucchini, 75 g feta) agrees.
+fix Eggs step now cooks until whites set and yolks firm (no runny yolk): both sources are written for runny yolks, which our egg rule does not allow (Olive and Mango gives about 5 minutes covered for firm yolks; our 8 minutes covers it)
+
+# grilled-chicken-with-strawberry-salsa
+src Mel's Kitchen Cafe | https://www.melskitchencafe.com/grilled-chili-lime-chicken-with-strawberry-avocado-salsa/
+src Easy Chicken Recipes | https://easychickenrecipes.com/grilled-chicken-with-strawberry-salsa/
+ok  Mel's Kitchen Cafe uses 4 breasts, 6 to 8 oz strawberries, 2 tbsp lime juice, grills 6 to 7 minutes a side to 165°F; Easy Chicken Recipes 1 lb strawberries and 2 jalapeños, 15 to 20 minutes total. Ours (4 breasts, 2 cups strawberries, jalapeño, lime, 12 minutes, 74°C) agrees.
+
+# grilled-halloumi-salad
+src Little Spice Jar | https://littlespicejar.com/grilled-halloumi-watermelon-salad/
+src Olive Magazine | https://www.olivemagazine.com/recipes/vegetarian/halloumi-and-watermelon-salad/
+ok  Little Spice Jar uses 227 to 283 g halloumi, grilled 2 to 3 minutes a side, with 2 tbsp lime juice and 1 to 2 tbsp honey; Olive Magazine 500 g halloumi for 8 (62 g each) with 2 tbsp oil and 2 tbsp vinegar. Ours (250 g for 4, 1 tbsp oil to grill, 4 minutes, lemon, honey, 4 tbsp oil total) agrees.
+
+# grilled-octopus-with-potatoes
+src Weekday Pescatarian | https://weekdaypescatarian.com/simple-greek-grilled-octopus-recipe/
+src Food Network | https://www.foodnetwork.com/recipes/grilled-octopus-with-vinegar-recipe-1914132.amp
+ok  Weekday Pescatarian simmers raw octopus about 1 hour with bay leaves and grills 3 to 5 minutes (1 1/2 lb cooked for 3 to 4, oil, vinegar, oregano, lemon); Food Network simmers 1 hour, grills 10 minutes a side, 1/2 cup oil and 1/4 cup lemon juice. Ours (1.2 kg raw, 60 minute simmer, 8 minute grill, 1/3 cup oil, 2 lemons, vinegar, oregano) agrees.
+fix Grill step now says hot through to 74°C (165°F): ours had no doneness check after the simmer and shellfish rule is 74°C; Weekday Pescatarian grills until the meat is hot
+
+# grilled-pork-chops-with-peach-salsa
+src Food Network | https://www.foodnetwork.com/recipes/sandra-lee/grilled-pork-chops-with-peach-salsa-recipe-1921074
+src Le Creme de la Crumb | https://www.lecremedelacrumb.com/glazed-pork-chops-with-peach-salsa/
+ok  Food Network grills 4 chops 4 to 6 minutes a side over medium-high with 2 peaches and 1/2 red onion; Le Creme de la Crumb 4 yellow peaches, 1/2 red onion, jalapeño, grills about 11 to 14 minutes in all. Ours (4 chops, 3 peaches, red onion, jalapeño, 12 minutes medium-high, rest 5) agrees and it already uses the pork temperature token (71°C in safe mode).
+
+# grilled-salmon-with-avocado-salsa
+src The Recipe Critic | https://therecipecritic.com/grilled-salmon-avocado-salsa/
+src Diethood | https://diethood.com/grilled-salmon-with-avocado-salsa/
+ok  The Recipe Critic uses 900 g salmon for 4 with 1 tsp each chili powder and spices and 2 limes, grilled 3 to 5 minutes a side; Diethood 900 g for 6, 425°F, 10 to 12 minutes, 145°F. Ours (4 fillets, 1 tsp chili powder and cumin, 2 avocados, 2 limes, 8 minutes) agrees.
+fix Grill step now says flakes and reaches {fish} (70°C (158°F) in safe mode): ours only said "just flakes"; both sources give 145°F and fish must reach 70°C
+
+# grilled-swordfish-with-salsa-verde
+src Panning the Globe | https://www.panningtheglobe.com/grilled-swordfish-steaks-salsa-verde
+src RTE | https://www.rte.ie/lifestyle/recipes/2011/1003/746471-seared-swordfish-with-salsa-verde
+ok  Panning the Globe grills 170 to 225 g steaks 4 minutes then 2 to 6, with 3/4 cup oil, 3 tbsp capers, 6 anchovies and parsley or basil; RTE griddles 175 g steaks 3 minutes a side with 6 tbsp oil, 2 tbsp capers, 4 anchovies, 1 tbsp each vinegar and lemon juice. Ours (4 steaks, 2/3 cup oil, 1 tbsp capers, 2 anchovies, 1 tbsp vinegar, 3 to 4 minutes a side) agrees.
+fix Grill step now says until opaque and 70°C (158°F): ours said only "just opaque" and Panning the Globe even removes it slightly pink; our fish rule is 70°C
+fix Salsa verde now includes 1 tbsp lemon juice with the zest: RTE uses 1 tbsp lemon juice and Panning the Globe 1/3 cup; ours used only zest and 1 tbsp vinegar so the sauce had little acid for 2/3 cup oil
+
+# grilled-tilapia-with-mango-salsa
+src The Girl Who Ate Everything | https://the-girl-who-ate-everything.com/?p=38
+src My San Francisco Kitchen | https://www.mysanfranciscokitchen.com/easyrecipe-print/5002-0/
+ok  The Girl Who Ate Everything grills 170 g fillets 3 to 4 minutes a side with 1 mango, 1/2 red pepper, 1 jalapeño, 2 tbsp lime juice; My San Francisco Kitchen 3 to 4 minutes a side with 3/4 cup mango. Ours (4 fillets, 1 mango, 1/2 pepper, jalapeño, lime, about 3 minutes a side, rice 1 cup to 2 cups water) agrees.
+fix Grill step now says flakes and reaches 70°C (158°F): ours only said "until it flakes"; both sources judge by flaking and our fish rule is 70°C
+
+# grilled-veggie-and-hummus-wraps
+src Food Network | https://www.foodnetwork.com/recipes/ellie-krieger/hummus-and-grilled-vegetable-wrap-recipe-1910036.amp
+src Work Week Lunch | https://workweeklunch.com/grilled-veggie-hummus-wraps/
+ok  Food Network (Ellie Krieger) uses 1 cup hummus, 2 zucchini, 1 red pepper, 2 cups spinach for 4 wraps, grilled about 4 minutes a side; Work Week Lunch 2 zucchini, 1 eggplant, 1 pepper and 1/4 cup hummus per wrap for 3. Ours (1 cup hummus, zucchini, pepper, half eggplant, onion, 2 cups spinach, 10 minutes grilling, 4 wraps) agrees.
+
+# ground-beef-and-potato-skillet
+src Well Plated | https://www.wellplated.com/ground-beef-and-potatoes/
+src I Heart Naptime | https://www.iheartnaptime.net/ground-beef-and-potatoes
+ok  Well Plated uses 450 g beef, 450 g potatoes, 1 onion, 1 pepper, 2 tsp smoked paprika, about 6 minutes for the potatoes and 6 to 8 for the beef; I Heart Naptime 450 g beef and 680 g potatoes for 6, cooked until no longer pink. Ours (500 g beef, 600 g potatoes, onion, pepper, 1 tsp paprika, 15 plus 8 minutes, beef to 71°C) agrees.
+
+# ground-turkey-and-veggie-prep-boxes
+src Sweet Peas and Saffron | https://sweetpeasandsaffron.com/wprm_print/meal-prep-with-ground-turkey
+src Primavera Kitchen | https://www.primaverakitchen.com/ground-turkey-cauliflower-rice-veggie-bowls-meal-prep/
+ok  Sweet Peas and Saffron uses 450 g turkey for 4 boxes, 3 tbsp soy sauce, 1 1/2 tsp sesame oil, garlic and ginger, turkey 5 to 8 minutes, keeps 4 days; Primavera Kitchen 450 g for 4, keeps 4 days. Ours (900 g for 5, 1/4 cup tamari, 1 tsp sriracha, 74°C, keeps 4 days) is in range and has the ground-poultry temperature.
+
+# ground-turkey-stir-fry
+src Crazy for Crust | https://www.crazyforcrust.com/wprm_print/ground-turkey-stir-fry-recipe-with-broccoli
+src The Endless Meal | https://www.theendlessmeal.com/ground-turkey-stir-fry/
+ok  Crazy for Crust uses 450 g turkey, 4 cups broccoli, 1/2 cup soy sauce with water and cornstarch for 4; The Endless Meal 450 g turkey, 1/4 cup hoisin, 3 cloves garlic, 1 tbsp ginger, 5 to 6 minutes for the turkey (it also uses sherry, which ours does not). Ours (500 g, 3 tbsp soy sauce, 2 tbsp hoisin, 3 garlic, 1 tsp ginger, 74°C, 1 1/2 cups rice to 2 1/4 cups water) agrees.
+
+# gyudon-beef-rice-bowl
+src Just One Cookbook | https://www.justonecookbook.com/gyudon
+src The Woks of Life | https://thewoksoflife.com/gyudon-recipe-beef-rice/
+ok  Just One Cookbook uses 225 g beef, 1/2 onion, 1/2 cup dashi, 3 tbsp soy sauce, 2 tbsp mirin, 1 tbsp sugar for 2 (3 to 4 minutes covered); The Woks of Life 450 g beef, 2 onions, 1 cup dashi, 2 tbsp each soy sauce and mirin for 4. Ours (500 g, 1 onion, 1 cup dashi, 1/4 cup soy sauce, 1/4 cup mirin, 1 tbsp sugar, 2 cups rice to 2 1/2 cups water) agrees; mirin simmered in the sauce is allowed.
+fix Egg changed from "raw or soft-poached" to fried or poached until the white and yolk are set: our egg rule allows no raw or runny egg (Woks of Life fries sunny-side up, Just One Cookbook adds a raw yolk as a variation)
+fix Beef step now says no longer pink and cooked through (at least 63°C (145°F)): ours had no beef temperature
+
+# hainanese-chicken-rice
+src Omnivore's Cookbook | https://omnivorescookbook.com/hainanese-chicken-rice/
+src Hungry Huy | https://www.hungryhuy.com/hainanese-chicken-rice/
+ok  Omnivore's Cookbook poaches a 1.4 to 1.8 kg bird at a bare simmer 25 to 40 minutes to 74°C in the thigh, rice 2 rice-cooker cups to 1 3/4 cups broth, ice bath, sesame oil rub; Hungry Huy poaches at no more than 77°C, rice 1:1 with stock, ginger-scallion and chili sauces. Ours (1.6 kg bird, never boiling, 82°C thigh for whole poultry, 2 cups rice to 2 1/2 cups broth, ice bath, sesame oil, 2 sauces) agrees and is stricter on temperature.
+
+# halloumi-and-veggie-skewers
+src Kitchen Treaty | https://www.kitchentreaty.com/halloumi-vegetable-skewers/
+src Tasty | https://tasty.co/recipe/halloumi-and-vegetables-skewers
+ok  Kitchen Treaty uses 255 g halloumi for 4 skewers, 1/4 cup oil, 2 tbsp lemon juice, 1 garlic clove, 1 tsp oregano, marinates 20 to 30 minutes, grills 10 to 12 minutes; Tasty 250 g halloumi for 6, grills 2 to 3 minutes a side. Ours (450 g halloumi, 3 tbsp oil, lemon, 1 garlic clove, 1 tsp oregano, 10 minute marinade, 8 minutes) is in range.
+
+# haluski-cabbage-and-noodles
+src Taste of Home | https://www.tasteofhome.com/recipes/haluski/
+src Dinner at the Zoo | https://www.dinneratthezoo.com/haluski-cabbage-and-noodles/
+ok  Taste of Home uses 3 tbsp butter, 1/2 head cabbage and 2 cups noodles for 6, cabbage cooked about 20 minutes; Dinner at the Zoo 225 g noodles, 4 cups cabbage, 1 cup onion, 2 tbsp butter plus bacon for 4. Ours (350 g noodles, 1/2 cabbage, 2 onions, 1/3 cup butter, 20 minutes) is in range, just richer in butter.
+
+# ham-and-asparagus-quiche
+src Jessica Gavin | https://www.jessicagavin.com/savory-ham-and-asparagus-quiche-recipe/
+src Casual Foodist | https://casualfoodist.com/wprm_print/ham-and-asparagus-quiche
+ok  Jessica Gavin uses 4 eggs, 1 1/4 cups half-and-half, 225 g ham, 1 cup Swiss for 8 in a 9 inch plate; Casual Foodist 4 eggs, 1 cup milk, 8 oz ham, 1 cup Gruyère for 8. Ours (4 eggs, 1 1/2 cups cream and milk, 200 g ham, 150 g Gruyère, 250 g asparagus, deep-dish crust for 6) agrees.
+fix Bake 165°C (325°F) for 35 minutes -> 175°C (350°F) for 50 minutes until just set and 74°C (165°F) in the centre: Jessica Gavin bakes at 350°F for 50 to 60 minutes and Casual Foodist 400°F for 40 minutes, so 325°F for 35 minutes would leave a deep-dish custard raw; custards must reach 74°C
+
+# ham-and-bean-soup
+src America's Test Kitchen | https://www.americastestkitchen.com/cookscountry/recipes/3982-ham-and-bean-soup
+src Tasting Table | https://www.tastingtable.com/1163072/herby-ham-and-bean-soup-recipe
+ok  America's Test Kitchen uses 450 g soaked navy beans, 2 smoked hocks, 450 g ham, 1 L broth plus 1.4 L water for 6 to 8, simmered 1 1/4 to 1 1/2 hours; Tasting Table 225 g beans, 1 hock, 2 L stock for 4, about 2 hours. Ours (450 g beans, 1 hock, 250 g ham, 1 L broth plus 1 L water for 8, 75 minutes) agrees.
+
+# ham-and-cheese-croissants
+src Damn Delicious | https://damndelicious.net/2019/09/20/baked-ham-and-cheese-croissants/
+src Spend With Pennies | https://www.spendwithpennies.com/ham-and-cheese-croissant/
+ok  Spend With Pennies uses 4 croissants, 225 g ham, 4 cheese slices, 350°F for 9 to 12 minutes; Damn Delicious 12 mini croissants, 340 g ham, 375°F for 15 to 18 minutes. Ours (4 croissants, 8 ham slices, 4 cheese slices, 180°C (350°F), 8 minutes until the cheese melts) agrees; ham is cooked deli ham.
+
+# ham-and-cheese-sliders
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/ham-cheese-sliders.html
+src Preppy Kitchen | https://preppykitchen.com/ham-and-cheese-sliders/
+ok  Once Upon a Chef uses 12 rolls, 225 g ham, 300 g Swiss, 4 tbsp butter, 1 tbsp Dijon, 2 tsp Worcestershire, 350°F for 22 to 25 minutes; Preppy Kitchen 12 rolls, 6 tbsp butter, 350°F, 20 minutes covered plus 5 uncovered. Ours (12 buns, 300 g ham, 8 Swiss slices, 1/4 cup butter, 180°C (350°F), 12 minutes covered then uncovered) agrees.
+
+# hamburger-soup
+src Well Plated | https://www.wellplated.com/hamburger-soup/
+src Taste of Home | https://www.tasteofhome.com/recipes/hamburger-vegetable-soup/
+ok  Well Plated uses 900 g beef for 6 with 3 to 4 cups broth, potato, tomato paste, simmered 25 to 30 minutes; Taste of Home 450 g beef, 3 cups broth, 28 oz tomatoes, carrots, celery, potatoes for 8 to 10, simmered 45 to 60 minutes. Ours (500 g beef, 1.25 L broth, 796 ml tomatoes, 2 potatoes, 30 minute simmer, beef to 71°C) agrees.
+
+# harira-moroccan-lentil-soup
+src The Mediterranean Dish | https://www.themediterraneandish.com/harira-recipe/
+src The Splendid Table | https://www.splendidtable.org/recipes/moroccan-harira-red-lentil-soup
+ok  The Mediterranean Dish uses 2 cups lentils, 1 can chickpeas, 2 cans tomatoes, 7 cups stock, 1/4 cup rice, turmeric, cinnamon, cumin, simmered about 45 minutes; The Splendid Table 1 1/4 cups red lentils, 28 oz tomatoes, 8 cups broth, turmeric, cinnamon, ginger, paprika, 45 minutes. Ours (3/4 cup brown lentils, chickpeas, 796 ml tomatoes, 1.5 L broth, vermicelli, same spices, 40 minutes) is on the lighter side for lentils but brown lentils keep their shape, so it is within range.
+
+# harvest-salad-with-apples-and-pecans
+src Le Creme de la Crumb | https://www.lecremedelacrumb.com/apple-pecan-salad-with-maple-vinaigrette/comment-page-2/
+src Mama Gourmand | https://www.mamagourmand.com/apple-pecan-salad/
+ok  Le Creme de la Crumb uses 1/2 cup oil, 4 tbsp cider vinegar, 3 tbsp maple syrup, 2 apples, 1/2 cup pecans, 1/3 cup cranberries for 6; Mama Gourmand 1/4 cup oil, 1 1/2 tbsp vinegar, 2 tbsp maple for 5. Scaled to 4, ours (1/3 cup oil, 3 tbsp vinegar, 2 tbsp maple, 2 apples, 1/2 cup pecans, 1/3 cup cranberries) agrees.
+
+# hash-brown-breakfast-casserole
+src Crazy for Crust | https://www.crazyforcrust.com/easy-hashbrown-casserole/
+src I Heart Naptime | https://www.iheartnaptime.net/hashbrown-breakfast-casserole
+ok  Crazy for Crust uses 450 g sausage, 340 to 510 g hash browns, 6 eggs, 1/2 cup milk, 1 1/2 cups cheddar for 12, 350°F for 60 to 70 minutes; I Heart Naptime 450 g sausage, 12 eggs, 1 1/4 cups milk, 1 1/2 cups cheese for 12, 350°F for 40 minutes. Ours (900 g hash browns, 450 g sausage to 71°C, 10 eggs, 1 cup milk, 200 g cheddar, 50 minutes at 180°C (350°F) until set) agrees.
+
+# hash-brown-egg-nests
+src Mel's Kitchen Cafe | https://www.melskitchencafe.com/hash-brown-veggie-egg-cups/
+src Sunset | https://sunset.com/recipe/hash-brown-egg-nests
+ok  Mel's Kitchen Cafe uses 3 cups hash browns and 2 tbsp butter for 12 cups, crusts 10 to 15 minutes at 400°F, eggs 13 to 15 minutes at 375°F; Sunset one egg per nest for 12, crusts at 425°F, eggs 15 to 18 minutes at 325°F. Ours (3 cups hash browns, 2 tbsp butter, 12 eggs, 220°C (425°F) crusts, 180°C (350°F) eggs) agrees.
+fix Eggs step: bake until whites set -> whites set and yolks firm, 15 to 18 minutes (timer 12 -> 15): Sunset leaves the yolks jiggly and Mel's sets only the centre; our egg rule allows no runny yolk, which needs longer than 12 minutes
+
+# hawaiian-pizza
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/hawaiian-pizza
+src Taste of Home | https://www.tasteofhome.com/recipes/hawaiian-pizza
+ok  Sally's Baking Addiction uses 1/2 cup sauce and 227 g mozzarella per 12 inch pizza at 475°F for 13 to 15 minutes; Taste of Home 3/4 cup sauce, 2 cups mozzarella, 1 1/2 cups ham and a 20 oz can of pineapple for 6, at 425°F for 15 to 20 minutes. Ours (450 g dough, 1/2 cup sauce, 250 g cheese, 120 g ham, 1 cup pineapple, 250°C (475°F), 12 minutes) agrees; the ham is already cooked.
+
+# hawaiian-pork-chops
+src The Recipe Critic | https://therecipecritic.com/hawaiian-pork-chops/
+src Taste of Home | https://www.tasteofhome.com/recipes/hawaiian-pork-chops/
+ok  The Recipe Critic sears 4 chops 3 minutes a side, simmers a sauce of 1 1/2 cups pineapple juice with soy sauce and sugar, to 145°F; Taste of Home sears 4 boneless chops 3 to 4 minutes a side, simmers in a pineapple sauce thickened with cornstarch, to 145°F. Ours (4 boneless chops, pineapple juice, 3 tbsp tamari, 2 tbsp sugar, 1 tsp cornstarch, rice 1 1/2 cups to 2 1/4 cups water) agrees and already uses the pork temperature token.
+
+# hearty-vegetable-barley-soup
+src Taste of Home | https://www.tasteofhome.com/recipes/hearty-vegetable-barley-soup
+src Budget Bytes | https://www.budgetbytes.com/vegetable-barley-soup/
+ok  Budget Bytes uses 1 cup pearl barley, 6 cups broth and a 28 oz can of tomatoes for 6 (30 minute simmer plus 15); Taste of Home 3/4 cup quick barley, 5 cups water and 14 oz tomatoes for 5. Ours uses 2 l broth and 796 ml tomatoes for 8, 45 minute simmer with pearl barley.
+fix Pearl barley 3/4 cup -> 1 cup: both sources use about 0.15 to 0.17 cup barley per serving and ours was 0.09; 1 cup in 2.8 l is still lighter than Budget Bytes
+
+# herb-baked-haddock-with-tomatoes
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/healthy-mediterranean-baked-haddock-9488537
+src Feasting at Home | https://www.feastingathome.com/baked-haddock-with-roasted-tomato-and-fennel
+ok  Food Network bakes 4 fillets (170 g) with tomatoes, 1/2 cup olives and 2 tbsp capers at 425°F for 15 to 20 minutes (it also uses white wine, which ours does not); Feasting at Home roasts 680 g tomatoes with 450 g haddock, 400°F, 7 to 8 minutes for the fish. Ours (4 fillets, 300 g tomatoes, olives, capers, 200°C (400°F), 8 plus 12 minutes) agrees.
+fix Fish step now says flakes and reaches 70°C (158°F): ours only said "until it flakes" and fish must reach 70°C
+
+# herb-crusted-rack-of-lamb
+src Taste of Home | https://www.tasteofhome.com/recipes/herb-crusted-rack-of-lamb/print
+src Food Network | https://www.foodnetwork.com/recipes/herb-crusted-rack-of-lamb-2108562.amp
+ok  Taste of Home uses 2 racks, 1/2 cup bread crumbs, 1 tbsp Dijon, 2 tbsp oil, 375°F for 30 to 40 minutes, 135°F medium-rare, rest 10 minutes; Food Network 1 rack for 2 at 425°F for about 20 minutes, rest 10 minutes. Ours (2 racks, 1/2 cup panko, 2 tbsp Dijon, sear then roast at 220°C (425°F) for 18 minutes, rest 10 minutes) agrees and already uses the beef-and-lamb doneness tokens (at least 63°C final).
+
+# hoisin-glazed-salmon
+src The Mom 100 | https://themom100.com/recipe/honey-hoisin-salmon
+src Taste of Home | https://www.tasteofhome.com/recipes/hoisin-pineapple-salmon
+ok  The Mom 100 uses 1/4 cup hoisin for 4 fillets (170 g each), broiled 10 minutes; Taste of Home 2 tbsp hoisin with pineapple and marmalade, 400°F for 12 to 15 minutes. Ours (4 fillets, 1/4 cup hoisin, 1 tbsp soy sauce, 200°C (400°F), 12 minutes, rice 1 1/2 cups to 2 1/4 cups water) agrees.
+fix Bake step now says flakes and reaches {fish} (70°C (158°F) in safe mode): ours only said "until the salmon flakes"; both sources judge by flaking and our fish rule is 70°C

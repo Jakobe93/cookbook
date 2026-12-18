@@ -102,7 +102,7 @@ Fresh cilantro | 1/4 cup | V
 Olive oil | 2 tbsp | S
 Salt | taste | S
 - Season | | Rub the salmon with the oil, spices and salt.
-- Grill | 8 | Grill or sear skin-side down until crisp, then flip and cook until it just flakes.
+- Grill | 8 | Grill or sear skin-side down until crisp, then flip and cook until it flakes and reaches {fish}.
 - Salsa | | Dice the avocados, tomatoes, onion and jalapeño and toss with lime juice, cilantro and salt.
 - Serve | | Top the salmon with the salsa.
 
