@@ -121,11 +121,12 @@ Tomato paste | 156 ml | P
 Crushed tomatoes (796 ml cans) | 3 | P
 Dried Italian seasoning | 1 tbsp | P
 Bay leaves | 2 | P
-Red wine (optional) | 1 cup | P
+Beef broth | 1 cup | P
+Red wine vinegar | 1 tbsp | P
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Base | 10 | Cook the finely chopped onions, carrots and celery in the oil in a large pot until soft.
-- Meat | 15 | Add the meats and brown, breaking them up. Add the garlic and tomato paste, then the wine. Make sure no pink is left in the meat (71°C).
+- Meat | 15 | Add the meats and brown, breaking them up. Add the garlic and tomato paste, then the broth and vinegar. Make sure no pink is left in the meat (71°C).
 - Simmer | 45 | Add the tomatoes, seasoning and bay leaves and simmer, stirring now and then, until thick. Season.
 - Freeze | | Cool and portion into containers or freezer bags. Keeps 4 months. Makes enough for about 3 family pasta dinners.
 
@@ -401,19 +402,19 @@ Salt | taste | S
 Chicken thighs, boneless | 700 g | M
 Soy sauce | 1/4 cup | P
 Brown sugar | 1/4 cup | P
-Bourbon or apple juice | 1/4 cup | P
-Apple juice | 1/4 cup | P
+Apple juice | 1/2 cup | P
 Ketchup | 1 tbsp | P
 Garlic | 2 cloves | V
 Fresh ginger, grated | 1 tsp | V
 Red pepper flakes | 1/4 tsp | P
-Cornstarch | 1 tsp | P
+Rice vinegar | 2 tsp | P
+Cornstarch | 1 tbsp | P
 Jasmine rice | 1 1/2 cup | P
 Green onions | 2 | V
 Vegetable oil | 1 tbsp | S
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
 - Chicken | 10 | Cube the chicken and sear in the oil until browned and cooked.
-- Glaze | 5 | Add the soy sauce, sugar, bourbon, apple juice, ketchup, garlic, ginger and pepper flakes and simmer until it coats the chicken. Thicken with the cornstarch mixed in a little water. The chicken is done at 74°C, with no pink left.
+- Glaze | 5 | Add the soy sauce, sugar, apple juice, ketchup, garlic, ginger and pepper flakes and simmer until it coats the chicken. Thicken with the cornstarch mixed in a little water, then stir in the rice vinegar. The chicken is done at 74°C, with no pink left.
 - Serve | | Serve over rice with green onions.
 
 # chicago-deep-dish-pizza | 6 | Hard

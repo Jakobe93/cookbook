@@ -609,17 +609,17 @@ Carrots | 2 | V
 Celery stalks | 2 | V
 Garlic | 6 cloves | V
 Tomato paste | 2 tbsp | P
-Dry red wine | 1 cup | P
 Diced tomatoes (398 ml can) | 1 | P
-Beef or chicken broth | 2 cup | P
+Beef or chicken broth | 3 cup | P
+Red wine vinegar | 1 tbsp | P
 Fresh rosemary | 2 | V
 Fresh thyme | 3 | V
 Bay leaves | 2 | P
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Brown | 15 | Season the shanks and brown well on all sides in the oil. Set aside.
-- Base | 10 | Cook the chopped vegetables and garlic, then the tomato paste. Add the wine and reduce by half.
-- Braise | 150 | Add the tomatoes, broth and herbs, return the shanks, cover and braise at 160°C (325°F) until the meat is falling off the bone.
+- Base | 10 | Cook the chopped vegetables and garlic, then the tomato paste. Add 1 cup of the broth and the vinegar and reduce by half.
+- Braise | 150 | Add the tomatoes, remaining broth and herbs, return the shanks, cover and braise at 160°C (325°F) until the meat is falling off the bone.
 - Serve | 10 | Skim the fat, reduce the sauce if needed and serve over mashed potatoes or polenta.
 
 # grilled-octopus-with-potatoes | 4 | Medium
@@ -645,15 +645,15 @@ Mixed wild mushrooms | 400 g | V
 Shallots | 2 | V
 Garlic | 2 cloves | V
 Fresh thyme | 4 | V
-Red wine | 1/2 cup | P
-Beef broth | 1/2 cup | P
-Heavy cream | 1/4 cup | D
+Beef broth | 1 cup | P
+Red wine vinegar | 1 1/2 tsp | P
+Heavy cream | 1/3 cup | D
 Butter | 3 tbsp | D
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Sear | 8 | Tie the roast, season generously and sear on all sides in the oil.
 - Roast | 30 | Roast at 220°C (425°F) until {red:3} inside. Rest 15 minutes; it climbs to {redfinal}.
-- Ragout | 15 | Brown the mushrooms in the butter, add the shallots, garlic and thyme, then the wine and broth and reduce. Stir in the cream and season.
+- Ragout | 15 | Brown the mushrooms in the butter, add the shallots, garlic and thyme, then the broth and vinegar and boil until reduced by half. Stir in the cream and season.
 - Serve | | Slice the beef and spoon the ragout over.
 
 # butternut-squash-ravioli-with-sage-butter | 4 | Medium

@@ -664,7 +664,7 @@ Salt | taste | S
 
 # black-eyed-pea-stew | 6 | Easy
 Black-eyed peas (540 ml cans) | 2 | P
-Sweet potato | 1 | V
+Sweet potato | 2 | V
 Onion | 1 | V
 Green bell pepper | 1 | V
 Celery stalks | 2 | V
@@ -680,7 +680,7 @@ Olive oil | 2 tbsp | S
 Salt | taste | S
 - Base | 8 | Cook the onion, pepper and celery in the oil until soft, then the garlic and spices.
 - Simmer | 25 | Add the cubed sweet potato, rinsed peas, tomatoes and broth and simmer until the sweet potato is tender.
-- Greens | 6 | Add the chopped greens and cook until tender. Finish with vinegar and salt.
+- Greens | 15 | Add the chopped greens and simmer until tender, about 15 minutes for collards or 8 for kale. Finish with vinegar and salt.
 
 # yu-xiang-eggplant-with-pork | 4 | Easy
 Chinese eggplants | 3 | V

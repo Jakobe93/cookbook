@@ -287,7 +287,7 @@ Beef broth | 500 ml | P
 Olive oil | 2 tbsp | S
 Salt | taste | S
 - Brown | 15 | Brown the beef in batches in a big pot and drain. Add the oil, onions and peppers and cook until soft, then the garlic and spices. Make sure no pink is left in the meat (71°C).
-- Simmer | 45 | Add the tomatoes, rinsed beans and broth and simmer, stirring now and then, until thick. Season.
+- Simmer | 60 | Add the tomatoes, rinsed beans and broth and simmer, stirring now and then, until thick. Season.
 - Store | | Cool and portion. Keeps 4 days in the fridge or 3 months frozen.
 
 # instant-pot-chicken-tikka | 6 | Easy

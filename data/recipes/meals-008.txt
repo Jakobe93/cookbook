@@ -323,9 +323,9 @@ Cremini mushrooms | 250 g | V
 Onion | 1 | V
 Garlic | 2 cloves | V
 Butter | 2 tbsp | D
-All-purpose flour | 1 tbsp | P
-Beef broth | 250 ml | P
-Dijon mustard | 1 tsp | P
+All-purpose flour | 2 tbsp | P
+Beef broth | 375 ml | P
+Dijon mustard | 1 tbsp | P
 Sour cream | 1/2 cup | D
 Egg noodles | 350 g | P
 Fresh parsley | 2 tbsp | V
@@ -334,7 +334,7 @@ Salt and pepper | taste | S
 - Noodles | 8 | Cook the noodles in salted water and drain.
 - Beef | 3 | Slice the steak into thin strips, season and sear in the oil over high heat in batches. Set aside.
 - Sauce | 10 | Cook the mushrooms and onion in the butter until browned, add the garlic and flour, then the broth and mustard and simmer until thick.
-- Finish | 2 | Return the beef to warm through. Off the heat, stir in the sour cream. Serve over the noodles with parsley.
+- Finish | 2 | Return the beef and warm through until it reaches at least 63°C (145°F). Off the heat, stir in the sour cream. Serve over the noodles with parsley.
 
 # chicken-lo-mein | 4 | Easy
 Lo mein or egg noodles | 300 g | P

@@ -1,0 +1,164 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# beef-bourguignon
+src RecipeTin Eats | https://www.recipetineats.com/beef-bourguignon-beef-burgundy/comment-page-7/
+src Taste of Home | https://www.tasteofhome.com/recipes/beef-bourguignon
+ok  RecipeTin uses 800 g chuck, 150 g bacon, 750 ml wine + 3 cups stock, 180°C for 2 1/2 hours; Taste of Home 680 g beef, 2 cups wine + 2 cups broth, about 2 hours. Ours (1.2 kg beef, 150 g bacon, 160°C for 150 minutes) agrees.
+fix Dry red wine 750 ml removed, Beef broth 500 ml -> 1.25 l plus Red wine vinegar 3 tbsp: no alcohol; both sources use about 1.5 l liquid with wine, so broth + 1 tbsp vinegar per cup replaces it
+fix Flour 3 tbsp -> 6 tbsp: both sources use 6 tbsp flour for 700-800 g beef, ours was far too little for 1.2 kg
+# beef-burrito-freezer-pack
+src Mel's Kitchen Cafe | https://www.melskitchencafe.com/freezer-beef-and-bean-burritos/
+src Taste of Home | https://www.tasteofhome.com/recipes/freezer-burritos/print
+ok  Mel's uses 340 g beef, 3/4 cup rice to 1 1/2 cups liquid, about 1 cup cheese per 7 burritos; Taste of Home 570 g beef, 1/2 cup filling per burrito, 12 burritos. Ours (900 g beef, 1 1/2 cups rice to 3 cups water, 300 g cheese for 10) agrees with the rice ratio and cheese per burrito.
+fix Reheating now says to heat until the centre reaches 74°C (165°F) and to add 30 seconds at a time: Taste of Home reheats until a thermometer reads 165°F, Mel's microwaves 1-2 minutes then in 30-second steps
+# beef-empanadas
+src RecipeTin Eats | https://www.recipetineats.com/beef-empanadas/
+src A Cozy Kitchen | https://www.acozykitchen.com/baked-empanadas
+ok  RecipeTin uses 420 g meat for 10-11 empanadas, 3 tbsp filling each, 220°C for 20 minutes, chopped egg and olives; A Cozy Kitchen 450 g beef for 9, 400°F for 20-25 minutes. Ours (500 g for 12, 2 tbsp filling, 200°C for 22 minutes, 71°C beef) agrees.
+# beef-enchilada-casserole
+src Foodie Crush | https://www.foodiecrush.com/beef-enchilada-casserole/
+src Spend With Pennies | https://www.spendwithpennies.com/beef-enchilada-casserole/
+ok  Foodie Crush uses 450 g beef, 830 ml sauce, 12 tortillas, 375°F, 25 min covered + 5 uncovered for 8; Spend With Pennies 450 g beef, 475 ml sauce, 10 tortillas, 280 g cheese, 350°F, 30 covered + 5-10 uncovered for 6. Ours has the same sauce, tortilla and cheese amounts.
+fix Bake 15 min covered + uncovered (25 total) -> 20 min covered + 10 uncovered (30 total): both sources bake 30-35 minutes in total
+# beef-goulash
+src Foodie Crush | https://www.foodiecrush.com/american-goulash/
+src Natasha's Kitchen | https://natashaskitchen.com/american-goulash-recipe
+ok  Foodie Crush uses 450 g beef, 1 1/2 cups macaroni, 15 oz tomatoes + 15 oz sauce + 1 1/2 cups broth, 15-18 min simmer for 6; Natasha's 450 g beef, 283 g macaroni, 28 oz tomatoes + 3 cups liquid, 20 min. Ours (500 g beef, 250 g macaroni, 796 ml tomatoes + 500 ml broth for 4) sits in the same range.
+# beef-kafta-plates
+src Saveur | https://www.saveur.com/article/Recipes/Kafta-Lebanese-Beef-Kebabs
+src Maureen Abood | https://maureenabood.com/lebanese-grilled-kafta/
+ok  Saveur uses 1/2 onion grated and drained, 2 tbsp parsley, allspice/cinnamon/cumin for 225 g beef; Maureen Abood 900 g beef, 2 tbsp grated onion, 3 tbsp parsley, 2 tsp salt, grilled 8 minutes. Ours (600 g, grated onion, 1/2 cup parsley, 8 kafta, 10 minutes) agrees. Ours cooks to 71°C (safer than their 135°F).
+# beef-kebabs-with-chimichurri
+src Skinnytaste | https://www.skinnytaste.com/steak-kebabs-with-chimichurri/
+src Food Network | https://www.foodnetwork.com/recipes/argentinean-beef-skewers-with-chimichurri-recipe-1910877
+ok  Skinnytaste uses 570 g sirloin, 1-inch cubes, grilled 2-3 minutes a side on high; Food Network 450 g filet, grilled about 6 minutes. Ours (700 g, charred vegetables, 10 minutes) agrees.
+fix Red wine vinegar 2 tbsp -> 1/4 cup: Food Network uses 1/4 cup vinegar + 3 tbsp lemon to 3/4 cup oil, Skinnytaste vinegar and oil 1:1; ours was 1:5 and too oily
+fix Serve step now says to refrigerate leftover chimichurri and use within 4 days (garlic and herbs in oil)
+# beef-rendang
+src RecipeTin Eats | https://www.recipetineats.com/wprm_print/beef-rendang
+src Rasa Malaysia | https://rasamalaysia.com/beef-rendang-recipe-rendang-daging/comment-page-8/
+ok  RecipeTin uses 1 kg chuck, 400 ml coconut milk, 1/3 cup desiccated coconut, 1 hr 15 covered + 30-40 min reducing; Rasa Malaysia 680 g, 1 cup coconut milk, 6 tbsp kerisik, 1-1 1/2 hours. Ours (1.2 kg, 800 ml coconut milk, 1/2 cup coconut) is wetter but simmers 130 minutes uncovered until dry, and the paste, tamarind and sugar match.
+# beef-stroganoff
+src Jessica Gavin | https://www.jessicagavin.com/beef-stroganoff/
+src The Kitchn | https://www.thekitchn.com/beef-stroganoff-recipe-23651072
+ok  Jessica Gavin uses 680 g sirloin, 2 tbsp flour, 1 1/2 cups broth, 1 tbsp Dijon, 1/2 cup sour cream for 4; The Kitchn 680 g, 3 tbsp flour, 2 cups broth, 1 tbsp Dijon, 2/3 cup sour cream for 6. Ours otherwise agrees (600 g, 1/2 cup sour cream, sour cream off the heat).
+fix Flour 1 tbsp -> 2 tbsp and Beef broth 250 ml -> 375 ml: sources use 1 1/3-1 1/2 tbsp flour per cup and 355-475 ml broth, ours was thin
+fix Dijon 1 tsp -> 1 tbsp: both sources use 1 tbsp
+fix Finish step now warms the beef to at least 63°C (145°F): safety temperature for beef was missing
+# beef-taco-skillet
+src Natasha's Kitchen | https://natashaskitchen.com/mexican-beef-and-rice-skillet/comment-page-3
+src Well Plated | https://www.wellplated.com/beef-taco-skillet/
+ok  Natasha's uses 450 g beef, 3/4 cup jasmine rice, 2 cups stock + a can of tomatoes, 15 min covered for 6; Well Plated 450 g beef, 1 cup brown rice, salsa + 1 1/2 cups water, 40-50 min. Ours (3/4 cup white rice, 1 1/2 cups broth + 398 ml tomatoes, 20 min covered) matches Natasha's rice to liquid.
+# beef-tenderloin-with-mushroom-ragout
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/roast-beef-tenderloin-with-mushroom-ragout-recipe-2041928
+src Natasha's Kitchen | https://natashaskitchen.com/wprm_print/beef-tenderloin-with-mushroom-sauce-video
+ok  Food Network uses 900 g roast, 1 lb mushrooms, 400°F about 25 minutes to 125°F, 1/3 cup cream, rest 10-15 minutes; Natasha's 900 g, 450 g mushrooms, 1 cup broth + 1/2 cup cream, rest 15-20 minutes. Ours (1.2 kg, 400 g mushrooms, 220°C, rest 15 minutes) agrees.
+fix Red wine 1/2 cup removed, Beef broth 1/2 cup -> 1 cup plus Red wine vinegar 1 1/2 tsp: no alcohol; Natasha's leaves wine out and uses 1 cup broth reduced by half
+fix Heavy cream 1/4 cup -> 1/3 cup: Food Network uses 1/3 cup and Natasha's 1/2 cup for 900 g roast
+# belgian-waffles-with-berries
+src Once Upon a Chef | https://onceuponachef.com/recipes/waffle-recipe.html/comment-page-1
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/belgian-waffles/
+ok  Tastes Better uses 1 3/4 cups flour, 3 tsp baking powder, 1/2 tsp salt, 1 3/4 cups milk, 2 separated eggs, 1/2 cup oil; Once Upon a Chef 1 1/2 cups flour + 1/2 cup cornstarch, 2 tsp baking powder, 2 cups buttermilk, 2 separated eggs, 10 tbsp fat. Ours (2 cups flour, 1 tbsp baking powder, 1 3/4 cups milk, 2 eggs, 1/3 cup butter) agrees.
+# berry-smoothie-packs
+src Budget Bytes | https://www.budgetbytes.com/smoothie-packs-my-favorite-smoothie/
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/freezer-smoothie-packs/
+ok  Budget Bytes uses about 170 g fruit + 1/2 banana per pack, a handful of spinach, 1 cup milk, freezes up to 3 months; Feel Good Foodie 1 cup fruit + 1 banana, 1 tbsp chia, 2 cups milk for 2 servings, up to 3 months. Ours (0.8 cup berries, 0.6 banana, 1 tbsp chia, 1 cup milk per pack, 3 months) agrees.
+# besan-chilla-chickpea-flour-omelette
+src Veg Recipes of India | https://www.vegrecipesofindia.com/besan-cheela-recipe-besan-chilla
+src Whisk Affair | https://www.whiskaffair.com/besan-chilla-recipe/
+ok  Veg Recipes uses 1 cup besan to 1/2-2/3 cup water with 1/4 cup each onion and tomato, 1/4-1/3 cup batter per chilla; Whisk Affair 1 cup besan to 3/4 cup water, about 2 minutes a side. Ours otherwise agrees on spices and method.
+fix Water 1 1/4 cup -> 1 cup: sources use 1/2-3/4 cup water per cup besan, ours was 5/6 cup per cup plus a lot of watery onion and tomato
+# bibimbap
+src RecipeTin Eats | https://www.recipetineats.com/bibimbap/
+src Maangchi | https://www.maangchi.com/recipe/bibimbap/comment-page-15
+ok  RecipeTin uses 250 g beef, 4 cups cooked rice, 4 tbsp gochujang, 2 tbsp rice vinegar; Maangchi 225 g beef, 2 cups dry rice to 2 cups water (5 cups cooked), 1 tbsp soy in the marinade. Ours (300 g beef, 2 cups rice to 2 1/2 cups water, 4 eggs) agrees.
+fix Beef step now cooks the beef until at least 63°C (145°F): safety temperature was missing
+fix Eggs now fried until whites are firm and yolks set instead of sunny-side up: no undercooked eggs (sources serve runny yolks)
+# big-batch-beef-chili
+src Once Upon a Chef | https://onceuponachef.com/recipes/classic-beef-chili.html/comment-page-2
+src Rachel Cooks | https://www.rachelcooks.com/chili-enough-to-feed-an-army
+ok  Once Upon a Chef uses 1.1 kg beef, 28 oz tomatoes, 3 cups broth, 3 tbsp chile powders, beans in the last 30 minutes, simmer 2 hours; Rachel Cooks 900 g beef, 2 cans beans, 28 oz + 14.5 oz tomatoes, 2 tbsp chili powder, at least 1 hour. Ours (1.5 kg, 1/4 cup chili powder, 1.6 l tomatoes, 3 cans beans) scales correctly.
+fix Simmer 45 -> 60 minutes: both sources simmer at least 1 hour
+# big-batch-freezer-meat-sauce
+src Taste of Home | https://www.tasteofhome.com/recipes/big-batch-beef-sauce/print
+src Kitchen Frau | https://www.kitchenfrau.com/big-batch-meat-sauce/
+ok  Taste of Home uses 1.8 kg beef, 3 x 28 oz tomatoes + 2 x 6 oz paste, simmer 1-1 1/2 hours, freezes 3 months; Kitchen Frau 1.4 kg mixed meats, 28 oz tomatoes, 1 cup red wine, 30 minutes, freezes 6 months. Ours (2 kg meat, 2.4 l tomatoes, 156 ml paste, 45 minutes, 4 months) agrees.
+fix Red wine (optional) 1 cup replaced by Beef broth 1 cup + Red wine vinegar 1 tbsp: no alcohol, Kitchen Frau uses wine
+# big-batch-taco-meat
+src Dash for Dinner | https://dashfordinner.com/how-to-make-and-freeze-taco-meat
+src Once a Month Meals | https://onceamonthmeals.com/recipes/bulk-taco-meat/amp
+ok  Dash for Dinner uses 1.8 kg beef, 8-12 tbsp taco seasoning, 2 cups water, 1 lb serves 4, fridge 3-4 days, freezer 3 months; Once a Month Meals simmers with tomato sauce and 1-2 tbsp water. Ours (1.5 kg, about 5 1/2 tbsp spices + 3 tbsp paste, 1 cup water, 4 days / 3 months) agrees.
+# biscuits-and-sausage-gravy
+src Natasha's Kitchen | https://natashaskitchen.com/biscuits-and-gravy-recipe/
+src Brown Eyed Baker | https://www.browneyedbaker.com/buttermilk-biscuits-with-sausage-gravy/
+ok  Natasha's uses 2 cups flour, 1 1/2 tbsp baking powder, 1/2 cup butter, 450 g sausage, 1/4 cup flour to 2 1/2 cups milk, 450°F for 12-15 minutes; Brown Eyed Baker 2 1/2 cups flour, 2 tbsp baking powder, 1/2 cup butter, 1 cup buttermilk, 425°F 10-15 minutes. Ours agrees on butter, buttermilk, gravy and oven.
+fix Baking powder 1 tbsp -> 1 1/2 tbsp: sources use 2 1/4-2 2/5 tsp per cup of flour, ours was 1 1/2 tsp
+# bistecca-with-arugula-and-parmesan
+src MasterClass | https://www.masterclass.com/articles/bistecca-alla-fiorentina-recipe
+src Food Network | https://www.foodnetwork.com/recipes/michael-chiarello/bistecca-all-fiorentina-recipe-1941727
+ok  MasterClass uses a 2 lb porterhouse, 5-7 minutes a side over high heat, rest 10 minutes; Food Network (Chiarello) two 2 lb porterhouses for 4, 30 minutes at room temperature, 5-6 minutes a side. Ours (1 kg, 5-6 minutes a side, 10 minute rest, doneness by temperature) agrees.
+# black-bean-and-corn-salad
+src Love and Lemons | https://www.loveandlemons.com/BLACK-BEAN-AND-CORN-SALAD
+src Spend With Pennies | https://www.spendwithpennies.com/black-bean-and-corn-salad/
+ok  Love and Lemons uses 1 1/2 cups beans, 1 1/2 cups corn, 1/4 cup lime juice, 3 tbsp oil, 1/2 tsp cumin; Spend With Pennies 1 cup beans, 3 cups corn, 2 tbsp lime juice, 3 tbsp oil, 1/2 tsp cumin. Ours has more beans (2 cans) but the same dressing amounts and a similar method.
+# black-bean-stuffed-sweet-potatoes
+src Well Plated | https://www.wellplated.com/mexican-stuffed-sweet-potatoes/
+src The Lemon Bowl | https://thelemonbowl.com/black-bean-stuffed-sweet-potato/
+ok  Well Plated uses 6 small potatoes, 1 can beans, 2 tsp chili powder, 400°F for 45-60 minutes, 1/2 cup filling each; The Lemon Bowl 1/2 cup beans and 1/2 cup pepper per potato, 350°F 45-60 minutes. Ours (4 potatoes, 1 can beans + 1 cup corn, 200°C for 45 minutes) agrees.
+# black-eyed-pea-stew
+src Food.com | https://www.food.com/recipe/black-eyed-peas-and-sweet-potato-stew-76454
+src PCRM | https://pcrm.org/good-nutrition/plant-based-diets/recipes/black-eyed-peas-sweet-potatoes-and-greens
+ok  PCRM uses 570 g black-eyed peas, 2 cups sweet potato, 4 cups broth, greens simmered 20-30 minutes for 4; Food.com 2 sweet potatoes, tomatoes, 15 minutes for the potatoes. Ours agrees on broth and tomatoes.
+fix Sweet potato 1 -> 2: both sources use about 2 potatoes (2 cups per 4 servings), ours had 1 for 6
+fix Greens 6 -> 15 minutes: PCRM simmers greens 20-30 minutes, collards will not be tender in 6
+# black-pepper-tofu
+src Omnivore's Cookbook | https://omnivorescookbook.com/black-pepper-tofu/
+src Nora Cooks | https://www.noracooks.com/black-pepper-tofu/
+ok  Omnivore's uses 400 g tofu, 1 tsp pepper, 2 tbsp light + 1 tbsp dark soy, 2 tsp sugar; Nora Cooks 410 g tofu, 3 tsp pepper, 1/2 cup soy, 1/3 cup syrup. Ours (450 g, 2 tsp pepper, 3 tbsp + 1 tbsp soy, 1 tbsp maple, 6 garlic) sits between them.
+# blackened-catfish-with-dirty-rice
+src Aisle Prompt | https://aisleprompt.com/recipes/cajun-spiced-blackened-catfish-with-dirty-rice-90934
+src Eclectic Cooking | https://eclectic-cooking.blogspot.com/2010/11/blackened-catfish-with-dirty-rice.html
+ok  Aisle Prompt uses 4 x 170 g fillets, 1 cup rice to 2 cups broth, 18 minutes covered, onion, pepper, celery; Eclectic Cooking 1 cup rice to 2 cups broth, 20 minutes, fish 4 minutes a side. Ours (1:2 rice, same trinity, fish 2-3 minutes a side to 70°C, meat to 74°C) agrees.
+# blackened-chicken-alfredo
+src I Heart Naptime | https://www.iheartnaptime.net/blackened-chicken-alfredo/
+src The Forked Spoon | https://theforkedspoon.com/blackened-chicken-alfredo/
+ok  I Heart Naptime uses 450 g chicken, 340 g fettuccine, 1/4 cup butter, 2 cups cream, 1/2 cup parmesan for 6, chicken to 165°F; The Forked Spoon 680 g chicken, 450 g pasta, 6 tbsp butter, 1 1/2 cups cream, 1 cup parmesan for 6. Ours (2 breasts, 400 g pasta, 3 tbsp butter, 250 ml cream, 80 g parmesan, 74°C) is in range.
+# blt-lettuce-wraps
+src Skinnytaste | https://www.skinnytaste.com/blt-lettuce-wraps
+src Add a Pinch | https://addapinch.com/blt-avocado-lettuce-wraps-recipe/
+ok  Skinnytaste uses 4 slices bacon, 1 tomato, 1 tbsp mayo per serving; Add a Pinch 6 slices bacon, 2 tomatoes, 1 avocado for 6. Ours (8 slices, 1 tomato, 1 avocado, 2 tbsp mayo for 2) agrees; bacon cooked crisp.
+# blueberry-buckwheat-pancakes
+src Food Network (Ellie Krieger) | https://www.foodnetwork.com/recipes/ellie-krieger/blueberry-buckwheat-pancakes-recipe-1949595.amp
+src Palatable Pastime | https://palatablepastime.com/2019/07/15/buttermilk-blueberry-buckwheat-pancakes/
+ok  Food Network uses 1 1/2 cups flour, 1 1/2 tsp baking powder + 1/2 tsp soda, 1 3/4 cups milk and buttermilk, 2 eggs, 2 cups blueberries; Palatable Pastime 1 1/2 cups flour, 2 tsp baking powder, 1 1/4 cups buttermilk, 2 eggs. Ours matches the flour, baking powder and buttermilk.
+fix Egg 1 -> 2 eggs: both sources use 2 eggs for 1 1/2 cups flour, ours is gluten-free so needs the binding
+# borscht
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/borscht.html
+src Natasha's Kitchen | https://natashaskitchen.com/borscht-recipe/
+ok  Natasha's uses 450 g beef, 14 cups water, 1 tbsp vinegar, 2 tbsp tomato paste, beef simmered 45-60 minutes, beets cooked in the pan, for 8; Once Upon a Chef 1 lb beets, 1/4 cup paste, 30 minutes of vegetables for 6. Ours (500 g beef, 2.5 l water, 60 minute broth, 20 minutes of vegetables) agrees.
+# bouillabaisse
+src Dinner at the Zoo | https://www.dinneratthezoo.com/bouillabaisse-recipe/
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/bouillabaisse-3362338
+ok  Dinner at the Zoo uses 1.4 kg fish and shellfish + 450 g shrimp, 8 cups stock, seafood 8 minutes; Food Network 1.4 kg seafood in total, 1/2 cup white wine, 4 cups broth, mussels covered 4 minutes. Ours (1.3 kg seafood, 8 minutes) agrees.
+fix Dry white wine 1 cup removed, Fish stock 1.5 l -> 1.75 l plus Lemon juice 2 tsp: no alcohol, wine replaced by stock + 1 tsp lemon per 1/2 cup
+fix Seafood step now says discard unopened mussels, shrimp pink and opaque (74°C) and fish flaking at 70°C: safety temperatures were missing
+# bourbon-street-chicken
+src Well Plated | https://www.wellplated.com/bourbon-chicken/
+src Once Upon a Chef | https://onceuponachef.com/recipes/bourbon-chicken.html/comment-page-3
+ok  Well Plated uses 680 g thighs, 1/4 cup soy, 1/4 cup bourbon, 4 tbsp sugar and syrup, 1 tbsp vinegar, 4 cloves garlic; Once Upon a Chef 900 g thighs, 1/4 cup soy, 1/4 cup sugar, 3/4 cup water, 1/4 cup orange juice. Ours otherwise agrees (700 g, 1/4 cup soy, 1/4 cup sugar, 2 garlic, chicken to 74°C).
+fix Bourbon or apple juice + Apple juice merged into Apple juice 1/2 cup: no alcohol
+fix Cornstarch 1 tsp -> 1 tbsp: Well Plated uses 4 tsp and Once Upon a Chef 3 tbsp, ours would not thicken
+fix Rice vinegar 2 tsp added at the end: both sources finish with vinegar (1 tbsp cider / 2 tsp rice)
+# braised-lamb-shanks
+src Well Plated | https://www.wellplated.com/lamb-shanks/
+src Wholesome Yum | https://www.wholesomeyum.com/braised-lamb-shanks/?wy_mode=mobile
+ok  Well Plated uses 4 shanks, 325°F for 2 hours covered + 30 minutes, 1 1/2 cups wine, 28 oz tomatoes, 14.5 oz broth; Wholesome Yum 4 shanks, 350°F for 2 1/2 hours, 1 cup wine, 1 1/2 cups water, 14 oz puree. Ours (4 shanks, 160°C/325°F for 150 minutes, 398 ml tomatoes) agrees.
+fix Dry red wine 1 cup removed, Beef or chicken broth 2 -> 3 cups plus Red wine vinegar 1 tbsp: no alcohol; 1 cup broth + 1 tbsp vinegar replaces the wine and is reduced by half in the Base step
+# brazilian-picanha-steak
+src The Big Man's World | https://thebigmansworld.com/picanha-steak/
+src Easy and Delish | https://www.easyanddelish.com/grilled-picanha-steak/
+ok  Big Man's World uses a 1.4 kg picanha for 8, pulled at 130°F and rested about 10 minutes; Easy and Delish 1-1.4 kg for 8, 2-3 tbsp coarse salt, steaks 1 1/2-2 inches thick, 20-25 minutes over 500°F, rest 5 minutes. Ours (1.2 kg for 6, 2 tbsp salt, doneness by temperature) agrees.
+# breaded-chicken-burgers
+src Rock Recipes | https://www.rockrecipes.com/wprm_print/22545
+src Buns in My Oven | https://www.bunsinmyoven.com/wprm_print/28421
+ok  Rock Recipes (breaded breast burgers) uses 4 breasts, 1/2 cup flour, 1 egg, 1 cup panko, 1/2 inch oil, fried until golden; Buns in My Oven (ground chicken burger, used for the temperature) 165°F and about 6 minutes a side. Ours (2 breasts halved, 1/3 cup flour, 2 eggs, 1 1/2 cups panko) agrees on the breading.
+fix Fry step now says cook until 74°C (165°F) in the thickest part: poultry temperature was missing
