@@ -198,7 +198,7 @@ Salt and pepper | taste | S
 - Mash and finish | 3 | Mash about half the potatoes in the pot. Stir in the milk, sour cream and most of the cheese until melted. Season and top with bacon, the rest of the cheese and green onions.
 
 # beef-barley-soup | 6 | Easy
-Stewing beef | 500 g | M
+Stewing beef | 700 g | M
 Pearl barley | 2/3 cup | P
 Onion | 1 | V
 Carrots | 3 | V
@@ -214,7 +214,7 @@ Vegetable oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Brown | 10 | Season the beef and brown in the oil in batches.
 - Base | 8 | Cook the onion, carrots, celery and mushrooms, then the garlic and tomato paste.
-- Simmer | 70 | Add the broth, Worcestershire, thyme, bay leaves, beef and barley and simmer, partly covered, until the beef and barley are tender. Season.
+- Simmer | 110 | Add the broth, Worcestershire, thyme, bay leaves, beef and barley and simmer, partly covered, until the beef and barley are tender. Season.
 
 # zuppa-toscana | 6 | Easy
 Italian sausage, gluten-free | 450 g | M

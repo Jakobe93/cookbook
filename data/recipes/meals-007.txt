@@ -201,7 +201,8 @@ Brown sugar | 1 tbsp | P
 Carrots | 2 | V
 Daikon radish | 1/4 | V
 Rice vinegar | 1/2 cup | P
-Sugar | 2 tbsp | P
+Sugar | 3 tbsp | P
+Water | 1/2 cup | S
 Baguettes | 2 | B
 English cucumber | 1/2 | V
 Fresh cilantro | 1/2 cup | V
@@ -209,8 +210,8 @@ Jalapeño | 1 | V
 Vegan mayonnaise | 1/4 cup | P
 Sriracha | 1 tbsp | P
 Vegetable oil | 1 tbsp | S
-- Pickles | 20 | Cut the carrots and daikon into matchsticks and toss with the vinegar, sugar and a pinch of salt.
-- Marinate | 15 | Mix the minced lemongrass, garlic, fish sauce and brown sugar with the pork. 15 minutes works; 1 hour or more in the fridge (up to a day) gives the best flavour.
+- Pickles | 20 | Cut the carrots and daikon into matchsticks and toss with the vinegar, water, sugar and a pinch of salt.
+- Marinate | 60 | Mix the minced lemongrass, garlic, fish sauce and brown sugar with the pork. Marinate in the fridge for at least 1 hour (up to a day).
 - Cook | 6 | Sear the pork in the oil in a very hot pan until caramelised. The pork is done when no pink is left (71°C).
 - Build | | Split and toast the baguettes. Spread with sriracha mayo and fill with pork, drained pickles, cucumber, cilantro and jalapeño.
 
@@ -383,7 +384,7 @@ Red pepper flakes | pinch | P
 Everything bagel seasoning | 1 tsp | P
 Olive oil | 1 tsp | S
 Salt | taste | S
-- Eggs | 7 | Boil the eggs for 6 1/2 minutes, then cool in ice water and peel.
+- Eggs | 10 | Boil the eggs for 10 minutes until the yolks are fully set, then cool in ice water and peel.
 - Toast | 2 | Toast the bread and drizzle with oil.
 - Avocado | | Mash the avocado with lemon juice and salt and spread thickly.
 - Top | | Halve the eggs over the toast and sprinkle with seasoning and pepper flakes.
@@ -504,7 +505,7 @@ Black beans (540 ml can) | 1/2 | P
 Salsa | 1/2 cup | P
 Butter | 2 tbsp | D
 Salt and pepper | taste | S
-- Scramble | 4 | Cook the diced pepper in half the butter, then add the beaten eggs and green onions and scramble until just set. Season.
+- Scramble | 4 | Cook the diced pepper in half the butter, then add the beaten eggs and green onions and scramble until set with no runny egg left (74°C / 165°F). Season.
 - Fill | | Cover half of each tortilla with cheese, eggs and a few beans, then fold over.
 - Crisp | 6 | Cook in the rest of the butter over medium heat until golden on both sides. Cut into wedges and serve with salsa.
 
@@ -514,9 +515,9 @@ Eggs | 12 | D
 Cheddar, shredded | 60 g | D
 Fresh chives | 1 tbsp | V
 Salt and pepper | taste | S
-- Par-cook | 8 | Heat the oven to 200°C (400°F). Cook the bacon in a pan until just starting to brown but still bendy.
+- Par-cook | 8 | Heat the oven to 175°C (350°F). Cook the bacon in a pan until just starting to brown but still bendy.
 - Line | | Line each cup of a 12-cup muffin tin with a bacon slice in a ring.
-- Bake | 15 | Crack an egg into each, season, top with cheese and bake until the whites are set.
+- Bake | 20 | Crack an egg into each, season, top with cheese and bake 15 to 20 minutes, until the whites and yolks are fully set.
 - Serve | | Sprinkle with chives. They keep 4 days in the fridge.
 
 # crepes-with-strawberries-and-chocolate | 4 | Easy

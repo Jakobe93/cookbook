@@ -1,0 +1,194 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# breakfast-pizza
+src A Spicy Perspective | https://www.aspicyperspective.com/breakfast-pizza/
+src The Cookie Rookie | https://www.thecookierookie.com/sheet-pan-breakfast-pizza/
+ok  A Spicy Perspective uses 6 eggs, 2 cups cheddar and 3/4 cup sausage on 13-14 oz dough (8 pieces) at 425°F; Cookie Rookie 5 eggs, 1 cup cheese, 8 oz sausage, 1 cup hash browns at 375°F (6 servings). Ours (4 eggs, 225 g cheese, 250 g sausage, 450 g dough, 4 servings, 450°F) is in range; ours cracks eggs on top, theirs pour a beaten egg mix.
+fix Eggs step: whites set -> whites set and yolks firm (no runny egg): sources bake until the eggs are fully set, and egg dishes must be cooked until set
+
+# breakfast-quesadillas
+src Cookie and Kate | https://cookieandkate.com/simple-breakfast-quesadillas-recipe/
+src Love and Lemons | https://www.loveandlemons.com/breakfast-quesadilla-recipe/
+ok  Cookie and Kate uses 2 eggs, 1/3 cup beans, 1/2 cup cheddar per quesadilla, scramble 1-3 min then 1-2 min per side on medium; Love and Lemons 4 eggs, 1 cup cheddar for 4 tortillas, 1-2 min per side. Ours (6 eggs, 150 g cheese, 1/2 can beans for 4 large tortillas) agrees.
+fix Scramble: "just set" -> "until set with no runny egg left (74°C / 165°F)": egg dishes must be cooked to set; sources scramble until set
+
+# breakfast-sliders
+src The Cookie Rookie | https://www.thecookierookie.com/cheesy-baked-breakfast-sliders/
+src That Skinny Chick Can Bake | https://www.thatskinnychickcanbake.com/breakfast-sliders
+ok  Cookie Rookie uses 10 eggs, 12 slices cheddar, 1/2 lb ham, 1/4 cup butter for 12 buns at 350°F, 20 min; Skinny Chick 9 eggs + 2 tbsp milk baked 12-15 min at 375°F, 12 slices provolone, 1/4 cup butter. Ours (8 eggs, 1/4 cup milk, 200 g ham, 3 tbsp butter, 12 buns, 6 servings) is in range.
+fix Cheddar slices 6 -> 12: both sources use 12 slices for 12 slider buns (one per bun)
+fix Eggs step: until just set -> until set in the centre, 74°C (165°F): egg dishes must reach set/74°C
+
+# brioche-french-toast-with-maple-syrup
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/brioche-french-toast/
+src Well Plated | https://www.wellplated.com/brioche-french-toast/
+ok  Sally uses 4 eggs, 1 cup milk, 1 tbsp sugar, 1 tsp vanilla, 1/4-1/2 tsp cinnamon for 8-10 slices; Well Plated 4 eggs + 1 yolk, 2 1/4 cups milk, 1/4 cup sugar for 12-16 slices. Ours (4 eggs, 3/4 cup milk, 8 slices) is a little eggier but within range.
+fix Soak 20 seconds a side -> 5-10 seconds a side: Sally says 5-10 s, Well Plated 3-4 s; longer makes brioche soggy
+fix Cook: add medium-low heat and cook until golden and the centre reaches 74°C (165°F): sources cook on medium-low 2-4 min a side and ours had no egg doneness
+
+# broccoli-cheddar-quiche
+src A Couple Cooks | https://www.acouplecooks.com/broccoli-quiche
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/broccoli-cheese-quiche/
+ok  A Couple Cooks uses 4 eggs, 3/4 cup milk, 1/2 cup cream, 1 cup cheese, blind bake 400°F 12 min then 350°F; Tastes Better 5 eggs, 1 1/4 cups milk, 1 1/2 cups cheese, blind bake 375°F 15 min + 8 min. Ours (4 eggs, 1 cup milk, 1/2 cup cream, 150 g cheddar) agrees.
+fix Bake 165°C (325°F) 35 min -> 175°C (350°F) 40-50 min until set, centre 74°C (165°F): both sources bake the filled quiche at 350°F for 40-50 min and state a set centre / 165°F
+
+# broccoli-cheddar-soup
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/broccoli-cheddar-soup.html
+src Sugar Spun Run | https://sugarspunrun.com/broccoli-cheddar-soup/
+ok  Once Upon a Chef uses 4 tbsp butter, 1/4 cup flour, 4 cups broth + 1 cup cream, 8 oz cheddar, simmer 10 min; Sugar Spun Run 5 tbsp butter, 1/3 cup flour, 5 cups liquid + cream, 8 oz cheddar, 10 min, puree ~75%, cheese added off the boil. Ours (1/4 cup butter, 1/4 cup flour, 1.25 l liquid, 300 g cheddar, cheese off the heat) agrees.
+
+# bubble-and-squeak-with-fried-eggs
+src Kitchen Sanctuary | https://www.kitchensanctuary.com/bubble-and-squeak/
+src Spend With Pennies | https://www.spendwithpennies.com/bubble-and-squeak/
+ok  Kitchen Sanctuary uses 700 g mash and 200 g cabbage for 4, 2 tbsp butter + 2 tbsp oil, fry 5-7 min then grill 4-5 min; Spend With Pennies 3 cups potato, 6 cups cabbage, 1 onion for 8, cook until browned. Ours (700 g potatoes, greens, 1 onion, 3 tbsp butter, ~12 min crisping) agrees.
+fix Eggs step: fry until whites and yolks are set (no runny egg): ours had no doneness, egg dishes must be cooked until set
+
+# bucatini-all-amatriciana
+src Spend With Pennies | https://www.spendwithpennies.com/bucatini-allamatriciana/
+src Jo Cooks | https://www.jocooks.com/recipes/bucatini-allamatriciana/
+ok  Spend With Pennies uses 12 oz pasta, 4 oz pancetta, 28 oz tomatoes, 1/2 tsp pepper flakes, simmer 15-20 min (serves 6); Jo Cooks 1 lb pasta, 8 oz pancetta, 28 oz tomato, 10 min simmer (serves 4). Ours (400 g pasta, 150 g guanciale, 796 ml tomatoes, 1/2 tsp flakes, 15 min) agrees.
+fix Dry white wine 1/4 cup -> chicken or vegetable broth 1/4 cup + 1/2 tsp white wine vinegar: no alcohol allowed; Jo Cooks names chicken stock as the non-alcoholic swap
+fix Sauce step: tomatoes now "crushed by hand" since the ingredient is whole tomatoes (Spend With Pennies crushes them by hand)
+
+# buffalo-cauliflower-wraps
+src Running on Real Food | https://runningonrealfood.com/vegan-buffalo-cauliflower-wraps/
+src Stacey Homemaker | https://www.staceyhomemaker.com/buffalo-cauliflower-tacos
+ok  Running on Real Food batters 1 head with 3/4 cup flour + 3/4 cup plant milk (1:1) and 1/2 cup hot sauce; Stacey Homemaker uses 1 cup oat flour to 2 cups milk plus panko. Ours (1/2 cup flour, 1/2 cup milk, 1/2 cup hot sauce) agrees on ratios.
+fix Oven 230°C (450°F) -> 220°C (425°F); bake 20 -> 25 min, then 5 -> 10 min after saucing: both sources use 425°F, and the unbreaded batter needs 25-40 min total (Running on Real Food 20-25 + 15-20; Stacey 15 + 10-12 with panko)
+
+# buffalo-chicken-pizza
+src Well Plated | https://www.wellplated.com/buffalo-chicken-pizza/
+src Spend With Pennies | https://www.spendwithpennies.com/buffalo-chicken-pizza/
+ok  Well Plated uses 8 oz cooked chicken, 1 cup buffalo sauce, 1 1/2 cups mozzarella, 1/2 cup blue cheese at 425°F; Spend With Pennies 1/2 lb dough, 2 cups chicken, 1/2 cup sauce, 3/4 cup dressing, 2 cups mozzarella at 475°F. Ours (450 g dough, 250 g chicken, 1/3 cup sauce, 1/3 cup ranch, 200 g mozzarella, 475°F) agrees.
+fix Bake 12 -> 15 min: both sources bake 15-18 min until the crust is golden
+
+# buffalo-chicken-salad
+src How Sweet Eats | https://www.howsweeteats.com/2023/04/buffalo-chicken-chopped-salad/
+src The Real Food Dietitians | https://therealfooddietitians.com/buffalo-chicken-salad/
+ok  How Sweet Eats uses 1 lb chicken breast grilled 5-6 min per side to 165°F (74°C); Real Food Dietitians 1 1/4 lb, 5-7 min per side to 165°F, 1/4 cup buffalo sauce, 1/2 cup ranch, 8 cups romaine. Ours (2 breasts to 74°C, 1/4 cup hot sauce, 1/3 cup dressing, 12 min) agrees.
+
+# buffalo-chicken-wraps
+src Taste of Home | https://www.tasteofhome.com/recipes/buffalo-chicken-wraps
+src Well Plated | https://www.wellplated.com/buffalo-chicken-wrap/
+ok  Well Plated uses 1/3 cup buffalo sauce with 1 tbsp melted butter, 1/2 cup ranch, 1 1/2 cups lettuce, 1/2 cup cheddar for 4 large tortillas; Taste of Home 1/2 cup hot sauce, 1/4 cup butter, 1 cup cheddar, 1/2 cup dressing for 4. Ours (450 g cooked chicken, 1/3 cup sauce, 1 tbsp butter, 100 g cheddar) agrees.
+
+# bulgogi-tofu-bowls
+src Sarah's Vegan Kitchen | https://sarahsvegankitchen.com/recipes/bulgogi-tofu/
+src The Foodie Takes Flight | https://thefoodietakesflight.com/shredded-tofu-bulgogi/
+ok  Sarah's uses 450 g (16 oz) tofu, 3 tbsp soy sauce, 1 tbsp sesame oil, 1 tbsp sugar, 1/4 cup grated pear, 3-4 garlic, 2 tsp ginger, glaze 3-5 min; Foodie uses 17.5 oz tofu, 2 tbsp sugar, 2 tbsp sesame oil, 1.5 tbsp gochujang, 1/2 cup pear, 3 garlic. Ours (450 g tofu, 1/4 cup tamari, 2 tbsp sugar, 1/2 pear, 3 garlic, 1 tbsp gochujang) agrees; rice 1 1/2 cups to 2 1/4 cups water is the normal 1:1.5.
+
+# bun-cha-grilled-pork-and-noodles
+src Foreign Fork | https://foreignfork.com/bun-cha/
+src Saveur | https://www.saveur.com/article/recipes/bun-cha-vietnamese-pork-meatball-noodle-salad
+ok  Foreign Fork uses 500 g belly + 500 g ground pork for 6, fish sauce + sugar marinade, meatballs to 71°C (160°F), marinate 30 min refrigerated; Saveur 2 lb ground pork for 4-6, 1/4 cup fish sauce, grill 5-10 min. Ours (400 g + 300 g for 4, 71°C, 10 min grill) agrees.
+fix Marinate step: now says to marinate in the fridge (30 min minimum, up to a day): both sources refrigerate the pork, and raw pork must be marinated cold
+
+# butter-chicken
+src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/butter-chicken/
+src RecipeTin Eats | https://www.recipetineats.com/butter-chicken/comment-page-8/
+ok  Indian Healthy Recipes uses 500 g chicken, 1/3 cup yogurt, 2-3 tbsp butter, 1 cup passata, 80-100 ml cream, 1-1 1/2 tsp garam masala; RecipeTin Eats 750 g thighs, 1/2 cup yogurt, 2 tbsp butter, 1 cup passata, 1 cup cream, simmer 20 min. Scaled to 900 g, ours (125 ml yogurt, 3 tbsp butter, 400 g tomatoes, 180 ml cream, 2 tsp garam masala) is in range.
+fix Marinate step: marinate in the fridge, 30 minutes minimum: both sources refrigerate (RecipeTin 3 hours or more, Indian Healthy Recipes 30 min to 12 hours)
+fix Finish step: simmer until cooked through, 74°C (165°F): ours had no chicken doneness temperature
+
+# butter-chicken-pizza
+src Tasty | https://www.tasty.co/recipe/butter-chicken-pizza
+src A Spicy Perspective | https://www.aspicyperspective.com/butter-chicken-curry-pizza
+ok  Tasty uses 425 g dough, 650 g thighs, 1/2 cup yogurt, 1 cup cream for the sauce, 125 g mozzarella, 400°F for 20-30 min (4 servings); A Spicy Perspective 450°F for 10 min on naan with 1 1/2 cups mozzarella for 6. Ours (450 g dough, 300 g chicken, 200 g mozzarella, 250°C for 12 min, chicken to 74°C) agrees.
+
+# butter-chicken-poutine
+src Ricardo | https://www.ricardocuisine.com/en/recipes/10910-butter-chicken-poutine
+src The English Kitchen | https://www.theenglishkitchen.co/2025/02/butter-chicken-poutine.html
+ok  Ricardo uses 450 g chicken thighs, 1/4 cup butter, 4 tsp garam masala, 1 cup cream + 1/2 cup water, 340 g curds for 4; English Kitchen 453 g chicken, 3 tbsp butter, 1/2 cup cream, about 3/4 cup tomato sauce, 240 g curds. Ours (400 g chicken, 3 tbsp butter, 1 cup passata, 1/2 cup cream, 250 g curds, chicken to 74°C) agrees. Neither source gives fry temps; ours uses the standard 150°C then 185°C double fry.
+
+# butter-chickpeas
+src Vegan Richa | https://www.veganricha.com/butter-chickpeas-1-pan-30-min/
+src The Almond Eater | https://thealmondeater.com/butter-chickpeas/
+ok  Vegan Richa uses 1 can chickpeas, 8 oz purée, 14 oz coconut milk, 2 tsp garam masala, simmer 5-8 min; Almond Eater 1 can, 15 oz tomato sauce, 1/2 cup coconut milk, 1 tbsp garam masala, simmer 5-7 min. Ours (2 cans, 680 ml purée, 400 ml coconut milk, 2 tsp garam masala plus cumin and chili) agrees per can; rice 1 1/2 cups to 2 1/4 cups water is the normal 1:1.5.
+
+# butter-poached-lobster-tails
+src Coley Cooks | https://coleycooks.com/butter-poached-lobster/
+src Lobster Anywhere | https://lobsteranywhere.com/recipes/butter-poached-lobster/
+ok  Coley Cooks uses 1 cup cold butter, 2 tbsp water (plus wine, which ours leaves out), butter held 160-180°F, poach 5-7 min until opaque; Lobster Anywhere 1 cup butter, 2-3 tbsp water, 160-180°F, 5-8 min. Ours (1 cup butter, 3 tbsp water, below 80°C, 7 min until opaque) agrees and is alcohol-free.
+
+# butternut-squash-mac-and-cheese
+src The Almond Eater | https://thealmondeater.com/vegan-butternut-squash-mac-and-cheese/
+src The Simple Veganista | https://simple-veganista.com/vegan-butternut-squash-mac-cheese/
+ok  Almond Eater uses 1 lb pasta, 2 cups squash, 1 cup cashews, 1 cup milk + 1/2 cup broth, 4 tbsp nutritional yeast; Simple Veganista 12-16 oz pasta, 3 cups squash, 1 cup cashews, 2 cups liquid, 2-4 tbsp yeast. Ours (350 g pasta, 3 cups squash, 1/2 cup cashews, 1 cup milk, 1/3 cup yeast) is in range, a little less rich.
+
+# butternut-squash-ravioli-with-sage-butter
+src Skinnytaste | https://www.skinnytaste.com/butternut-squash-ravioli-with-sage-butter/
+src Tasty | https://tasty.co/recipe/easy-butternut-squash-ravioli
+ok  Skinnytaste uses 1 1/4 lb squash, 1/4 cup ricotta, 1/4 cup pecorino, 24 wonton wrappers, roast 400°F 35 min, boil 2 min; Tasty roasts at 425°F 30 min, boils 2-3 min, 5 tbsp butter. Ours (3 cups squash, 220°C roast, 2-3 min boil) agrees.
+fix Filling per ravioli 1 tsp -> 1 heaping tbsp: Skinnytaste and Tasty use about 1 tbsp each; 1 tsp would leave most of the filling unused
+
+# butternut-squash-soup
+src Whole Foods Market | https://www.wholefoodsmarket.com/recipes/classic-butternut-squash-soup
+src Taste of Home | https://www.tasteofhome.com/recipes/apple-butternut-soup
+ok  Whole Foods uses 4 cups squash, 4 cups broth, simmer 30 min for 6; Taste of Home 6 cups squash, 1 apple, 1 can broth + 1/2 cup water, simmer 20-25 min, 1/2 cup cream for 6. Ours (1 squash, 1 apple, 1 l broth, 25 min, 1/2 cup coconut milk) agrees.
+
+# cabbage-rolls-with-cauliflower-rice
+src Budget Bytes | https://www.budgetbytes.com/cabbage-rolls/
+src The Cookie Rookie | https://www.thecookierookie.com/cabbage-rolls
+ok  Budget Bytes uses 1 lb beef + 1 lb pork, 28 oz tomato sauce + broth, bake 425°F 90 min (8 servings); Cookie Rookie 1 lb beef + 1/2 lb pork, 28 oz + 14.5 oz tomatoes, 350°F covered 60-70 min (12 rolls). Ours (750 g meat, 680 ml sauce, 180°C, 6 servings) agrees on ratios.
+fix Bake 50 -> 60 min and state 71°C (160°F): both sources bake 60-90 min, and ground meat must reach 71°C
+
+# cacio-e-pepe
+src The Mediterranean Dish | https://www.themediterraneandish.com/cacio-e-pepe/
+src The Kitchn | https://www.thekitchn.com/cacio-e-pepe-recipe-23635092
+ok  Mediterranean Dish uses 1 lb pasta, 4 oz pecorino, 1 tbsp peppercorns, 1 1/2 cups pasta water, pot off the heat; Kitchn 1 lb pasta, 4 oz pecorino, 1 1/2 tsp peppercorns, cheese paste added off the heat. Ours (400 g pasta, 160 g cheese, 2 tsp pepper, 2 cups water, cheese off the heat) agrees; ours adds 1 tbsp butter, which both sources omit but is harmless.
+
+# cafe-style-egg-and-avocado-bagel
+src The Kitchn | https://www.thekitchn.com/bagel-breakfast-sandwich-recipe-23159059
+src Cafe Delites | https://cafedelites.com/10-minute-bagel-breakfast/
+ok  Kitchn uses 2 eggs, 1/2 avocado, 3 tbsp cream cheese per bagel; Cafe Delites 2 eggs, 1/2 avocado per bagel. Ours matches on eggs, avocado and tomato.
+fix Red onion 2 -> 1/4: two whole onions for two bagels is a typo; a few thin slices is about 1/4
+fix Cream cheese 2 tbsp -> 6 tbsp: Kitchn uses 3 tbsp per bagel, so 6 tbsp for 2 bagels
+fix Egg step: until just set -> until whites and yolks are set (no runny egg): eggs must be cooked until set
+
+# cajun-chicken-and-sweet-potato-boxes
+src Xoxo Bella | https://xoxobella.com/meal-prep-cajun-chicken-sweet-potato/
+src Budget Bytes | https://www.budgetbytes.com/smoky-chicken-and-cinnamon-roasted-sweet-potato-meal-prep/
+ok  Xoxo Bella uses 4 breasts, 4 sweet potatoes, 1 1/2 tbsp Cajun seasoning, 425°F, keeps 4 days; Budget Bytes 2 large breasts, chicken to 165°F, green beans 1 lb for 4. Ours (900 g chicken, 3 sweet potatoes, 2 tbsp seasoning, 220°C, 74°C, 4 days, 5 boxes) agrees.
+
+# cajun-shrimp-and-cauliflower-grits
+src Jessica Gavin | https://www.jessicagavin.com/cauliflower-grits-with-spicy-shrimp/
+src 40 Aprons | https://40aprons.com/wprm_print/healthy-shrimp-and-grits-whole30-keto-paleo
+ok  Jessica Gavin uses 1 lb shrimp, 1 lb cauliflower, 1 tbsp butter, cheddar, bacon, shrimp 2 min per side until pink; 40 Aprons 1 lb shrimp, 12 oz cauliflower, 2-3 tbsp Cajun seasoning. Ours (500 g shrimp, 700 g cauliflower, 100 g cheddar, 3 tbsp butter) agrees.
+fix Shrimp step: until pink -> until pink and opaque: shellfish must be cooked until pink and opaque
+
+# caldo-verde
+src The Mediterranean Dish | https://www.themediterraneandish.com/wprm_print/caldo-verde
+src Leite's Culinaria | https://leitesculinaria.com/7580/recipes-portuguese-kale-soup-caldo-verde.html
+ok  Mediterranean Dish uses 113 g chouriço, 680 g potatoes, 454 g kale, 1.9 l water, simmer 20-25 min then greens 5-10 min (6 servings); Leite's 10 oz chouriço, 6 potatoes, 1 lb collards, 8 cups liquid, greens 2-5 min. Ours (250 g sausage, 800 g potatoes, 1 bunch greens, 1.5 l broth, 20 + 5 min) agrees.
+
+# calgary-style-ginger-beef
+src Food Meanderings | https://foodmeanderings.com/calgary-ginger-beef-recipe
+src Jo Cooks | https://www.jocooks.com/recipes/ginger-beef/
+ok  Jo Cooks uses 1 lb flank, 1 cup cornstarch, 350°F oil, 3-4 min per batch; Food Meanderings 2 lb beef, 1 cup cornstarch, sauce simmered 5-7 min to syrupy. Ours (600 g flank, 3/4 cup cornstarch, 190°C oil, sugar 1/3 cup) agrees on coating, oil and sugar.
+fix Soy sauce 3 tbsp -> 1/4 cup: both sources use 1/3 cup soy for 1 lb (Jo Cooks) or 2 lb (Food Meanderings); 3 tbsp left the sauce all sugar and vinegar
+fix Rice vinegar 1/4 cup -> 3 tbsp: sources use 2-3 tbsp, ours was 4 tbsp
+fix Added water 1/4 cup to the sauce: Jo Cooks uses 1/4 cup and Food Meanderings 1/2 cup; ours had none to simmer to a syrup
+
+# california-roll-bowls
+src Natasha's Kitchen | https://natashaskitchen.com/california-roll-bowls/
+src Cooking Classy | https://www.cookingclassy.com/california-roll-sushi-bowls/
+ok  Natasha's uses 2 cups rice, 2 cups water, 5 tbsp sushi vinegar, 8 oz crab, 1/4 cup mayo; Cooking Classy 2 cups rice, 2 1/4 cups water, 4 tbsp vinegar, 2 tbsp sugar, 1/2 tsp salt, 10 oz crab, 1/4 cup mayo. Ours matches on crab, mayo and vegetables.
+fix Rice step: added 2 1/4 cups water, 15 min covered + 10 min rest, rinse: ours gave no rice-to-water amount (Cooking Classy 2 1/4 cups, Natasha's 2 cups)
+fix Vinegar 3 -> 4 tbsp, sugar 1 -> 2 tbsp, salt pinch -> 1/2 tsp (listed as an ingredient): Cooking Classy seasons 2 cups rice with 4 tbsp vinegar, 2 tbsp sugar, 1/2 tsp salt
+
+# canadian-chinese-lemon-chicken
+src RecipeTin Eats | https://www.recipetineats.com/crispy-chinese-lemon-chicken/
+src The Woks of Life | https://thewoksoflife.com/chinese-lemon-chicken/
+ok  RecipeTin Eats uses 4 thighs or 2 breasts, 1/3 cup cornflour + 1/3 cup flour batter, 1/2 cup juice, 1/3 cup sugar, 1/2 cup stock for 4; Woks of Life 1 lb chicken, 1/4 cup juice, 1/4 cup sugar. Ours (3 breasts, 2 lemons, 1/3 cup sugar, 1/2 cup broth, 180°C oil) agrees.
+fix Baking powder 1 tsp -> 1/4 tsp: RecipeTin uses 1/4 tsp and Woks of Life 1/8 tsp for the same amount of batter
+fix Cornstarch 3/4 cup -> 5/8 cup: sauce now thickens with 2 tbsp (RecipeTin 2 tbsp for 1 cup liquid) instead of 1/4 cup, batter keeps 1/2 cup
+fix Fry step: added cooked through at 74°C (165°F): ours had no chicken doneness temperature
+
+# caprese-paninis
+src Live Eat Learn | https://www.liveeatlearn.com/caprese-panini/
+src Food Faith Fitness | https://www.foodfaithfitness.com/caprese-panini/
+ok  Live Eat Learn uses 1/4 cup pesto, 1 tomato, 2-4 mozzarella slices for 2 sandwiches, cooked until golden and melted; Food Faith Fitness 4 mozzarella slices, 1 tomato, basil, oil outside, 5-7 min in the press. Ours (250 g mozzarella, 2 tomatoes, 1/4 cup pesto, oiled outsides, 6 min for 4 rolls) agrees.
+
+# caprese-stuffed-chicken
+src Jessica Gavin | https://www.jessicagavin.com/caprese-stuffed-chicken/
+src Averie Cooks | https://averiecooks.com/caprese-stuffed-chicken
+ok  Jessica Gavin uses 4 breasts, 8 oz mozzarella, 8 tomato slices, 375°F sear then 10-15 min bake to 160°F; Averie Cooks 4 breasts, 6 oz mozzarella, 400°F, 20-25 min to 165°F. Ours (4 breasts, 150 g mozzarella, 200°C, 25 min to 74°C) agrees.

@@ -177,7 +177,7 @@ Plain yogurt | 1 cup | D
 Mango pickle | 2 tbsp | P
 Water | 3/4 cup | S
 Salt | taste | S
-- Dough | 15 | Knead the flour with the water and a pinch of salt into a soft dough. Rest, covered.
+- Dough | 15 | Knead the flour with the water and a pinch of salt into a soft dough, adding up to 2 tbsp more water if it feels stiff. Rest, covered.
 - Filling | 20 | Boil the potatoes until tender, peel and mash with the chili, cilantro, spices, amchur and salt.
 - Stuff | | Divide the dough into 8 balls. Flatten each, put a ball of filling in, pinch closed and roll out gently into a round.
 - Cook | 15 | Cook on a hot griddle, brushing with butter, until golden spots appear on both sides. Serve with yogurt and pickle.
@@ -269,7 +269,7 @@ Tomato | 1 | V
 Butter | 1 tbsp | D
 Salt and pepper | taste | S
 - Bacon | 8 | Cook the bacon until crisp.
-- Eggs | 3 | Fry the eggs in the butter and top each with a slice of cheese to melt.
+- Eggs | 3 | Fry the eggs in the butter until the whites and yolks are fully set, and top each with a slice of cheese to melt.
 - Build | | Toast the bagels, spread with cream cheese and fill with egg, bacon and tomato.
 
 # bacon-and-egg-breakfast-grilled-cheese | 4 | Easy
@@ -277,10 +277,10 @@ Sandwich bread slices | 8 | B
 Bacon slices | 8 | M
 Eggs | 4 | D
 Cheddar slices | 8 | D
-Butter | 3 tbsp | D
+Butter | 5 tbsp | D
 Salt and pepper | taste | S
 - Bacon | 8 | Cook the bacon until crisp.
-- Eggs | 3 | Fry the eggs with broken yolks so they're flat. Season.
+- Eggs | 3 | Fry the eggs with broken yolks so they're flat, until fully set. Season.
 - Grill | 8 | Butter the outsides of the bread. Fill each sandwich with cheese, egg, bacon and more cheese and cook over medium-low until golden and melted.
 
 # english-muffin-breakfast-pizzas | 4 | Easy
@@ -300,12 +300,12 @@ Slider buns (a pack of 12) | 12 | B
 Eggs | 8 | D
 Milk | 1/4 cup | D
 Black Forest ham slices | 200 g | M
-Cheddar slices | 6 | D
+Cheddar slices | 12 | D
 Butter, melted | 3 tbsp | D
 Maple syrup | 1 tbsp | P
 Everything bagel seasoning | 1 tsp | P
 Salt and pepper | taste | S
-- Eggs | 15 | Heat the oven to 180°C (350°F). Whisk the eggs, milk, salt and pepper and bake in a greased 23 x 33 cm (9 x 13 in) pan until just set.
+- Eggs | 15 | Heat the oven to 180°C (350°F). Whisk the eggs, milk, salt and pepper and bake in a greased 23 x 33 cm (9 x 13 in) pan until set in the centre (74°C / 165°F).
 - Build | | Slice the whole slab of buns in half. Layer the bottoms with ham, the egg cut to fit, and cheese. Replace the tops.
 - Bake | 12 | Brush with the butter mixed with maple syrup, sprinkle with seasoning and bake until golden and melted. Cut apart.
 
@@ -394,8 +394,8 @@ Milk | 3/4 cup | D
 # acai-bowls | 2 | Easy
 Frozen acai packs, unsweetened | 2 | F
 Frozen banana | 1 | F
-Frozen mixed berries | 1/2 cup | F
-Unsweetened almond milk | 1/3 cup | D
+Frozen mixed berries | 1 cup | F
+Unsweetened almond milk | 1/2 cup | D
 Granola | 1/2 cup | P
 Fresh banana | 1 | V
 Fresh berries | 1/2 cup | V
@@ -514,7 +514,7 @@ Fresh chives | 1 tbsp | V
 Hot sauce | 1 tsp | P
 Salt and pepper | taste | S
 - Prep | | Heat the oven to 220°C (425°F). Halve the avocados, remove the pits and scoop out a little flesh to make room. Set in a small dish so they don't tip.
-- Bake | 15 | Crack an egg into each half (small eggs fit best), season and bake until the whites set.
+- Bake | 20 | Crack an egg into each half (small eggs fit best), season and bake until the whites and yolks are fully set, 15 to 20 minutes.
 - Serve | | Top with bacon, cheese, chives and hot sauce. (Leave off the bacon to keep it vegetarian.)
 
 # chaffle-breakfast-sandwiches | 2 | Easy
@@ -625,7 +625,7 @@ Maple syrup | 1 tbsp | P
 # banana-oat-pancakes | 2 | Easy
 Ripe bananas | 2 | V
 Eggs | 2 | D
-Gluten-free rolled oats | 3/4 cup | P
+Gluten-free rolled oats | 1 cup | P
 Baking powder, gluten-free | 1 tsp | P
 Ground cinnamon | 1/2 tsp | P
 Butter | 1 tbsp | D

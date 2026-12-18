@@ -127,15 +127,15 @@ Salt | 1/2 tsp | S
 
 # bacon-gruyere-egg-bites | 12 | Easy
 Eggs | 8 | D
-Cottage cheese | 1/2 cup | D
+Cottage cheese | 3/4 cup | D
 Gruyère, shredded | 120 g | D
 Bacon slices | 6 | M
 Fresh chives | 2 tbsp | V
 Salt and pepper | taste | S
 - Bacon | 8 | Cook the bacon until crisp and crumble it.
 - Blend | | Heat the oven to 150°C (300°F). Blend the eggs, cottage cheese, half the Gruyère, salt and pepper until smooth.
-- Bake | 25 | Divide the bacon, chives and the rest of the cheese among 12 well-greased muffin cups (or silicone moulds). Pour over the egg. Set the tin in a larger pan of hot water and bake until just set and velvety.
-- Store | | Keeps 5 days in the fridge or 2 months frozen.
+- Bake | 25 | Divide the bacon, chives and the rest of the cheese among 12 well-greased muffin cups (or silicone moulds). Pour over the egg. Set the tin in a larger pan of hot water and bake until the centres are set with no wobble, and velvety.
+- Store | | Keeps 3 days in the fridge or 2 months frozen.
 
 # yogurt-parfait-jars | 5 | Easy
 Greek yogurt | 3 3/4 cup | D
@@ -207,13 +207,13 @@ Salt and pepper | taste | S
 Everything bagels | 2 | B
 Eggs | 2 | D
 Avocado | 1 | V
-Cream cheese | 2 tbsp | D
+Cream cheese | 6 tbsp | D
 Tomato | 1/2 | V
-Red onion | 2 | V
+Red onion | 1/4 | V
 Lemon | 1/2 | V
 Butter | 1 tsp | D
 Salt and pepper | taste | S
-- Egg | 3 | Fry the eggs in the butter until just set.
+- Egg | 3 | Fry the eggs in the butter until the whites and yolks are set, with no runny egg left.
 - Avocado | | Mash the avocado with lemon juice and salt.
 - Build | | Toast the bagels, spread with cream cheese, then avocado, and top with tomato, thinly sliced onion and the egg.
 
@@ -276,10 +276,10 @@ Ground cinnamon | 1 tsp | P
 Bananas | 3 | V
 Butter | 1/4 cup | D
 Brown sugar | 1/3 cup | P
-Dark rum (optional) | 2 tbsp | P
+Orange juice | 2 tbsp | P
 Pecans, toasted | 1/4 cup | P
 - French toast | 10 | Whisk the eggs, milk, vanilla and half the cinnamon. Dip the bread and cook in half the butter until golden. Keep warm.
-- Sauce | 4 | Melt the rest of the butter with the sugar and remaining cinnamon until bubbling. Add the sliced bananas and cook until glossy. Add the rum carefully and let it bubble off.
+- Sauce | 4 | Melt the rest of the butter with the sugar and remaining cinnamon until bubbling. Add the sliced bananas and cook until glossy. Add the orange juice and let it bubble for a minute until syrupy.
 - Serve | | Spoon the bananas and sauce over the French toast and top with pecans.
 
 # sausage-and-spinach-breakfast-strata | 8 | Easy
@@ -392,7 +392,7 @@ Salt | taste | S
 
 # arepas-with-eggs-and-cheese | 4 | Medium
 Pre-cooked white cornmeal (masarepa) | 2 cup | P
-Warm water | 2 1/2 cup | S
+Warm water | 2 cup | S
 Mozzarella or queso blanco, shredded | 150 g | D
 Eggs | 4 | D
 Butter | 2 tbsp | D
@@ -401,7 +401,7 @@ Tomato | 1 | V
 Salt | 1 tsp | S
 - Dough | 5 | Mix the masarepa with the water and salt and knead until smooth, adding water if it cracks. Rest 5 minutes.
 - Shape and cook | 15 | Shape 8 patties about 1.5 cm thick. Cook in a lightly buttered pan over medium until a crust forms on both sides, then bake at 180°C (350°F) for 10 minutes until they sound hollow when tapped.
-- Fill | 4 | Scramble the eggs in butter. Split the arepas and stuff with egg, cheese, avocado and tomato.
+- Fill | 4 | Scramble the eggs in butter until fully set, with no liquid egg left. Split the arepas and stuff with egg, cheese, avocado and tomato.
 
 # gallo-pinto-with-eggs | 4 | Easy
 Cooked rice, day-old | 3 cup | P

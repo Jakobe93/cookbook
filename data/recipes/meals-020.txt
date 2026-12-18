@@ -1,17 +1,17 @@
 # baked-mac-and-cheese-with-crispy-topping | 6 | Easy
 Elbow macaroni | 450 g | P
-Butter | 5 tbsp | D
-All-purpose flour | 1/4 cup | P
+Butter | 6 tbsp | D
+All-purpose flour | 1/3 cup | P
 Milk | 1 l | D
-Old cheddar, shredded | 300 g | D
-Gruyère or mozzarella, shredded | 100 g | D
+Old cheddar, shredded | 400 g | D
+Gruyère or mozzarella, shredded | 150 g | D
 Dry mustard | 1 tsp | P
 Paprika | 1/2 tsp | P
 Panko breadcrumbs | 1 cup | P
 Parmesan, grated | 30 g | D
 Salt and pepper | taste | S
 - Pasta | 7 | Cook the macaroni 2 minutes short of al dente and drain. Heat the oven to 190°C (375°F).
-- Sauce | 8 | Melt 3 tbsp butter, whisk in the flour, then the milk, and simmer until thick. Stir in the cheddar, Gruyère, mustard, salt and pepper until smooth.
+- Sauce | 8 | Melt 4 tbsp butter, whisk in the flour, then the milk, and simmer until thick. Stir in the cheddar, Gruyère, mustard, salt and pepper until smooth.
 - Assemble | | Stir in the pasta and pour into a baking dish. Mix the panko with the rest of the butter, melted, the parmesan and paprika and scatter over.
 - Bake | 25 | Bake until bubbling and the top is crisp and golden.
 
@@ -172,7 +172,7 @@ BBQ sauce, gluten-free | 1 cup | P
 Apple cider vinegar | 2 tbsp | P
 Salt and pepper | 2 tsp | S
 - Prep | | Pull the thin membrane off the back of the ribs. Mix the sugar, spices, salt and pepper and rub all over.
-- Slow bake | 150 | Wrap the racks tightly in foil and bake at 150°C (300°F) until very tender.
+- Slow bake | 150 | Wrap the racks tightly in foil and bake at 150°C (300°F) until very tender and the meat pulls back from the bones (well past the safe 71°C (160°F); tender ribs reach about 90°C).
 - Glaze | 20 | Unwrap, brush with BBQ sauce mixed with the vinegar, and bake at 220°C (425°F) or grill, brushing twice more, until sticky and charred at the edges.
 - Rest | 5 | Rest, then cut between the bones.
 
@@ -747,5 +747,5 @@ Lemon | 1/2 | V
 Salt and pepper | taste | S
 - Grits | 10 | Cook the cauliflower rice in 1 tbsp butter until soft, then add the cream and simmer. Blend or mash until creamy and stir in the cheese. Season.
 - Bacon | 6 | Cook the chopped bacon until crisp.
-- Shrimp | 4 | Toss the shrimp in the Cajun seasoning and cook in the bacon fat and the rest of the butter with the garlic until pink. Add a squeeze of lemon.
+- Shrimp | 4 | Toss the shrimp in the Cajun seasoning and cook in the bacon fat and the rest of the butter with the garlic until pink and opaque. Add a squeeze of lemon.
 - Serve | | Spoon the shrimp over the grits and top with bacon and green onions.

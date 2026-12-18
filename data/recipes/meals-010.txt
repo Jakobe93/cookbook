@@ -100,7 +100,7 @@ English cucumber | 1/2 | V
 Asparagus | 450 g | V
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
-- Bake | 12 | Heat the oven to 200°C (400°F). Put the salmon and asparagus on a lined pan, brush with oil, season and top the salmon with lemon slices. Bake until the salmon flakes.
+- Bake | 12 | Heat the oven to 200°C (400°F). Put the salmon and asparagus on a lined pan, brush with oil, season and top the salmon with lemon slices. Bake until the salmon flakes easily and reaches {fish}.
 - Dill yogurt | | Mix the yogurt with the dill, grated garlic, finely diced cucumber, lemon juice and salt.
 - Serve | | Spoon the dill yogurt over the salmon.
 
@@ -320,7 +320,7 @@ Salt and pepper | taste | S
 - Bacon | 8 | Heat the oven to 180°C (350°F). Cook the bacon until crisp and crumble it.
 - Beef | 10 | Brown the beef with the onion and garlic. Drain, then stir in the tomato paste, mustard, salt and pepper and spread in a baking dish. Make sure no pink is left in the meat (71°C).
 - Custard | | Whisk the eggs and cream with half the cheese and pour over the beef. Top with the rest of the cheese and the bacon.
-- Bake | 25 | Bake until set and golden. Top with chopped pickles and lettuce.
+- Bake | 30 | Bake until the custard is set in the centre (74°C) and golden. Top with chopped pickles and lettuce.
 
 # chicken-parmesan-meatballs | 4 | Easy
 Ground chicken | 600 g | M

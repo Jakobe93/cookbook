@@ -261,7 +261,7 @@ Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Brown | 10 | Season the chicken with cumin, oregano, salt and pepper and brown in the oil. Set aside.
 - Sofrito | 6 | Cook the onion, pepper and garlic in the fat until soft. Add the rice and turmeric and stir to coat.
-- Simmer | 25 | Add the tomato sauce and broth, nestle in the chicken, cover and cook on low until the rice is tender and the chicken done. The chicken is done at 74°C, with no pink left.
+- Simmer | 35 | Add the tomato sauce and broth, nestle in the chicken, cover and cook on low until the rice is tender and the chicken done. The chicken is done at 74°C, with no pink left.
 - Finish | 5 | Scatter the peas and olives over, cover for 5 minutes, then top with cilantro.
 
 # lemon-rosemary-roast-chicken | 4 | Easy

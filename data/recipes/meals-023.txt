@@ -473,9 +473,9 @@ Vegetable oil | 1/3 cup | S
 
 # baja-fish-tacos | 4 | Medium
 White fish fillets (cod or halibut) | 600 g | M
-All-purpose flour | 1 cup | P
+All-purpose flour | 1 1/4 cup | P
 Baking powder | 1 tsp | P
-Cold beer or sparkling water | 1 cup | P
+Cold sparkling water | 1 cup | P
 Corn tortillas | 12 | B
 Green cabbage, finely shredded | 2 cup | V
 Vegan mayonnaise or mayonnaise | 1/2 cup | P
@@ -486,8 +486,8 @@ Fresh cilantro | 1/4 cup | V
 Vegetable oil for frying | 1 l | S
 Salt | taste | S
 - Sauce | | Blend the mayo with the chipotle and lime juice. Thin with water.
-- Batter | | Whisk 3/4 cup flour, baking powder and salt with the cold beer until just smooth.
-- Fry | 6 | Cut the fish into strips, dust with the rest of the flour, dip in batter and fry at 180°C (350°F) until golden and crisp. The fish is done when it flakes easily (70°C).
+- Batter | | Whisk 1 cup flour, baking powder and salt with the cold sparkling water until just smooth.
+- Fry | 6 | Cut the fish into strips, dust with the remaining flour, dip in batter and fry at 180°C (350°F) until golden and crisp. The fish is done when it flakes easily (70°C).
 - Build | | Warm the tortillas and fill with fish, cabbage, pico, sauce, cilantro and lime.
 
 # spicy-salmon-sushi-rolls | 4 | Hard

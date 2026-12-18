@@ -418,13 +418,13 @@ Smoked paprika | 2 tsp | P
 Garlic powder | 1 tsp | P
 Onion powder | 1 tsp | P
 Brown sugar | 1 tbsp | P
-BBQ sauce, gluten-free | 3/4 cup | P
+BBQ sauce, gluten-free | 1 1/2 cup | P
 Corn on the cob | 4 | V
 Vegetable oil | 1 tbsp | S
 Salt and pepper | taste | S
 - Season | | Heat the oven to 220°C (425°F). Rub the drumsticks with the oil, spices, sugar, salt and pepper.
 - Bake | 30 | Bake on a rack over a lined sheet pan.
-- Glaze | 15 | Brush with BBQ sauce and bake, brushing once more, until sticky and 80°C at the bone. Roast the corn alongside.
+- Glaze | 15 | Brush with BBQ sauce and bake, brushing once more, until sticky and at least 74°C (165°F) at the bone (80°C is more tender). Roast the corn alongside.
 
 # pasta-with-peas-and-ham | 4 | Easy
 Small shells or orecchiette | 400 g | P
@@ -615,8 +615,8 @@ Calamansi or lemon | 2 | V
 Vegetable oil | 3 tbsp | S
 - Garlic chips | 3 | Fry half the sliced garlic in 2 tbsp oil until golden and crisp. Drain.
 - Chicken | 8 | In the rest of the oil, cook the onion, the rest of the garlic and julienned ginger, then brown the chicken and add the fish sauce.
-- Simmer | 35 | Add the rice, broth and safflower and simmer, stirring often, until the rice is very soft and thick. Shred the chicken off the bones. The chicken is done at 74°C, with no pink left.
-- Serve | 10 | Boil the eggs for 8 minutes and halve them. Top bowls with the egg, garlic chips, green onions and a squeeze of calamansi.
+- Simmer | 45 | Add the rice, broth and safflower and simmer, stirring often, until the rice is very soft and thick. Shred the chicken off the bones. The chicken is done at 74°C, with no pink left.
+- Serve | 10 | Boil the eggs for 10 minutes until the yolks are set, then halve them. Top bowls with the egg, garlic chips, green onions and a squeeze of calamansi.
 
 # vegetable-lo-mein | 4 | Easy
 Egg-free lo mein or spaghetti | 350 g | P

@@ -1,0 +1,199 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# acai-bowls
+src Wholesome Yum | https://www.wholesomeyum.com/acai-bowl-recipe/
+src Two Peas & Their Pod | https://www.twopeasandtheirpod.com/wprm_print/acai-bowl
+fix Frozen berries 1/2 cup -> 1 cup: Two Peas uses 1 cup berries for 2 servings, Wholesome Yum 3 cups for 4
+fix Almond milk 1/3 cup -> 1/2 cup: Two Peas uses 1/2 cup milk for 2 servings; ours was too stiff to blend
+# aloo-gobi
+src Veg Recipes of India | https://www.vegrecipesofindia.com/aloo-gobi-recipe/
+src Cook With Manali | https://www.cookwithmanali.com/aloo-gobi/
+ok  Veg Recipes of India (serves 4) uses 2 to 2 1/2 cups cauliflower and potato, 2 tbsp oil plus butter, 1/4 tsp turmeric, 1 tsp coriander; Manali 280 g cauliflower and 240 g potato for 2 with 2 tbsp oil. Ours (whole cauliflower, 3 potatoes, 3 tbsp oil, 1 tsp each turmeric) is on the generous side for 4 but within range.
+ok  Both sources cook the tomato-onion masala, then cover and simmer the vegetables about 15 to 25 minutes and finish with garam masala; ours does the same.
+# aloo-paratha-with-yogurt
+src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/aloo-paratha/
+src Cook With Manali | https://www.cookwithmanali.com/aloo-paratha/
+ok  Both use 2 cups whole wheat flour, 8 parathas, 350 to 450 g potatoes (ours 3 russets), chili, cilantro, garam masala and a 15 to 30 minute dough rest; ours agrees.
+fix Dough step: both sources use 3/4 cup plus 1 to 2 tbsp water for 2 cups flour, ours had only 3/4 cup, so added "up to 2 tbsp more water if stiff"
+# arepas-with-eggs-and-cheese
+src The Kitchn | https://www.thekitchn.com/how-to-make-arepas-234846
+src A Cozy Kitchen | https://www.acozykitchen.com/cheesy-arepas
+ok  Both cook the arepas in a pan 4 to 6 minutes a side (Kitchn 8 arepas about 1/2 inch thick from 2 cups masarepa); ours pan-cooks then bakes at 180°C 10 min, a normal Venezuelan finish.
+fix Water 2 1/2 cup -> 2 cup: Kitchn uses 2 cups water for 2 cups masarepa, Cozy Kitchen 1 2/3 cups for about 2 cups flour; 2 1/2 cups makes a sloppy dough
+fix Eggs: scramble until fully set, so no raw egg is left in the filling
+# arroz-caldo
+src No Recipes | https://norecipes.com/arroz-caldo-recipe/
+src Panlasang Pinoy | https://panlasangpinoy.com/arroz-caldo/
+ok  No Recipes uses 1 cup glutinous rice to 6 cups stock (serves 6), Panlasang 1 1/2 cups rice to about 4 cups water; ours 1 cup rice to 1.5 l broth matches No Recipes. Chicken 74°C stated.
+fix Simmer 35 -> 45 minutes: No Recipes simmers 50 to 60 minutes total, Panlasang 35 to 50 minutes, for a thick porridge
+fix Eggs boil 8 -> 10 minutes until yolks set: no soft yolks per the egg rule
+# arroz-con-pollo
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/arroz-con-pollo.html
+src MyPlate | https://www.myplate.gov/recipes/myplate-cnpp/arroz-con-pollo
+ok  Once Upon a Chef uses 2 cups rice, 3 1/2 cups broth, 3 lb thighs (serves 4 to 6); MyPlate 1 cup rice to about 3 3/4 cups liquid with tomatoes. Ours (2 cups rice, 750 ml broth plus 213 ml tomato sauce, 8 thighs) agrees.
+fix Simmer 25 -> 35 minutes: Once Upon a Chef bakes 35 minutes plus 10 rest, MyPlate cooks 40 minutes for bone-in thighs
+# asian-chopped-chicken-salad
+src Chew Out Loud | https://www.chewoutloud.com/wprm_print/14818
+src Two Peas & Their Pod | https://www.twopeasandtheirpod.com/wprm_print/asian-inspired-chicken-salad-with-sesame-ginger-dressing
+ok  Two Peas (serves 4) uses 2 cups chicken, 1 cup edamame, 3 tbsp rice vinegar, 3 tbsp soy, 1 tbsp honey, 2 tsp sesame oil, 3 tbsp oil; Chew Out Loud 2 cups chicken for 10 with 1/4 cup vinegar, 1 tbsp soy, 3 tbsp honey. Ours (450 g cooked chicken, 3 tbsp vinegar, 2 tbsp soy, 1 tbsp honey, 1 tbsp sesame oil, 2 tbsp oil) agrees; chicken is pre-cooked.
+# asian-turkey-meatball-soup
+src Canadian Turkey | https://www.canadianturkey.ca/wprm_print/ginger-spiked-mini-turkey-meatball-soup
+src Diabetes Food Hub | https://www.diabetesfoodhub.org/recipes/turkey-meatball-wonton-soup-with-bok-choy-carrots.html
+ok  Canadian Turkey uses 1 lb turkey, 1/4 cup panko, 6 cups broth, 150 g noodles, meatballs to 74°C; Diabetes Food Hub 1 lb turkey, 6 cups broth, 6 servings, meatballs simmered 5 to 6 minutes. Ours (500 g turkey, 1/3 cup panko, 2 l broth, 74°C stated) agrees.
+# avocado-baked-eggs
+src White On Rice Couple | https://whiteonricecouple.com/baked-eggs-avocado/comment-page-1/
+src Tasty | https://tasty.co/recipe/baked-avocado-eggs
+ok  Both use one egg per avocado half; White On Rice bakes at 425°F (220°C) 15 to 30 minutes, Tasty at 400°F (200°C) 15 minutes. Ours 220°C matches.
+fix Bake: bake until whites AND yolks are fully set (15 to 20 min), timer 15 -> 20: sources allow runny yolks, which our egg rule does not
+# avocado-toast-with-jammy-eggs
+src Pete & Gerry's | https://peteandgerrys.com/egg-recipes/avocado-toast-jammy-eggs
+src Unpeeled Journal | https://unpeeledjournal.com/wprm_print/better-avocado-and-egg-toast
+ok  Both use 1/2 avocado per slice of toast (ours 1 avocado for 2 slices) with salt and pepper flakes; ours agrees.
+fix Eggs 6 1/2 min -> 10 min until yolks fully set: Pete & Gerry's boils 6 min and Unpeeled 7 min for jammy, but Unpeeled gives 9 to 11 min for hard-boiled; our rule allows no runny yolk
+# bacon-and-egg-breakfast-grilled-cheese
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/bacon-egg-and-maple-grilled-cheese-recipe-2111899
+src It Is a Keeper | https://www.itisakeeper.com/182459/bacon-egg-and-cheese-grilled-cheese/
+ok  Food Network (serves 4) uses 8 bread slices, 6 bacon, 4 eggs, 9 cheddar slices; It Is a Keeper 4 slices bread, 4 bacon, 4 eggs, 6 cheese slices for 2. Ours (8 bread, 8 bacon, 4 eggs, 8 cheese slices) agrees; both cook sandwiches 2 to 4 minutes a side.
+fix Butter 3 tbsp -> 5 tbsp: Food Network uses 7 tbsp, It Is a Keeper 2 tbsp for 4 slices; 8 slices plus frying eggs needs about 5
+fix Eggs fried until fully set (Food Network fries 3 to 4 minutes until fully set)
+# bacon-and-egg-cups
+src Our Best Bites | https://ourbestbites.com/bacon-egg-and-cheese-cups/
+src Seeded at the Table | https://www.seededatthetable.com/wprm_print/bacon-egg-cups
+ok  Both use 12 eggs in a 12-cup muffin tin with cooked bacon and cheddar, and bacon that is not crispy; ours matches.
+fix Oven 200°C -> 175°C (350°F) and bake 15 to 20 minutes until whites and yolks set: both sources bake at 350°F for 15 to 20 minutes; ours only said whites set, leaving runny yolks
+# bacon-cheeseburger-casserole
+src Baked by an Introvert | https://bakedbree.com/wprm_print/bacon-cheeseburger-casserole
+src Diet Doctor | https://www.dietdoctor.com/recipes/keto-bacon-burger-casserole
+ok  Baked by an Introvert (serves 8) uses 1 lb beef, 5 eggs, 1/3 cup cream, 2 cups cheddar at 350°F; Diet Doctor 1 lb beef, 2 eggs, 1 cup cream at 400°F. Ours (900 g beef, 4 eggs, 1/2 cup cream, 250 g cheese for 6, 180°C) agrees; beef already says 71°C.
+fix Bake 25 -> 30 minutes and state custard set to 74°C: Baked by an Introvert bakes 30 to 35 minutes at 350°F; egg custard must reach 74°C
+# bacon-gruyere-egg-bites
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/bacon-gruyere-egg-bites.html
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/bacon-and-cheddar-egg-bites-20339345
+ok  Once Upon a Chef: 6 eggs, 1 1/4 cups cottage cheese, 1 1/4 cups Gruyère, 300°F, water bath, 20 to 25 min; Food Network: 7 eggs, 3/4 cup cottage cheese, 325°F, water bath, 30 to 35 min. Ours (150°C/300°F, water bath, 25 min, 12 cups) agrees.
+fix Cottage cheese 1/2 cup -> 3/4 cup: 8 eggs need more than 1/2 cup; sources use 3/4 to 1 1/4 cups for 6 to 7 eggs
+fix Fridge life 5 days -> 3 days: Once Upon a Chef says 3 days; also doneness now "centres set, no wobble" (Food Network)
+# bacon-ranch-pasta-salad
+src The Forked Spoon | https://theforkedspoon.com/wprm_print/bacon-ranch-pasta-salad-recipe
+src Recipe Girl | https://recipegirl.com/bacon-ranch-pasta-salad
+ok  Forked Spoon: 8 oz pasta, 6 bacon, 1 1/2 cups cheddar; Recipe Girl: 12 oz pasta, 10 bacon, 1 cup cheddar. Ours (400 g rotini, 8 bacon, 150 g cheddar) agrees.
+fix Ranch 3/4 -> 1 cup and sour cream 1/4 -> 1/2 cup: Recipe Girl uses 1 cup mayo plus 1/2 cup milk for 12 oz pasta, Forked Spoon 1 1/2 cups sour cream for 8 oz; ours was dry for 400 g pasta
+# bacon-wrapped-pork-tenderloin
+src Sip and Feast | https://www.sipandfeast.com/wprm_print/bacon-wrapped-pork-tenderloin
+src Will Cook for Smiles | https://www.willcookforsmiles.com/wprm_print/bacon-wrapped-pork-tenderloin-recipe
+ok  Sip and Feast: 1 1/2 lb tenderloin, 12 bacon, Dijon, garlic powder, 400°F; Will Cook for Smiles: 1 1/4 to 1 1/2 lb, 425°F, 25 to 35 min. Ours (700 g, 8 bacon, 200°C, 30 min) agrees; pork uses the {pork} doneness token.
+# bagel-breakfast-sandwiches
+src The Kitchn | https://www.thekitchn.com/bagel-breakfast-sandwich-recipe-23159059
+src The Recipe Critic | https://therecipecritic.com/wprm_print/202569
+ok  Both build bagel, bacon, egg and cheese (The Kitchn 2 bacon, 2 eggs, cream cheese per sandwich; Recipe Critic 2 eggs, 2 bacon, 1 cheese slice). Ours uses 1 egg and 2 bacon per bagel, in range.
+fix Eggs fried until whites and yolks fully set: The Kitchn leaves eggs "slightly wet", which our egg rule does not allow
+# baingan-masala-eggplant-curry
+src Veg Recipes of India | https://www.vegrecipesofindia.com/baingan-masala-recipe
+src J Cooking Odyssey | https://www.jcookingodyssey.com/baingan-masala-curry-recipe/
+ok  Veg Recipes of India (serves 4): 3 tbsp oil, 1/4 tsp turmeric, 1/2 tsp garam masala, simmer 12 to 15 min; J Cooking Odyssey (serves 3): 4 tbsp oil, 1 tsp turmeric, 3/4 cup water. Ours (4 tbsp oil, 1/2 tsp turmeric, 1 tsp garam masala, 2 eggplants, 8 min simmer after frying) agrees; 1 1/2 cups basmati to 2 1/4 cups water is standard.
+# baja-fish-tacos
+src Once Upon a Chef | https://onceuponachef.com/recipes/baja-fish-tacos.html/comment-page-1
+src Muy Bueno | https://muybuenoblog.com/beer-battered-fish-tacos/
+ok  Once Upon a Chef: 1 1/2 lb cod, 1 cup flour to 1 cup beer, oil at 350°F (175°C), 2 min a side; Muy Bueno: 2 lb cod, 1 cup flour, 1 cup beer plus egg, 350°F, 4 to 5 min. Ours fries at 180°C, fish to 70°C.
+fix Ingredient: "Cold beer or sparkling water" -> "Cold sparkling water" (both sources use beer; no alcohol rule), step text matches
+fix Batter flour 3/4 cup -> 1 cup (total flour 1 cup -> 1 1/4 cup, rest for dusting): both sources use 1 cup flour to 1 cup liquid; ours was thin
+# baked-bbq-drumsticks
+src Dinner, Then Dessert | https://dinnerthendessert.com/oven-bbq-baked-drumsticks/
+src The Cozy Cook | https://thecozycook.com/wprm_print/baked-bbq-chicken
+ok  Dinner Then Dessert: 425°F, 40 to 45 min for 6 drumsticks; Cozy Cook: 400°F, about 50 min for 8 with 1 1/4 cups sauce. Ours 220°C, 45 min matches.
+fix BBQ sauce 3/4 cup -> 1 1/2 cup for 10 drumsticks: Cozy Cook uses 1 1/4 cups for 8
+fix Doneness written as 74°C (165°F) minimum (both sources) with 80°C as the tender target, instead of only 80°C
+# baked-chicken-nuggets-with-honey-mustard
+src Averie Cooks | https://www.averiecooks.com/wprm_print/baked-chicken-nuggets-with-honey-mustard
+src Cooking Classy | https://www.cookingclassy.com/wprm_print/43406
+ok  Averie Cooks: 1 1/2 lb chicken, 1 1/2 cups panko, 400°F, 30 min; Cooking Classy: 1 1/2 lb, 2 cups panko, 2 eggs, 400°F, 15 to 19 min. Ours (700 g, 1 1/2 cups panko, 2 eggs, 220°C, 15 min) agrees.
+fix Bake step now states 74°C (165°F): both sources give 165°F and ours only said "cooked through"
+# baked-chicken-taquitos
+src Mel's Kitchen Cafe | https://www.melskitchencafe.com/baked-chicken-taquitos/
+src Live Well Bake Often | https://www.livewellbakeoften.com/wprm_print/baked-cream-cheese-chicken-taquitos
+ok  Mel: 2 cups chicken, 4 oz cream cheese, 1/4 cup salsa, 1 cup cheese for 14 to 16 taquitos at 425°F, 15 to 20 min; Live Well: 8 taquitos at 400°F, 15 to 17 min. Ours 220°C, 18 min agrees; chicken is pre-cooked.
+fix Tortillas 12 -> 16: our filling (400 g chicken, 125 g cream cheese, 150 g cheese) is about 2x Mel's, which fills 14 to 16 tortillas at 2 to 3 tbsp each
+# baked-chicken-thighs-with-potatoes
+src Inspired Taste | https://inspiredtaste.net/28824/baked-chicken-thighs-with-potatoes
+src Salt & Lavender | https://www.saltandlavender.com/sheet-pan-baked-chicken-and-potatoes/
+ok  Inspired Taste: 425°F, about 35 min, 165°F; Salt & Lavender: 6 to 8 thighs with 1 lb potatoes, 400°F, 30 to 40 min. Ours (8 thighs, 900 g potatoes, 220°C, 45 min) agrees.
+fix Doneness "80°C" -> at least 74°C (165°F), 80°C more tender: both sources give 165°F as the safe temperature
+# baked-chicken-with-salsa-verde
+src Belly Full | https://bellyfull.net/wprm_print/salsa-verde-chicken
+src LeCrème de la Crumb | https://www.lecremedelacrumb.com/baked-salsa-verde-chicken
+ok  Belly Full: 4 breasts, 16 oz salsa verde, 425°F, 20 to 22 min to 165°F; Le Crème de la Crumb: 4 breasts, 16 oz salsa, 375°F, 20 min to 165°F. Ours (4 breasts, 1 1/2 cups salsa, 200°C, 25 min, 74°C stated) agrees.
+# baked-falafel-prep-boxes
+src Love and Lemons | https://loveandlemons.com/falafel
+src Cookie and Kate | https://cookieandkate.com/crispy-falafel-recipe/
+ok  Love and Lemons: 1 cup dried chickpeas makes 12 to 15 patties, 400°F, 24 min; Cookie and Kate: 1 cup chickpeas, 12 falafel, 375°F, 25 to 30 min. Ours (2 cups chickpeas, 30 patties, 200°C, 30 min, cumin 2 tsp, coriander 1 tsp) agrees.
+fix Baking powder 1 tsp -> 1/2 tsp: Love and Lemons uses 1/4 tsp per cup of chickpeas, ours was 1/2 tsp per cup
+# baked-mac-and-cheese-with-crispy-topping
+src Sugar Spun Run | https://sugarspunrun.com/wprm_print/the-best-baked-mac-and-cheese-recipe
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/all-cheddar-baked-mac-and-cheese-9859112
+ok  Sugar Spun Run: 8 oz pasta, 4 tbsp butter, 1/4 cup flour, 3 cups milk, 12 oz cheese, 350°F; Food Network: 1 lb pasta, 24 oz cheddar. Ours oven 190°C, 25 min is fine.
+fix Cheese 400 g -> 550 g (cheddar 300 -> 400 g, Gruyère 100 -> 150 g): sources use 340 g to 680 g cheese per 226 to 450 g pasta
+fix Sauce butter 3 -> 4 tbsp (total 6 tbsp) and flour 1/4 -> 1/3 cup: Sugar Spun Run uses 1/4 cup flour per 3 cups milk, ours had 1/4 cup for 4 cups
+# baked-oatmeal-squares
+src Chew Out Loud | https://www.chewoutloud.com/wprm_print/baked-blueberry-oatmeal
+src Family Food on the Table | https://www.familyfoodonthetable.com/wprm_print/blueberry-baked-oatmeal
+ok  Both use 2 1/2 cups oats, 1 tsp baking powder, 8x8 pan at 375°F (190°C) 35 to 40 min; Chew Out Loud 2 cups milk, 1/2 cup maple, 1 egg; Family Food 1 1/2 cups milk, 1 egg. Ours (2 cups milk, 1/3 cup maple, 2 eggs, 1 1/2 cups blueberries) agrees.
+# baked-salmon-with-dill-yogurt
+src Feasting at Home | https://www.feastingathome.com/baked-salmon-recipe/print/29003
+src Rachel Cooks | https://www.rachelcooks.com/wprm_print/salmon-sheet-pan-dinner-with-asparagus
+ok  Feasting at Home: 375°F, 16 to 20 min, 1/2 cup yogurt, 1/4 cup dill; Rachel Cooks: 400°F, 145°F salmon, 1/4 cup yogurt plus mayo. Ours (200°C, 12 min, 3/4 cup yogurt, 3 tbsp dill) agrees.
+fix Bake step: added the salmon doneness token {fish} ("reaches {fish}") since no temperature was stated; Rachel Cooks gives 145°F
+# banana-oat-pancakes
+src Cookie and Kate | https://cookieandkate.com/blender-oatmeal-pancakes-recipe/
+src Well Plated | https://www.wellplated.com/banana-oatmeal-pancakes/
+ok  Cookie and Kate (4 servings): 2 cups oats, 1 banana, 2 eggs, 2 1/2 tsp baking powder, 1/3 cup batter each; Well Plated: 1 1/2 cups oats, 1 1/4 cups mashed banana, 3 eggs, 1 1/2 tsp baking powder. Ours uses 2 bananas, 2 eggs, 1 tsp baking powder.
+fix Oats 3/4 cup -> 1 cup: both sources use 1 to 1 1/2 cups oats per 2 eggs and 1 to 2 bananas for 2 to 3 servings, ours was too wet
+# bananas-foster-french-toast
+src Spend With Pennies | https://www.spendwithpennies.com/bananas-foster-french-toast/
+src Jessica Gavin | https://www.jessicagavin.com/bananas-foster-french-toast/
+ok  Spend With Pennies: 2 eggs plus yolk, 2/3 cup milk, 2 bananas, 1/3 cup sugar; Jessica Gavin: 2 eggs plus 2 yolks, 1 cup milk, 3 bananas, 1/4 cup butter. Ours (4 eggs, 3/4 cup milk, 3 bananas, 1/4 cup butter, 1/3 cup sugar) agrees.
+fix Dark rum -> 2 tbsp orange juice, flambé/bubble-off step replaced: both sources use dark rum, our rules allow no alcohol
+# banh-mi-sandwiches
+src Hot Thai Kitchen | https://hot-thai-kitchen.com/banh-mi-sandwich-lemongrass-pork/print/7849/
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/lemongrass-pork-picnic-sandwich-12655310
+ok  Hot Thai Kitchen: 400 g tenderloin, 1 lemongrass, 3 garlic, 1 1/2 tbsp fish sauce, 2 tbsp honey; Food Network: 1 1/2 lb pork, 3 lemongrass, 3 tbsp fish sauce. Ours (500 g pork, 1 lemongrass, 2 tbsp fish sauce, pork to 71°C) agrees.
+fix Marinate 15 -> 60 minutes in the fridge: both sources marinate at least 1 to 2 hours in the fridge
+fix Pickle brine: added 1/2 cup water and sugar 2 -> 3 tbsp: Hot Thai Kitchen uses 1/2 cup water, 1/2 cup vinegar, 3 tbsp sugar for 180 g vegetables; ours was undiluted vinegar
+# bannock-with-jam
+src Parks Canada | https://parks.canada.ca/culture/gourmand-gourmet/recette-recipe05
+src An Italian in My Kitchen | https://anitalianinmykitchen.com/bannock/comment-page-1/
+ok  Parks Canada: 2 cups flour, 2 tbsp baking powder, 1/3 cup fat, 1 3/4 cups water (thick batter); An Italian in My Kitchen: 2 cups flour, 2 tsp baking powder, 3/4 cup water, fried at 350°F or baked 350°F 25 to 30 min. Ours (1 tbsp baking powder, 2 tbsp butter, 3/4 cup water, fry 3 to 4 min a side or bake 200°C 20 min) agrees.
+# bbq-chicken-pizza
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/homemade-bbq-chicken-pizza/
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/almost-famous-barbecue-chicken-pizza-recipe-2107567.amp
+ok  Sally's: 1 lb dough, 8 oz chicken, 1/2 cup sauce, about 140 g mozzarella and gouda, 475°F, 14 to 15 min; Food Network: 8 oz chicken, 6 oz cheese, 425°F, 20 to 25 min. Ours (450 g dough, 250 g chicken, 1/2 cup sauce, 275 g cheese, 250°C/475°F, 12 min) agrees; chicken is pre-cooked.
+# bbq-chicken-salad
+src Damn Delicious | https://damndelicious.net/2014/01/03/bbq-chicken-salad
+src Jessica Gavin | https://www.jessicagavin.com/bbq-chicken-salad/
+ok  Damn Delicious (serves 4): 1 1/2 lb chicken thighs to 165°F, 1/2 cup BBQ, 1 cup black beans, 1 cup cheddar; Jessica Gavin: 1 lb breast, 1/2 cup ranch plus 1/4 cup BBQ, 3/4 cup each corn and beans. Ours (2 breasts to 74°C, 1/3 cup ranch, 100 g cheddar, 1 cup corn) agrees.
+# bbq-pork-ribs
+src Budget Bytes | https://www.budgetbytes.com/bbq-ribs/
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/baked-baby-back-ribs-8037679.amp
+ok  Budget Bytes: 3 lb ribs, 250°F for 2 hours then glaze and broil, 1 1/2 cups sauce; Food Network: 2 lb baby backs wrapped in foil at 300°F for 2 hours, then broiled glaze. Ours (1.6 kg back ribs, 150°C/300°F foil-wrapped 150 min, glaze at 220°C) agrees.
+fix Slow bake step now states the safe pork temperature (at least 71°C (160°F), tender ribs about 90°C): neither source gives a temperature, ours gave only "very tender"
+# bean-and-rice-burrito-bowls
+src Chew Out Loud | https://www.chewoutloud.com/?p=8524
+src foodiecrush | https://www.foodiecrush.com/wprm_print/veggie-burrito-bowl-recipe
+ok  foodiecrush (serves 4): 1 can black beans, 2 cups cooked rice, 1 cup frozen corn, pico with 1 cup tomatoes; Chew Out Loud: 2 cups rice, 2 cans beans, 1 cup corn for 8. Ours (1 cup dry rice to 2 cups water, two 540 ml cans of beans, 1 cup corn, 2 tomatoes) is heavier on beans but in range.
+# beans-on-toast
+src Lana's Cooking | https://www.lanascooking.com/beans-toast/
+src RecipeTin Eats | https://www.recipetineats.com/homemade-baked-beans-recipe-heinz/
+ok  Lana's Cooking (serves 4): 29 oz beans, 14 oz tomatoes, 2 tbsp sugar, 1 tbsp Worcestershire, 1 onion; RecipeTin Eats (serves 8 to 10): 3 cans beans, 3 tbsp brown sugar, 2 tsp Worcestershire, simmer 20 minutes. Ours for 2 (540 ml beans, 1/2 cup passata, 1 tsp sugar, 1 tsp Worcestershire, 10 min simmer) agrees.
+# beef-and-broccoli-freezer-packs
+src Haute & Healthy Living | https://www.hauteandhealthyliving.com/wprm_print/beef-and-broccoli-freezer-meal
+src Camping for Foodies | https://www.campingforfoodies.com/wprm_print/beef-and-broccoli-freezer-meal
+ok  Haute & Healthy (serves 4): 1 1/2 lb steak, 1/3 cup soy, 4 garlic, 2 tsp cornstarch, 4 cups broccoli, sear 3 min then sauce; Camping for Foodies: 1 lb flank, 1/4 cup soy, 1/4 cup broth. Ours (1.2 kg flank for 8, 2/3 cup soy, freeze up to 3 months) agrees.
+fix Thaw "overnight in the fridge": Haute & Healthy says fridge 24 hours; ours did not say where
+fix Beef step now cooked through to at least 63°C (145°F): neither source's step nor ours stated a temperature
+# beef-and-zucchini-skillet
+src Taste of Home | https://www.tasteofhome.com/recipes/ground-beef-zucchini-skillet/print
+src The Real Food Dietitians | https://therealfooddietitians.com/ground-beef-and-zucchini-skillet/
+ok  Taste of Home (serves 6): 1 lb beef, 14.5 oz diced tomatoes, 1 zucchini, covered simmer 10 to 15 min; Real Food Dietitians: 1 lb beef, 1 zucchini, 1 can tomatoes, beef cooked 7 to 9 min. Ours (500 g beef, 3 zucchini, 398 ml tomatoes, 71°C stated) is zucchini-heavy but agrees on method and times.
+# beef-barley-soup
+src Belly Full | https://bellyfull.net/wprm_print/beef-and-barley-soup
+src Rachel Cooks | https://www.rachelcooks.com/wprm_print/beef-barley-soup
+ok  Belly Full (serves 6): 1 1/2 lb beef, 6 cups broth, 3/4 cup barley; Rachel Cooks (serves 5): 2 lb beef, 4 cups broth plus 15 oz tomatoes, 3/4 cup barley. Ours has 2 l broth, 2/3 cup barley, tomato paste.
+fix Beef 500 g -> 700 g: sources use 1 1/2 to 2 lb for 5 to 6 servings
+fix Simmer 70 -> 110 minutes: Belly Full simmers 105 to 120 minutes and Rachel Cooks 95 to 100 minutes before stewing beef is tender

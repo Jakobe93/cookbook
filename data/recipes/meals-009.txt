@@ -101,7 +101,7 @@ Salt and pepper | taste | S
 - Potatoes | 15 | Boil the potatoes until tender, then mash roughly. Boil the shredded cabbage and sprouts for 4 minutes and drain well.
 - Mix | 5 | Cook the onion in 1 tbsp butter until soft. Mix with the potatoes and greens and season well.
 - Crisp | 12 | Press into a hot buttered skillet and cook until a dark crust forms. Break it up, flip in sections and crust the other side.
-- Eggs | 3 | Fry the eggs in the oil and serve on top.
+- Eggs | 3 | Fry the eggs in the oil until the whites and yolks are set, with no runny egg left, and serve on top.
 
 # garlic-butter-noodles-with-peas | 4 | Easy
 Spaghetti or egg noodles | 350 g | P
@@ -192,7 +192,7 @@ Cream cheese | 125 g | D
 Salsa verde | 1/2 cup | P
 Ground cumin | 1 tsp | P
 Monterey Jack, shredded | 150 g | D
-Small flour tortillas | 12 | B
+Small flour tortillas | 16 | B
 Sour cream | 1/2 cup | D
 Guacamole | 1/2 cup | V
 Vegetable oil | 2 tbsp | S
@@ -432,7 +432,7 @@ Carrot and cucumber sticks | 2 cup | V
 Vegetable oil | 2 tbsp | S
 Salt | taste | S
 - Coat | | Heat the oven to 220°C (425°F). Cut the chicken into nuggets. Dip in beaten egg, then the panko mixed with parmesan, spices, salt and oil.
-- Bake | 15 | Bake on a rack or lined pan, flipping once, until golden and cooked through.
+- Bake | 15 | Bake on a rack or lined pan, flipping once, until golden and the nuggets reach 74°C (165°F).
 - Dip | | Stir the honey, mustard and mayo together. Serve with the nuggets and veggie sticks.
 
 # spaghetti-bolognese | 6 | Easy
