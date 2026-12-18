@@ -1,0 +1,74 @@
+// Prep tags: see the format at the top of the prep section in scripts/build-recipes.mjs.
+paneer-bhurji-on-toast | keeps 3
+
+scrambled-egg-pita-pockets | keeps 0
+
+eggs-kejriwal-indian-chili-cheese-toast-with-eggs | keeps 0
+
+japanese-mayo-egg-toast | keeps 0
+
+yogurt-custard-toast-with-strawberries | keeps 0
+
+microwave-french-toast-in-a-mug | keeps 0
+
+smashed-chickpea-avocado-toast | keeps 0
+
+christmas-morning-wife-saver | keeps 3 ; window 8-24h @1-3: Assemble the sandwiches, pour on the custard and chill
+
+panettone-french-toast | keeps 0 ; ahead 1 @1: Make the syrup, refrigerate and rewarm before serving
+
+hot-cross-bun-french-toast | keeps 0
+
+asparagus-and-goat-cheese-frittata | keeps 4
+
+lemon-blueberry-baked-french-toast | keeps 3 ; window 2-24h @1-2: Assemble and chill ; ahead 3 @4: Make the sauce, refrigerate and rewarm
+
+apple-cider-doughnut-pancakes | keeps 2 ; freezes 2
+
+sweet-potato-pancakes | keeps 3 ; freezes 2 ; ahead 3 @1: Cook and mash the sweet potato and refrigerate
+
+peach-cobbler-overnight-oats | keeps 3 ; window 4-72h @1-3: Mix the jars and chill
+
+zucchini-bread-pancakes | keeps 3 ; freezes 2
+
+cranberry-orange-pancakes | keeps 4 ; freezes 2 ; ahead 1 @1: Make the syrup, refrigerate and rewarm
+
+idli-sambar-steamed-rice-cakes-with-lentil-vegetable-stew | keeps 2 ; freezes 2 ; window 14-36h @1-3: Soak, grind and ferment the idli batter ; ahead 2 @4: Make the sambar and refrigerate
+
+puri-bhaji-puffed-fried-bread-with-potato-curry | keeps 1 ; ahead 1 @2: Make the dough and refrigerate it, well wrapped ; ahead 1 @1,3: Make the potato bhaji and refrigerate
+
+egg-paratha-anda-paratha | keeps 1 ; ahead 1 @1: Make the dough and refrigerate it, covered
+
+ci-fan-tuan-shanghai-sticky-rice-rolls | keeps 3
+
+xoi-man-vietnamese-savoury-sticky-rice | keeps 3 ; freezes 3 ; window 4-24h @1: Soak the sticky rice
+
+longsilog-filipino-sweet-garlic-sausage-garlic-rice-and-egg | keeps 3 ; freezes 2 ; ahead 3 @1: Shape the longganisa and refrigerate (or freeze up to 4 months)
+
+mohinga-burmese-fish-noodle-soup | keeps 2 ; ahead 7 @1: Toast and grind the rice and chickpea flour and keep them in a jar
+
+cheung-fun-steamed-rice-noodle-rolls-with-dried-shrimp-and-scallions | keeps 3 ; freezes 1 ; ahead 4 @1: Make the batter and refrigerate, stirring well before using
+
+pol-roti-with-pol-sambol-sri-lankan-coconut-flatbread-and-relish | keeps 1 ; freezes 1 ; ahead 1 @2: Make the pol sambol and refrigerate
+
+kai-jeow-thai-crispy-omelette-over-rice | keeps 0
+
+sausage-egg-and-cheese-biscuit-sandwiches | keeps 2 ; freezes 1 ; ahead 1 @1-2: Bake the biscuits, cool and store airtight, then warm before filling
+
+smothered-green-chile-breakfast-burritos | keeps 0 ; ahead 1 @1-2: Cook the bacon and par-boil the potatoes, then chill
+
+chorizo-potato-breakfast-burritos | keeps 3 ; freezes 3 ; ahead 1 @1-2: Roast the potatoes and brown the chorizo, then chill
+
+pancake-breakfast-sandwiches | keeps 3 ; freezes 1
+
+cheesy-sausage-grits-casserole | keeps 4 ; freezes 3 ; ahead 1 @1-3: Assemble, cover and chill, then bake straight from the fridge, adding about 10 minutes
+
+sausage-egg-and-cheese-crescent-bake | keeps 3 ; ahead 1 @2: Brown and drain the sausage, then chill
+
+chile-relleno-breakfast-casserole | keeps 3 ; ahead 1 @1-2: Assemble the chiles, cheese and egg mixture, cover and chill, then add the sauce when baking
+
+denver-omelette-bake | keeps 3 ; ahead 1 @1-3: Assemble, cover and chill, then let it stand 30 minutes before baking
+
+ham-and-swiss-croissant-breakfast-bake | keeps 3 ; window 2-24h @1-3: Assemble the casserole and chill
+
+sausage-cornbread-breakfast-casserole | keeps 3 ; ahead 1 @1-3: Assemble, cover and chill, then let it stand 30 minutes before baking

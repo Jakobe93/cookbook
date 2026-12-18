@@ -135,7 +135,7 @@ wild rice | 4450
 ^cooked .*rice | 4523
 short-grain|arborio|sushi rice|carnaroli|risotto rice | 4476
 glutinous rice|sticky rice|sweet rice | 4424
-jasmine rice|broken rice|basmati rice|long-grain|white rice|^rice$|parboiled rice|instant rice | 4471
+jasmine rice|broken rice|idli rice|basmati rice|long-grain|white rice|^rice$|parboiled rice|instant rice | 4471
 cooked quinoa | 5917
 ^quinoa|sorghum|millet | 4495
 couscous | 4420
@@ -172,7 +172,7 @@ brioche|challah|egg bread | 3695 | ml=0.15 each=70
 misal masala|goda masala | 0
 chopped nuts|mixed nuts|nuts or seeds | 2534
 coconut chutney | 2560 | use=0.35
-butterfly pea|perilla leaf|perilla|dressing mix|dill seed|summer savory|savory$ | 0
+butterfly pea|sambar powder|perilla leaf|perilla|dressing mix|dill seed|summer savory|savory$ | 0
 brown gravy mix|gravy mix | 5351
 stuffing mix | 4070
 dried soybean|dry soybean | 3400 | use=0.7
@@ -180,6 +180,9 @@ injera | 4066 | each=100
 canned ackee|ackee | 1511 | can=0.55 each=300
 frozen waffle|toaster waffle | 3998 | each=35
 rainbow sprinkles|sprinkles | 4318 | use=1
+fried dough stick|youtiao | 4066 | each=85
+panettone | 3695 | each=80
+matzo | 3862 | each=28
 curry roux|japanese curry | 5351
 taro|gabi | 2505 | each=80
 thin flatbread|lavash|markook | 4049 | each=45
@@ -198,7 +201,7 @@ empanada disc|empanada dough round|empanada round | 3970 | each=40
 pie crust|pie dough|pie shell|tart shell|pastry dough | 3970 | each=270
 granola | 1222
 square rice and corn cereal|square cereal|square corn cereal|square rice cereal|chex|rice cereal|crispy rice|crisp rice|rice krispie|puffed rice|murmura|kurmura | 1265
-corn flakes|nugget cereal|grape-nuts|bran cereal|cornflakes|cornflake crumb|corn flake crumb | 1242
+corn flakes|nugget cereal|grape-nuts|bran cereal|cornflakes|cornflake|cornflake crumb|corn flake crumb | 1242
 pretzel | 4394 | ml=0.25 each=10
 cracker|saltine|crispbread|oatcake|papdi|flat puri|puri for | 3862 | ml=0.3 each=4
 falafel | 3339 | each=17
@@ -353,7 +356,7 @@ mini sweet pepper | 2484 | each=35
 red bell pepper|yellow bell pepper|orange bell pepper|sweet pepper|roasted red pepper|piquillo pepper|pimento|pimiento | 2484 | each=120
 green bell pepper|bell pepper|green pepper|padr[oó]n pepper|shishito|red pepper$|^pepper$|poblano|anaheim|cubanelle | 2413 | each=120
 tomatillo | 2255 | each=35
-chily|hot chil|jalapeño|jalapeno|serrano|thai chil|bird's eye|green chil|red chil|chili pepper|hot pepper|fresno|habanero|scotch bonnet|shishito | 4860
+chily|hot chil|jalapeño|jalapeno|serrano|thai chil|bird chil|bird's eye|green chil|red chil|chili pepper|hot pepper|fresno|habanero|scotch bonnet|shishito | 4860
 zucchini|courgette|yellow squash|summer squash | 2225
 pumpkin purée|pumpkin puree|canned pumpkin | 2192 | can=1.05
 delicata | 2451 | each=450

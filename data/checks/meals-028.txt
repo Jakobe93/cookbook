@@ -1,0 +1,238 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# paneer-bhurji-on-toast
+src Cook with Manali | https://www.cookwithmanali.com/paneer-bhurji/
+src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/paneer-bhurji-recipe
+ok  Follows Cook with Manali (250 g paneer, 1 tbsp each oil and ghee, cumin seeds, onion with ginger, garlic and chili about 5 minutes, 2 tomatoes 3 minutes, 1 tsp coriander, 3/4 tsp masala, 1/4 tsp each turmeric and chili powder, paneer cooked only 2-3 minutes, cilantro and lemon); it serves 4 alongside paratha, and we serve 2 as a main on toast, which it also suggests
+ok  Indian Healthy Recipes uses 200 g paneer with the same onion, tomato and spice method, 3/4 tsp garam masala and about 2 minutes for the paneer, and adds the crumbled paneer to the pan without soaking; we skip Manali's 20-minute hot-water soak of store-bought paneer to keep this under 15 minutes
+ok  Manali's pav bhaji masala is swapped for garam masala, which it gives as the substitute; her fennel seeds and hing are left out (Indian Healthy Recipes uses neither)
+
+# scrambled-egg-pita-pockets
+src Taste of Home | https://www.tasteofhome.com/recipes/confetti-scrambled-egg-pockets/print
+src Kidspot | https://kidspot.co.nz/recipe/scrambled-egg-pita-pockets/
+ok  Follows Taste of Home (8 eggs, 1/4 cup evaporated milk, 1/2 tsp seasoned salt; 1 cup corn, 1/4 cup green pepper, 2 tbsp onion and a 2 oz jar of pimientos cooked in 1 tbsp butter 5-7 minutes; eggs scrambled over medium until set, tomato and green onion folded in); it fills 6 pita halves for 6, and we fill 8 halves for 4 people (2 eggs each); jarred roasted red pepper stands in for the pimientos
+ok  Kidspot (5 eggs, peppers, onion, tomatoes and feta for 4 warmed pita pockets) also scrambles the eggs into the cooked vegetables until thickened and fills warm pitas, but simmers the vegetables about 25 minutes, so we keep Taste of Home's quicker method
+
+# eggs-kejriwal-indian-chili-cheese-toast-with-eggs
+src Food52 | https://food52.com/recipes/83755-eggs-kejriwal-recipe/amp
+src Soho House | https://www.sohohouse.com/house-notes/issue-006/food-and-drink/kejriwal-recipe-dishoom
+ok  Both print Dishoom's recipe per person: 80 g mature cheddar, 2 green onions, 1 green chili and plenty of pepper pressed into a paste on 1-2 slices of lightly toasted bread, 1 tsp oil and one egg per slice, about 10 g cheese saved for the eggs, ketchup on the side; we double it for 2
+ok  Both bake the cheese toast on a hot tray at 240°C for 6-8 minutes and finish the eggs in the oven for 2 minutes; we use the broiler (3-4 minutes) for the toast and a lid for the eggs, since heating an oven to 240°C would take this well past 15 minutes
+fix Both sources keep the yolk runny; we cover the pan 4-5 minutes until the yolks are firm all the way through, since this app serves egg dishes cooked through
+
+# japanese-mayo-egg-toast
+src Japanese Cooking 101 | https://japanesecooking101.com/wprm_print/egg-and-mayo-toast
+src No Recipes | https://norecipes.com/japanese-egg-toast-recipe/
+ok  Follows Japanese Cooking 101 (a ridge of Japanese mayonnaise piped around a slice of shokupan, an egg cracked in the middle, baked in a toaster oven about 10 minutes until golden, salt and pepper); it gives no oven temperature, so we use 200°C (400°F), a common toaster-oven setting
+ok  No Recipes uses about 2 tbsp mayonnaise per slice (our 1/2 cup for 4), presses a well into the bread with a spoon first, and finishes with green onion; it toasts only 4-5 minutes for a runny yolk and says to leave the egg in longer for a firmer one
+fix We bake until the yolk is firm all the way through (about 10 minutes, as Japanese Cooking 101 does), since this app serves egg dishes cooked through
+
+# yogurt-custard-toast-with-strawberries
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/yogurt-toast/
+src Eating Bird Food | https://www.eatingbirdfood.com/wprm_print/97182
+ok  Follows Feel Good Foodie (yogurt, egg, 1 tsp honey, 1/4 tsp cinnamon and lemon zest whisked smooth, spread on 4 thick slices with strawberries, baked at 400°F 10-15 minutes until set and not jiggly, more honey to serve); it uses 1/2 cup yogurt and 1 egg for 4 slices
+ok  Eating Bird Food uses 1/4 cup Greek yogurt and 1 egg per 2 slices pressed into a well, baked at 425°F about 15 minutes until set; we use its 2 eggs to Feel Good Foodie's 1/2 cup yogurt for 4 slices so each serving has a full egg, and bake at 200°C (400°F) between the two
+
+# microwave-french-toast-in-a-mug
+src Budget Bytes | https://www.budgetbytes.com/5-minute-microwave-french-toast-mug/
+src Kirbie's Cravings | https://kirbiecravings.com/french-toast-in-a-mug/
+ok  Follows Budget Bytes per mug (1 tsp butter melted 15-20 seconds, 3 tbsp milk, 1 tsp maple syrup, 1/4 tsp each cinnamon and vanilla, a pinch of nutmeg, 1 egg, about 1 cup of bread cubes soaked 1 minute, microwaved 60-90 seconds until set and puffed); we make two mugs
+ok  Kirbie's Cravings (1 slice of bread, 1/2 egg, 2 tbsp milk, cinnamon and sugar, about 1 minute) also cooks until the custard is completely set and advises one serving per mug, which we follow
+
+# smashed-chickpea-avocado-toast
+src The Daily Meal | https://www.thedailymeal.com/1463316/zesty-smashed-chickpea-avocado-toast-recipe
+src The Urben Life | https://theurbenlife.com/wprm_print/smashed-chickpea-avocado-toast
+ok  Follows The Daily Meal (1 can chickpeas, 1 avocado, 2 tbsp red onion soaked in juice of 1/2 lemon, juice of 1/2 lime, 1/2 tsp salt, 1 tbsp cilantro, 1 scallion, mashed with a fork and spooned on toasted sourdough); it uses 2 large slices for 2, and we use 4 slices as The Urben Life does with the same can of chickpeas and 1 avocado
+ok  The Daily Meal spreads the toast with 1 tsp butter; we brush with olive oil instead so the dish is vegan (The Urben Life uses olive oil in its chickpeas)
+
+# christmas-morning-wife-saver
+src Western Living | https://westernliving.ca/food-and-wine/recipes/recipe-christmas-morning-wifesaver/
+src Jo Cooks | https://www.jocooks.com/recipes/christmas-morning-wife-saver/
+ok  Western Living (Best of Bridge): 16 crustless bread slices, 16 slices back bacon or ham, 16 slices sharp cheddar, 6 eggs, 3 cups milk, 1/2-1 tsp dry mustard, 1/4 cup each onion and green pepper, 1-2 tsp Worcestershire, dash Tabasco, 1/2 cup butter and cornflakes on top, chilled overnight, 1 hour at 180°C (350°F), rest 10 min; ours follows it, cheese given by weight
+ok  Jo Cooks: 10 bread slices, 12 slices ham, 2 cups grated cheddar, 6 eggs, 3 cups milk, 1 tsp mustard, 2 tsp Worcestershire, 1 tsp hot sauce, 1/2 cup melted butter, 1 cup crushed cornflakes, 350°F about 1 hour until set, rest 10 min; we took 1 tsp mustard, 2 tsp Worcestershire and the middle on hot sauce
+fix Added the 74°C / no-liquid-egg doneness test in the bake step, since neither source gives one; leftovers reheat to 74°C
+
+# panettone-french-toast
+src Food Network | https://www.foodnetwork.com/recipes/giada-de-laurentiis/panettone-french-toast-recipe-1915876
+src Tasting Table | https://www.tastingtable.com/686472/panettone-french-toast-recipe/?mode=print
+ok  Food Network (Giada De Laurentiis), serves 6: 500 g panettone in six 3/4-inch slices, 6 eggs, 3/4 cup cream, 3/4 cup milk, 1/4 cup sugar, 2 tbsp butter, about 4 min a side over medium, kept warm at 200°F; syrup of 1 cup water and 1 cup dark brown sugar boiled 10 min to 1 cup with 2 tbsp cream and 1/2 tsp cinnamon; mascarpone and icing sugar on top; ours follows it
+ok  Tasting Table: a 2 lb panettone in 1-inch slices, 6 eggs, 2 1/2 cups milk, 1/2 cup sugar, vanilla, cinnamon and salt, about 2 min a side over medium-high, with orange whipped cream and maple syrup; the custard ratio is close, we kept Giada's medium heat and longer cook so the thick slices cook through
+
+# hot-cross-bun-french-toast
+src Olive Magazine | https://www.olivemagazine.com/recipes/baking-and-desserts/hot-cross-bun-french-toast
+src Kitchen Confidante | https://kitchenconfidante.com/hot-cross-bun-pain-perdu-french-toast
+ok  Olive Magazine, serves 2: 2 eggs, 1 tbsp light brown sugar, 1 tsp vanilla, pinch of cinnamon or mixed spice, 50 ml milk, zest of 1 large orange, 2 stale buns split, soaked 5-10 min, fried in 1 tbsp butter 2-3 min a side, orange segments macerated in 2 tsp icing sugar; ours is doubled to serve 4 and leaves out the optional orange liqueur (it works without it)
+ok  Kitchen Confidante, serves 4: 4 buns halved, 4 eggs, 2 cups buttermilk, 2-3 tbsp sugar, vanilla and 1 tsp orange zest, cooked in butter over medium-low until browned, with berries; a wetter custard, same method
+fix Fry time raised to 3-4 min a side with a set-in-the-middle (74°C) test, since the thick soaked halves need it to cook through and neither source gives a doneness test
+
+# asparagus-and-goat-cheese-frittata
+src The Mediterranean Dish | https://www.themediterraneandish.com/wprm_print/asparagus-frittata
+src Cookie and Kate | https://cookieandkate.com/baked-asparagus-frittata/comment-page-1/
+ok  The Mediterranean Dish: 8 eggs, 3/4 cup 2% milk, parsley, chervil or tarragon and chives, 1 tsp salt, 1/2 tsp pepper, 2 tbsp olive oil, 1 lb asparagus, 1 shallot, 2 garlic cloves and 1 oz goat cheese in a 10-inch skillet, 4 min on the stove then 8-10 min at 400°F until set; ours follows it
+ok  Cookie and Kate: 6 eggs, 2 tbsp dairy, 4-5 oz goat cheese, 1/2 lb thin asparagus, baked at 400°F 10 + 7-8 min until springy, keeps 4 days; its goat cheese is much heavier, so we took the middle (60 g) and its 4-day keep
+
+# lemon-blueberry-baked-french-toast
+src Handle the Heat | https://handletheheat.com/wprm_print/lemon-blueberry-french-toast-casserole
+src Food Network | https://www.foodnetwork.com/recipes/ree-drummond/lemon-blueberry-french-toast-casserole-18025459
+ok  Handle the Heat: 13 oz challah, 6 eggs, 2 cups milk, 1/4 cup sugar, zest and juice of 1 lemon, 1 tsp vanilla and 1 cup blueberries in a 9x13, chilled 2 hours to overnight, 40 min at 350°F; sauce of 1 cup sugar, 2 tbsp cornstarch, 1/4 cup lemon juice and 1 1/2 cups blueberries; its method uses 3/4 cup water in the sauce that the ingredient list leaves out, so we list it
+ok  Food Network (Ree Drummond): 12 slices potato bread, 8 eggs, 2 cups milk, 2/3 cup brown sugar, mascarpone, lemon zest and 1 cup blueberries scattered on top, chilled overnight, 40-45 min at 350°F until set; we scatter the berries the same way and use its 40-45 min bake
+fix Added the 74°C / no-liquid-egg test for the centre, since neither source gives one
+
+# apple-cider-doughnut-pancakes
+src Broma Bakery | https://bromabakery.com/apple-cider-donut-pancakes/
+src The Speckled Palate | https://www.thespeckledpalate.com/apple-cider-pancakes/
+ok  Broma Bakery, 16 pancakes: 2 cups flour, 2 tsp baking powder, 1 tsp baking soda, 2 tsp cinnamon, 3/4 tsp salt, 2 eggs, 1 3/4 cups unfiltered cider, 3 tbsp melted butter, 3 tbsp sugar, rested 10 min, 1/4 cup per pancake about 2 min then 1-2 min over medium, rolled in 1 cup sugar + 2 tbsp cinnamon, apples cooked with 2 tsp cinnamon and 1 tbsp sugar; we halve the coating (its full amount leaves lots over), skip its glaze (no amounts given) and use 1 tsp cinnamon on the apples
+ok  The Speckled Palate: 2 cups flour, 2 tsp baking powder, 1/2 tsp soda, 2 tsp cinnamon plus ginger and allspice, 1 1/4 cups cider with 1/2 cup applesauce, 2 eggs, 2 tbsp oil, medium heat, flipped at bubbles and cooked 1-2 min; apples cooked in 1 tbsp butter, which we borrow for ours
+
+# sweet-potato-pancakes
+src A Couple Cooks | https://www.acouplecooks.com/sweet-potato-pancakes/print/154382
+src RecipeGirl | https://www.recipegirl.com/sweet-potato-pancakes/
+ok  A Couple Cooks, about 10 pancakes: 1 cup flour, 3 tbsp brown sugar, 2 tsp baking powder, 2 tsp cinnamon, 1/2 tsp kosher salt, 2 eggs, 3/4 cup mashed sweet potato, 3/4 cup milk, 1/4 cup oil or melted butter, 1/4 cup per pancake over medium-low; ours is doubled to serve 6
+ok  RecipeGirl, 12 pancakes: 2 cups flour, 1 cup sweet potato, 1 1/2 cups milk, 2 eggs, 1/4 cup butter, 1/4 cup sugar, 1 1/2 tsp baking powder, 2 1/2 tsp cinnamon, nutmeg and vanilla, microwaved potatoes, 1/3 cup per pancake over medium, served with toasted pecans and maple syrup; similar ratios, we borrow its microwave method, pecans and 3-day make-ahead potato
+
+# peach-cobbler-overnight-oats
+src The Plant Based School | https://theplantbasedschool.com/peach-cobbler-overnight-oats/
+src Britney Breaks Bread | https://britneybreaksbread.com/peach-cobbler-overnight-oats/
+ok  The Plant Based School, serves 2: 2-3 peaches (about 2 cups), 1 cup oats, 1 cup Greek yogurt + 1/2 cup for topping, 1 cup milk, 2 tsp + 1 tsp maple, 1 tsp + 1/4 tsp vanilla, cinnamon, 1-2 graham crackers and 1 tbsp pecans, at least 4 hours; ours is doubled to fill 4 jars
+ok  Britney Breaks Bread, serves 4: 2 cups oats, 2 1/2 cups almond milk, 3 peaches, 2 tsp cinnamon, 1/3 cup maple and 1/2 cup almond butter, at least 8 hours, keeps about 3 days; same oats-to-liquid idea and our 3-day keep
+
+# zucchini-bread-pancakes
+src Smitten Kitchen | https://smittenkitchen.com/2012/07/zucchini-bread-pancakes/
+src The View from Great Island | https://theviewfromgreatisland.com/wprm_print/zucchini-bread-pancakes
+ok  Smitten Kitchen, 10-12 pancakes: 2 eggs, 3 tbsp olive oil, 2 tbsp sugar, 1/4 cup buttermilk, 1/2 tsp vanilla, 2 cups (9 oz) grated zucchini, 1 cup flour, 1/4 tsp salt, 1 tsp baking soda, 1 tsp cinnamon, 1/8 tsp nutmeg, 2-3 min then 1-2 min over medium, kept in a 200°F oven, served with maple-sweetened Greek yogurt; ours is doubled to serve 4
+ok  The View from Great Island: 1 1/2 cups flour + 1/2 cup oat flour, 2 tsp baking powder, 1/2 tsp soda, 1 1/2 cups buttermilk, 1/2 cup yogurt, 2 eggs, 3 tbsp butter, 1 cup zucchini, walnuts, flipped when the edges look dry, freezes 2 months; a looser batter with less zucchini, same method and our freezer note
+
+# cranberry-orange-pancakes
+src I Am Baker | https://iambaker.net/cranberry-pancakes/
+src Taste of Home | https://www.tasteofhome.com/recipes/cranberry-orange-pancakes/print
+ok  I Am Baker, 11 pancakes: 1 3/4 cups flour, 3 1/2 tsp baking powder, 1/2 tsp salt, 1/4 cup sugar, 1 1/3 cups buttermilk, 1/4 cup orange juice, 1 tsp zest, 1 egg, 3 tbsp butter, 1 cup chopped cranberries, 1/3 cup per pancake over medium (300°F) 3-4 min a side; syrup of 2 cups cranberries, 1/4 cup orange juice and 1 cup maple syrup; ours follows it, keep 4 days rather than its 5
+ok  Taste of Home, 12 pancakes: 2 cups biscuit mix with 2 tbsp sugar, 2 tsp baking powder, 2 eggs + 1 yolk, 1 cup evaporated milk, 2 tbsp orange juice, 1 tsp zest and 1/2 cup cranberries, 1/4 cup per pancake; syrup of 1 cup cranberries, 2/3 cup orange juice, 1/2 cup sugar and 3 tbsp maple simmered 5 min; same flavours and method from a mix
+
+# idli-sambar-steamed-rice-cakes-with-lentil-vegetable-stew
+src Veg Recipes of India | https://www.vegrecipesofindia.com/idli-recipe/
+src Cook With Manali | https://cookwithmanali.com/idli-recipe
+src Indian Healthy Recipes | https://indianhealthyrecipes.com/idli-sambar-recipe-tiffin-sambar
+src Veg Recipes of India | https://www.vegrecipesofindia.com/tiffin-sambar-recipe-sambar-recipes/?load_all_comments=1
+ok  Idli follow Veg Recipes of India (2 cups idli rice, 1/2 cup urad dal, 1/4 cup poha, 1/4 tsp fenugreek, 1 tsp non-iodized salt; soaked 4-5 hours, fermented 8-12 hours or 12-24 in cold weather, steamed 12-15 minutes; 20-30 idli); Cook With Manali uses the same 4:1 rice to dal ratio (doubled), ferments 6-14 hours with the oven light or Instant Pot yogurt setting and steams 8-10 minutes; idli freeze 2 months (Manali)
+ok  Sambar follows Swasthi's Indian Healthy Recipes (1/2 cup toor and 1/4 cup moong dal pressure cooked with 2 cups water, 2 tbsp tamarind, 12-15 shallots, carrot, beans, tomato, 1-1 1/2 tbsp store-bought sambar powder, 4 1/2 cups water, half the tempering added at the end; keeps 2 days); Veg Recipes of India's tiffin sambar uses toor and masoor dal, more vegetables and homemade powder by the same method
+ok  We use 1 tbsp tamarind paste for Swasthi's 2 tbsp soaked tamarind (Veg Recipes of India: 1 tbsp tamarind is about 1/2 tbsp paste); the stovetop dal option is ours since both sources pressure cook
+
+# puri-bhaji-puffed-fried-bread-with-potato-curry
+src Hebbar's Kitchen | https://hebbarskitchen.com/poori-recipe-puri-bhaji-recipe/
+src Veg Recipes of India | https://www.vegrecipesofindia.com/poori-bhaji/
+ok  Follows Hebbar's Kitchen (2 cups wheat flour, 1 tbsp fine rava, 1/2 tsp each sugar and salt, 2 tsp oil, kneaded firm, 20 puris pressed and splashed in very hot oil; bhaji of 3 potatoes tempered in 2 tbsp oil with mustard, urad and chana dal, 2 dried chilies, hing, curry leaves, ginger, 2 green chilies, onion and turmeric, covered 5 minutes, finished with 1 tbsp lemon juice and coriander)
+ok  Veg Recipes of India's bhaji matches (4 potatoes, onion, ginger, green chili, mustard, urad dal, turmeric, hing, curry leaves, 1/3 cup water, covered 5-6 minutes until semi-dry; serves 4) and says the bhaji keeps 1 day and the dough 1-2 days
+ok  We boil the potatoes in a pot where both sources pressure cook them; the 180-190°C oil temperature is ours, since Hebbar's only says very hot
+
+# egg-paratha-anda-paratha
+src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/egg-paratha-recipe-anda-paratha/
+src Rachna Cooks | https://rachnacooks.com/egg-paratha-recipe-anda-paratha-how-to-make-egg-paratha/
+ok  Doubles Swasthi's Indian Healthy Recipes (1/2 cup atta with warm water from 3 tbsp and 1/2 tsp oil, folded in oil into a layered triangle and cooked dry on medium until puffed; 1 egg per paratha beaten with onion, chili, coriander, pepper, turmeric and salt, set in 1 tsp oil, then the paratha pressed on and flipped until the egg is set)
+ok  Rachna Cooks uses 1/2 cup atta rested 15 minutes, 2 eggs per paratha with onion, green chili and cilantro, and also cooks the egg through so the paratha doesn't go soggy; we keep Swasthi's 1 egg per paratha, as she says 2 don't cook through well
+
+# ci-fan-tuan-shanghai-sticky-rice-rolls
+src The Woks of Life | https://thewoksoflife.com/shanghai-breakfast-rice-rolls/
+src Red House Spice | https://redhousespice.com/fan-tuan/
+ok  Follows The Woks of Life (1 cup each short-grain and sweet rice cooked with 1 1/2 cups water, 2 you tiao toasted crisp, 1 cup pork floss, 1/2 cup preserved vegetable, two rolls halved for 4, rolled hot on a plastic-lined sushi mat); the pot timing for the rice and the oven temperature for the dough sticks are ours
+ok  Red House Spice uses 360 g sticky rice soaked 6 hours and steamed 30-35 minutes, 50 g pork floss, 30 g zha cai, scallion and sesame seeds pressed into 18 cm squares, halved for 4; leftovers keep 3 days, steamed to reheat (the dough stick goes soft)
+
+# xoi-man-vietnamese-savoury-sticky-rice
+src Savory Sweet Spoon | https://www.savorysweetspoon.com/vietnamese-sticky-rice-xoi-man/
+src Vicky Pham | https://www.vickypham.com/blog/savory-sticky-rice-recipe-xoi-man
+ok  Follows Savory Sweet Spoon (2 cups sticky rice soaked overnight, steamed 30-40 minutes with 1 tbsp soy sauce and 1/4 cup water sprinkled on halfway; 1/2 cup dried shrimp sautéed 2-3 minutes, 2 Chinese sausages, 4 shiitakes, 2 eggs as a sliced thin omelette, 1/4 cup pork floss, 2 tbsp each scallion oil and fried shallots; keeps 3 days); it says 6 servings, we say 4 as a breakfast main, and we leave out its chả lụa (Vietnamese pork roll), which is hard to find here
+ok  Vicky Pham uses 3 cups rice soaked 4 hours, salted and steamed 20 minutes plus 15 with a filling of 6 oz Chinese sausage, 10 shiitakes and 1/3 cup dried shrimp stir-fried about 5 minutes with soy sauce and sugar, and microwaves sliced scallions with oil, salt and sugar 30 seconds; keeps 4 days, freezes 4 months
+
+# longsilog-filipino-sweet-garlic-sausage-garlic-rice-and-egg
+src Kawaling Pinoy | https://www.kawalingpinoy.com/?p=3316
+src Panlasang Pinoy | https://panlasangpinoy.com/how-to-cook-longsilog/
+ok  Longganisa halves Kawaling Pinoy (2 lb ground pork, 1 cup brown sugar, 1 head garlic, 2 tbsp soy sauce, 1 tbsp vinegar, 1 tbsp salt, 2 tsp pepper, 1 tbsp cornstarch; rolled in plastic, simmered covered in water halfway up the sausages, then browned in oil), so it is the sweet style; cooked keeps 3 days or freezes 2 months, uncooked freezes 4 months
+ok  Plate follows Panlasang Pinoy's longsilog for 4 (1/2 lb skinless longanisa browned, simmered in 1/2 cup water until dry, then fried; 4 cups leftover rice stir-fried about 3 minutes with 5 crushed garlic cloves, salt and pepper; spiced vinegar on the side)
+fix Panlasang Pinoy fries 2 sunny-side-up eggs with runny yolks; we fry one egg per person and flip it until the yolk is firm, and heat the leftover rice to 74°C
+
+# mohinga-burmese-fish-noodle-soup
+src What To Cook Today | https://whattocooktoday.com/mohinga.html
+src Food Republic | https://www.foodrepublic.com/recipes/make-classic-mohinga/
+ok  Follows What To Cook Today (about 2 lb catfish fillet poached in 8 cups water with 3 lemongrass stalks and flaked; onion, 3 garlic cloves, 1 inch ginger and lemongrass sautéed 5 minutes with 1/2 tsp turmeric and 1 tsp chili powder, fish stir-fried 2 minutes; thickened with 3 tbsp each toasted chickpea flour and rice powder; 4 tbsp fish sauce, 1 tsp each sugar and pepper; serves 4 with boiled eggs, limes, coriander, green onions and fried shallots)
+ok  Food Republic (from Burma Superstar) agrees: catfish poached with lemongrass, ginger and pepper, flaked and fried with garlic, ginger, lemongrass, paprika and turmeric, thickened with toasted rice powder, 1/4 cup fish sauce, over 10 oz noodles for 6 with hard-boiled eggs and lime; What To Cook Today's 500 g noodles is a lot for 4, so we use 300 g, and we start at 1 tsp salt (it uses 1 1/2 tsp) and taste, since the fish sauce salts it too
+fix Neither source says how to boil the eggs or how hot the fish should be; we hard-boil the eggs until the yolks are firm and poach the fillets (a shorter time than the sources' whole fish) until they flake (70°C)
+
+# cheung-fun-steamed-rice-noodle-rolls-with-dried-shrimp-and-scallions
+src The Woks of Life | https://thewoksoflife.com/cheung-fun-homemade-rice-noodles/
+src Red House Spice | https://redhousespice.com/cheung-fun/
+ok  Follows The Woks of Life (1 1/2 cups rice flour, 3 tbsp tapioca starch, 2 tbsp wheat starch, 1/2 tsp salt, 2 tbsp oil, 1 1/2 cups lukewarm and 1 cup boiling water, rested 45 minutes; about 1/3 cup per sheet in an oiled 10-inch pan steamed about 3 minutes, eight sheets; dried shrimp and scallion filling; sauce of 2 tsp sugar, 1/2 cup water, 2 tbsp each dark soy and oyster sauce); it says 6 servings, we say 3 as a breakfast main
+ok  Red House Spice uses 100 g rice flour, 50 g wheat starch (or cornstarch or tapioca) and 350 g water, 1/4 cup per sheet in a smaller 18 cm tray, steamed 3 minutes over medium with dried shrimp and scallion as a filling option; rolls keep 3 days in the fridge or a month frozen (steam to reheat), and the batter keeps 4-5 days
+
+# pol-roti-with-pol-sambol-sri-lankan-coconut-flatbread-and-relish
+src SBS Food | https://www.sbs.com.au/food/recipes/pol-roti-pol-sambol
+src That's What She Had | https://thatswhatshehad.com/pol-roti-recipe/
+ok  Follows SBS (200 g grated coconut, 325 g self-raising flour, 70 g shallot, 1/4 cup curry leaves, 2 tbsp ghee, 1 tsp baking powder, 50-100 ml water, rested 30 minutes, 10 roti 5 mm thick, 1-2 minutes a side on high then 2-3 minutes lower; sambol of 200 g coconut, 60 g shallot, 2 green chilies, 2 tsp chili powder, 1 tsp each pepper and paprika, 1-2 limes; serves 4); we use all-purpose flour with 1 tbsp baking powder in all, since self-raising flour is hard to find here
+ok  That's What She Had uses 2 cups plain flour, 1 cup frozen grated coconut and 3/4 cup water, kneaded 3-4 minutes, cooked 1-2 minutes then about 1 more a side, and freezes uncooked roti 3-4 weeks; we allow up to 3/4 cup water since thawed coconut can be drier than fresh
+ok  We leave out SBS's 15 g Maldive fish flakes (cured tuna, rarely sold here), which also makes the dish vegetarian
+
+# kai-jeow-thai-crispy-omelette-over-rice
+src Food Network | https://www.foodnetwork.com/recipes/khai-jiaw-thai-omelet-21525360
+src She Simmers | https://shesimmers.com/2009/05/how-to-make-thai-style-omelets.html
+ok  Follows Food Network (Hong Thaimee: 2 eggs whisked with 1-2 tsp fish sauce and 1 tbsp shallot per omelette, fried in shimmering oil over medium-high, edges pushed in, flipped after 1-2 minutes and cooked 1-2 more until golden and cooked through; prik nam pla of Thai chili, 2-3 tbsp fish sauce, lime and garlic; over jasmine rice with sriracha); we make one batch of the sauce for two
+ok  She Simmers uses 2 eggs with 1 tsp fish sauce, a few drops of lime and 1 tbsp starch, fried in 3/4 cup smoking oil about 20 seconds a side with a soft centre, served on jasmine rice with sriracha; we keep Food Network's cooler oil (1/4 cup per omelette) and fully cooked centre; the rice method is ours as neither source gives one
+
+# sausage-egg-and-cheese-biscuit-sandwiches
+src Food Network (Ree Drummond) | https://www.foodnetwork.com/recipes/ree-drummond/breakfast-biscuits-2829977
+src All Things Barbecue | https://www.atbbq.com/thesauce/recipes/sausage-egg-cheese-biscuit/
+ok  Ree Drummond: 3 cups flour, 1/3 cup powdered milk, 5 tsp baking powder, 1 tbsp sugar, 2 tsp cream of tartar, 2 tsp kosher salt, 1 stick cold butter plus 4 tbsp melted for brushing, 1/2 cup shortening, 1 cup grated cheddar, 1 1/2 cups buttermilk; patted 1 to 1 1/2 inches thick, baked at 450°F 10-12 min; sausage patties, eggs fried and flipped so the yolks cook through, hot sauce and white cheddar. We follow it, but use 1/2 tsp cayenne instead of her 1 tsp so the biscuits suit kids
+ok  All Things Barbecue makes 4 sandwiches with self-rising flour biscuits baked at 425°F for 20-30 min and cooks the 1/4 lb sausage patties to 160°F (71°C), which matches our doneness; it leaves the yolks runny, so we follow Ree and cook them firm. Neither source gives storage times; we use 2 days in the fridge and 1 month frozen for the assembled sandwiches, reheated until hot through (74°C)
+
+# smothered-green-chile-breakfast-burritos
+src Highlands Ranch Foodie | https://highlandsranchfoodie.com/breakfast-burrito-with-green-chile-sauce/
+src New Mexico True | https://www.newmexico.org/things-to-do/cuisine/recipes/smothered-breakfast-burritos/
+ok  Highlands Ranch Foodie: 8 oz bacon, 1.5 lb Yukon Gold potatoes par-boiled 5 min then fried in 1/8 cup oil with 1 tsp salt and 1 tsp chile powder, 1 onion, 4 garlic cloves, 5 eggs, 5-6 flour tortillas, 3-4 cups warm green chile (1/2 to 1 cup each), 2 cups cheddar, baked at 350°F 5-10 min; she makes the chile from a separate recipe or buys it, so we use jarred green chile sauce or salsa verde (3 cups)
+ok  New Mexico True: 3 shredded russets fried 12-15 min with onion and garlic, eggs, bacon, 4 tortillas, 3-4 cups green chile and 6-8 oz cheddar, baked at 400 for about 5 min until the cheese melts; we keep the base's 350°F for 8-10 min
+fix Highlands Ranch leaves the eggs slightly wet to finish in the oven; we cook them until no runny egg is left, since the short bake does not cook them through
+
+# chorizo-potato-breakfast-burritos
+src Pinch and Swirl | https://pinchandswirl.com/chorizo-breakfast-burritos/
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/chorizo-potato-breakfast-burritos-5496770.amp?ic1=amp_next_recipe
+ok  Pinch and Swirl: 2 Yukon Gold potatoes sliced 1/8 inch and 2 shallots roasted at 400°F 20-30 min, 1 lb raw Mexican chorizo, 6 eggs beaten with 2 tbsp water, 6 ten-inch tortillas, 4 oz Monterey Jack, baked at 350°F 5-10 min; keeps 3 days wrapped in foil (reheat at 350°F 20-25 min) and freezes 3 months (reheat about 45 min). We follow it, cooking the eggs fully set instead of "still shiny"
+ok  Food Network Kitchen uses 8 oz fresh chorizo cooked until crisp, crisped frozen hash browns, 8 eggs scrambled until just set, 4 burrito tortillas with cheese, avocado and pico de gallo. Reheat leftovers until hot in the middle (74°C)
+
+# pancake-breakfast-sandwiches
+src CopyKat | https://copykat.com/mcdonalds-mcgriddle/
+src Wonky Wonderful | https://wonkywonderful.com/homemade-mcgriddles-recipe/
+ok  CopyKat: 1 1/2 cups pancake mix and 1 cup water cooked in a greased 3-inch ring half full, about 1 min then 1 min more, brushed with 1/3 cup syrup; 4 sausage patties cooked about 3 min per side and topped with American cheese; 4 eggs each folded into a square. Assembled sandwiches keep 3 days in the fridge; components freeze up to 1 month. We follow it
+ok  Wonky Wonderful makes the same 4 sandwiches (8 pancakes) but whisks 1/4 cup maple syrup into the batter and uses 2 eggs per sandwich folded on low heat. We add "no pink (71°C)" for the sausage and cook the eggs fully set
+
+# cheesy-sausage-grits-casserole
+src Taste of Home | https://www.tasteofhome.com/recipes/cheese-grits-sausage-breakfast-casserole/
+src Don't Sweat the Recipe | https://www.dontsweattherecipe.com/sausage-and-cheese-grits-casserole
+ok  Taste of Home (serves 12, 13x9 dish): 2 lb Italian sausage, 2 cups water, 2 cups broth, 1/2 tsp salt, 1 1/4 cups quick grits cooked 5-7 min, 1 lb sharp cheddar, 1 cup milk, 1 1/2 tsp garlic powder, 1 tsp sage, 6 eggs, baked at 350°F 40-45 min until a knife comes out clean, stand 10 min. We halve it into an 8-inch dish (2/3 cup grits is the nearest measure to half of 1 1/4 cups)
+ok  Don't Sweat the Recipe makes a similar size (1 lb sausage, 1 cup grits, 2 cups cheddar, 2 eggs, 2-quart dish) at 350°F for about 30 min; so we bake the halved casserole 35-40 min. Its notes: assemble and refrigerate overnight, adding a few minutes to the bake; keeps 4 days; freezes 3 months
+
+# sausage-egg-and-cheese-crescent-bake
+src I Heart Naptime | https://www.iheartnaptime.net/crescent-roll-breakfast-casserole
+src Taste of Home | https://www.tasteofhome.com/recipes/sausage-crescent-roll-casserole
+ok  I Heart Naptime (9x13, 12 pieces): 8 oz tube crescent rolls pre-baked 5 min at 375°F, 1 lb breakfast sausage, 8 eggs, 1 1/4 cups milk, 3/4 tsp kosher salt (1/2 tsp table salt), 1/4 tsp garlic powder, 1/4 tsp pepper, 1/2-1 cup cheddar and 1/2 cup Monterey Jack, baked 35-40 min until a toothpick comes out clean; keeps 3 days; can be assembled up to 12 hours ahead (skip the pre-bake); freezing not recommended. We follow it, with 1 cup cheddar
+ok  Taste of Home: same tube, 1 lb sausage, 8 eggs, 375°F 35-40 min until a knife comes out clean, but 2 cups milk, 2 cups mozzarella and no pre-bake; it also says not to freeze (soggy crust) and keeps 3 days
+
+# chile-relleno-breakfast-casserole
+src The Girl Who Ate Everything | https://www.the-girl-who-ate-everything.com/?p=36794
+src Tasting Table | https://www.tastingtable.com/686332/chile-relleno-casserole-recipe-eggs-cheese/
+ok  The Girl Who Ate Everything (9x13, serves 6): two 7 oz cans whole green chiles quartered, 8 oz Monterey Jack and 8 oz cheddar each divided, 6 eggs, 1/2 cup milk, 2 tbsp flour, 1 tsp baking powder, 1/2 tsp salt, pepper, garlic and onion powder, baked at 350°F 25 min, then 8 oz tomato sauce and 15 min more, then the rest of the cheese broiled 2-3 min. She says it can be made ahead. We follow it; a commenter warns glass can crack under the broiler, so we say metal or broiler-safe
+ok  Tasting Table uses 12 roasted poblanos, 2 cups Monterey Jack, 8 eggs, 1 1/2 cups half-and-half and 2 tbsp flour in a 9x13, baked in a water bath at 300°F then 400°F until the centre reaches 170°F (77°C), which agrees with cooking the eggs through
+fix Neither gives a fridge time; we use 3 days for a cooked egg casserole
+
+# denver-omelette-bake
+src Cooking Classy | https://www.cookingclassy.com/wprm_print/baked-denver-omelet
+src The Cozy Cook | https://thecozycook.com/denver-omelette-egg-bake/
+ok  Cooking Classy (serves 6, 9x9 or 7x11 dish): 1/2 cup red and 1/2 cup green bell pepper, 1/3 cup onion sautéed in 2 tsp oil about 4 min, a heaping cup of cooked ham, 1/2 cup cheddar, 8 eggs, 1/3 cup milk, baked at 400°F (200°C) 22-25 min until puffy and set. We follow it
+ok  The Cozy Cook (serves 6, 9x9): 8 eggs, 1/2 cup half-and-half, 1 cup cheddar, 1 cup ham, raw onion and 3/4 cup peppers stirred in, 400°F about 25 min; it can be assembled the night before (stand up to 30 min, same bake time) and is reheated covered at 350°F. Neither gives a fridge time; we use 3 days and reheat to 74°C
+
+# ham-and-swiss-croissant-breakfast-bake
+src The Girl Who Ate Everything | https://www.the-girl-who-ate-everything.com/wprm_print/ham-and-swiss-croissant-casserole
+src Food Network (Katie Lee) | https://www.foodnetwork.com/recipes/katie-lee/ham-egg-and-cheese-croissant-breakfast-bake-13511968.amp
+ok  The Girl Who Ate Everything (9x13): 6 cups cubed croissants (about 10 oz), 8 oz ham, 2 cups (8 oz) Swiss, 10 eggs, 1 1/2 cups half-and-half, 1/4 cup green onions, 2 tsp Dijon, 1 tsp salt, 1/2 tsp pepper; chilled at least 8 hours, baked at 350°F covered 30 min then uncovered 25-35 min until set. We follow it
+ok  Food Network (Katie Lee) layers whole croissant sandwiches with ham, Swiss and Gruyère in 6 eggs and 3 cups half-and-half, chills 2 hours to overnight, and bakes the same way (350°F, 30 min covered, about 30 min uncovered); so we allow a 2-hour minimum chill. Neither gives a fridge time for leftovers; we use 3 days
+
+# sausage-cornbread-breakfast-casserole
+src Foxes Love Lemons | https://foxeslovelemons.com/southwestern-sausage-cornbread-breakfast-casserole
+src Cooking With Carlee | https://cookingwithcarlee.com/cornbread-and-sausage-breakfast-casserole/comment-page-1/
+ok  Foxes Love Lemons (9x13, serves 8): 1 lb breakfast sausage, 1 red bell pepper, 8 eggs, 1 cup whole milk, 1/2 cup sour cream, 1 1/2 tsp Mexican seasoning (we use taco seasoning), 3 cups crumbled cornbread, 4 green onions, 6 oz Monterey Jack, stand 10 min, bake at 350°F 35-40 min; assemble up to 24 hours ahead and stand 30 min before baking; keeps 3 days; not recommended for freezing. We follow it
+ok  Cooking With Carlee (9x13): 1 lb sausage, 6 eggs, 2 cups milk, 4 cups cubed cornbread, 1 cup cheddar, baked at 375°F 30-35 min until just set; she freezes pieces, but we follow the base and leave freezing out
+fix Foxes Love Lemons bakes to 160°F (71°C) in the centre; we use 74°C, Health Canada's temperature for egg dishes

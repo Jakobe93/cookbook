@@ -382,3 +382,22 @@ src The Roasted Root | https://www.theroastedroot.net/ultimate-healthy-breakfast
 ok  Feel Good Foodie, per bowl: 1 egg, 1 tbsp oil, 1 small diced sweet potato pan-cooked 15-20 minutes, 1 garlic clove, 3 cups kale wilted about 2 minutes, 1/8 tsp pepper flakes, 1/4 avocado, 1/2 tsp each salt and pepper; keeps 2-3 days; we double it for 2, use two eggs a bowl and halve the black pepper
 ok  The Roasted Root: diced sweet potato pan-cooked 15-20 minutes until crisp and tender, greens wilted about 2 minutes, 6 eggs for 2-3 bowls (2-3 eggs each), so two eggs a bowl fits
 fix Feel Good Foodie soft-boils the egg (5 minutes off the boil); we leave it 12 minutes so the yolk is fully firm, as Health Canada advises
+
+# tortilla-egg-wraps-with-mushrooms-and-olives
+src Bowl of Delicious | https://www.bowlofdelicious.com/tortilla-egg-wraps/
+src Food Faith Fitness | https://www.foodfaithfitness.com/egg-tortilla/
+ok  Method and fillings follow Bowl of Delicious (per wrap: 1 egg, 1 tbsp butter, 3/4 cup mushrooms sautéed 3 minutes with oregano, 2 tbsp olives, 1/2 tbsp sun-dried tomato paste on the tortilla, 2 tbsp mozzarella; tortilla pressed on, then flipped and toasted 30-60 seconds); we use 2 eggs and double the cheese per wrap to make it a full breakfast, with the same mushrooms, olives and butter
+ok  Food Faith Fitness (1 egg, 1 oz cheddar, 1 tsp butter per tortilla) cooks the egg, lays the tortilla on top for 1 minute, flips and covers for another minute; we borrow its lid so the thicker 2-egg layer sets all the way through before flipping
+
+# pesto-eggs-on-toast
+src The Mediterranean Dish | https://www.themediterraneandish.com/?p=40465
+src Hungry Huy | https://www.hungryhuy.com/pesto-eggs/
+ok  Follows The Mediterranean Dish (pesto heated on low until it bubbles, eggs covered about 2 minutes, with tomato, fresh mozzarella and red pepper flakes on toast); it uses 1/3-1/2 cup pesto, 2 eggs and 2 slices for 2 people, and we use 2 eggs and 2 slices each with 1/2 cup pesto
+ok  Hungry Huy uses 2 tbsp pesto per egg (our 1/2 cup for 4 eggs) spread in the pan on low heat, covered about 1 1/2 minutes until the whites are opaque, on toast
+fix Both sources stop when the whites set and leave the yolks runny; we keep the pan covered 3-5 minutes longer until the yolks are firm, since this app serves egg dishes cooked through
+
+# matzo-brei-with-onions
+src The Mom 100 | https://themom100.com/recipe/matzoh-brei
+src Taste of Home | https://www.tasteofhome.com/recipes/matzo-brei/print/
+ok  Follows The Mom 100 for 2 (1 tbsp butter, 1/2 cup red onion softened 4 minutes over medium, matzo soaked in hot water 30 seconds, 4 eggs, flipped pancake-style); it uses 2 sheets of matzo and Taste of Home about 1 sheet per egg, so we take the middle at 3 sheets
+ok  Taste of Home (serves 8: 10 oz matzo, 8 eggs, 1/2 cup milk, 6 tbsp butter) cooks each half 3-4 minutes a side until golden and the eggs are cooked through; we add its splash of milk (2 tbsp for 4 eggs) and use 2 tbsp butter in all, between the two sources
