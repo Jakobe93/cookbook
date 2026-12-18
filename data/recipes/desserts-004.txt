@@ -51,7 +51,7 @@ Baking powder | 1 tsp | P
 Icing sugar | 1/2 cup | P
 Salt | 1/4 tsp | S
 - Dough | 3 | Beat the butter, sugar and zest, then the egg and lemon juice. Stir in the flour, baking powder and salt.
-- Chill | 30 | Chill until firm. Heat the oven to 175°C (350°F).
+- Chill | 180 | Chill at least 3 hours, until firm. Heat the oven to 175°C (350°F).
 - Coat | | Roll into balls, roll in sugar, then thickly in icing sugar.
 - Bake | 11 | Bake until crackled and just set. Cool on the pan.
 
@@ -305,7 +305,7 @@ Salt | pinch | S
 - Pastry | 30 | Pulse the flour, icing sugar, salt and butter, then add the yolk and a splash of cold water. Press into a 23 cm tart tin and chill.
 - Blind bake | 25 | Bake at 190°C (375°F) with foil and weights 15 minutes, then without until golden.
 - Filling | | Lower the oven to 150°C (300°F). Whisk the eggs, sugar, zest, 2/3 cup lemon juice and the cream. Strain.
-- Bake | 25 | Pour into the warm shell and bake until just set with a slight wobble.
+- Bake | 25 | Pour into the warm shell and bake until just set with a slight wobble and the centre reads 74°C (165°F).
 - Chill | 120 | Cool, then chill before slicing.
 
 # chocolate-ganache-tart | 10 | Medium
@@ -681,7 +681,7 @@ Salt | 1/2 tsp | S
 
 # lemon-blueberry-bundt-cake | 12 | Medium
 All-purpose flour | 3 cup | P
-Baking powder | 2 tsp | P
+Baking powder | 1 1/2 tsp | P
 Baking soda | 1/2 tsp | P
 Butter, softened | 1 cup | D
 Sugar | 2 cup | P

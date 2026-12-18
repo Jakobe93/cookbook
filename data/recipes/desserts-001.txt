@@ -350,10 +350,10 @@ Egg whites | 4 | D
 Cream of tartar | 1/4 tsp | P
 Salt | 1/2 tsp | S
 - Crust | 30 | Make the pastry, fit into a 23 cm plate and blind bake at 200°C (400°F) with weights until golden.
-- Lemon filling | 8 | Whisk 1 cup sugar, the cornstarch, salt and water and cook, whisking, until thick. Temper in the yolks, cook 2 minutes more, then stir in the lemon juice, zest and butter.
+- Lemon filling | 8 | Whisk 1 cup sugar, the cornstarch, salt and water and cook, whisking, until thick. Temper in the yolks, cook 2 minutes more until the filling reaches 74°C (165°F), then stir in the lemon juice, zest and butter.
 - Meringue | 5 | Whip the egg whites and cream of tartar to soft peaks, then add the remaining sugar gradually and whip to stiff, glossy peaks.
 - Top | | Pour the hot filling into the crust and immediately spread the meringue over it, sealing it to the crust edge so it doesn't shrink.
-- Bake and cool | 12 | Bake at 175°C (350°F) until the peaks are golden. Cool, then chill at least 3 hours before slicing.
+- Bake and cool | 12 | Bake at 175°C (350°F) until the peaks are golden and the meringue reads 74°C (165°F). Cool, then chill at least 3 hours before slicing.
 
 # key-lime-pie | 8 | Easy
 Graham cracker crumbs | 1 1/2 cup | P

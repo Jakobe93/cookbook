@@ -79,7 +79,7 @@ Lemons, zest and juice | 3 | V
 Butter | 1/3 cup | D
 Whipping cream (35%) | 1 cup | D
 Blueberries | 1/2 cup | V
-- Curd | 10 | Whisk the eggs, sugar, zest and 1/2 cup lemon juice over low heat until thick enough to coat a spoon. Whisk in the butter and strain.
+- Curd | 10 | Whisk the eggs, sugar, zest and 1/2 cup lemon juice over low heat until thick enough to coat a spoon and a thermometer reads 74°C (165°F). Whisk in the butter and strain.
 - Chill | 60 | Press plastic onto the curd and chill until cold.
 - Fold | | Whip the cream to soft peaks and fold into the curd.
 - Serve | 60 | Spoon into glasses, chill and top with blueberries.
@@ -628,7 +628,7 @@ Salt | 1 tsp | S
 - Dough | 8 | Mix the milk, yeast, sugar, eggs, butter, evaporated milk and vanilla, then the flour and salt, into a very soft, sticky dough. Beat well.
 - Rise | 90 | Cover and let rise until doubled.
 - Shape | 30 | With oiled hands, pinch off 16 balls, flatten slightly and set on oiled parchment to rise.
-- Fry | 15 | Fry at 175°C (350°F) until deep golden, about 2 minutes per side.
+- Fry | 15 | Fry at 175°C (350°F) until deep golden and cooked through, with the centre at least 88°C (190°F), about 2 minutes per side.
 - Coat | | Toss in sugar while hot.
 
 # sufganiyot-jelly-doughnuts | 16 | Medium

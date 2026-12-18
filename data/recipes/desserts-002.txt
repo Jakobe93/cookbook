@@ -308,18 +308,18 @@ Salt | 1/2 tsp | S
 - Frost | | Beat the brown butter and cream cheese, then the icing sugar until fluffy. Spread over the cake.
 
 # lava-cakes | 4 | Medium
-Dark chocolate, chopped | 115 g | P
+Dark chocolate, chopped | 170 g | P
 Butter | 1/2 cup | D
-Icing sugar | 1 cup | P
+Icing sugar | 1/2 cup | P
 Eggs | 2 | D
 Egg yolks | 2 | D
-All-purpose flour | 1/3 cup | P
+All-purpose flour | 1/4 cup | P
 Cocoa powder (for ramekins) | 1 tbsp | P
 Vanilla ice cream | 1 cup | D
 Salt | pinch | S
 - Prep | | Heat the oven to 220°C (425°F). Butter four ramekins and dust with cocoa.
 - Batter | 3 | Melt the chocolate and butter. Whisk in the icing sugar, then the eggs and yolks, then the flour and salt.
-- Bake | 13 | Divide among the ramekins and bake until the edges are firm but the centres still soft.
+- Bake | 13 | Divide among the ramekins and bake until the edges are firm and the centres still soft but a thermometer in the centre reads 74°C (165°F).
 - Unmould | 1 | Rest 1 minute, run a knife around and invert onto plates. Serve right away with ice cream.
 
 # tiramisu | 9 | Medium
@@ -543,7 +543,7 @@ Whipping cream (35%) | 2 1/2 cup | D
 Sugar | 2/3 cup | P
 Lemons, zest and juice | 3 | V
 Raspberries or shortbread | 1 cup | V
-- Boil | 3 | Bring the cream and sugar to a boil, stirring, and boil gently for 3 minutes.
+- Boil | 5 | Bring the cream and sugar to a boil, stirring, and boil gently for 5 minutes.
 - Lemon | 15 | Off the heat, stir in the lemon zest and 1/2 cup lemon juice. Let it rest, then strain.
 - Set | 240 | Pour into small glasses and chill until set like silk. Top with raspberries.
 
