@@ -243,7 +243,7 @@ Zucchini | 2 | V
 Olive oil | 3 tbsp | S
 Salt and pepper | taste | S
 - Coat | | Season the chops and dip in beaten egg, then press into the parmesan mixed with the almond flour, garlic powder and seasoning.
-- Pan-fry | 10 | Cook in 2 tbsp oil over medium until golden and {pork} inside.
+- Pan-fry | 16 | Heat the oven to 200°C (400°F). Cook the chops in 2 tbsp oil over medium-high, about 3 minutes per side, until golden. Move them to a baking sheet and bake until 71°C (160°F) inside, about 10 minutes.
 - Zucchini | 4 | Cook the sliced zucchini in the rest of the oil and season.
 
 # beef-and-zucchini-skillet | 4 | Easy

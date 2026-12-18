@@ -64,7 +64,7 @@ Apple | 1 | V
 Garlic | 3 cloves | V
 Fresh ginger, grated | 1 tbsp | V
 Curry powder | 2 tbsp | P
-Red lentils | 1/2 cup | P
+Red lentils | 1 cup | P
 Chicken broth | 1.5 l | P
 Coconut milk | 1 cup | P
 Cooked basmati rice | 2 cup | P
@@ -355,7 +355,7 @@ Salt and pepper | taste | S
 # mushroom-barley-soup | 6 | Easy
 Mixed mushrooms | 500 g | V
 Dried porcini | 15 g | P
-Pearl barley | 3/4 cup | P
+Pearl barley | 1 cup | P
 Onion | 1 | V
 Carrots | 2 | V
 Celery stalks | 2 | V

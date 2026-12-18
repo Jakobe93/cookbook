@@ -1,0 +1,189 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# mulligatawny-soup
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/mulligatawny.html
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/chicken-mulligatawny-soup-3361882
+ok  Once Upon a Chef (serves 4-6) uses 6 cups broth, 1 cup coconut milk, 1 tbsp curry or garam masala and 2 cups cooked chicken; Food Network (serves 4) uses 4 cups broth, 1 can coconut milk, 2 tsp curry powder. Our broth, coconut milk, spice and chicken (74°C) agree.
+fix Red lentils 1/2 cup -> 1 cup: Once Upon a Chef uses 1 1/3 cups lentils for 6 cups broth and Food Network 1 cup for 4 cups; ours had far too few to thicken 1.5 l of soup
+# mushroom-al-pastor-tacos
+src WVU Extension | https://extension.wvu.edu/food-health/recipes/2022/01/19/al-pastor-mushroom-tacos
+src Crowded Kitchen | https://www.crowdedkitchen.com/vegan-al-pastor-tacos/
+ok  WVU Extension uses 1 lb portabella, 1 cup pineapple, 1 tsp each cumin and oregano, 1 tbsp oil; Crowded Kitchen (serves 4) uses 4 portobellos, 1 cup pineapple, 2 chipotles, 2 tsp cumin, simmered 15-20 min. Ours (500 g mushrooms, 1 1/2 cups pineapple, 1 tsp each spice, 12 min cook) is in range.
+ok  Both blend the pineapple and chile into a marinade and cook it onto the mushrooms; ours does the same and adds charred pineapple.
+# mushroom-and-bok-choy-noodles
+src For the Love of Cooking | https://fortheloveofcooking.net/2017/09/bok-choy-shitake-and-garlic-noodles.html
+src Love and Lemons | https://www.loveandlemons.com/sesame-broccoli-shiitake-noodles/
+ok  For the Love of Cooking (serves 4) uses 10 oz noodles, 3 tbsp soy sauce, 1 tbsp sesame oil, 3 garlic cloves, 4-5 min browning the mushrooms and bok choy; Love and Lemons (serves 2) uses 4 oz noodles, 4 oz shiitake, 2 baby bok choy. Ours (300 g noodles, 3 tbsp soy, 1 tbsp sesame oil, 250 g shiitake, 4 baby bok choy) matches.
+# mushroom-and-caramelized-onion-flatbread
+src Whole and Heavenly Oven | https://wholeandheavenlyoven.com/2023/01/26/caramelized-onion-mushroom-flatbread/
+src Double Thyme | https://doublethyme.squarespace.com/blog/2014/10/15/mushroom-onion-and-gruyere-flatbread
+ok  Whole and Heavenly Oven (serves 4) uses 1 onion cooked 20 min, 2 cups mushrooms, 1 cup Gruyère, bakes at 204°C (400°F) 10-12 min; Double Thyme uses 12 oz dough, 1 lb mushrooms, 425°F 15 min. Ours uses 2 onions, 250 g mushrooms, 150 g Gruyère on thin dough.
+ok  Ours bakes hotter (250°C / 475°F, 12 min, on a preheated pan) but the dough is stretched thin and pizza dough normally takes 230-260°C, so the time fits.
+# mushroom-and-gruyere-omelette
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/362-perfect-cheese-omelet-with-sauteed-mushroom-and-thyme-filling
+src Three Many Cooks | https://threemanycooks.com/recipes/morning-food/omelet-with-mushrooms-and-gruyere/
+ok  America's Test Kitchen (serves 1) uses 3 eggs, 1/2 tbsp butter for the omelette, 1 tbsp butter for 2 oz mushrooms, shallot and thyme, 3 tbsp grated Gruyère; Three Many Cooks uses 2 eggs, 1/2 cup mushrooms, 1/4 cup Gruyère. Ours (3 eggs, 80 g mushrooms, 30 g Gruyère, 1 tbsp butter) agrees.
+fix Eggs step "set with a soft top" -> "cook until fully set, no runny egg (74°C (165°F))", timer 2 -> 3 min: both sources leave the top moist, but eggs must be cooked until set
+# mushroom-barley-soup
+src VegNews | https://vegnews.com/vegan-recipes/barley-soup-with-porcini-and-dill
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/healthy-dried-mushroom-and-barley-soup-8723630
+ok  VegNews (serves 4) uses 1 oz porcini, 1 cup barley, 5 cups liquid, barley simmered about 30 min; Food Network (serves 4) uses 1 oz porcini, 8 oz cremini, 1 cup pearl barley, 4 cups broth plus 3 cups soaking water, 30-35 min simmer. Ours matches on porcini, mushrooms, broth and 45 min simmer.
+fix Pearl barley 3/4 cup -> 1 cup: both sources use 1 cup barley for 4 servings in 5-7 cups liquid; ours had 3/4 cup for 6 servings in about 8 cups
+# mushroom-bourguignon
+src Ela Vegan | https://elavegan.com/vegan-mushroom-bourguignon/comment-page-2/
+src Whole Foods Market | https://www.wholefoodsmarket.com/recipes/mushroom-bourguignon
+ok  Whole Foods (serves 4) uses 1 3/4 lb mushrooms, 1/4 cup tomato paste, 1 1/2 cups broth, thyme, 20 min simmer; Ela Vegan uses 10 oz mushrooms and 600 g potatoes for 3 with plant milk in the mash. Ours (900 g mushrooms, 2 tbsp paste, 900 g potatoes, 30 min braise) is in range.
+fix Dry red wine 500 ml removed; broth 1 cup -> 3 cups and added red wine vinegar 2 tbsp: no alcohol allowed, so broth plus 1 tbsp red wine vinegar per cup replaces the wine (both sources use wine)
+# mushroom-shawarma-wraps
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/17852-mushroom-shawarma
+src The Mediterranean Dish | https://www.themediterraneandish.com/vegan-shawarma/
+ok  America's Test Kitchen (serves 4) roasts 2 lb mushrooms and 1 red onion at 230°C (450°F) for 20 min with 1/4 cup oil and 1 tsp each cumin and coriander; Mediterranean Dish uses just over 1 lb portobellos for 4-6 pockets. Ours (450 g, 3 tbsp oil, 1 tsp each spice, 230°C, 20 min) agrees on temperature, time and spices.
+# mushroom-toast-with-poached-egg
+src Food Network | https://www.foodnetwork.com/fnk/recipes/poached-eggs-and-wild-mushrooms-on-toast-7983284.amp
+src James Martin | https://www.jamesmartinchef.co.uk/recipes/wild-mushrooms-on-toast-with-poached-eggs/
+ok  Food Network (serves 4) uses 1 lb mushrooms, 2 tbsp butter and 2 tbsp oil, mushrooms cooked about 8 min; James Martin (serves 2) uses 300 g mushrooms and 15 g butter, eggs poached 2-3 min. Ours (250 g for 2, 1 tbsp butter, 1 tbsp oil, 6 min) agrees. James Martin also uses brandy; ours has none.
+fix Poach step: now poach about 5 minutes until whites and yolks are fully set (74°C (165°F)), timer 3 -> 5: both sources poach 2-5 minutes for runny yolks, but eggs must be cooked until set
+# mushroom-wellington
+src MasterClass | https://www.masterclass.com/articles/mushroom-wellington-recipe
+src Taming Twins | https://www.tamingtwins.com/mushroom-wellington/
+ok  MasterClass uses 4 portobello caps, 1 lb mixed mushrooms, 1 sheet puff pastry, 230°C (450°F) for 40-45 min; Taming Twins (serves 4) roasts portobellos at 200°C (400°F) and bakes the wrapped pastry 25-30 min. Ours (6 caps, 400 g duxelles, 2 sheets, 200°C, 35 min, 6 servings) is in range.
+ok  Both cook the mushroom filling dry before wrapping and use an egg wash; ours does the same.
+# mussels-in-garlic-cream
+src Tasting Table | https://www.tastingtable.com/674896/creamy-garlic-mussels-recipe/
+src Food Network | https://www.foodnetwork.com/recipes/tyler-florence/creamy-garlicky-mussels-recipe-1944018.amp
+ok  Tasting Table (serves 4) uses 2 lb mussels, 1 cup white wine, 1 cup heavy cream, 6 garlic cloves, 8 min covered; Food Network uses 4 lb mussels, 3/4 cup wine plus 1/2 cup chicken broth, steamed 10-12 min. Ours (1.5 kg, 180 ml cream, 5 garlic cloves) is in range.
+fix Dry white wine 180 ml -> vegetable broth 180 ml plus 1 1/2 tsp lemon juice in the steam step: no alcohol allowed (both sources use white wine)
+fix Steam 6 -> 8 min, and added the meat is cooked at 74°C (165°F): sources steam 8-12 min until opened; shellfish need 74°C
+# nalesniki-polish-cheese-crepes
+src Polonist | https://www.polonist.com/nalesniki-polish-pancakes-crepes/
+src Everyday Healthy Recipes | https://www.everydayhealthyrecipes.com/wprm_print/traditional-polish-crepes-with-cheese-filling-nalesniki-z-serem
+ok  Polonist uses 1 1/4 cups flour, 300 ml milk and water, 2 eggs for 10 crepes with 450 g farmer's cheese; Everyday Healthy Recipes uses 1 1/3 cups flour, 1 2/3 cups milk, 2 eggs for 7-8 crepes with 1 lb cheese and 4-5 tbsp sour cream. Ours (1 cup flour, 1 1/4 cups milk, 2 eggs, 8 crepes, 400 g cheese) matches.
+fix Fill and fry: fry until golden and the filling is hot and set (74°C (165°F)): ours has a raw egg in the cheese filling (neither source does), so it must be cooked through
+# nashville-hot-chicken
+src Budget Bytes | https://www.budgetbytes.com/nashville-hot-chicken/
+src The Forked Spoon | https://theforkedspoon.com/nashville-hot-chicken/
+ok  Budget Bytes (serves 4, 4 thighs) uses 1 cup buttermilk, 1 cup flour plus 1/4 cup cornstarch, 2 tbsp cayenne, 1/2 cup hot frying oil in the sauce, fries at 175°C (350°F) to 74°C (165°F); Forked Spoon the same temperatures. Ours (1 1/2 cups flour, 2 tbsp cayenne, 1/2 cup oil, 175°C, 80°C inside) agrees.
+fix Brine step: soak the chicken in the fridge: sources refrigerate the marinade (1 hour to 8 hours) and ours did not say where the 30-minute soak happens
+# new-england-clam-chowder
+src Natasha's Kitchen | https://natashaskitchen.com/creamy-clam-chowder-recipe/
+src Food Network | https://www.foodnetwork.com/recipes/emeril-lagasse/new-england-clam-chowder-3645466.amp
+ok  Natasha's Kitchen (serves 8) uses 6 slices bacon, 1 1/2 lb potatoes, 2 cups broth plus clam juice, 2 cups milk, 1 cup cream, 20 min simmer; Emeril (serves 12) uses 2 lb potatoes, 2 cups cream, 30 min simmer. Ours (150 g bacon, 600 g potatoes, 2 cups clam juice, 2 cups milk, 1 cup cream for 6, 15 min) agrees.
+ok  Both stir in the clams at the end without boiling and thicken with flour; ours thickens with 3 tbsp cornstarch, a normal swap for the amount of liquid.
+# newfoundland-fish-cakes
+src Rock Recipes | https://www.rockrecipes.com/wprm_print/19007
+src Food.com | https://www.food.com/recipe/newfoundland-cod-cakes-11252?nav=recipe
+ok  Rock Recipes uses 1 1/2 lb salt cod to 6 cups mashed potato, 1 egg, 1 onion, savoury, 15 min cod simmer after an overnight soak; Food.com uses 1 lb cod to 2 cups mash, 2 eggs, 4-5 min a side. Ours (400 g fish, 700 g potatoes, 1 egg, 10 min a side) is within the range.
+fix Soak step: added poach fresh cod to 70°C (158°F), and fry step to 74°C (165°F) in the centre: ours allowed fresh cod with no doneness temperature, and the cakes hold a raw egg
+# no-bean-keto-chili
+src Diet Doctor | https://www.dietdoctor.com/recipes/no-bean-keto-chili
+src The Big Man's World | https://thebigmansworld.com/keto-chili/
+ok  Diet Doctor (serves 4) uses 800 g ground beef, 2 tbsp chili powder, 2 tsp cumin, 1 cup broth, simmered 10+ min; Big Man's World (serves 8) uses 2 lb beef, a 28 oz can of tomatoes, 1 1/2 cups stock, simmered 1 1/2-2 hours. Ours (900 g for 6, 3 tbsp chili powder, 796 ml tomatoes, 500 ml broth, 35 min) is in range and cooks the beef to 71°C.
+# nordic-shrimp-and-egg-open-sandwiches
+src Saveur | https://www.saveur.com/shrimp-egg-dill-smorrebrod-recipe
+src The Petite Cook | https://www.thepetitecook.com/swedish-prawn-sandwich/
+ok  Saveur (serves 4) uses 3 eggs boiled 6-8 min, 20-25 tiny cooked shrimp, 1/4 cup mayonnaise with 2 tbsp dill, 4 slices rye; Petite Cook (serves 2) uses 2 eggs, 300 g cooked prawns, 4 tbsp mayonnaise. Ours (4 eggs boiled 10 min, 300 g cooked shrimp, 1/4 cup mayo, 2 tbsp dill) matches, and the fully boiled eggs and cooked shrimp are safe.
+# omurice-omelette-rice
+src Just One Cookbook | https://www.justonecookbook.com/omurice/
+src No Recipes | https://norecipes.com/omurice-recipe/
+ok  Just One Cookbook (serves 2) uses 1 3/4 cups rice, 5 tbsp ketchup, 4 eggs, 2 tbsp butter for the omelettes; No Recipes (serves 2) uses 2 cups rice, 2 tbsp ketchup, 3 eggs with 1 tbsp cream. Ours (2 cups rice, 1/4 cup ketchup, 4 eggs, 2 tbsp milk) agrees.
+fix Omelette step: "soft top" -> cook until the top is fully set with no runny egg (74°C (165°F)), timer 2 -> 3 min: both sources leave the egg half-cooked, but eggs must be cooked until set
+# one-pot-chicken-taco-pasta
+src The Clean Eating Couple | https://thecleaneatingcouple.com/chicken-taco-pasta/
+src Real Food Real Deals | https://realfoodrealdeals.com/one-pot-chicken-taco-pasta/
+ok  Clean Eating Couple (serves 6) uses 1 1/2 lb chicken, 3 cups broth, 9 oz shells, 2 tbsp taco seasoning, 10-12 min simmer; Real Food Real Deals (serves 8) uses 1 lb chicken, 4 cups broth, 1 cup salsa, 12 oz pasta, 10 min simmer. Ours (450 g chicken, 300 g shells, 750 ml broth, 1 cup salsa, 12 min, chicken to 74°C) agrees.
+# orange-beef
+src Omnivore's Cookbook | https://omnivorescookbook.com/orange-beef/
+src Kirbie's Cravings | https://kirbiecravings.com/crispy-orange-beef/
+ok  Omnivore's Cookbook (serves 4) uses 450 g flank steak, 1/4 cup cornstarch, 1/2 cup orange juice, 3 tbsp rice vinegar, 2 tbsp sugar, 1 tbsp soy sauce; Kirbie's Cravings (serves 5) uses 1 lb flank, 2 tbsp cornstarch, 1/4 cup juice, 2 tbsp vinegar, 2 tbsp soy. Ours (600 g, 1/2 cup cornstarch, 190°C fry) otherwise agrees.
+fix Rice vinegar 1 tbsp -> 3 tbsp: sources use 2-3 tbsp per 450 g of beef, so 600 g needs about 3 tbsp to balance the sugar and soy
+fix Fry step now says cooked through, at least 63°C (145°F) inside: beef step had no doneness temperature
+# orange-chicken
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/orange-chicken.html
+src Budget Bytes | https://www.budgetbytes.com/2017/02/easy-orange-chicken/
+ok  Once Upon a Chef (serves 4) uses 1 1/2 lb thighs, 1 egg, 1 cup cornstarch plus 1/3 cup flour, 1/4 cup soy sauce, 1/2 cup brown sugar, 4-5 min a batch at 175°C (350°F); Budget Bytes (serves 4) uses 1.3 lb thighs, 1 egg, 2 tbsp cornstarch, 3 tbsp soy sauce, 1 1/2 tbsp sugar, 1/2 tbsp vinegar. Ours (700 g, 1 egg, 3/4 cup cornstarch, 3 tbsp soy, 1/4 cup sugar, 74°C) sits between them.
+# overnight-oats-5-flavours
+src Once Upon a Chef | https://onceuponachef.com/?p=54272
+src The Mediterranean Dish | https://www.themediterraneandish.com/overnight-oats-recipe/
+ok  Once Upon a Chef (1 jar) uses 1/2 cup oats, 1/2 cup milk, 2 tbsp Greek yogurt, 1 1/2 tsp chia, 1 tbsp maple syrup, chilled 4+ hours, keeps 3 days; Mediterranean Dish (serves 6) uses 1 cup oats, 4 cups yogurt, 1/4 cup chia, chilled 8 hours, keeps 4-5 days. Ours per jar (1/2 cup oats, 120 ml milk, 1/4 cup yogurt, 1 tbsp chia, 1 tbsp maple) is within range.
+ok  The 4-day keeping time is inside the 3 to 5 days the sources give, and is also a safe fridge limit.
+# palak-paneer
+src RecipeTin Eats | https://www.recipetineats.com/palak-paneer/
+src Cookie and Kate | https://cookieandkate.com/palak-paneer/print/48027/
+ok  RecipeTin Eats (serves 6) uses 700 g spinach, 2 tomatoes, 1 1/2 onions, about 1/3 cup cream, spinach simmered 10 min; Cookie and Kate (serves 4) uses 16 oz spinach, 8-12 oz paneer, 1/2 cup cream or yogurt. Ours (500 g spinach, 400 g paneer, 1 onion, 1 tomato, 1/4 cup cream) agrees.
+# panang-curry-chicken
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/panang-curry.html
+src RecipeTin Eats | https://recipetineats.com/panang-curry
+ok  Once Upon a Chef (serves 4) uses 14 oz coconut milk, 2 1/2 tbsp curry paste, 2 tbsp fish sauce, 2 1/2 tbsp sugar, 1 1/4 lb chicken, 5-8 min simmer; RecipeTin Eats (serves 4-5) uses 350 g chicken, 1 1/4 cups coconut cream, 1 1/2 tbsp fish sauce. Ours (600 g thighs, 400 ml coconut milk, 3 tbsp paste, 1 tbsp fish sauce, 74°C) is in range.
+# pancit-canton
+src Panlasang Pinoy | https://panlasangpinoy.com/pancit-canton-recipe/
+src Hungry Huy | https://www.hungryhuy.com/pancit-canton/
+ok  Panlasang Pinoy (serves 6) uses 250 g noodles, 1 1/2 cups broth plus 3/4 cup water, 3 tbsp soy sauce; Hungry Huy (serves 4) uses 14 oz broth, 2 tbsp soy sauce, 1 tbsp oyster sauce, shrimp cooked until pink and opaque. Ours matches on noodles, soy and oyster sauce.
+fix Chicken broth 1 1/2 cups -> 2 cups: sources give about 2 1/4 cups liquid for 250 g noodles and 1 3/4 cups for 8 oz, so ours would leave the noodles dry
+fix Meat step: shrimp cooked until pink and opaque: ours gave no shrimp doneness
+# paneer-butter-masala
+src Veg Recipes of India | https://www.vegrecipesofindia.com/paneer-butter-masala/
+src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/paneer-butter-masala/
+ok  Veg Recipes of India (serves 4) uses 200-250 g paneer, 4-5 tomatoes, about 20 cashews, 2 tbsp butter, 1/2-1 tsp garam masala, 2-3 tbsp cream; Indian Healthy Recipes uses 250-300 g paneer, 2 cups tomatoes, 15 cashews, 3/4-1 tsp garam masala, 3-4 tbsp cream. Ours matches on tomatoes, cashews, butter and cream.
+fix Paneer 400 g -> 300 g: both sources use 200-300 g for 4 servings with the same amount of sauce
+fix Garam masala 2 tsp -> 1 tsp: both sources use 1 tsp or less
+# panzanella
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/panzanella-salad.html
+src Love and Lemons | https://loveandlemons.com/panzanella
+ok  Once Upon a Chef (serves 6-8) uses 3/4 lb bread, 1 1/2 lb tomatoes, 2 peppers, 3 tbsp capers, 3 tbsp white wine vinegar, 3/4 cup oil; Love and Lemons (serves 6) uses 1/2 lb bread, 1 1/2 lb tomatoes, 3 tbsp vinegar, toasted 7-10 min at 175°C (350°F). Ours (300 g bread, 4 tomatoes, 3 tbsp red wine vinegar, 1/2 cup oil, 200°C, 10 min) agrees.
+# panzerotti
+src Food Network | https://www.foodnetwork.com/recipes/mini-panzerotti-13691819
+src Izzy Cooking | https://izzycooking.com/wprm_print/13038
+ok  Food Network (serves 8) uses 500 g dough in 8 pieces, 2 cups (230 g) mozzarella, 3 cups sauce, oil at 175-190°C (350-375°F), fried 3-5 min; Izzy Cooking uses 6 dough pieces, 1 cup mozzarella, 350°F oil, 3-5 min. Ours (8 pieces, 300 g mozzarella, 180°C, 3 min each) agrees.
+# parmesan-crusted-haddock
+src Mantitlement | https://www.mantitlement.com/parmesan-crusted-haddock
+src Hezzi-D's Books and Cooks | https://www.hezzi-dsbooksandcooks.com/wprm_print/parmesan-crusted-haddock
+ok  Mantitlement (serves 6) uses 2 lb haddock, 1 cup panko, 1/2 cup parmesan, bakes at 220°C (425°F) for 10-12 min; Hezzi-D's uses 3/4 cup parmesan, 3/4 cup crumbs, 3 tbsp mayo, 200°C (400°F) for 8-10 min. Ours (4 fillets, 50 g parmesan, 1/2 cup panko, 220°C, 12 min) agrees.
+fix Bake step: fish flakes easily and reaches 70°C (158°F): ours had no fish doneness temperature
+# parmesan-crusted-pork-chops
+src Tasting Table | https://tastingtable.com/1592634/parmesan-and-almond-crusted-pork-chops-recipe
+src All Day I Dream About Food | https://alldayidreamaboutfood.com/parmesan-crusted-pork-chops-keto/
+ok  Tasting Table (1 lb for 2) uses 1/2 cup parmesan and 3/4 cup almond flour, 2-3 min a side, then oven 10-12 min at 200°C (400°F); All Day I Dream About Food (serves 4) uses 1/3 cup each of parmesan and crumbs, 2 min a side, then oven 15-20 min at 175°C (350°F). Ours uses 80 g parmesan and 1/4 cup almond flour, which is in range.
+fix Pan-fry step: ours had a broken "{pork}" placeholder and 10 min of pan frying only; now sear 3 min a side, then bake at 200°C (400°F) until 71°C (160°F), timer 10 -> 16 min: both sources finish thick chops in the oven
+# pasta-e-ceci
+src The Mediterranean Dish | https://www.themediterraneandish.com/pasta-e-ceci-pasta-with-chickpeas/
+src Well Plated | https://www.wellplated.com/pasta-e-ceci/
+ok  Mediterranean Dish (serves 6) uses 1 can chickpeas, 6 cups liquid, 2 cups ditalini, 15 min for the pasta; Well Plated (serves 2-3) uses 1 can chickpeas, 2 cups liquid, 1/2 cup ditalini, 10-15 min. Ours (2 cans chickpeas, 1 l broth, 200 g ditalini, 10 min, a third blended) agrees and is chickpea-heavy as a pasta e ceci should be.
+# pasta-primavera
+src Natasha's Kitchen | https://natashaskitchen.com/pasta-primavera-recipe/
+src Love and Lemons | https://www.loveandlemons.com/pasta-primavera/
+ok  Natasha's Kitchen (serves 4) uses 8 oz penne, about 1 lb mixed vegetables, 3 tbsp butter, 1/2 cup parmesan, 2 tbsp lemon juice; Love and Lemons (serves 4) uses 10 oz penne, asparagus, zucchini, tomatoes, 3 tbsp lemon juice, 3/4 cup cheese. Ours (400 g pasta, about 800 g vegetables, 2 tbsp butter, 60 g parmesan, 1 lemon) keeps the same vegetable-to-pasta ratio.
+# pasta-puttanesca
+src RecipeTin Eats | https://www.recipetineats.com/spaghetti-alla-puttanesca/comment-page-2/
+src Love and Lemons | https://www.loveandlemons.com/pasta-puttanesca/
+ok  RecipeTin Eats (serves 2) uses 200 g spaghetti, 3 anchovies, 1/4 cup olives, 1 tbsp capers, a 400 g can tomatoes, 10 min simmer; Love and Lemons (serves 4) uses 12 oz spaghetti, a 28 oz can tomatoes, 1/2 cup olives, 2 tbsp capers, 8-10 min simmer. Ours (400 g, 796 ml can, 1/2 cup olives, 2 tbsp capers, 4 anchovies) agrees.
+# pasta-with-peas-and-ham
+src Budget Bytes | https://www.budgetbytes.com/pasta-with-peas-and-ham/
+src Nigella Lawson | https://www.nigella.com/recipes/pasta-with-ham-peas-and-cream
+ok  Budget Bytes (serves 4) uses 8 oz pasta, 8 oz ham, 1 cup peas, 1/2 cup cream, 1/4 cup parmesan; Nigella uses 200 g pasta, 150 g ham, 100 g peas, 150 ml cream, 2 tbsp parmesan. Ours matches on ham, peas and parmesan.
+fix Pasta 400 g -> 300 g and heavy cream 1/2 cup -> 3/4 cup: both sources use about 1/2-2/3 cup cream for 200-225 g pasta, so 400 g pasta with 1/2 cup cream would be dry
+# patty-melts
+src Food Network | https://www.foodnetwork.com/recipes/patty-melt-recipe-1956017.amp
+src Tasting Table | https://www.tastingtable.com/940621/classic-patty-melt-recipe/
+ok  Food Network (6 sandwiches) uses 1 1/2 lb beef in 4 oz patties, 2 onions cooked about 7 min, 12 slices rye, 12 slices Swiss, 5 min a side; Tasting Table (serves 2) uses 8 oz beef, 15-20 min onions, 4 slices rye. Ours (600 g in 4 patties, 2 onions 20 min, 8 bread, 8 Swiss, 71°C) agrees.
+# pb-and-j-sushi-rolls
+src Food.com | https://www.food.com/recipe/peanut-butter-and-jelly-sushi-rolls-143003
+src Eating on a Dime | https://www.eatingonadime.com/wprm_print/peanut-butter-and-jelly-sandwich-sushi-rolls
+ok  Food.com uses 1 tbsp peanut butter and 1 tbsp jelly per slice; Eating on a Dime uses 1/2 tbsp of each per slice (12 slices, 6 tbsp each). Both trim the crusts, flatten, spread, roll and slice. Ours (4 slices, 3 tbsp peanut butter, 2 tbsp jam, plus a banana strip) is in range.
+# peameal-bacon-breakfast-sandwiches
+src Foodland Ontario | https://ontario.ca/foodland/recipes/peameal-bacon-sandwich-0
+src Foreign Fork | https://foreignfork.com/peameal-bacon-sandwich/
+ok  Foodland Ontario (serves 4) uses 8 slices peameal bacon (375 g), grilled about 2 min a side until cooked through; Foreign Fork cooks the bacon to 63°C (145°F). Ours (8 slices, 4 buns, 4 eggs, 4 cheddar slices) matches the count.
+fix Bacon step: browned and 71°C (160°F) inside: peameal is raw pork loin, so it needs the pork temperature
+fix Eggs step: fry until whites and yolks are fully set (74°C (165°F)) instead of leaving a runny yolk
+# peanut-butter-banana-baked-oats
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/banana-baked-oatmeal
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/banana-baked-oatmeal/print/148247/
+ok  Feel Good Foodie (serves 6) uses 2 cups oats, 1 tsp baking powder, 1 tsp cinnamon, 2 bananas, 1 1/2 cups milk, 1/4 cup peanut butter, 2 tbsp maple syrup, 190°C (375°F); Sally's (serves 8-9) uses 3 cups oats, 1 1/3 cups milk, 2 eggs, 1/3 cup maple. Ours matches the ratios and the oven temperature.
+fix Bake timer 25 -> 30 min and bake until set in the centre (74°C (165°F)): both sources bake 30-35 min, and ours has an egg that must be fully set
+# peanut-butter-banana-toast
+src Beaming Baker | https://beamingbaker.com/peanut-butter-banana-toast/
+src 40 Aprons | https://40aprons.com/wprm_print/peanut-butter-banana-toast
+ok  Beaming Baker uses 1 slice bread, 2 tbsp peanut butter, 1/2 banana; 40 Aprons uses 1 slice, 1 1/2 tbsp peanut butter, 1 small banana, 1/2 tbsp honey, cinnamon. Ours (2 slices, 2 tbsp peanut butter, 1 banana, 1 tsp maple, cinnamon) is slightly lighter on peanut butter but within normal variation.
+# peanut-butter-banana-wraps
+src Houston Food Bank | https://www.houstonfoodbank.org/wprm_print/peanut-butter-banana-wrap
+src Food.com | https://www.food.com/amp/recipe/peanut-butter-banana-wrap-251611
+ok  Houston Food Bank uses 1 tbsp peanut butter and 1/2 banana per wrap with cinnamon; Food.com uses 1-2 tbsp peanut butter and a whole banana per wrap, rolled and halved. Ours (3 tbsp for 2 wraps, 1 banana each, cinnamon, granola) matches.

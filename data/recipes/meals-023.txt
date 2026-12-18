@@ -392,7 +392,7 @@ White bread slices | 4 | B
 Dill pickle slices | 1/2 cup | P
 Vegetable oil for frying | 1 l | S
 Salt | taste | S
-- Brine | 30 | Soak the chicken in the buttermilk, hot sauce and salt. 30 minutes works; 2 hours or more in the fridge (up to a day) gives the best flavour.
+- Brine | 30 | Soak the chicken in the fridge in the buttermilk, hot sauce and salt. 30 minutes works; 2 hours or more in the fridge (up to a day) gives the best flavour.
 - Dredge | | Season the flour with salt, then coat the chicken, dip back in the buttermilk and coat again for a thick crust.
 - Fry | 12 | Fry at 175°C (350°F) until deep golden and 80°C inside. Drain on a rack.
 - Hot oil | | Whisk 1/2 cup of the hot frying oil with the cayenne, sugar, paprika and garlic powder and brush all over the chicken.
@@ -569,7 +569,7 @@ Salt | taste | S
 - Peppers | 6 | Add the chunked peppers, sliced chilies and chicken and stir-fry until the peppers are just tender and the chicken cooked. Add garam masala and cilantro. The chicken is done at 74°C, with no pink left.
 
 # paneer-butter-masala | 4 | Easy
-Paneer | 400 g | D
+Paneer | 300 g | D
 Butter | 3 tbsp | D
 Onion | 1 | V
 Garlic | 4 cloves | V
@@ -577,7 +577,7 @@ Fresh ginger, grated | 1 tbsp | V
 Raw cashews | 1/4 cup | P
 Tomatoes | 4 | V
 Kashmiri chili powder | 1 tsp | P
-Garam masala | 2 tsp | P
+Garam masala | 1 tsp | P
 Ground cumin | 1 tsp | P
 Dried fenugreek leaves (kasuri methi) | 1 tsp | P
 Heavy cream | 1/3 cup | D
@@ -679,7 +679,7 @@ Egg white | 1 | D
 Orange | 2 | V
 Soy sauce | 3 tbsp | P
 Brown sugar | 3 tbsp | P
-Rice vinegar | 1 tbsp | P
+Rice vinegar | 3 tbsp | P
 Garlic | 3 cloves | V
 Fresh ginger, grated | 1 tsp | V
 Dried red chilies | 4 | P
@@ -688,7 +688,7 @@ Jasmine rice | 1 1/2 cup | P
 Vegetable oil for frying | 2 cup | S
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
 - Coat | | Slice the beef thinly, toss with the egg white, then most of the cornstarch.
-- Fry | 8 | Fry in batches at 190°C (375°F) until crisp. Drain.
+- Fry | 8 | Fry in batches at 190°C (375°F) until crisp and cooked through, at least 63°C (145°F) inside. Drain.
 - Sauce | 3 | Pour off all but 1 tbsp oil. Fry strips of orange peel, the chilies, garlic and ginger, then add the orange juice, soy sauce, sugar, vinegar and the rest of the cornstarch mixed with a little water. Simmer until glossy.
 - Toss | | Toss the beef in the sauce with the green onions.
 

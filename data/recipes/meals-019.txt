@@ -427,12 +427,12 @@ Salt and pepper | taste | S
 - Glaze | 15 | Brush with BBQ sauce and bake, brushing once more, until sticky and at least 74°C (165°F) at the bone (80°C is more tender). Roast the corn alongside.
 
 # pasta-with-peas-and-ham | 4 | Easy
-Small shells or orecchiette | 400 g | P
+Small shells or orecchiette | 300 g | P
 Diced ham | 200 g | M
 Frozen peas | 1 1/2 cup | F
 Shallot | 1 | V
 Butter | 2 tbsp | D
-Heavy cream | 1/2 cup | D
+Heavy cream | 3/4 cup | D
 Parmesan, grated | 50 g | D
 Lemon zest | 1 tsp | V
 Black pepper | taste | S
@@ -592,10 +592,10 @@ Green cabbage, shredded | 2 cup | V
 Snow peas | 100 g | V
 Soy sauce | 3 tbsp | P
 Oyster sauce | 2 tbsp | P
-Chicken broth | 1 1/2 cup | P
+Chicken broth | 2 cup | P
 Calamansi or lemon | 2 | V
 Vegetable oil | 2 tbsp | S
-- Meat | 6 | Stir-fry the sliced chicken in the oil with the onion and garlic until cooked, then the shrimp. The chicken is done at 74°C, with no pink left.
+- Meat | 6 | Stir-fry the sliced chicken in the oil with the onion and garlic until cooked, then the shrimp until pink and opaque. The chicken is done at 74°C, with no pink left.
 - Vegetables | 3 | Add the carrot, cabbage and snow peas and cook until just tender. Lift everything out.
 - Noodles | 4 | Add the broth, soy sauce and oyster sauce to the pan and bring to a boil. Add the noodles and toss until they absorb the liquid.
 - Toss | 1 | Return the meat and vegetables and toss. Serve with calamansi wedges.

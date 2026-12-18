@@ -321,7 +321,7 @@ Maple syrup | 1/4 cup | P
 Chocolate chips | 1/4 cup | P
 Salt | pinch | S
 - Mix | | Heat the oven to 190°C (375°F). Mash 2 bananas with the peanut butter, milk, egg and maple syrup. Stir in the oats, baking powder, cinnamon and salt.
-- Bake | 25 | Pour into a greased 20 cm (8 in) dish, top with the third banana, sliced, and chocolate chips and bake until set and golden.
+- Bake | 30 | Pour into a greased 20 cm (8 in) dish, top with the third banana, sliced, and chocolate chips and bake until set in the centre (74°C (165°F)) and golden.
 - Serve | | Serve warm. Keeps 5 days in the fridge.
 
 # savoury-oatmeal-with-fried-egg | 2 | Easy
@@ -448,7 +448,7 @@ Parmesan, shaved | 15 g | D
 Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
 - Mushrooms | 6 | Cook the mushrooms in the oil over high heat until browned, then add the butter, garlic and thyme. Season.
-- Poach | 3 | Poach the eggs in gently simmering water with the vinegar.
+- Poach | 5 | Poach the eggs in gently simmering water with the vinegar until the whites and yolks are fully set, about 5 minutes (74°C (165°F)).
 - Serve | 2 | Toast the bread, pile on the mushrooms, top with an egg and parmesan.
 
 # potato-and-egg-breakfast-tacos | 4 | Easy

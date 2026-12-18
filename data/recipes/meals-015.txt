@@ -459,7 +459,7 @@ Salt | pinch | S
 - Batter | 10 | Blend the flour, milk, 2 eggs, 1 tbsp melted butter and salt. Rest.
 - Crepes | 15 | Cook 8 thin crepes in a lightly buttered pan.
 - Filling | | Mash the cheese with the sugar, vanilla, lemon zest and the last egg.
-- Fill and fry | 8 | Spread filling on each crepe, fold into envelopes and fry in the rest of the butter until golden. Serve with sour cream.
+- Fill and fry | 8 | Spread filling on each crepe, fold into envelopes and fry in the rest of the butter until golden and the filling is hot and set (74°C (165°F)), since it holds a raw egg. Serve with sour cream.
 
 # syrniki-cottage-cheese-pancakes | 4 | Easy
 Farmer's cheese or dry-curd cottage cheese | 450 g | D

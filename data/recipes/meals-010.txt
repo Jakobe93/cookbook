@@ -517,7 +517,7 @@ Mussels | 1.5 kg | M
 Butter | 2 tbsp | D
 Shallots | 2 | V
 Garlic | 5 cloves | V
-Dry white wine | 180 ml | P
+Vegetable broth | 180 ml | P
 Heavy cream | 180 ml | D
 Fresh parsley | 1/4 cup | V
 Fresh thyme | 2 | V
@@ -525,7 +525,7 @@ Lemon | 1/2 | V
 Salt and pepper | taste | S
 - Clean | | Scrub the mussels, pull off any beards and throw away any that stay open when tapped.
 - Base | 3 | Melt the butter in a large pot and soften the shallots and garlic with the thyme.
-- Steam | 6 | Add the wine and mussels, cover tightly and steam, shaking the pot, until they open. Throw away any that stay closed.
+- Steam | 8 | Add the broth, 1 1/2 tsp lemon juice and the mussels, cover tightly and steam, shaking the pot, until they open wide. The meat is cooked at 74°C (165°F). Throw away any that stay closed.
 - Finish | 2 | Lift out the mussels, stir the cream into the broth and simmer for a minute. Season, add lemon juice and parsley and pour over the mussels.
 
 # chicken-tikka-cauliflower-bowls | 4 | Easy
@@ -767,8 +767,8 @@ Pearl onions, peeled (or 1 onion) | 200 g | V
 Carrots | 3 | V
 Garlic | 3 cloves | V
 Tomato paste | 2 tbsp | P
-Dry red wine (vegan) | 500 ml | P
-Vegetable broth | 1 cup | P
+Vegetable broth | 3 cup | P
+Red wine vinegar | 2 tbsp | P
 Fresh thyme | 4 | V
 Bay leaf | 1 | P
 Cornstarch | 2 tbsp | P
@@ -778,7 +778,7 @@ Olive oil | 4 tbsp | S
 Salt and pepper | taste | S
 - Mushrooms | 10 | Brown the mushrooms in 2 tbsp oil in batches over high heat. Set aside.
 - Base | 8 | Cook the onions and sliced carrots in the rest of the oil, then the garlic and tomato paste.
-- Braise | 30 | Add the wine, scraping the bottom, then the broth, herbs and mushrooms. Simmer until the carrots are tender, then thicken with the cornstarch mixed in a little water.
+- Braise | 30 | Add the broth and red wine vinegar, scraping the bottom, then the herbs and mushrooms. Simmer until the carrots are tender, then thicken with the cornstarch mixed in a little water.
 - Mash | 20 | Boil the potatoes until tender and mash with the plant milk, a drizzle of oil and salt. Serve the stew over the mash.
 
 # sofritas-burrito-bowls | 4 | Easy

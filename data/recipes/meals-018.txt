@@ -38,10 +38,10 @@ Egg | 1 | D
 All-purpose flour | 1/4 cup | P
 Vegetable oil | 3 tbsp | S
 Black pepper | taste | S
-- Soak | 720 | If using salt cod, soak it in cold water in the fridge for 24 hours, changing the water a few times. Then simmer for 10 minutes and flake.
+- Soak | 720 | If using salt cod, soak it in cold water in the fridge for 24 hours, changing the water a few times. Then simmer for 10 minutes and flake. If using fresh cod, poach it until it flakes and reaches 70°C (158°F), then flake.
 - Potatoes | 20 | Boil the potatoes until tender and mash.
 - Mix | 5 | Cook the finely chopped onion in 1 tbsp oil until soft. Mix with the fish, potatoes, savory, egg and pepper. Taste for salt.
-- Fry | 10 | Shape 8 cakes, dust with flour and fry in the rest of the oil until golden on both sides. Serve with ketchup or mustard pickles.
+- Fry | 10 | Shape 8 cakes, dust with flour and fry in the rest of the oil until golden on both sides and 74°C (165°F) in the centre, since the mix holds a raw egg. Serve with ketchup or mustard pickles.
 
 # salmon-cakes-with-lemon-aioli | 4 | Easy
 Salmon fillets, cooked and flaked | 450 g | M
