@@ -56,7 +56,7 @@ Sesame oil | 1 tsp | P
 Jasmine rice | 1 1/2 cup | P
 Vegetable oil | 2 tbsp | S
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
-- Pork | 4 | Slice the pork thinly, toss with the cornstarch and 1 tbsp soy sauce and stir-fry in the oil over high heat until browned.
+- Pork | 4 | Slice the pork thinly, toss with the cornstarch and 1 tbsp soy sauce and stir-fry in the oil over high heat until browned and no pink is left (71°C (160°F)).
 - Veg | 3 | Add the snow peas, pepper, garlic and ginger and stir-fry until crisp-tender.
 - Sauce | 1 | Add the rest of the soy sauce, oyster sauce, vinegar and sesame oil and toss.
 
@@ -520,14 +520,15 @@ Onion | 1/2 | V
 Garlic | 3 cloves | V
 Fresh rosemary | 1 | V
 Tomato paste | 1 tbsp | P
-Dry red wine (vegan) | 1/2 cup | P
+Vegetable broth | 1/2 cup | P
+Red wine vinegar | 1 1/2 tsp | P
 Diced tomatoes (398 ml can) | 1 | P
 Nutritional yeast | 2 tbsp | P
 Fresh parsley | 2 tbsp | V
 Olive oil | 4 tbsp | S
 Salt and pepper | taste | S
-- Ragù | 20 | Brown the mushrooms in 2 tbsp oil, add the onion, garlic and rosemary, then the tomato paste and wine. Add the tomatoes and simmer until thick.
-- Polenta | 20 | Whisk the cornmeal into the boiling salted water and cook on low, stirring, until thick. Stir in the nutritional yeast and the rest of the oil.
+- Ragù | 30 | Brown the mushrooms in 2 tbsp oil, add the onion, garlic and rosemary, then the tomato paste, broth and vinegar. Add the tomatoes and simmer until thick.
+- Polenta | 30 | Whisk the cornmeal into the boiling salted water and cook on low, stirring, until thick. Stir in the nutritional yeast and the rest of the oil.
 - Serve | | Spoon the ragù over the polenta and top with parsley.
 
 # beans-on-toast | 2 | Easy

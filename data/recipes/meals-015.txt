@@ -26,7 +26,7 @@ Basil pesto | 1 tbsp | P
 Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
 - Polenta | 5 | Bring the milk and water to a simmer with salt, whisk in the polenta and stir until thick. Stir in the parmesan and butter.
-- Toppings | 4 | Blister the tomatoes in the oil and wilt in the spinach. Fry the eggs.
+- Toppings | 4 | Blister the tomatoes in the oil and wilt in the spinach. Fry the eggs until the whites are firm and the yolks are set.
 - Serve | | Spoon the polenta into bowls, top with the vegetables and egg and a drizzle of pesto.
 
 # cinnamon-rice-porridge-riisipuuro | 4 | Easy
@@ -599,13 +599,13 @@ Salt and pepper | taste | S
 # pesto-chicken-paninis | 4 | Easy
 Cooked chicken breast, sliced | 400 g | M
 Ciabatta rolls | 4 | B
-Basil pesto | 1/4 cup | P
+Basil pesto | 1/2 cup | P
 Provolone or mozzarella slices | 8 | D
 Roasted red peppers | 1/2 cup | P
 Baby spinach | 1 cup | V
 Olive oil | 2 tbsp | S
 - Build | | Split the rolls and spread with pesto. Layer chicken, cheese, peppers and spinach.
-- Press | 6 | Brush the outsides with oil and cook in a panini press or a pan weighted with another pan until crisp and melted.
+- Press | 6 | Brush the outsides with oil and cook in a panini press or a pan weighted with another pan until crisp, the cheese has melted and the chicken is hot through at 74°C (165°F).
 
 # turkey-cranberry-brie-sandwiches | 4 | Easy
 Sliced roast turkey | 400 g | M

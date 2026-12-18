@@ -293,7 +293,7 @@ Radishes | 6 | V
 Limes | 2 | V
 Corn tortilla chips | 2 cup | P
 Salt | taste | S
-- Pork | 60 | Simmer the pork chunks in the broth with half the onion, 3 garlic cloves and oregano until tender.
+- Pork | 120 | Simmer the pork chunks in the broth with half the onion, 3 garlic cloves and oregano until very tender and easy to shred, well past 71°C (160°F).
 - Chile sauce | 10 | Toast the seeded chilies, soak in hot water for 10 minutes, then blend with the rest of the garlic, cumin and a ladle of broth. Strain into the pot.
 - Hominy | 20 | Add the drained hominy and simmer. Shred the pork in the pot and season.
 - Serve | | Serve with cabbage, sliced radishes, diced onion, lime and chips.
@@ -509,7 +509,7 @@ Olive oil | 1/4 cup | S
 Salt and pepper | taste | S
 - Bloom saffron | 10 | Grind the saffron with a pinch of sugar and steep in 1/4 cup hot water.
 - Chicken | 45 | Brown the chicken in 2 tbsp oil, then add the sliced onions, turmeric, half the saffron water, the juice of one lemon, 1 cup water, salt and pepper. Cover and simmer until tender. The chicken is done at 74°C, with no pink left.
-- Rice | 25 | Parboil the rinsed rice for 6 minutes and drain. Put 2 tbsp oil in a nonstick pot, spoon in the rice in a mound, poke a few holes, cover with a towel-wrapped lid and steam on low until fluffy with a crisp golden crust (tahdig) on the bottom.
+- Rice | 45 | Parboil the rinsed rice for 6 minutes and drain. Put 2 tbsp oil in a nonstick pot, spoon in the rice in a mound, poke a few holes, cover with a towel-wrapped lid and steam on low about 40 minutes until fluffy with a crisp golden crust (tahdig) on the bottom.
 - Serve | 2 | Warm the barberries with the sugar and a little oil. Mix a cup of rice with the rest of the saffron water and spoon over. Top with barberries and pistachios and serve with the chicken.
 
 # ropa-vieja | 6 | Medium
@@ -569,7 +569,7 @@ Tamari | 1 tbsp | P
 Curry powder | 1 tsp | P
 Green onions | 3 | V
 Vegetable oil | 3 tbsp | S
-- Shrimp and egg | 4 | Cook the shrimp in 1 tbsp oil until pink and set aside. Scramble the eggs and set aside.
+- Shrimp and egg | 4 | Cook the shrimp in 1 tbsp oil until pink and opaque and set aside. Scramble the eggs until set and set aside.
 - Vegetables | 3 | Fry the onion, garlic and pepper in the rest of the oil, then the pineapple and cashews until the pineapple browns slightly.
 - Rice | 5 | Add the rice and curry powder and fry until hot and slightly crisp.
 - Finish | | Add the fish sauce, tamari, shrimp and egg and toss. Top with green onions.

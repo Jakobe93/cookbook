@@ -167,7 +167,7 @@ Green onions | 3 | V
 Jasmine rice | 1 1/2 cup | P
 Vegetable oil | 2 tbsp | S
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
-- Pork | 4 | Toss the pork with the cornstarch and 1 tbsp tamari and stir-fry in the oil over high heat until browned.
+- Pork | 4 | Toss the pork with the cornstarch and 1 tbsp tamari and stir-fry in the oil over high heat until browned and no pink is left (71°C (160°F)).
 - Cabbage | 5 | Add the shredded cabbage, carrot, garlic and ginger and stir-fry until wilted but still crisp.
 - Season | | Add the rest of the tamari, vinegar and sugar and toss. Top with green onions.
 
@@ -255,7 +255,7 @@ Salt and pepper | taste | S
 
 # pizza-pasta-bake | 6 | Easy
 Rotini | 450 g | P
-Pizza sauce or marinara | 700 ml | P
+Pizza sauce or marinara | 1 l | P
 Italian sausage | 300 g | M
 Pepperoni slices | 100 g | M
 Green bell pepper | 1 | V
@@ -265,8 +265,8 @@ Parmesan, grated | 30 g | D
 Dried oregano | 1 tsp | P
 - Pasta | 8 | Cook the pasta 2 minutes short of al dente. Heat the oven to 190°C (375°F).
 - Sauce | 8 | Brown the sausage, removed from its casings, then add the pepper and mushrooms until soft. Stir in the sauce. Make sure no pink is left in the sausage (71°C).
-- Assemble | | Toss the pasta with the sauce and half the mozzarella in a baking dish. Top with the rest of the cheese, the pepperoni and oregano.
-- Bake | 20 | Bake until bubbling and the pepperoni crisps.
+- Assemble | | Toss the pasta with the sauce and half the mozzarella in a 33 x 23 cm (9 x 13 in) baking dish. Top with the rest of the cheese, the pepperoni and oregano.
+- Bake | 25 | Bake until bubbling and the pepperoni crisps.
 
 # corn-dog-muffins | 12 | Easy
 Hot dogs | 6 | M
@@ -378,7 +378,7 @@ Marinara sauce | 1 1/2 cup | P
 Egg | 1 | D
 - Shape | | Heat the oven to 220°C (425°F). Divide the dough into 4 and roll each into a 20 cm (8 in) round.
 - Fill | | Spread ricotta over half of each, then add mozzarella, pepperoni, parmesan, oregano and a spoonful of marinara. Fold over and crimp tightly.
-- Bake | 18 | Brush with beaten egg, cut a small vent and bake until deep golden.
+- Bake | 24 | Brush with beaten egg, cut a small vent and bake 22 to 25 minutes, until deep golden.
 - Serve | | Serve with the rest of the marinara, warmed, for dipping.
 
 # tater-tot-casserole | 6 | Easy

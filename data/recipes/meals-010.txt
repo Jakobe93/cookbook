@@ -65,7 +65,7 @@ English cucumber | 1/2 | V
 Tomatoes | 2 | V
 Olive oil | 3 tbsp | S
 Salt and pepper | taste | S
-- Marinate | 20 | Cube the pork and toss with the oil, the juice of one lemon, 3 garlic cloves, oregano, salt and pepper. 20 minutes works; 2 hours or more in the fridge (up to a day) gives the best flavour.
+- Marinate | 20 | Cube the pork and toss with the oil, the juice of one lemon, 3 garlic cloves, oregano, salt and pepper. Marinate in the fridge: 20 minutes works; 2 hours or more (up to a day) gives the best flavour.
 - Skewer | | Thread onto skewers with chunks of red onion.
 - Grill | 10 | Grill or broil, turning, until charred and {pork} inside.
 - Serve | | Mix the yogurt with grated cucumber and the last garlic clove. Serve the skewers with tzatziki, sliced tomatoes and lemon wedges.
@@ -383,7 +383,7 @@ Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
 - Prep | | Heat the oven to 200°C (400°F). Put the salmon on a lined pan with the tomatoes and green beans tossed in oil, salt and pepper.
 - Top | | Spread the pesto over the salmon and sprinkle with parmesan.
-- Bake | 12 | Bake until the salmon flakes and the tomatoes burst. Squeeze lemon over.
+- Bake | 16 | Bake 15 to 20 minutes, until the salmon flakes and reaches {fish} and the tomatoes burst. Squeeze lemon over.
 
 # korean-beef-lettuce-wraps | 4 | Easy
 Lean ground beef | 500 g | M
@@ -580,7 +580,7 @@ Salt | taste | S
 - Char | 10 | Broil the husked tomatillos, peppers, onion wedges and garlic until blackened in spots. Peel the poblanos.
 - Blend | | Blend the charred vegetables with the cilantro, cumin, oregano and 1 cup broth.
 - Brown | 12 | Cut the pork into chunks, season and brown in the oil in batches.
-- Simmer | 90 | Add the sauce and the rest of the broth, cover and simmer until the pork is very tender. Add lime juice and season.
+- Simmer | 120 | Add the sauce and the rest of the broth, cover and simmer until the pork is very tender, well past 71°C (160°F). Add lime juice and season.
 
 # halloumi-and-veggie-skewers | 4 | Easy
 Halloumi | 450 g | D

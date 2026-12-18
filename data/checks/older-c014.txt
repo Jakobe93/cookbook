@@ -1,0 +1,206 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# peking-style-duck-pancakes
+src Food Network (Asian BBQ Duck Pancakes) | https://www.foodnetwork.com/recipes/asian-bbq-duck-pancakes-with-hoisin-scallions-and-cucumber-recipe-1914137
+src Delicious. magazine (Chinese crispy duck) | https://www.deliciousmagazine.co.uk/recipes/chinese-crispy-duck/
+ok  Food Network roasts a whole duck at 175°C (350°F) for 2 hours and serves 4 with hoisin, cucumber and scallion strips; Delicious uses 4 duck legs for 8 people (steamed 2 hours, then fried) with 20 pancakes. Ours (4 legs, 16 pancakes, serves 4, 160°C then 220°C) is the same dish in the same range.
+fix Roast step: added "and reaches at least 74°C (165°F)": poultry needs 74°C by Health Canada and neither source nor ours gave a doneness temperature
+# penne-alla-vodka
+src RecipeTin Eats | https://www.recipetineats.com/vodka-pasta/
+src Love and Lemons | https://www.loveandlemons.com/PENNE-ALLA-VODKA
+ok  RecipeTin uses 500 g penne, 1/2 cup (140 g) tomato paste, 1 1/4 cups cream, 1/4 tsp to 1/2 tsp chili flakes, 50 g parmesan; Love and Lemons 450 g pasta, 170 g paste, 1/2 cup cream. Ours (400 g, 1/3 cup paste, 180 ml cream, 60 g parmesan) is within that range.
+fix Vodka 1/4 cup -> Chicken or vegetable broth 1/4 cup: no alcohol allowed; RecipeTin suggests 1/3 cup broth and Love and Lemons suggests broth or a little vinegar in place of vodka
+fix Vodka step renamed Broth: stir until mostly cooked off, then add the cream (same timing)
+# pepperoni-calzones
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/calzones.html
+src Natasha's Kitchen | https://natashaskitchen.com/easy-calzone-recipe/
+ok  Once Upon a Chef makes 2 large calzones from 450 g dough with 1/2 cup ricotta, 1 cup (113 g) mozzarella and 2 tbsp parmesan; Natasha's uses 900 g dough with 1 cup ricotta and 2 cups mozzarella for 8 smaller ones. Ours (900 g dough, 1 cup ricotta, 250 g mozzarella, 30 g parmesan, 4 calzones) matches on fillings.
+fix Bake 18 min -> 22 to 25 min: Once Upon a Chef bakes the same size calzone (225 g dough each) 22 to 25 min at 235°C; 18 min at 220°C leaves a large calzone doughy inside. Timer set to 24
+# peri-peri-chicken-with-rice
+src Kitchen Sanctuary | https://www.kitchensanctuary.com/peri-peri-chicken/
+src Little Spice Jar | https://www.littlespicejar.com/wprm_print/spatchcock-peri-peri-chicken-or-piri-piri
+ok  Kitchen Sanctuary uses a 1.4 to 1.6 kg spatchcocked chicken for 4 at 180°C fan for 55 to 60 min to 75°C; Little Spice Jar a 1.6 to 1.8 kg bird at 220°C (425°F) for 40 to 45 min. Ours (1.6 kg, 220°C, 45 min, 82°C in the thigh) matches and keeps the whole-poultry temperature.
+ok  Sauces use 4 to 8 chilies, 4 to 6 garlic, 1 to 2 lemons, 2 to 4 tbsp red wine vinegar, smoked paprika and oil; ours agrees.
+fix Marinate step: added "in the fridge" for the 30-minute option so raw chicken is never marinated on the counter
+# pernil-puerto-rican-roast-pork
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/pernil/
+src The Mom 100 | https://www.themom100.com/recipe/pernil
+ok  Chili Pepper Madness uses 2 to 3 kg shoulder at 150°C for 3 hours covered, then 205°C for 1 to 2 hours to 99°C; The Mom 100 a 3.2 kg shoulder at 150°C for 6 to 7 hours to about 93°C. Ours (3.5 kg, 15 garlic cloves, 1 tbsp oregano, adobo, vinegar, overnight marinade) matches the seasonings.
+fix Roast 240 min -> 270 min at 160°C and added "until very tender, about 90°C (195°F), well above the 71°C (160°F) safe minimum for pork": a 3.5 kg shoulder needs about 4 1/2 hours at 160°C, and ours had no doneness temperature
+# pesto-chicken-and-veggie-skillet
+src Eating Bird Food | https://www.eatingbirdfood.com/pesto-chicken/
+src Recipe Runner | https://reciperunner.com/italian-chicken-vegetable-skillet/
+ok  Eating Bird Food (serves 4) uses 680 g chicken, 1/2 cup pesto, about 2 cups cherry tomatoes, zucchini, pepper, 8 min for the chicken and 5 to 6 min for the vegetables; Recipe Runner 450 g chicken, 2 tbsp pesto, 2 zucchini, 1 cup tomatoes. Ours (600 g chicken, 1/3 cup pesto, 2 zucchini, 1 pepper, 250 g tomatoes) is in range and the order of steps matches.
+fix Chicken step: added "at 74°C (165°F)" after "cooked through": Eating Bird Food gives 74°C (165°F) for the chicken and ours had no temperature
+# pesto-chicken-paninis
+src Food Network (Rosie Panini) | https://www.foodnetwork.com/recipes/rosie-panini-3571588
+src Well Seasoned Studio | https://wellseasonedstudio.com/chicken-pesto-panini/
+ok  Both make 4 sandwiches on ciabatta: Food Network 450 g cooked chicken, 4 slices mozzarella per sandwich, pressed until hot and crisp; Well Seasoned 4 rolls, 1 slice provolone, roasted red peppers, pressed 4 min a side. Ours (400 g chicken, 8 provolone slices, 4 rolls) agrees.
+fix Pesto 1/4 cup -> 1/2 cup: Well Seasoned uses 1/2 cup for 4 sandwiches and Food Network about 2 tbsp per sandwich; ours was 1 tbsp each
+fix Press step: added that the chicken must be hot through at 74°C (165°F), since the chicken is cooked ahead and reheated
+# pesto-chicken-pasta-salad-jars
+src The Slow Roasted Italian | https://www.theslowroasteditalian.com/pesto-pasta-salad-recipe/
+src Just a Taste | https://www.justataste.com/pesto-pasta-salad-with-chicken-recipe
+ok  The Slow Roasted Italian (serves 6) uses 450 g rotini, 340 g chicken, 1 cup pesto, 1 cup tomatoes, 225 g mozzarella pearls and keeps it up to 5 days; Just a Taste (serves 6) 340 g pasta, 2 cups chicken, 1 cup tomatoes, 1 cup mini mozzarella balls, keeps 3 days. Ours (350 g rotini, 500 g chicken, 2/3 cup pesto, 300 g tomatoes, 200 g bocconcini for 5, keeps 4 days) is in range.
+ok  Both cool the pasta before mixing and keep the dressed salad chilled; ours rinses the pasta cold and keeps the spinach on top.
+# pesto-salmon
+src Well Plated | https://wellplated.com/pesto-salmon/
+src NHS Healthier Families | https://www.nhs.uk/healthier-families/recipes/pesto-and-parmesan-salmon/
+ok  Well Plated (serves 4) bakes 170 g fillets at 200°C (400°F) with pesto on top and whole tomatoes; NHS serves 4 at 200°C with pesto and parmesan on the fish. Ours (200°C, pesto, parmesan, tomatoes, green beans) matches.
+fix Bake 12 min -> 15 to 20 min: Well Plated bakes 16 to 20 min and NHS 15 to 20 min at the same 200°C; timer set to 16
+fix Bake step: added the fish doneness token {fish} (70°C) as the app uses for salmon, because ours only said "flakes"
+# pesto-shrimp-zoodles
+src Diethood | https://diethood.com/pesto-zucchini-noodles-and-shrimp-recipe/
+src Healthy Fitness Meals | https://healthyfitnessmeals.com/pesto-shrimp-zoodles/
+ok  Diethood (serves 4) uses 340 g shrimp, 4 zucchini, 1/2 cup pesto; Healthy Fitness Meals 450 g shrimp, 3 zucchini, 1/2 cup pesto, 1 cup cherry tomatoes, 1/4 cup parmesan. Ours (500 g shrimp, 4 zucchini, 1/3 cup pesto, 200 g tomatoes, 30 g parmesan) is in range.
+fix Shrimp "until pink" -> "2 to 3 minutes until pink and opaque": shellfish needs to be cooked until pink and opaque; both sources cook the shrimp 2 to 3 minutes
+fix Zoodles 2 min -> 3 to 4 min until just tender: Healthy Fitness Meals cooks them 3 to 4 min and Diethood 7 min; 2 minutes only warms them; timer set to 4
+# philly-cheesesteak-subs
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/philly-cheesesteaks.html
+src Budget Bytes | https://www.budgetbytes.com/philly-cheesesteak/
+ok  Once Upon a Chef (serves 4) uses 680 g sirloin or ribeye, partly frozen then sliced thin, 1 onion and 1 pepper, 4 rolls, 4 slices provolone plus American cheese; Budget Bytes 340 to 400 g shaved ribeye for 5 with mushrooms, 1 onion, 1 pepper, 6 slices provolone. Ours (700 g ribeye, 2 onions, 1 pepper, 200 g mushrooms, 8 slices provolone) is in range.
+fix Steak step: added "until browned and no longer pink (at least 63°C (145°F))": Once Upon a Chef cooks it until no longer pink; ours had no doneness cue
+# pierogi-lasagna
+src Belly Full | https://bellyfull.net/pierogi-lasagna/
+src Simply Stacie | https://www.simplystacie.net/pierogi-lasagna/
+ok  Belly Full (serves 12) uses 3 cups mashed potato, 2 cups cheddar, 12 noodles at 175°C (350°F); Simply Stacie (serves 8) 6 cups mashed potato, 2 cups cheddar plus 1 cup mozzarella, 12 noodles, onions cooked in butter. Ours (1.2 kg potatoes, 300 g cheddar, 12 noodles, 2 onions, serves 8) is the same layers and amounts.
+fix Bake 20 min covered -> 30 min covered then about 10 min uncovered: Simply Stacie bakes 30 min covered and 10 uncovered, Belly Full 25 to 30 min covered; timer set to 40
+fix Layer step: added the baking dish, a greased 33 x 23 cm (9 x 13 in) dish, which both sources use and ours did not name; added "rest 10 minutes" (both sources)
+# pimento-cheese-sandwiches
+src Budget Bytes | https://www.budgetbytes.com/pimento-cheese/
+src The Kitchen Magpie | https://www.thekitchenmagpie.com/pimento-cheese-sandwiches/
+ok  Budget Bytes uses 225 g sharp cheddar, 115 g cream cheese, 1/2 cup mayo, a 4 oz jar of pimentos, 1/2 tsp garlic powder, 1/8 tsp cayenne; The Kitchen Magpie 2 cups cheddar, 225 g cream cheese, 1/2 cup mayo, one 4 oz jar pimentos. Ours cheddar (250 g), pimentos, garlic and cayenne agree.
+fix Cream cheese 60 g -> 115 g: Budget Bytes uses 115 g and Kitchen Magpie 225 g for the same 225 to 250 g of cheddar; ours was too little to bind
+fix Mayonnaise 1/3 cup -> 1/2 cup: both sources use 1/2 cup
+# pineapple-fried-rice
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/pineapple-fried-rice.html
+src Hot Thai Kitchen | https://hot-thai-kitchen.com/pineapple-fried-rice
+ok  Once Upon a Chef (serves 2 to 4) uses 4 cups cold jasmine rice, 340 g shrimp, 3 eggs, 1 cup pineapple, 1/2 cup cashews, 1 1/2 tsp curry powder, 2 tbsp soy plus 4 tsp fish sauce; Hot Thai Kitchen 375 g rice, 12 shrimp, 2 eggs, 1 cup pineapple, 1/2 cup cashews, 1 1/4 tsp curry. Ours (4 cups rice, 300 g shrimp, 2 eggs, 1 1/2 cups pineapple, 1 tsp curry, 2 tbsp fish sauce, 1 tbsp tamari) is in range.
+fix Shrimp "until pink" -> "until pink and opaque" and eggs "scramble until set": seafood and egg cues needed for safety; Once Upon a Chef cooks the shrimp until opaque and scrambles the eggs
+# pita-pizzas
+src Love Made Lovely (Lil' Luna) | https://lmld.org/personal-pita-pizzas/
+src A Couple Cooks | https://www.acouplecooks.com/pita-pizza/
+ok  Lil' Luna (serves 6) uses 1 cup sauce, 2 cups mozzarella and bakes 8 to 12 min at 230°C (450°F); A Couple Cooks (4 pizzas) 3/4 cup sauce, 1 cup mozzarella, about 5 min at 230°C. Ours (4 pitas, 1/2 cup sauce, 200 g mozzarella, 220°C for 8 min) matches.
+# pizza-grilled-cheese
+src The Recipe Critic | https://therecipecritic.com/pizza-grilled-cheese/
+src Spend With Pennies | https://www.spendwithpennies.com/pizza-grilled-cheese/
+ok  The Recipe Critic (serves 4) uses 8 slices bread, 2 cups mozzarella, 1 cup pepperoni, 1 cup marinara, buttered with parmesan and garlic, 5 to 8 min a side; Spend With Pennies 3 oz mozzarella, 2 tbsp sauce per 2 sandwiches, 3 to 4 min a side on medium. Ours (8 slices, 8 mozzarella slices, 60 g pepperoni, garlic-oregano butter, medium-low 8 min) agrees.
+# pizza-pasta-bake
+src Spend With Pennies | https://www.spendwithpennies.com/pizza-pasta-bake/
+src The Country Cook | https://www.thecountrycook.net/pizza-pasta-bake/
+ok  Spend With Pennies (serves 8) uses 450 g pasta, 450 g meat, 2 jars (1.4 l) sauce, 2 cups mozzarella, 28 pepperoni, 9 x 13 in dish at 175°C (350°F) for 35 to 40 min; The Country Cook (serves 6) 3 cups dry rotini, a 14 oz jar sauce plus 3/4 cup water, 2 cups mozzarella, 36 pepperoni, 25 to 30 min. Ours keeps the 71°C sausage check.
+fix Sauce 700 ml -> 1 l: sources use about 2 to 3 ml sauce per gram of pasta (Country Cook about 600 ml for 270 g, Spend With Pennies 1.4 l for 450 g); ours at 700 ml for 450 g would bake dry
+fix Bake 20 min -> 25 min in a 33 x 23 cm (9 x 13 in) dish: both sources bake 25 to 40 min in a 9 x 13 in dish; timer set to 25
+# ploughman-s-lunch
+src The Petite Cook | https://thepetitecook.com/ploughmans-lunch/
+src Delicious. magazine | https://www.deliciousmagazine.co.uk/recipes/ploughmans/
+ok  The Petite Cook (serves 2) uses 150 g cheddar and Leicester, 2 hard-boiled eggs, 4 pickles, 6 to 10 cherry tomatoes, 1/2 apple, 2 tbsp chutney, 2 tbsp mustard; Delicious has cheddar, bread and butter, pickled onions and chutney with no amounts. Ours (150 g cheddar, 2 eggs, 6 pickled onions, apple, celery, tomatoes, chutney, mustard, serves 2) agrees; 10 minutes gives hard-boiled eggs.
+fix Ingredient "Branston-style pickle or chutney" -> "Sweet pickle or chutney (like Branston)": brand names go only in the "like" hint form
+# poha-flattened-rice-with-peas
+src Cook With Manali | https://www.cookwithmanali.com/potato-peas-poha/
+src Veg Recipes of India | https://www.vegrecipesofindia.com/potato-poha-recipe-batata-poha-potato-poha
+ok  Cook With Manali (serves 2) uses 1 1/2 cups thick poha, 1/4 tsp turmeric, 1/2 cup potato, 1/3 cup peas, 1 1/2 tbsp peanuts, 1 tbsp oil, 2 min steam; Veg Recipes of India (serves 3) 1 1/2 cups poha, 1/2 tsp turmeric, 3/4 cup potato, 2 to 2 1/2 tbsp oil, 1 to 2 min steam. Ours (2 cups poha for 4, 1/2 tsp turmeric, 1 potato, 1/2 cup peas, 2 tbsp oil, steam 2 min) matches.
+# polenta-breakfast-bowls-with-eggs
+src Food Network (Bobby Flay) | https://www.foodnetwork.com/recipes/bobby-flay/creamy-polenta-with-braised-greens-and-poached-eggs-3363887.amp
+src Our Salty Kitchen | https://oursaltykitchen.com/breakfast-polenta-salsa-verde/
+ok  Both cook polenta at 1 part polenta to 4 parts liquid and finish with parmesan (Food Network 1 cup polenta, 1/2 cup parmesan, 4 tbsp butter; Our Salty Kitchen 1 cup polenta, 1 cup parmesan, 4 cups water) and top with spinach or greens. Ours (1/2 cup quick polenta, 2 cups milk and water, 30 g parmesan, 1 tbsp butter) matches the 1:4 ratio.
+fix Eggs "Fry the eggs" -> "until the whites are firm and the yolks are set": both sources poach to a soft yolk, which we do not allow; eggs must be cooked until set
+# polenta-with-mushroom-ragu
+src The Kitchn | https://www.thekitchn.com/polenta-mushroom-ragu-22982166
+src Completely Delicious | https://www.completelydelicious.com/mushroom-ragu-cheesy-polenta/comment-page-1/
+ok  The Kitchn (serves 4) uses 900 g mushrooms, 1 can (28 oz) tomatoes, 2 tbsp tomato paste, 1 cup polenta to 4 cups water, a splash of balsamic at the end; Completely Delicious 455 g mushrooms, 3/4 cup polenta to 4 cups liquid. Ours (500 g mushrooms, 398 ml tomatoes, 1 tbsp paste, 1 cup cornmeal to 1 l water) is in range.
+fix Dry red wine 1/2 cup -> Vegetable broth 1/2 cup plus Red wine vinegar 1 1/2 tsp: no alcohol allowed; broth with 1 tbsp red wine vinegar per cup is our standard swap for red wine, and The Kitchn finishes its ragù with vinegar too
+fix Ragù timer 20 -> 30 min and Polenta timer 20 -> 30 min: The Kitchn simmers the ragù 30 min after the tomatoes go in and cooks regular cornmeal polenta 25 to 30 min; 20 min leaves it grainy
+# pollo-al-ajillo-spanish-garlic-chicken
+src The Mediterranean Dish | https://www.themediterraneandish.com/spanish-garlic-chicken-pollo-al-ajillo
+src Laylita | https://www.laylita.com/recipes/pollo-al-ajillo-spanish-garlic-chicken/
+ok  The Mediterranean Dish (serves 6) uses 900 g thighs, 10 garlic cloves, 1/4 cup oil, 1 cup liquid, simmered covered 10 min then reduced 5 min; Laylita (serves 4) 6 thighs, a whole head (12 to 15 cloves) of garlic, 1/4 to 1/2 cup oil, 1/2 cup liquid. Ours (8 thighs, 20 cloves, 1/3 cup oil, 1 cup liquid, 74°C) is on the garlicky side but matches the method.
+fix Dry white wine or sherry 1/2 cup removed and Chicken broth 1/2 cup -> 1 cup, with 1 tsp lemon juice added in the Braise step: no alcohol allowed; The Mediterranean Dish suggests chicken stock plus lemon juice or sherry vinegar in place of wine; Laylita also lists broth as the liquid
+# pollo-asado
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/pollo-asado/
+src Downshiftology | https://downshiftology.com/recipes/pollo-asado/
+ok  Chili Pepper Madness (serves 6) uses 1.1 kg chicken, juice of 1 orange and 1 lime, 6 garlic, achiote, cumin, oregano, marinates 1 to 3 hours, roasts at 230°C (450°F) about 20 min to 74°C; Downshiftology (serves 12) 1.8 kg thighs, 2/3 cup orange juice, 1/3 cup lime juice, 3 tbsp achiote, marinates 2 to 8 hours refrigerated, 74°C. Ours (1.4 kg, 2 oranges, 2 limes, 2 tbsp achiote, 220°C, 80°C at the bone) matches and is above the 74°C minimum.
+fix Marinate step: added "in the fridge" (Downshiftology marinates refrigerated) so raw chicken is not left on the counter
+# popcorn-shrimp-with-fries
+src Belly Full | https://bellyfull.net/popcorn-shrimp/
+src Spend With Pennies | https://www.spendwithpennies.com/crispy-popcorn-shrimp/
+ok  Belly Full (serves 4) uses 450 g small shrimp, 1 cup flour, 1 egg, fried 2 to 3 min at 175°C (350°F); Spend With Pennies 450 g shrimp, 1/2 cup flour, 2 eggs, 1 1/2 cups crumbs, baked at 200°C (400°F) 12 to 14 min turning once. Ours (500 g, 1/2 cup flour, 2 eggs, 1 1/2 cups panko, bake at 220°C turning once, 10 min) is the same oven method.
+fix Ingredient "Old Bay or seafood seasoning" -> "Seafood seasoning (like Old Bay)": brand names go only in the "like" hint form
+fix Bake step: "golden and pink" -> "golden and the shrimp are pink and opaque": the shellfish doneness cue
+# porchetta-style-pork-roast
+src The Mom 100 | https://themom100.com/recipe/porchetta
+src Leite's Culinaria | https://leitesculinaria.com/101313/recipes-porchetta.html
+ok  The Mom 100 (serves 10) uses a 2 kg boneless shoulder with fennel seed, 6 garlic, rosemary, sage, thyme, lemon zest, red pepper flakes, 1/4 cup oil, marinated 6 to 24 hours; Leite's a 1.8 kg rolled loin with fennel seed, rosemary and garlic. Ours (2 kg, 2 tbsp fennel, 8 garlic, 3 rosemary, 6 sage, lemon, pepper flakes, rest of the salt overnight) matches the seasoning and method.
+fix Slow roast 120 min -> 150 min and the target 68°C -> 65°C, and Crackle step now ends "centre reaches at least 71°C (160°F)": The Mom 100 roasts a 2 kg shoulder at 135°C for 5 to 6 hours to 82°C, so 2 hours at 150°C was too short; pork must finish at 71°C, which ours only claimed would happen
+# pork-and-cabbage-stir-fry
+src Omnivore's Cookbook | https://omnivorescookbook.com/pork-and-cabbage-stir-fry
+src Taste of Home | https://www.tasteofhome.com/recipes/pork-cabbage-stir-fry/
+ok  Taste of Home (serves 4) uses 450 g pork loin, 680 g napa cabbage, 1 cup carrots, 3 tbsp soy, 4 tsp cornstarch; Omnivore's Cookbook 115 g pork with 340 g cabbage and 1 tsp cornstarch coating. Ours (450 g loin, 1/2 green cabbage, 1 carrot, 3 tbsp tamari, 1 tsp cornstarch) is in range; rice 1 1/2 cups to 2 1/4 cups water is a standard 1:1.5 stovetop ratio.
+fix Pork step: "until browned" -> "until browned and no pink is left (71°C (160°F))": both sources cook until no longer pink; ours had no pork doneness cue
+# pork-and-snow-pea-stir-fry
+src Food.com (Snow Peas with a Hint of Pork) | https://www.food.com/recipe/snow-peas-with-a-hint-of-pork-300351
+src Tesco Real Food | https://www.tesco.com/recipes/en-GB/recipe/pork-fillet-stir-fry-with-oriental-greens
+ok  Tesco (serves 4) uses 500 g pork fillet with 2 tbsp soy, 2 tbsp oyster sauce, 1 tbsp ginger, 2 garlic and 180 g sugar snap peas, pork cooked in batches until just cooked through; Food.com cooks 115 g sliced pork 1 to 2 min until no longer pink with 225 g snow peas. Ours (450 g tenderloin, 3 tbsp soy, 1 tbsp oyster sauce, 250 g snow peas) agrees.
+fix Pork step: "until browned" -> "until browned and no pink is left (71°C (160°F))": both sources cook the pork until no longer pink; ours had no pork doneness cue
+# pork-belly-bao-buns
+src Food Network Kitchen (Pork Belly Bao) | https://www.foodnetwork.com/recipes/food-network-kitchen/pork-belly-bao-5462917
+src Olive Magazine | https://www.olivemagazine.com/recipes/meat-and-poultry/steamed-pork-buns-hirata-buns/
+ok  Food Network Kitchen uses 680 g skin-off belly for 15 buns, 1/4 cup soy, 1/2 cup brown sugar, 2 tbsp rice vinegar, 2 tbsp hoisin, garlic and ginger, covered at 150°C (300°F) for 2 hours, then the liquid reduced by half; Olive uses 1 kg belly for 12 buns with 4 tbsp soy, 5 tbsp hoisin and 1 hour roasting. Ours (900 g belly, 12 buns, 1/3 cup soy, 1/4 cup sugar, 2 hours covered, reduce to a glaze) matches.
+fix Shaoxing wine or dry sherry 1/4 cup -> Chicken broth 1/4 cup plus Rice vinegar 1 tsp: no alcohol allowed; Food Network Kitchen's version has no wine and uses rice vinegar instead
+fix Braise step: "until very tender" now also says "well past 71°C (160°F)" and the wine is replaced by broth and rice vinegar
+# pork-chile-verde
+src No Recipes | https://norecipes.com/chile-verde/
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/chili-verde/
+ok  No Recipes (serves 9) uses 2 kg pork shoulder, 1.2 kg tomatillos, 4 cups stock, simmered 2 1/2 hours; Chili Pepper Madness (serves 8) 1.4 kg pork, 900 g tomatillos, 2 poblano, 3 to 4 jalapeños, 1/2 to 1 cup stock, simmered about 2 hours. Ours (1.2 kg, 700 g tomatillos, 2 poblanos, 2 jalapeños, 2 cups broth, charred under the broiler first) matches.
+fix Simmer 90 min -> 120 min: both sources simmer 2 to 2 1/2 hours until fork-tender; also added "well past 71°C (160°F)" for the pork
+# pork-dumplings-freeze-50
+src Well Plated | https://www.wellplated.com/pork-dumplings/
+src Omnivore's Cookbook | https://omnivorescookbook.com/pork-dumplings/
+ok  Well Plated makes 48 dumplings from 450 g pork and 1/2 head napa cabbage, salts the cabbage and squeezes it dry, freezes up to 3 months and cooks frozen ones 3 min sear plus 6 to 8 min covered; Omnivore's makes 40 to 50 from 450 g pork, 225 g shrimp and 450 g cabbage and steams frozen ones 15 to 20 min. Ours (700 g pork, 1/4 napa, 50 wrappers, 3 months) agrees.
+fix Fold step: "a teaspoon of filling" -> "about 1 tablespoon": 700 g pork plus cabbage is about 900 g of filling, around 18 g or 1 tbsp per wrapper for 50 wrappers; a teaspoon would leave most of the filling unused
+fix Cook from frozen step: added that the filling must reach 71°C (160°F) (ground pork); both sources only say "cooked through"
+# pork-medallions-with-cider-cream
+src From Scratch Fast | https://fromscratchfast.com/wprm_print/pork-tenderloin-medallions-with-apples-onions-in-creamy-apple-cider-sauce
+src Food Network Kitchen (Smothered Pork Medallions) | https://www.foodnetwork.com/recipes/food-network-kitchen/smothered-pork-medallions-with-sage-and-apples-recipe-1928156.amp
+ok  From Scratch Fast (serves 4) sears 2.5 cm medallions 3 min a side, reduces 1 cup cider by half, then adds cream or crème fraîche and returns the pork; Food Network Kitchen (serves 4) 680 g pork, sears 4 min a side, apples and sage, 1/2 cup chicken broth, 1 tbsp mustard. Ours (600 g, 1/2 cup cider, 1/2 cup broth, 1/2 cup cream, mustard) agrees; the pork keeps the {pork} doneness token.
+fix "Hard apple cider or apple juice" -> "Apple cider (non-alcoholic) or apple juice": hard cider is alcohol and is not allowed
+# pork-pozole
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/pozole-rojo
+src Food Network (Pozole Rojo) | https://www.foodnetwork.com/fnk/recipes/pozole-rojo-7287839.amp
+ok  Chili Pepper Madness (serves 8) uses 1.4 kg pork, 3 cans hominy, 4 to 5 guajillo and 4 to 5 ancho chilies, 3 hours total; Food Network (serves 8) 1.4 kg pork shoulder, 4 cans hominy, guajillo, ancho and pasilla chilies, 10 cups water, hominy simmered about 20 min. Ours (900 g pork, 796 ml hominy, 4 chilies, 1.5 l broth, serves 6) is the same dish in range.
+fix Pork 60 min -> 120 min and "until very tender and shreds easily, well past 71°C (160°F)": both sources simmer the pork 2 to 2 1/2 hours until it shreds; an hour leaves the shoulder tough
+# pork-rind-crusted-fried-chicken
+src Keto-Mojo | https://keto-mojo.com/recipes/keto-low-carb-fried-chicken/?view=app
+src CarbManager (Crunchy Pork and Parmesan Chicken) | https://www.carbmanager.com/recipe-detail/ug:6560f232-eb13-40fd-c84c-41638f08fa4f/keto-crunchy-pork-and-parmesan-chicken
+ok  Keto-Mojo (serves 4) uses 450 g thighs, 57 g pork rinds, 1/4 cup parmesan, 2 eggs, 1/4 cup cream, Old Bay and cayenne, finished at 71°C; CarbManager bakes drumsticks coated in 50 g rinds and parmesan at 190°C (375°F) for 35 min. Ours (1.2 kg, 100 g rinds, 50 g parmesan, 2 eggs, 2 tbsp cream, 200°C for 40 min, 80°C at the bone) is in range and above the 74°C poultry minimum.
+# pork-schnitzel-with-spaetzle
+src Food Network (Scott Conant) | https://www.foodnetwork.com/recipes/scott-conant/pork-schnitzel-21779403.amp
+src Restaurant Business Recipedia | https://www.restaurantbusinessonline.com/recipedia/wiener-schnitzel-spaetzle
+ok  Restaurant Business (per serving 200 g loin, spaetzle from 1/3 cup flour, 2/3 egg and 1 1/3 tbsp milk) scales to 1 1/3 cups flour, 2 to 3 eggs and 5 tbsp milk for 4, half an egg per 1/2 cup flour, same ratio as ours (2 cups flour, 4 eggs, 1/2 cup milk); schnitzel fried 2 to 4 min a side at 175°C. Conant pounds the pork to 1 cm and fries 4 to 6 min then 2 min.
+ok  Ours (4 chops pounded thin, 1 1/2 cups breadcrumbs, 2 min a side, no pink at 71°C) matches the sources and keeps the pork temperature.
+# pork-souvlaki-skewers
+src The Mediterranean Dish | https://www.themediterraneandish.com/pork-souvlaki
+src Coley Cooks | https://coleycooks.com/pork-kebab-pitas/
+ok  The Mediterranean Dish (serves 4) uses 680 g pork, 5 tbsp oil, 6 garlic, 2 tsp oregano, marinates at least 2 hours in the fridge and grills about 4 min a side; Coley Cooks 680 g pork loin, 1/4 cup oil, 1 lemon, 4 garlic, marinates 6 hours or overnight, grills 8 to 10 min. Ours (700 g, 3 tbsp oil, 1 lemon, 3 garlic, 2 tsp oregano, 10 min, {pork} doneness) agrees.
+fix Marinate step: now "Marinate in the fridge: 20 minutes works" so the short option is also in the fridge; sources marinate refrigerated 2 to 6 hours
+# pork-tonkatsu-with-curry-sauce
+src No Recipes | https://norecipes.com/tonkatsu/
+src Japanese Taste | https://japanesetaste.com/blogs/japanese-taste-recipes/how-to-make-tonkatsu-curry-japanese-pork-cutlet-curry-recipe
+ok  Japanese Taste (serves 4) uses 90 g roux to 500 ml water with 100 g each onion and carrot, simmered 10 min plus 5 min, oil at 180°C; No Recipes fries in 4 cm of oil at 160°C and checks the pork reaches 63°C, 100 g panko, 2 tbsp flour per 1 kg chops. Ours (100 g roux to 600 ml water, 2 cups panko, 170°C, {pork} doneness) matches.
+# potato-and-chorizo-tacos
+src Food Network (Potato Chorizo Tacos) | https://www.foodnetwork.com/fnk/recipes/potato-chorizo-tacos-with-avocado-salsa-7152045
+src Rick Bayless | https://www.rickbayless.com/recipe/chorizo-and-potato-tacos/
+ok  Food Network (serves 4) uses 340 g chorizo, 3 potatoes, 1/2 onion, 12 tortillas, chorizo cooked about 10 min and potatoes boiled 10 min; Rick Bayless 340 g chorizo, 340 g potatoes, 1 onion, chorizo and onion cooked 6 min. Ours (250 g chorizo, 2 potatoes, 1/2 onion, 12 tortillas, 71°C check) is a little lighter on chorizo but in range.
+# potato-and-egg-breakfast-tacos
+src Food Network Kitchen (Egg and Potato Breakfast Tacos) | https://www.foodnetwork.com/recipes/food-network-kitchen/egg-and-potato-breakfast-tacos-3363842
+src Damn Delicious | https://damndelicious.net/2023/06/02/breakfast-tacos/
+ok  Food Network Kitchen (serves 4) uses 450 g potatoes, 8 eggs, 1 onion, 12 tortillas and roasts the potatoes 25 to 30 min; Damn Delicious (serves 6) 1 russet potato, 6 eggs, 1/2 cup cheese, potatoes 12 to 14 min until golden and crisp. Ours (2 potatoes, 6 eggs, 8 tortillas, 75 g cheddar, potatoes 15 min) agrees.
+fix Eggs step: "stir until softly set" -> "stir until set with no liquid egg left": Damn Delicious cooks until there is no visible liquid egg; eggs must be cooked until set
+# potato-leek-soup
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/potato-leek-soup.html
+src Preppy Kitchen | https://preppykitchen.com/potato-leek-soup/
+ok  Once Upon a Chef (serves 6) uses 4 leeks, 900 g Yukon Gold, 1.7 l broth, 3 tbsp butter, 1 cup cream, potatoes simmered about 15 min; Preppy Kitchen 4 leeks, 900 g potatoes, 1.4 l broth, 1/4 cup butter, 1 cup cream, 15 min. Ours (3 leeks, 900 g, 1.25 l, 3 tbsp butter, 1/2 cup cream, 20 min) is a little lighter on leeks and cream but within normal variation.
+# persian-saffron-chicken-with-rice
+src Sunset (Barberry Rice with Saffron Chicken) | https://sunset.com/recipe/barberry-rice-saffron-chicken-zereshk-polo
+src SBS Food (Barberry Rice) | https://www.sbs.com.au/food/recipe/barberry-rice-zereshk-polow/dxs8ca0zr
+ok  SBS (serves 6 to 8) uses 4 cups rice, 1 chicken in quarters, 1 onion, saffron, turmeric, lemon juice, 1 cup barberries, 2 tbsp each almonds and pistachios; Sunset 3 cups basmati, 1/4 tsp saffron, 1 cup barberries, 2 tsp sugar. Ours (2 cups basmati for 4, 8 thighs, 2 onions, 1/2 tsp saffron, 1/3 cup barberries, 1/4 cup pistachios, 74°C chicken) matches in proportion.
+fix Rice step: "steam on low until fluffy" -> "steam on low about 40 minutes", timer 25 -> 45: Sunset steams the rice 50 to 60 min on lowest heat and SBS 45 to 60 min after parboiling; 25 minutes would not give a crisp tahdig
