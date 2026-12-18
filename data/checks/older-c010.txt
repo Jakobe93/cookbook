@@ -1,0 +1,198 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# homemade-freezer-perogies
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/the-best-potato-and-cheese-pierogi-19951953.amp
+src Half Baked Harvest | https://www.halfbakedharvest.com/homemade-cheddar-pierogies/
+ok  Food Network: 2 cups flour, 1/2 cup sour cream, 1 egg, 2 tbsp oil, 2 tbsp water, 1 lb potatoes, 1 cup cheddar, about 30 pierogi; Half Baked Harvest: 2 cups flour, 1 cup yogurt, 1 egg, 40 pierogi, freezes 3 months. Our dough (3 cups flour, 1/2 cup sour cream, egg, 3/4 cup water) has total liquid of about 0.4 cup per cup of flour, in the same range as theirs (0.4 to 0.5); 900 g potatoes and 200 g cheddar are in proportion.
+ok  Both rest the dough 30 minutes, fill with 2 tsp to 1 tbsp, seal tightly, flash freeze on a tray then bag for up to 3 months. Ours agrees.
+fix Cook step: added "then 2 minutes more" for pierogi boiled from frozen: Food Network boils fresh ones 3-4 minutes after they float and says frozen need 1-2 minutes longer; floating alone leaves a frozen filling cold
+# homemade-lunch-kit-boxes
+src Yummy Toddler Food | https://www.yummytoddlerfood.com/homemade-lunchables/
+src Eating on a Dime | https://www.eatingonadime.com/make-healthy-lunchables
+ok  Yummy Toddler Food packs 1/2 cup crackers, 1/4 cup cheese, 1-2 oz deli meat, 1/2 cup produce per box; Eating on a Dime packs 8 oz turkey, 8 cheese slices, 24 crackers, 2 carrots, 1 cup grapes for 4. Ours (2 cups crackers, 200 g meat, 8 cheese slices, 1 cup each carrots, cucumber, grapes for 4) agrees.
+fix Storage 3 days -> 2 days with an ice pack: Yummy Toddler Food says covered in the fridge up to 48 hours; Eating on a Dime gives no longer time and the box holds deli meat and cut cheese
+# homemade-pepperoni-pizza
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/pepperoni-pizza/
+src Cooking Classy | https://www.cookingclassy.com/pepperoni-pizza-homemade-dough-pizza-sauce/comment-page-3/
+ok  Tastes Better From Scratch: 3 3/4-4 cups flour, 1 1/2 cups water, 3 tbsp oil, 1 1/2 tsp salt, 2 1/4 tsp yeast, 1-1.5 h rise, 450°F, 5-12 min; Cooking Classy: 3 1/2-4 cups flour, 1 1/2 cups water, 3 tbsp oil, 1 1/2 tsp salt, 1.5 h rise, 450°F, 12-15 min, 2 pizzas. Ours (3 cups flour, 1 cup water, 3 tbsp oil, 1 1/2 tsp salt, 2 tsp instant yeast, 60 min rise) is the same dough scaled down, two pizzas.
+ok  Cheese: they use 2 cups (about 200 g) mozzarella per 13-inch pizza and 20 pepperoni slices; ours uses 300 g for two pizzas and 120 g pepperoni, lighter but fine. Ours bakes hotter (260°C/500°F, 10 min) on a hot stone, which suits a thin crust.
+# homemade-potato-gnocchi-in-marinara
+src Love and Lemons | https://www.loveandlemons.com/gnocchi-recipe/
+src Inspired Taste | https://inspiredtaste.net/61427/potato-gnocchi
+ok  Love and Lemons: 2 lb (900 g) russet potatoes, 1 egg, 1 cup flour, bake at 425°F 45-60 min, 3/4-inch pieces, about 2 min in boiling water; Inspired Taste: 450 g potatoes, 250 g flour, egg plus yolk, bake at 400°F 60-70 min, cook 1-2 min after floating. Ours (900 g potatoes, 1 1/4 cups flour, 1 egg, 200°C, 50 min, 2 cm pieces) sits at the light-flour end, matching Love and Lemons exactly and keeping the "use only as much flour as needed" method.
+ok  Serves 4 from 900 g potatoes agrees with Love and Lemons (4-6 servings from the same potatoes); 700 ml marinara for four is normal.
+# honey-garlic-and-buffalo-wings
+src RecipeTin Eats | https://www.recipetineats.com/crispy-oven-baked-chicken-wings-honey-garlic-sauce/
+src Natasha's Kitchen | https://natashaskitchen.com/wprm_print/crispy-buffalo-wings
+ok  RecipeTin Eats: 2 kg wings, 5 tsp baking powder, 3/4 tsp salt, 220°C finish, honey garlic sauce 4 tbsp honey, 2 tbsp soy, 2-3 garlic; Natasha's Kitchen: 3 lb wings, 1 tbsp baking powder, 1 tsp salt, 450°F 50 min, buffalo sauce 1/4 cup butter + 1/4 cup Frank's, check 165°F. Ours (1.5 kg, 1 tbsp baking powder, 1 tsp salt, 220°C 45 min, 74°C check) matches when scaled.
+ok  Sauces: ours uses 1/3 cup hot sauce and 3 tbsp butter total and 1/4 cup honey, 2 tbsp tamari, 3 garlic for half the wings each, in line with theirs per kg.
+# honey-garlic-ribs
+src The Woks of Life | https://thewoksoflife.com/honey-glazed-ribs/
+src Taste of Home | https://www.tasteofhome.com/recipes/honey-garlic-ribs/print/
+ok  Taste of Home: 2.7 kg baby back ribs, 1/2 cup honey, 1/4 cup soy, 2 tbsp cornstarch, covered 350°F 1.5 h then uncovered with sauce 45 min; Woks of Life: 900 g ribs, 2 tbsp honey, 2 tbsp soy, 400°F 40-45 min, toss in warm sauce. Ours (1.5 kg, 1/2 cup honey, 1/4 cup soy, 160°C 75 min covered, then 220°C glaze) has a stronger sauce per kg than either, which suits a sticky glaze.
+fix Bake step: added "until tender and the meat reaches 71°C (160°F)": neither source gives a temperature, but pork must reach 71°C and ours had no doneness temperature
+# honey-glazed-ham
+src Budget Bytes | https://www.budgetbytes.com/honey-glazed-ham/
+src Jessica Gavin | https://www.jessicagavin.com/baked-honey-glazed-ham/
+ok  Budget Bytes: fully cooked ham at 325°F, 18-20 min per lb, finish at 140°F (60°C); Jessica Gavin: 10 lb bone-in at 325°F to 100°F, then 400°F glaze to 140°F (60°C), rest 15 min. Ours (160°C, glaze at 200°C, finish at 60°C, rest 15 min) matches, and 60°C is right for a pre-cooked ham.
+ok  Glaze: ours 1/2 cup honey, 1/2 cup sugar, 3 tbsp Dijon for 4 kg; Jessica Gavin uses 1/2 cup honey, 1 cup sugar, 2 tbsp Dijon for 10 lb. Fine.
+fix Warm step 100 -> 120 minutes: Jessica Gavin needs about 2.5 h for 10 lb (15-16 min/lb) to reach 38°C, so 4 kg (8.8 lb) needs about 2 h to reach 50°C, not 100 minutes
+# honey-mustard-salmon
+src Little Spice Jar | https://www.littlespicejar.com/wprm_print/one-sheet-pan-honey-mustard-salmon-with-green-beans
+src Belly Full | https://bellyfull.net/honey-mustard-baked-salmon/
+ok  Little Spice Jar: 4-5 fillets (6 oz), 3 tbsp Dijon, 3 tbsp honey, 12 oz green beans, 400°F, 14-18 min; Belly Full: 4 fillets, 3 tbsp Dijon, 1 1/2 tbsp honey, 375°F, 12-15 min. Ours (3 tbsp mustard total, 2 tbsp honey, 400 g beans, 200°C) matches.
+fix Bake step: added "reaches 70°C (158°F)" and timer 12 -> 14 minutes: ours had no fish temperature; Little Spice Jar bakes 14-18 min at 400°F
+# honey-sesame-chicken-prep-bowls
+src Jar of Lemons | https://www.jaroflemons.com/honey-sesame-chicken-meal-prep-bowls/
+src Finding Time for Cooking | https://findingtimeforcooking.com/wprm_print/healthy-honey-sesame-chicken-meal-prep-bowls
+ok  Jar of Lemons: 1 1/2 lb (680 g) chicken, 1/3 cup honey, 1 cup jasmine rice, fridge 4-5 days; Finding Time for Cooking: 1 1/2 lb chicken, 1/3 cup honey, 1 cup rice to 2 cups water, 4-5 servings. Ours (900 g chicken, 1/3 cup honey, 5 bowls, fridge 4 days) agrees; 2 cups jasmine with 3 cups water is a normal jasmine ratio.
+fix Soy sauce 1/4 cup -> 2 tbsp: both sources use only 1 tbsp tamari or soy for 1 1/2 lb chicken, so 1/4 cup (4 tbsp) for 900 g was far saltier; 2 tbsp keeps the soy flavour
+fix Chicken step: added "centre reaches 74°C (165°F)": ours only said "cooked through" and chicken needs 74°C
+# hot-and-sour-soup-with-tofu
+src Budget Bytes | https://www.budgetbytes.com/hot-sour-vegetable-soup-with-tofu/
+src The Woks of Life | https://thewoksoflife.com/vegetarian-hot-sour-soup/
+ok  Woks of Life: 7 cups stock for 8, 1/4 cup cornstarch + 1/4 cup water, 1/4-1/3 cup vinegar, 1-2 tsp white pepper, 5 oz bamboo shoots, 30 seconds to thicken; Budget Bytes: 6 cups broth, 1 1/2-2 tbsp rice vinegar, 14 oz tofu, 1 tbsp ginger. Ours (1.25 l broth, 3 tbsp cornstarch, 1/4 cup vinegar, 1 tsp white pepper, 300 g tofu) matches when scaled to 4 servings.
+# hot-turkey-sandwich-with-gravy
+src Spend with Pennies | https://www.spendwithpennies.com/hot-turkey-sandwich/
+src Taste of Home | https://www.tasteofhome.com/recipes/blue-plate-open-faced-turkey-sandwich/print
+ok  Spend with Pennies: 2 tbsp butter + 2 tbsp flour to 1 1/2-2 cups broth, 10 oz turkey for 2, warm 3-5 minutes; Taste of Home: 1/3 cup butter and flour to 3 cups broth, 1 1/4 lb turkey for 6, 2 slices bread each. Ours (3 tbsp butter and flour to 2 cups broth, 450 g turkey for 4, 8 slices) is in the same range.
+fix Warm step: added "until steaming hot, at least 74°C (165°F)": reheated turkey needs to reach 74°C and ours gave no temperature
+# huevos-divorciados
+src Muy Bueno | https://muybuenoblog.com/huevos-divorciados
+src Maricruz Avalos | https://www.maricruzavalos.com/divorced-eggs-huevos-divorciados/
+ok  Muy Bueno (serves 2): 2 eggs, 2 tortillas, 1/2 cup refried beans, 1/4 cup each salsa, tortillas fried 20-40 seconds a side; Maricruz Avalos (serves 4): 8 eggs, 8 tortillas, two tortillas per plate with beans between. Ours (4 eggs, 4 tortillas, 1 cup beans, 1/2 cup of each salsa for 2) is the same dish at double Muy Bueno's quantities.
+fix Eggs step: sunny-side up with runny yolks -> cooked until whites are firm and yolks set (74°C/165°F), timer 3 -> 4 min: both sources leave yolks runny, but our rules do not allow undercooked eggs
+# hummus-turkey-pinwheels
+src Healthy Family Project | https://healthyfamilyproject.com/recipes/turkey-hummus-pinwheels/
+src Unsophisticook | https://unsophisticook.com/turkey-hummus-pinwheels/
+ok  Healthy Family Project: 1 tortilla, 2 tbsp hummus, 3 slices turkey, 1 slice cheddar, 1/4 cup greens, cut in 1-inch rounds; Unsophisticook: 1 tortilla, 1 tbsp hummus, 2 turkey, 2 provolone, handful of spinach, 1-inch pinwheels. Ours (per tortilla 2 tbsp hummus, about 60 g turkey, 1 cheddar slice, spinach, pepper strips, 2.5 cm pieces) matches.
+# inari-sushi
+src Just One Cookbook | https://www.justonecookbook.com/inarizushi
+src No Recipes | https://norecipes.com/inari-sushi-recipe/
+ok  Both make 12 pieces from 300 g (1 1/2 cups) short-grain rice and 12 pouches (or 6 cut in half) and both mix in toasted sesame seeds; ours uses the same quantities of rice, pouches and sesame. No Recipes simmers its own pouches with sake; ours uses ready-seasoned pouches, so no alcohol.
+fix Rice vinegar 2 tbsp -> 4 tbsp, Sugar 1 tbsp -> 2 tbsp, Salt pinch -> 1 tsp: both sources season 300 g rice with 4 tbsp vinegar, 2 tbsp sugar and 1 tsp salt; ours was half strength
+# individual-freezer-shepherd-s-pies
+src University of Nebraska-Lincoln Food | https://food.unl.edu/recipe/shepherds-pie-including-directions-freezing/
+src The Wicked Noodle | https://thewickednoodle.com/freezer-shepherds-pie
+ok  UNL: 1 lb lean beef cooked to 160°F (71°C), 1 cup gravy, 6 servings, freezes 2-3 months, reheat to 165°F; Wicked Noodle: 4 lb beef, 4 cups broth, 1/4 cup flour, 4 lb potatoes, freeze 3 months, bake from frozen at 400°F (200°C). Ours has beef at 71°C, potatoes about 1.4 kg per kg beef, 3 months freezer, 200°C bake from frozen, which agrees.
+fix Beef broth 1 cup -> 2 cups and Cornstarch 1 tbsp -> 2 tbsp: both sources use about 2 cups of liquid per 900 g beef (Wicked Noodle 4 cups per 1.8 kg, UNL 1 cup gravy per 450 g); 1 cup was too dry for 900 g beef
+fix Bake or freeze step: added "until the centre is hot, 74°C (165°F)" for baking from frozen: UNL reheats to 165°F
+# instant-noodle-jars-with-chicken
+src The Girl on Bloor | https://thegirlonbloor.com/mason-jar-instant-noodles
+src Tennessee Wellness (tn.gov) | https://www.tn.gov/wfhtn/resources/recipes/soups/noodle-soup-jars.html
+ok  Girl on Bloor: per jar 1/2 chicken breast, 1 tsp soy, 1 tsp Sriracha, 1 bouillon cube, 4 oz rice vermicelli, boiling water, fridge 4-5 days; Tennessee: per jar 1 tsp bouillon, 1/2 tsp soy, 1/2 tsp sriracha, 1.5 oz ramen, 5 days. Ours (75 g chicken, 1 tsp bouillon, 1 tsp soy, 1/2 tsp sriracha, 50 g noodles per jar, 4 days) agrees.
+fix Eat step: added check that chicken is steaming hot, 74°C (165°F), else microwave the open jar 1 to 2 minutes: Girl on Bloor microwaves 1-2 minutes if the jar is not hot enough; the cooked chicken is only reheated by the water
+# instant-pot-chicken-burrito-bowls
+src Damn Delicious | https://damndelicious.net/2018/02/26/instant-pot-20-minute-chicken-burrito-bowls/
+src The Kitchn | https://www.thekitchn.com/recipe-instant-pot-weeknight-chicken-and-rice-burrito-bowls-248311
+ok  Damn Delicious: 1 lb chicken, 1 cup rice, 1 cup broth, 1 cup salsa, 15 oz beans, 15 oz corn, 10 min high; The Kitchn: 1 1/2 lb chicken, 1 cup rice, 1 cup broth, 16 oz salsa, beans, 1 cup corn, 10 min high. Ours (900 g chicken, 1 1/2 cups rice, 1 1/2 cups broth, 1 cup salsa, beans, corn, 10 min high, 74°C stated) agrees.
+# instant-pot-chicken-tikka
+src Piping Pot Curry | https://pipingpotcurry.com/wprm_print/instant-pot-chicken-tikka-masala
+src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/instant-pot-tikka-masala/
+ok  Piping Pot Curry: 1 lb chicken, 1 cup tomato puree, 1/2 cup cream, 4 min high with natural release 5; Indian Healthy Recipes: 1 lb chicken, 1 cup puree, 1/2 cup cream, 3 minutes to cook the chicken in the sauce. Ours (1 kg thighs, 796 ml tomatoes, 180 ml cream, 8 min high, 74°C stated) is slightly lighter on cream but within normal range; thighs take longer than breast.
+# instant-pot-jambalaya
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/instant-pot-jambalaya-17930790
+src A Mindful Mom | https://amindfullmom.com/instant-pot-jambalaya/
+ok  Food Network: 1 cup rice to 1 1/2 cups broth plus 1 cup crushed tomatoes, 9 min high, shrimp stirred in after and rested covered 10 min; A Mindful Mom: 2 cups rice, 2 cups stock, 15 oz tomatoes, 3 min high, shrimp rest 5-10 min until opaque. Ours (1 1/2 cups rice, 1 1/2 cups broth, 398 ml tomatoes, 8 min high, shrimp 3-5 min until pink) sits between them.
+# instant-pot-lentil-soup
+src Love and Lemons | https://www.loveandlemons.com/instant-pot-lentil-soup/
+src I Heart Vegetables | https://iheartvegetables.com/instant-pot-lentil-soup/
+ok  Love and Lemons: 3/4 cup lentils, 6 cups broth plus a 14 oz can tomatoes, 15 min high, natural release, 1 tbsp-equivalent kale; I Heart Vegetables: 1 cup lentils, 5 cups broth, 15 oz tomatoes, 20 min high. Ours (1 1/2 cups lentils, 1.5 l broth, 796 ml tomatoes, 15 min high, 10 min natural) is a thicker soup but within range.
+fix Storage 5 days -> 4 days: Love and Lemons says refrigerate up to 4 days
+# instant-pot-pot-roast
+src Jessica Gavin | https://www.jessicagavin.com/instant-pot-pot-roast/
+src Damn Delicious | https://damndelicious.net/2018/04/12/instant-pot-pot-roast/print/
+ok  Jessica Gavin: 3 lb chuck, 1 cup stock plus wine, 65 min high, natural release 15, serves 4; Damn Delicious: 3 lb chuck, 3 cups stock, 45 min high, then vegetables 6 min, serves 6. Ours (1.5 kg chuck, 1 1/2 cups broth, 60 min high, natural release 15, vegetables 5 min after, 2 tbsp cornstarch gravy) sits between them. Both use wine; ours has none.
+fix Pressure cook step: added "done when it shreds easily with a fork (about 90°C/195°F, well above the 63°C minimum)": Jessica Gavin says braised beef is tender at 195-205°F, and ours gave no beef temperature
+# irish-boxty-with-eggs
+src RTE | https://www.rte.ie/lifestyle/recipes/2025/0411/1507101-trisha-lewis-boxty-with-poached-eggs-today
+src Egg Info (British Lion) | https://www.egginfo.co.uk/recipes/irish-boxty-pancakes
+ok  RTE: 250 g mash + 250 g grated raw potato, 100 g flour, 125 ml milk, 3-4 min a side; Egg Info: 450 g potato, 100 g flour, 100 ml buttermilk, 1 tsp bicarbonate, medium heat. Ours matches on the method (half boiled and mashed, half grated and squeezed, fried 4 minutes a side in butter) but not on the flour.
+fix Flour 1/2 cup -> 1 1/4 cups: both sources use 100 g (about 3/4 cup) flour per 450-500 g potato, so about 155 g (1 1/4 cups) for four russets; 1/2 cup would not hold the cakes together
+fix Baking powder 1/2 tsp -> 1 tsp and Buttermilk 1/2 cup -> 3/4 cup: scaled with the flour and potato (Egg Info 1 tsp raising agent and 100 ml buttermilk per 450 g)
+fix Eggs step: fried eggs now cooked covered until whites are firm and yolks set (74°C/165°F), timer 3 -> 4 min: RTE poaches and Egg Info fries, but our rules do not allow runny yolks
+# italian-sub
+src The Cookie Rookie | https://www.thecookierookie.com/italian-sub
+src Food Network (Jeff Mauro) | https://www.foodnetwork.com/recipes/jeff-mauro/the-most-perfect-italian-sub-18224375.amp
+ok  Cookie Rookie: per sub 3 oz meats, 1 1/2 oz provolone, 1/2 cup iceberg, dressing 3 tbsp oil to 2 tbsp red wine vinegar; Food Network: per sub 3 oz cold cuts, 2 slices provolone, 1 cup iceberg, dressing equal oil and vinegar plus Italian seasoning. Ours (28 slices of salami, capicola and ham for 4, 8 provolone, 2 cups lettuce, 3 tbsp oil to 2 tbsp vinegar, wrapped in paper) agrees.
+# italian-wedding-soup
+src Cooking Classy | https://www.cookingclassy.com/italian-wedding-soup/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/italian-wedding-soup.html
+ok  Cooking Classy (serves 6): 16 oz beef and pork, 1/2 cup crumbs, 1 egg, 8 3/4 cups broth, 3/4-1 cup acini di pepe, 6 oz spinach, simmer about 10 minutes; Once Upon a Chef (serves 8): 1 1/4 lb meat, 1/3 cup crumbs, 1 egg, 8 cups liquid, 1 cup pasta, 4 oz spinach. Ours (500 g meat, 1/3 cup crumbs, 2 l broth, 3/4 cup pasta, 150 g spinach, meatballs to 71°C) agrees. Both add 1/2 cup Parmesan to the meatballs; ours leaves it out, which is a style choice.
+# jackfruit-curry
+src Holy Cow Vegan | https://holycowvegan.net/jackfruit-curry/
+src Live Eat Learn | https://www.liveeatlearn.com/wprm_print/45-minute-jackfruit-curry-recipe
+ok  Holy Cow: two 20 oz cans jackfruit for 6, 13.5 oz coconut milk, 1 cup water, 20-25 min stovetop simmer; Live Eat Learn: two 20 oz cans for 3, 400 ml coconut milk, 400 g tomatoes, 15 min simmer. Ours (two 565 ml cans, 400 ml coconut milk, 1/2 cup water, 2 tomatoes, 25 min simmer, 1 1/2 cups basmati to 2 1/4 cups water) agrees.
+# jamaican-beef-patties
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/jamaican-beef-patty-13702415
+src Leite's Culinaria | https://leitesculinaria.com/83661/recipes-jamaican-beef-turnovers.html
+ok  Food Network: 3 cups flour, 2 tsp turmeric, 1 tsp curry, 1 stick butter, 1/2 cup water, 1 lb beef, 400°F 15-20 min; Leite's: 2 cups flour, 1/2 tsp turmeric, 1/2 cup fat, 1/3 cup water, 1/2 lb beef, 6-inch rounds, 400°F 30-40 min. Ours (3 cups flour, 2 tsp turmeric, 2 tsp curry, 1 cup butter, 2/3 cup water, 500 g beef, 15 cm rounds, 200°C 25 min, beef to 71°C) is richer in butter but in the normal range for a flaky pastry.
+# japanese-breakfast-set
+src Japanese Cooking 101 | https://www.japanesecooking101.com/wprm_print/8807
+src Just One Cookbook (tamagoyaki) | https://justonecookbook.com/tamagoyaki-japanese-rolled-omelette
+ok  Japanese Cooking 101 (serves 2): salted salmon 3-4 minutes covered then 3 minutes after turning, miso soup 2 1/2 cups dashi to 3 tbsp miso; Tiffy Cooks also uses 2 cups dashi, 1.5 tbsp miso, 1 cup tofu, 1 tbsp wakame. Ours (2 cups dashi, 2 tbsp miso, 150 g tofu, 1 tbsp wakame, rice 1 cup to 1 1/4 cups water) agrees.
+ok  Just One Cookbook tamagoyaki: 3 eggs, 2 tsp sugar, 1 tsp soy sauce, 1 tsp mirin, 3 tbsp dashi, thin layers rolled; No Recipes uses 4 eggs, 2 tsp sugar, 1/2 tsp soy sauce. Ours matches the method and sugar (1 tsp for 2 eggs).
+fix Soy sauce 1 tbsp -> 1 tsp: both sources use only 1/2 to 1 tsp soy sauce for 3-4 eggs; 1 tbsp for 2 eggs was about four times as salty
+fix Salmon step: added "reaches 70°C (158°F)", and Rolled egg step: added "until the egg is fully set (74°C/165°F)": ours gave no fish temperature and rolled omelettes are often left soft inside
+# japanese-egg-sando
+src Just One Cookbook | https://www.justonecookbook.com/japanese-egg-sandwich/
+src Hungry Huy | https://www.hungryhuy.com/japanese-egg-sandwich/
+ok  Just One Cookbook (2 sandwiches): 3 eggs boiled 12 min, 2 tbsp mayo, 2 tsp milk, 1/4 tsp sugar, press 5 minutes, keep 2 days; Hungry Huy (2 sandwiches): 6 eggs, 4 tbsp mayo, 2 tsp milk, 1/2 tsp sugar, hard eggs 9 min. Ours (4 mashed eggs, 3 tbsp mayo, 1 tsp milk, 1/2 tsp sugar) agrees.
+fix Eggs step: all 5 eggs now boiled 10 minutes (was 4 for 10 and 1 for 6 1/2 min), plus matching wording in Filling, Build and Cut steps: Hungry Huy's centre egg is boiled 7 1/2 minutes with a soft yolk, but our rules do not allow a runny or undercooked yolk
+# japanese-souffle-pancakes
+src Taste of Home | https://www.tasteofhome.com/recipes/fluffy-japanese-pancakes/
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/fluffy-japanese-pancakes-3686850
+ok  Taste of Home (serves 4): 4 eggs separated, 1/2 cup flour, 1/4 cup milk, 3 tbsp sugar, 1 tsp baking powder, lowest heat; Food Network: 3 eggs, 1 1/2 cups flour, 1 1/4 cups milk, cream of tartar, covered 5 min then 5 min after the flip. Ours (3 eggs, 1/3 cup flour, 2 tbsp milk, 3 tbsp sugar, 1/2 tsp baking powder, cream of tartar, covered 6 + 5 min) is a classic Japanese-style batter and matches Taste of Home per egg.
+fix Cook step: added "until the centre is set and springs back (74°C/165°F)": the batter is mostly egg and ours had no doneness check
+# japchae-glass-noodle-stir-fry
+src RecipeTin Eats | https://www.recipetineats.com/japchae-korean-noodles/
+src Just One Cookbook | https://www.justonecookbook.com/wprm_print/japchae-korean-stir-fried-noodles
+ok  RecipeTin Eats (serves 5): 250 g noodles, 300 g beef, 1/4 cup soy, 2 tsp sugar, 1 1/2 tbsp sesame oil, boil 8 min, cook vegetables in batches; Just One Cookbook: 14 oz noodles, 1/2 lb beef, 1/3 cup soy, 1/3 cup sugar, 2 tbsp sesame oil, noodles 6-10 min, egg omelette ribbons. Ours (250 g noodles, 250 g beef, 1/4 cup tamari, 2 tbsp sugar, 2 tbsp sesame oil, 7 min noodles, separate vegetables, omelette) agrees.
+fix Cook separately step: added beef "cooked through with no pink left (at least 63°C/145°F)" and omelette "cooked until fully set": ours had no beef temperature or egg doneness
+# jianbing-chinese-breakfast-crepe
+src Red House Spice | https://redhousespice.com/jian-bing-chinese-crepes/
+src Tasting Table | https://www.tastingtable.com/686645/chinese-breakfast-crepes-jianbing-recipe-mr-bing-nyc
+ok  Red House Spice (4 crepes): 1/2 cup all-purpose + 1/4 cup other flour to 1 1/4 cups water, 1 egg per crepe spread over the crepe, crackers in the middle; Tasting Table (5 crepes): 2/3 cup all-purpose + 2/3 cup mung bean flour to 1 1/2 cups water, 1 egg and 1 tbsp hoisin per crepe. Ours (1/2 cup + 1/4 cup mung flour, 3/4 cup water, 1 egg and 1 tbsp hoisin per crepe, egg cooked until set) sits between them.
+# jollof-rice-with-chicken
+src Chili Pepper Madness | https://chilipeppermadness.com/recipes/jollof-rice/
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/nigerian-jollof-rice-19493519.amp
+ok  Chili Pepper Madness: 2 cups long-grain rice to 2 1/4 cups stock plus a blended base of 4 tomatoes and 2 peppers, 4 tbsp tomato paste, 1/4 cup oil, base cooked 20-30 min until the oil separates, rice 20-25 min covered; Food Network: 1 1/2 cups parboiled rice to 1 1/2 cups broth, base simmered until oil floats, foil plus lid 30-40 min. Ours matches on the base, paste, oil and the foil-and-lid method. Neither source cooks chicken; ours roasts it to 74°C, which is right.
+fix Chicken broth 3 cups -> 2 1/2 cups: both sources use about 1 to 1 1/8 cups liquid per cup of rice on top of the stew; 3 cups for 2 cups of rice would be mushy
+# kale-caesar-with-crispy-chickpeas
+src Minimalist Baker | https://minimalistbaker.com/wprm_print/42907
+src Nora Cooks | https://www.noracooks.com/wprm_print/kale-caesar-salad
+ok  Nora Cooks: 1 cup cashews, 3 tbsp lemon, 2 tbsp nutritional yeast, 1 tsp Dijon, 1 tbsp caper brine, 2 small garlic, chickpeas roasted at 425°F 20-30 min with 1 tbsp oil and garlic powder, 2 bunches kale for 4; Minimalist Baker: 1 cup cashews, 6 tbsp lemon, 4 tsp capers, 1 tsp Dijon, 2 bunches kale for 6. Ours (1/2 cup cashews, 1 lemon, 1 tbsp capers, 2 tbsp nutritional yeast, 1 bunch kale, chickpeas at 200°C 25 min with 1 tbsp oil) agrees per bunch of kale.
+# katsu-sando
+src Just One Cookbook | https://www.justonecookbook.com/wprm_print/katsu-sando
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/katsu-sando-11126348.amp
+ok  Just One Cookbook (2 sandwiches): 2 chops (about 1/2 inch), 2 tbsp flour, 1 egg, 1 cup panko, 4 slices bread, 4 tbsp tonkatsu sauce; Food Network (4 sandwiches): 4 cutlets under 1/2 inch, 1/2 cup flour, 1 egg, 1 1/2 cups panko, 8 slices bread, 1/2 cup tonkatsu sauce, shallow fry about 3 + 1-2 minutes. Ours coats and fries the same way; 1.5 cm thick and 170°C match.
+fix Pork loin chops 2 -> 4, bread slices 4 -> 8, tonkatsu sauce 1/4 cup -> 1/2 cup: ours said serves 4 but had only 2 chops and 4 slices (2 sandwiches); Food Network uses 4 cutlets, 8 slices and 1/2 cup sauce for 4 sandwiches, and our 1 1/2 cups panko and 1 egg already fit 4
+fix Fry step: broken placeholder "{pork}" replaced with "the centre reaches 71°C (160°F)": pork must reach 71°C (Food Network's pink-in-the-middle tip is not used)
+# kaya-toast-with-soft-eggs
+src Caroline's Cooking | https://www.carolinescooking.com/wprm_print/kaya-toast
+src Food Network (Susan Feniger) | https://www.foodnetwork.com/recipes/susan-fenigers-kaya-toast-recipe-1926064.amp
+ok  Caroline's Cooking: 2 slices bread, 2 tbsp kaya, 1/2 tbsp cold butter, 2 eggs, 1 tsp dark soy, pinch white pepper per person; Food Network: 2 tbsp jam and 1 1/2 tbsp shaved butter per sandwich, 1 egg with 1 tsp soy and a dash of white pepper. Ours (4 slices, 1/4 cup kaya, 2 tbsp butter, 4 eggs, 1 tsp soy, pinch of pepper for 2) agrees.
+fix Soft eggs step: 7 minutes steeped (very soft) -> simmered 9 minutes until whites and yolks are fully set, timer 7 -> 9: Caroline's steeps 7 minutes and Food Network boils 6 minutes for runny yolks, but our rules do not allow undercooked eggs
+# kerala-beef-fry
+src Happy and Harried | https://happyandharried.com/2018/01/24/beef-ularthiyathu-kerala-beef-fry
+src Nish Kitchen | https://nishkitchen.com/wprm_print/kerala-beef-fry
+ok  Happy and Harried: 1 lb beef, 3 tbsp coconut oil, 2 tsp chili, 1 tsp coriander, 1/4 tsp turmeric, coconut slivers, pressure cook until tender, then fry about 15 minutes until dry and dark; Nish Kitchen (serves 4): 1 kg beef, 3 tbsp coriander, 3 tbsp garam masala, 1/2 cup coconut slices, 1 tsp black pepper, pressure cooked then dried and fried. Ours (700 g beef, 2 tsp chili, 1 tbsp coriander, 2 tsp garam masala, 2 tsp pepper, 1/2 cup coconut, 3 tbsp oil) is in the same range.
+fix Pressure cook step: added "well above the 63°C (145°F) minimum": ours gave no beef temperature (tender stewed beef is far above it)
+# keto-beef-and-broccoli
+src Wholesome Yum | https://www.wholesomeyum.com/easy-paleo-keto-beef-and-broccoli-stir-fry
+src The Big Man's World | https://thebigmansworld.com/copycat-panda-express-broccoli-beef/
+ok  Wholesome Yum (serves 4): 1 lb flank steak, 4 cups broccoli, 1/3 cup coconut aminos, 2 cloves garlic, broccoli covered 8-12 min; Big Man's World (serves 8): 2 lb flank, 4 cups broccoli, 1/2 cup soy or aminos, 2 tbsp garlic, sear 5 min. Ours (600 g flank, 2 heads broccoli, 1/3 cup coconut aminos, 4 cloves garlic, xanthan gum to thicken) agrees.
+fix Beef step: added "until browned and cooked through (at least 63°C/145°F)": ours had no beef doneness
+# keto-breakfast-casserole
+src Wholesome Yum | https://www.wholesomeyum.com/recipes/low-carb-breakfast-casserole-with-sausage-cheese-gluten-free/
+src The Big Man's World | https://thebigmansworld.com/keto-breakfast-casserole/
+ok  Wholesome Yum (serves 8): 1 lb sausage, 12 eggs, 1/2 cup heavy cream, 2 cups cheddar, 9x13 dish, 375°F 30 min; Big Man's World (serves 6): 10 eggs and whites, 1 cup cottage cheese, 1 1/2 cups cheese, 9x13, 350°F 35-40 min. Ours (450 g sausage, 12 eggs, 1/2 cup cream, 200 g cheddar, 180°C, 35 min) matches Wholesome Yum.
+fix Bake step: added "the centre reaches 74°C (165°F)": egg dishes must be set to 74°C and ours only said "set in the middle"
+# keto-chicken-marsala
+src All Day I Dream About Food | https://alldayidreamaboutfood.com/wprm_print/keto-chicken-marsala-recipe
+src Leite's Culinaria | https://leitesculinaria.com/print/low-carb-chicken-marsala
+ok  All Day I Dream About Food (serves 6): 2 lb chicken, 8 oz mushrooms, 1/2 cup Marsala, 1/3 cup broth, 1/2 cup cream; Leite's (serves 2): 8 oz chicken, 4 oz mushrooms, 1/4 cup Marsala, 1/2 cup broth, sear to 165°F (74°C). Ours (2 breasts as 4 cutlets, 250 g mushrooms, 1/2 cup broth, 1/2 cup cream, 74°C) agrees apart from the wine.
+fix Marsala wine 1/3 cup -> Chicken broth 1/3 cup + Red wine vinegar 1 tsp, Sauce step and Finish note reworded: both sources use 1/4-1/2 cup Marsala, but no alcohol is allowed; red wine is replaced by broth with 1 tbsp red wine vinegar per cup
+# keto-gumbo
+src Wholesome Yum | https://www.wholesomeyum.com/keto-gumbo/comment-page-1/
+src Low Carb Yum | https://lowcarbyum.com/keto-gumbo
+ok  Wholesome Yum (serves 10): 12 oz andouille, 12 oz shrimp, 12 oz okra, 8 cups broth, 14.5 oz tomatoes, 2 tbsp Cajun, simmer 30 min then shrimp 5 min; Low Carb Yum (serves 6): 1 lb shrimp, 10 oz okra, 4 cups broth, 1 cup tomatoes, 1 tbsp Cajun, simmer 20 min, shrimp 5 min, xanthan gum to thicken. Ours (300 g sausage, 500 g chicken, 300 g shrimp, 200 g okra, 1 l broth, 398 ml tomatoes, 1 tbsp Cajun, 30 min, shrimp to pink) matches Low Carb Yum per serving.

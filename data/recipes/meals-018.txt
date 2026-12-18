@@ -90,7 +90,7 @@ Frozen peas | 2 cup | F
 Cranberry sauce | 1/2 cup | P
 Salt and pepper | taste | S
 - Gravy | 8 | Melt the butter, whisk in the flour and cook until light brown. Whisk in the broth and sage and simmer until thick. Season.
-- Warm | 3 | Warm the turkey in a little of the gravy. Cook the peas.
+- Warm | 3 | Warm the turkey in a little of the gravy until steaming hot, at least 74°C (165°F). Cook the peas.
 - Serve | | Lay two slices of bread on each plate, pile on the turkey and smother with gravy. Serve with peas and cranberry sauce.
 
 # diner-style-hot-chicken-sandwich | 4 | Easy
@@ -178,12 +178,12 @@ Salt | taste | S
 # inari-sushi | 4 | Easy
 Seasoned inari tofu pouches (aburaage) | 12 | P
 Sushi rice | 1 1/2 cup | P
-Rice vinegar | 2 tbsp | P
-Sugar | 1 tbsp | P
+Rice vinegar | 4 tbsp | P
+Sugar | 2 tbsp | P
 Sesame seeds | 1 tbsp | P
 Pickled ginger | 2 tbsp | P
 Green onions | 2 | V
-Salt | pinch | S
+Salt | 1 tsp | S
 - Rice | 20 | Cook the rice and fold in the vinegar, sugar, salt, sesame seeds and chopped pickled ginger. Cool to room temperature.
 - Fill | | Gently squeeze excess liquid from the pouches, open them and stuff with rice.
 - Serve | | Top with sliced green onions.
@@ -617,18 +617,18 @@ Salt | taste | S
 - Wrap | | Warm the naan and fill with lettuce, chicken, sliced onion and cucumber and mint sauce.
 
 # katsu-sando | 4 | Medium
-Boneless pork loin chops | 2 | M
+Boneless pork loin chops | 4 | M
 All-purpose flour | 1/4 cup | P
 Egg | 1 | D
 Panko breadcrumbs | 1 1/2 cup | P
-Tonkatsu sauce | 1/4 cup | P
+Tonkatsu sauce | 1/2 cup | P
 Japanese mayonnaise | 3 tbsp | P
-Thick soft white bread slices | 4 | B
+Thick soft white bread slices | 8 | B
 Napa or green cabbage, finely shredded | 1 cup | V
 Vegetable oil for frying | 2 cup | S
 Salt and pepper | taste | S
 - Bread | | Pound the chops to an even 1.5 cm thickness, season, then coat in flour, egg and panko.
-- Fry | 8 | Shallow-fry at 170°C (340°F) until golden and {pork} inside. Drain and rest.
+- Fry | 8 | Shallow-fry at 170°C (340°F) until golden and the centre reaches 71°C (160°F). Drain and rest.
 - Build | | Spread the bread with mayo. Brush the katsu on both sides with tonkatsu sauce and sandwich with the cabbage.
 - Cut | | Press gently, cut off the crusts and cut in half.
 
@@ -640,10 +640,10 @@ Milk | 1 tsp | D
 Soft white bread slices (milk bread) | 4 | B
 Butter | 1 tbsp | D
 Salt and white pepper | taste | S
-- Eggs | 10 | Boil 4 eggs for 10 minutes and one for 6 1/2 minutes. Cool all in ice water and peel.
-- Filling | | Mash the hard-boiled eggs finely and mix with the mayo, sugar, milk, salt and white pepper.
-- Build | | Butter the bread, spread with the egg salad and set the soft egg, halved, in the middle so it shows when cut.
-- Cut | | Cut off the crusts and slice through the middle of the soft egg.
+- Eggs | 10 | Boil all 5 eggs for 10 minutes so the yolks are fully set. Cool in ice water and peel.
+- Filling | | Mash 4 of the hard-boiled eggs finely and mix with the mayo, sugar, milk, salt and white pepper.
+- Build | | Butter the bread, spread with the egg salad and set the whole egg, halved, in the middle so it shows when cut.
+- Cut | | Cut off the crusts and slice through the middle of the whole egg.
 
 # bacon-ranch-pasta-salad | 6 | Easy
 Rotini | 400 g | P

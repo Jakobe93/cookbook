@@ -219,7 +219,8 @@ Chicken breasts | 2 | M
 Cremini mushrooms | 250 g | V
 Shallot | 1 | V
 Garlic | 2 cloves | V
-Marsala wine | 1/3 cup | P
+Chicken broth (extra, for the sauce) | 1/3 cup | P
+Red wine vinegar | 1 tsp | P
 Chicken broth | 1/2 cup | P
 Heavy cream | 1/2 cup | D
 Butter | 2 tbsp | D
@@ -228,8 +229,8 @@ Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
 - Cutlets | 6 | Halve the breasts horizontally and pound thin. Season and sear in the oil until golden and cooked through (74°C). Set aside.
 - Mushrooms | 6 | Brown the mushrooms in the butter, then add the shallot and garlic.
-- Sauce | 6 | Add the Marsala and reduce, then the broth and cream and simmer until thick.
-- Finish | | Return the chicken and top with parsley. (A splash of Marsala adds a little sugar; skip it for strict keto.)
+- Sauce | 6 | Add the extra 1/3 cup broth and the red wine vinegar and reduce by about half, then the 1/2 cup broth and the cream and simmer until thick.
+- Finish | | Return the chicken and top with parsley.
 
 # parmesan-crusted-pork-chops | 4 | Easy
 Boneless pork chops | 4 | M

@@ -403,7 +403,7 @@ cheese-shell-chicken-enchiladas | Cheese shells: 1 | Filling: 2,3,5 | To bake: 4
 grilled-salmon-with-avocado-salsa | Salmon: 1,2,3,10,11 | Avocado salsa: 4-9
 meatza-meat-crust-pizza | Meat crust: 1-5,11 | Toppings: 6-10
 cabbage-rolls-with-cauliflower-rice | Cabbage rolls: 1-9,12 | Sauce: 10,11
-keto-chicken-marsala | Chicken: 1,10,11 | Marsala sauce: 2-8 | To finish: 9
+keto-chicken-marsala | Chicken: 1,11,12 | Marsala sauce: 2-9 | To finish: 10
 caprese-stuffed-chicken | Chicken: 1,6-9 | Filling: 2,3,4 | To finish: 5
 vegan-enchiladas-verdes | Filling: 2-6,12,13 | Cashew crema: 8,9 | Enchiladas: 1,7 | To serve: 10,11
 chickpea-pot-pie | Filling: 1-12,14 | Topping: 13

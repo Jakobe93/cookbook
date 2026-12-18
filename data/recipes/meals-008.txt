@@ -127,7 +127,7 @@ Ground cloves | 1/4 tsp | P
 Ground cinnamon | 1/4 tsp | P
 Water | 1 cup | S
 - Score | | Heat the oven to 160°C (325°F). Score the ham in a diamond pattern about 1 cm deep and set in a roasting pan with the water.
-- Warm | 100 | Cover with foil and bake until the centre reaches 50°C.
+- Warm | 120 | Cover with foil and bake until the centre reaches 50°C.
 - Glaze | 5 | Simmer the honey, sugar, mustard, orange zest and juice and spices until syrupy.
 - Glaze and finish | 30 | Raise the oven to 200°C (400°F). Brush the ham with glaze every 10 minutes, uncovered, until sticky and the centre reaches 60°C. Rest 15 minutes before carving.
 
@@ -487,7 +487,7 @@ Sesame seeds | 1 tbsp | P
 Vegetable oil | 2 tbsp | S
 - Noodles | 7 | Boil the noodles until soft and chewy, drain, cut into shorter lengths with scissors and toss with 1 tbsp sesame oil and 1 tbsp tamari.
 - Sauce | | Mix the rest of the tamari with the sugar, garlic and the rest of the sesame oil. Toss the beef in 2 tbsp of it.
-- Cook separately | 10 | Stir-fry each vegetable briefly in a little oil, one after another, then the beef, setting each aside. Make a thin omelette from the eggs and slice it.
+- Cook separately | 10 | Stir-fry each vegetable briefly in a little oil, one after another, then the beef until cooked through with no pink left (at least 63°C/145°F), setting each aside. Make a thin omelette from the eggs, cooked until fully set, and slice it.
 - Toss | | Toss everything with the noodles and the rest of the sauce. Top with sesame seeds. Good warm or at room temperature.
 
 # chicken-yakisoba | 4 | Easy

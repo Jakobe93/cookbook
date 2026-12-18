@@ -180,7 +180,7 @@ Curry leaves | 20 | V
 Coconut slivers or unsweetened flakes | 1/2 cup | P
 Coconut oil | 3 tbsp | S
 Salt | taste | S
-- Pressure cook | 30 | Toss the beef with the turmeric, chili, coriander, half the garam masala and salt and pressure cook (or simmer, covered, with 1/2 cup water for an hour) until tender.
+- Pressure cook | 30 | Toss the beef with the turmeric, chili, coriander, half the garam masala and salt and pressure cook (or simmer, covered, with 1/2 cup water for an hour) until tender, well above the 63°C (145°F) minimum.
 - Fry | 10 | Fry the coconut slivers in the coconut oil until golden, then the sliced onions, garlic, ginger, chilies and curry leaves until browned.
 - Roast | 15 | Add the beef and any liquid and fry, stirring, until dark, dry and crisp at the edges. Finish with the pepper and the rest of the garam masala.
 
@@ -315,7 +315,7 @@ Tomato paste | 1/4 cup | P
 Curry powder | 1 tsp | P
 Dried thyme | 1 tsp | P
 Bay leaves | 2 | P
-Chicken broth | 3 cup | P
+Chicken broth | 2 1/2 cup | P
 Vegetable oil | 1/3 cup | S
 Salt | taste | S
 - Chicken | 25 | Season the chicken with curry powder, thyme and salt and roast at 220°C (425°F) until browned. The chicken is done at 74°C, with no pink left.
@@ -732,7 +732,7 @@ Cornstarch | 2 tbsp | P
 Vegetable oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Sear | 10 | Season the roast and sear on all sides in the oil on sauté. Set aside. Cook the onion and garlic, then the tomato paste. Add the broth and scrape the bottom.
-- Pressure cook | 60 | Return the roast with the Worcestershire and thyme, seal and cook on high for 60 minutes. Release naturally for 15.
+- Pressure cook | 60 | Return the roast with the Worcestershire and thyme, seal and cook on high for 60 minutes. Release naturally for 15. The beef is done when it shreds easily with a fork (about 90°C/195°F, well above the 63°C minimum).
 - Vegetables | 5 | Add the chunked potatoes and carrots, seal and cook 5 minutes more. Quick release.
 - Gravy | 3 | Lift everything out and thicken the juices on sauté with the cornstarch mixed in a little water. Keeps 4 days.
 
@@ -804,4 +804,4 @@ Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Sauté | 5 | On sauté, cook the onion, carrots and celery in the oil, then the garlic and spices.
 - Pressure cook | 15 | Add the rinsed lentils, tomatoes and broth, seal and cook on high for 15 minutes. Release naturally for 10.
-- Finish | 3 | Stir in the kale on sauté until wilted. Add lemon juice and season. Keeps 5 days, freezes well.
+- Finish | 3 | Stir in the kale on sauté until wilted. Add lemon juice and season. Keeps 4 days, freezes well.

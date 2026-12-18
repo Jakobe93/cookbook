@@ -55,14 +55,14 @@ Silken tofu | 150 g | P
 Wakame seaweed, dried | 1 tbsp | P
 Green onions | 2 | V
 Eggs | 2 | D
-Soy sauce | 1 tbsp | P
+Soy sauce | 1 tsp | P
 Sugar | 1 tsp | P
 Japanese pickles | 1/4 cup | P
 Salt | taste | S
 - Rice | 20 | Cook the rice with 1 1/4 cups water, covered, on low until tender.
-- Salmon | 10 | Salt the salmon and broil or pan-fry until the skin is crisp and it flakes.
+- Salmon | 10 | Salt the salmon and broil or pan-fry until the skin is crisp and it flakes and reaches 70°C (158°F).
 - Miso soup | 4 | Warm the dashi, add the soaked wakame and cubed tofu, then whisk in the miso off the heat. Add green onions.
-- Rolled egg | 4 | Beat the eggs with the soy sauce and sugar and cook in thin layers in a small pan, rolling each layer up. Slice.
+- Rolled egg | 4 | Beat the eggs with the soy sauce and sugar and cook in thin layers in a small pan, rolling each layer up, until the egg is fully set (74°C/165°F). Slice.
 - Serve | | Serve everything in small bowls with the pickles.
 
 # tamagoyaki-on-rice | 2 | Medium
@@ -234,9 +234,9 @@ Salt and pepper | taste | S
 
 # irish-boxty-with-eggs | 4 | Medium
 Russet potatoes | 4 | V
-All-purpose flour | 1/2 cup | P
-Baking powder | 1/2 tsp | P
-Buttermilk | 1/2 cup | D
+All-purpose flour | 1 1/4 cup | P
+Baking powder | 1 tsp | P
+Buttermilk | 3/4 cup | D
 Green onions | 3 | V
 Eggs | 4 | D
 Butter | 3 tbsp | D
@@ -245,7 +245,7 @@ Salt and pepper | taste | S
 - Potatoes | 20 | Boil 2 potatoes until tender and mash. Grate the other 2 raw and squeeze dry in a towel.
 - Batter | | Mix the mashed and grated potatoes with the flour, baking powder, buttermilk, green onions, salt and pepper.
 - Fry | 15 | Fry spoonfuls in butter over medium until deep golden and cooked through, about 4 minutes a side.
-- Eggs | 3 | Fry the eggs and serve on the boxty with sour cream.
+- Eggs | 4 | Fry the eggs, covering the pan for the last minute, until the whites are firm and the yolks are set (74°C/165°F), and serve on the boxty with sour cream.
 
 # croissant-breakfast-sandwiches | 4 | Easy
 Butter croissants | 4 | B
@@ -491,7 +491,7 @@ Salt and pepper | taste | S
 - Sausage | 10 | Heat the oven to 180°C (350°F). Brown the sausage with the onion and pepper. Wilt in the spinach. Make sure no pink is left in the sausage (71°C).
 - Layer | | Spread in a greased 23 x 33 cm (9 x 13 in) dish and top with most of the cheese.
 - Custard | | Whisk the eggs, cream, mustard, salt and pepper and pour over. Sprinkle with the rest of the cheese.
-- Bake | 35 | Bake until set in the middle. Keeps 4 days.
+- Bake | 35 | Bake until set in the middle and the centre reaches 74°C (165°F). Keeps 4 days.
 
 # smoked-salmon-scrambled-eggs | 2 | Easy
 Eggs | 5 | D
