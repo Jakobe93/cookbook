@@ -418,7 +418,7 @@ Salt | taste | S
 - Base | 5 | Cook the onion, pepper and garlic in the oil until soft.
 - Beans | 3 | Add the beans with a little of their liquid and simmer until slightly reduced.
 - Rice | 5 | Add the rice and sauce and stir-fry until the rice is evenly coloured and hot. Stir in the cilantro.
-- Eggs | 3 | Fry the eggs and serve on top with sour cream.
+- Eggs | 3 | Fry the eggs until the whites and yolks are set and serve on top with sour cream.
 
 # kaya-toast-with-soft-eggs | 2 | Easy
 White sandwich bread slices | 4 | B

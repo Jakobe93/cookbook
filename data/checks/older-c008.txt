@@ -1,0 +1,202 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# fish-tacos-with-lime-crema
+src Ahead of Thyme | https://www.aheadofthyme.com/2016/08/easy-fish-tacos-lime-crema/
+src Natasha's Kitchen | https://natashaskitchen.com/2017/08/02/fish-tacos-recipe/
+ok  Ahead of Thyme uses 450 g white fish for 8 tacos (4 servings), 1/4 cup sour cream plus 3 tbsp mayo and 1 tbsp lime juice for the crema, 2 cups cabbage slaw; Natasha's uses 1 1/2 lb fish for 24 tacos and 1/2 cup sour cream with 2 tbsp lime juice. Ours (600 g fish, 8 tortillas, 1/2 cup sour cream, 2 cups cabbage, lime in crema and slaw) is in range, with milder spicing.
+fix Fish step: added "and reaches 70°C (158°F)": ours only said "until it flakes" and fish must be cooked to 70°C (Ahead of Thyme bakes 9-10 min at 425°F until it flakes, Natasha's 20-25 min at 375°F)
+# five-spice-pork-tenderloin
+src Taste Asian Food | https://tasteasianfood.com/roast-pork-tenderloin-recipe/
+src Chatelaine | https://chatelaine.com/recipe/stovetop-cooking-method/five-spice-rubbed-pork/
+ok  Taste Asian Food roasts 450 g tenderloin (serves 4) with a 2 to 12 hour rub, then rests and sears; Chatelaine's oven version roasts a whole tenderloin at 190°C for 30 to 35 min. Ours sears then roasts 600 g at 200°C with the pork temperature token (71°C safe setting), rice 1 cup to 1 1/2 cups water, which is in range.
+fix Chinese five-spice 2 tsp -> 1 tbsp: both sources use 1 tbsp five-spice for one tenderloin (about 450 to 500 g); ours was about half as much for 600 g
+fix Marinate step now says to marinate in the fridge: ours did not say where the 15 minutes happen, and Taste Asian Food marinates 2 hours to half a day; raw pork must be marinated cold
+# fluffy-buttermilk-pancakes
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/buttermilk-pancakes-recipe/
+src Brown Eyed Baker | https://www.browneyedbaker.com/best-buttermilk-pancakes
+ok  Sally's uses 2 1/4 cups flour, 2 cups buttermilk, 2 eggs, 1 1/4 tsp baking powder + 1/2 tsp soda, 6 tbsp butter (14-16 pancakes); Brown Eyed Baker 2 cups flour, 2 1/4 cups buttermilk, 2 eggs, 1 1/2 tsp each baking powder and soda, 3 tbsp butter (16 pancakes). Ours (2 cups flour, 2 cups buttermilk, 2 eggs, 2 tsp baking powder + 1/2 tsp soda, 3 tbsp butter) agrees.
+ok  Both rest the batter, leave lumps, and cook 2 to 4 minutes a side on medium to medium-low until bubbles form; ours matches.
+# food-court-teriyaki-chicken
+src The Woks of Life | https://thewoksoflife.com/mall-chicken-teriyaki/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/chicken-teriyaki.html
+ok  Woks of Life (serves 6) uses 900 g chicken thighs, 3 1/2 tbsp each soy and mirin, 2 tbsp brown sugar, 1 tsp ginger, 1 tbsp cornstarch; Once Upon a Chef (serves 8) 3 lb thighs, 1 cup soy, 3/4 cup sugar, 2 tbsp mirin, 1 tbsp cornstarch. Ours (800 g, 1/2 cup soy, 1/3 cup sugar, 2 tbsp mirin, 1 tbsp cornstarch) is in range.
+fix Chicken step: added 74°C (165°F) doneness: ours said only "cooked through"; chicken must reach 74°C
+# freezer-breakfast-burritos
+src Spend With Pennies | https://www.spendwithpennies.com/breakfast-burrito-freezer-friendly/
+src Taste of Home | https://www.tasteofhome.com/recipes/make-ahead-breakfast-burritos/
+ok  Spend With Pennies makes 8 burritos from 1 lb sausage, 3 cups hash browns, 10 eggs, 1 cup salsa, 2 cups cheddar in 12-inch tortillas; Taste of Home makes 12 from 1 lb sausage, 1 1/2 cups hash browns, 4 eggs. Ours (10 burritos, 450 g sausage, 600 g hash browns, 12 eggs, 250 g cheddar, 1/2 cup salsa) is in range; both cool the filling before rolling as ours does.
+fix Reheat step: microwave 2 to 3 min -> 3 to 4 min from frozen, and added "until 74°C (165°F) in the centre": Spend With Pennies microwaves 4 min from frozen, Taste of Home heats to 165°F
+# freezer-breakfast-sandwiches
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/freezer-breakfast-sandwiches/
+src Belly Full | https://bellyfull.net/?p=70237
+ok  Tastes Better From Scratch uses 12 eggs and 2 tbsp milk in a 9 x 13 pan at 325°F for 18 to 22 min for 12 sandwiches; Belly Full 16 eggs and 1/4 cup milk on a half sheet at 350°F 18 to 22 min. Ours (1 egg per sandwich, 1/4 cup milk for 8 eggs, 180°C) has the same one-egg-square-per-muffin ratio and a normal bake.
+ok  Both freeze up to 1 to 3 months wrapped individually and reheat in a paper towel in the microwave; ours agrees.
+fix Bacon step: ours said "sear the bacon until browned", but peameal bacon is raw pork, so added "until browned and 71°C (160°F) inside" (ham slices only need heating through)
+# freezer-cabbage-rolls
+src Budget Bytes | https://www.budgetbytes.com/cabbage-rolls/
+src Natasha's Kitchen | https://natashaskitchen.com/2016/01/11/stuffed-cabbage-rolls/
+ok  Budget Bytes (8 servings) uses 2 lb beef and pork to 1 cup uncooked rice, 28 oz tomato sauce plus 4 cups broth, covered 425°F for 90 min; Natasha's 2 lb meat to 2 cups uncooked rice, 450°F then 350°F for 1 hour. Ours (750 g meat, 3/4 cup rice, 680 ml sauce plus a 796 ml can of tomatoes, 180°C for 90 min covered, 71°C check) agrees on ratios and time.
+# freezer-chicken-enchiladas
+src Damn Delicious | https://damndelicious.net/2017/08/27/freezer-chicken-enchiladas/print/
+src I Heart Naptime | https://www.iheartnaptime.net/cream-cheese-chicken-enchiladas/
+ok  Damn Delicious uses 2 cups chicken, 2 1/2 cups sauce, 1 1/2 cups cheddar for 12 tortillas, bakes 375°F and from frozen covered 30 min then uncovered 5 to 10 min (small pans); I Heart Naptime 2 1/2 cups chicken, 8 oz cream cheese, 1 cup Jack, 8 tortillas at 350°F. Ours is 700 g chicken, 16 tortillas, 2 x 540 ml sauce, 300 g Jack at 190°C, with longer frozen times for big pans, which fits.
+fix Cream cheese 125 g -> 250 g: I Heart Naptime uses 8 oz (225 g) cream cheese for 2 1/2 cups chicken and Damn Delicious 1/2 cup sour cream for 2 cups, so 700 g chicken needs about 250 g
+fix Bake step: added "and 74°C (165°F) in the centre": reheated chicken from frozen should reach 74°C
+# freezer-lasagna
+src I Heart Eating | https://www.ihearteating.com/freezer-lasagna-recipe/
+src Alyona's Cooking | https://www.alyonascooking.com/freezer-lasagna-recipe/
+ok  I Heart Eating (10 servings, 9 x 13) uses 1 lb beef, 12 no-boil noodles, 1 3/4 cups ricotta, 5 cups mozzarella, 2 eggs, bakes from frozen at 375°F covered 1 hr 15 then uncovered 30 min; Alyona's 2 lb beef, 30 oz ricotta, 18 noodles for two pans, 350°F about 1 hour. Ours (700 g beef, 1 l marinara, 475 g ricotta, 400 g mozzarella, 1 egg, 12 noodles) is in range; 90 min covered plus 15 uncovered at 190°C matches.
+fix Bake step: uncovered "for 15" -> "for 15 to 30 minutes, until bubbling and 74°C (165°F) in the centre": I Heart Eating uncovers for about 30 min and ours had no doneness check for the frozen bake
+# freezer-meatballs-batch-of-60
+src Savor the Best | https://savorthebest.com/homemade-frozen-meatballs/
+src Rachel Cooks | https://www.rachelcooks.com/homemade-meatballs
+ok  Savor the Best uses 5 lb beef and pork with 3 3/4 cups crumbs, 1 1/2 cups milk, 4 eggs, 1 1/2 cups Parmesan (450°F, 25 to 30 min, 165°F); Rachel Cooks 2 lb meat with 1 cup crumbs, 3/4 cup milk, 2 eggs, 1/2 cup Parmesan for 40 balls of 2 tbsp (425°F, 15 to 18 min, 165°F). Ours matches on Parmesan (80 g), 2 tbsp balls, 200°C oven and the 71°C check.
+fix Breadcrumbs 1 cup -> 1 1/2 cup, Milk 1/2 cup -> 1 cup, Eggs 2 -> 3: scaled to our 1.45 kg meat, Rachel Cooks needs about 1 1/2 cups crumbs, 1 cup milk and 3 eggs and Savor the Best more; ours was too dry and dense
+# freezer-pancakes
+src Food Fanatic | https://foodfanatic.com/2016/08/how-to-freeze-pancakes/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/best-pancake-recipe.html/comment-page-1
+ok  Once Upon a Chef (serves 4) uses 2 cups flour, 4 tsp baking powder, 1/4 cup sugar, 2 eggs, 1 1/2 cups milk, 4 tbsp butter, 1/4 cup per pancake; Food Fanatic 1 cup flour, 2 tsp baking powder + 1/2 tsp soda, 1 cup milk, 1 egg, 1 tbsp butter for 16 small pancakes. Ours (2 cups flour, 4 tsp baking powder, 1 3/4 cups milk, 2 eggs, 1/4 cup butter) agrees.
+ok  Both cool the pancakes, freeze in a single layer or with paper between, and reheat from frozen (microwave 30 to 60 seconds, or oven 190°C for 8 to 10 min); ours agrees.
+# freezer-pizza-pockets
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/homemade-pizza-pockets-recipe
+src Rachel Cooks | https://www.rachelcooks.com/homemade-hot-pockets-pepperoni-pizza
+ok  King Arthur makes 12 pockets from about 680 g dough (57 g each) with 2 tbsp mozzarella, 2 tsp sauce and 1 tbsp pepperoni each, baked at 400°F for 20 to 25 min; Rachel Cooks 8 pockets from 16 oz dough, 400°F for 15 to 18 min, reheats baked pockets at 350°F for about 20 min or microwave 1:20. Ours (90 g dough each, 30 g cheese, 1 cup sauce for 10, 150 g pepperoni) has proportional filling.
+fix Bake time 18 -> 22 minutes ("20 to 25"): our pockets use 90 g dough, bigger than King Arthur's 57 g, which already needs 20 to 25 min at 400°F
+fix Reheat from frozen 15 -> 20 minutes at 190°C: Rachel Cooks reheats baked frozen pockets about 20 min at 350°F, microwave about 1 1/2 min is fine
+# freezer-stuffed-peppers
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/stuffed-peppers.html
+src Well Plated | https://www.wellplated.com/stuffed-peppers/
+ok  Well Plated uses 1 lb beef, 1 cup cooked rice, one 15 oz can tomatoes for 4 peppers (8 halves), 375°F for 30 to 35 min; Once Upon a Chef 1 lb beef, 1 cup rice, 8 oz tomato sauce for 3 peppers (6 halves), 425°F. Ours (700 g beef, 2 cups rice, 796 ml tomatoes for 8 whole peppers) gives about the same filling per pepper; the 71°C check on the beef is kept.
+fix Freeze or bake step: added "until 74°C (165°F) in the centre" to the frozen bake: both sources only reheat cooked filling until hot, and ours bakes it from frozen
+# freezer-waffles
+src Smitten Kitchen | https://smittenkitchen.com/2023/03/easy-freezer-waffles/
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/wprm_print/homemade-freezer-waffles-recipe
+ok  Smitten Kitchen uses 2 cups flour, 4 tsp baking powder, 2 tbsp sugar, 2 cups milk plus yogurt, 3 eggs, 4 tbsp butter; Tastes Better From Scratch 1 1/2 cups flour + 1/4 cup cornstarch, 2 1/4 tsp baking powder, 1 1/8 cups milk, 6 tbsp oil, 2 eggs. Ours (2 cups flour, 1 tbsp baking powder, 1 3/4 cups milk, 2 eggs, 1/3 cup butter) is in range.
+ok  Both cool the waffles on a rack, freeze, and toast from frozen (or 350 to 400°F oven); ours agrees.
+# french-bread-pizza
+src The Cozy Cook | https://thecozycook.com/french-bread-pizza-recipe/
+src Spicy Southern Kitchen | https://spicysouthernkitchen.com/pepperoni-french-bread-pizza/
+ok  Cozy Cook (4 pizzas, 1 lb loaf) uses 1 1/2 cups sauce, 2 1/2 cups mozzarella, 25 pepperoni slices at 425°F, bread 6 to 7 min then 10 to 13 min; Spicy Southern 1 cup sauce, 2 cups mozzarella, 2 oz pepperoni at 450°F, bread 5 min then 12 to 15. Ours matches on cheese (250 g), pepperoni, 220°C oven and the two-stage bake.
+fix Pizza sauce 3/4 cup -> 1 cup: both sources use 1 to 1 1/2 cups for one loaf
+fix Butter 2 tbsp -> 4 tbsp and garlic 1 clove -> 2 cloves: both sources brush with 6 to 8 tbsp butter/oil and 1 1/2 tsp garlic powder to 3 cloves
+fix Toast 3 -> 5 minutes: both sources pre-bake the bread 5 to 7 minutes before topping
+# french-onion-soup
+src A Couple Cooks | https://www.acouplecooks.com/vegetarian-french-onion-soup/
+src Sunglow Kitchen | https://www.sunglowkitchen.com/wprm_print/flavorful-french-onion-soup-without-wine
+ok  A Couple Cooks (serves 6) uses 3 lb onions, 40 to 45 min caramelizing, flour 1 tbsp, about 9 cups liquid, then broils 1 to 3 min; Sunglow Kitchen (serves 4) 3 lb onions, 45 to 50 min, 2 tbsp flour, 6 cups broth, 30 min simmer, broil about 1 min. Ours (1 kg onions, 50 min, 1 tbsp flour, 1.25 l broth, broil 4 min) agrees on method.
+fix Dry white wine 1/2 cup removed: replaced with 1/2 cup broth plus 1 tsp white wine vinegar for deglazing (no alcohol). A Couple Cooks deglazes with sherry or wine, Sunglow Kitchen uses broth and finishes with vinegar and no wine
+# fried-cabbage-with-bacon
+src Well Plated | https://www.wellplated.com/fried-cabbage/
+src Wholesome Yum | https://www.wholesomeyum.com/fried-cabbage/
+ok  Well Plated (serves 4) uses about 2 1/2 lb cabbage, 4 thick bacon strips, 1 onion, 1/2 tbsp cider vinegar or lemon, bacon cooked crisp first then cabbage 10 to 15 min; Wholesome Yum (serves 8) 1 large head, 8 slices bacon, 1 onion, 4 garlic cloves, cabbage 15 to 25 min. Ours (1 head, 250 g thick-cut bacon, 1 onion, 2 cloves, 1 tbsp vinegar, 15 min) is in range with a bit more bacon; the method order is the same.
+# fried-chicken-and-cornmeal-waffles
+src Garlic and Zest | https://www.garlicandzest.com/southern-style-chicken-and-waffles/
+src Damn Delicious | https://damndelicious.net/2023/05/19/honey-fried-chicken-and-waffles/
+ok  Garlic and Zest (serves 6) uses 1 cup flour, 1 cup cornmeal, 2 tsp baking powder, 2 cups buttermilk, 2 eggs, 4 tbsp butter in the waffles and fries at 350 to 375°F; Damn Delicious 2 cups flour, 1 2/3 cups buttermilk, 2 eggs, 1/4 cup butter, chicken fried at 360°F 4 to 5 min. Ours (1 cup flour + 1/2 cup cornmeal to 1 1/2 cups buttermilk, 2 eggs, 1/3 cup butter, 175°C oil, 80°C inside) agrees.
+fix Brine step now says to marinate in the fridge: ours said "30 minutes works" with no place, and Garlic and Zest marinates the chicken in the fridge at least 4 hours; raw chicken must be marinated cold
+# fried-fish-sandwiches
+src I Heart Naptime | https://www.iheartnaptime.net/fish-and-chips-recipe/
+src Taste of Home | https://www.tasteofhome.com/recipes/batter-fried-fish/print/
+ok  I Heart Naptime (serves 4) uses 1 1/2 lb white fish, 1 cup flour for the batter plus 1/2 cup to dredge, 1 tsp baking soda and 1 1/4 cups cold light beer or sparkling water, oil at 350 to 375°F, 2 min a side; Taste of Home 1/2 lb cod with a cornstarch and 1/3 cup club soda batter, 2 to 3 min a side until it flakes. Ours (600 g fish, 3/4 cup flour batter with 3/4 cup sparkling water, 180°C, 70°C check) agrees.
+fix Cold sparkling water or beer -> Cold sparkling water: no alcohol in recipes; both sources are happy with sparkling water or club soda
+# fried-rice-freezer-packs
+src Freezer Meals 101 | https://freezermeals101.com/chicken-fried-rice-freezer-meal/
+src Damn Delicious | https://damndelicious.net/2017/08/29/freezer-shrimp-fried-rice/
+ok  Freezer Meals 101 (serves 6) uses 4 cups cooked rice, 1 1/2 cups diced chicken, 4 tbsp soy sauce, vegetables; Damn Delicious (serves 6) about 4 1/2 cups cooked rice, 3 tbsp soy sauce, 1 tbsp sesame oil, freezes up to 3 months. Ours (6 cups rice, 400 g chicken, 1/3 cup soy, 1 tbsp sesame oil, 4 eggs, freezes 3 months, cooled on a sheet pan) is in range.
+fix Reheat step: added "until steaming hot and 74°C (165°F)": ours had no reheating temperature for chicken, egg and rice, and Damn Delicious reheats 5 to 7 minutes until warmed
+# ful-medames-fava-beans
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/ful-medames/
+src The Mediterranean Dish | https://www.themediterraneandish.com/foul-mudammas-recipe/
+ok  Feel Good Foodie (serves 4) uses 2 cans fava beans, 1 tsp cumin, 1/2 cup olive oil, 1/4 cup lemon juice, 4 garlic cloves, mashed while simmering; The Mediterranean Dish (serves 5) 2 cans fava, 1/2 to 1 tsp cumin, 2 garlic cloves, 1 lemon, 1 tomato, 1 cup parsley, oil drizzled on top. Ours (2 cans, 1 tsp cumin, 3 garlic, 2 lemons, 1/4 cup oil, tomato, onion, parsley, mash half) agrees.
+# full-english-breakfast
+src NHS Healthier Families | https://www.nhs.uk/healthier-families/recipes/healthier-full-english-breakfast
+src Food Network (Ree Drummond) | https://www.foodnetwork.com/recipes/ree-drummond/full-english-breakfast-9631116
+ok  NHS (serves 4) uses 4 back bacon rashers, 8 tomato halves, 250 g mushrooms, 420 g baked beans, 4 eggs; Food Network (serves 5) 5 sausages, 3 bacon slices, 8 mushrooms, 5 eggs, beans simmered 10 min. Ours (8 sausages, 8 bacon slices, 4 eggs, 250 g mushrooms, 398 ml beans, 2 tomatoes) matches the usual 2 sausages and 2 rashers each.
+fix Sausages and bacon: added 71°C (160°F): both are raw pork and our steps said only "cooked through" or nothing
+fix Eggs: now fry "until the whites and yolks are set": NHS cooks them until set, and runny yolks are not allowed in our recipes
+# gallo-pinto-with-eggs
+src Skinnytaste | https://www.skinnytaste.com/gallo-pinto/
+src The Cookful | https://thecookful.com/gallo-pinto
+ok  Skinnytaste (5 servings) uses 3 cups cooked rice, 2 cups black beans with 1/4 cup of their liquid, 1 tbsp Salsa Lizano, a little onion and pepper, 15 min total; The Cookful (6 servings) 2 cups dry rice, one 14 oz can of beans, 2 tbsp Lizano, fried eggs on top. Ours (3 cups rice, one 540 ml can, 2 tbsp sauce, 4 eggs) agrees.
+fix Eggs step: now "fry the eggs until the whites and yolks are set": The Cookful serves runny sunny-side-up eggs, which our recipes do not allow
+# garlic-butter-noodles-with-peas
+src Food52 | https://food52.com/recipes/78579-buttery-garlic-noodles-with-peas
+src The Kitchn | https://www.thekitchn.com/garlic-butter-pasta-267634
+ok  Food52 (2 to 3 servings) uses 1/2 packet (about 250 g) spaghetti, 3 tbsp butter, 2 tsp garlic powder, peas tossed into the butter; The Kitchn (6 servings) 1 lb pasta, 2 tbsp butter plus 1 tbsp oil, 3 garlic cloves, 1 cup peas, reserved pasta water, Parmesan. Ours (350 g, 4 tbsp butter, 4 cloves, 1 1/2 cups peas, 60 g Parmesan) is in range.
+# garlic-butter-pork-chops-with-green-beans
+src The Stay at Home Chef | https://thestayathomechef.com/skillet-garlic-butter-pork-chops
+src Diet Doctor | https://www.dietdoctor.com/recipes/pork-chops-green-beans-garlic-butter
+ok  Stay at Home Chef (2 chops) uses 1 lb green beans, 3 garlic cloves, 1/2 cup butter, sears 3 to 5 min a side to 145°F; Diet Doctor (4 servings) 650 g chops, 450 g green beans, about 195 g butter, 5 min a side. Ours (4 chops, 450 g beans, 4 tbsp butter, 5 cloves garlic, pork temperature token = 71°C safe) agrees, with less butter.
+# garlic-parmesan-chicken-cutlets
+src Savor the Best | https://savorthebest.com/wprm_print/parmesan-panko-crusted-chicken-cutlets
+src Spend With Pennies | https://www.spendwithpennies.com/crispy-chicken-cutlets/
+ok  Savor the Best (4 cutlets) uses 1/2 cup flour, 2 eggs, 1 1/4 cups panko, 1/2 cup Parmesan, 2 to 4 tbsp oil, 3 min a side; Spend With Pennies 1 1/4 cups panko, 1/4 cup Parmesan, 1 egg, 1/3 cup oil, 2 to 3 min a side. Ours (2 breasts halved, 1/3 cup flour, 2 eggs, 1 cup panko, 60 g Parmesan, 1/3 cup oil, 3 min a side) agrees.
+fix Fry step: "cooked through" -> "and 74°C (165°F) inside": Spend With Pennies cooks to 165°F and ours had no temperature
+# garlic-shrimp-with-saffron-rice
+src Spain on a Fork | https://spainonafork.com/spanish-saffron-rice-with-garlic-shrimp/
+src Aisle Prompt | https://aisleprompt.com/recipes/30-minute-spanish-garlic-shrimp-with-saffron-rice-91563
+ok  Aisle Prompt (serves 4) uses 1 lb shrimp, 1 cup rice to 2 cups water, 4 garlic cloves, 3 tbsp oil, 1 tsp smoked paprika, shrimp 2 to 3 min a side; Spain on a Fork (serves 2) 12 shrimp, 1 cup round rice to 3 cups broth, 6 garlic cloves, 1/2 tsp saffron. Ours (600 g shrimp, 1 1/2 cups rice to 750 ml broth, 8 cloves, 1 tsp paprika) agrees on ratios; rice 1:2 matches Aisle Prompt.
+fix Shrimp step: "cook until pink" -> "until pink and opaque, 2 to 3 minutes": Aisle Prompt calls shrimp done when pink and opaque, and shellfish needs that cue
+# gazpacho
+src A Couple Cooks | https://www.acouplecooks.com/gazpacho-recipe/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/gazpacho-andaluz.html/comment-page-1
+ok  A Couple Cooks (serves 4) uses 2 lb tomatoes, 1/2 cucumber, 1/2 red pepper, 1 garlic clove, 1/4 cup oil, 2 tbsp sherry vinegar; Once Upon a Chef (4 to 6) 1 1/2 lb tomatoes, 1 pepper, 1 cucumber, 1 clove, 1 tbsp sherry vinegar, 6 tbsp oil. Ours (1 kg tomatoes, 1/2 cucumber, 1 pepper, 1/4 onion, 1 clove, 2 tbsp vinegar, 1/3 cup oil) agrees; sherry vinegar is vinegar, not alcohol.
+fix Chill 60 -> 120 minutes: A Couple Cooks chills about 2 hours and Once Upon a Chef at least 4, so one hour is too short for warm tomatoes
+# general-tso-s-chicken
+src RecipeTin Eats | https://recipetineats.com/general-tsos-chicken
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/general-tsos-chicken.html
+ok  RecipeTin Eats (serves 4 to 5) uses 600 g thighs, 1 cup cornstarch coating, 3 tbsp soy, 1 tbsp hoisin, 1 tbsp vinegar, 3 tbsp brown sugar, 3/4 cup stock, oil 200°C 3 min; Once Upon a Chef (serves 4) 1 1/2 lb chicken, 1 cup cornstarch + 1/3 cup flour, 1/4 cup hoisin, 3 tbsp soy, 3 tbsp sugar, 3 tbsp vinegar, 1 1/4 cups water, oil 175°C 4 to 5 min. Ours (700 g, 3/4 cup cornstarch, 1/4 cup soy, 2 tbsp hoisin, 3 tbsp sugar, 3 tbsp vinegar, 180°C) is in range.
+fix Water in the sauce 1/2 cup -> 3/4 cup: both sources use 3/4 to 1 1/4 cups liquid with 3 tbsp soy, and ours had 1/4 cup soy with only 1/2 cup water, so it would be too salty and thick
+fix Fry step: added "and 74°C (165°F) inside": ours said only "crisp and golden" and neither source gives a doneness check, but chicken must reach 74°C
+# general-tso-s-tofu
+src Well Plated | https://www.wellplated.com/general-tsos-tofu/
+src Omnivore's Cookbook | https://omnivorescookbook.com/general-tso-tofu
+ok  Well Plated (serves 4) uses 14 oz extra-firm tofu, 5 tbsp cornstarch, 1/4 cup water with 2 tbsp each soy and hoisin, 1 tbsp vinegar, fried 3 to 4 min; Omnivore's Cookbook 450 g tofu, 6 tbsp cornstarch, 1/3 cup water, 2 tbsp vinegar, 1/4 cup sugar, 2 tsp cornstarch in the sauce, 2 to 4 min browning. Ours (450 g tofu, 1/3 cup cornstarch, 1/4 cup soy, 2 tbsp vinegar, 3 tbsp sugar, 1/2 cup water) agrees; ours has no wine, so nothing to change.
+# german-potato-and-bacon-salad
+src RecipeTin Eats | https://www.recipetineats.com/german-potato-salad/comment-page-2/
+src Natasha's Kitchen | https://natashaskitchen.com/german-potato-salad/
+ok  RecipeTin Eats (serves 6) uses 1 kg potatoes, 100 g bacon, 1/4 onion, 1/3 cup cider vinegar, 2 tbsp sugar, 1/4 cup oil; Natasha's (serves 6) 2 lb potatoes, 8 oz bacon, 1/2 onion, 1/4 cup vinegar + 1/4 cup stock, 2 tbsp mustard, 1 tbsp sugar. Ours (1 kg, 200 g bacon, 1 onion, 1/3 cup vinegar, 1/3 cup broth, 1 tbsp mustard, 1 tbsp sugar) agrees, same method order, dressed while warm.
+# gimbap
+src Just One Cookbook | https://www.justonecookbook.com/kimbap/
+src Korean Bapsang | https://www.koreanbapsang.com/gimbapkimbap-korean-dried-seaweed-rolls/
+ok  Korean Bapsang uses 1 1/2 cups rice for 4 rolls (2 cups for 5 to 6), 8 oz beef with 2 tsp soy and 1 tsp sugar, 2 eggs, 2 carrots, 8 oz spinach, danmuji; Just One Cookbook 2 1/4 cups rice for 6 rolls, 3/4 lb beef with 2 tbsp soy and 2 tsp sugar, 2 eggs, 1 carrot, 250 g spinach. Ours (2 cups rice for 5 rolls, 200 g beef, 3 eggs, 1 carrot, 200 g spinach) agrees.
+fix Fillings step: beef now "cook until no pink is left (at least 63°C (145°F))" and the omelette "until set": Korean Bapsang cooks the beef 2 to 3 min until cooked, and ours had no doneness for beef or egg
+# ginger-scallion-pork-noodles
+src A Family Feast | https://www.afamilyfeast.com/scallion-noodles-with-pork/
+src Or Whatever You Do | https://www.orwhateveryoudo.com/2026/03/soy-scallion-noodles-with-pork.html
+ok  A Family Feast (serves 6) uses 1 lb pork, 1/2 lb noodles, 1/3 cup oil for the scallion oil, 1/2 cup soy sauce and 2 tbsp sugar; Or Whatever You Do (serves 4) 1/2 lb pork, 2 packs noodles, about 1/4 cup soy and dark soy, 2 tbsp honey. Ours (450 g pork, 4 noodle portions, 1/4 cup oil, ginger and 8 green onions) matches on pork and scallion oil; the 71°C pork check is kept.
+fix Soy sauce 3 tbsp -> 1/3 cup and Sugar 1 tsp -> 1 tbsp: both sources season about 450 g pork with 1/4 to 1/2 cup soy and 2 tbsp sugar or honey, and ours had far less for 4 noodle portions
+# ginger-scallion-steamed-fish
+src The Woks of Life | https://thewoksoflife.com/cantonese-steamed-fish/
+src Red House Spice | https://redhousespice.com/chinese-steamed-fish/
+ok  Woks of Life (serves 2) uses 10 oz fish, 1 1/2 tbsp soy plus 2 tbsp hot water, a pinch of sugar, 2 tbsp oil for the aromatics and 1 tbsp sizzling oil, steamed 7 to 10 min; Red House Spice (serves 2) a 400 g fish, 3 tbsp soy, 1/2 tsp sugar, 1 1/2 tbsp oil, steamed 8 min. Ours (4 fillets, 3 tbsp tamari, 1 tsp sugar, 2 tbsp water, 3 tbsp oil, 10 min) agrees.
+fix Rice wine or dry sherry 1 tbsp -> Vegetable broth or water 1 tbsp plus a few drops of rice vinegar: no alcohol in recipes; Red House Spice says the wine is optional and can be skipped
+fix Steam step: "until just opaque" -> "until opaque and 70°C (158°F) in the thickest part": Woks of Life checks with a knife, and fish must reach 70°C
+# gingerbread-pancakes
+src Ahead of Thyme | https://www.aheadofthyme.com/gingerbread-pancakes/
+src Kitchen Treaty | https://www.kitchentreaty.com/gingerbread-pancakes
+ok  Ahead of Thyme (8 to 10 pancakes) uses 1 cup flour, 1 tbsp baking powder, 1 tsp ginger, 1/2 tsp cinnamon, 2 tbsp molasses, 1 cup milk, 1 egg, 2 tbsp butter; Kitchen Treaty 1 1/2 cups flour, 1 1/2 tsp baking powder, 1 tsp each ginger and cinnamon, 3 tbsp brown sugar, 2 tbsp molasses, 1 cup milk, 2 eggs, 3 tbsp butter. Ours (1 1/2 cups flour, 2 tsp baking powder, 1 1/2 tsp ginger, 3 tbsp molasses, 1 1/4 cups milk, 1 egg, 3 tbsp butter) sits between them.
+ok  Both cook 1/4 to 1/3 cup portions on a medium griddle until bubbles form, then flip; ours matches.
+# gnocchi-alla-sorrentina
+src The Mediterranean Dish | https://www.themediterraneandish.com/?p=67045
+src MasterClass | https://www.masterclass.com/articles/gnocchi-sorrentina-recipe
+ok  The Mediterranean Dish (serves 6) uses 16 oz gnocchi, 4 cups passata, 8 oz mozzarella, 2 tbsp oil, 1 garlic clove, bakes at 400°F for 5 to 8 min then broils; MasterClass 24 oz passata, 1 lb mozzarella, 450°F for 10 to 20 min. Ours (900 g gnocchi as a main for 4, 796 ml crushed tomatoes, 250 g mozzarella, 3 tbsp oil, 220°C then broil) is in range with a lighter sauce.
+# gnocchi-sausage-skillet
+src Chew Out Loud | https://www.chewoutloud.com/gnocchi-with-sausage/
+src The Recipe Rebel | https://www.thereciperebel.com/gnocchi-with-sausage-spinach-and-tomatoes
+ok  Chew Out Loud (serves 6) uses 1 lb sausage, 16 oz gnocchi, 14.5 oz tomatoes, 1/4 cup broth, 4 cups spinach, 1/2 cup each mozzarella and Parmesan, gnocchi simmered about 5 min; Recipe Rebel (serves 4) 350 g sausage, 500 g gnocchi, 1 1/4 cups broth, 1 cup tomatoes, 1/2 cup Parmesan. Ours (500 g gnocchi, 400 g sausage, 1/2 cup broth, 250 g cherry tomatoes, 100 g spinach) agrees and keeps the 71°C sausage check.
+# gnocchi-with-vegan-pesto-and-peas
+src Nora Cooks | https://www.noracooks.com/creamy-pesto-gnocchi/comment-page-1/
+src Olive Magazine | https://www.olivemagazine.com/recipes/vegetarian/gnocchi-with-peas-pesto-and-spinach
+ok  Nora Cooks (serves 6, 1 lb gnocchi) uses a vegan pesto of 2 cups basil, 1/4 cup pine nuts, 2 garlic cloves, 3 tbsp lemon juice, 1/4 cup nutritional yeast, 6 tbsp oil, with 1/2 cup of pesto for the batch; Olive Magazine 4 tbsp pesto and 100 g peas for 300 g gnocchi. Ours (900 g gnocchi, 2 cups basil, 1/3 cup nuts, 1 clove garlic, 1/2 lemon, 2 tbsp yeast, 1/2 cup oil, 1 cup peas) agrees; ours has no wine, unlike Nora Cooks.
+# goan-fish-curry
+src RecipeTin Eats | https://www.recipetineats.com/goan-fish-curry-indian/
+src Asia Society | https://asiasociety.org/blog/asia/fish-curry-coconut-goa
+ok  RecipeTin Eats (serves 4 to 5) uses 600 g fish, 400 ml coconut milk, 2 tbsp tamarind, 6 garlic cloves, 1 tbsp ginger, fish simmered 3 to 4 min until it flakes; Asia Society 750 g fish, 1 1/2 cups coconut milk, 1 tbsp tamarind pulp, fish added once the sauce simmers. Ours (600 g fish, 400 ml coconut milk, 1 tbsp tamarind, 4 garlic, 1 tbsp ginger) matches on those.
+fix Kashmiri chili powder 2 tsp -> 2 tbsp, Ground coriander 2 tsp -> 1 tbsp, Ground cumin 1 tsp -> 2 tsp, Ground turmeric 1/2 tsp -> 1 tsp: for the same 600 g fish RecipeTin Eats uses 2 1/2 tbsp Kashmiri chili, 1 tbsp coriander, 2 tsp cumin, 1 tsp turmeric, and Asia Society 1 tbsp coriander and 2 tsp cumin
+fix Added Water 1/2 cup, stirred in with the coconut milk: RecipeTin Eats adds about 2/3 cup water and Asia Society 1/2 cup tamarind water, ours had no thinning liquid
+fix Fish step: added "and reaches 70°C (158°F)": ours said only "until it flakes" and fish must reach 70°C
+# gochujang-chicken-prep-bowls
+src All the Healthy Things | https://allthehealthythings.com/gochujang-chicken-bowls
+src Inquiring Chef | https://inquiringchef.com/gochujang-chicken-rice-bowls/
+ok  Inquiring Chef (serves 4) bakes 1 1/2 lb thighs at 425°F for 20 to 30 min to 165°F with a sauce of 1/3 cup soy, 3 tbsp honey and 1 to 2 tbsp gochujang, cucumbers keep 4 days; All the Healthy Things (4 to 6) 1 1/2 lb chicken with 3 tbsp gochujang, 3 tbsp soy, 2 tbsp honey, 1 1/2 tbsp each sesame oil and vinegar, keeps 3 to 4 days. Ours (1 kg thighs, 1/4 cup gochujang, 2 tbsp soy, 2 tbsp honey, 220°C, 74°C check, 4 days) agrees.
+fix Marinate step now says to marinate in the fridge: ours said "15 minutes works" with no place, and raw chicken must be marinated cold

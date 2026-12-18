@@ -227,10 +227,10 @@ Bread slices | 4 | B
 Butter | 2 tbsp | D
 Vegetable oil | 2 tbsp | S
 Salt and pepper | taste | S
-- Sausages | 15 | Cook the sausages in the oil over medium, turning, until browned and cooked through. Keep warm in a low oven.
-- Bacon and pudding | 6 | Cook the bacon and black pudding in the same pan.
+- Sausages | 15 | Cook the sausages in the oil over medium, turning, until browned and 71°C (160°F) inside. Keep warm in a low oven.
+- Bacon and pudding | 6 | Cook the bacon and black pudding in the same pan until the bacon is cooked through (71°C/160°F).
 - Mushrooms and tomatoes | 6 | Cook the sliced mushrooms in the butter and the halved tomatoes cut-side down until soft. Warm the beans.
-- Eggs and toast | 3 | Fry the eggs and toast the bread. Plate everything together.
+- Eggs and toast | 3 | Fry the eggs until the whites and yolks are set and toast the bread. Plate everything together.
 
 # irish-boxty-with-eggs | 4 | Medium
 Russet potatoes | 4 | V

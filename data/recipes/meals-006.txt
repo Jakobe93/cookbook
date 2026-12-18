@@ -268,7 +268,7 @@ Salt and pepper | taste | S
 - Hash browns | 15 | Cook the hash browns in the oil until crisp. Season and cool.
 - Sausage and eggs | 12 | Brown the sausage, then add the beaten eggs and green onions and scramble until just set. Cool completely. Make sure no pink is left in the sausage (71°C).
 - Roll | | Fill each tortilla with hash browns, egg and sausage, cheese and a spoonful of salsa. Roll tightly and wrap in foil.
-- Freeze and reheat | | Freeze in a bag for up to 3 months. Unwrap and microwave 2 to 3 minutes, turning once, or bake from frozen at 190°C (375°F) for 25 minutes.
+- Freeze and reheat | | Freeze in a bag for up to 3 months. Unwrap and microwave 3 to 4 minutes, turning once, or bake from frozen at 190°C (375°F) for 25 minutes, until 74°C (165°F) in the centre.
 
 # big-batch-beef-chili | 10 | Easy
 Lean ground beef | 1.5 kg | M
@@ -444,9 +444,9 @@ Salt | taste | S
 # freezer-meatballs-batch-of-60 | 12 | Easy
 Lean ground beef | 1 kg | M
 Ground pork | 450 g | M
-Breadcrumbs | 1 cup | P
-Milk | 1/2 cup | D
-Eggs | 2 | D
+Breadcrumbs | 1 1/2 cup | P
+Milk | 1 cup | D
+Eggs | 3 | D
 Parmesan, grated | 80 g | D
 Garlic | 4 cloves | V
 Onion | 1 | V
@@ -595,8 +595,8 @@ Broccoli | 1 | V
 Vegetable oil for frying | 2 cup | S
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender. Steam the broccoli.
 - Coat | | Cube the chicken and toss with the egg, then in the cornstarch (save 1 tbsp for the sauce).
-- Fry | 10 | Shallow-fry in batches at 180°C (350°F) until crisp and golden. Drain.
-- Sauce | 3 | Pour off all but 1 tbsp oil. Fry the chilies, garlic and ginger, then add the soy sauce, vinegar, hoisin, sugar and the saved cornstarch mixed with 1/2 cup water. Simmer until glossy.
+- Fry | 10 | Shallow-fry in batches at 180°C (350°F) until crisp, golden and 74°C (165°F) inside. Drain.
+- Sauce | 3 | Pour off all but 1 tbsp oil. Fry the chilies, garlic and ginger, then add the soy sauce, vinegar, hoisin, sugar and the saved cornstarch mixed with 3/4 cup water. Simmer until glossy.
 - Toss | | Toss the chicken in the sauce and top with green onions. Serve with rice and broccoli.
 
 # orange-chicken | 4 | Medium

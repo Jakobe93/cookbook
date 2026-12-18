@@ -119,14 +119,14 @@ Salt and pepper | taste | S
 
 # french-bread-pizza | 4 | Easy
 French bread loaf | 1 | B
-Butter | 2 tbsp | D
-Garlic | 1 clove | V
-Pizza sauce | 3/4 cup | P
+Butter | 4 tbsp | D
+Garlic | 2 cloves | V
+Pizza sauce | 1 cup | P
 Mozzarella, shredded | 250 g | D
 Pepperoni slices | 100 g | M
 Dried oregano | 1/2 tsp | P
 - Prep | | Heat the oven to 220°C (425°F). Split the loaf lengthwise and cut each half in two.
-- Garlic butter | 3 | Brush with butter mixed with grated garlic and toast for 3 minutes.
+- Garlic butter | 5 | Brush with butter mixed with grated garlic and toast for 5 minutes.
 - Top | | Spread with sauce and top with cheese, pepperoni and oregano.
 - Bake | 10 | Bake until bubbling and crisp.
 
@@ -482,14 +482,14 @@ White fish fillets (cod, halibut or sea bass) | 4 | M
 Fresh ginger | 1 | V
 Green onions | 5 | V
 Tamari | 3 tbsp | P
-Rice wine or dry sherry | 1 tbsp | P
+Vegetable broth or water | 1 tbsp | P
 Sugar | 1 tsp | P
 Jasmine rice | 1 1/2 cup | P
 Baby bok choy | 4 | V
 Vegetable oil | 3 tbsp | S
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
-- Steam | 10 | Put the fish on a heatproof plate with a few slices of ginger and green onion and steam over boiling water until just opaque. Steam the bok choy alongside.
-- Sauce | | Warm the tamari, rice wine, sugar and 2 tbsp water. Drain the steaming liquid from the plate and pour the sauce over the fish.
+- Steam | 10 | Put the fish on a heatproof plate with a few slices of ginger and green onion and steam over boiling water until opaque and 70°C (158°F) in the thickest part. Steam the bok choy alongside.
+- Sauce | | Warm the tamari, broth, a few drops of rice vinegar, sugar and 2 tbsp water. Drain the steaming liquid from the plate and pour the sauce over the fish.
 - Sizzle | 1 | Top with fine shreds of ginger and green onion. Heat the oil until smoking and pour over so it sizzles.
 
 # chicken-cabbage-stir-fry | 4 | Easy
@@ -585,7 +585,7 @@ Salt and pepper | taste | S
 
 # five-spice-pork-tenderloin | 4 | Easy
 Pork tenderloin | 600 g | M
-Chinese five-spice powder | 2 tsp | P
+Chinese five-spice powder | 1 tbsp | P
 Tamari | 2 tbsp | P
 Honey | 1 tbsp | P
 Garlic | 2 cloves | V
@@ -594,7 +594,7 @@ Baby bok choy | 4 | V
 Jasmine rice | 1 1/2 cup | P
 Green onions | 2 | V
 Vegetable oil | 1 tbsp | S
-- Marinate | 15 | Rub the pork with the five-spice, tamari, honey, garlic and ginger. 15 minutes works; 2 hours or more in the fridge (up to a day) gives the best flavour.
+- Marinate | 15 | Rub the pork with the five-spice, tamari, honey, garlic and ginger. Marinate in the fridge: 15 minutes works; 2 hours or more (up to a day) gives the best flavour.
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
 - Roast | 22 | Sear the pork in the oil in an oven-safe pan, then roast at 200°C (400°F) until {pork} inside, adding the halved bok choy for the last 5 minutes.
 - Serve | 5 | Rest, slice and serve with the bok choy, rice and green onions.

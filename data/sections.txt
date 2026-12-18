@@ -140,7 +140,7 @@ italian-sub | Sandwich: 1-9 | Dressing: 10-13
 tuna-onigiri | Rice: 1,7 | Filling: 2,3,4 | To wrap: 5,6
 buffalo-chicken-wraps | Filling: 1,2,3 | Wraps: 4-9
 vietnamese-fresh-spring-rolls | Rolls: 1-8 | Peanut dipping sauce: 9-12
-french-onion-soup | Soup: 1-9,12 | Cheese toast: 10,11
+french-onion-soup | Soup: 1-10,13 | Cheese toast: 11,12
 kale-caesar-with-crispy-chickpeas | Salad: 1 | Crispy chickpeas: 2,3,4 | Dressing: 5-12
 cold-sesame-noodles | Noodles: 1 | Sesame sauce: 2-9 | Toppings: 10,11,12
 roast-turkey-with-herb-butter | Turkey: 1,6,7,8,11 | Herb butter: 2,3,4,5 | Gravy: 9,10

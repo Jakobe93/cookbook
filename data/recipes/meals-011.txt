@@ -373,7 +373,7 @@ Olive oil | 1/3 cup | S
 Salt | taste | S
 - Saffron rice | 20 | Soften the onion in 1 tbsp oil, add the rice, then the broth and saffron. Cover and cook on low until tender.
 - Garlic oil | 3 | Gently heat the rest of the oil with the sliced garlic and pepper flakes until the garlic is pale gold.
-- Shrimp | 4 | Raise the heat, add the shrimp and paprika and cook until pink. Season with salt and lemon juice.
+- Shrimp | 4 | Raise the heat, add the shrimp and paprika and cook until pink and opaque, 2 to 3 minutes. Season with salt and lemon juice.
 - Serve | | Spoon the shrimp and all the garlic oil over the rice and scatter with parsley.
 
 # beef-rendang | 6 | Hard
@@ -540,19 +540,20 @@ Onion | 1 | V
 Tomatoes | 2 | V
 Garlic | 4 cloves | V
 Fresh ginger, grated | 1 tbsp | V
-Kashmiri chili powder | 2 tsp | P
-Ground coriander | 2 tsp | P
-Ground cumin | 1 tsp | P
-Ground turmeric | 1/2 tsp | P
+Kashmiri chili powder | 2 tbsp | P
+Ground coriander | 1 tbsp | P
+Ground cumin | 2 tsp | P
+Ground turmeric | 1 tsp | P
 Tamarind paste | 1 tbsp | P
 Green chilies | 2 | V
 Basmati rice | 1 1/2 cup | P
 Vegetable oil | 2 tbsp | S
+Water | 1/2 cup | S
 Salt | taste | S
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
 - Masala | 10 | Cook the onion in the oil until soft, then the garlic, ginger, slit chilies and spices, then the chopped tomatoes until jammy.
-- Simmer | 8 | Add the coconut milk, tamarind and salt and simmer until slightly thick.
-- Fish | 6 | Add the fish in chunks and simmer gently until it flakes. Serve with rice.
+- Simmer | 8 | Add the coconut milk, water, tamarind and salt and simmer until slightly thick.
+- Fish | 6 | Add the fish in chunks and simmer gently until it flakes and reaches 70°C (158°F). Serve with rice.
 
 # pineapple-fried-rice | 4 | Easy
 Cooked jasmine rice, day-old | 4 cup | P
