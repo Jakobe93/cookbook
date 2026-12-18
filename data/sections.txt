@@ -87,14 +87,14 @@ peruvian-roast-chicken-with-green-sauce | Chicken: 1-6,11,12 | Green sauce: 7,8,
 lemongrass-pork-noodle-bowls | Pork and marinade: 1-6,15 | Bowls: 7-14
 chicken-biryani | Chicken marinade: 1-7 | Rice: 9-13 | Layers: 8,14-18
 swedish-meatballs-over-mashed-potatoes | Meatballs: 1-8 | Gravy: 9-12 | To serve: 13,14,15
-pan-seared-duck-breast-with-cherry-sauce | Duck: 1,10 | Cherry sauce: 2-9
+pan-seared-duck-breast-with-cherry-sauce | Duck: 1,11 | Cherry sauce: 2-10
 steak-frites-with-peppercorn-sauce | Steak and frites: 1,2,10,11 | Peppercorn sauce: 3-9
-braised-short-ribs-with-polenta | Short ribs: 1-10,14,15 | Polenta: 11,12,13
+braised-short-ribs-with-polenta | Short ribs: 1-12,16,17 | Polenta: 13-15
 lobster-mac-and-cheese | Pasta: 1,2 | Cheese sauce: 3-9,12 | Topping: 10,11
-chicken-marsala | Chicken: 1,2,11,12 | Marsala sauce: 3-10
-miso-black-cod | Fish and marinade: 1-5 | To serve: 6-9
+chicken-marsala | Chicken: 1,2,12,13 | Marsala sauce: 3-11
+miso-black-cod | Fish and marinade: 1-6 | To serve: 7-10
 lamb-chops-with-mint-gremolata | Lamb: 1,2,3,8,9 | Gremolata: 4,5,6 | Asparagus: 7
-seafood-linguine-fra-diavolo | Seafood and pasta: 1-4,11 | Sauce: 5-8,10 | To finish: 9
+seafood-linguine-fra-diavolo | Seafood and pasta: 1-4,12 | Sauce: 5-9,11 | To finish: 10
 maple-glazed-pork-belly-with-apple-slaw | Pork belly: 1,12 | Maple glaze: 2-6 | Apple slaw: 7-11
 chicken-piccata | Chicken: 1,2,11,12 | Lemon caper sauce: 3-9 | To serve: 10
 cedar-plank-salmon | Salmon: 1,2,9,10 | Maple glaze: 3-7 | To serve: 8
@@ -131,7 +131,7 @@ honey-garlic-and-buffalo-wings | Wings: 1,2,11 | Buffalo sauce: 3,4 | Honey garl
 kung-pao-chicken | Chicken: 1,2,14 | Sauce: 3-6 | Stir-fry: 7-12 | To serve: 13
 lamb-gyros | Gyro meat: 1-6,13 | Tzatziki: 7,8,9 | To serve: 10,11,12
 loaded-nachos-supreme | Nachos: 1-6 | Toppings: 7-13
-banh-mi-sandwiches | Pork and marinade: 1-5,16 | Quick pickles: 6-9 | To build: 10-15
+banh-mi-sandwiches | Pork and marinade: 1-5,17 | Quick pickles: 6-10 | To build: 11-16
 chicken-pakora-with-mint-chutney | Chicken and batter: 1-8,14,15 | Mint chutney: 9-13
 belgian-waffles-with-berries | Waffles: 1-7,11 | To serve: 8,9,10
 crepes-with-strawberries-and-chocolate | Crepes: 1-6,10 | Filling: 7,8,9
@@ -222,11 +222,11 @@ chicken-tamale-pie | Filling: 1-6,15 | Cornbread topping: 7-13,16 | To serve: 14
 hainanese-chicken-rice | Chicken: 1,2,4,13 | Rice: 3,5,6 | Sauces: 7-11 | To serve: 12
 bibimbap | Beef and marinade: 1-5 | Rice: 6 | Vegetables and eggs: 7-12,16,17 | Gochujang sauce: 13,14,15
 chicken-tagine-with-olives-and-lemon | Tagine: 1-11,14,15 | To serve: 12,13
-beef-bourguignon | Braise: 1-11,15,16 | Garnish: 12,13,14
+beef-bourguignon | Braise: 1-11,15,16 | Garnish: 12-14
 chicken-kyiv | Chicken and coating: 1,7-11 | Garlic butter: 2-6
 lake-superior-whitefish-with-lemon-caper-butter | Fish: 1,2,9,10 | Lemon caper butter: 3-6 | Sides: 7,8
 herb-crusted-rack-of-lamb | Lamb: 1,2,9,10 | Herb crust: 3-7 | Potatoes: 8
-bouillabaisse | Soup: 1-13,17,18 | Rouille toasts: 14,15,16
+bouillabaisse | Soup: 1-13,17,18 | Rouille toasts: 14-16
 chicken-supreme-with-mushroom-cream | Chicken: 1,11,12 | Mushroom cream: 2-9 | To finish: 10
 short-rib-ragu-pappardelle | Ragù: 1-11,14,15 | To serve: 12,13
 porchetta-style-pork-roast | Pork: 1,8,9,10 | Herb paste: 2-7
@@ -246,7 +246,7 @@ freezer-cabbage-rolls | Cabbage rolls: 1-9,13 | Sauce: 10,11,12
 szechuan-beef | Beef: 1,2,15 | Sauce: 3-6 | Stir-fry: 7-13 | To serve: 14
 honey-garlic-ribs | Ribs: 1,11 | Honey garlic sauce: 2-8 | To finish: 9,10
 canadian-chinese-lemon-chicken | Chicken and batter: 1-5,11,12 | Lemon sauce: 6,7,8 | To serve: 9,10
-calgary-style-ginger-beef | Beef and coating: 1,2,3,14 | Sauce and vegetables: 4-12 | To serve: 13
+calgary-style-ginger-beef | Beef and coating: 1-3,15 | Sauce and vegetables: 4-13 | To serve: 14
 chicken-balls-with-sweet-and-sour-sauce | Chicken balls: 1-4,11,12 | Sweet and sour sauce: 5-9 | To serve: 10
 panang-curry-chicken | Curry: 1-9,11 | To serve: 10
 lamb-vindaloo | Lamb: 1,12,14,15 | Vindaloo paste: 2-11 | To serve: 13
@@ -429,7 +429,7 @@ thai-basil-pork-with-fried-egg | Pork: 1-4,9,12 | Sauce: 5-8 | To serve: 10,11
 greek-sheet-pan-chicken-and-potatoes | Chicken and potatoes: 1,2,3,10,11 | Lemon marinade: 4-7 | To finish: 8,9
 lamb-biryani | Lamb marinade: 1-7 | Rice: 9-14 | Layers: 8,15,16,17,18
 jollof-rice-with-chicken | Chicken: 1 | Pepper base: 3-8 | Rice: 2,9-15
-chicken-francaise | Chicken: 1-4,11,12 | Lemon sauce: 5-9 | To serve: 10
+chicken-francaise | Chicken: 1-4,10,11 | Lemon sauce: 5-8 | To serve: 9
 maple-glazed-arctic-char | Fish: 1,10 | Maple glaze: 2-6 | Sides: 7,8,9
 pork-medallions-with-cider-cream | Pork: 1,10,11 | Cider cream: 2-9
 steak-diane | Steak: 1,12,13 | Diane sauce: 2-10 | To finish: 11
@@ -453,7 +453,7 @@ bourbon-street-chicken | Chicken: 1,13 | Bourbon glaze: 2-10 | To serve: 11,12
 chicago-deep-dish-pizza | Dough: 1-6,13,14 | Sauce: 9,10,11 | Fillings: 7,8,12
 detroit-style-pizza | Dough: 1,2,3,9,10 | Toppings: 4,5 | Sauce: 6,7,8
 mandarin-chicken | Chicken: 1,2,3,13 | Mandarin sauce: 4-10 | To serve: 11,12
-baja-fish-tacos | Fish and batter: 1-4,12,13 | Chipotle sauce: 7,8,9 | Tacos: 5,6,10,11
+baja-fish-tacos | Fish and batter: 1-4,12,13 | Chipotle sauce: 7-9 | Tacos: 5,6,10,11
 food-court-teriyaki-chicken | Chicken: 1,12 | Teriyaki sauce: 2-7 | To serve: 8-11
 tteokbokki-spicy-rice-cakes | Rice cakes: 1,2,10 | Sauce: 3-8 | To finish: 9,11
 paneer-butter-masala | Sauce: 2-13,15 | Paneer: 1 | To serve: 14
@@ -621,7 +621,7 @@ plum-galette | Pastry: 1,2,3,9,10 | Filling: 4-8
 coconut-cream-pie | Crust: 1,2 | Custard: 3-9,12 | Topping: 10,11
 sweet-potato-pie | Pastry: 1,2,3,12 | Filling: 4-11
 tarte-tatin | Caramel apples: 1-4,7 | Pastry: 5 | To serve: 6
-mississippi-mud-pie | Crust: 1,2 | Brownie layer: 3-7 | Pudding and topping: 8-10
+mississippi-mud-pie | Crust: 1,2 | Brownie layer: 3-8 | Pudding and topping: 9-11
 pear-frangipane-tart | Pastry: 1-4,12 | Frangipane: 5-9 | Fruit and glaze: 10,11
 rhubarb-custard-pie | Pastry: 1,2,3,10 | Filling: 4-9
 salted-caramel-brownies | Brownies: 1-7,10 | Caramel swirl: 8,9
