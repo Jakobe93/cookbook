@@ -26,7 +26,7 @@ English cucumber | 1/2 | V
 Pickled turnips or pickles | 1/4 cup | P
 Fresh parsley | 1/4 cup | V
 Salt | taste | S
-- Falafel | 15 | Bake or air-fry the falafel until hot and crisp.
+- Falafel | 15 | Bake the falafel at 200°C (400°F), turning once, until hot and crisp, or air-fry as the package says.
 - Tahini sauce | | Whisk the tahini with the lemon juice, grated garlic, salt and enough water to drizzle.
 - Slaw | | Toss the cabbage and grated carrot with half the tahini sauce.
 - Build | | Warm the pitas and stuff with slaw, falafel, tomato, cucumber, pickles and parsley. Drizzle with the rest of the sauce.
@@ -222,7 +222,7 @@ Fresh cilantro | 2 tbsp | V
 Croissants or bread | 4 | B
 Lettuce leaves | 4 | V
 Salt | taste | S
-- Mix | | Stir the mayo, yogurt, curry powder and chutney together. Fold in the chicken, diced celery, grapes, nuts and cilantro. Season.
+- Mix | | Use chicken that was cooked to 74°C (165°F) and chilled. Stir the mayo, yogurt, curry powder and chutney together. Fold in the chicken, diced celery, grapes, nuts and cilantro. Season.
 - Build | | Fill the croissants with lettuce and the curry chicken salad.
 
 # smoked-salmon-sm-rrebr-d | 4 | Easy

@@ -105,7 +105,7 @@ Frozen fries | 600 g | F
 Salt and pepper | taste | S
 - Fries | 25 | Bake the fries as the bag says.
 - Gravy | 8 | Melt the butter, whisk in the flour, then the broth and onion powder, and simmer until thick and glossy. Season with plenty of pepper.
-- Assemble | 3 | Warm the chicken in some of the gravy. Make open sandwiches on the bread and cover everything, fries included, with gravy. Serve with peas.
+- Assemble | 3 | Warm the chicken in some of the gravy until hot throughout, 74°C (165°F). Make open sandwiches on the bread and cover everything, fries included, with gravy. Serve with peas.
 
 # greek-salad-wraps | 4 | Easy
 Large whole wheat tortillas | 4 | B
@@ -424,7 +424,7 @@ Vegetable oil for frying | 1 cup | S
 # dan-dan-noodles | 4 | Medium
 Ground pork | 250 g | M
 Chinese preserved vegetable or extra soy sauce | 2 tbsp | P
-Shaoxing wine | 1 tbsp | P
+Vegetable broth | 1 tbsp | P
 Wheat noodles | 400 g | P
 Tahini or Chinese sesame paste | 3 tbsp | P
 Soy sauce | 3 tbsp | P
@@ -437,8 +437,8 @@ Baby bok choy | 4 | V
 Roasted peanuts | 1/4 cup | P
 Green onions | 2 | V
 Vegetable oil | 1 tbsp | S
-- Pork | 6 | Fry the pork in the oil until crisp and brown, then add the preserved vegetable and wine. Make sure no pink is left in the meat (71°C).
-- Sauce | | In each bowl, mix some of the tahini, soy sauce, vinegar, chili oil, Sichuan pepper, sugar and minced garlic with a spoonful of hot water.
+- Pork | 6 | Fry the pork in the oil until crisp and brown, then add the preserved vegetable, broth and a few drops of the black vinegar. Make sure no pink is left in the meat (71°C).
+- Sauce | | In each bowl, mix some of the tahini, soy sauce, vinegar, chili oil, Sichuan pepper, sugar and minced garlic with 2 tbsp of hot water.
 - Noodles | 5 | Cook the noodles with the bok choy and divide among the bowls.
 - Serve | | Top with the pork, chopped peanuts and green onions. Toss well before eating.
 

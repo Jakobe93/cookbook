@@ -153,10 +153,10 @@ English muffins | 4 | B
 Eggs | 4 | D
 Peameal or back bacon slices | 4 | M
 American cheese slices | 4 | D
-Butter | 2 tbsp | D
+Butter | 4 tbsp | D
 Salt and pepper | taste | S
 - Eggs | 4 | Grease 4 egg rings or wide mason jar lids and set in a buttered pan over medium. Crack an egg into each, break the yolk, add a splash of water, cover and steam until set.
-- Bacon | 3 | Sear the back bacon in the pan.
+- Bacon | 6 | Sear the back bacon in the pan, flipping once, until browned and cooked through to 71°C (160°F).
 - Build | | Toast and butter the muffins and stack with cheese, bacon and egg.
 
 # diner-style-big-breakfast-platter | 4 | Medium
@@ -173,7 +173,7 @@ Vegetable oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Home fries | 20 | Parboil the diced potatoes for 5 minutes, drain, then fry with the onion in the oil until golden and crisp. Season with plenty of pepper.
 - Meats | 12 | Cook the bacon and sausages. Keep warm in a low oven. Make sure no pink is left in the sausage (71°C).
-- Eggs | 4 | Fry the eggs any style in butter.
+- Eggs | 4 | Fry the eggs in butter, flipping once, until the whites and yolks are set with nothing runny.
 - Plate | | Serve with buttered toast, tomato slices and ketchup.
 
 # breakfast-crunchwrap | 4 | Medium
@@ -199,8 +199,8 @@ Butter | 1 tbsp | D
 White or brown bread slices | 4 | B
 Ketchup | 1 tbsp | P
 Salt and pepper | taste | S
-- Filling | | Beat the eggs with the ham, finely diced pepper and onion, salt and pepper.
-- Cook | 4 | Pour into a buttered pan and cook like a flat omelette. Flip, then cut into two squares.
+- Filling | | Beat the eggs with salt and pepper. Dice the ham and finely dice the pepper and onion.
+- Cook | 7 | Soften the pepper and onion in the buttered pan for 3 minutes and stir in the ham. Pour in the eggs and cook like a flat omelette. Flip and cook until the eggs are fully set with nothing runny, then cut into two squares.
 - Build | 2 | Toast and butter the bread and sandwich the omelette with a little ketchup.
 
 # cafe-style-egg-and-avocado-bagel | 2 | Easy
@@ -228,9 +228,9 @@ Lemon | 1/2 | V
 Garlic | 1 clove | V
 Cayenne pepper | pinch | P
 Salt and pepper | taste | S
-- Hollandaise | 5 | Melt the butter until hot. Blend the yolks with the lemon juice and salt, then pour in the butter in a thin stream until thick. Add cayenne.
+- Hollandaise | 8 | Melt the butter until hot. Whisk the yolks with the lemon juice and salt in a heatproof bowl set over barely simmering water until thick and 74°C (165°F). Take off the heat and whisk in the hot butter in a thin stream until thick. Add cayenne.
 - Spinach | 2 | Wilt the spinach with the garlic and a knob of butter. Season and squeeze out the liquid.
-- Poach | 4 | Poach the eggs in gently simmering water with the vinegar.
+- Poach | 5 | Poach the eggs in gently simmering water with the vinegar until the whites and yolks are fully set, about 5 minutes.
 - Assemble | | Toast the muffins, top with spinach, an egg and hollandaise.
 
 # crab-cake-benedict | 4 | Hard
@@ -301,14 +301,14 @@ Salt and pepper | taste | S
 # eggnog-french-toast | 4 | Easy
 Thick bread slices | 8 | B
 Eggnog | 1 cup | D
-Eggs | 2 | D
+Eggs | 3 | D
 Ground nutmeg | 1/4 tsp | P
 Ground cinnamon | 1/2 tsp | P
 Butter | 2 tbsp | D
 Maple syrup | 1/2 cup | P
 Fresh cranberries or berries | 1 cup | V
 - Custard | | Whisk the eggnog, eggs, nutmeg and cinnamon.
-- Cook | 10 | Dip the bread and cook in the butter over medium until golden on both sides.
+- Cook | 10 | Dip the bread and cook in the butter over medium until golden on both sides and cooked through, 74°C (165°F).
 - Serve | | Serve with maple syrup and berries.
 
 # gingerbread-pancakes | 4 | Easy

@@ -237,7 +237,7 @@ Salt | taste | S
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
 - Gravy | 3 | Simmer the broth, 1 tbsp soy sauce, oyster sauce and sugar, then thicken with the cornstarch mixed with a little water.
 - Mix | | Beat the eggs with the sprouts, shrimp, green onions, chopped mushrooms, the rest of the soy sauce and a pinch of salt.
-- Fry | 10 | Ladle portions into hot oil and fry until puffed and golden on both sides. Serve with the gravy over rice.
+- Fry | 10 | Ladle portions into hot oil and fry until puffed and golden on both sides and the egg is set all the way through, 74°C (165°F). Serve with the gravy over rice.
 
 # montreal-smoked-meat-sandwiches | 4 | Easy
 Montreal smoked meat, thinly sliced | 500 g | M
@@ -339,7 +339,7 @@ Salt | 1/4 tsp | S
 - Serve | | Serve with maple syrup.
 
 # dutch-baby-pancake | 4 | Easy
-Eggs | 4 | D
+Eggs | 3 | D
 Milk | 3/4 cup | D
 All-purpose flour | 3/4 cup | P
 Sugar | 1 tbsp | P
@@ -541,7 +541,7 @@ Gluten-free bread | 4 | B
 Olive oil | 2 tbsp | S
 Salt | taste | S
 - Sauce | 10 | Warm the garlic and pepper flakes in the oil, add the tomatoes and oregano and simmer until thick. Season.
-- Eggs | 7 | Make 4 wells, crack in the eggs, cover and cook gently until the whites set and the yolks are runny.
+- Eggs | 8 | Make 4 wells, crack in the eggs, cover and cook gently until the whites and yolks are fully set, 74°C (165°F).
 - Serve | | Top with basil and parmesan and serve with toast for dipping.
 
 # turkish-eggs-c-lb-r | 2 | Easy
@@ -582,7 +582,7 @@ Salt and pepper | taste | S
 - Cheese | | Off the heat, fold in the cheese and pepper. Pile onto the toast and top with chives.
 
 # egg-white-veggie-scramble | 2 | Easy
-Egg whites | 1 1/2 cup | D
+Egg whites | 3/4 cup | D
 Whole egg | 1 | D
 Baby spinach | 50 g | V
 Red bell pepper | 1/2 | V
@@ -592,7 +592,7 @@ Feta or cottage cheese | 40 g | D
 Olive oil | 1 tsp | S
 Salt and pepper | taste | S
 - Vegetables | 4 | Cook the diced pepper and mushrooms in the oil until soft, then wilt in the spinach.
-- Scramble | 3 | Add the egg whites and whole egg, beaten, and stir gently until just set. Season.
+- Scramble | 3 | Add the egg whites and whole egg, beaten, and stir gently until set with no liquid egg left, 74°C (165°F). Season.
 - Serve | | Top with crumbled cheese and green onions.
 
 # mushroom-and-gruyere-omelette | 1 | Easy

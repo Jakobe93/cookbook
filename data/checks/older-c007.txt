@@ -1,0 +1,209 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# crunchy-taco-cups
+src The Chunky Chef | https://www.thechunkychef.com/easy-beef-taco-cups/
+src Mel's Kitchen Cafe | https://www.melskitchencafe.com/mini-taco-cups/
+ok  The Chunky Chef uses 450 g beef, 2-3 tbsp taco seasoning, 12 cups, 1/2 cup refried beans, 1 to 1 1/2 cups cheese, bake 350°F 12-16 min; Mel's uses 450 g beef, 375°F for 10-12 min with cheese on top, 4 inch tortilla rounds in muffin tins.
+ok  Ours: 450 g beef, 2 tbsp seasoning, 12 small tortillas in a 12-cup tin, 400°F, crisp 5 min then fill and bake 8 min, with 71°C stated for the beef. Agrees.
+# cuban-black-bean-soup
+src A Cozy Kitchen | https://www.acozykitchen.com/instant-pot-cuban-black-bean-soup
+src Food Network | https://www.foodnetwork.com/recipes/cuban-black-bean-soup-recipe-2011036.amp
+ok  A Cozy Kitchen (serves 4) uses 1 lb dried beans, 4 1/2 cups water, 1 green pepper, 6 garlic cloves, 2 tsp cumin, 1 tsp oregano, 2 bay leaves, blended smooth; Food Network (serves 6-8) 1 lb dried beans, 3 tbsp oil, 3 tbsp cumin, 2 tbsp garlic, 4 quarts water, puréed, finished with sherry.
+ok  Ours: 3 cans (about 4 1/2 cups beans) with 1 l broth for 6, 2 tsp cumin, 1 tsp oregano, 5 garlic cloves, 25 min simmer (canned beans need no long cook), half blended, vinegar finish. Agrees; ours has no sherry, as required.
+# cuban-sandwiches
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/cuban-sandwich
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/cuban-sandwich/
+ok  Chili Pepper Madness (1 loaf, serves 6) uses 450 g roast pork, 450 g ham, 4 oz Swiss, 4 oz pickles, 2 tbsp mustard, 4 tbsp butter, pressed 5-6 min per side; Tastes Better (8 rolls) 450 g pork, 8 ham slices, 8 Swiss slices, 1 cup pickles, 3 tbsp mustard, butter outside, pressed until golden.
+ok  Ours: 400 g already-roasted pork, 200 g ham, 8 Swiss slices, 3 tbsp mustard, 3 tbsp butter for 2 loaves cut into 4 sandwiches, pressed about 8 min total. Agrees; the pork is pre-cooked so no raw meat step.
+# cumin-lamb-stir-fry
+src RecipeTin Eats | https://www.recipetineats.com/xinjiang-cumin-lamb-stir-fry/
+src Red House Spice | https://redhousespice.com/spicy-cumin-lamb-stir-fry/
+ok  RecipeTin Eats (500 g lamb, serves 4) uses 2 tbsp cornstarch, 1 tbsp soy, 4 tbsp oil, 1 onion, 1/2 tsp Sichuan pepper; Red House Spice (450 g lamb, serves 3) 1 tbsp cornstarch, 1 tbsp soy, 3 tbsp oil, 1 tbsp cumin seeds, 1 tbsp chili flakes, 10 min marinade. Ours matches on lamb, oil, cornstarch, seeds and Sichuan pepper.
+fix Ground cumin 1 tsp -> 1 tbsp: RecipeTin uses 2 tbsp ground cumin for 500 g lamb and Red House 1 tbsp ground plus 1 tbsp seeds for 450 g
+fix Spice step: added that the lamb must be cooked through with no pink, to at least 63°C (145°F); ours gave no doneness
+# curry-chicken-salad-sandwiches
+src Taste of Home | https://www.tasteofhome.com/recipes/curried-chicken-salad-sandwiches/
+src Jessica Gavin | https://www.jessicagavin.com/lightened-up-curried-chicken-salad-sandwich/
+ok  Taste of Home (6 servings) uses 2 cups cubed chicken, 3/4 cup mayo, 1 tsp curry powder, 1/2 cup celery, 3/4 cup cranberries, 1/2 cup nuts; Jessica Gavin (5 sandwiches) 450 g chicken, 1/2 cup yogurt, 1 tsp curry, 1 cup celery, 1/3 cup cranberries, 1/4 cup cashews. Ours (400 g chicken, 1/3 cup mayo plus 2 tbsp yogurt, 2 tsp curry plus chutney, 1/2 cup grapes, 1/4 cup nuts) is in range.
+fix Mix step: added that the chicken must be cooked to 74°C (165°F) and chilled; Jessica Gavin cooks hers until no pink remains, ours gave no temperature
+# dan-dan-noodles
+src RecipeTin Eats | https://www.recipetineats.com/dan-dan-noodles-spicy-sichuan-noodles/comment-page-3/
+src Christie at Home | https://christieathome.com/blog/dan-dan-noodles
+ok  RecipeTin Eats (serves 4) uses 250 g pork, 500 g noodles, 2 tbsp sesame paste, 4 tbsp soy, 3 tbsp chili oil, 1 tsp Sichuan pepper, 3 tsp sugar; Christie at Home (serves 4) 225 g pork, 450 g noodles, 2 tbsp sesame paste, 2-3 tbsp chili oil, 2 tsp black vinegar. Ours (250 g pork, 400 g noodles, 3 tbsp tahini, 3 tbsp soy, 1 tbsp vinegar, 3 tbsp chili oil) agrees.
+fix Shaoxing wine 1 tbsp -> vegetable broth 1 tbsp plus a few drops of the black vinegar in the pork step: no alcohol allowed; RecipeTin itself offers extra stock instead of the wine
+fix Sauce step: "a spoonful of hot water" -> 2 tbsp hot water per bowl: RecipeTin loosens the sauce with 185 ml stock and Christie with 1/2 cup noodle water for 4 bowls, a spoonful is too thick
+# detroit-style-pizza
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/weeknight-detroit-pizza-recipe
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/detroit-style-pizza
+ok  King Arthur uses 3 cups flour, 1 tsp yeast, 1 cup + 3 tbsp water, 1 1/2 tsp salt, 340 g brick cheese, 60 g pepperoni, 1 1/3 cups sauce, 9 x 13 inch pan, 500°F; Tastes Better 2 1/2 cups flour, 1/2 tsp yeast, 1 cup + 2 tbsp water, 1 tsp salt, 8 oz brick cheese, 3/4 cup sauce, 450°F.
+ok  Ours (2 1/2 cups flour, 1 cup water, 1 tsp salt, 350 g cheese, 1 cup sauce, 23 x 33 cm pan, 260°C/500°F, 15 min) agrees; the 2 tsp yeast is more than theirs but suits our 1 hour rise against their 2 to 4 hours.
+# diner-style-big-breakfast-platter
+src Tasting Table | https://www.tastingtable.com/2193709/diner-style-home-fries-recipe/
+src Food Network | https://www.foodnetwork.com/recipes/ree-drummond/farmers-breakfast-3753523
+ok  Tasting Table (serves 4) uses 680 g Yukon Gold potatoes, 1/4 cup oil, onion and peppers, about 20 min in the pan; Food Network (Ree Drummond) parboils potatoes then pan-fries 10-15 min, sausage 3 min a side, bacon 7-10 min a side, eggs 2 min then 45 s flipped. Ours (700 g potatoes, 5 min parboil, 2 tbsp oil, 20 min fry) agrees.
+fix Eggs step: "any style" -> flip once and cook until whites and yolks are set with nothing runny; ours allowed runny eggs, and Food Network cooks the eggs through
+# diner-style-hot-chicken-sandwich
+src Peter's Food Adventures | https://petersfoodadventures.com/hot-chicken-sandwich/
+src HelloFresh Canada | https://www.hellofresh.ca/recipes/hot-chicken-sandwich-60d1b93d17e83732b511f0ff
+ok  Peter's (serves 4) uses shredded rotisserie chicken on 8 slices of bread with gravy and fries or wedges; HelloFresh makes the gravy from 1 tbsp butter, 1 tbsp flour and 3/4 cup liquid for 2, so about 2 tbsp each and 1 1/2 cups for 4. Ours (3 tbsp butter and flour, 2 cups broth, 450 g chicken, 8 slices, fries and peas) agrees, with slightly more gravy.
+fix Assemble step: chicken warmed in gravy now has to be hot throughout, 74°C (165°F); ours gave no temperature for reheating cooked chicken
+# diner-style-western-sandwich
+src Egg Farmers of Canada | https://eggs.ca/recipes/western-sandwich/
+src Taste of Home | https://www.tasteofhome.com/recipes/western-omelet-sandwich/
+ok  Egg Farmers of Canada (1 sandwich) uses 2 eggs, 2 tbsp green pepper, 1 tbsp onion, 2 tbsp ham; Taste of Home (serves 2) 4 eggs, 1/2 cup each of onion and pepper, 1 cup ham, 4 slices toast. Ours (4 eggs, 80 g ham, 1/4 pepper, 1/4 onion, 4 slices bread) matches the egg count and is lighter on filling, which is fine.
+fix Cook step: pepper and onion are now softened in the buttered pan for 3 minutes before the eggs go in (both sources cook them first until tender); ours put them in raw, so they stayed crunchy after about 4 minutes
+fix Cook step: added cook until eggs are fully set with nothing runny, timer 4 -> 7 min for the extra 3 minutes of softening; ours gave no doneness for the eggs
+# donair-with-sweet-sauce
+src Jo Cooks | https://www.jocooks.com/recipes/halifax-donair/
+src The East Coast Kitchen | https://theeastcoastkitchen.com/classic-halifax-donair/
+ok  Jo Cooks (900 g beef) and East Coast Kitchen (900 g beef) both bake a tightly packed beef loaf at 350°F, 90 min or more, rest, slice thin and crisp in a pan, with a sweet milk, vinegar and garlic sauce (Jo Cooks, condensed-milk version: 1 can, 1/4 cup vinegar). Ours (180°C, probe to 71°C, 300 ml condensed milk, 1/4 cup vinegar) agrees on method and sauce.
+fix Garlic powder 1 tsp -> 2 tsp and onion powder 1 tsp -> 2 tsp: Jo Cooks uses 1 tbsp of each per 900 g, East Coast Kitchen 2 tbsp each, so about 2 1/3 tsp for our 700 g
+fix Oregano 1 tsp -> 1 1/2 tsp and salt 1 tsp -> 1 1/2 tsp: Jo Cooks uses 2 tsp oregano and 2 tsp salt per 900 g, East Coast Kitchen 2 tbsp oregano and 2 1/2 tsp salt
+fix Added ground coriander 2 tsp and black pepper 2 tsp: both sources use 1 tbsp of each per 900 g; they are the base of the donair spice
+# doro-wat-ethiopian-chicken-stew
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/doro-wat/
+src Hunter Angler Gardener Cook | https://honest-food.net/doro-wat-recipe
+ok  Chili Pepper Madness (serves 4) uses 900 g chicken, 2 onions, 2-3 tbsp berbere, 2 tbsp tomato paste, 1-2 cups stock, 40 min simmer, 4-6 eggs; Honest Food (serves 8) 1.4 kg chicken, 4 onions, 1/4 cup berbere, 1/2 cup butter, 2 cups stock, 2 hours. Ours (1.2 kg chicken, 3 onions, 3 tbsp berbere, 1/4 cup butter, 2 cups broth, 45 min, 4 eggs) agrees.
+ok  Honest Food adds 1 cup of mead or red wine; ours correctly has none. Ours states 74°C for the chicken.
+# double-bacon-cheeseburgers
+src Mommy Evolution | https://mommyevolution.com/smash-burger-recipe/
+src Food Network Kitchen | https://www.foodnetwork.com/fnk/recipes/diner-style-double-burgers-8031254
+ok  Mommy Evolution (serves 4) uses 900 g beef as eight 4 oz patties, 8 slices cheddar, 450 g bacon, smashed on a griddle 5 min a side; Food Network Kitchen uses 2 oz patties, doubled, 1 to 2 min a side on a hot griddle with 8 slices American cheese. Ours (900 g beef, eight patties, 8 cheddar, 8 bacon slices, 2-3 min a side, 71°C) agrees.
+# double-decker-special-sauce-burgers
+src Mashed | https://www.mashed.com/64553/big-mac-recipe
+src CopyKat Recipes | https://copykat.com/copycat-mcdonalds-big-mac-recipe/comment-page-1/
+ok  CopyKat (5 burgers) uses 680 g chuck as ten thin patties, a griddle at 350°F, 3-4 min a side until juices run clear, 1 cheese slice per burger, 1 tbsp minced onion and 3 pickle slices per burger; Mashed uses 2 thin patties, 1 slice cheese, mayo-based sauce with relish, mustard-free, ketchup, vinegar and sugar. Ours (700 g for 8 thin patties, 4 cheese slices, mayo and relish sauce, 71°C) agrees.
+# drive-thru-style-egg-muffin-sandwiches
+src The Country Cook | https://www.thecountrycook.net/egg-mcmuffin-mcdonalds-copycat-recipe/
+src Eating on a Dime | https://www.eatingonadime.com/mcdonalds-egg-mcmuffin/
+ok  Both (serves 4) use 4 muffins, 4 eggs in greased rings, 1/2 cup water, cover and steam 2-3 minutes until set, 4 slices Canadian bacon and 4 slices American cheese; ours does the same with a splash of water.
+fix Butter 2 tbsp -> 4 tbsp: Country Cook uses 5 tbsp and Eating on a Dime 4 tbsp for buttering the muffins and cooking eggs and bacon for 4
+fix Bacon step: peameal is raw pork, so it now says to cook through to 71°C (160°F), timer 3 -> 6 min; the sources use pre-cooked Canadian bacon at 1-2 min a side
+# drunken-noodles-pad-kee-mao
+src Omnivore's Cookbook | https://omnivorescookbook.com/drunken-noodles/
+src Jo Cooks | https://www.jocooks.com/recipes/drunken-noodles/
+ok  Omnivore's Cookbook (serves 2-4) uses 340 g fresh noodles, 170 g chicken, 2 tbsp oyster sauce, 2 tsp each soy and dark soy, 1/2 tsp fish sauce, 1 tbsp sugar; Jo Cooks (serves 4) 225 g dried noodles, 450 g chicken, 3 tbsp oyster sauce, 2 tbsp soy, 1 tbsp dark soy, 1 tbsp fish sauce, 1 tbsp sugar, chicken cooked through. Ours (450 g noodles, 400 g chicken, 2 tbsp oyster, 1 tbsp each soy, dark soy, fish sauce, 2 tsp sugar, 74°C) is in range.
+# duck-a-l-orange
+src Food Network (Laura Calder) | https://www.foodnetwork.com/recipes/duck-a-lorange-2119102
+src SBS Food (Adam Liaw) | https://www.sbs.com.au/food/the-cook-up-with-adam-liaw/recipe/quick-duck-a-la-orange/tl84u2vgz
+ok  Food Network (2 servings) uses 2 breasts, juice of 1 orange, 1/2 cup broth, 1 tbsp vinegar, 1 1/2 tbsp butter, skin side down 8-10 min; SBS (2 servings) 2 breasts started skin side down in a cold pan over medium-low, 1/4 cup sugar, 2 tbsp vinegar, 1 orange, 1 cup stock, 25 g butter. Ours (4 breasts, 2 oranges of juice, 2 tbsp sugar, 2 tbsp vinegar, 3/4 cup broth, cold-pan render) agrees.
+fix Grand Marnier or orange liqueur 2 tbsp -> orange juice 2 tbsp (sauce step updated to match): no alcohol allowed; SBS makes the sauce with no liqueur at all
+fix Butter 1 tbsp -> 2 tbsp: both sources use about 3 tbsp per 4 servings to finish the sauce; ours also has cornstarch so 2 tbsp is enough
+# duck-confit-with-lentils
+src Delicious Magazine | https://www.deliciousmagazine.co.uk/recipes/confit-duck-with-lentils/
+src RecipeTin Eats | https://www.recipetineats.com/duck-confit/
+ok  Delicious (serves 4) cures 4 legs 24 hours with 60 g salt and 8 garlic cloves, then 150°C for 4-5 hours in 1 kg duck fat, lentils 200 g with 30-50 min simmer, 2 tbsp Dijon, 1 1/2 tbsp red wine vinegar; RecipeTin (serves 4) cures 12-24 hours, 100°C for 8 hours in 750 ml fat. Ours cures 12 hours with 2 tbsp salt, 6 garlic, 1 cup Puy lentils, 25 min simmer, 1 tbsp vinegar. Agrees.
+fix Duck fat 2 cups -> 3 cups: RecipeTin uses 750 ml (3 cups) and Delicious 1 kg for 4 legs; 2 cups would not cover them
+fix Confit step: 150 min -> 210 min at 140°C and added at least 74°C (165°F) and falls off the bone; Delicious cooks 4-5 hours at 150°C and RecipeTin 8 hours at 100°C, so 2 1/2 hours at 140°C is too short
+fix Dijon mustard 1 tsp -> 1 tbsp: Delicious uses 2 tbsp for 200 g lentils, ours had 1 tsp for 1 cup
+# dutch-baby-pancake
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/dutch-baby-pancake-recipe/
+src Budget Bytes | https://www.budgetbytes.com/dutch-baby/
+ok  Sally's (serves 4, 10 inch skillet) uses 3 eggs, 3/4 cup flour, 3/4 cup milk, 2 tbsp sugar, 1/2 tsp vanilla, 3 tbsp butter, 400°F for 15 min then 350°F for 10; Budget Bytes (serves 4, 10 inch) 3 eggs, 2/3 cup each flour and milk, 2 tbsp sugar, 2 tbsp butter, 425°F for 14-15 min. Ours matches on flour, milk, butter, pan size and 425°F with a 20 min bake.
+fix Eggs 4 -> 3: both sources use 3 eggs for 2/3 to 3/4 cup each of flour and milk; 4 eggs makes it too eggy
+# egg-curry
+src Swasthi's Recipes | https://www.indianhealthyrecipes.com/egg-masala-curry-for-biryanichapathipulao/
+src Cook With Manali | https://www.cookwithmanali.com/egg-curry/
+ok  Swasthi's (serves 3) uses 3 eggs, 2 large onions, 2 large tomatoes, 1 1/2 tsp ginger-garlic, 3/4-1 tsp garam masala, 1/8 tsp turmeric; Manali (serves 3) 5 eggs, 2 onions, 3 tomatoes, 1 1/2 tsp coriander, 1/4 tsp turmeric, 1 cup water, simmer 5-6 min. Ours (8 eggs, 3 tomatoes, 2 tsp coriander, 1 tsp garam masala, 5 min simmer) agrees on eggs, tomatoes and spices.
+fix Onion 1 -> 2: both sources use 2 onions for 3 servings, so 4 servings need about 2 1/2; ours had 1
+fix Masala step: "a splash of water" -> 1 cup water: Manali uses 1 cup water for 5 eggs; 8 eggs in 1/2 cup coconut milk plus a splash would not be saucy
+# egg-drop-noodle-soup
+src I Heart Umami | https://iheartumami.com/egg-drop-noodle-soup/
+src The Woks of Life | https://thewoksoflife.com/egg-drop-soup/
+ok  I Heart Umami (1 serving) uses 2 cups stock plus 1/2 cup water, 2 eggs, 1 noodle bundle, no cornstarch; Woks of Life (serves 6) 1 l stock, 3 eggs, 3 tbsp cornstarch in 1/3 cup water, 1/2 tsp sesame oil, 1/8 tsp white pepper. Ours (1.5 l broth, 4 eggs, 2 tbsp cornstarch, 200 g noodles, 1 tsp sesame oil, 1/4 tsp white pepper) is in range.
+fix Egg drop step: added keep at a gentle simmer until the egg is set, 74°C (165°F); ours gave no doneness for the egg
+# egg-foo-young
+src The Woks of Life | https://thewoksoflife.com/egg-foo-young/
+src CopyKat Recipes | https://copykat.com/easy-egg-foo-young-recipe/
+ok  Woks of Life (serves 4) uses 6 eggs, 2 cups bean sprouts, 280 g protein, 3 cups stock with 3 tbsp cornstarch for the gravy, patties about 3/4 cup each, 2-3 min a side; CopyKat (serves 4) 6 eggs, 1/2 cup cooked chicken or shrimp, 1/2 cup mushrooms, gravy of 1 cup stock, 1 tbsp oyster sauce and 1 tbsp cornstarch, 2-3 min a side. Ours (8 eggs, 2 cups sprouts, 150 g shrimp or ham, 1 cup broth, 1 tbsp cornstarch) agrees, with more egg and less protein.
+fix Fry step: added the egg must be set all the way through, 74°C (165°F); ours only said golden
+# egg-salad-sandwiches
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/classic-egg-salad.html
+src A Family Feast | https://www.afamilyfeast.com/classic-egg-salad/comment-page-2/
+ok  Once Upon a Chef (serves 4) uses 6 eggs boiled 11 min then ice bath, 1/4 cup mayo, 2 tsp Dijon, 1/4 cup celery, 3 tbsp scallions, 1 tbsp parsley; A Family Feast 6 eggs (5 min boil plus 13 min rest) and 4-6 tbsp mayo. Ours (8 eggs for 4 sandwiches, 11 min boil, 1/3 cup mayo, 1 tsp Dijon, 1 celery, 2 green onions) matches when scaled to 8 eggs.
+# egg-salad-stuffed-avocados
+src Laura Fuentes | https://www.laurafuentes.com/egg-salad-stuffed-avocado
+src Metemgee | https://metemgee.com/egg-salad-stuffed-avocados/
+ok  Laura Fuentes (4 halves) uses 4 hard-boiled eggs, 3 tbsp mayo, 1 tbsp mustard, 3/4 tsp paprika, 2 avocados; Metemgee (4 servings) 6 eggs, 1/4 cup mayo, 1 tsp mustard, 2 avocados. Ours (4 eggs, 2 tbsp mayo, 1 tsp Dijon, 2 avocados, paprika, 11 min boil) agrees; the eggs are boiled hard.
+# egg-white-veggie-scramble
+src Skinnytaste | https://www.skinnytaste.com/mushroom-spinach-scrambled-eggs/
+src Taste of Home | https://www.tasteofhome.com/recipes/spinach-mushroom-scrambled-eggs/print
+ok  Skinnytaste (1 serving) uses 2 eggs plus 1 white, 1 1/2 cups mushrooms, 1/2 cup spinach, 1/2 tbsp oil, 2 tbsp cheese, scrambled until no liquid egg remains; Taste of Home (serves 2) 2 eggs plus 2 whites, 1/2 cup mushrooms, 1/2 cup spinach, 1 tsp butter, 2 tbsp provolone. Our vegetables, oil and cheese for 2 agree.
+fix Egg whites 1 1/2 cup -> 3/4 cup: 1 1/2 cups is about 11 whites plus an egg, 6 egg-equivalents each; sources use 4 to 6 egg-equivalents for 2 servings (about 3/4 cup whites plus 1 egg)
+fix Scramble step: just set -> set with no liquid egg left, 74°C (165°F), as both sources cook until no liquid egg remains
+# eggnog-french-toast
+src Taste of Home | https://www.tasteofhome.com/recipes/eggnog-french-toast
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/egg-nog-french-toast
+ok  Taste of Home (24 slices) uses 8 eggs and 2 cups eggnog, soaked 2 min a side, cooked on a hot griddle until golden and cooked through; Tastes Better (8 slices) 4 eggs, 2/3 cup eggnog, 1 tbsp brown sugar, 1 tsp cinnamon, 1/2 tsp nutmeg, 1/4 cup flour. Ours matches on bread, spices, butter and medium heat.
+fix Eggs 2 -> 3: Tastes Better uses 4 eggs and Taste of Home 2 1/2 eggs per 8 slices to 2/3 cup eggnog; ours had 1 cup eggnog and only 2 eggs, too thin to set
+fix Cook step: added cooked through, 74°C (165°F), as Taste of Home says; ours said only golden
+# eggplant-involtini
+src Ahead of Thyme | https://www.aheadofthyme.com/eggplant-rollatini/
+src The Chopping Block | https://www.thechoppingblock.com/blog/easy-eggplant-involtini
+ok  Ahead of Thyme (4-6 servings) uses 2 eggplants, 1 cup ricotta, 1 1/2 cups mozzarella, 1/2 cup parmesan, 1 egg, 2 cups marinara, eggplant roasted at 375°F then baked 40 min; Chopping Block 2 eggplants, 1 1/2 cups ricotta, eggplant at 425°F for 18-20 min, bake about 25 min. Ours (2 eggplants, 1 1/2 cups ricotta, 150 g mozzarella, 50 g parmesan, 2 cups marinara, 220°C then 190°C for 25 min) agrees.
+fix Bake step: added the filling must be hot and set, 74°C (165°F), since it holds a raw egg
+# eggs-benedict
+src Once Upon a Chef | https://onceuponachef.com/recipes/eggs-benedict.html
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/eggs-benedict-recipe-1928006.amp
+ok  Once Upon a Chef (serves 4) uses 8 eggs, 3 yolks, 1 1/2 tbsp lemon juice, 12 tbsp butter, 8 slices Canadian bacon, 4 muffins; Food Network (serves 6) 12 eggs, 2 yolks, 1 1/3 cups butter, 12 slices bacon. Ours (8 eggs, 3 yolks, 1/2 cup butter, 1/2 lemon, 8 bacon slices, 4 muffins) agrees.
+fix Hollandaise now cooked: whisk yolks with lemon juice over barely simmering water to 74°C (165°F), then add hot butter, timer 5 -> 8; Once Upon a Chef blends raw yolks with hot butter, which leaves them undercooked (Food Network does cook them over water)
+fix Poach step: 3 minutes -> until whites and yolks are fully set, about 5 minutes, timer 4 -> 5: both sources leave a runny yolk, which our egg rule does not allow
+fix Bacon step: added cooked through, 71°C (160°F): peameal is raw pork, and the sources only warm pre-cooked Canadian bacon
+# eggs-florentine
+src Love and Lemons | https://www.loveandlemons.com/eggs-florentine/
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/eggs-florentine/
+ok  Love and Lemons (serves 4) uses 8 eggs, 3 yolks, 1/2 cup butter, 1 tbsp lemon juice, 10 oz spinach, 2 garlic cloves, poached 3 1/2 to 4 min; Tastes Better 4 yolks, 4 tbsp butter, 10 cups baby spinach, poached 3 to 4 min. Ours (8 eggs, 3 yolks, 1/2 cup butter, 300 g spinach) agrees.
+fix Hollandaise now cooked: whisk yolks with lemon juice over barely simmering water to 74°C (165°F), then add hot butter, timer 5 -> 8; both sources use raw yolks that are only warmed by hot butter
+fix Poach step: now until whites and yolks are fully set, about 5 minutes, timer 4 -> 5 (ours gave no time; both sources leave a runny yolk, not allowed)
+# eggs-in-purgatory
+src The Mediterranean Dish | https://www.themediterraneandish.com/eggs-in-purgatory
+src Preppy Kitchen | https://preppykitchen.com/eggs-in-purgatory/
+ok  The Mediterranean Dish (serves 4) uses 28 oz tomatoes, 3 tbsp oil, 4 eggs, simmer sauce about 20 min; Preppy Kitchen (serves 4) 2 cans (29 oz) tomatoes, 2 tbsp oil, 6 eggs, covered 4 to 6 min. Ours (796 ml crushed tomatoes, 2 tbsp oil, 3 garlic cloves, 1 tsp pepper flakes, 4 eggs for 2) agrees on the sauce.
+fix Eggs step: until whites set and yolks runny -> until whites and yolks fully set, 74°C (165°F), timer 7 -> 8: both sources serve runny yolks, but our egg rule allows no undercooked egg
+# english-muffin-breakfast-pizzas
+src Our Best Bites | https://ourbestbites.com/english-muffin-breakfast-pizzas/
+src Real Mom Kitchen | https://www.realmomkitchen.com/english-muffin-breakfast-pizzas
+ok  Our Best Bites (6 muffins, 12 halves) uses 4 eggs, 12 ham slices, 3/4 to 1 cup cheese, 400°F for 15 min; Real Mom Kitchen (3 muffins) 6 eggs, 1 cup ham, 1 cup cheddar, 350°F for 10 min. Ours (4 muffins, 4 eggs, 100 g ham, 150 g mozzarella, 400°F for 8 min) agrees.
+fix Egg step: just set -> set with no liquid egg left, and Bake step: egg hot throughout at 74°C (165°F); ours gave no doneness for the egg
+# escovitch-fish
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/escovitch-fish-19549636
+src Global Table Adventure | https://globaltableadventure.com/recipe/recipe-jamaican-escovitch-fish/
+ok  Food Network (serves 4) uses 450 g snapper fillets, 1/2 cup oil, fry 5 min a side, 3 tbsp vinegar, 1 tbsp brown sugar, 8 pimento berries, pickle simmered 2-3 min; Global Table Adventure 6 fillets, 1 1/2 cups vinegar, 2 tbsp sugar, 10 allspice berries, vegetables simmered 5 min. Ours (800 g fish, 1/2 cup oil, 1 cup vinegar, 1 tbsp sugar, 8 allspice, 2 min pickle, fish flakes at 70°C) is in range.
+# falafel-pitas-with-tahini-slaw
+src A Cedar Spoon | https://www.acedarspoon.com/falafel-sliders-with-tahini-slaw/
+src Experience Life | https://experiencelife.lifetime.life/recipe/make-your-own-falita-aka-falafel-pita/
+ok  A Cedar Spoon (6 servings) uses 1/2 cup tahini, 2 garlic cloves, juice of 1 lemon, 2 tbsp water and 1/2 cup red cabbage; Experience Life (6 pitas) 1/2 cup tahini, 1/4 cup lemon juice, 1/2 tsp salt and cabbage with carrots for the slaw. Ours (1/3 cup tahini, 1 lemon, 1 garlic clove, 2 cups cabbage and a carrot for 4 pitas) agrees per serving.
+fix Falafel step: no temperature given -> bake at 200°C (400°F), turning once; A Cedar Spoon bakes raw falafel at 350°F for 30 min, and our frozen or pre-cooked falafel needs only a hotter, shorter bake (15 min timer kept)
+# farro-bowls-with-roasted-veg
+src Sur La Table | https://www.surlatable.com/recipe/REC-445497/REC-445497
+src Fustini's | https://www.fustinis.com/blogs/recipes/roasted-fall-veggie-bowl
+ok  Sur La Table (serves 4) uses 2 cups dry farro, 6 cups squash, sprouts and cauliflower, 1 can chickpeas, 4 tbsp oil, roasted at 400°F for 25 min, tahini-lemon dressing; Fustini's 1 1/2 cups farro, 2 cups squash, 2 cups sprouts, 6 tbsp oil, 425°F for 18 min, 2 tbsp tahini. Ours (1 1/2 cups farro, 3 cups squash, 300 g sprouts, 1 can chickpeas, 3 tbsp oil, 220°C/425°F for 25 min, 3 tbsp tahini) agrees.
+# fattoush
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/fattoush-middle-eastern-bread-salad.html
+src RecipeTin Eats | https://www.recipetineats.com/lebanese-fattoush-salad/
+ok  Once Upon a Chef (serves 4) uses 6 tbsp oil, 4 tbsp lemon juice, 1 tsp sumac, 1/2 cup each mint and parsley, 2 cups pita chips baked at 375°F for 10 min; RecipeTin Eats (serves 5-6) 1/4 cup oil, 2 tbsp lemon juice, 2 tsp pomegranate molasses, 1 tsp sumac, pita baked at 425°F for 5 min. Ours (1/2 cup oil in all, 2 lemons, 2 tsp sumac, 1 tbsp pomegranate molasses, pita at 200°C for 8 min) agrees; ours is a little more tart and herby.
+# feijoada-black-bean-and-pork-stew
+src The Woks of Life | https://thewoksoflife.com/2016/06/feijoada-recipe/
+src Food Network (Jamie Oliver) | https://www.foodnetwork.com/recipes/jamie-oliver/feijoada-traditional-brasilian-stew-recipe-1941516
+ok  Woks of Life (serves 8) uses 450 g dried black beans soaked overnight, 225 g bacon, 2 onions, 10 garlic cloves, 5 bay leaves, simmered 1 1/2 to 2 hours; Jamie Oliver (serves 4) 450 g beans, 2 onions, 6 garlic cloves, 5 bay leaves, simmered about 1 hour after 1 hour of pre-cooking. Ours (500 g beans, 2 onions, 6 garlic, 3 bay leaves, 150 min simmer) agrees on the beans and aromatics.
+fix Pork shoulder 500 g -> 1 kg: Woks of Life uses 1.8 kg bone-in pork shoulder (about 1.3 kg boneless) for 8 servings with 450 g beans and Jamie Oliver over 2 kg of meat for 4; 500 g was far too little for 500 g beans
+fix Simmer step: pork must be tender and at least 71°C (160°F); ours gave no temperature
+# filet-mignon-with-red-wine-jus
+src Canada Beef | https://canadabeef.ca/recipes/pan-seared-filet-mignon-with-herbed-butter-baste/
+src Food Network | https://www.foodnetwork.com/recipes/the-perfect-filet-mignon-11974001
+ok  Canada Beef (serves 2) sears 3 min, flips and bastes with 2 tbsp butter and thyme for 3 min, then 400°F for 4-5 min to at least 63°C, rests 5 min; Food Network (serves 2) sears and bastes with butter and thyme, then a shallot pan sauce with 1/4 cup broth and 3 tbsp butter. Ours (3 min a side, baste, 200°C oven, 5 min rest, 3 tbsp butter in all) agrees; doneness uses the app's temperature setting.
+fix Dry red wine 1/2 cup -> red wine vinegar 1 1/2 tsp, beef broth 1/2 cup -> 1 cup (jus step updated): no alcohol allowed; per the house rule red wine becomes broth plus 1 tbsp red wine vinegar per cup. The dish name still says Red Wine Jus; I cannot change a name in a fix block, so the main session should decide whether to rename it
+# finnish-meat-pies-lihapiirakka
+src Hunter Angler Gardener Cook | https://honest-food.net/lihapiirakka-finnish-meat-pies
+src CookEatShare | https://app.cookeatshare.com/recipes/lihapiirakka-finnish-meat-pie-327111/cook
+ok  Honest Food (12 pies) uses 4 cups flour, 1 packet yeast, 1 cup milk plus 1/4 cup water, 1/2 cup butter, 1 lb meat, 1 cup cooked rice, fried at 350°F for 2-3 min a side; CookEatShare (baked version, 4-6 servings) 3 cups flour, 1 packet yeast, 1 cup milk, 6 tbsp butter, 450 g beef and pork, 1 1/4 cups rice, 1 egg. Ours (3 1/2 cups flour, 2 tsp yeast, 1 1/4 cups milk, 450 g beef, 1 cup rice, 16 pies, fried at 175°C/350°F, 71°C beef) agrees; ours is a leaner dough with less butter and sugar than both sources, which is within normal variation.
+# finnish-salmon-soup-lohikeitto
+src True North Kitchen | https://true-north-kitchen.com/traditional-finnish-salmon-soup-lohikeitto/
+src Not Quite Nigella | https://www.notquitenigella.com/2025/06/09/lohikeitto-finnish-salmon-soup/
+ok  True North Kitchen (serves 4) uses 450 g salmon, 450 g potatoes, 1 l water, 1 cup cream, 1/2 cup dill, salmon simmered 5 min; Not Quite Nigella (serves 4) 500 g salmon, 450 g potatoes, 700 ml stock, 300 ml cream, 3 tbsp butter, 220 g leek, allspice, salmon 3 min. Ours (500 g salmon, 500 g potatoes, 1 l broth, 1 cup cream, allspice, leek, dill, fish flakes at 70°C) agrees.
+# firecracker-chicken
+src Damn Delicious | https://damndelicious.net/2014/04/23/firecracker-chicken/
+src Mel's Kitchen Cafe | https://www.melskitchencafe.com/firecracker-chicken/
+ok  Damn Delicious (serves 4) uses 450 g chicken, 1/2 cup cornstarch, 2 eggs, 1/3 cup buffalo sauce, 3/4 cup brown sugar, 1 tbsp vinegar, chicken to 165°F; Mel's (serves 6) 900 g chicken, 1 cup cornstarch, 1/3 cup hot sauce, 1 cup brown sugar, 2 tsp vinegar. Both fry the coated chicken then bake it in the sauce; ours pan-fries it through and simmers the sauce, a normal shortcut.
+fix Cornstarch 1/3 cup -> 1/2 cup: both sources use about 1/2 cup per 450 g chicken (about 3/4 cup for 700 g); 1/2 cup is enough for pan-frying and ours was thin for the coating
+fix Brown sugar 1/2 cup -> 3/4 cup: Damn Delicious uses 3/4 cup and Mel's 1 cup sugar to 1/3 cup hot sauce; ours had only 1/2 cup against 1/3 cup hot sauce, too thin and sharp
+fix Fry step: added cooked through, 74°C (165°F), as Damn Delicious says; ours gave no temperature

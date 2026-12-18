@@ -316,10 +316,10 @@ Salt and pepper | taste | S
 
 # firecracker-chicken | 4 | Easy
 Chicken breasts | 700 g | M
-Cornstarch | 1/3 cup | P
+Cornstarch | 1/2 cup | P
 Eggs | 2 | D
 Hot sauce (Frank's style) | 1/3 cup | P
-Brown sugar | 1/2 cup | P
+Brown sugar | 3/4 cup | P
 Apple cider vinegar | 1 tbsp | P
 Red pepper flakes | 1/2 tsp | P
 Garlic | 2 cloves | V
@@ -329,7 +329,7 @@ Vegetable oil | 3 tbsp | S
 Salt | taste | S
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
 - Coat | | Cube the chicken, season, toss in cornstarch, then beaten egg.
-- Fry | 8 | Pan-fry in the oil until golden and cooked through.
+- Fry | 8 | Pan-fry in the oil until golden and cooked through, 74°C (165°F).
 - Sauce | 3 | Simmer the hot sauce, sugar, vinegar, pepper flakes and garlic until syrupy. Toss with the chicken and top with green onions.
 
 # potato-and-chorizo-tacos | 4 | Easy
@@ -477,7 +477,7 @@ Salt | taste | S
 
 # egg-curry | 4 | Easy
 Eggs | 8 | D
-Onion | 1 | V
+Onion | 2 | V
 Tomatoes | 3 | V
 Garlic | 3 cloves | V
 Fresh ginger, grated | 1 tbsp | V
@@ -493,7 +493,7 @@ Vegetable oil | 3 tbsp | S
 Salt | taste | S
 - Eggs | 10 | Boil the eggs for 10 minutes, cool and peel. Make a few shallow slits in each and fry in 1 tbsp oil with a pinch of turmeric until blistered.
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
-- Masala | 15 | Cook the onion in the rest of the oil until golden, then the garlic, ginger, chili and spices, then the chopped tomatoes until jammy. Add the coconut milk and a splash of water.
+- Masala | 15 | Cook the onion in the rest of the oil until golden, then the garlic, ginger, chili and spices, then the chopped tomatoes until jammy. Add the coconut milk and 1 cup water.
 - Simmer | 5 | Add the eggs and simmer. Top with cilantro.
 
 # sardine-pasta-with-lemon-and-breadcrumbs | 4 | Easy

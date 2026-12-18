@@ -1,8 +1,10 @@
 # donair-with-sweet-sauce | 4 | Medium
 Lean ground beef | 700 g | M
-Garlic powder | 1 tsp | P
-Onion powder | 1 tsp | P
-Dried oregano | 1 tsp | P
+Garlic powder | 2 tsp | P
+Onion powder | 2 tsp | P
+Dried oregano | 1 1/2 tsp | P
+Ground coriander | 2 tsp | P
+Black pepper | 2 tsp | P
 Paprika | 1 tsp | P
 Cayenne pepper | 1/4 tsp | P
 Breadcrumbs | 1/4 cup | P
@@ -12,7 +14,7 @@ Garlic | 1 clove | V
 Large pitas | 4 | B
 Tomatoes | 2 | V
 Onion | 1 | V
-Salt | 1 tsp | S
+Salt | 1 1/2 tsp | S
 - Meat loaf | | Heat the oven to 180°C (350°F). Mix the beef, spices, breadcrumbs and salt, then knead for several minutes until very smooth and sticky. Shape into a tight loaf.
 - Bake | 60 | Bake on a rack until it reaches 71°C. Cool slightly, then slice very thin.
 - Sweet sauce | | Whisk the condensed milk with the grated garlic, then slowly whisk in the vinegar until thick.
@@ -370,9 +372,9 @@ Lemon | 1/2 | V
 Cayenne pepper | pinch | P
 Fresh chives | 1 tbsp | V
 Salt | taste | S
-- Hollandaise | 5 | Melt the butter until hot. Blend the yolks with the lemon juice and a pinch of salt, then with the blender running pour in the hot butter in a thin stream until thick. Add cayenne. Keep warm.
-- Bacon and muffins | 5 | Sear the bacon until browned. Split and toast the muffins.
-- Poach | 4 | Bring a wide pan of water to a gentle simmer with the vinegar. Crack each egg into a cup, slide it in and poach for 3 minutes. Lift out with a slotted spoon.
+- Hollandaise | 8 | Melt the butter until hot. Whisk the yolks with the lemon juice and a pinch of salt in a heatproof bowl set over barely simmering water until thick and 74°C (165°F). Take off the heat and whisk in the hot butter in a thin stream until thick. Add cayenne. Keep warm.
+- Bacon and muffins | 5 | Sear the bacon until browned and cooked through, 71°C (160°F). Split and toast the muffins.
+- Poach | 5 | Bring a wide pan of water to a gentle simmer with the vinegar. Crack each egg into a cup, slide it in and poach until the whites and yolks are fully set, about 5 minutes. Lift out with a slotted spoon.
 - Assemble | | Top each muffin half with bacon, an egg and hollandaise. Finish with chives.
 
 # avocado-toast-with-jammy-eggs | 2 | Easy

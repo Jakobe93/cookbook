@@ -583,7 +583,7 @@ Salt and pepper | taste | S
 - Eggplant | 20 | Cut the eggplant lengthwise into thin slices, brush with oil, season and roast at 220°C (425°F) until soft and lightly golden.
 - Filling | | Mix the ricotta, half the parmesan, egg, chopped basil, garlic, lemon zest, salt and pepper.
 - Roll | | Spread filling on each slice and roll up. Lay seam-side down on marinara in a baking dish.
-- Bake | 25 | Top with mozzarella and the rest of the parmesan and bake at 190°C (375°F) until bubbling.
+- Bake | 25 | Top with mozzarella and the rest of the parmesan and bake at 190°C (375°F) until bubbling and the filling is hot and set, 74°C (165°F).
 
 # duck-a-l-orange | 4 | Medium
 Duck breasts | 4 | M
@@ -591,14 +591,14 @@ Oranges | 3 | V
 Sugar | 2 tbsp | P
 Red wine vinegar | 2 tbsp | P
 Chicken broth | 3/4 cup | P
-Grand Marnier or orange liqueur | 2 tbsp | P
+Orange juice | 2 tbsp | P
 Cornstarch | 1 tsp | P
-Butter | 1 tbsp | D
+Butter | 2 tbsp | D
 Fresh thyme | 2 | V
 Salt and pepper | taste | S
 - Duck | 18 | Score the skin and season. Start skin-side down in a cold pan over medium-low and render until crisp, then flip and cook to {duck}. Rest.
 - Gastrique | 4 | Melt the sugar until amber, then carefully add the vinegar and stir until smooth.
-- Sauce | 8 | Add the juice of 2 oranges, the zest of one, the broth and liqueur and simmer. Thicken with the cornstarch mixed in a little water and swirl in the butter.
+- Sauce | 8 | Add the juice of 2 oranges, the zest of one, the broth and the extra 2 tbsp orange juice and simmer. Thicken with the cornstarch mixed in a little water and swirl in the butter.
 - Serve | | Slice the duck and serve with the sauce and segments of the last orange.
 
 # braised-lamb-shanks | 4 | Medium

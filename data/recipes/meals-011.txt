@@ -599,7 +599,7 @@ Salt | taste | S
 
 # feijoada-black-bean-and-pork-stew | 8 | Medium
 Dried black beans, soaked overnight | 500 g | P
-Pork shoulder, cubed | 500 g | M
+Pork shoulder, cubed | 1 kg | M
 Smoked sausage, gluten-free | 300 g | M
 Thick-cut bacon | 200 g | M
 Onions | 2 | V
@@ -611,7 +611,7 @@ Long-grain rice | 2 cup | P
 Water | 2.5 l | S
 Salt and pepper | taste | S
 - Brown | 12 | Cook the chopped bacon in a large pot until crisp, then brown the pork and sliced sausage. Add the onions and garlic until soft.
-- Simmer | 150 | Add the drained beans, bay leaves and water. Simmer, partly covered, until the beans are creamy and the pork is tender. Mash some beans to thicken.
+- Simmer | 150 | Add the drained beans, bay leaves and water. Simmer, partly covered, until the beans are creamy and the pork is tender and at least 71°C (160°F). Mash some beans to thicken.
 - Greens | 5 | Sauté the shredded greens with a little garlic and salt.
 - Serve | 15 | Cook the rice. Serve the feijoada with rice, greens and orange slices.
 
@@ -811,15 +811,15 @@ Coarse salt | 2 tbsp | S
 Garlic | 6 cloves | V
 Fresh thyme | 6 | V
 Bay leaves | 2 | P
-Duck fat or olive oil | 2 cup | P
+Duck fat or olive oil | 3 cup | P
 French green (Puy) lentils | 1 cup | P
 Shallot | 1 | V
 Carrot | 1 | V
-Dijon mustard | 1 tsp | P
+Dijon mustard | 1 tbsp | P
 Red wine vinegar | 1 tbsp | P
 Fresh parsley | 2 tbsp | V
 - Cure | 720 | Rub the duck legs with the salt, crushed garlic and thyme and refrigerate overnight.
-- Confit | 150 | Rinse and pat dry. Cover with the duck fat in a snug dish and bake at 140°C (275°F) until the meat is very tender.
+- Confit | 210 | Rinse and pat dry. Cover with the duck fat in a snug dish and bake at 140°C (275°F) for about 3 1/2 hours, until the meat is very tender, pulls from the bone and reaches at least 74°C (165°F).
 - Lentils | 25 | Cook the lentils with the bay leaves until tender. Toss with the diced shallot and carrot sautéed in a little duck fat, the mustard, vinegar and parsley.
 - Crisp | 10 | Crisp the duck legs skin-side down in a hot pan until deep golden. Serve on the lentils.
 
@@ -827,8 +827,8 @@ Fresh parsley | 2 tbsp | V
 Beef tenderloin steaks | 2 | M
 Shallot | 1 | V
 Garlic | 1 clove | V
-Dry red wine | 1/2 cup | P
-Beef broth | 1/2 cup | P
+Red wine vinegar | 1 1/2 tsp | P
+Beef broth | 1 cup | P
 Fresh thyme | 2 | V
 Butter | 3 tbsp | D
 Asparagus | 250 g | V
@@ -836,7 +836,7 @@ Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Season | 20 | Season the steaks well and let them sit at room temperature.
 - Sear | 10 | Sear in 1 tbsp oil in a very hot oven-safe pan, 3 minutes a side, then baste with 1 tbsp butter and thyme. Finish in a 200°C (400°F) oven to {red:3}, then rest 5 minutes; it climbs to {redfinal}.
-- Jus | 6 | Soften the shallot and garlic in the pan, add the wine and reduce by half, then the broth. Reduce again and swirl in 1 tbsp butter.
+- Jus | 6 | Soften the shallot and garlic in the pan, add the broth and vinegar and boil until reduced by half. Swirl in 1 tbsp butter.
 - Asparagus | 4 | Cook the asparagus in the rest of the oil and butter. Serve with the steaks and jus.
 
 # chicken-supreme-with-mushroom-cream | 4 | Medium
