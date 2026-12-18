@@ -1,0 +1,67 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# carne-asada-burritos
+src Isabel Eats | https://www.isabeleats.com/carne-asada-burrito/
+src Recipe Girl | https://www.recipegirl.com/carne-asada-burritos/
+ok  Isabel Eats uses 900 g flank/skirt for 4 burritos, 1/3 cup oil, 2-4 h marinade (no more than 8 h); Recipe Girl 900 g for 8 burritos, 6 tbsp oil, 2-24 h marinade. Ours (700 g for 4, 30 min to 12 h, rice 1:2 water) is in range.
+fix Vegetable oil 2 tbsp -> 1/4 cup: ours had about 3/4 cup citrus juice to 2 tbsp oil; both sources use 5-6 tbsp oil for 900 g (about 4 tbsp for our 700 g)
+fix Grill step "to medium" -> until a thermometer reads 63°C (145°F), and timer 8 -> 14 min: no safe temperature was given; sources grill flank 6-10 min per side (Recipe Girl says medium is 135-145°F)
+# carnitas-lettuce-wraps
+src Laura Fuentes | https://www.laurafuentes.com/pork-carnitas-lettuce-cups
+src Fake Ginger | https://fakeginger.com/crockpot-carnitas-lettuce-wraps/
+ok  Laura Fuentes uses 900 g boneless pork shoulder for 6 with cumin, oregano, chili powder, orange juice, 4 garlic cloves, and crisps the shredded meat in a pan; Fake Ginger 1.4-1.8 kg shoulder for about 12 with 1 tsp cumin, 1 tsp chili powder, 1 1/2 tsp salt, then crisps shredded pork at 200°C (400°F) for 10 min. Ours (1.5 kg for 6, 2 tsp salt, 10 min crisp) is in range; both sources cook it low and slow until shreddable.
+fix Braise step: added "reaches at least 71°C (160°F) and" before "falls apart": no safe pork temperature was stated (sources only say cook until it shreds)
+# carrot-ginger-soup
+src The Endless Meal | https://www.theendlessmeal.com/carrot-soup/
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/carrot-ginger-soup/?load_all_comments=1
+ok  The Endless Meal uses 900 g carrots, 1 l stock, 1 onion, 2 tbsp ginger, 2 cloves garlic, a 400 ml can coconut milk, 15 min simmer; Feel Good Foodie 900 g carrots, 1 l broth, 1 tbsp ginger, 3 garlic, 1 can light coconut milk, serves 4. Ours (700 g carrots, 1 l broth, 2 tbsp ginger, 1/2 cup coconut milk, 20 min simmer) is a little lighter but in range.
+# cashew-chicken
+src RecipeTin Eats | https://www.recipetineats.com/chinese-cashew-chicken/
+src Red House Spice | https://redhousespice.com/cashew-chicken-stir-fry/
+ok  RecipeTin Eats uses 500 g chicken, 3 tbsp soy, 3 tbsp oyster sauce, 1 tbsp cornstarch, 6 tbsp water, 3/4 cup cashews for 4; Red House Spice 340 g chicken, 1 tbsp oyster, 1 tbsp soy, 2 tsp cornstarch, 3 tbsp water, 115 g cashews for 3. Ours (600 g, 3 tbsp soy, 2 tbsp oyster, 1 tbsp hoisin, 3/4 cup cashews) matches on salty sauces and cashews; the chicken is already cooked to 74°C (165°F).
+fix Water 2 tbsp -> 5 tbsp in the sauce step, and the sauce is simmered 2 min (timer 1 -> 2) before the cashews go in: scaled to 600 g chicken, the sources use 5-7 tbsp water with the same amount of soy and oyster sauce; ours was too concentrated
+# cauliflower-cheese-soup
+src Taste of Home | https://www.tasteofhome.com/recipes/cheddar-cauliflower-soup
+src Fuss Free Flavours | https://fussfreeflavours.com/cauliflower-cheese-soup/
+ok  Taste of Home uses 1 head cauliflower, 1 onion, 400 ml broth, 3 cups milk, 2 cups (about 200 g) cheddar for 2 quarts; Fuss Free Flavours 1 medium cauliflower, 500 ml stock, 200 ml milk, 150 g mature cheddar, 1 tsp Dijon, 15-20 min simmer for 5 servings. Ours (1 cauliflower, 750 ml broth, 1/2 cup cream, 200 g cheddar, 1 tsp Dijon, 15 min) agrees.
+# cauliflower-hash-breakfast-bowls
+src The Almond Eater | https://thealmondeater.com/cauliflower-breakfast-bowl/
+src Ruled Me | https://www.ruled.me/cauliflower-bacon-hash/
+ok  The Almond Eater uses 1 cup cauliflower, 2 slices bacon and 1 egg per serving, hash cooked in bacon fat; Ruled Me 340 g cauliflower, 4 bacon slices, 4 eggs, 1/2 tsp smoked paprika for 4. Ours (3 cups florets, 4 bacon, 2 eggs for 2, 12 min hash) is in range.
+fix Eggs step: cover 3 min -> 5 min, until whites are opaque and yolks firm, 74°C (165°F): the Almond Eater cooks eggs 1-3 min for a runny yolk, which is not safe; ours only said "until set"
+fix Bacon step: added "and cooked through (71°C (160°F))" so the pork step states a temperature
+# cauliflower-steaks-with-chimichurri
+src Inspired Taste | https://inspiredtaste.net/48013/chimichurri-cauliflower-steaks
+src Food Network Kitchen | https://www.foodnetwork.com/fnk/recipes/chimichurri-cauliflower-steaks-with-mashed-sweet-potatoes-11197823
+ok  Inspired Taste uses 1 head for 2 mains, 204°C (400°F), sear then roast 8-10 min; Food Network Kitchen 1 large head for 2, 204°C (400°F), 15 min. Ours (2 heads for 4, 220°C (425°F), 25 min sear and roast, 3 garlic cloves, 1/2 tsp flakes) is in range.
+fix Red wine vinegar 2 tbsp -> 1/4 cup: Inspired Taste uses 60-80 ml vinegar to 120 ml oil and Food Network Kitchen 120 ml vinegar to 180 ml oil; ours was about 1 part vinegar to 5 parts oil, too oily
+# breakfast-burrito-bowls
+src House of Yumm | https://houseofyumm.com/breakfast-burrito-bowls/
+src The Busy Baker | https://thebusybaker.ca/wprm_print/breakfast-burrito-bowls
+ok  House of Yumm uses 10 eggs for 5 (2 each), 450 g potatoes, 2 tbsp oil, crisp potatoes; The Busy Baker 6 eggs and 3/4 cup cheese for 4. Ours (8 eggs for 4, 3 cups hash browns, 75 g cheese, 15 min potatoes) is in range.
+fix Eggs step: "scramble until softly set" -> until fully set with no liquid egg, 74°C (165°F): soft scrambled eggs are undercooked
+# breakfast-crunchwrap
+src The Girl on Bloor | https://thegirlonbloor.com/breakfast-crunchwrap/
+src Eating on a Dime | https://www.eatingonadime.com/taco-bell-breakfast-crunchwrap-recipe/
+ok  The Girl on Bloor uses 8 eggs, 4 hash brown patties, 1 cup cheddar for 4, cooks eggs 3-4 min, fries 2-3 min per side; Eating on a Dime 3 eggs, 2 patties, 1/2 cup cheddar for 2, fries 1-2 min per side. Ours (6 eggs, 4 patties, 150 g cheese, 6 min crisp) is in range.
+fix Sausage temperature 71°C (160°F) moved from the hash brown step to the Fillings step where the sausage is cooked, and eggs scrambled until fully set, 74°C (165°F): the egg step had no temperature and the sausage note was in the wrong step
+# breakfast-egg-muffins
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/egg-muffins-recipe
+src Love and Lemons | https://loveandlemons.com/egg-muffins/
+ok  Sally's uses 8 eggs, 1/3 cup milk, 190°C (375°F), 18-20 min, keeps 5 days; Love and Lemons 9 eggs, 175°C (350°F), 22-24 min, keeps 3 days, reheats 30 s. Ours (10 eggs, 1/4 cup milk, 180°C (350°F), 22 min, 4 days) matches.
+fix Bake step: "set in the middle" -> set in the middle and 74°C (165°F): the egg doneness temperature was missing
+# breakfast-enchiladas
+src Well Plated | https://www.wellplated.com/breakfast-enchiladas/
+src Taste of Home | https://www.tasteofhome.com/recipes/breakfast-enchiladas/
+ok  Well Plated uses 8 eggs, 450 g sausage, 444 ml sauce, 170 g cheese, 8 tortillas, 190°C (375°F) for 15 min; Taste of Home 6 eggs, 225 g sausage, 295 ml sauce, 8 tortillas, 175°C (350°F) for 25-30 min. Scaled to our 10 tortillas, ours (10 eggs, 450 g sausage, 540 ml sauce, 250 g cheese, 190°C (375°F), 20 min) agrees.
+fix Filling step: eggs scrambled until set with no liquid egg (both sources stop "almost set"), and sausage temperature now written 71°C (160°F); Bake step: bake until bubbling and the centre reaches 74°C (165°F), because the eggs finish cooking in the oven
+# breakfast-fried-rice
+src RecipeTin Eats | https://www.recipetineats.com/egg-fried-rice/comment-page-5/
+src My Korean Kitchen | https://mykoreankitchen.com/breakfast-egg-fried-rice/
+ok  RecipeTin Eats uses 2 cups cold rice, 3 eggs, 1 tbsp soy, 2-2.5 tbsp oil, 3/4 cup green onion for 2-3 servings; My Korean Kitchen 1 cup rice, 2 eggs, 1/2 tbsp soy, 1/2 tbsp sesame oil for 1 serving. Ours (2 cups rice, 3 eggs, 1 tbsp soy, 2 tbsp oil) matches.
+fix Eggs step (timer 2 -> 3 min): "Fry 2 eggs sunny-side up" -> fry, flipping once, until whites and yolks are fully set, 74°C (165°F): runny yolks break the egg rule (My Korean Kitchen stops at 70-80% cooked, ours keeps eggs fully cooked)
+fix Rice step: beaten egg scrambled until fully set, 74°C (165°F) (RecipeTin Eats says "until fully cooked")
+# breakfast-nachos
+src Budget Bytes | https://budgetbytes.com/?p=67315
+src Two Peas and Their Pod | https://www.twopeasandtheirpod.com/breakfast-nachos/
+ok  Budget Bytes uses 6 eggs, 425 g chips, 115 g cheddar for 4, 175°C (350°F) for 5-7 min; Two Peas 6 eggs, 310 g chips, 300 g cheese for 6, broil about 2 min. Ours (6 eggs, 250 g chips, 250 g cheese for 4, 200°C (400°F), 8 min) is in range.
+fix Eggs step: scramble until fully set with no liquid egg, 74°C (165°F): both sources leave the eggs "slightly wet" to finish in the oven, which is not safe; ours said "just set"

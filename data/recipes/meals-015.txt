@@ -51,8 +51,8 @@ Soy sauce | 1 tbsp | P
 Chili crisp | 1 tsp | P
 Sesame oil | 1/2 tsp | P
 Vegetable oil | 2 tbsp | S
-- Eggs | 2 | Fry 2 eggs sunny-side up in half the oil and set aside. Beat the third.
-- Rice | 5 | Fry the garlic, peas and green onion whites in the rest of the oil, then the rice until hot. Push aside, scramble the beaten egg, then toss together with the soy sauce and sesame oil.
+- Eggs | 3 | Fry 2 eggs in half the oil, flipping once, until the whites and yolks are fully set, 74°C (165°F), and set aside. Beat the third.
+- Rice | 5 | Fry the garlic, peas and green onion whites in the rest of the oil, then the rice until hot. Push aside, scramble the beaten egg until fully set, 74°C (165°F), then toss together with the soy sauce and sesame oil.
 - Serve | | Top with the fried eggs, green onion tops and chili crisp.
 
 # corned-beef-hash | 4 | Easy
@@ -185,8 +185,8 @@ Cheddar, shredded | 150 g | D
 Salsa | 1/2 cup | P
 Vegetable oil | 1 tbsp | S
 Salt and pepper | taste | S
-- Hash browns | 15 | Bake or fry the hash brown patties until crisp. Make sure no pink is left in the sausage (71°C).
-- Fillings | 8 | Brown the sausage, then add the beaten eggs and scramble until just set. Season.
+- Hash browns | 15 | Bake or fry the hash brown patties until crisp.
+- Fillings | 8 | Brown the sausage until no pink is left (71°C (160°F)), then add the beaten eggs and scramble until fully set, 74°C (165°F). Season.
 - Fold | | In the centre of each tortilla, layer cheese, a hash brown, the eggs and sausage, salsa and more cheese. Fold the edges up and over in pleats.
 - Crisp | 6 | Cook seam-side down in the oil until golden, flip and crisp the other side.
 
@@ -498,7 +498,7 @@ Pickled jalapeños | 2 tbsp | P
 Sour cream | 1/2 cup | D
 Salsa | 1/2 cup | P
 Butter | 1 tbsp | D
-- Eggs | 3 | Heat the oven to 200°C (400°F). Scramble the eggs in the butter until just set.
+- Eggs | 3 | Heat the oven to 200°C (400°F). Scramble the eggs in the butter until fully set with no liquid egg left, 74°C (165°F).
 - Layer | | Spread the chips on a sheet pan and top with beans, eggs and both cheeses.
 - Bake | 8 | Bake until the cheese melts.
 - Top | | Add the tomatoes, green onions, avocado, jalapeños, sour cream and salsa.

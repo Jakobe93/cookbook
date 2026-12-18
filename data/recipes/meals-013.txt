@@ -71,11 +71,11 @@ Pinto beans (540 ml can) | 1 | P
 Monterey Jack, shredded | 150 g | D
 Pico de gallo | 1 cup | V
 Guacamole | 1/2 cup | V
-Vegetable oil | 2 tbsp | S
+Vegetable oil | 1/4 cup | S
 Salt | taste | S
 - Marinate | 30 | Mix the orange and lime juice, garlic, spices, half the cilantro, the oil and salt. Turn the steak in it. 30 minutes works; 2 hours or more in the fridge (up to 12 hours; the citrus softens it after that) gives the best flavour.
 - Rice | 15 | Cook the rice with 2 cups water and stir in the rest of the cilantro and a squeeze of lime.
-- Grill | 8 | Grill or sear the steak over high heat to medium. Rest and chop.
+- Grill | 14 | Grill or sear the steak over high heat until a thermometer reads 63°C (145°F), medium. Rest and chop.
 - Roll | | Warm the tortillas and fill with rice, warm beans, steak, cheese, pico and guacamole. Roll tightly and toast seam-side down.
 
 # double-bacon-cheeseburgers | 4 | Easy
@@ -694,7 +694,7 @@ Vegetable oil | 2 tbsp | S
 Salt | taste | S
 - Potatoes | 15 | Cook the potatoes in the oil with the chili powder and salt until crisp.
 - Veg and beans | 4 | Cook the diced pepper and onion, then warm the rinsed beans.
-- Eggs | 3 | Scramble the eggs until softly set.
+- Eggs | 3 | Scramble the eggs until fully set with no liquid egg left, 74°C (165°F).
 - Bowls | | Build bowls with potatoes, beans, peppers, eggs, avocado, salsa, cheese and cilantro.
 
 # chilaquiles-rojos | 4 | Medium
