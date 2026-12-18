@@ -508,8 +508,8 @@ Salt and pepper | taste | S
 Cod fillets | 4 | M
 All-purpose flour | 1/3 cup | P
 Egg | 1 | D
-Panko breadcrumbs | 1 cup | P
-Mayonnaise | 1/3 cup | P
+Panko breadcrumbs | 1 1/2 cup | P
+Mayonnaise | 2/3 cup | P
 Dill pickles | 2 | P
 Capers | 1 tsp | P
 Lemon | 1 | V
@@ -520,7 +520,7 @@ Vegetable oil | 1/4 cup | S
 Salt | taste | S
 - Tartar | | Mix the mayonnaise, chopped pickles, capers, dill and a squeeze of lemon.
 - Coat | | Season the cod and dip in flour, beaten egg and panko.
-- Fry | 6 | Shallow-fry in the oil until golden and the fish flakes, about 3 minutes a side.
+- Fry | 6 | Shallow-fry in the oil until golden, the fish flakes and reaches 70°C (158°F), about 3 minutes a side.
 - Build | | Serve on toasted buns with lettuce and tartar sauce.
 
 # beef-enchilada-casserole | 6 | Easy

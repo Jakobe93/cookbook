@@ -397,7 +397,7 @@ Butter | 1 tbsp | D
 Fresh raspberries | 1/2 cup | V
 Sugar-free syrup | 2 tbsp | P
 - Batter | 2 | Blend the cream cheese, eggs, almond flour, cinnamon and vanilla until smooth. Rest 2 minutes.
-- Cook | 8 | Cook small 2-tbsp pancakes in the butter over medium-low. They're delicate, so flip gently once the edges set.
+- Cook | 8 | Cook small 2-tbsp pancakes in the butter over medium-low. They're delicate, so flip gently once the edges set, then cook until the second side is set through.
 - Serve | | Serve with raspberries and syrup.
 
 # fried-chicken-and-cornmeal-waffles | 4 | Hard
@@ -465,7 +465,7 @@ Maple syrup | 1/2 cup | P
 - Filling | | Mix the cream cheese with the icing sugar.
 - Stuff | | Spread 4 slices with the filling, add a few sliced strawberries and top with the other slices.
 - Dip | | Whisk the eggs, milk, vanilla and cinnamon and dip the sandwiches on both sides.
-- Cook | 8 | Cook in the butter over medium-low until golden and the filling is warm. Serve with the rest of the strawberries and maple syrup.
+- Cook | 8 | Cook in the butter over medium-low until golden, the egg is fully set (74°C (165°F)) and the filling is warm. Serve with the rest of the strawberries and maple syrup.
 
 # brioche-french-toast-with-maple-syrup | 4 | Easy
 Thick brioche slices | 8 | B
@@ -498,7 +498,7 @@ Salt and pepper | taste | S
 - Build | | Heat the oven to 200°C (400°F). Spread 4 slices with mustard, top with ham and a little cheese, then the other slices.
 - Toast | 4 | Toast the sandwiches in the rest of the butter until golden on both sides.
 - Bake | 6 | Spread the tops with béchamel, sprinkle with the rest of the cheese and bake, then broil until bubbling and browned.
-- Egg | 3 | Fry the eggs and set one on each sandwich.
+- Egg | 3 | Fry the eggs until the whites and yolks are fully set and set one on each sandwich.
 
 # classic-bacon-and-eggs-with-toast | 2 | Easy
 Bacon slices | 6 | M
@@ -508,7 +508,7 @@ Butter | 2 tbsp | D
 Tomato | 1 | V
 Salt and pepper | taste | S
 - Bacon | 10 | Start the bacon in a cold pan and cook over medium, turning, until crisp. Drain.
-- Eggs | 3 | Pour off most of the fat and fry the eggs to how you like them. Season.
+- Eggs | 3 | Pour off most of the fat and fry the eggs until the whites and yolks are fully set. Season.
 - Toast | 2 | Toast and butter the bread. Serve with sliced tomato.
 
 # lumberjack-breakfast | 4 | Easy
@@ -714,7 +714,7 @@ Salt | taste | S
 - Chips | 10 | Cut the tortillas into wedges and fry in the oil until crisp, or toss with a little oil and bake at 200°C (400°F). Salt them.
 - Salsa roja | 12 | Toast and soak the chilies. Blend with the tomatoes, chipotle, half the onion, garlic and broth, then simmer in 1 tbsp oil until slightly thick. Season.
 - Toss | 1 | Toss the chips in the hot salsa just until coated. They should soften a little but not go soggy.
-- Serve | 3 | Fry the eggs and set on top. Add crumbled cheese, sour cream, sliced onion and cilantro.
+- Serve | 3 | Fry the eggs until the whites and yolks are fully set and set on top. Add crumbled cheese, sour cream, sliced onion and cilantro.
 
 # migas | 2 | Easy
 Eggs | 5 | D

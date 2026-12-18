@@ -646,7 +646,7 @@ Bay leaves | 2 | P
 Grainy mustard | 1/4 cup | P
 Water | 3 l | S
 - Simmer | 150 | Rinse the brisket and put it in a big pot with the spice packet, onion, bay leaves and water. Simmer, covered, until fork-tender.
-- Vegetables | 25 | Add the potatoes and carrots and simmer 15 minutes, then the cabbage wedges until everything is tender.
+- Vegetables | 35 | Add the potatoes and carrots and simmer 15 minutes, then the cabbage wedges for 15 to 20 minutes, until everything is tender.
 - Serve | 10 | Rest the beef, then slice against the grain. Serve with the vegetables and mustard.
 
 # homemade-potato-gnocchi-in-marinara | 4 | Medium

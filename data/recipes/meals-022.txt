@@ -485,7 +485,7 @@ Salt | taste | S
 
 # crab-cakes-with-remoulade | 4 | Medium
 Lump crab meat | 450 g | M
-Mayonnaise | 1/3 cup | P
+Mayonnaise | 2/3 cup | P
 Egg | 1 | D
 Dijon mustard | 1 tbsp | P
 Worcestershire sauce | 1 tsp | P
@@ -503,7 +503,7 @@ Vegetable oil | 2 tbsp | S
 - Mix | | Gently mix the crab with 3 tbsp mayo, the egg, mustard, Worcestershire, seasoning, half the panko, green onions and parsley. Don't break up the lumps.
 - Shape | 20 | Shape 8 cakes, coat in the rest of the panko and chill for 20 minutes.
 - Remoulade | | Mix the rest of the mayo with chopped capers and pickle, paprika and lemon juice.
-- Fry | 8 | Pan-fry in the butter and oil until deep golden, about 4 minutes a side. Serve on greens with remoulade and lemon.
+- Fry | 8 | Pan-fry in the butter and oil until deep golden and 74°C (165°F) in the centre, about 4 minutes a side. Serve on greens with remoulade and lemon.
 
 # sea-bass-with-lemon-herb-butter | 4 | Easy
 Sea bass fillets, skin-on | 4 | M

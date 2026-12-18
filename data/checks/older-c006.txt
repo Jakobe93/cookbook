@@ -1,0 +1,191 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# chickpea-scramble-wraps
+src Healthline | https://www.healthline.com/recipes/chickpea-scramble-breakfast-burritos
+src Tasting Table | https://www.tastingtable.com/1589391/fluffy-almost-eggy-chickpea-scramble-recipe
+ok  Healthline uses 2 cups chickpeas for 4 wraps with 2 tsp cumin and 4 wraps; Tasting Table uses one 15.5 oz can for 3 servings with 1 tbsp nutritional yeast, 1/4 tsp turmeric, red pepper, onion and spinach. Ours (one 540 ml can, 2 tbsp yeast, 1/2 tsp turmeric, 4 tortillas) agrees.
+ok  Both mash or scramble the chickpeas in a pan over medium heat for about 5 to 13 minutes with a splash of liquid; ours does the same.
+# chilaquiles-rojos
+src Went Here 8 This | https://www.wenthere8this.com/chilaquiles-rojos/
+src Maricruz Avalos | https://www.maricruzavalos.com/chilaquiles-rojos/
+ok  Maricruz Avalos (serves 4) uses 12 corn tortillas, 4 tomatoes, 2 guajillo, 1/2 onion, 1 garlic clove, 5 minute sauce simmer, 1 minute toss, and bakes chips at 200°C (400°F) for 10 minutes as an option; Went Here 8 This (serves 6) uses 4 guajillo and 3 tomatoes. Ours matches.
+fix Eggs: both sources top with fried eggs, ours only said "fry the eggs"; now fry until the whites and yolks are fully set (no undercooked eggs rule)
+# chili-lime-shrimp-tacos
+src How Sweet Eats | https://www.howsweeteats.com/2025/03/chili-lime-shrimp-tacos/
+src Dinner at the Zoo | https://www.dinneratthezoo.com/shrimp-tacos-with-mango-salsa
+ok  How Sweet Eats uses 1 lb shrimp, 1 1/2 cups mango, 1 jalapeño, 1/2 cup cilantro, 1 to 2 tbsp oil for 4; Dinner at the Zoo 1 1/4 lb shrimp, 1 cup mango, 1 lime, 8 tortillas, 2 to 3 minutes a side. Ours (500 g, 1 mango, 2 limes, 8 tortillas) agrees.
+fix Shrimp step: "until pink" -> "until pink and opaque": Dinner at the Zoo says pink and cooked through; Health Canada wording is pink and opaque
+# chocolate-chip-pancakes
+src Taste of Home | https://www.tasteofhome.com/recipes/chocolate-chip-pancakes/
+src Preppy Kitchen | https://preppykitchen.com/chocolate-chip-pancakes/
+ok  Preppy Kitchen uses 1 1/2 cups flour, 2 tbsp sugar, 2 1/2 tsp baking powder, 1 cup milk, 2 eggs, 4 tbsp butter, 1/4 cup batter per pancake; Taste of Home 2 cups flour, 2 tsp sugar, 2 tsp baking powder plus soda with 2 cups buttermilk. Ours (1 1/2 cups flour, 2 tsp baking powder, 1 1/4 cups milk, 1 egg, 3 tbsp butter) is within range.
+ok  Both pour 1/4 cup portions over medium heat and flip at bubbles, as ours does.
+# chocolate-waffles-with-strawberries
+src Somewhat Simple | https://www.somewhatsimple.com/wprm_print/chocolate-waffles-recipe
+src Bless This Mess | https://www.blessthismessplease.com/easy-chocolate-waffle-recipe/
+ok  Somewhat Simple (serves 4) uses 2 cups flour, 1/4 cup cocoa, 3 tsp baking powder, 2 cups milk, 2 eggs, 1/2 cup butter; Bless This Mess 1 1/4 cups flour, 1/2 cup cocoa, 1 tbsp baking powder, 1 1/2 to 1 3/4 cups milk, 2 eggs, 1/2 cup oil. Ours (1 1/2 cups flour, 1/3 cup cocoa, 2 tsp baking powder, 1 1/2 cups milk, 2 eggs, 1/3 cup butter) sits between them.
+# chopped-italian-salad
+src Well Plated | https://www.wellplated.com/italian-chopped-salad/
+src Damn Delicious | https://damndelicious.net/2023/08/04/italian-chopped-salad/
+ok  Damn Delicious (serves 4) uses 3 tbsp red wine vinegar, 1/2 cup oil, 2 tsp Dijon, 3/4 tsp oregano, 4 oz salami, one 15 oz can chickpeas, 6 pepperoncini; Well Plated (serves 10) 1/3 cup vinegar, 1/4 cup oil, 4 oz provolone, 4 oz salami, 1 can chickpeas. Ours (3 tbsp vinegar, 1/3 cup oil, 100 g salami, 100 g provolone, 1 can chickpeas) agrees.
+# cinnamon-rice-porridge-riisipuuro
+src Chef's Pencil | https://www.chefspencil.com/christmas-finnish-rice-porridge-riisipuuro/
+src Scandi Cuisine | https://scandicuisine.com/finnish-rice-porridge
+ok  Both start the rice in water until absorbed (Scandi Cuisine 3/4 cup rice and 1 1/2 cups water, Chef's Pencil 150 g rice and 300 ml water) and add the milk after, as ours does; both add salt and butter.
+fix Milk 1 l -> 750 ml: Scandi Cuisine uses 3 cups (710 ml) milk and Chef's Pencil 700 ml for the same 3/4 cup of rice; with the water that is about 1 l of liquid in total, ours was 1.24 l
+fix Slow cook timer 25 -> 40 minutes: Scandi Cuisine simmers 40 to 45 minutes and Chef's Pencil 40 to 60 minutes until the rice is soft; 25 minutes would leave it firm
+# classic-bacon-and-eggs-with-toast
+src Food.com | https://www.food.com/recipe/bacon-eggs-and-toast-my-version-470629
+src Just A Pinch | https://www.justapinch.com/recipes/breakfast/egg-breakfast/fried-eggs-and-bacon.html
+ok  Food.com serves 1 with 2 eggs, 2 to 3 slices bacon, 2 slices bread, 1 1/2 tbsp butter; Just A Pinch serves 2 to 4 with 6 to 8 slices bacon, 4 eggs, 4 slices bread, cooked on medium then low. Ours (6 bacon, 4 eggs, 4 bread for 2) agrees.
+fix Eggs: "fry the eggs to how you like them" -> "until the whites and yolks are fully set": Food.com leaves yolks runny, which breaks the no undercooked eggs rule
+# classic-blt
+src Budget Bytes | https://www.budgetbytes.com/classic-blt-sandwich/
+src The Kitchen Magpie | https://www.thekitchenmagpie.com/classic-blt-sandwich-recipe/
+ok  Budget Bytes makes 2 sandwiches with 6 to 8 bacon slices, 4 bread slices, 4 to 5 lettuce leaves, 1 tomato, 1/4 cup mayo; Kitchen Magpie serves 4 with 8 bread slices, 8 lettuce leaves, 1/2 cup mayo and bacon cooked crisp. Ours (8 bacon, 4 bread, 1 tomato, 4 lettuce, 3 tbsp mayo, crisp bacon) agrees.
+# classic-chicken-cordon-bleu
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/chicken-cordon-bleu.html
+src Rachel Cooks | https://www.rachelcooks.com/wprm_print/baked-chicken-cordon-bleu
+ok  Once Upon a Chef (serves 4) uses 680 g chicken, 4 ham slices, 1 cup panko, 3 tbsp melted butter, 1/2 cup flour, 2 eggs, 1 tbsp Dijon, bakes at 190°C (375°F) 25 minutes with a cream sauce of 1/3 cup cream and 1 1/2 cups stock; Rachel Cooks bakes at 220°C (425°F) 30 to 35 minutes to 74°C (165°F). Ours (4 breasts, 1 1/2 cups panko, 200°C for 30 minutes, 74°C inside) agrees.
+# cloud-bread-turkey-sandwiches
+src Spend With Pennies | https://www.spendwithpennies.com/cloud-bread/
+src Cookies & Cups | https://cookiesandcups.com/cloud-bread/
+ok  Spend With Pennies uses 3 eggs, 3 tbsp cream cheese, 1/8 tsp cream of tartar, 150°C (300°F) for about 30 minutes; Cookies & Cups 3 eggs, 2 oz cream cheese, 1/4 tsp cream of tartar, 163°C (325°F) for 25 to 30 minutes. Ours (3 eggs, 60 g cream cheese, 1/4 tsp, 150°C, 25 minutes) agrees.
+fix Bake step: "until golden" -> "until golden and set": Cookies & Cups bakes until golden brown and set, and eggs must be cooked until set
+# coconut-curry-shrimp-over-greens
+src Le Crème de la Crumb | https://www.lecremedelacrumb.com/thai-coconut-curry
+src Food.com | https://www.food.com/recipe/thai-shrimp-spinach-curry-79462
+ok  Le Crème de la Crumb (serves 4) uses 1 lb shrimp, 15 oz coconut milk, 1 tbsp red curry paste, 2 tbsp fish sauce, 3 cups spinach; Food.com 1 lb shrimp, 14 oz coconut milk, 1 1/2 to 2 tsp curry paste, 2 tbsp fish sauce, 3/4 lb spinach. Ours (600 g, 400 ml, 2 tbsp paste, 1 tbsp fish sauce, 200 g spinach) agrees.
+fix Shrimp step: "until pink" -> "until pink and opaque", the safe wording for shrimp
+# coconut-lentil-curry
+src A Couple Cooks | https://www.acouplecooks.com/red-lentil-curry
+src Rainbow Plant Life | https://rainbowplantlife.com/blog/vegan-red-lentil-curry
+ok  A Couple Cooks uses 1 cup red lentils, 1 cup tomatoes, 1 cup coconut milk and 2 cups water, simmered 10 to 15 minutes; Rainbow Plant Life 1 cup lentils, 2 cups broth, 14 oz tomatoes, 400 ml coconut milk, 20 to 25 minutes plus 5 to 8 uncovered. Ours (1 cup lentils, 400 ml coconut milk, 398 ml tomatoes, 500 ml broth, 20 minutes) agrees.
+# coconut-shrimp-curry
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/thai-shrimp-curry.html
+src Mel's Kitchen Cafe | https://www.melskitchencafe.com/shrimp-stir-fry-with-snow-peas-and-coconut-curry-sauce/
+ok  Once Upon a Chef uses 2 lb shrimp for 4 to 6 with 14 oz coconut milk, 2 1/2 tbsp curry paste, 2 tbsp fish sauce, 1 tbsp brown sugar, shrimp 3 to 4 minutes; Mel's Kitchen Cafe 1 lb shrimp, 8 oz snow peas, 1 cup coconut milk, 1 tbsp fish sauce, 1 tsp brown sugar. Ours (500 g, 400 ml, 2 tbsp paste, 1 tbsp fish sauce, 1 tsp sugar, 150 g snow peas) agrees.
+fix Shrimp step: "until the shrimp are pink" -> "pink and opaque", the safe wording for shrimp
+# coconut-yogurt-bowls-with-mango
+src Arla Foods | https://www.arlafoods.co.uk/recipes/yoghurt-bowl
+src MJ and Hungryman | https://www.mjandhungryman.com/mango-yogurt/
+ok  Arla (serves 2) uses 500 g coconut yogurt, 1 small mango, 1 passion fruit and 35 g toasted coconut; MJ and Hungryman 1 1/4 cups yogurt and 1 cup mango per person. Ours matches on mango, passion fruit, coconut and the build.
+fix Coconut yogurt 1 1/2 cup -> 2 cup: Arla uses 500 g (about 2 cups) for 2 bowls and MJ and Hungryman 1 1/4 cups per person; 1 1/2 cups for 2 was a thin bowl
+# cold-sesame-noodles
+src The Kitchn | https://www.thekitchn.com/sesame-noodles-recipe-23281160
+src RecipeTin Eats | https://www.recipetineats.com/sesame-noodles/
+ok  The Kitchn (8 oz noodles) uses 1/4 cup peanut butter, 1 tbsp sesame paste, 2 tbsp soy, 2 tbsp rice vinegar, 1 tbsp sugar, 1 tbsp sesame oil, 1 tsp chili paste, 2 tbsp hot water; RecipeTin Eats (500 g noodles) 2 tbsp peanut butter, 1 tbsp tahini, 2 1/2 tbsp soy, 1 1/2 tbsp vinegar, 2 tbsp sesame oil. Ours for 350 g (1/4 cup tahini, 1 tbsp peanut butter, 3 tbsp soy, 2 tbsp vinegar, 1 tbsp maple, 1 tbsp chili oil) scales within that range.
+# cold-soba-with-dipping-sauce
+src Just One Cookbook | https://www.justonecookbook.com/zaru-soba-cold-soba-noodles/
+src No Recipes | https://norecipes.com/cold-zaru-soba-recipe/
+ok  Just One Cookbook uses 14 oz soba for 4, a mentsuyu of 1/2 cup soy sauce and 1/2 cup mirin (plus sake) diluted 6 tbsp to 1 1/8 cups water; No Recipes 1 cup dashi, 3 tbsp soy, 1 tbsp sake, 1 1/2 tsp sugar per 2 servings. Our 350 g soba, soy, mirin simmered in the sauce, sugar, nori, wasabi and green onions agree.
+fix Dashi or broth 1 cup -> 2 cup: sauce for 4 needs 2 cups; No Recipes uses 1 cup dashi per 2 servings and Just One Cookbook about 1 1/2 cups of diluted sauce, and ours with 1/3 cup soy in 1 cup was far saltier than both
+# congee-with-ginger-and-scallions
+src Jessica Gavin | https://www.jessicagavin.com/chicken-congee/
+src Christie at Home | https://christieathome.com/blog/chicken-congee
+ok  Jessica Gavin (serves 6) uses 1 cup rice to 8 cups liquid and 450 g chicken, 50 minutes; Christie at Home 1/2 cup rice to 5 cups water and chicken cooked to 74°C (165°F). Ours already states 74°C with no pink, simmers 50 minutes and tops with ginger, green onion and white pepper.
+fix Water 500 ml -> 250 ml: rice to liquid is 1:8 at Jessica Gavin and 1:10 at Christie at Home; ours was 3/4 cup rice to 2 l (about 1:11), now about 1:10
+# corn-dog-muffins
+src Taste of Home | https://www.tasteofhome.com/recipes/corn-dog-muffins/
+src The Anthony Kitchen | https://www.theanthonykitchen.com/corn-dog-muffins-recipe/
+ok  The Anthony Kitchen uses 1 1/4 cups flour, 3/4 cup cornmeal, 1/4 cup sugar, 2/3 cup milk, 3/4 cup sour cream, 2 eggs, 1/2 cup butter for 24 mini muffins at 200°C (400°F) for 12 minutes; Taste of Home makes 18 muffins with 1 cup milk, 2 eggs, 5 hot dogs, 200°C (400°F) for 14 to 18 minutes. Ours (2 cups flour and cornmeal, 1 cup milk, 1 egg, 6 hot dogs, 200°C, 15 minutes, 12 muffins) agrees.
+# corned-beef-and-cabbage
+src Jessica Gavin | https://www.jessicagavin.com/corned-beef-and-cabbage/
+src Gimme Some Oven | https://www.gimmesomeoven.com/corned-beef-and-cabbage
+ok  Jessica Gavin simmers a 2 lb brisket 1 1/2 hours (45 minutes a pound) and Gimme Some Oven 2 1/2 to 3 hours for 3 to 4 lb; ours simmers 1.5 kg (3.3 lb) 150 minutes, covered, until fork-tender, which matches. Both use baby potatoes, carrots, and cabbage wedges.
+fix Vegetables step 25 -> 35 minutes and wording: Jessica Gavin cooks the potatoes 15 minutes then the cabbage 15 to 20 more, Gimme Some Oven potatoes 25 to 30 then cabbage 15 to 20; ours allowed only 25 minutes in total, now 15 minutes plus 15 to 20 for the cabbage
+# corned-beef-hash
+src Taste of Home | https://www.tasteofhome.com/recipes/corned-beef-hash-and-eggs
+src Spend With Pennies | https://www.spendwithpennies.com/corned-beef-hash/
+ok  Spend With Pennies (serves 4) uses 8 oz corned beef, 3 russets, 1 onion, 1 green pepper, 3 tbsp butter, 4 eggs, boiling potatoes 11 to 14 minutes and cooking eggs in wells 12 to 15 minutes; Taste of Home (serves 8) 4 to 5 cups corned beef and 8 eggs baked in wells 20 to 25 minutes. Ours (400 g beef, 700 g potatoes, 3 tbsp oil, 4 eggs covered until set) agrees.
+# cornish-pasties
+src Delicious Magazine | https://www.deliciousmagazine.co.uk/recipes/debbie-majors-cornish-pasties/
+src Kitchen Sanctuary | https://www.kitchensanctuary.com/cornish-pasties/
+ok  Delicious (makes 6) uses 450 g flour, 200 g fat, 200 ml water, 450 g beef, 600 g potato, 225 g swede, 225 g onion, bakes 180°C 1 hour; Kitchen Sanctuary 450 g flour, 125 g butter, 125 ml water, 300 g steak, 450 g potato, 150 g swede, 150 g onion, 180°C 50 minutes. Ours keeps the beef, swede, onion, 6 rounds, crimp, egg wash and 50 minute bake.
+fix Cold butter 1 cup -> 3/4 cup: fat is 44% of the flour weight at Delicious and 28% at Kitchen Sanctuary; ours was 60% (227 g to 375 g flour), now 45%
+fix Russet potato 1 -> 2: sources use 450 to 600 g potato for 6 pasties, ours had about 300 g so the filling was mostly meat
+fix Bake step: added "the beef is cooked through (71°C (160°F) in the centre)": the beef goes in raw and no temperature was stated
+# cottage-cheese-toast-with-tomato
+src Lindsay Pleskot | https://www.lindsaypleskot.com/cottage-cheese-toast/
+src Chelsea's Messy Apron | https://www.chelseasmessyapron.com/cottage-cheese-toast
+ok  Lindsay Pleskot uses 1/2 cup cottage cheese and 1 sliced tomato per slice of toast; Chelsea's Messy Apron a few spoonfuls of cottage cheese, a handful of halved cherry tomatoes, basil and a drizzle of olive oil. Ours (3/4 cup for 2 slices, 150 g cherry tomatoes, basil) agrees.
+# crab-cake-benedict
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/crab-cake-benedict/
+src Tasty | https://www.tasty.co/recipe/crab-cakes-eggs-benedict
+ok  Tastes Better From Scratch uses 1 lb crab, 2 tbsp mayo, 2 eggs, 4 yolks and 4 tbsp butter for hollandaise, 4 servings; Tasty 2 cans crab, 3 tbsp mayo, 3/4 cup panko, hollandaise of 1 yolk and 1/2 cup butter, crab cakes 3 to 4 minutes a side. Ours (300 g crab for 8 small cakes, 3 tbsp mayo, 1/2 cup panko, 3 yolks, 1/2 cup butter) agrees.
+fix Crab cake step: added "74°C (165°F) in the centre" because the cakes hold a raw egg
+fix Hollandaise now cooked: whisk yolks with lemon juice over barely simmering water to 74°C (165°F), then butter; both sources blend raw yolks with hot butter, which leaves them undercooked
+fix Poach step: eggs poached until whites and yolks are fully set, about 5 minutes (both sources leave a runny yolk, not allowed)
+# crab-cakes-with-remoulade
+src Brown Eyed Baker | https://www.browneyedbaker.com/?p=18107
+src Food Network (Tyler Florence) | https://www.foodnetwork.com/recipes/tyler-florence/the-ultimate-crab-cakes-with-remoulade-recipe-1941281.amp
+ok  Brown Eyed Baker (serves 4, 8 cakes) uses 1 lb crab, 1 1/2 cups panko, 4 tbsp oil, chilled 30 minutes, 3 to 6 minutes a side; Tyler Florence 1 lb crab, fried about 5 minutes a side. Ours (450 g crab, 8 cakes, 3/4 cup panko, 20 minute chill, 4 minutes a side) agrees.
+fix Mayonnaise 1/3 cup -> 2/3 cup: cakes take 3 tbsp, which left only about 2 tbsp for the remoulade; Brown Eyed Baker uses 1/2 cup remoulade for 4 and Tyler Florence 2 cups for 6 to 8
+fix Fry step: added "74°C (165°F) in the centre" because the cakes hold a raw egg
+# crab-salad-rolls
+src Lord Byron's Kitchen | https://www.lordbyronskitchen.com/crab-salad-rolls/
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/16875-crab-rolls
+ok  Lord Byron's Kitchen (serves 4) uses 1 lb crab (real or imitation), 1/3 cup mayo, 1/4 cup celery, 1 tbsp lemon juice, 1 tsp Old Bay; America's Test Kitchen 1 lb crab, 1/2 cup mayo, 1 celery rib, 2 scallions, 2 tbsp lemon juice, buttered toasted hot dog buns, Bibb lettuce. Ours (400 g imitation crab, 1/3 cup mayo, 1 celery, 2 green onions, 1/2 lemon) agrees.
+# cream-cheese-keto-pancakes
+src The Big Man's World | https://thebigmansworld.com/keto-cream-cheese-pancakes/
+src Sugar Free Londoner | https://sugarfreelondoner.com/almond-cream-cheese-pancakes/comment-page-1/
+ok  Sugar Free Londoner uses 4 eggs, 125 g cream cheese and 60 g almond flour for 8 small pancakes, which halves to our 2 eggs, 60 g cream cheese and 1/4 cup almond flour; Big Man's World adds coconut flour, milk and 1 cup cream cheese for 4 eggs. Medium to low heat and a gentle flip match ours.
+fix Cook step: added "then cook until the second side is set through": Sugar Free Londoner cooks the second side fully set and egg batter must be cooked until set
+# cream-cheese-stuffed-french-toast
+src Mel's Kitchen Cafe | https://www.melskitchencafe.com/strawberries-and-cream-stuffed-french-toast/
+src I Am Baker | https://iambaker.net/stuffed-french-toast
+ok  I Am Baker (serves 4) uses 8 slices, 4 oz cream cheese, 2 tbsp confectioners' sugar, 8 strawberries, 2 eggs, 1/2 cup milk, 3 tbsp butter, 3 to 4 minutes a side; Mel's (serves 6) 227 g cream cheese, 4 eggs, 1 1/2 cups milk, 2 to 3 minutes a side. Ours (8 slices, 125 g cream cheese, 3 eggs, 2/3 cup milk) agrees.
+fix Cook step: egg custard is now cooked until fully set (74°C (165°F)) as well as golden; neither source gives a safe doneness cue
+# cream-of-mushroom-soup
+src Well Plated | https://www.wellplated.com/mushroom-soup/
+src RecipeTin Eats | https://www.recipetineats.com/mushroom-soup/
+ok  RecipeTin Eats (serves 4) uses 600 g mushrooms, 3 1/4 cups stock, 3/4 cup cream, simmers 15 minutes then 5 with cream; Well Plated (serves 6) 2 1/2 lb cremini, 3 tbsp flour, 3 to 4 cups broth, evaporated milk, blended. Ours (500 g mushrooms, 750 ml broth, 1/2 cup cream, 2 tbsp cornstarch, two-thirds blended) agrees; the wine in Well Plated is not in ours.
+# creamy-cajun-chicken
+src The Recipe Critic | https://therecipecritic.com/creamy-cajun-chicken/
+src Downshiftology | https://downshiftology.com/recipes/creamy-cajun-chicken/
+ok  The Recipe Critic (serves 6) uses 3 lb chicken, 2 tbsp Cajun seasoning, 1 cup broth, 1 cup cream, 1/2 cup Parmesan, chicken to 74°C (165°F); Downshiftology (serves 4) 4 breasts, 2 tbsp seasoning, 1 1/2 cups cream, 1/4 cup Parmesan. Ours (4 breasts, 1 tbsp seasoning, 1/2 cup broth, 180 ml cream, 30 g Parmesan, 74°C) is on the lighter side but within range, and it states 74°C.
+# crepes-with-strawberries-and-chocolate
+src The Mediterranean Dish | https://www.themediterraneandish.com/crepes-recipe
+src Tasty | https://Tasty.co/recipe/chocolate-strawberry-crepes
+ok  The Mediterranean Dish (serves 6) uses 1 cup flour, 1 cup milk plus 1/3 cup water, 3 eggs, 3 tbsp butter, 1 tbsp sugar, 1/4 cup batter per crepe, 45 to 60 seconds then under a minute on the other side; Tasty 2 cups flour, 3 cups milk, 3 eggs, 1/2 cup hazelnut spread for 2 servings. Ours (1 cup flour, 1 1/4 cups milk, 2 eggs, 2 tbsp butter, 1 tbsp sugar, 1/4 cup batter) agrees.
+# crispy-coated-baked-pork-chops
+src Seasons and Suppers | https://www.seasonsandsuppers.ca/crispy-breaded-pork-chops-mustard-sauce/
+src Rachel Cooks | https://www.rachelcooks.com/wprm_print/breaded-pork-chops-with-herbs-and-parmesan
+ok  Seasons and Suppers (4 chops) bakes at 220°C (425°F) 20 to 25 minutes for boneless chops with 2 1/2 cups panko and 6 tbsp oil; Rachel Cooks uses 1 cup panko, 1/4 cup Parmesan for 4 chops at 220°C (425°F) 30 to 35 minutes for 1 1/2 inch chops, both to 63°C (145°F). Ours (220°C, 20 minutes, 1 cup panko, 30 g Parmesan, pork temperature token) agrees.
+# crispy-cod-burgers-with-tartar-sauce
+src Tesco | https://www.tesco.com/recipes/en-GB/recipe/breaded-fried-fish-and-tartare-sauce-burger
+src RecipeTin Eats | https://www.recipetineats.com/homemade-filet-o-fish-burger/
+ok  Tesco (serves 4) uses 4 x 150 g cod fillets, 25 g flour, 1 egg, 150 g breadcrumbs, fried at 180°C 3 to 4 minutes; RecipeTin Eats 400 to 500 g fish for 4, 2 cups panko, baked until cooked through. Ours (4 fillets, 1/3 cup flour, 1 egg, about 3 minutes a side) agrees.
+fix Panko 1 cup -> 1 1/2 cup: Tesco uses 150 g crumbs and RecipeTin Eats 2 cups for 4 fillets, 1 cup was too little to coat them
+fix Mayonnaise 1/3 cup -> 2/3 cup: Tesco uses 250 ml of mayo and yogurt and RecipeTin Eats 1 cup mayo for 4 burgers, ours was about 1 tbsp each
+fix Fry step: added "reaches 70°C (158°F)" so the fish has a stated doneness temperature
+# crispy-fish-and-chips
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/fish-and-chips
+src Food Network (Anne Burrell) | https://www.foodnetwork.com/recipes/anne-burrell/fish-and-chips-recipe-1949104
+ok  Tastes Better From Scratch (1 1/2 lb fish) uses 1 cup flour, 1/2 cup cornstarch, 1 1/2 tsp baking powder, 1 cup liquid, oil at 175°C (350°F) for 5 to 7 minutes; Anne Burrell 2 cups flour, 1 bottle liquid, chips at 160°C (325°F) then 190°C (375°F). Ours (700 g fish, 1 cup batter flour, 1 tsp baking powder, 1 cup liquid, chips 150°C then 180°C, fish 180°C, 70°C) agrees.
+fix Cold beer or sparkling water -> cold sparkling water (ingredient and batter step): no alcohol; Tastes Better From Scratch says club soda or sparkling water works the same
+# crispy-fried-chicken-bucket
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/fried-chicken.html
+src Brown Eyed Baker | https://www.browneyedbaker.com/?p=25581
+ok  Once Upon a Chef (3 1/2 to 4 lb chicken, serves 4 to 6) uses 2 cups buttermilk, 2 tbsp hot sauce, 2 1/2 cups flour, 1/2 cup cornstarch, brines at least 4 hours, fries at 154 to 163°C (310 to 325°F) to 74°C (165°F) breast and 80 to 82°C (175 to 180°F) dark meat; Brown Eyed Baker fries at 160°C (320°F) to 77°C (170°F). Ours (2 kg dark-meat pieces, 2 cups buttermilk, 2 cups flour, 1/2 cup cornstarch, 165°C, 80°C at the bone) agrees.
+# croissant-breakfast-sandwiches
+src The Kitchn | https://www.thekitchn.com/croissant-breakfast-sandwich-265098
+src The Forked Spoon | https://theforkedspoon.com/croissant-breakfast-sandwich-recipe/
+ok  The Forked Spoon (4 croissants) uses 6 eggs, 6 oz ham, 6 cheese slices, 1 tbsp butter, 1 tsp Dijon each; The Kitchn (6 croissants) 12 eggs, 4 oz ham, 6 oz cheddar, 2 tbsp Dijon. Ours has 1 egg per croissant, a normal single-egg diner build, with the same fillings.
+fix Egg step: eggs cooked until whites and yolks are fully set; The Kitchn stops with the eggs slightly wet which breaks the no undercooked eggs rule
+# croque-madame
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/croque-madame/
+src Saveur | https://www.saveur.com/article/recipes/croque-madame-sandwich
+ok  Tastes Better From Scratch (serves 4) uses 8 slices, 8 ham slices, 6 oz Gruyère, 1/4 cup each butter and flour with 1 1/2 cups milk, oven 220°C (425°F) 5 to 6 minutes then broil; Saveur (serves 6) 3 tbsp butter, 3 tbsp flour, 2 cups milk. Ours (200 g Gruyère, 2 tbsp butter and flour, 1 1/4 cups milk, 200°C then broil) agrees.
+fix Egg step: both fry the eggs with runny yolks; ours now fries until whites and yolks are fully set (no undercooked eggs rule)
+# croque-monsieur
+src PBS Food | https://www.pbs.org/food/recipes/croque-monsieur
+src RecipeTin Eats | https://recipetineats.com/croque-monsieur-french-ham-cheese-sandwich
+ok  PBS (4 sandwiches) uses 8 slices, 1 1/2 tbsp flour, 1 tbsp butter, 1 cup milk, 2 cups Gruyère, 1/4 lb ham, 4 tsp Dijon; RecipeTin Eats (serves 2) pan-fries then bakes 200°C (390°F) and broils 3 minutes. Ours (8 slices, 200 g Gruyère, 2 tbsp flour, 1 1/4 cups milk, 2 tbsp mustard, toast in butter then broil) agrees.
+# crumbless-eggplant-parmesan
+src Cookie and Kate | https://cookieandkate.com/italian-eggplant-parmesan-recipe/
+src Alexandra's Kitchen | https://alexandracooks.com/2015/08/14/no-breading-no-frying-no-fussing-eggplant-parmesan/
+ok  Cookie and Kate (3 lb eggplant, 28 oz crushed tomatoes, 6 oz mozzarella, 2 oz Parmesan) roasts 1/4 to 1/2 inch slabs at 220°C (425°F) for 22 to 27 minutes and bakes 20 to 25 minutes; Alexandra's Kitchen roasts at 230°C (450°F) then bakes 25 minutes. Ours (2 eggplants, 2 cups sauce, 250 g mozzarella, 60 g Parmesan, 220°C roast, 25 minute bake) agrees.
+# crunchwrap-supreme
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/crunchwrap-supreme/
+src Little Spice Jar | https://littlespicejar.com/crunchwrap-supreme/
+ok  Chili Pepper Madness (serves 4) uses 1 lb beef, 1 oz taco seasoning, 1/2 cup water, 1 cup nacho cheese, 1/2 cup sour cream, 1 cup lettuce, 2 to 3 minutes a side; Little Spice Jar 1 lb beef, 2 to 3 tbsp seasoning, 1/3 cup cheese sauce, 2 cups lettuce, 2 to 3 minutes a side. Ours (450 g beef, 2 tbsp seasoning, 1/2 cup cheese sauce, 1/2 cup sour cream, 1 1/2 cups lettuce) agrees and states 71°C.

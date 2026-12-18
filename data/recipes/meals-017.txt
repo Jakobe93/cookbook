@@ -686,10 +686,10 @@ Salt | taste | S
 
 # cornish-pasties | 6 | Medium
 All-purpose flour | 3 cup | P
-Cold butter | 1 cup | D
+Cold butter | 3/4 cup | D
 Cold water | 1/2 cup | S
 Beef skirt or chuck, diced small | 450 g | M
-Russet potato | 1 | V
+Russet potato | 2 | V
 Rutabaga (swede) | 1/4 | V
 Onion | 1 | V
 Egg | 1 | D
@@ -697,7 +697,7 @@ Salt and pepper | taste | S
 - Pastry | 30 | Rub the butter into the flour with 1 tsp salt, then add the cold water to make a dough. Chill for 30 minutes.
 - Filling | | Dice the potato, rutabaga and onion small. Mix raw with the beef and season generously with salt and pepper.
 - Shape | | Heat the oven to 200°C (400°F). Roll the pastry into 6 rounds the size of a side plate. Pile filling on half, fold over and crimp along the edge.
-- Bake | 50 | Brush with beaten egg, cut a small vent and bake for 20 minutes, then at 165°C (325°F) until golden and the filling is cooked through.
+- Bake | 50 | Brush with beaten egg, cut a small vent and bake for 20 minutes, then at 165°C (325°F) until golden and the beef is cooked through (71°C (160°F) in the centre).
 
 # finnish-meat-pies-lihapiirakka | 8 | Hard
 All-purpose flour | 3 1/2 cup | P

@@ -31,14 +31,14 @@ Salt and pepper | taste | S
 
 # cinnamon-rice-porridge-riisipuuro | 4 | Easy
 Short-grain rice | 3/4 cup | P
-Milk | 1 l | D
+Milk | 750 ml | D
 Butter | 1 tbsp | D
 Sugar | 2 tbsp | P
 Ground cinnamon | 1 tsp | P
 Water | 1 cup | S
 Salt | 1/2 tsp | S
 - Start | 10 | Simmer the rice in the water until absorbed.
-- Slow cook | 25 | Add the milk and salt and cook on very low heat, stirring often so it doesn't catch, until thick and creamy.
+- Slow cook | 40 | Add the milk and salt and cook on very low heat, stirring often so it doesn't catch, until thick and creamy.
 - Serve | | Top each bowl with a little butter and the sugar mixed with cinnamon.
 
 # breakfast-fried-rice | 2 | Easy
@@ -248,9 +248,9 @@ Butter | 1/2 cup | D
 Lemon | 1 | V
 Vegetable oil | 2 tbsp | S
 Salt | taste | S
-- Crab cakes | 15 | Gently mix the crab, mayo, 1 egg, mustard, seasoning, half the panko and green onions. Shape 8 patties, coat in the rest of the panko and chill. Fry in the oil until golden.
-- Hollandaise | 5 | Blend the yolks with half the lemon juice and salt, then drizzle in the hot melted butter until thick.
-- Poach | 4 | Poach the eggs in simmering water with the vinegar.
+- Crab cakes | 15 | Gently mix the crab, mayo, 1 egg, mustard, seasoning, half the panko and green onions. Shape 8 patties, coat in the rest of the panko and chill. Fry in the oil until golden and 74°C (165°F) in the centre.
+- Hollandaise | 8 | Whisk the yolks with half the lemon juice and salt in a heatproof bowl set over barely simmering water until thick and 74°C (165°F). Take off the heat and whisk in the hot melted butter in a thin stream until thick.
+- Poach | 5 | Poach the eggs in simmering water with the vinegar until the whites and yolks are fully set.
 - Assemble | | Top each crab cake with a poached egg and hollandaise. Serve with lemon wedges.
 
 # huevos-divorciados | 2 | Easy

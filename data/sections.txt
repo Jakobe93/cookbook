@@ -121,7 +121,7 @@ orange-chicken | Chicken: 1,2,3,13 | Orange sauce: 4-10 | To serve: 11,12
 shrimp-pad-thai | Noodles and shrimp: 1,2,3,7,8,14 | Sauce: 4,5,6 | To finish: 9-13
 chicken-shawarma-wraps-with-garlic-sauce | Chicken: 1,2,3,12,13 | Garlic sauce: 4,5,6 | Wraps: 7-11
 homemade-pepperoni-pizza | Dough: 1,2,3,4,11,12 | Sauce: 5,6,7 | Toppings: 8,9,10
-crispy-fish-and-chips | Fish and batter: 1-4 | Chips: 5,11,12 | Mushy peas: 9,10 | To serve: 6,7,8
+crispy-fish-and-chips | Fish and batter: 1-4 | Chips: 5,11,12 | Mushy peas: 9,10 | To serve: 6-8
 sweet-and-sour-pork | Pork: 1,2,3,13 | Sauce and vegetables: 4-11 | To serve: 12
 donair-with-sweet-sauce | Donair meat: 1-7,14 | Sweet sauce: 8,9,10 | To serve: 11,12,13
 poutine-with-homemade-gravy | Fries: 1,11 | Gravy: 3-10,12 | To serve: 2

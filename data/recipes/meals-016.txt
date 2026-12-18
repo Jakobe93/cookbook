@@ -342,7 +342,7 @@ Tomato | 1/2 | V
 Mayonnaise | 1 tbsp | P
 Salt | pinch | S
 - Batter | | Heat the oven to 150°C (300°F). Beat the yolks with the cream cheese until smooth. Beat the whites with the cream of tartar and salt to stiff peaks and fold in the yolk mixture gently.
-- Bake | 25 | Spoon 4 rounds onto a lined pan and bake until golden. Cool completely.
+- Bake | 25 | Spoon 4 rounds onto a lined pan and bake until golden and set. Cool completely.
 - Build | | Sandwich turkey, Swiss, lettuce, tomato and mayo between two cloud breads.
 
 # egg-salad-stuffed-avocados | 2 | Easy
