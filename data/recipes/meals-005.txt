@@ -156,7 +156,8 @@ Arborio rice | 1 1/2 cup | P
 Mixed mushrooms | 300 g | V
 Shallots | 2 | V
 Garlic | 2 cloves | V
-Dry white wine | 125 ml | P
+Vegetable broth, extra for the rice | 125 ml | P
+Lemon juice | 1 tsp | V
 Vegetable broth | 1.25 l | P
 Frozen peas | 1 cup | F
 Butter | 3 tbsp | D
@@ -165,7 +166,7 @@ Fresh thyme | 3 | V
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Mushrooms | 6 | Brown the sliced mushrooms in the oil with the thyme. Set half aside for the top.
-- Toast | 3 | Keep the broth hot. Soften the shallots and garlic in 1 tbsp butter with the mushrooms, add the rice and stir until the edges turn clear. Add the wine and stir until absorbed.
+- Toast | 3 | Keep the broth hot. Soften the shallots and garlic in 1 tbsp butter with the mushrooms, add the rice and stir until the edges turn clear. Add the extra 125 ml broth and the lemon juice and stir until absorbed.
 - Stir | 22 | Add the broth a ladle at a time, stirring often, waiting until each is mostly absorbed, until the rice is creamy and just tender, 20 to 25 minutes. If the broth runs out first, use hot water. Add the peas for the last 3 minutes.
 - Finish | | Off the heat, beat in the rest of the butter and the parmesan. It should flow slowly on the plate. Top with the reserved mushrooms.
 
@@ -464,7 +465,8 @@ Salt and pepper | taste | S
 Duck breasts | 2 | M
 Frozen sweet cherries | 1 cup | F
 Shallot | 1 | V
-Red wine | 125 ml | P
+Beef broth | 125 ml | P
+Red wine vinegar | 1/2 tbsp | P
 Chicken broth | 125 ml | P
 Balsamic vinegar | 1 tbsp | P
 Honey | 1 tsp | P
@@ -474,14 +476,14 @@ Salt and pepper | taste | S
 - Score | | Score the skin in a crosshatch without cutting the meat and season well.
 - Render | 18 | Put the duck skin-side down in a cold pan and cook over medium-low, pouring off fat, until most of the fat has rendered and the skin is thin, deep golden and crisp, 15 to 20 minutes.
 - Finish | 4 | Flip and cook until {duck}. Rest for 8 minutes.
-- Cherry sauce | 8 | In 1 tbsp of the duck fat, soften the shallot, then add the wine, broth, cherries, vinegar, honey and thyme and reduce until syrupy. Whisk in the butter. Slice the duck and spoon the sauce over.
+- Cherry sauce | 8 | In 1 tbsp of the duck fat, soften the shallot, then add the beef broth, chicken broth, cherries, red wine vinegar, balsamic vinegar, honey and thyme and reduce until syrupy. Whisk in the butter. Slice the duck and spoon the sauce over.
 
 # steak-frites-with-peppercorn-sauce | 2 | Medium
 Striploin steaks | 2 | M
 Russet potatoes | 3 | V
 Black peppercorns, coarsely crushed | 1 tbsp | P
 Shallot | 1 | V
-Brandy | 3 tbsp | P
+Apple juice | 3 tbsp | P
 Beef broth | 125 ml | P
 Heavy cream | 125 ml | D
 Dijon mustard | 1 tsp | P
@@ -490,7 +492,7 @@ Vegetable oil | 3 tbsp | S
 Salt | taste | S
 - Frites | 30 | Heat the oven to 220°C (425°F). Cut the potatoes into thin fries, soak in cold water, dry well, toss with 2 tbsp oil and salt and roast until crisp, turning once.
 - Steaks | 8 | Season the steaks with salt and press the crushed pepper into one side. Sear in the rest of the oil in a very hot pan, 3 to 4 minutes a side, to {red}. Rest while you make the sauce.
-- Sauce | 5 | Lower the heat, add the butter and shallot, then the brandy (stand back), broth, cream and mustard. Simmer until it coats a spoon.
+- Sauce | 5 | Lower the heat, add the butter and shallot, then the apple juice, broth, cream and mustard. Simmer until it coats a spoon.
 - Serve | | Slice the steak and serve with the frites and sauce.
 
 # seared-scallops-with-lemon-risotto | 4 | Medium
@@ -498,7 +500,8 @@ Large sea scallops | 450 g | M
 Arborio rice | 1 1/2 cup | P
 Shallot | 1 | V
 Garlic | 1 clove | V
-Dry white wine | 125 ml | P
+Chicken or vegetable broth, extra for the rice | 125 ml | P
+Lemon juice | 1 tsp | V
 Chicken or vegetable broth | 1.25 l | P
 Lemon | 1 | V
 Butter | 3 tbsp | D
@@ -506,7 +509,7 @@ Parmesan, grated | 50 g | D
 Fresh chives | 2 tbsp | V
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
-- Risotto | 25 | Soften the shallot and garlic in 1 tbsp oil and 1 tbsp butter, toast the rice, add the wine, then the hot broth a ladle at a time, stirring often, until creamy and just tender.
+- Risotto | 25 | Soften the shallot and garlic in 1 tbsp oil and 1 tbsp butter, toast the rice, add the extra 125 ml broth and the lemon juice, then the hot broth a ladle at a time, stirring often, until creamy and just tender.
 - Finish the risotto | | Off the heat, beat in 1 tbsp butter, the parmesan and lemon zest and juice. Season.
 - Scallops | 4 | Pat the scallops very dry and season. Sear in the rest of the oil in a smoking hot pan, 2 minutes a side, without moving, until deep golden and just opaque in the centre. Baste with the last of the butter.
 - Serve | | Serve the scallops on the risotto with chives.
@@ -518,7 +521,9 @@ Carrots | 2 | V
 Celery stalks | 2 | V
 Garlic | 4 cloves | V
 Tomato paste | 2 tbsp | P
-Red wine | 500 ml | P
+Beef broth, extra for the base | 250 ml | P
+Unsweetened pure pomegranate juice | 250 ml | P
+Red wine vinegar | 2 tbsp | P
 Beef broth | 500 ml | P
 Fresh thyme | 4 | V
 Bay leaves | 2 | P
@@ -528,7 +533,7 @@ Parmesan, grated | 50 g | D
 Vegetable oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Brown | 15 | Season the ribs well and brown on all sides in the oil in a Dutch oven. Set aside.
-- Base | 8 | Cook the chopped vegetables and garlic until soft, stir in the tomato paste, then the wine, scraping the bottom. Reduce by half.
+- Base | 8 | Cook the chopped vegetables and garlic until soft, stir in the tomato paste, then the extra 250 ml beef broth, the pomegranate juice and the red wine vinegar, scraping the bottom. Reduce by half.
 - Braise | 165 | Return the ribs with the broth and herbs, cover and braise at 160°C (325°F) until very tender, 2 1/2 to 3 hours, turning the ribs once or twice. Skim the fat and reduce the sauce if needed.
 - Polenta | 20 | Whisk the cornmeal into 1 l of boiling salted water and cook on low, stirring, until thick. Stir in the butter and parmesan. Serve the ribs and sauce over it.
 
@@ -556,8 +561,9 @@ All-purpose flour | 1/3 cup | P
 Cremini mushrooms | 250 g | V
 Shallot | 1 | V
 Garlic | 2 cloves | V
-Marsala wine | 180 ml | P
-Chicken broth | 125 ml | P
+White grape juice | 90 ml | P
+Balsamic vinegar | 1 tsp | P
+Chicken broth | 215 ml | P
 Heavy cream | 1/4 cup | D
 Butter | 3 tbsp | D
 Fresh parsley | 2 tbsp | V
@@ -565,20 +571,21 @@ Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Cutlets | | Halve the breasts horizontally and pound thin. Season and dredge in flour.
 - Sear | 6 | Cook in the oil and 1 tbsp butter until golden, about 3 minutes a side. Set aside.
-- Sauce | 10 | Brown the sliced mushrooms in 1 tbsp butter, add the shallot and garlic, then the Marsala and broth and reduce by half. Stir in the cream.
+- Sauce | 10 | Brown the sliced mushrooms in 1 tbsp butter, add the shallot and garlic, then the grape juice, balsamic vinegar and broth and reduce by half. Stir in the cream.
 - Finish | 3 | Return the chicken, simmer until cooked through (74°C), swirl in the last of the butter and top with parsley.
 
 # miso-black-cod | 4 | Easy
 Black cod (sablefish) fillets | 4 | M
 White miso | 1/3 cup | P
 Mirin | 3 tbsp | P
-Sake | 2 tbsp | P
+Water | 2 tbsp | P
+Rice vinegar | 1/2 tsp | P
 Sugar | 2 tbsp | P
 Baby bok choy | 4 | V
 Jasmine rice | 1 1/2 cup | P
 Green onions | 2 | V
 Vegetable oil | 1 tbsp | S
-- Marinade | 2 | Warm the mirin and sake, then whisk in the miso and sugar until smooth. Cool.
+- Marinade | 2 | Simmer the mirin, water and rice vinegar for 1 minute, then whisk in the miso and sugar until smooth. Cool.
 - Marinate | | Coat the fish in the marinade, cover and refrigerate overnight (at least 12 hours), or up to 2 days.
 - Broil | 10 | Wipe off the excess marinade and broil on a lined pan about 20 cm below the element until caramelised in spots and the fish flakes (70°C), 8 to 12 minutes. Tent with foil if it darkens too fast.
 - Serve | 4 | Stir-fry the halved bok choy in the oil. Serve with rice and sliced green onions.
@@ -605,12 +612,13 @@ Mussels, cleaned | 450 g | M
 Calamari rings | 200 g | M
 Garlic | 5 cloves | V
 Red pepper flakes | 1 tsp | P
-Dry white wine | 125 ml | P
+Fish or seafood stock | 125 ml | P
+Lemon juice | 1 tsp | V
 Crushed tomatoes (796 ml can) | 1 | P
 Fresh parsley | 1/4 cup | V
 Olive oil | 3 tbsp | S
 Salt | taste | S
-- Sauce | 15 | Cook the garlic and pepper flakes in the oil until fragrant, add the wine, then the tomatoes and simmer until thick.
+- Sauce | 15 | Cook the garlic and pepper flakes in the oil until fragrant, add the stock and lemon juice, then the tomatoes and simmer until thick.
 - Pasta | 10 | Cook the linguine in salted water until just shy of al dente.
 - Seafood | 5 | Add the mussels to the sauce, cover until they start to open, then add the shrimp and calamari and cook until the shrimp are pink and opaque, about 3 minutes. Throw out any mussels that stay closed.
 - Toss | 1 | Toss the pasta into the sauce with a splash of pasta water. Top with parsley.
@@ -623,7 +631,9 @@ Pearl onions, peeled (or 1 onion) | 200 g | V
 Carrots | 2 | V
 Garlic | 3 cloves | V
 Tomato paste | 1 tbsp | P
-Dry red wine | 750 ml | P
+Beef broth | 375 ml | P
+Unsweetened pure red grape juice | 375 ml | P
+Red wine vinegar | 3 tbsp | P
 Chicken broth | 250 ml | P
 Fresh thyme | 4 | V
 Bay leaves | 2 | P
@@ -633,7 +643,7 @@ Fresh parsley | 2 tbsp | V
 Salt and pepper | taste | S
 - Bacon | 8 | Cook the chopped bacon in a Dutch oven until crisp. Set aside, leaving the fat.
 - Brown | 12 | Season and brown the chicken well in the fat. Set aside.
-- Braise | 60 | Cook the carrots, onions and garlic briefly, add the tomato paste, wine, broth and herbs. Return the chicken and bacon, cover and simmer gently until tender and cooked through (74°C at the bone), about 1 hour.
+- Braise | 60 | Cook the carrots, onions and garlic briefly, add the tomato paste, beef broth, grape juice, red wine vinegar, chicken broth and herbs. Return the chicken and bacon, cover and simmer gently until tender and cooked through (74°C at the bone), about 1 hour.
 - Mushrooms | 8 | Brown the mushrooms in the butter and add them. Thicken the sauce with the cornstarch mixed in a little water, season and scatter with parsley.
 
 # beef-wellington-bites | 6 | Medium
@@ -659,7 +669,8 @@ Mixed wild mushrooms | 350 g | V
 Dried porcini | 15 g | P
 Shallots | 2 | V
 Garlic | 2 cloves | V
-Dry white wine | 125 ml | P
+Vegetable broth, extra for the rice | 125 ml | P
+Lemon juice | 1 tsp | V
 Vegetable broth | 1.25 l | P
 Butter | 3 tbsp | D
 Parmesan, grated | 60 g | D
@@ -669,7 +680,7 @@ Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Porcini | 10 | Soak the porcini in 1 cup hot water. Chop them and add the strained liquid to the broth. Keep the broth hot.
 - Mushrooms | 6 | Brown the fresh mushrooms in the oil with thyme. Set aside half.
-- Risotto | 22 | Soften the shallots and garlic in 1 tbsp butter, add the rice and porcini, then the wine. Add the broth a ladle at a time, stirring often, until creamy.
+- Risotto | 22 | Soften the shallots and garlic in 1 tbsp butter, add the rice and porcini, then the extra 125 ml broth and the lemon juice. Add the broth a ladle at a time, stirring often, until creamy.
 - Finish | | Beat in the rest of the butter and the parmesan, fold in the mushrooms and drizzle with truffle oil.
 
 # tuna-tataki-with-ponzu | 4 | Easy
@@ -713,8 +724,8 @@ Chicken breasts | 2 | M
 All-purpose flour | 1/3 cup | P
 Butter | 4 tbsp | D
 Garlic | 2 cloves | V
-Dry white wine | 1/2 cup | P
-Chicken broth | 1/2 cup | P
+Chicken broth | 1 cup | P
+White wine vinegar | 1 tsp | P
 Lemon | 1 | V
 Capers | 2 tbsp | P
 Fresh parsley | 2 tbsp | V
@@ -723,7 +734,7 @@ Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Cutlets | | Halve the breasts horizontally and pound thin. Season and dredge in flour.
 - Sear | 6 | Cook in the oil and 1 tbsp butter until golden, about 3 minutes a side. Set aside.
-- Sauce | 5 | Add the garlic, wine, broth, lemon juice and capers and reduce by half. Swirl in the rest of the butter.
+- Sauce | 5 | Add the garlic, broth, vinegar, lemon juice and capers and reduce by half. Swirl in the rest of the butter.
 - Serve | 4 | Cook the pasta meanwhile. Return the chicken to the sauce and simmer until cooked through (74°C), scatter with parsley and serve over the pasta.
 
 # cedar-plank-salmon | 4 | Easy
@@ -767,9 +778,9 @@ Onion | 1 | V
 Carrot | 1 | V
 Celery stalk | 1 | V
 Garlic | 3 cloves | V
-Dry white wine | 250 ml | P
+Chicken broth | 750 ml | P
+Lemon juice | 2 tsp | V
 Diced tomatoes (398 ml can) | 1 | P
-Chicken broth | 500 ml | P
 Fresh thyme | 3 | V
 Bay leaf | 1 | P
 Lemon | 1 | V
@@ -778,7 +789,7 @@ Arborio rice or polenta | 1 1/2 cup | P
 Olive oil | 3 tbsp | S
 Salt and pepper | taste | S
 - Brown | 12 | Tie each shank around its middle with string, season and dust with cornstarch. Brown well in the oil in a Dutch oven.
-- Base | 8 | Cook the diced onion, carrot and celery until soft, add 2 garlic cloves, then the wine and reduce by half.
-- Braise | 120 | Add the tomatoes, broth, thyme and bay leaf, return the veal, cover and braise at 160°C (325°F) until it nearly falls off the bone.
+- Base | 8 | Cook the diced onion, carrot and celery until soft, add 2 garlic cloves, then 250 ml of the broth and the 2 tsp lemon juice and reduce by half.
+- Braise | 120 | Add the tomatoes, the rest of the broth, thyme and bay leaf, return the veal, cover and braise at 160°C (325°F) until it nearly falls off the bone.
 - Gremolata | | Chop the parsley with the last garlic clove and the lemon zest.
 - Serve | 25 | Serve the shanks over risotto or polenta with the sauce and gremolata sprinkled on top.

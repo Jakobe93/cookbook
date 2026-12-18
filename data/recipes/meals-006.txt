@@ -37,7 +37,8 @@ Salt | taste | S
 # halibut-with-beurre-blanc | 4 | Medium
 Halibut fillets | 4 | M
 Shallot | 1 | V
-Dry white wine | 1/2 cup | P
+Fish or seafood stock | 1/2 cup | P
+Lemon juice | 1 tsp | V
 White wine vinegar | 2 tbsp | P
 Cold butter, cubed | 1/2 cup | D
 Lemon | 1 | V
@@ -47,7 +48,7 @@ Green beans | 300 g | V
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Sides | 15 | Boil the potatoes until tender, adding the green beans for the last 4 minutes. Drain and season.
-- Reduction | 8 | Simmer the minced shallot, wine and vinegar until only 2 tbsp of liquid is left.
+- Reduction | 8 | Simmer the minced shallot, stock, 1 tsp lemon juice and vinegar until only 2 tbsp of liquid is left.
 - Beurre blanc | 3 | Over very low heat, whisk in the cold butter a few cubes at a time until thick and pale. Do not let it boil. Season and add lemon juice.
 - Fish | 8 | Season the halibut and sear in the oil over medium-high until golden, 4 to 5 minutes, then flip and cook until just opaque and it flakes (70°C), 1 to 3 minutes more. Serve with the sauce and chives.
 
