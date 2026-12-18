@@ -299,7 +299,7 @@ Baby spinach | 300 g | V
 Fresh parsley | 2 tbsp | V
 Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
-- Cod | 7 | Season the cod and sear in the oil and 1 tbsp butter until golden, then flip and cook until it flakes. Set aside.
+- Cod | 7 | Season the cod and sear in the oil and 1 tbsp butter until golden, then flip and cook until it flakes easily, 70°C (158°F). Set aside.
 - Spinach | 2 | Wilt the spinach with 1 garlic clove in the same pan. Season and divide among plates.
 - Sauce | 2 | Melt the rest of the butter with the rest of the garlic until foamy, then add the lemon juice and capers.
 - Serve | | Set the cod on the spinach, spoon over the sauce and add parsley.
@@ -388,6 +388,7 @@ Salt and pepper | taste | S
 # korean-beef-lettuce-wraps | 4 | Easy
 Lean ground beef | 500 g | M
 Tamari | 3 tbsp | P
+Brown sugar | 2 tbsp | P
 Gochugaru or red pepper flakes | 1 tsp | P
 Sesame oil | 2 tsp | P
 Garlic | 3 cloves | V
@@ -398,7 +399,7 @@ Butter lettuce | 2 | V
 English cucumber | 1/2 | V
 Kimchi | 1/2 cup | P
 Sesame seeds | 1 tsp | P
-- Beef | 8 | Brown the beef, then add the garlic and ginger, tamari, gochugaru, vinegar and sesame oil and cook until glazed. Make sure no pink is left in the meat (71°C).
+- Beef | 8 | Brown the beef, then add the garlic and ginger, tamari, brown sugar, gochugaru, vinegar and sesame oil and cook until glazed. Make sure no pink is left in the meat (71°C).
 - Wrap | | Spoon into lettuce cups and top with cucumber matchsticks, kimchi, green onions and sesame seeds.
 
 # spinach-and-feta-stuffed-pork-tenderloin | 4 | Medium
@@ -560,7 +561,7 @@ Salt and pepper | taste | S
 - Peppers | | Heat the oven to 190°C (375°F). Halve and seed the peppers.
 - Meat sauce | 10 | Brown the beef with the garlic, drain and add the marinara and seasoning. Make sure no pink is left in the meat (71°C).
 - Layer | | Fill each pepper with a layer of ricotta, then meat sauce, then mozzarella and parmesan.
-- Bake | 30 | Cover and bake for 20 minutes, then uncover until golden. Top with basil.
+- Bake | 45 | Cover and bake for 30 minutes, then uncover and bake 15 minutes more until golden. Top with basil.
 
 # pork-chile-verde | 6 | Medium
 Boneless pork shoulder | 1.2 kg | M
@@ -724,7 +725,7 @@ Extra-firm tofu | 450 g | P
 Cornstarch | 2 tbsp | P
 Soy sauce | 3 tbsp | P
 Rice vinegar | 2 tbsp | P
-Maple syrup | 1 tbsp | P
+Maple syrup | 2 tbsp | P
 Dried red chilies | 8 | P
 Sichuan peppercorns | 1 tsp | P
 Garlic | 3 cloves | V

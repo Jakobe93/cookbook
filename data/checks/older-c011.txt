@@ -1,0 +1,195 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# keto-meatloaf
+src Wholesome Yum | https://www.wholesomeyum.com/recipes/low-carb-meatloaf-paleo-gluten-free/
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/gluten-free-keto-meatloaf-7579578
+ok  Wholesome Yum uses 900 g beef, 1/2 cup almond flour, 2 eggs, 3 oz tomato paste, 350°F, 55 to 75 minutes total to 71°C; Food Network 900 g meat, 1/4 cup almond flour, 1 egg, 375°F, 50 to 60 minutes to 74°C. Ours (900 g, 1/2 cup flour, 2 eggs, 180°C, 55 minutes to 71°C) agrees.
+# keto-pizza-casserole
+src The Big Man's World | https://thebigmansworld.com/keto-pizza-casserole/
+src Wholesome Yum | https://www.wholesomeyum.com/recipes/keto-low-carb-pizza-casserole-recipe-easy/
+ok  Big Man's World bakes steamed cauliflower with 1 cup sauce and mozzarella at 180°C for 20 minutes (8 servings); Wholesome Yum 1 head cauliflower, 1 1/2 cups marinara, 2 cups mozzarella, 2 oz pepperoni, 10 to 15 minutes at 218°C for 6. Ours (4 cups cauliflower, 1 cup sauce, 300 g cheese, 200°C 20 minutes) is in range and the sausage already states 71°C.
+# khao-soi
+src The Woks of Life | https://thewoksoflife.com/chicken-khao-soi/
+src Hot Thai Kitchen | https://hot-thai-kitchen.com/kao-soi/print/6415/
+ok  Woks of Life (serves 4) uses 450 g chicken thighs, 2 tbsp red curry paste, 14 oz coconut milk, 4 cups stock, 3 tbsp fish sauce, 450 g fresh egg noodles; Hot Thai Kitchen (serves 3) 450 g chicken, 1 cup coconut milk, 20 to 40 minute simmer. Ours (6 bone-in thighs, 3 tbsp paste, 800 ml coconut milk, 2 cups broth, 400 g noodles, 35 minutes, chicken to 74°C) is richer but agrees on method and noodles.
+# kimchi-fried-rice
+src RecipeTin Eats | https://www.recipetineats.com/korean-kimchi-fried-rice/
+src Taste of Home | https://www.tasteofhome.com/recipes/kimchi-fried-rice
+ok  RecipeTin Eats uses 3 cups day-old rice, 1 cup kimchi, 1/4 cup kimchi juice, 1 tbsp gochujang for 4 to 5 as a side; Taste of Home 3 cups rice, 1 cup kimchi, 1/4 cup juice, 4 fried eggs for 4. Ours (4 cups rice, 1 1/2 cups kimchi, 1/4 cup juice, 1 tbsp gochujang, 4 eggs) is a bit more rice and kimchi as it is a main with pork.
+fix Pork step: added "cooked through, 71°C (160°F)": pork must state its safe temperature (Health Canada)
+fix Eggs step: now fry "until the whites and yolks are fully set (no runny egg)" instead of leaving doneness open: no undercooked eggs
+# kitchen-sink-frittata
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/frittata-recipe
+src Food Network | https://www.foodnetwork.com/recipes/nancy-fuller/kitchen-sink-frittata-3305955.amp
+ok  Sally's (8 eggs, 1/2 cup milk, 8 servings) uses 375°F with about 5 minutes on the stove then 22 to 26 minutes in the oven; Food Network (5 eggs, 2 tbsp milk) 400°F for about 15 minutes in an 8-inch pan. Our egg-to-milk ratio (10 eggs, 1/3 cup) and 190°C are in range.
+fix Bake 14 -> 22 minutes and stove 3 -> 5 minutes: ten eggs need Sally's 5 minutes on the stove plus 22 to 26 in the oven, 14 would leave the middle liquid
+fix Bake step now says the center no longer wobbles and eggs reach 74°C (165°F): egg dishes must be cooked until set
+# korean-bbq-short-ribs-galbi
+src RecipeTin Eats | https://www.recipetineats.com/korean-bbq-marinated-beef-short-ribs-galbi/
+src Maangchi | https://www.maangchi.com/recipe/galbi
+ok  RecipeTin Eats (serves 4) uses 1 kg ribs, 1/3 cup soy sauce, 1/4 cup brown sugar, 1/4 cup each grated onion and pear, 2 tsp each garlic and ginger, 1 tbsp sesame oil, 24 hours in the fridge, about 2 minutes a side on a hot grill; Maangchi 1.4 kg ribs, 2 to 3 tbsp sesame oil, 3 tbsp sugar, 4 garlic cloves, 1 to 12 hours. Ours (1.2 kg, 1/2 cup tamari, 1/4 cup sugar, 6 garlic, 4 hours or overnight, 3 to 4 minutes a side) agrees.
+fix Marinate step: added "in the fridge" and "discard the leftover marinade": marinating must be cold and RecipeTin discards the raw-meat marinade
+fix Grill step: added "at least 63°C (145°F) inside": beef cooking step needed a safe temperature
+# korean-beef-lettuce-wraps
+src The Recipe Critic | https://therecipecritic.com/korean-beef-lettuce-wraps/
+src Iowa Girl Eats | https://iowagirleats.com/korean-beef-lettuce-wraps/
+ok  The Recipe Critic uses 450 g beef, 1/4 cup soy sauce, 1/4 cup brown sugar, 2 tsp sesame oil, 1 tsp gochujang, 3 garlic cloves, 10 minutes cooking for 4; Iowa Girl Eats 450 g beef, 1/4 cup tamari, 2 tbsp sugar, 2 tsp sesame oil, 1 tsp rice vinegar, 2 garlic cloves, 1 to 2 minutes in the sauce. Ours (500 g, 3 tbsp tamari, 2 tsp sesame oil, 1 tbsp vinegar, 3 garlic, 71°C stated) agrees on beef, soy and aromatics.
+fix Added Brown sugar 2 tbsp (aisle P) and "brown sugar" to the beef step: both sources sweeten the sauce with 2 tbsp to 1/4 cup sugar, ours had no sweetener at all
+# korean-egg-bread-gyeran-ppang
+src Maangchi | https://www.maangchi.com/recipe/gyeran-ppang
+src Beyond Kimchee | https://www.beyondkimchee.com/korean-egg-bread
+ok  Maangchi makes 3 in mini loaf pans with 1/2 cup flour, 1/2 cup milk, 3 tbsp sugar, 1 tsp baking powder, 1 tbsp butter, 1 egg in the batter, 200°C for 13 to 15 minutes; Beyond Kimchee makes 8 at 190°C with 2 cups dry mix to 1 cup milk, 2 tbsp butter, 1 egg, 20 to 25 minutes. Ours (1 cup flour to 1/2 cup milk, 1 tsp baking powder, 2 tbsp sugar, 2 tbsp butter, 1 egg, 190°C) has the same batter ratio.
+fix Bake 18 -> 20 minutes and wording: Beyond Kimchee bakes 20 to 25 minutes at 190°C; step now says the toothpick comes out clean and the egg white and yolk are fully set (no runny egg)
+# kung-pao-chicken
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/kung-pao-chicken.html
+src RecipeTin Eats | https://www.recipetineats.com/kung-pao-chicken/comment-page-3/
+ok  Once Upon a Chef (serves 4) uses 680 g chicken, 3 1/2 tbsp soy sauce in total, 1 tbsp hoisin, 1 tbsp balsamic, 1 1/2 tbsp sugar, 1 tbsp cornstarch in the sauce, 1/3 cup nuts; RecipeTin Eats 500 g thigh, 2 tbsp black vinegar, 3 tbsp sugar, 2 tsp cornflour, 6 to 10 chilies, 1 1/2 tsp Sichuan pepper, 3/4 cup peanuts, 2 minutes after the chicken turns white. Ours (600 g thigh, 3 tbsp soy, 2 tbsp vinegar, 1 tbsp sugar plus 1 tbsp hoisin, 8 chilies, 1 tsp Sichuan pepper, 1/2 cup peanuts, 6 minute stir-fry, 74°C stated) agrees.
+# kung-pao-tofu
+src Omnivore's Cookbook | https://omnivorescookbook.com/kung-pao-tofu
+src Cook With Manali | https://www.cookwithmanali.com/kung-pao-tofu/
+ok  Omnivore's (serves 4, 450 g tofu) uses 4 tbsp soy sauce in total, 3 tbsp vinegar, 2 tbsp sugar plus 1 tbsp maple, 2 tsp cornstarch in the sauce, 1/3 cup peanuts, 4 to 5 chilies; Manali (400 g tofu) 3 tbsp soy, 1 tbsp vinegar, 2 tbsp brown sugar, 3 tsp hoisin, 1/4 cup peanuts. Ours matches on tofu, chilies, peanuts, soy and method.
+fix Maple syrup 1 tbsp -> 2 tbsp: both sources put about 2 tbsp sugar (Omnivore's 3 with the maple) against 1 to 3 tbsp vinegar, ours had only 1 tbsp sweetener against 3 tbsp soy and 2 tbsp vinegar
+# lahmacun-turkish-flatbread
+src The Mediterranean Dish | https://www.themediterraneandish.com/easy-turkish-lahmacun-recipe/
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/lahmacun-12513701
+ok  Mediterranean Dish uses 225 g dough, 200 g lamb, 4 tbsp tomato paste, 1/2 tsp salt, 450°F for 5 to 7 minutes until the meat reaches 71°C (160°F); Food Network 450°F on a preheated pan for 8 to 10 minutes, 2 tbsp tomato paste, 1 tsp each cumin and Aleppo pepper, topping spread thin. Ours (450 g dough, 300 g lamb, 2 tbsp paste, hottest oven with a hot pan, 8 minutes, 71°C stated) agrees.
+# lake-superior-whitefish-with-lemon-caper-butter
+src New England Today | https://newengland.com/food/fish-seafood/white-fish-with-caper-butter-sauce/
+src Food.com | https://www.food.com/amp/recipe/fish-fillets-with-lemon-and-caper-sauce-388279
+ok  New England Today (serves 4) uses 4 white fish fillets, 3 tbsp butter plus 3 tbsp olive oil, 1 tbsp capers, 2 tbsp lemon juice, fish cooked until just opaque (about 3 to 12 minutes by thickness); Food.com 4 tbsp butter, 1 tbsp capers, 2 minutes a side. Ours (4 fillets, 2 tbsp oil, 4 tbsp butter, 2 tbsp capers, 1 lemon, pan-fry about 6 minutes, 70°C stated) agrees; ours leaves out the white wine both sources would use.
+# laksa
+src RecipeTin Eats | https://www.recipetineats.com/laksa-soup/comment-page-28/
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/laksa/
+ok  RecipeTin Eats (2 bowls) uses 400 ml coconut milk, 750 ml stock, 2 tsp fish sauce, 80 g tofu puffs, 50 g vermicelli, 80 g sprouts; Chili Pepper Madness (8 servings) 800 ml coconut milk, 4 to 6 cups stock, 450 g shrimp with fish simmered 8 to 10 minutes, 1 tbsp fish sauce. Ours (800 ml coconut milk, 750 ml broth, 2 tbsp fish sauce, 400 g shrimp, 250 g noodles for 4) is richer but in range.
+fix Laksa paste 1/4 cup -> 1/2 cup: RecipeTin Eats uses 1/2 cup (135 g) paste for 2 bowls and Chili Pepper Madness about 1 cup of paste for 4 servings, ours was a quarter of that per serving (1/2 cup is still lighter, jar paste strength varies)
+fix Shrimp step: "until pink" -> "until pink and opaque, 74°C (165°F)": shellfish must state a safe doneness
+fix Eggs: boil 7 minutes -> 10 minutes until the yolks are fully set: a 7 minute egg has a runny yolk and the rule is no undercooked eggs
+# lamb-biryani
+src Veena Azmanov | https://veenaazmanov.com/lamb-biryani-gosht-ki-biryani/
+src Food Network (Maya Kaimal) | https://www.foodnetwork.com/recipes/lamb-biriyani-recipe-1955597?ic1=amp_reviews
+ok  Veena Azmanov (8 servings) uses 1 kg lamb, 500 g basmati, 1 lb onions, 500 ml yogurt, rice boiled to 70% done, lamb marinated in the fridge 1 to 12 hours, 40 to 45 minutes sealed dum; Food Network (8 to 10 servings) 900 g lamb, 3 cups basmati, 30 minutes sealed in a 350°F oven. Ours (800 g lamb, 2 cups rice, 3 onions, 1 cup yogurt, rice to 70%, 30 minutes dum) agrees per serving.
+fix Cook the lamb step: added "at least 71°C (160°F) inside": cubed lamb cooking step had no safe temperature
+# lamb-gyros
+src Brown Eyed Baker | https://www.browneyedbaker.com/greek-gyro-recipe/comment-page-2/
+src Taste Better From Scratch | https://tastesbetterfromscratch.com/gyros/
+ok  Brown Eyed Baker (4 to 6 servings) uses 450 g lamb, 2 tsp salt, 2 tbsp oregano, 1/2 onion, 1 garlic clove, loaf baked at 150°C to 68°C, sliced 3 mm thin and broiled to crisp; Taste Better From Scratch (8 servings) 900 g lamb and beef, 1 tbsp oregano, 2 tsp cumin, 5 garlic cloves, 163°C to 74°C, slices pan-seared 1 to 2 minutes a side. Ours (600 g lamb, 1/2 onion, 4 garlic, 2 tsp oregano, 1 tsp cumin, 180°C to 71°C, thin slices seared) agrees.
+# lamb-keema-with-peas
+src Skinnytaste | https://www.skinnytaste.com/lamb-kheema-with-peas
+src Delicious. magazine | https://www.deliciousmagazine.co.uk/recipes/keema-muttar-lamb-and-pea-curry/
+ok  Skinnytaste (serves 4) uses 450 g lamb, 1 onion, 3 garlic, 1 tsp each ginger, cumin, coriander, turmeric and garam masala, 1 cup peas; Delicious. 500 g mince, 2 onions, 1 tbsp cumin, 1 tsp each turmeric and coriander, 130 g peas. Ours (500 g lamb, 1 onion, 1 tsp cumin, 2 tsp coriander, 1 1/2 cups peas, 71°C stated) agrees on amounts.
+fix Lamb step 8 -> 15 minutes, added "cover and simmer 7 minutes": both sources cover and simmer the browned mince 15 minutes (Skinnytaste 15 plus 5 for peas, Delicious. 15 plus 5 to 8), ours had no simmer
+# lamb-kleftiko
+src Wholesome Yum | https://www.wholesomeyum.com/lamb-kleftiko/
+src The Mediterranean Dish | https://www.themediterraneandish.com/kleftiko-greek-lamb-in-parchment/
+ok  Wholesome Yum (serves 4) uses 700 g lamb, 450 g potatoes, 6 garlic cloves, 2 tsp rosemary, 1/4 cup olive oil, 2 tbsp lemon juice, sealed parchment at 163°C for 2 to 3 hours to 93°C; Mediterranean Dish (serves 8) 1.6 kg lamb, 3 lb potatoes, 10 garlic cloves, juice of 1 lemon, 2 1/2 tbsp oregano, sealed parchment 3 1/2 to 4 1/2 hours until it falls apart, then uncovered at 220°C 15 to 20 minutes. Ours (2 kg bone-in, 1 kg potatoes, 1 head garlic, 160°C 3 hours sealed, then 200°C 20 minutes) agrees.
+fix Dry white wine 1/2 cup -> Chicken broth 1/2 cup with 1 tsp lemon juice: no alcohol in any form (Mediterranean Dish also uses wine, ours keeps the broth substitute)
+fix Slow roast step: added "about 93°C (200°F) inside": Wholesome Yum cooks to 93 to 96°C and ours had no temperature
+fix Marinate step: "in the fridge" now applies to every length (60 minutes included): marinating must be cold
+# lamb-vindaloo
+src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/lamb-vindaloo/
+src The Big Man's World | https://thebigmansworld.com/lamb-vindaloo-recipe/
+ok  Indian Healthy Recipes (serves 4) uses 500 to 600 g lamb, 1/4 cup vinegar, 1 tsp brown sugar, 1/4 tsp turmeric, 4 tbsp oil, 1 onion, lamb marinated in the fridge 6 hours or overnight, simmered about 1 1/2 hours; Big Man's World (8 servings) 900 g lamb, 2 1/2 tbsp vinegar, 40 to 45 minutes. Ours (900 g lamb, 1/3 cup vinegar, 1 tbsp sugar, 2 onions, 3 tbsp oil, 60 minute braise) agrees.
+fix Braise step: water 1 cup -> 1 1/2 cups plus "top up with a splash of hot water if it looks dry", and lamb must reach at least 71°C (160°F): both sources use 1 1/2 to 2 cups water for 500 to 900 g of lamb, ours would scorch over an hour
+fix Marinate step: added "in the fridge": marinating raw lamb must be cold
+# lasagna-soup
+src Taste of Home | https://www.tasteofhome.com/recipes/lasagna-soup?cpi=1
+src Well Plated | https://www.wellplated.com/lasagna-soup/
+ok  Taste of Home (8 servings) uses 450 g beef, 2 cans diced tomatoes, 2 cans beef broth, 2 tsp Italian seasoning, noodles simmered 10 to 12 minutes; Well Plated (6 servings) 450 g beef, 8 cups broth, 24 oz marinara, 3 tbsp tomato paste, 225 g lasagna noodles simmered 10 minutes, ricotta topping. Ours (450 g beef, 1.25 l broth, 796 ml tomatoes, 8 noodles, 2 tbsp paste, 10 minute noodle simmer, 71°C stated) agrees.
+# lasagna-stuffed-peppers
+src Spicy Southern Kitchen | https://spicysouthernkitchen.com/lasagna-stuffed-peppers/
+src Homemade Interest | https://www.homemadeinterest.com/lasagna-stuffed-peppers/
+ok  Spicy Southern Kitchen (6 halves, 450 g beef) bakes raw peppers at 190°C covered 35 to 40 minutes plus 5 to 10 uncovered; Homemade Interest (8 halves, 4 peppers) 200°C covered 30 minutes plus 15 uncovered, 1 cup marinara and 8 tbsp ricotta. Ours (4 peppers, 450 g beef, 1 1/2 cups marinara, 1 cup ricotta, 190°C) agrees on amounts.
+fix Bake 30 -> 45 minutes (cover 30, uncover 15): both sources bake 45 to 50 minutes in total, 30 minutes would leave raw peppers
+# lemon-butter-cod-with-spinach
+src Cooking Classy | https://www.cookingclassy.com/?p=60268
+src Cooking with Curls | https://cookingwithcurls.com/2017/09/07/simple-cod-sauteed-spinach/
+ok  Cooking Classy (serves 4) uses four 170 g cod fillets seared 3 to 4 minutes a side in 1 tbsp butter plus 1 tbsp oil, 5 tbsp butter in all, 1 tbsp garlic, 1 1/2 tbsp lemon juice; Cooking with Curls (serves 2) 10 oz spinach wilted with 2 garlic cloves, cod cooked 4 to 5 minutes a side to 145°F (63°C). Ours (4 fillets, 4 tbsp butter, 300 g spinach, 3 garlic, 1 lemon, 7 minutes) agrees.
+fix Cod step: added "70°C (158°F)" for doneness: Health Canada wants fish at 70°C and ours only said "until it flakes"
+# lemon-chicken-orzo-soup
+src The Mediterranean Dish | https://www.themediterraneandish.com/avgolemono-soup/
+src Food Network (Jeff Mauro) | https://www.foodnetwork.com/recipes/jeff-mauro/greek-lemon-chicken-soup-aka-avgolemono-5630754
+ok  Mediterranean Dish (serves 6) uses 2 eggs, 1/2 cup lemon juice, 2 l broth, 1 cup rice, 2 chicken breasts, 20 minute simmer, eggs tempered with 2 ladles of hot broth; Food Network (6 to 8) 3 eggs, 4 qt stock, 1 cup orzo or rice, orzo 5 to 8 minutes, chicken to 71°C, then 10 minutes stirring until thickened. Ours (2 eggs, 2 l broth, 2 lemons, 3/4 cup orzo, 2 ladles of broth for tempering) agrees.
+fix Avgolemono step: now heat gently, stirring, until the soup reaches 74°C (165°F) without boiling, instead of "off the heat": egg dishes must reach 74°C, Food Network also cooks it about 10 minutes until thickened
+fix Chicken step: added "cooked through, 74°C (165°F)": the step cooking the chicken had no temperature
+# lemon-garlic-shrimp-orzo
+src Well Plated | https://www.wellplated.com/lemon-shrimp-pasta/
+src Damn Delicious | https://damndelicious.net/2014/08/15/one-pot-lemon-orzo-shrimp/
+ok  Well Plated (serves 6) uses 570 g shrimp, 225 g orzo, 590 ml broth, 1 lemon, 1/2 cup Parmesan; Damn Delicious (serves 4) 450 g shrimp, 225 g orzo, 500 ml broth plus 120 ml water, juice of 1 lemon, 1/4 cup Parmesan, simmer 10 to 12 minutes. Ours (300 g orzo, 750 ml broth, 450 g shrimp, 1 lemon, 40 g Parmesan, 12 minute simmer) agrees.
+fix Shrimp step: "until pink" -> "until pink and opaque, 74°C (165°F)": both sources cook shrimp until opaque and cooked through and ours had no doneness test
+# lemon-herb-chicken-and-couscous-prep
+src How Sweet Eats | https://www.howsweeteats.com/2024/10/lemon-chicken-and-couscous/
+src Hungry Healthy Happy | https://hungryhealthyhappy.com/lemon-and-herb-chicken-with-couscous/
+ok  How Sweet Eats (2 servings) uses 680 g chicken, 2 tsp lemon zest, 3 garlic cloves, 1/2 tsp oregano; Hungry Healthy Happy (4 servings) roasts chicken with 2 lemons, 5 garlic cloves, 2 tbsp oregano at 220°C until 74°C. Ours (900 g chicken for 5, 2 lemons, 3 garlic, 220°C to 74°C, couscous 1:1 with boiling broth) agrees.
+fix Marinate step: "10 minutes works; 2 hours or more in the fridge" -> "Marinate in the fridge: 10 minutes works; 2 hours or more": all marinating must be cold
+# lemon-pea-risotto-vegan
+src Korean Vegan | https://thekoreanvegan.com/the-best-sweet-green-pea-risotto-recipe-vegan/
+src Williams Sonoma | https://www.williams-sonoma.com/m/recipe/lemon-and-pea-risotto.html
+ok  Korean Vegan (serves 4) uses 1 cup rice, 4 cups broth, 1 shallot, 2 garlic, 2 tbsp vegan butter, 25 minute cook, lemon zest and mint; Williams Sonoma (serves 4) 1 1/2 cups Arborio, 1.25 l broth, 1 cup shallots, 2 cups peas, lemon zest. Ours (1 1/2 cups rice, 1.25 l broth, 1 1/2 cups peas for 4, peas added for the last 3 minutes) agrees.
+fix Dry white wine 1/2 cup -> Vegetable broth 1/2 cup with 1 tsp lemon juice: no alcohol in any form (both sources use wine)
+# lemon-pepper-salmon-prep-boxes
+src Sweet Peas and Saffron | https://sweetpeasandsaffron.com/wprm_print/baked-lemon-pepper-salmon
+src Cooking Classy | https://www.cookingclassy.com/?p=19787
+ok  Sweet Peas and Saffron (serves 4) bakes 570 g salmon with green beans and asparagus and 1 tbsp oil at 425°F for 12 to 15 minutes, fully cooked at 145°F; Cooking Classy 680 g salmon, 2 1/2 tbsp oil, 400°F, 15 to 20 minutes with the asparagus tossed halfway. Ours (4 fillets, 450 g asparagus, 2 tbsp oil, 200°C, 14 minutes, tomatoes in the last 5) agrees.
+fix Bake step: "until the salmon flakes" -> "flakes easily, 70°C (158°F)": fish needs a stated temperature of 70°C under Health Canada
+# lemon-pepper-tilapia
+src Taste of Home | https://www.tasteofhome.com/recipes/lemon-pepper-tilapia/print
+src A Couple Cooks | https://www.acouplecooks.com/lemon-pepper-tilapia/print/164810/
+ok  Taste of Home (serves 6) bakes 6 fillets at 425°F for 10 to 12 minutes until the fish begins to flake, with zest, lemon juice, 1/2 tsp pepper and 1/4 cup parsley; A Couple Cooks (serves 4) 700 g tilapia, 2 tsp lemon pepper, lemon zest, 425°F for 16 to 18 minutes to 140°F. Ours (4 fillets, 2 tsp pepper, 2 lemons, 200°C, 12 minutes) agrees.
+fix Bake step: "until it flakes" -> "flakes easily, 70°C (158°F)": ours had no safe temperature and A Couple Cooks pulls it at 140°F, which is below Health Canada's 70°C
+# lemon-ricotta-pancakes
+src Love and Lemons | https://www.loveandlemons.com/lemon-ricotta-pancakes/
+src Smitten Kitchen | https://smittenkitchen.com/2007/11/lemon-ricotta-pancakes-with-sauteed-apples/
+ok  Love and Lemons (serves 4) uses 1 1/2 cups flour, 1/2 cup ricotta, 1 cup milk, 2 eggs, 1 tbsp baking powder, 2 tbsp sugar, cooks 1 to 3 minutes a side until cooked through; Smitten Kitchen 1 1/3 cups ricotta, 4 eggs separated with whites whipped, 1/2 cup flour, 1 1/2 tbsp sugar, 1/4 cup mounds. Ours (1 cup ricotta, 1 cup flour, 3/4 cup milk, 3 eggs separated, 1 1/2 tsp baking powder, 2 tbsp sugar, golden and set in the middle) sits between them.
+# lemon-rosemary-roast-chicken
+src Jessica Gavin | https://www.jessicagavin.com/roasted-lemon-and-herb-chicken/
+src Melissa's Southern Style Kitchen | https://www.melissassouthernstylekitchen.com/lemon-rosemary-roast-chicken/
+ok  Jessica Gavin (1.8 kg chicken, serves 4) roasts 25 minutes at 246°C then 30 to 45 minutes at 204°C on a vegetable nest to 71°C in the breast; Melissa's (2.7 kg, 8 servings) 220°C for about 90 minutes to 74°C. Ours (1.8 kg, 220°C, 70 minutes, thigh to 82°C, vegetables underneath) agrees on temperature and time per kilogram, and 82°C meets the whole-poultry rule.
+# lemon-thyme-cornish-hens
+src Taste of Home | https://www.tasteofhome.com/recipes/lemon-thyme-cornish-hens
+src Spend With Pennies | https://www.spendwithpennies.com/roasted-cornish-hen/
+ok  Taste of Home (2 hens) roasts at 425°F for 40 to 45 minutes to 180°F (82°C) with 1/4 cup lemon juice, 2 tsp thyme and 2 garlic cloves; Spend With Pennies (2 hens, 4 servings) 450°F then 400°F for 55 to 65 minutes to 165°F on potatoes, carrots and onion. Ours (2 hens, 220°C, 55 minutes to 82°C, potatoes and shallots below) agrees.
+fix Dry white wine 1/2 cup -> Chicken broth 1/2 cup with 1 tsp lemon juice: no alcohol in any form (neither source uses wine, both rely on lemon juice and herbs)
+# lemongrass-chicken-skewers
+src Gimme Some Oven | https://www.gimmesomeoven.com/vietnamese-lemongrass-chicken
+src Ahead of Thyme | https://www.aheadofthyme.com/lemongrass-chicken-skewers
+ok  Gimme Some Oven (900 g chicken, serves 8) uses 2 lemongrass, 4 garlic, 1 shallot, 3 tbsp fish sauce, 2 tbsp maple syrup, 30 minute marinade, 10 to 14 minutes on the grill; Ahead of Thyme (900 g) 2 lemongrass, 2 to 3 garlic, 2 tbsp fish sauce, 1 tbsp sugar, 15 to 20 minutes cooking to 74°C (165°F). Ours (700 g, 2 lemongrass, 3 garlic, 1 shallot, 2 tbsp fish sauce, 1 tbsp sugar, 12 minutes) agrees.
+fix Grill step: added "74°C (165°F)": Ahead of Thyme cooks to 165°F and ours said only "cooked through"
+fix Marinate step: "in the fridge" now applies to the 30 minute marinade too: all marinating must be cold
+# lemongrass-tofu-banh-mi
+src Viet World Kitchen | https://www.vietworldkitchen.com/blog/2015/03/lemongrass-tofu-banh-mi-recipe.html
+src Live Eat Learn | https://www.liveeatlearn.com/tofu-banh-mi/?swcfpc=1
+ok  Viet World Kitchen (4 sandwiches) uses 450 g tofu cut in slabs, 1 1/2 tbsp lemongrass, 1 1/2 tbsp garlic, sriracha mayo, about 2 to 3 minutes a side in a hot pan; Live Eat Learn (serves 4) 450 g tofu, 2 tbsp soy sauce, 1 tbsp sugar, 1 tsp lemongrass, pickled carrot with 2 tbsp vinegar per 2 cups vegetables, tofu fried until golden and crisp. Ours (400 g tofu, 1 lemongrass, 2 garlic, 2 tbsp soy, 1 tbsp maple, 1/2 cup vinegar pickles, 8 minute fry, sriracha mayo) agrees; the quick pickles are in vinegar, not oil.
+# lentil-and-spinach-stew
+src Taste of Home | https://www.tasteofhome.com/recipes/spinach-lentil-stew
+src Vegetarian Times | https://www.vegetariantimes.com/recipes/lemony-lentil-spinach-stew/?scope=anon
+ok  Taste of Home (serves 6) uses 1 cup lentils, 1.2 l water, one 14.5 oz can tomatoes, 1 tbsp oil, simmer 35 to 40 minutes; Vegetarian Times (serves 4) 1 cup lentils, 3 cups broth, 2 tbsp lemon juice, 25 minutes simmer, spinach wilted 2 minutes at the end. Ours (1 1/2 cups lentils, 1.5 l broth, 796 ml tomatoes, 2 tbsp oil, 30 minute simmer, spinach and lemon at the end) is in range for 6.
+# lentil-feta-salad
+src Rachel Cooks | https://www.rachelcooks.com/wprm_print/lentil-salad-recipe
+src Love and Lemons | https://loveandlemons.com/lentil-salad/
+ok  Rachel Cooks (4 as a main) uses about 4 cups cooked lentils, 1/4 cup olive oil, 3 tbsp red wine vinegar, 1 cup crumbled feta, 1 cup tomatoes, 1 cup parsley, keeps 4 days; Love and Lemons (4 to 6) 2 1/2 cups cooked lentils, 1/4 cup oil, 1/4 cup lemon juice, 1 tsp Dijon, 1/2 cup feta, keeps 4 days. Ours (two 540 ml cans, 1/4 cup oil, lemon plus 1 tbsp vinegar, 1 tsp Dijon, 150 g feta, keeps 3 days) agrees.
+# lentil-loaf
+src The New Baguette | https://thenewbaguette.com/lentil-loaf/
+src Eating Bird Food | https://www.eatingbirdfood.com/lentil-loaf-with-a-maple-sweetened-glaze/comment-page-1/
+ok  The New Baguette (6 to 8 servings) uses 3/4 cup dry lentils, 3/4 cup oats, 1/2 cup walnuts, 1 tbsp soy sauce, 375°F for 27 to 30 minutes, rest 15 minutes; Eating Bird Food (8 slices) 1/2 cup dry lentils, 1 cup oats, 1/2 cup walnuts, 2 tbsp flax, 3 tbsp tamari, 375°F for about 33 minutes, tomato and maple glaze, rest 15 minutes. Ours (1 cup lentils with half mashed, 3/4 cup oats, 1/2 cup walnuts, 2 tbsp flax, 180°C, 45 minutes, ketchup and maple glaze, rest 15 minutes) agrees; the longer bake suits a loaf with more lentils.
+# lentil-tacos
+src Skinnytaste | https://www.skinnytaste.com/lentil-tacos/
+src A Couple Cooks | https://www.acouplecooks.com/?p=1113
+ok  Skinnytaste (serves 4) uses 3/4 cup dry lentils, 2 1/2 cups broth, 1 tsp each chili powder, cumin and smoked paprika, simmer 30 to 45 minutes, blend half; A Couple Cooks (4 to 6) 1 1/4 cups lentils, 1 3/4 cups water, 20 to 25 minutes, 8 to 12 tortillas. Ours (1 cup lentils, 2 1/2 cups broth, same spices, 25 minutes, mash some, 12 tortillas) agrees.
+# light-chicken-and-vegetable-curry
+src Little Broken | https://www.littlebroken.com/easy-chicken-vegetable-curry/
+src Eating Bird Food | https://www.eatingbirdfood.com/chicken-curry-with-vegetables
+ok  Little Broken (serves 4) uses 450 g chicken thighs, one 15 oz can coconut milk, 2 tbsp red curry paste, 10 to 15 minutes simmer; Eating Bird Food (serves 4) 570 g chicken, 3 tbsp curry powder, 400 ml coconut milk plus 1/2 cup broth, 10 to 15 minutes simmer, chicken cooked through. Ours (600 g chicken, 2 tbsp curry powder, 400 ml light coconut milk and 398 ml tomatoes, 18 minute simmer, 74°C stated, 1 cup basmati to 1 1/2 cups water) agrees.
+# loaded-baked-potato-soup
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/creamy-potato-soup-with-bacon-cheddar.html
+src Spend With Pennies | https://www.spendwithpennies.com/baked-potato-soup/
+ok  Once Upon a Chef (serves 8) uses 1.36 kg russets, 1.5 l broth, 230 g bacon, 1 cup sour cream, 1 cup cheddar, simmer 20 to 25 minutes covered until very tender; Spend With Pennies (serves 4) 3 cups mashed potato, 3 cups broth, 1 1/4 cups cheddar, 1/3 cup sour cream, 6 slices bacon. Ours (1.2 kg potatoes, 1 l broth plus 1 cup milk, 6 bacon slices, 1/2 cup sour cream, 200 g cheddar, 20 minute simmer, mash half) agrees for 6.
+fix Bacon step: added "cooked through, 71°C (160°F)": pork step had no safe temperature
+# loaded-nachos-supreme
+src The Cookie Rookie | https://www.thecookierookie.com/nachos-supreme
+src Brown Eyed Baker | https://www.browneyedbaker.com/loaded-nachos/
+ok  The Cookie Rookie (serves 6) uses 450 g beef, 3 tbsp taco seasoning, 340 g chips, 1 can refried beans, 3 cups cheddar, layered twice and baked at 200°C for 15 to 20 minutes; Brown Eyed Baker (8 to 12) 225 g beef, two cheeses 680 g, refried and black beans, broiled 3 to 6 minutes. Ours (450 g beef with 71°C stated, 2 tbsp seasoning, 300 g chips, 398 ml beans, 350 g cheese, layered twice, 200°C for 10 minutes) agrees.
+# lobster-bisque
+src Spend With Pennies | https://www.spendwithpennies.com/lobster-bisque/
+src Coley Cooks | https://coleycooks.com/lobster-bisque/
+ok  Spend With Pennies (serves 4) uses 225 g lobster meat plus shells, 2 cups broth, 2 oz tomato paste, 1 1/2 cups cream, 15 minute simmer; Coley Cooks (6 to 8) 280 g lobster meat, 6 cups stock, 3 tbsp tomato paste, 1 cup cream, 20 minute simmer, puree and strain. Ours (250 g meat, 1.25 l stock, 2 tbsp paste, 3/4 cup cream, 40 minute simmer with rice, blend and strain) agrees.
+fix Brandy 1/4 cup and Dry white wine 1/2 cup -> Seafood stock (for deglazing) 3/4 cup with 1 1/2 tsp lemon juice: no alcohol in any form (both sources use wine and sherry), and the flambé-style bubbling step is gone
+fix Finish step: lobster meat now heated to 74°C (165°F): shellfish step needed a stated temperature

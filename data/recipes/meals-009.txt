@@ -183,8 +183,8 @@ Fresh herbs (parsley, chives, basil) | 1/4 cup | V
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Vegetables | 8 | Heat the oven to 190°C (375°F). Cook the onion and pepper in the oil in an oven-safe skillet, then add the potatoes and spinach until wilted. Use whatever leftover vegetables you have.
-- Eggs | 3 | Whisk the eggs, milk, herbs, salt and pepper, pour into the pan and stir once. Scatter the cheese on top and cook until the edges set.
-- Bake | 14 | Bake until puffed and just set in the middle. Slice into wedges.
+- Eggs | 5 | Whisk the eggs, milk, herbs, salt and pepper, pour into the pan and stir once. Scatter the cheese on top and cook until the edges set.
+- Bake | 22 | Bake until puffed, the center no longer wobbles and the eggs reach 74°C (165°F). Slice into wedges.
 
 # baked-chicken-taquitos | 4 | Easy
 Cooked chicken, shredded | 400 g | M
@@ -584,9 +584,9 @@ Fresh dill | 2 tbsp | V
 Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
 - Base | 6 | Cook the onion, carrots and celery in the oil until soft. Add the garlic.
-- Chicken | 20 | Add the broth and chicken and simmer until cooked. Shred the chicken.
+- Chicken | 20 | Add the broth and chicken and simmer until cooked through, 74°C (165°F). Shred the chicken.
 - Orzo | 8 | Add the orzo and simmer until tender. Return the chicken. The chicken is done at 74°C, with no pink left.
-- Avgolemono | 2 | Whisk the eggs with the lemon juice, then slowly whisk in two ladles of hot broth. Stir back into the pot off the heat so it turns silky. Season and add dill.
+- Avgolemono | 2 | Whisk the eggs with the lemon juice, then slowly whisk in two ladles of hot broth. Stir back into the pot over low heat, stirring, until it reaches 74°C (165°F) and turns silky. Do not boil. Season and add dill.
 
 # grilled-tilapia-with-mango-salsa | 4 | Easy
 Tilapia fillets | 4 | M

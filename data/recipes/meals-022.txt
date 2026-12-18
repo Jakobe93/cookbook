@@ -298,7 +298,7 @@ Vegetable oil | 1/4 cup | S
 Salt | taste | S
 - Marinate | 60 | Mix the lamb with the yogurt, spices, garlic, ginger and salt. Marinate in the fridge at least 4 hours, or overnight.
 - Onions | 15 | Fry the sliced onions in the oil until crisp and deep brown.
-- Cook the lamb | 45 | Cook the lamb with its marinade and half the onions, covered, until nearly tender and the sauce is thick.
+- Cook the lamb | 45 | Cook the lamb with its marinade and half the onions, covered, until nearly tender (at least 71°C (160°F) inside) and the sauce is thick.
 - Rice | 6 | Soak the rice 20 minutes, then boil with the whole spices until 70% cooked. Drain. Warm the saffron in the milk.
 - Dum | 30 | Layer the rice over the lamb, top with herbs, the rest of the onions, saffron milk and ghee. Seal tightly and cook on the lowest heat. Rest 10 minutes before serving.
 
@@ -455,8 +455,7 @@ Carrot | 1 | V
 Celery stalk | 1 | V
 Garlic | 2 cloves | V
 Tomato paste | 2 tbsp | P
-Brandy | 1/4 cup | P
-Dry white wine | 1/2 cup | P
+Seafood stock (for deglazing) | 3/4 cup | P
 Seafood stock | 1.25 l | P
 Fresh thyme | 3 | V
 Long-grain rice | 1/4 cup | P
@@ -464,10 +463,10 @@ Heavy cream | 3/4 cup | D
 Cayenne pepper | pinch | P
 Salt | taste | S
 - Shells | 10 | Break up the shells and cook in the butter with the vegetables and garlic until fragrant. Add the tomato paste.
-- Deglaze | 3 | Add the brandy and wine and let them bubble.
+- Deglaze | 3 | Add the 3/4 cup stock mixed with 1 1/2 tsp lemon juice, scrape up any browned bits and let it bubble.
 - Simmer | 40 | Add the stock, thyme and rice and simmer. The rice thickens the soup.
 - Blend and strain | 10 | Remove the large shell pieces, blend what's left and strain well through a fine sieve.
-- Finish | 5 | Stir in the cream, season with cayenne and salt, and add the chopped lobster meat to warm through.
+- Finish | 5 | Stir in the cream, season with cayenne and salt, and add the chopped lobster meat and heat through to 74°C (165°F).
 
 # truffle-tagliatelle | 4 | Easy
 Fresh tagliatelle | 450 g | P
@@ -694,11 +693,11 @@ Fresh thyme | 8 | V
 Garlic | 6 cloves | V
 Shallots | 4 | V
 Baby potatoes | 500 g | V
-Dry white wine | 1/2 cup | P
+Chicken broth | 1/2 cup | P
 Olive oil | 3 tbsp | S
 Salt and pepper | taste | S
 - Prep | | Heat the oven to 220°C (425°F). Pat the hens dry. Stuff each with a halved lemon, garlic and thyme. Rub with 1 tbsp oil, salt, pepper and chopped thyme.
-- Roast | 55 | Set on the potatoes and halved shallots tossed in the rest of the oil in a roasting pan. Add the wine and roast until the thighs reach 82°C.
+- Roast | 55 | Set on the potatoes and halved shallots tossed in the rest of the oil in a roasting pan. Pour in the broth mixed with 1 tsp lemon juice and roast until the thighs reach 82°C.
 - Rest | 10 | Rest, then halve each hen and serve with the potatoes and pan juices.
 
 # slow-cooker-beef-ragu | 8 | Easy

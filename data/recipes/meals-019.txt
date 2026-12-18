@@ -72,10 +72,10 @@ Green onions | 3 | V
 Eggs | 4 | D
 Nori strips or sesame seeds | 2 tbsp | P
 Vegetable oil | 2 tbsp | S
-- Pork | 5 | Fry the chopped pork in 1 tbsp oil until crisp.
+- Pork | 5 | Fry the chopped pork in 1 tbsp oil until crisp and cooked through, 71°C (160°F).
 - Kimchi | 3 | Add the kimchi and fry until it darkens a little.
 - Rice | 5 | Add the rice, kimchi juice, gochujang and soy sauce and fry until hot and slightly crisp. Finish with sesame oil and green onions.
-- Eggs | 3 | Fry the eggs in the rest of the oil and set one on each bowl with nori or sesame seeds.
+- Eggs | 3 | Fry the eggs in the rest of the oil until the whites and yolks are fully set (no runny egg), then set one on each bowl with nori or sesame seeds.
 
 # udon-beef-stir-fry | 4 | Easy
 Frozen udon noodles | 4 | F
@@ -215,7 +215,7 @@ Vegetable oil | 1 tbsp | S
 Salt | taste | S
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
 - Base | 8 | Cook the onion in the oil until golden, then the garlic, ginger, chili and spices.
-- Lamb | 8 | Add the lamb and cook, breaking it up, until browned. Add the chopped tomatoes and cook until soft. Make sure no pink is left in the meat (71°C).
+- Lamb | 15 | Add the lamb and cook, breaking it up, until browned. Add the chopped tomatoes and cook until soft, then cover and simmer for 7 minutes. Make sure no pink is left in the meat (71°C).
 - Peas | 5 | Add the peas and a splash of water and simmer until tender. Season and add cilantro.
 
 # pasta-primavera | 4 | Easy
