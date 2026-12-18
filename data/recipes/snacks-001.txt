@@ -144,9 +144,9 @@ Salt | taste | S
 # muhammara-red-pepper-walnut-dip | 6 | Easy
 Roasted red peppers | 2 cup | P
 Walnuts, toasted | 1 cup | P
-Breadcrumbs | 1/3 cup | P
+Breadcrumbs | 2/3 cup | P
 Garlic | 1 clove | V
-Pomegranate molasses | 1 tbsp | P
+Pomegranate molasses | 2 tbsp | P
 Lemon | 1/2 | V
 Ground cumin | 1 tsp | P
 Aleppo pepper or red pepper flakes | 1 tsp | P
@@ -322,8 +322,8 @@ Panko breadcrumbs | 1/2 cup | P
 Garlic powder | 1/2 tsp | P
 Marinara sauce | 1 cup | P
 Vegetable oil for frying | 1 l | S
-- Freeze | 30 | Cut the cheese sticks in half. Coat in flour, egg, then the crumbs mixed with the garlic powder. Dip in egg and crumbs again for a double coat. Freeze for 30 minutes so they don't burst.
-- Fry | 4 | Fry at 180°C (350°F) in batches for about a minute until golden. Or air-fry at 200°C (400°F) for 6 minutes.
+- Freeze | 60 | Cut the cheese sticks in half. Coat in flour, egg, then the crumbs mixed with the garlic powder. Dip in egg and crumbs again for a double coat. Freeze for at least 1 hour, until solid, so they don't burst.
+- Fry | 4 | Fry at 180°C (350°F) in batches for 1 to 2 minutes until golden. Or air-fry at 200°C (400°F) for 6 minutes.
 - Serve | | Serve right away with warm marinara.
 
 # loaded-potato-skins | 6 | Easy
@@ -335,9 +335,9 @@ Green onions | 3 | V
 Butter, melted | 2 tbsp | D
 Vegetable oil | 1 tbsp | S
 Salt | taste | S
-- Bake | 50 | Rub the potatoes with oil and salt and bake at 200°C (400°F) until tender. Cook the bacon until crisp and crumble.
+- Bake | 60 | Rub the potatoes with oil and salt and bake at 200°C (400°F) until tender. Cook the bacon until crisp and cooked through (71°C/160°F) and crumble.
 - Scoop | | Halve the potatoes and scoop out most of the flesh, leaving a thin layer (save the flesh for mash).
-- Crisp | 10 | Brush the skins inside and out with butter, season and bake cut-side up until crisp.
+- Crisp | 20 | Heat the oven to 230°C (450°F). Brush the skins inside and out with butter, season and bake cut-side up, flipping once, until crisp.
 - Fill | 5 | Fill with cheese and bacon and bake until melted. Top with sour cream and green onions.
 
 # air-fryer-pickles | 4 | Easy
@@ -362,7 +362,7 @@ Green onions | 2 | V
 - Prep | | Heat the oven to 200°C (400°F). Halve the jalapeños lengthwise and scrape out the seeds (wear gloves).
 - Fill | | Mix the cream cheese, cheddar, garlic powder and chopped green onions and fill the peppers.
 - Wrap | | Wrap each half with half a slice of bacon and set on a rack over a sheet pan.
-- Bake | 22 | Bake until the bacon is crisp and the filling bubbles.
+- Bake | 25 | Bake until the bacon is crisp and cooked through (71°C/160°F) and the filling bubbles.
 
 # buffalo-cauliflower-bites | 4 | Easy
 Cauliflower | 1 | V
@@ -578,7 +578,7 @@ Salt | pinch | S
 # korean-corn-dogs | 6 | Medium
 Hot dogs | 6 | M
 Mozzarella string cheese (optional) | 3 | D
-All-purpose flour | 1 cup | P
+All-purpose flour | 1 1/2 cup | P
 Sugar | 2 tbsp | P
 Instant yeast | 1 tsp | P
 Milk | 1/2 cup | D
@@ -588,10 +588,10 @@ Frozen diced potatoes (optional) | 1 cup | F
 Ketchup and mustard | 1/2 cup | P
 Vegetable oil for frying | 1.5 l | S
 Salt | 1/2 tsp | S
-- Batter | 30 | Mix the flour, 1 tbsp sugar, yeast, salt, milk and egg into a very thick, sticky batter. Rest until puffy.
+- Batter | 60 | Mix the flour, 1 tbsp sugar, yeast, salt, milk and egg into a very thick, sticky batter. Rest about 1 hour, until puffy and doubled.
 - Skewer | | Push each hot dog (or half hot dog and half cheese stick) onto a wooden skewer.
 - Coat | | Pour the batter into a tall glass, roll the skewers in it to coat thickly, then roll in panko (and diced potatoes if you like).
-- Fry | 4 | Fry at 170°C (340°F), turning, until deep golden. Roll in the rest of the sugar and drizzle with ketchup and mustard.
+- Fry | 4 | Fry at 170°C (340°F), turning, until deep golden and the hot dogs are hot through (74°C/165°F). Roll in the rest of the sugar and drizzle with ketchup and mustard.
 
 # crispy-mini-tacos | 6 | Easy
 Lean ground beef | 400 g | M
@@ -648,14 +648,14 @@ Salt | 1 tsp | S
 - Batter | | Whisk the rest of the flour, cornstarch, baking powder, paprika and salt with the cold sparkling water until just smooth.
 - Fry | 8 | Dip the rings in the batter and fry at 180°C (350°F) in batches until golden and crisp. Drain and salt. Serve with ketchup.
 
-# loaded-tater-tots | 4 | Easy
+# loaded-tater-tots | 6 | Easy
 Frozen tater tots, gluten-free | 900 g | F
 Cheddar, shredded | 150 g | D
 Bacon slices | 6 | M
 Sour cream | 1/2 cup | D
 Green onions | 3 | V
 Pickled jalapeños | 2 tbsp | P
-- Tots | 25 | Bake the tots as the bag says until crisp. Cook the bacon and crumble.
+- Tots | 25 | Bake the tots as the bag says until crisp. Cook the bacon until crisp and cooked through (71°C/160°F) and crumble.
 - Load | 5 | Pile on an oven-safe platter, top with cheese and bacon and bake until melted.
 - Top | | Add dollops of sour cream, green onions and jalapeños.
 
@@ -684,5 +684,5 @@ Parmesan, grated | 30 g | D
 Paprika | 1/2 tsp | P
 Salt and pepper | taste | S
 - Mac | 15 | Cook the macaroni. Make a cheese sauce: melt the butter, whisk in the flour, then the milk, simmer until thick and stir in the cheddar. Mix with the pasta and cool slightly, then stir in the beaten eggs.
-- Fill | | Heat the oven to 200°C (400°F). Grease a mini muffin tin and sprinkle each cup with panko mixed with parmesan. Pack in the mac and cheese and top with more crumbs and paprika.
-- Bake | 15 | Bake until golden. Cool 10 minutes so they set before popping out.
+- Fill | | Heat the oven to 190°C (375°F). Grease a mini muffin tin and sprinkle each cup with panko mixed with parmesan. Pack in the mac and cheese and top with more crumbs and paprika.
+- Bake | 20 | Bake until golden and set (74°C/165°F in the centre). Cool 10 minutes so they set before popping out.

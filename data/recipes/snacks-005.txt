@@ -260,8 +260,8 @@ Refrigerated crescent dough sheet | 1 | D
 Egg | 1 | D
 Candy eyes or peppercorns | 16 | P
 Marinara sauce | 1 cup | P
-- Wrap | | Heat the oven to 190°C (375°F). Cut the dough into thin strips and wrap them around each cheese stick like bandages, leaving a gap near the top for a face.
-- Bake | 12 | Brush with beaten egg and bake until golden. Freeze the cheese for 15 minutes first so it doesn't melt out.
+- Wrap | 30 | Freeze the cheese sticks for 30 minutes so they don't melt out. Heat the oven to 190°C (375°F). Cut the dough into thin strips and wrap them around each cheese stick like bandages, leaving a gap near the top for a face.
+- Bake | 10 | Brush with beaten egg and bake until golden.
 - Decorate | | Add the eyes and serve with marinara "blood" for dipping.
 
 # grazing-board | 12 | Easy
@@ -352,7 +352,7 @@ Lemon | 1/2 | V
 Vegetables and gluten-free crackers | 4 cup | V
 Olive oil | 3 tbsp | S
 Salt | pinch | S
-- Chickpeas | 5 | Fry the rinsed chickpeas in 1 tbsp oil with the paprika, cumin and salt until crisp.
+- Chickpeas | 10 | Pat the rinsed chickpeas dry, then fry in 1 tbsp oil with the paprika, cumin and salt, stirring often, until golden and crisp.
 - Spread | | Spread the hummus on a wide platter, making a well in the middle.
 - Top | | Fill with the warm chickpeas, chopped tomatoes, cucumber, olives, onion, parsley and pine nuts. Drizzle with the rest of the oil and lemon juice. Serve with vegetables and crackers.
 

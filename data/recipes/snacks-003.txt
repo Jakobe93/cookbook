@@ -117,12 +117,12 @@ Sea salt | 1/2 tsp | S
 
 # mini-pizza-bagels | 4 | Easy
 Mini bagels | 8 | B
-Pizza sauce | 1/2 cup | P
-Mozzarella, shredded | 150 g | D
+Pizza sauce | 1 cup | P
+Mozzarella, shredded | 200 g | D
 Mini pepperoni or diced ham | 75 g | M
 Dried oregano | 1/4 tsp | P
 - Top | | Heat the oven to 200°C (400°F). Split the bagels and spread with sauce. Let the kids add cheese and toppings.
-- Bake | 8 | Bake on a sheet pan until bubbling.
+- Bake | 10 | Bake on a sheet pan until bubbling.
 
 # rainbow-fruit-kabobs | 8 | Easy
 Strawberries | 1 cup | V
@@ -530,7 +530,7 @@ Vegetable oil for frying | 1 cup | S
 Salt and pepper | taste | S
 - Grate | | Grate the potatoes and onion and squeeze out as much liquid as you can in a towel.
 - Mix | | Mix with the eggs, potato starch, 1 1/2 tsp salt and pepper.
-- Fry | 20 | Drop tablespoons into hot oil, flatten, and fry until deep golden on both sides. Drain and salt.
+- Fry | 20 | Drop tablespoons into hot oil, flatten, and fry at about 175°C (350°F) until deep golden on both sides. Drain and salt.
 - Serve | | Top each with a little applesauce and chives.
 
 # smoked-trout-pate-on-crackers | 8 | Easy
@@ -553,7 +553,7 @@ Fresh basil | 12 | V
 Balsamic glaze | 1 tbsp | P
 Olive oil | 2 tbsp | S
 Flaky salt | pinch | S
-- Toast | 6 | Slice the baguette, brush with oil and toast until golden.
+- Toast | 8 | Heat the oven to 200°C (400°F). Slice the baguette, brush with oil and toast until golden.
 - Top | | Top each with a slice of mozzarella, a halved tomato and a basil leaf.
 - Finish | | Drizzle with balsamic glaze and sprinkle with flaky salt.
 

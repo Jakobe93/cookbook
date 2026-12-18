@@ -7,7 +7,7 @@ Bacon slices | 4 | M
 Garlic powder | 1/2 tsp | P
 Parmesan, grated | 30 g | D
 Tortilla chips, gluten-free | 300 g | P
-- Bacon | 8 | Heat the oven to 190°C (375°F). Cook the bacon until crisp and crumble.
+- Bacon | 8 | Heat the oven to 190°C (375°F). Cook the bacon until crisp and cooked through (71°C/160°F) and crumble.
 - Mix | | Mix the cream cheese, sour cream, most of the cheddar, diced jalapeños, garlic powder and most of the bacon.
 - Bake | 20 | Spread in a dish, top with the rest of the cheddar, parmesan and bacon and bake until bubbling. Serve with chips.
 
@@ -17,7 +17,7 @@ Coconut milk | 1/2 cup | P
 Tamari | 2 tbsp | P
 Lime | 1 | V
 Maple syrup | 1 tbsp | P
-Red curry paste (vegan) | 1 tsp | P
+Red curry paste (vegan) | 1 tbsp | P
 Garlic | 1 clove | V
 Cucumber, carrots, peppers, snap peas | 4 cup | V
 Roasted peanuts | 2 tbsp | P
@@ -66,7 +66,7 @@ Butter | 2 tbsp | D
 Vegetable oil | 2 tbsp | S
 - Mix | | Gently mix the crab with 1/4 cup mayo, the egg, mustard, seasoning, half the panko, green onions and parsley.
 - Shape | 20 | Shape into 24 small patties, coat in the rest of the panko and chill.
-- Fry | 10 | Fry in the butter and oil until golden, about 2 minutes a side.
+- Fry | 10 | Fry in the butter and oil, about 3 minutes a side, until golden and 74°C (165°F) in the centre.
 - Sauce | | Mix the rest of the mayo with chopped capers and lemon juice. Serve with the crab cakes.
 
 # bacon-wrapped-scallops | 6 | Easy
@@ -598,8 +598,8 @@ Sugar | 3/4 cup | P
 Baking powder | 2 tsp | P
 Lemons | 2 | V
 Plain yogurt | 3/4 cup | D
-Vegetable oil | 1/3 cup | S
-Egg | 1 | D
+Vegetable oil | 1/2 cup | S
+Egg | 2 | D
 Blueberries | 1 1/2 cup | V
 Icing sugar | 1/2 cup | P
 Salt | 1/2 tsp | S
@@ -637,7 +637,7 @@ Maple syrup (glaze) | 3 tbsp | P
 Salt | 1/2 tsp | S
 - Mix | | Heat the oven to 200°C (400°F). Mix the flour, oats, baking powder, sugar and salt. Rub in the butter until pea-sized.
 - Bind | | Whisk the maple syrup, milk and egg and stir in until a shaggy dough forms.
-- Bake | 18 | Pat into a round, cut into 8 wedges and bake until golden.
+- Bake | 22 | Pat into a round, cut into 8 wedges and bake until golden.
 - Glaze | | Whisk the icing sugar with maple syrup until thick and drizzle over the cooled scones.
 
 # hummus-cucumber-cups | 6 | Easy

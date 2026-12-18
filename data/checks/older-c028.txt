@@ -1,0 +1,231 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# jalapeno-popper-dip
+src Rachel Cooks | https://www.rachelcooks.com/jalapeno-popper-dip/
+src Mel's Kitchen Cafe | https://www.melskitchencafe.com/bacon-jalapeno-popper-dip/
+ok  Rachel Cooks (serves 12) uses 8 oz cream cheese, 1/3 cup sour cream, 1 1/2 cups cheddar, 4 jalapeños, 8 bacon slices, 350°F for about 20 min; Mel's (serves 8-10) uses 16 oz cream cheese, 1/2 cup sour cream, 2 cups cheese, 3-4 jalapeños, 350°F for 30-40 min. Ours (serves 8) is in range, bakes at 375°F for 20 min.
+fix Bacon step: added "cooked through (71°C/160°F)" because the bacon is pork and our step had no temperature.
+
+# jalapeno-poppers
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/bacon-wrapped-cheesy-stuffed-jalapenos/
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/jalapeno-poppers/
+ok  Both fill 12 jalapeños (24 halves) with 8 oz cream cheese and 1 cup cheddar and wrap each half in half a slice of bacon at 400°F. Ours (200 g cream cheese, 100 g cheddar, 12 bacon slices) matches.
+fix Bake 22 -> 25 min: Sally bakes raw-wrapped bacon 25-28 min at 400°F; Tastes Better par-cooks the bacon 20 min first, so 22 min is short for raw bacon.
+fix Bake step: added bacon "cooked through (71°C/160°F)" as the pork temperature was missing.
+
+# jicama-sticks-with-chili-lime-seasoning
+src Sunset | https://sunset.com/recipe/jicama-with-chili-salt
+src Hip2Keto | https://hip2keto.com/recipes/chile-lime-jicama-sticks
+ok  Sunset (serves 8-10) uses one 1 1/2-2 lb jicama, 1-2 limes, 1/4-1/2 tsp chili powder in 1 tbsp salt; Hip2Keto (serves 6) uses 2 lb jicama, juice of 1 lime, 1 tsp chile powder, 1/2 tsp salt. Ours (1 jicama, 2 limes, 2 tsp salted chili-lime seasoning for 4) agrees.
+
+# kettle-corn
+src Joy Food Sunshine | https://joyfoodsunshine.com/kettle-corn/
+src CopyKat | https://copykat.com/how-to-make-kettle-corn/
+ok  Both use 2 parts popcorn kernels to 1 part sugar by volume: Joy 1/2 cup kernels, 1/4 cup sugar, 1 tbsp oil, 3 test kernels, about 4 min; CopyKat 1/4 cup kernels, 2 tbsp sugar, 1/4 cup oil, 1/2 tsp salt. Ours (1/2 cup, 1/4 cup, 3 tbsp oil, 1/2 tsp salt) falls between them and the method (test kernels, shake, pour out right away) matches.
+
+# korean-corn-dogs
+src My Korean Kitchen | https://mykoreankitchen.com:443/korean-corn-dog/
+src Beyond Kimchee | https://www.beyondkimchee.com/korean-corn-dog
+ok  Oil is 175°C (350°F) and frying is 3-4 min in both; ours 170°C (340°F) and 4 min is fine. Panko 3/4 cup per 4 dogs and 2 cups per 10 dogs; ours 1 1/2 cups for 6 is ample.
+fix Flour 1 cup -> 1 1/2 cups: sources use about 1/2 cup flour (0.35-0.5) per corn dog and our 1 cup was far too little batter for 6; with 1/2 cup milk plus the egg this gives the sources' ratio of about 1 part liquid to 2 parts flour.
+fix Batter rest 30 -> 60 min: both sources rise the yeast batter 1 hour until doubled.
+fix Fry step: added "hot dogs hot through (74°C/165°F)" as a safety temperature for the meat.
+
+# labneh-with-za-atar
+src The Mat Bakh | https://thematbakh.com/zaatar-labneh/
+src The Lemon Bowl | https://thelemonbowl.com/labneh-with-olive-oil-and-zaatar/comment-page-2/
+ok  The Lemon Bowl uses 2 cups labneh, 1/4 cup olive oil, 2 tbsp za'atar, 1 tsp salt (serves 16 as a dip); The Mat Bakh 1 cup labneh, 2 tbsp oil, 1 tbsp za'atar for 4. Ours (2 cups, 1/4 cup oil, 2 tbsp za'atar, serves 6) matches the ratios.
+
+# latke-bites-with-applesauce
+src Budget Bytes | https://www.budgetbytes.com/latkes/
+src Smitten Kitchen | https://smittenkitchen.com/2008/12/potato-pancakes-latkes/
+ok  Per 900 g (2 lb) potatoes, Smitten Kitchen scales to about 1/2 cup starch, 2 tsp salt, 2 eggs and Budget Bytes to about 2 eggs, 1 tsp salt, 1/2 cup flour; ours has 1/3 cup starch, 2 eggs, 1 1/2 tsp salt, which is close. Smitten makes about 12 tablespoon latkes per pound, so about 24-30 bites matches.
+fix Fry step: added oil at about 175°C (350°F); Budget Bytes fries at 350-365°F and ours only said "hot oil".
+
+# layered-taco-dip
+src I Heart Naptime | https://www.iheartnaptime.net/taco-dip/
+src Dinner at the Zoo | https://www.dinneratthezoo.com/taco-dip-recipe
+ok  I Heart Naptime (serves 8): 8 oz cream cheese, 1 1/2 cups sour cream, 3 tbsp taco seasoning, 1 cup cheddar, 1 cup lettuce, 3 tomatoes, 1/2 cup olives; Dinner at the Zoo (serves 10): 8 oz cream cheese, 2 cups sour cream, 1 packet seasoning, 1 1/2 cups cheese, 1 cup lettuce, 1/2 cup olives. Ours (250 g cream cheese, 1 cup sour cream, 2 tbsp seasoning, 150 g cheddar, plus a salsa layer, serves 10) is in range, just a bit thicker.
+
+# lemon-blueberry-muffins
+src Real Food Whole Life | https://realfoodwholelife.com/recipes/lemon-blueberry-muffins/
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/lemon-blueberry-muffins/
+ok  Both use 2 cups flour, 2 tsp baking powder, 3/4 cup sugar, 1 1/2 cups blueberries for 12 muffins; bake 190°C (375°F) 20-24 min (Feel Good starts at 425°F). Ours at 200°C for 22 min is fine; glaze fine.
+fix Egg 1 -> 2: both sources use 2 eggs for 2 cups flour.
+fix Oil 1/3 -> 1/2 cup: both sources use 1/2 cup oil; with the second egg this matches their wet:dry balance.
+
+# lemon-poppy-seed-loaf
+src What's Gaby Cooking | https://whatsgabycooking.com/lemon-poppyseed-loaf-with-yogurt-glaze/
+src Seasons and Suppers | https://www.seasonsandsuppers.ca/lemon-poppy-seed-loaf/
+ok  Gaby (serves 8): 1 1/2 cups flour, 1 cup sugar, 1/2 cup oil, 2 tsp baking powder, 1 tbsp poppy seeds, 350°F 55-60 min, 9x5 pan; Seasons and Suppers: 1 cup sugar, 2 tbsp poppy seeds, 375°F 40-50 min. Ours (1 1/2 cups flour, 1 cup sugar, 1/2 cup oil, 1 1/2 tsp baking powder, 175°C/350°F 55 min) agrees with Gaby, with less yogurt.
+
+# loaded-hummus-platter
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/hummus-board.html
+src The Happy Pear | https://thehappypear.ie/wprm_print/roasted-chickpea-mezze-platter-with-hummus
+ok  Once Upon a Chef (serves 8-10) uses 3 cups hummus and one 15-oz can of crispy chickpeas with 1 tbsp oil, 1/2 tsp cumin, plus tomato, cucumber, parsley; Happy Pear (serves 4) uses 1 cup hummus and one 400 g tin chickpeas with 1 tbsp oil. Ours (2 cups hummus, half a can, 3 tbsp oil for 6) is in range.
+fix Chickpeas 5 -> 10 min and "pat dry, stir often": both sources need 20-30 min in the oven to crisp; 5 min in a pan will not crisp wet canned chickpeas.
+
+# loaded-potato-skins
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/loaded-potato-skins/
+src Dinner at the Zoo | https://www.dinneratthezoo.com/potato-skins-recipe
+ok  Both start with 6 russets (serves 12 as half-potato skins) baked at 400°F for 1 hour, 8 oz / 1 1/4 cups cheddar, 8 bacon slices / 3/4 cup bacon, sour cream and green onions. Ours (6 potatoes for 6, 150 g cheddar, 6 bacon) matches.
+fix Potato bake 50 -> 60 min: both sources bake whole russets about 1 hour at 400°F.
+fix Crisp step: 10 min at 200°C -> 20 min at 230°C (450°F), flipping once: Dinner at the Zoo bakes skins 10 + 10 min at 450°F and Tastes Better broils 7-8 min; 10 min at 400°F will not crisp them.
+fix Bacon: added "cooked through (71°C/160°F)" for the pork temperature.
+
+# loaded-tater-tots
+src Julie's Eats & Treats | https://www.julieseatsandtreats.com/loaded-tater-tots
+src Melissa's Southern Style Kitchen | https://www.melissassouthernstylekitchen.com/loaded-tater-tots-recipe/
+ok  Both use a 32 oz (900 g) bag of frozen tots baked per the bag (Melissa 425°F, 25 min), 6-8 bacon slices, sour cream and green onions; ours matches (tots 25 min, 6 bacon, 150 g cheddar).
+fix Serves 4 -> 6: Julie's makes 6 servings and Melissa's 12 from the same 900 g bag, so 4 was an understated yield.
+fix Bacon: added "crisp and cooked through (71°C/160°F)" for the pork temperature.
+
+# mac-and-cheese-bites
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/mac-and-cheese-bites/
+src All Things Mamma | https://www.allthingsmamma.com/mac-and-cheese-bites/
+ok  Feel Good Foodie: 8 oz pasta, 2 tbsp butter and flour, 1 1/4 cups milk, 2 cups cheese, 1/4 cup panko, 24 bites; All Things Mamma: 1 cup cheddar, 2 eggs, 1 cup panko, 24 bites. Ours (225 g pasta, 2 tbsp butter/flour, 1 cup milk, 200 g cheddar, 2 eggs, 24 bites) matches.
+fix Oven 200°C -> 190°C (375°F) and bake 15 -> 20 min: both sources bake at 375°F for 18-25 min.
+fix Bake step: added "set (74°C/165°F in the centre)" because the bites contain raw egg mixed in.
+
+# mango-chili-lime-cups
+src Dinner at the Zoo | https://www.dinneratthezoo.com/mexican-fruit-cups/
+src Muy Bueno | https://muybuenoblog.com/mexican-fruit-cups/
+ok  Dinner at the Zoo (6 cups): 6 spears each of fruit, cucumber and jicama, lime wedges, 2-3 tsp chili-lime seasoning; Muy Bueno (8): 2 mangoes, 2 cucumbers, 1 jicama, 2 limes, seasoning to taste. Ours (2 mangoes, 1/2 cucumber, 1/4 jicama, 2 limes, 2 tsp for 4) agrees.
+
+# mango-salsa-with-plantain-chips
+src Food.com | https://www.food.com/recipe/plantain-chips-with-mango-salsa-440372
+src African Bites | https://www.africanbites.com/wprm_print/plantain-chips-with-mango-salsa
+ok  Food.com: 2 mangoes, 3 tbsp red onion, 1/2 cup cilantro, juice of 1 lime, 2 plantains fried at 360°F until crisp; African Bites (serves 4): 1 mango, 1/4 cup red onion, 2 tbsp lime juice, 2 plantains, fry about 5 min per batch. Ours (2 mangoes, 1/4 onion, 1/4 cup cilantro, 2 limes, 2 plantains, 175°C/350°F) matches.
+
+# maple-granola-clusters
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/homemade-granola.html
+src Heart Foundation | https://heartfoundation.org.au/recipes/hazelnut-maple-granola-clusters
+ok  Once Upon a Chef: 3 cups oats, 1/3 cup oil, 1/4 cup maple plus 1/4 cup brown sugar, 1 egg white, 150°C/300°F 30-35 min pressed down, not stirred; Heart Foundation: 2 1/3 cups oats, 2 tbsp maple, 1 egg white, 1 tbsp oil, about 30 min. Ours (2 cups oats, 1/3 cup maple, 3 tbsp oil, 1 egg white, 160°C 30 min, press and cool before breaking) matches.
+
+# maple-oat-scones
+src Brown Eyed Baker | https://www.browneyedbaker.com/maple-oatmeal-scones/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/glazed-oatmeal-maple-scones-with-pecans-currants.html
+ok  Once Upon a Chef (8 scones): 1 1/2 cups flour, 1 1/4 cups oats, 1/2 cup cold butter, 1/2 cup maple, 1/3 cup cream, 1 egg, glaze 1/2 cup icing sugar + 3 tbsp maple; Brown Eyed Baker: 4 1/2 cups flour, 1 cup oats, 2 tbsp baking powder. Ours (1 1/2 cups flour, 1 cup oats, 1 tbsp baking powder, 1/2 cup butter, 1 egg) agrees on ratios.
+fix Bake 18 -> 22 min: Brown Eyed Baker bakes 20-25 min at 400°F (same as ours) and Once Upon a Chef 25-30 min at 350°F; 8 thick wedges need more than 18.
+
+# mediterranean-mezze-board
+src The Mediterranean Dish | https://themediterraneandish.com/mezze-how-to-build-the-perfect-mediterranean-party-platter/
+src Ahead of Thyme | https://www.aheadofthyme.com/mezze-platter
+ok  Ahead of Thyme (6-8 servings): 1-2 cups each hummus and tzatziki, 1 cup muhammara, 3/4 cup olives, 6-8 dolmas, 6 oz feta, 1 cup cherry tomatoes, 3-4 pitas, pita warmed; Mediterranean Dish (12): about 2 1/2 cups hummus, 6 oz feta, 6 dolmas-style items. Ours (8 servings: 1 cup hummus, 1 cup tzatziki, 1/2 cup baba ganoush, 200 g feta, 1 cup olives, 12 dolmades, 4 pitas) matches.
+
+# mini-caprese-toasts
+src House of Yumm | https://houseofyumm.com/caprese-bruschetta/
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/caprese-crostini-ghosts-20268646
+ok  House of Yumm (8): 1 baguette, 8 oz mozzarella, 2 cups cherry tomatoes, 2 tbsp basil, balsamic glaze; Food Network: 1 baguette, 16 oz mozzarella for 4-6 crostini servings, balsamic glaze drizzle. Ours (1 baguette, 200 g mozzarella, 12 tomatoes, 12 basil leaves, serves 12 as single toasts) is in range.
+fix Toast 6 -> 8 min and oven 200°C (400°F) added: both bake the slices at 400°F for 8-10 min; ours had no oven temperature.
+
+# mini-corn-muffins
+src Weelicious | https://www.weelicious.com/tiny-corn-muffins/
+src Jessica Gavin | https://www.jessicagavin.com/honey-cornbread-muffins/
+ok  Jessica Gavin: 1 cup cornmeal, 1 cup flour, 1 tbsp baking powder, 1 cup milk, 2 eggs, 4 tbsp butter, 400°F; Weelicious: 24 minis, 425°F 15 min, 1 1/2 cups buttermilk for 2 1/2 cups dry. Ours (1 cup each, 1 tbsp baking powder, 1 cup milk, 1 egg, 1/4 cup butter, 200°C 12 min) agrees, with less sweetener than Jessica Gavin.
+
+# mini-crab-cakes
+src Taste of Home | https://www.tasteofhome.com/recipes/mini-crab-cakes/
+src Jessica Gavin | https://www.jessicagavin.com/crab-cakes/
+ok  Taste of Home (16 appetizers): 3 cups lump crab, 1/4 cup mayo, 1 egg, 1/4 cup crumbs; Jessica Gavin: 1/2 lb crab, 2 tbsp mayo, 1 egg, 1 cup panko in the mix. Ours (450 g crab, 1/4 cup mayo, 1 egg, 1/2 cup panko inside) matches the crab:binder ratio.
+fix Fry 2 -> about 3 min a side with 74°C (165°F) in the centre: Taste of Home fries 3-4 min a side and Jessica Gavin 5; shellfish and the egg binder need 74°C, which was missing.
+
+# mini-egg-rolls
+src Dinner at the Zoo | https://www.dinneratthezoo.com/homemade-egg-rolls/
+src The Cookie Rookie | https://thecookierookie.com/egg-rolls
+ok  Both use 3/4 lb ground pork, 3 cups coleslaw mix, 1 tsp each garlic and ginger, 1 tbsp soy sauce, 1 tsp sesame oil, oil at 350°F (ours 180°C/350°F), and 12 full-size wrappers; Cookie Rookie checks the pork at 160°F. Ours (300 g pork, 24 small wrappers, 71°C stated) matches.
+
+# mini-muffin-tin-omelettes
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/egg-muffins-recipe/comment-page-1/
+src Kirbie's Cravings | https://kirbiecravings.com/omelet-muffins/
+ok  Both use 8 eggs for 12 full muffins with 1/3-1/2 cup milk, bake at 350-375°F for 18-25 min and keep 3-5 days; ours uses 8 eggs, 1/4 cup milk for 24 minis at 180°C for 14 min and says "set", keeps 4 days.
+
+# mini-pancake-skewers
+src Homemade Heather | https://homemadeheather.com/easy-mini-pancake-skewers/
+src The Organic Kitchen | https://www.theorganickitchen.org/wprm_print/pancake-fruit-skewers
+ok  Homemade Heather: about 2 1/2 cups batter for 12 skewers, 1 tbsp batter per pancake, 1 min then 1-2 min on the other side; Organic Kitchen: 1 1/2 cups batter for 4 skewers, 1-1 1/2 tbsp per pancake, strawberries, banana, raspberries, maple syrup. Ours (2 cups batter, 1 tbsp each, 1 cup strawberries, 1 banana, 1/2 cup blueberries, serves 4) matches.
+
+# mini-pizza-bagels
+src Food Network (Ree Drummond) | https://www.foodnetwork.com/recipes/ree-drummond/mini-pizza-bagels-13660101
+src Two Peas & Their Pod | https://www.twopeasandtheirpod.com/pizza-bagels/
+ok  Both bake at 400°F (ours 200°C): Ree 12-15 min, Two Peas 8-10 min.
+fix Pizza sauce 1/2 cup -> 1 cup: for 16 halves Ree uses 1 tbsp per half (1 cup) and Two Peas 3/4 cup for 8 halves (1 1/2 cups for 16).
+fix Mozzarella 150 g -> 200 g: Ree about 1 2/3 cups per 16 halves, Two Peas 2 1/2 cups per 16 halves.
+fix Bake 8 -> 10 min: sources need 8-15 min for bubbling cheese on fully topped halves.
+
+# mini-quiches
+src RecipeTin Eats | https://www.recipetineats.com/mini-quiche-4-ways/
+src Well Plated | https://www.wellplated.com/mini-quiche/
+ok  RecipeTin Eats: 3 eggs + 2/3 cup cream for 24 mini quiches from 2 boxes of pie crust, 180°C/350°F for 20 min; Well Plated: 3 eggs + 1/3 cup milk, 375°F 25-27 min until set. Ours (4 eggs, 3/4 cup cream, 2 pie dough rounds, 24 cups, 190°C for 20 min until set) matches; eggs baked until set.
+
+# mini-shepherd-s-pie-bites
+src Taste of Home | https://www.tasteofhome.com/recipes/mini-shepherd-s-pies/
+src Evolving Table | https://www.evolvingtable.com/wprm_print/mini-shephards-pies
+ok  Taste of Home: 1 lb beef for about 10 mini pies, 375°F 20-25 min; Evolving Table: 1 lb beef for 12, 375°F. Ours uses 300 g meat for 24 bite-size cups at 190°C (375°F) 22 min and already states 71°C for the meat, which is stricter than "no longer pink".
+
+# mini-tourtiere-bites
+src Taste of Home | https://www.tasteofhome.com/recipes/mini-beef-tourtieres
+src Dessert First Girl | https://dessertfirstgirl.com/2023/03/fancy-mini-tourtieres.html
+ok  Taste of Home: 1 lb meat for 30 mini cups (1 tbsp each), 375°F 15 min; Dessert First Girl: 1 1/2 lb pork and beef with 1/2 tsp cinnamon, 1/8 tsp cloves, 1 grated russet potato, 425 then 375°F. Ours (450 g meat for 24 cups, 1/4 tsp each cinnamon and allspice, pinch cloves, potato, 200°C 20 min, 71°C stated) matches. Dessert First Girl uses white wine; ours has none, so no change.
+
+# morning-glory-muffins
+src King Arthur Baking | https://www.kingarthurbaking.com/blog/2013/01/28/morning-glory-muffins/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/morning-glory-muffins.html/comment-page-5
+ok  Both use 2 cups flour, 1-1 1/8 cups brown sugar, 1-2 tsp baking soda, 2 cups carrots, 1 tart apple, 1/2 cup coconut, 3 eggs, 2/3 cup oil for 12 muffins at 375°F. Ours (1 1/2 cups flour + 1/2 cup oats, 2/3 cup sugar, 1 tsp soda, 2 eggs, 1/2 cup oil) is a lighter version with the same soda-per-flour ratio.
+fix Bake 22 -> 25 min: both sources bake 25-28 min at 375°F (ours 190°C).
+
+# mozzarella-stick-mummies
+src Sargento | https://www.sargento.com/recipes/snack-ideas/baked-string-cheese-mummies/
+src Seasoned Sprinkles | https://seasonedsprinkles.com/wprm_print/mummy-mozzarella-sticks-in-crescent-dough-3
+ok  Both bake at 375°F (ours 190°C) for about 10 min, thin dough strips as bandages, marinara for dipping; Seasoned Sprinkles uses 2 tubes of dough for 9 sticks, Sargento one 8 oz pack.
+fix Freezing instruction moved from the end of the Bake step to the start of the Wrap step and 15 -> 30 min: it was in the wrong place and Seasoned Sprinkles freezes the cheese 2-4 hours before wrapping.
+fix Bake 12 -> 10 min: both sources bake 10 min until lightly golden.
+
+# mozzarella-sticks
+src The Recipe Critic | https://therecipecritic.com/mozzarella-sticks/
+src Dinner at the Zoo | https://www.dinneratthezoo.com/mozzarella-sticks
+ok  Both double-coat in egg and crumbs, Recipe Critic 2 cups crumbs for 16 sticks, Dinner at the Zoo 1 1/2 cups for 16 sticks cut in half; oil at 350°F (ours 180°C/350°F). Ours (12 sticks halved, 1/2 cup flour, 2 eggs, 1 1/2 cups crumbs) matches.
+fix Freeze 30 -> 60 min, "until solid": Recipe Critic freezes at least 1 hour and Dinner at the Zoo at least 2 hours so the cheese does not burst.
+fix Fry "about a minute" -> 1 to 2 minutes: Recipe Critic fries 1-2 min and Dinner at the Zoo 2-3 min.
+
+# muhammara-red-pepper-walnut-dip
+src Love and Lemons | https://www.loveandlemons.com/MUHAMMARA
+src The Forked Spoon | https://theforkedspoon.com/muhammara-recipe/
+ok  Love and Lemons: 3 roasted peppers, 1/2 cup walnuts, 1/2 cup breadcrumbs, 2 tbsp oil, 1 1/2 tbsp pomegranate molasses, 1 garlic clove, 1 tsp Aleppo; Forked Spoon: 3 peppers, 3/4 cup walnuts, 3/4 cup breadcrumbs, 3 tbsp oil, 3 tbsp molasses, 2 tsp Aleppo. Ours has 2 cups peppers, 1 cup walnuts, 3 tbsp oil, 1 clove garlic, 1 tsp Aleppo, which is in range.
+fix Breadcrumbs 1/3 -> 2/3 cup: both sources use about 1/3-1/2 cup crumbs per cup of peppers, ours was about 1/6, so the dip would be loose.
+fix Pomegranate molasses 1 -> 2 tbsp: sources scale to 2-4 tbsp for our 2 cups of peppers.
+
+# no-bake-energy-bites
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/no-bake-energy-bites/
+src Lil' Luna | https://lilluna.com/no-bake-energy-bites
+ok  Both use 1 cup oats, 1/2 cup peanut butter, 1/3 cup honey, 1/4-1/2 cup flax, 1/2 cup mini chips for 18-24 balls; chill 10-30 min; fridge 1-2 weeks, freezer 3 months. Ours (1/4 cup flax, 1/3 cup chips, 20 balls, 15 min chill, 1 week fridge) matches.
+
+# nuts-and-bolts-snack-mix
+src Brown Eyed Baker | https://www.browneyedbaker.com/nuts-and-bolts-homemade-snack-mix/
+src Cheerios | https://cheerios.com/recipes/cheerios-nuts-and-bolts-snack-mix
+ok  Brown Eyed Baker bakes at 250°F for 1 hour stirring every 15 min with butter, 3 tbsp Worcestershire and seasoned salt, garlic and onion; Cheerios: 7 cups dry, 1/4 cup butter, 1 tbsp Worcestershire, 275°F 30 min. Ours (11 1/2 cups dry, 1/2 cup butter, 3 tbsp Worcestershire, 120°C/250°F, 75 min, stir every 15) is in range, a little longer than 1 hour for a bigger batch.
+
+# oat-and-date-bites
+src Love and Lemons | https://www.loveandlemons.com/energy-balls-recipe/
+src Tasty | https://tasty.co/recipe/almond-butter-energy-bites-with-date-coconut
+ok  Tasty: 2 cups Medjool dates, 1/2 cup almond butter, 1/2 cup coconut, 20 balls, rolled in coconut; Love and Lemons: 1 cup oats, 1/4 cup almond butter, 1/2 cup coconut, 12 balls, chill 30 min. Ours (1 cup dates, 1 cup oats, 1/4 cup almond butter, 1/4 cup coconut, 16 balls, chilled) matches the 4:1 dates to nut butter ratio.
+
+# pao-de-queijo-brazilian-cheese-bread
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/brazilian-cheese-bread.html
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/pao-de-queijo-3364982
+ok  Food Network (scalded method): 2 1/2 cups tapioca flour, 2/3 cup milk + 1/2 cup water, 3 tbsp oil, 1 egg, 1 tsp salt, 1 1/2 cups cheese, 425°F 20-24 min; Once Upon a Chef: 1 cup tapioca, 1/2 cup milk, 1/4 cup oil, 2 eggs, 1 cup cheese, 400°F 15-18 min. Ours (2 cups tapioca, 1 cup milk, 1/3 cup oil, 2 eggs, about 1 3/4 cups cheese, 1 tsp salt, 200°C 22 min) agrees.
+
+# parmesan-crisps
+src The Kitchn | https://www.thekitchn.com/parmesan-crisps-recipe-23301101
+src Downshiftology | https://downshiftology.com/recipes/parmesan-crisps/
+ok  The Kitchn: 1 tbsp parmesan per crisp, 400°F 6-7 min, cool 3 min; Downshiftology: heaping tablespoon, 400°F 3-5 min. Ours (100 g, tablespoon mounds, 200°C/400°F, 6 min, cool 5 min) matches.
+
+# peanut-butter-apple-sandwiches
+src Whole Foods Market | https://www.wholefoodsmarket.com/recipes/apple-sandwiches-granola-and-peanut-butter
+src MyPlate | https://choosemyplate.gov/recipes/supplemental-nutrition-assistance-program-snap/apple-sandwiches
+ok  Whole Foods (serves 2): 2 small apples, 3 tbsp nut butter, 3 tbsp granola, 2 tbsp chocolate chips, lemon juice on the slices; MyPlate: 1 apple, 2 tbsp peanut butter. Ours (2 apples, 3 tbsp peanut butter, 2 tbsp granola, 1 tbsp chips, lemon, serves 2) matches.
+
+# peanut-satay-dip-with-veggies
+src The Endless Meal | https://www.theendlessmeal.com/peanut-satay-sauce/
+src Cafe Delites | https://cafedelites.com/easy-satay-dipping-sauce-recipe
+ok  The Endless Meal: 1/2 cup peanut butter, 1 cup coconut milk, 2 tbsp soy sauce, 2 tbsp lime juice, 1 tbsp red curry paste, 3 garlic; Cafe Delites: 1/3 cup peanut butter, 1 2/3 cups coconut milk, 2 1/4 tbsp curry paste, 1 tsp garlic, 1-2 tbsp lime. Ours uses 1/2 cup coconut milk for a thicker dip, thinned with warm water, 2 tbsp tamari, 1 lime.
+fix Red curry paste 1 tsp -> 1 tbsp: both sources use 1 tbsp or more with 1/2 cup or less peanut butter.
