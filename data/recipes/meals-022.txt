@@ -143,7 +143,7 @@ Vegetable oil | 2 tbsp | S
 Salt | taste | S
 - Brown | 10 | Brown the sliced sausage and cubed chicken in the oil. Set aside. The chicken is done at 74°C, with no pink left.
 - Trinity | 8 | Cook the onion, pepper and celery in the fat until soft, then the garlic and spices.
-- Simmer | 25 | Add the rice, tomatoes, broth, bay leaves and the meats. Cover and simmer on low without stirring until the rice is tender.
+- Simmer | 25 | Add the rice, the well-drained tomatoes, broth, bay leaves and the meats. Cover and simmer on low without stirring until the rice is tender.
 - Rest | 5 | Rest, covered, then fluff and top with green onions.
 
 # saffron-risotto-with-seared-shrimp | 4 | Medium
@@ -329,8 +329,7 @@ All-purpose flour | 1/3 cup | P
 Eggs | 2 | D
 Parmesan, grated | 30 g | D
 Butter | 4 tbsp | D
-Dry white wine | 1/2 cup | P
-Chicken broth | 3/4 cup | P
+Chicken broth | 1 1/4 cup | P
 Lemon | 1 | V
 Fresh parsley | 2 tbsp | V
 Angel hair pasta | 300 g | P
@@ -338,7 +337,7 @@ Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Cutlets | | Halve the breasts horizontally and pound thin. Season, dust in flour, then dip in the eggs beaten with the parmesan.
 - Fry | 6 | Fry in the oil and 1 tbsp butter until golden. Set aside. The chicken is done at 74°C, with no pink left.
-- Sauce | 5 | Add the wine, broth and lemon juice and reduce by half. Swirl in the rest of the butter.
+- Sauce | 5 | Add the broth and the lemon juice, with 1 tsp extra juice in place of the wine, and reduce by half. Swirl in the rest of the butter.
 - Serve | 4 | Cook the pasta. Return the chicken to the sauce, add lemon slices and parsley and serve over the pasta.
 
 # veal-parmesan | 4 | Medium
@@ -769,7 +768,7 @@ Fresh cilantro | 1/4 cup | V
 - Rice | 20 | Cook the rice with 3 cups water and stir in lime juice and cilantro.
 - Filling | 5 | Warm the chicken with the beans, corn, salsa and taco seasoning. Cool everything completely.
 - Roll | | Fill each tortilla with rice, filling and cheese, fold in the sides and roll tightly.
-- Freeze | | Wrap each in foil and freeze up to 3 months. Bake from frozen in the foil at 190°C (375°F) for 30 minutes, or unwrap and microwave 2 to 3 minutes.
+- Freeze | | Wrap each in foil and freeze up to 3 months. Bake from frozen in the foil at 190°C (375°F) for 30 minutes or longer, or unwrap and microwave 2 to 3 minutes, until steaming hot in the center, 74°C (165°F).
 
 # slow-cooker-chicken-curry | 6 | Easy
 Chicken thighs, boneless | 1.2 kg | M

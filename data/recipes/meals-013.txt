@@ -179,7 +179,7 @@ Red onion | 1/2 | V
 Chili sauce | 1/4 cup | P
 Salt | taste | S
 - Marinate | 30 | Mix half the yogurt with 3 garlic cloves, the spices, lemon juice and salt. Coat the chicken. 30 minutes works; 4 hours or more in the fridge (up to a day) gives the best flavour.
-- Roast | 35 | Stack the thighs tightly on a skewer or in a loaf pan and roast at 220°C (425°F) until charred and cooked through. Shave thin slices off.
+- Roast | 55 | Stack the thighs tightly on a skewer or in a loaf pan and roast at 220°C (425°F) for about 35 minutes, then turn, baste with the pan juices and roast about 20 minutes more, until charred and the center reaches 74°C (165°F). Rest 5 minutes, then shave thin slices off.
 - Garlic sauce | | Mix the rest of the yogurt with the last garlic cloves, grated, and salt.
 - Build | | Warm the flatbreads and fill with chicken, cabbage, tomato, onion, garlic sauce and chili sauce.
 
@@ -449,7 +449,7 @@ Sour cream | 1/2 cup | D
 Salt and pepper | taste | S
 - Batter | | Whisk the flour, baking powder, salt and pepper. Stir in the milk, 2 eggs and butter, then fold in the cheese and chives.
 - Cook | 20 | Cook in a hot greased waffle iron until crisp and golden.
-- Serve | 4 | Fry the other eggs and serve on the waffles with sour cream and more chives.
+- Serve | 4 | Fry the other eggs until the whites and yolks are firm and serve on the waffles with sour cream and more chives.
 
 # cream-cheese-stuffed-french-toast | 4 | Easy
 Thick brioche or challah slices | 8 | B
@@ -578,7 +578,7 @@ Fresh chives | 1 tbsp | V
 Sourdough bread slices | 2 | B
 Salt and pepper | taste | S
 - Toast | 2 | Toast the bread and butter it lightly.
-- Scramble | 4 | Whisk the eggs with a pinch of salt. Melt the rest of the butter over low heat, add the eggs and stir slowly and constantly until creamy curds form.
+- Scramble | 4 | Whisk the eggs with a pinch of salt. Melt the rest of the butter over low heat, add the eggs and stir slowly and constantly until creamy curds form and no runny egg is left, 74°C (165°F).
 - Cheese | | Off the heat, fold in the cheese and pepper. Pile onto the toast and top with chives.
 
 # egg-white-veggie-scramble | 2 | Easy

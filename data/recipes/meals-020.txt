@@ -135,7 +135,7 @@ Lean ground beef | 500 g | M
 Taco seasoning | 2 tbsp | P
 Medium shells | 300 g | P
 Salsa | 1 cup | P
-Beef broth | 2 1/2 cup | P
+Beef broth | 3 1/2 cup | P
 Cheddar, shredded | 200 g | D
 Sour cream | 1/2 cup | D
 Green onions | 2 | V
@@ -201,7 +201,7 @@ Cheddar, shredded | 200 g | D
 Large flour tortillas | 6 | B
 Sour cream | 1/2 cup | D
 Vegetable oil | 1 tbsp | S
-- Filling | 5 | Warm the chicken with the beans, salsa, taco seasoning and a splash of water.
+- Filling | 5 | Warm the chicken with the beans, salsa, taco seasoning and a splash of water. Heat until steaming hot, 74°C (165°F).
 - Roll | | Fill each tortilla with rice, the chicken mixture and cheese. Fold in the sides and roll up.
 - Crisp | 6 | Toast seam-side down in the oil until golden on both sides. Serve with sour cream.
 
@@ -239,7 +239,7 @@ Salt and pepper | taste | S
 - Crepes | 20 | Blend the flour, milk, eggs, 1 tbsp melted butter and a pinch of salt. Rest briefly, then cook 8 thin crepes in a buttered pan.
 - Filling | 10 | Cook the mushrooms and shallot in 2 tbsp butter with the thyme, stir in the flour, then the broth and cream until thick. Add the chicken and season.
 - Fill | | Heat the oven to 190°C (375°F). Fill each crepe with the mixture, roll up and lay in a buttered dish. Spoon over any extra sauce and top with Gruyère.
-- Bake | 12 | Bake until bubbling and golden.
+- Bake | 12 | Bake until bubbling and golden and the filling is steaming hot, 74°C (165°F).
 
 # cheesy-ham-and-potato-casserole | 6 | Easy
 Yukon Gold potatoes | 1 kg | V

@@ -435,7 +435,7 @@ Salt | 1 1/2 tsp | S
 - Dough | 75 | Mix the flour, cornmeal, yeast, sugar and salt, then the water and melted butter. Knead briefly and rise until doubled.
 - Sauce | 10 | Simmer the crushed tomatoes with the garlic, oregano, 1 tbsp oil and salt until slightly thick.
 - Build | | Heat the oven to 220°C (425°F). Oil a 30 cm (12 in) cast-iron pan or deep pan, press the dough up the sides, then layer the mozzarella slices, raw sausage pressed in a flat layer, and the sauce on top. Sprinkle with parmesan.
-- Bake | 35 | Bake until the crust is deep golden and the sausage is cooked through. Rest 10 minutes before cutting.
+- Bake | 35 | Bake until the crust is deep golden and the sausage is cooked through, 71°C (160°F). Rest 10 minutes before cutting.
 
 # detroit-style-pizza | 4 | Medium
 All-purpose flour | 2 1/2 cup | P

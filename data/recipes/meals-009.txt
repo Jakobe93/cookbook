@@ -75,17 +75,17 @@ Onion | 1 | V
 Carrots | 2 | V
 Celery stalks | 2 | V
 Butter | 1/4 cup | D
-All-purpose flour | 1/4 cup | P
-Chicken broth | 1.5 l | P
+All-purpose flour | 1/3 cup | P
+Chicken broth | 1.25 l | P
 Dried thyme | 1 tsp | P
 Frozen peas | 1 cup | F
 Dumplings: all-purpose flour | 2 cup | P
 Baking powder | 1 tbsp | P
-Milk | 3/4 cup | D
+Milk | 1 cup | D
 Butter, melted (for dumplings) | 3 tbsp | D
 Fresh parsley | 2 tbsp | V
 Salt and pepper | taste | S
-- Stew | 25 | Cook the vegetables in the butter until soft, stir in the flour, then whisk in the broth. Add the chicken and thyme and simmer until cooked. Shred the chicken and return it with the peas.
+- Stew | 25 | Cook the vegetables in the butter until soft, stir in the flour, then whisk in the broth. Add the chicken and thyme and simmer until cooked through, 74°C (165°F). Shred the chicken and return it with the peas.
 - Dumpling dough | | Mix the dumpling flour, baking powder and 1 tsp salt, then stir in the milk, melted butter and parsley until just combined.
 - Steam | 15 | Drop spoonfuls of dough onto the simmering stew, cover tightly and cook without lifting the lid until the dumplings are fluffy and cooked through.
 

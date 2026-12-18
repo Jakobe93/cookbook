@@ -110,7 +110,7 @@ Tomato | 1 | V
 Butter | 3 tbsp | D
 - Bacon | 8 | Cook the bacon until crisp.
 - Build | | Spread the bread with ranch and layer cheese, chicken, bacon, tomato and more cheese.
-- Grill | 8 | Butter the outsides and cook over medium-low until golden and melted.
+- Grill | 8 | Butter the outsides and cook over medium-low until golden, the cheese has melted and the chicken is steaming hot, 74°C (165°F).
 
 # chicken-parm-sandwiches | 4 | Medium
 Chicken breasts | 2 | M

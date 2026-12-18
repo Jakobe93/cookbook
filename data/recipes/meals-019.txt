@@ -733,7 +733,7 @@ Baking powder | 1 tsp | P
 Salt and pepper | taste | S
 - Beef | 8 | Heat the oven to 200°C (400°F). Brown the beef with the onion, drain and stir in the ketchup, mustard, chopped pickles, salt and pepper. Spread in a greased pie dish and top with the cheese. Make sure no pink is left in the meat (71°C).
 - Batter | | Whisk the eggs, milk, flour, baking powder and a pinch of salt and pour over.
-- Bake | 25 | Bake until puffed and golden. Rest 5 minutes and cut into wedges.
+- Bake | 30 | Bake until puffed and golden and set in the center, so a knife inserted there comes out clean. Rest 5 minutes and cut into wedges.
 
 # soft-chicken-tacos-with-corn-salsa | 4 | Easy
 Chicken thighs, boneless | 600 g | M

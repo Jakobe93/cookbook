@@ -87,7 +87,7 @@ Fresh cilantro | 2 tbsp | V
 - Cheese shells | 15 | Heat the oven to 200°C (400°F). Sprinkle the mozzarella in 8 thin rounds on parchment and bake until golden at the edges. Let cool for a minute until pliable.
 - Filling | | Mix the chicken with the cream cheese, cumin and half the sauce.
 - Roll | | Fill the cheese shells and roll up. Lay in a baking dish and top with the rest of the sauce and the Monterey Jack.
-- Bake | 12 | Bake until bubbling. Serve with sour cream and cilantro.
+- Bake | 12 | Bake until bubbling and the filling is steaming hot, 74°C (165°F). Serve with sour cream and cilantro.
 
 # grilled-salmon-with-avocado-salsa | 4 | Easy
 Salmon fillets | 4 | M
@@ -791,8 +791,7 @@ Mushrooms | 200 g | V
 Carrots | 2 | V
 Garlic | 2 cloves | V
 Cornstarch | 2 tbsp | P
-Dry white wine | 1/2 cup | P
-Chicken broth | 2 cup | P
+Chicken broth | 2 1/2 cup | P
 Fresh thyme | 3 | V
 Heavy cream | 1/2 cup | D
 Egg yolk | 1 | D
@@ -801,5 +800,5 @@ Fresh parsley | 2 tbsp | V
 Salt and pepper | taste | S
 - Sear | 10 | Season the chicken and cook gently in the butter until lightly golden, not brown. Set aside.
 - Vegetables | 6 | Cook the onion, mushrooms, carrots and garlic until soft.
-- Braise | 30 | Add the wine, broth and thyme, return the chicken, cover and simmer until tender. The chicken is done at 74°C, with no pink left.
-- Finish | 3 | Whisk the cornstarch, cream and egg yolk, stir into the sauce off the boil and heat gently until thick and silky. Add lemon juice, season and top with parsley.
+- Braise | 40 | Add the broth, 1 tsp lemon juice and the thyme, return the chicken, cover and simmer until tender. The chicken is done at 74°C, with no pink left.
+- Finish | 3 | Whisk the cornstarch, cream and egg yolk, stir into the sauce off the boil and heat gently, stirring, until thick and silky and the sauce reaches 74°C (165°F). Add lemon juice, season and top with parsley.
