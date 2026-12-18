@@ -149,15 +149,21 @@ function headOf(d) {
   return (strong.length ? strong : w).at(-1);
 }
 
-// A photo counts only if its tags include the main word AND, for longer names,
-// at least one other word from the name. Better no photo than a wrong one.
+// A photo counts only if its first six tags include the main word AND, for longer names,
+// at least one other word from the name, and it isn't a photo of raw ingredients.
+// Every pick is still checked by eye afterwards. Better no photo than a wrong one.
 function pick(d, hits) {
   const want = [...new Set(words(plainName(d)).map(stem))];
   const head = headOf(d);
   const need = Math.min(2, want.length);
   let best = null;
+  const rawDish = /raw|tartare|ceviche|sashimi|poke|salad|smoothie|fruit/i.test(d.name);
   for (const h of hits) {
-    const tagList = String(h.tags).toLowerCase().split(/[,\s]+/).map(stem);
+    // Only the first few tags describe the photo; later ones are loose associations
+    // (a fish soup tagged "pearl onions" is not French onion soup).
+    const phrases = String(h.tags).toLowerCase().split(',').map((t) => t.trim()).slice(0, 6);
+    if (!rawDish && phrases.some((t) => /\b(raw|uncooked|ingredients?|market|grocer|groceries|butcher|meat counter|seeds?|beans and|legumes)\b/.test(t))) continue;
+    const tagList = phrases.join(' ').split(/\s+/).map(stem);
     const tags = new Set(tagList);
     if (!tags.has(head)) continue;
     const matched = want.filter((w) => tags.has(w)).length;
