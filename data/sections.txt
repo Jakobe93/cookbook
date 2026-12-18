@@ -374,7 +374,7 @@ soft-chicken-tacos-with-corn-salsa | Chicken: 1-4,13,14 | Corn salsa: 6-10 | To 
 baked-mac-and-cheese-with-crispy-topping | Pasta: 1 | Cheese sauce: 2-8,11 | Topping: 9,10
 chicken-noodle-casserole | Noodles and chicken: 1,2,10 | Sauce: 3-9,11,13 | Topping: 12
 sweet-and-sour-chicken | Chicken: 1,2,3,13,14 | Sauce and vegetables: 4-11 | To serve: 12
-meatball-stroganoff | Meatballs and noodles: 2 | Sauce: 3-11,13 | To finish: 12
+meatball-stroganoff | Meatballs and noodles: 1,2 | Sauce: 3-11,13 | To finish: 12
 french-bread-pizza | Bread: 1 | Garlic butter: 2,3 | Toppings: 4-7
 classic-chicken-cordon-bleu | Chicken: 1-6,11 | Dijon cream sauce: 7-10
 bbq-pork-ribs | Ribs: 1 | Dry rub: 2-7,10 | Glaze: 8,9
