@@ -19,6 +19,7 @@ import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadNutrition } from './nutrition.mjs';
+import { loadTools } from './tools.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const library = JSON.parse(readFileSync(join(root, 'src/data/library.json'), 'utf8'));
@@ -308,6 +309,13 @@ const prepOrdered = Object.fromEntries(library.filter((d) => prep[d.id]).map((d)
 writeFileSync(join(root, 'src/data/prep.json'), JSON.stringify(prepOrdered) + '\n');
 const checksOrdered = Object.fromEntries(library.filter((d) => checks[d.id]).map((d) => [d.id, checks[d.id].sources]));
 writeFileSync(join(root, 'src/data/checks.json'), JSON.stringify(checksOrdered) + '\n');
+// Kitchen tools (src/data/tools.json): found in the steps by data/tool-rules.txt, fixed per recipe in data/tools.txt.
+const tools = loadTools(root);
+errors.push(...tools.errors);
+for (const id of Object.keys(tools.fixes)) if (!recipes[id]) errors.push(`data/tools.txt: "${id}" has no recipe`);
+const toolsOut = {};
+for (const d of library) { const r = recipes[d.id]; if (!r) continue; const t = tools.toolsFor(d.id, r); if (t.length) toolsOut[d.id] = t; }
+writeFileSync(join(root, 'src/data/tools.json'), JSON.stringify(toolsOut) + '\n');
 // Search aliases (src/data/aka.json): brands named as shopping hints in ingredients, e.g.
 // "Chili-lime seasoning (like Tajín)", plus data/aka.txt lines "id | Ritz, butter crackers".
 // Lowercased and accent-free, so "tajin" finds Tajín.
@@ -329,5 +337,5 @@ if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
 
 const byKind = {};
 for (const d of missing) byKind[d.kind] = (byKind[d.kind] ?? 0) + 1;
-console.log(`Wrote ${Object.keys(ordered).length} recipes to src/data/recipes.json (${sectioned} with ingredient sections, ${described} described, ${Object.keys(perServing).length} with nutrition, ${Object.keys(prepOrdered).length} with prep tags, ${Object.keys(checksOrdered).length} checked against published recipes)`);
+console.log(`Wrote ${Object.keys(ordered).length} recipes to src/data/recipes.json (${sectioned} with ingredient sections, ${described} described, ${Object.keys(perServing).length} with nutrition, ${Object.keys(prepOrdered).length} with prep tags, ${Object.keys(checksOrdered).length} checked against published recipes, ${Object.keys(toolsOut).length} with a tool list)`);
 console.log(missing.length ? `Still to write: ${JSON.stringify(byKind)}` : 'Every dish has a recipe.');

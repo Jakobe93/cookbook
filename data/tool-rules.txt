@@ -1,0 +1,98 @@
+// Kitchen tools a recipe needs, found in its step text (and ingredient names where noted).
+// Format:  Tool name | regex (case-insensitive) [| ing|weak]   -- "ing" matches ingredient names instead of steps;
+// "weak" is a guess from wording ("sear", "bring to a boil", "blend"): it only counts when no stronger match
+// already named a pot or pan (or, for Blender, a food processor or immersion blender).
+// First rule per tool wins; a later line for the same tool adds another pattern.
+// Everyday basics (knife, board, bowls, spoons, measuring cups) are left out on purpose.
+// Per-recipe additions/removals go in data/tools.txt.
+
+// Appliances
+Blender | blender
+Blender | (?<!spice |seasoning |herb |until |evenly |well |just |until evenly |until well |until just )\bblend(er|ed|s|ing)?\b(?! (in|into|together|well|evenly)) | weak
+Blender | \bblitz | weak
+Immersion blender | immersion blender|stick blender|hand blender
+Food processor | food processor|\bpulse\b|\bpulse (it|them|until)
+Stand mixer | stand mixer|dough hook|paddle attachment
+Electric mixer | electric mixer|hand mixer|beat (the |it )?.{0,40}(until|till) (light|pale|fluffy|creamy)|stiff peaks|soft peaks|medium peaks|whip .{0,30}(cream|whites|aquafaba)
+Milk frother | frother|froth (the|up the|it)|frothed milk|milk froth|foam the milk|milk foam|frothy milk
+Espresso machine or moka pot | \bespresso\b(?! powder)|moka pot
+French press | french press
+Slow cooker | slow cooker|crock-?pot
+Pressure cooker (like Instant Pot) | instant pot|pressure cook|pressure release|high pressure
+Air fryer | air[- ]fry|air fryer
+Rice cooker | rice cooker
+Waffle iron | waffle iron|waffle maker
+Ice cream maker | ice cream maker|\bchurn
+Deep fryer or heavy pot | deep[- ]fry|deep oil|oil (is )?at least \d+ cm deep|\b(fry|frying|oil)\b[^.]{0,60}\b(1[4-9]|20)\d°C|until the oil reaches
+Deep fryer or heavy pot | for (deep-)?frying | ing weak
+Grill or grill pan | \bgrill(ed|ing)?\b(?! cheese)|barbecue|bbq grill
+Pizza stone or steel | pizza stone|pizza steel|baking steel
+Toaster or toaster oven | \btoaster\b
+
+// Pots and pans
+Dutch oven or heavy pot | dutch oven|heavy pot|heavy-bottomed pot|large heavy pot|ovenproof pot
+Large pot | large pot|stockpot|stock pot|big pot|boil the (pasta|noodles|potatoes)|pot of (salted )?(boiling )?water
+Large pot | pot over|in a (large |medium |big |deep |wide )*pot\b|pot of|cover and simmer|bring (it |them |everything |the [a-z ]{1,25})?to a (boil|simmer) | weak
+Saucepan | saucepan|small pot
+Large skillet | skillet|frying pan|shallow-fry|\d cm of (hot )?oil|\bsauté pan|non-?stick pan|large pan
+Large skillet | pan over (low|medium|high|medium-low|medium-high)|heat .{0,30}\bpan\b|in a (large |medium |small |wide |deep |hot |clean |dry )*pan\b|\bsear\b|\bsauté|pan-fr(y|ied)|stir-fry | weak
+Cast-iron or oven-safe skillet | cast[- ]iron|oven-?safe skillet|ovenproof skillet|oven-?proof pan|oven-?safe pan
+Wok | \bwok\b
+Griddle | griddle
+Baking sheet | baking sheet|sheet pan|baking tray|rimmed (baking )?pan|lined (baking )?(sheet|tray|pan)\b
+Wire rack | wire rack|cooling rack|on a rack
+9 x 13 in baking dish | 23 ?x ?33 ?cm|9 ?x ?13
+8 in square pan | 20 ?cm square|8 ?(in|inch)( |-)square|20 ?x ?20 ?cm
+9 in square pan | 23 ?cm square|9 ?(in|inch)( |-)square|23 ?x ?23 ?cm
+Loaf pan | loaf pan|loaf tin|23 ?x ?13 ?cm|9 ?x ?5
+Muffin tin | muffin (tin|pan|cups|cup|liners)|cupcake (tin|pan|liners)|mini muffin
+Bundt pan | bundt
+Springform pan | springform
+Round cake pans | round (cake )?pans|cake pans|20 ?cm rounds|23 ?cm rounds|layer pans
+Pie plate | pie plate|pie dish|pie pan|deep-dish pie
+Tart pan | tart (pan|tin)|tartlet (pan|tin)|removable bottom
+Ramekins | ramekin
+Casserole or baking dish | baking dish|casserole dish|gratin dish|oven-?proof dish|roasting pan|roasting tin
+Mini muffin or tartlet tin | mini muffin|tartlet tin|mini tart
+Popsicle moulds | popsicle mou?lds?|ice pop mou?lds?|pop mou?lds?|\bmou?lds\b.{0,40}(sticks|freeze)
+Candy or chocolate moulds | chocolate mou?lds?|candy mou?lds?|silicone mou?lds?
+
+// Thermometers
+Instant-read thermometer | \{(red|redfinal|pork|duck|fish|venison)(:\d+)?\}|\b(5\d|6\d|7\d|8\d|9\d)°C|instant-read|meat thermometer|thermometer in the (centre|center|thickest)
+Candy thermometer | candy thermometer|\b1[0-5]\d°C \(2[2-9]\d°F\)|soft-ball|hard-crack|firm-ball|hard-ball|soft ball|hard crack
+Deep-fry thermometer | \b(fry|frying|oil)\b[^.]{0,60}\b(1[4-9]|20)\d°C
+
+// Tools
+Rolling pin | rolling pin|\broll (it |the dough |each )?(out|thin)|roll out
+Piping bag | piping bag|\bpipe\b|\bpiped\b|pipe (the|it|rosettes|swirls)
+Cookie cutters | cookie cutter|biscuit cutter|round cutter|\bcutters?\b
+Fine-mesh sieve | sieve|\bstrain|fine-mesh|\bsift
+Steamer basket | steamer|steaming basket|steam over|steam basket
+Heatproof bowl over simmering water | over (barely )?simmering water|double boiler|bain-marie
+Mandoline | mandoline
+Mortar and pestle | mortar|pestle
+Box grater | \bgrate(d)? (the )?(potato|potatoes|zucchini|carrot|cheese|cucumber|apple)
+Zester | \bzest\b
+Potato masher | potato masher|ricer|mash the (potatoes|sweet potatoes|squash|cauliflower)
+Skewers | skewer
+Kitchen twine | twine|\btie (the|with)
+Tongs | \btongs\b|\bturn (with tongs)|flip with tongs
+Spider or slotted spoon | slotted spoon|spider|skimmer
+Pastry brush | brush (the|with|it|them|over)|pastry brush
+Bench scraper | bench scraper|dough scraper
+Offset spatula | offset spatula
+Muddler | muddle
+Cocktail shaker or jar with a lid | shaker|\bshake (well|hard|for|vigorously|the jar)
+Kettle | kettle|just-boiled water|freshly boiled water
+Sushi rolling mat | bamboo mat|sushi mat|rolling mat
+Tortilla press | tortilla press
+Spiralizer | spiralizer|spiralize
+Mason jars | mason jar|canning jar|glass jars
+Ice cube trays | ice cube tray
+Parchment paper | parchment
+Plastic wrap | plastic wrap|cling (film|wrap)
+Foil | \bfoil\b
+Cheesecloth | cheesecloth|muslin|nut milk bag
+Toothpick or cake tester | toothpick|cocktail stick|cake tester
+Pizza cutter | pizza cutter|pizza wheel
+Melon baller or small scoop | melon baller|cookie scoop|small scoop|ice cream scoop|portion scoop

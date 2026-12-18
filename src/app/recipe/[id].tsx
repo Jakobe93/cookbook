@@ -7,6 +7,7 @@ import AddToPlan from '@/components/AddToPlan';
 import DishArt from '@/components/DishArt';
 import { photos } from '@/data/photos';
 import checks from '@/data/checks.json';
+import tools from '@/data/tools.json';
 import { DishTile } from '@/components/DishCard';
 import { Body, Button, Card, Label, Screen, Segmented, Title } from '@/components/ui';
 import DonenessPicker from '@/components/DonenessPicker';
@@ -38,6 +39,26 @@ function RoundButton({ icon, label, onPress, color }: { icon: 'chevron-left' | '
       style={{ width: 44, height: 44, borderRadius: 22, backgroundColor: 'rgba(10,10,12,0.72)', alignItems: 'center', justifyContent: 'center' }}>
       <Feather name={icon} size={20} color={color ?? '#FFFFFF'} />
     </Pressable>
+  );
+}
+
+/** Kitchen tools the steps call for (scripts/tools.mjs), so nothing is missing halfway through. */
+function ToolsNeeded({ id }: { id: string }) {
+  const c = useTheme();
+  const list = (tools as Record<string, string[]>)[id];
+  if (!list?.length) return null;
+  return (
+    <View style={{ gap: 8, marginBottom: 6 }}>
+      <Label style={{ color: c.link }}>You'll need</Label>
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 6 }}>
+        {list.map((t) => (
+          <View key={t} style={{ flexDirection: 'row', alignItems: 'center', gap: 6, paddingHorizontal: 10, paddingVertical: 6, borderRadius: 999, backgroundColor: c.surface, borderWidth: 1, borderColor: c.line }}>
+            <Feather name="tool" size={13} color={c.muted} />
+            <Text style={{ fontFamily: F.bodyMedium, fontSize: 13, color: c.text }}>{t}</Text>
+          </View>
+        ))}
+      </View>
+    </View>
   );
 }
 
@@ -449,6 +470,7 @@ export default function RecipeScreen() {
 
               {tab === 'ing' ? (
                 <View style={{ gap: 6 }}>
+                  <ToolsNeeded id={dish.id} />
                   <Body style={{ fontSize: 13, color: c.muted }}>Tap what you already have. It stays off your shopping list.</Body>
                   {full.ingredients.map((i, n) => {
                     const h = have.includes(i.key);
