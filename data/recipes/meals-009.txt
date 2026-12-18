@@ -668,7 +668,7 @@ Star anise | 2 | P
 Cinnamon stick | 1 | P
 Coriander seeds | 1 tsp | P
 Fish sauce | 3 tbsp | P
-Sugar | 1 tsp | P
+Sugar | 1 tbsp | P
 Flat rice noodles | 250 g | P
 Bean sprouts | 2 cup | V
 Fresh basil and cilantro | 1 cup | V
@@ -766,5 +766,5 @@ Olive oil | 2 tbsp | S
 Salt | taste | S
 - Marinate | 20 | Mix 1/2 cup yogurt with half the lemon juice, 2 garlic cloves, the spices, oil and salt. Toss with the cubed chicken. 20 minutes works; 2 hours or more in the fridge (up to a day) gives the best flavour.
 - Skewer | | Thread the chicken onto skewers with chunks of onion and pepper.
-- Grill | 12 | Grill or broil, turning, until charred and cooked through.
+- Grill | 12 | Grill or broil, turning, until charred and cooked through, 74°C (165°F) inside.
 - Herb yogurt | | Mix the rest of the yogurt with the herbs, the last garlic clove, the rest of the lemon juice and salt. Serve with the kebabs.

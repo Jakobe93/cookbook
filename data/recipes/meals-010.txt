@@ -227,7 +227,7 @@ Butter | 2 tbsp | D
 Fresh parsley | 2 tbsp | V
 Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
-- Chicken | 12 | Season the chicken and sear in the oil until golden and cooked through. Set aside.
+- Chicken | 12 | Season the chicken and sear in the oil until golden and 74°C (165°F) inside. Set aside.
 - Mushrooms | 6 | Brown the sliced mushrooms in the butter, then add the garlic and thyme.
 - Sauce | 4 | Add the broth and cream and simmer until thick. Stir in the parmesan.
 - Finish | 2 | Return the chicken and spoon the sauce over. Top with parsley.
@@ -324,7 +324,7 @@ Salt and pepper | taste | S
 
 # chicken-parmesan-meatballs | 4 | Easy
 Ground chicken | 600 g | M
-Almond flour | 1/3 cup | P
+Almond flour | 1/2 cup | P
 Parmesan, grated | 60 g | D
 Egg | 1 | D
 Garlic | 2 cloves | V
@@ -742,16 +742,16 @@ Vegetable oil | 3 tbsp | S
 - Finish | 1 | Add the tofu, sauce and peanuts and toss until glossy.
 
 # chickpea-noodle-soup | 6 | Easy
-Chickpeas (540 ml can) | 1 | P
+Chickpeas (540 ml can) | 2 | P
 Onion | 1 | V
-Carrots | 2 | V
-Celery stalks | 2 | V
+Carrots | 3 | V
+Celery stalks | 3 | V
 Garlic | 3 cloves | V
-Vegetable broth | 2 l | P
+Vegetable broth | 2.5 l | P
 Nutritional yeast | 2 tbsp | P
 Dried thyme | 1 tsp | P
 Bay leaf | 1 | P
-Egg-free spaghetti, broken | 150 g | P
+Egg-free spaghetti, broken | 225 g | P
 Fresh parsley | 1/4 cup | V
 Lemon | 1/2 | V
 Olive oil | 2 tbsp | S

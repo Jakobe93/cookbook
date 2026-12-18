@@ -149,7 +149,7 @@ Salt | 1/2 tsp | S
 # chicken-karaage | 4 | Easy
 Chicken thighs, boneless, skin-on | 700 g | M
 Soy sauce | 3 tbsp | P
-Sake | 1 tbsp | P
+Chicken broth or water | 1 tbsp | P
 Fresh ginger, grated | 1 tbsp | V
 Garlic | 2 cloves | V
 Potato starch or cornstarch | 3/4 cup | P
@@ -158,7 +158,7 @@ Lemon | 1 | V
 Shredded cabbage | 2 cup | V
 Jasmine rice | 1 1/2 cup | P
 Vegetable oil for frying | 1 l | S
-- Marinate | 20 | Cut the chicken into large bite-size pieces and toss with the soy sauce, sake, ginger and garlic. 20 minutes works; 1 hour or more in the fridge (up to 12 hours) gives the best flavour.
+- Marinate | 20 | Cut the chicken into large bite-size pieces and toss with the soy sauce, broth, a few drops of rice vinegar if you have it, ginger and garlic. 20 minutes works; 1 hour or more in the fridge (up to 12 hours) gives the best flavour.
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
 - Fry | 10 | Toss the chicken in the starch and fry at 170°C (340°F) until pale golden. Rest 3 minutes, then fry again at 190°C (375°F) for a minute until very crisp. The chicken is done at 74°C, with no pink left.
 - Serve | | Serve with lemon wedges, mayo, shredded cabbage and rice.

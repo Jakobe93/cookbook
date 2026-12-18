@@ -102,7 +102,7 @@ shrimp-and-chorizo-tacos-with-mango-slaw | Shrimp and chorizo: 1,2,11,12 | Mango
 osso-buco | Braise: 1-11,15,16 | Gremolata: 12,13 | To serve: 14
 korean-fried-chicken-sandwiches | Fried chicken: 1-4,14,15 | Gochujang glaze: 5-8 | Slaw: 10,11,12 | To build: 9,13
 wild-mushroom-pappardelle | Pasta and mushrooms: 1-5,11,12 | Sauce: 6-9 | To finish: 10
-chicken-saltimbocca | Chicken: 1-4,10,11 | Pan sauce: 5-8 | Spinach: 9
+chicken-saltimbocca | Chicken: 1-4,9,10 | Pan sauce: 5-7 | Spinach: 8
 smash-burgers-with-special-sauce | Burgers: 1,2,3,4,11,12 | Special sauce: 7-10 | Toppings: 5,6
 grilled-swordfish-with-salsa-verde | Swordfish and potatoes: 1,9,10,11 | Salsa verde: 2-8
 honey-sesame-chicken-prep-bowls | Chicken: 1,2,13 | Honey sesame sauce: 3-8 | Bowls: 9-12
@@ -227,7 +227,7 @@ chicken-kyiv | Chicken and coating: 1,7-11 | Garlic butter: 2-6
 lake-superior-whitefish-with-lemon-caper-butter | Fish: 1,2,9,10 | Lemon caper butter: 3-6 | Sides: 7,8
 herb-crusted-rack-of-lamb | Lamb: 1,2,9,10 | Herb crust: 3-7 | Potatoes: 8
 bouillabaisse | Soup: 1-13,17,18 | Rouille toasts: 14-16
-chicken-supreme-with-mushroom-cream | Chicken: 1,11,12 | Mushroom cream: 2-9 | To finish: 10
+chicken-supreme-with-mushroom-cream | Chicken: 1,11,12 | Mushroom cream: 2-8 | To finish: 9,10
 short-rib-ragu-pappardelle | Ragù: 1-11,14,15 | To serve: 12,13
 porchetta-style-pork-roast | Pork: 1,8,9,10 | Herb paste: 2-7
 pork-belly-bao-buns | Braised pork: 1-7,14 | To fill: 8-13

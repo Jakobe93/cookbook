@@ -1,0 +1,187 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# chicken-karaage
+src Just One Cookbook | https://www.justonecookbook.com/karaage
+src Hungry Huy | https://www.hungryhuy.com/chicken-karaage/
+ok  Just One Cookbook (serves 4) uses 680 g thighs, 1/2 to 1 tbsp soy, 2 tbsp each starch and flour, fries at 160°C then 180°C; Hungry Huy (serves 6) uses 900 g thighs, 5 1/2 tbsp soy, 200 g starch, fries at 190°C for 3 to 5 minutes. Ours (700 g, 3 tbsp soy, 3/4 cup starch, double fry 170°C then 190°C) sits between them.
+fix Sake 1 tbsp -> Chicken broth or water 1 tbsp plus a few drops of rice vinegar: both sources use sake, but our rule is no alcohol in any form
+# chicken-katsu-curry
+src Kitchen Sanctuary | https://www.kitchensanctuary.com/chicken-katsu-curry/
+src Marion's Kitchen | https://www.marionskitchen.com/japanese-chicken-katsu-curry/
+ok  Kitchen Sanctuary (serves 4) uses 600 g chicken, 100 g curry cubes with 720 ml water, 2 carrots and 2 potatoes, 4 tbsp flour, 2 eggs, 1 1/2 cups panko; Marion's Kitchen (serves 4) uses 4 breasts halved, 1 cup flour, 2 eggs, 2 cups panko, fries about 4 minutes a side in 2 cm of oil. Ours (2 breasts halved, 100 g roux, 600 ml water, 2 cups panko, 2 eggs) agrees.
+ok  Both cook the chicken through (Kitchen Sanctuary "no pink in the middle"); ours already states 74°C inside.
+# chicken-kebabs-with-herb-yogurt
+src The Forked Spoon | https://theforkedspoon.com/chicken-shish-kabob-recipe/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/middle-eastern-chicken-kabobs.html/comment-page-39
+ok  The Forked Spoon uses 1.1 kg thighs with 1 1/2 cups Greek yogurt, 1/4 cup oil, 6 garlic cloves and grills 12 to 15 minutes; Once Upon a Chef (serves 4 to 6) uses 1.2 to 1.4 kg thighs, 1 cup yogurt, 2 tbsp oil, 5 garlic cloves, paprika and cumin, grills 13 to 15 minutes. Ours (700 g, 1/2 cup yogurt in the marinade, 2 tbsp oil, 3 garlic cloves) scales in line.
+fix Grill step: added "until 74°C (165°F) inside": The Forked Spoon gives 165°F; ours only said "cooked through" with no temperature
+# chicken-korma
+src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/chicken-korma/
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/chicken-korma
+ok  Indian Healthy Recipes (serves 4) uses 500 g chicken, about 1/4 cup yogurt plus 3 tbsp in the marinade, 10 nuts, 1/2 cup water, 1 1/2 tbsp oil; Chili Pepper Madness (serves 4) uses 900 g chicken, 1 cup yogurt, 1/2 cup cashews, 1/2 cup stock, 1 cup cream. Scaled to 700 g ours (1/2 cup yogurt, 1/3 cup almonds, 1/2 cup water, 180 ml cream) is in range.
+ok  Both build an onion, spice, nut and yogurt sauce, simmer 15 to 25 minutes and add cream late; ours does the same and states 74°C.
+# chicken-kyiv
+src Natasha's Kitchen | https://natashaskitchen.com/2017/02/28/easy-chicken-kiev-recipe
+src Delicious Magazine | https://www.deliciousmagazine.co.uk/recipes/best-of-the-best-chicken-kyiv/
+ok  Natasha's Kitchen uses 6 tbsp butter for 3 breasts (6 cutlets), 1/2 cup flour, 2 eggs, 2 cups panko, oil at 175°C (350°F), 74°C (165°F) inside; Delicious (serves 2) uses 30 g butter per 2 breasts, freezes the butter 30 minutes, double egg and panko coat, fries 4 to 5 minutes a side. Ours (1/2 cup butter for 4 breasts, double coat, 175°C then 190°C oven to 74°C) agrees.
+# chicken-lo-mein
+src Woks of Life | https://thewoksoflife.com/chicken-lo-mein/
+src The Cozy Cook | https://thecozycook.com/chicken-lo-mein/
+ok  Woks of Life (serves 6) uses 450 g noodles, 225 g chicken, 1 tbsp light plus 4 tsp dark soy, 1 tsp sesame oil, 4 cups cabbage, 2 carrots; Cozy Cook (serves 4) uses 283 g noodles, 450 g chicken, 1/4 cup soy, 2 tbsp oil. Ours (300 g noodles, 450 g chicken, 3 tbsp soy, 2 tbsp oyster sauce, 1 tbsp sesame oil) matches the Cozy Cook proportions.
+ok  Both stir-fry chicken first, then vegetables, then toss with noodles and sauce; ours does that and states 74°C. Both sources use wine in a small step, ours leaves it out, which is correct.
+# chicken-milanese-with-arugula
+src The Mediterranean Dish | https://www.themediterraneandish.com/chicken-milanese/
+src Well Plated | https://www.wellplated.com/chicken-milanese/
+ok  Well Plated (serves 4) uses 2 breasts split into 4 cutlets, 1/3 cup flour, 2 eggs, 1 cup panko, 4 tbsp frying oil, 1/4 cup oil and 3 tbsp lemon juice for the salad, 3 minutes a side; The Mediterranean Dish (serves 8) uses 4 breasts, 3/4 cup flour, 1 1/4 cups crumbs plus 1/4 cup parmesan, 3 to 4 minutes a side. Ours (2 breasts, 1/3 cup flour, 2 eggs, 1 1/2 cups panko, 40 g parmesan, 2 to 3 minutes a side) agrees.
+ok  Salad is arugula with lemon, oil, tomatoes and shaved parmesan in both sources and ours; ours states 74°C.
+# chicken-mole
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/chicken-mole/
+src Mexican Food Journal | https://mexicanfoodjournal.com/wprm_print/mole-poblano
+ok  Mexican Food Journal (serves 6) makes the sauce from 1 1/2 cups dried chilies, almonds, peanuts, raisins, sesame, 1 tortilla, 1 disc Mexican chocolate and 4 cups broth; Chili Pepper Madness (serves 4) uses 2 cups mole for 900 g bone-in chicken. Ours (6 dried chilies, nuts, raisins, tortilla, 45 g dark chocolate, 750 ml broth for 1.5 kg chicken) is about 2 chilies per cup of sauce, the same as Mexican Food Journal.
+ok  Both simmer the chicken 15 to 30 minutes to 74°C (165°F) or no pink and finish it in the mole; neither uses alcohol. Ours matches and states 74°C.
+# chicken-noodle-casserole
+src Taste of Home | https://www.tasteofhome.com/recipes/chicken-egg-noodle-casserole
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/chicken-noodle-casserole/
+ok  Taste of Home (serves 8) uses 340 g noodles, 3 cups cooked chicken, about 3 cups creamy sauce, cracker and butter topping, 175°C (350°F) for 30 to 35 minutes; Tastes Better From Scratch (serves 12) uses 340 g noodles, 4 cups chicken, 1/2 cup butter, 1/2 cup flour, 4 cups broth, 175°C (350°F) for 30 to 40 minutes. Ours (350 g noodles, 500 g chicken, 1/4 cup butter, 1/4 cup flour, 2 cups broth plus 1 cup milk, 190°C for 25 minutes) is in range.
+# chicken-pad-see-ew
+src RecipeTin Eats | https://www.recipetineats.com/thai-stir-fried-noodles-pad-see-ew/
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/pad-see-ew
+ok  RecipeTin Eats (serves 2 to 3) uses 450 g fresh noodles, 150 g chicken, 1 tbsp light soy, 2 tsp dark soy, 1 1/2 tbsp oyster sauce, 2 tsp sugar, 3 tbsp oil; Chili Pepper Madness (serves 3) uses 225 g noodles, 225 g chicken, 2 eggs, 2 tbsp sweet soy, 1 tbsp oyster sauce, 3 tbsp oil. Ours (450 g noodles, 400 g chicken, 2 eggs, 3 tbsp soy in total, 2 tbsp oyster sauce) is in range.
+fix Egg step: scramble the eggs "until fully set": Chili Pepper Madness cooks them until just set; ours gave no doneness cue for the eggs
+# chicken-pakora-with-mint-chutney
+src A Spicy Perspective | https://www.aspicyperspective.com/indian-chicken-pakora-green-chutney-and-raita/
+src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/crispy-chicken-pakora-recipe-how-to-make-andhra-style-chicken-pakoda/
+ok  A Spicy Perspective (serves 6) uses 570 g chicken, 1 cup chickpea flour, 2 tsp cumin, oil at 175 to 180°C (350 to 360°F), 3 to 4 minutes a batch; Indian Healthy Recipes (serves 3) uses 250 g chicken, 6 tbsp besan and 3 tbsp rice flour. Ours (600 g chicken, 1 cup besan plus 2 tbsp rice flour, 180°C) agrees; the mint-cilantro-yogurt chutney matches A Spicy Perspective's green chutney.
+fix Fry step: added "74°C (165°F) inside": A Spicy Perspective and Indian Healthy Recipes only say golden; ours said "cooked through" with no temperature
+# chicken-parm-sandwiches
+src Taste of Home | https://www.tasteofhome.com/recipes/parmesan-chicken-sandwiches/
+src Easy Chicken Recipes | https://easychickenrecipes.com/chicken-parmesan-sandwich/
+ok  Easy Chicken Recipes (makes 6) uses 3 breasts in cutlets, 1/2 cup flour, 1 1/4 cups crumbs, 1/2 cup parmesan, 8 oz mozzarella, 1 1/2 cups marinara, fries 3 to 4 minutes a side, broils about 3 minutes; Taste of Home (serves 2) uses 2 breasts, 3/4 cup crumbs, 3 tbsp parmesan, 2 tbsp oil. Ours (2 breasts in 4 cutlets for 4 rolls, 1 cup crumbs, 30 g parmesan, 8 mozzarella slices, 1 1/2 cups marinara) agrees.
+fix Fry step: "cooked through" -> "74°C (165°F) inside": Easy Chicken Recipes says cook to 165°F; ours gave no temperature
+# chicken-parmesan-meatballs
+src Foodie Crush | https://www.foodiecrush.com/chicken-parmesan-meatballs/
+src The Cookie Rookie | https://www.thecookierookie.com/chicken-parmesan-meatballs/
+ok  Foodie Crush uses 450 g ground chicken, 1/2 cup panko, 1/2 cup parmesan, 1 egg, bakes at 200°C (400°F) 20 minutes then 10 minutes in sauce to 74°C (165°F); The Cookie Rookie uses 450 g chicken, 3/4 cup crumbs, 1/4 cup parmesan, 1 egg, 200°C for 20 to 22 minutes. Ours (600 g chicken, 60 g parmesan, 1 egg, 200°C, 18 minutes plus 10 in sauce) matches on temperature and times.
+fix Almond flour 1/3 cup -> 1/2 cup: sources use about 1 cup of crumbs plus parmesan per 450 g; scaled to 600 g ours had about 40% less binder, too little for wet ground chicken
+# chicken-pesto-flatbread
+src Josie and Nina | https://josieandnina.com/chicken-pesto-flatbread-with-naan/
+src Kara Lydon | https://karalydon.com/recipes/chicken-pesto-flatbread/
+ok  Josie and Nina (serves 2) uses 2 naan, 2 tbsp pesto, shredded chicken from 2 breasts, 2/3 cup cheese, 220°C (425°F) for 8 to 10 minutes; Kara Lydon (serves 2) uses 2 naan, 1/4 cup pesto, 1 cup chicken, 4 oz mozzarella, 220°C (425°F) for 8 to 12 minutes. Ours (4 naan, 1/3 cup pesto, 250 g chicken, 150 g mozzarella, 230°C for 10 minutes) works out the same per flatbread.
+# chicken-pho
+src RecipeTin Eats | https://www.recipetineats.com/vietnamese-chicken-pho-soup-pho-ga/
+src Sous Chef | https://souschef.co.uk/blogs/the-bureau-of-taste/chicken-pho-recipe-phở-ga
+ok  RecipeTin Eats uses 1.5 L finished broth, 8 tsp fish sauce, 6 tsp sugar, 5 star anise, 360 g noodles for 4 to 6, and a quick version with 500 g chicken breast and 3 tsp fish sauce; Sous Chef (serves 5) uses 3 L water, 3 tbsp fish sauce, 50 g rock sugar, 5 star anise, 200 g noodles. Ours (2 L broth, 3 tbsp fish sauce, 250 g noodles, 600 g chicken) agrees on fish sauce, noodles and method.
+fix Sugar 1 tsp -> 1 tbsp: RecipeTin Eats uses 2 tbsp for 1.5 L and Sous Chef about 4 tbsp for 3 L; 1 tsp left 3 tbsp fish sauce unbalanced
+# chicken-pot-pie-bowls-no-crust
+src Food Faith Fitness | https://www.foodfaithfitness.com/crustless-chicken-pot-pie/
+src Keto Focus | https://www.ketofocus.com/recipes/keto-chicken-pot-pie/
+ok  Food Faith Fitness (serves 4) uses 450 g chicken, 3/4 cup broth, 1 1/2 cups milk, 3 tbsp butter, simmers 8 to 10 minutes; Keto Focus (serves 8) uses 3 cups cooked chicken, 1 cup broth, 4 oz cream cheese, simmers about 5 minutes to thicken. Ours (600 g chicken, 1 cup broth, 1/2 cup cream, 60 g cream cheese, 3 tbsp butter, 10 minute simmer) is in range, and states 74°C.
+# chicken-pot-pie-soup
+src Natasha's Kitchen | https://natashaskitchen.com/chicken-pot-pie-soup/
+src Well Plated | https://www.wellplated.com/chicken-pot-pie-soup/
+ok  Well Plated (serves 4) uses 1/4 cup flour, 4 tbsp fat, 3 3/4 cups liquid, 2 potatoes, 2 cups cooked chicken, simmers 20 to 25 minutes; Natasha's Kitchen (serves 10) uses 1/3 cup flour, 6 tbsp butter, 6 cups stock, 1/2 cup cream, 5 cups cooked chicken, simmers 12 to 15 minutes. Ours (serves 6: 1/4 cup flour and butter, 1.25 L broth plus 1 cup milk, 500 g raw chicken, 2 potatoes) is in range per serving.
+# chicken-salad-croissants
+src The Recipe Critic | https://therecipecritic.com/chicken-salad/
+src Buns In My Oven | https://www.bunsinmyoven.com/chicken-salad-with-grapes
+ok  Buns In My Oven (4 croissants) uses 2 cups chicken, 1/2 to 2/3 cup mayo, 1/2 cup celery, 1/2 cup grapes, 1/3 cup pecans; The Recipe Critic (serves 6) uses 2 1/2 cups chicken, 1 cup mayo, 1 cup grapes, 1 cup pecans, 1 tbsp Dijon. Ours (400 g cooked chicken, 1/3 cup mayo plus 2 tbsp yogurt, 1 cup grapes, 1/4 cup pecans, 1 tsp Dijon) is in range.
+# chicken-saltimbocca
+src Well Plated | https://www.wellplated.com/chicken-saltimbocca/
+src The Mediterranean Dish | https://www.themediterraneandish.com/chicken-saltimbocca
+ok  Well Plated (serves 4 to 6) uses 8 cutlets, 8 prosciutto slices, 8 sage leaves, 2 tbsp oil, 3 tbsp butter, 2 to 3 minutes a side; The Mediterranean Dish (serves 4) uses 680 g chicken, 3 tbsp oil, 2 tbsp butter, 3 minutes a side. Ours (2 breasts in 4 cutlets, 8 prosciutto, 8 sage, 2 tbsp oil, 3 tbsp butter, 74°C) agrees.
+fix Dry white wine 1/2 cup removed, Chicken broth 1/2 cup -> 1 cup plus 1 tsp lemon juice in the sauce (timer 4 -> 6 minutes): both sources deglaze with wine, and Well Plated allows extra broth in its place; ours may not use alcohol
+# chicken-satay-noodles
+src RecipeTin Eats | https://www.recipetineats.com/satay-chicken-noodle-salad/
+src Skinnytaste | https://www.skinnytaste.com/asian-peanut-noodles-with-chicken
+ok  RecipeTin Eats (serves 3 to 4) uses 350 g chicken, 300 g noodles, 1/4 cup peanut butter, 2 tbsp soy, 6 tbsp coconut milk, 2 tbsp lime juice; Skinnytaste (serves 6) uses 450 g chicken, 225 g rice noodles, 5 tbsp peanut butter, 2 tbsp soy, 1 cup broth. Ours (500 g chicken, 300 g noodles, 1/3 cup peanut butter, 3 tbsp soy, 1/2 cup coconut milk) scales in line with RecipeTin Eats.
+ok  Both stir-fry the chicken 2 to 3 minutes, then toss with noodles and sauce; ours states 74°C.
+# chicken-satay-with-peanut-sauce
+src RecipeTin Eats | https://www.recipetineats.com/thai-chicken-satay/
+src Damn Delicious | https://damndelicious.net/2019/06/07/chicken-satay-with-peanut-sauce/
+ok  RecipeTin Eats uses 600 g thighs, 1/4 cup coconut milk and 1 tbsp curry powder in the marinade, a sauce of 3/4 cup peanut butter, 2 tbsp curry paste, 1/4 cup sugar, 2 tbsp vinegar; Damn Delicious (serves 6) uses 900 g thighs, 1/4 cup coconut milk, 2 1/2 tsp curry powder, grills 12 to 15 minutes to 74°C (165°F). Ours (700 g thighs, 1/3 cup coconut milk, 2 tsp curry powder, 1/2 cup peanut butter, 1 tbsp curry paste) is in range and states 74°C.
+# chicken-sausage-and-quinoa-bowls
+src Gimme Delicious | https://gimmedelicious.com/roasted-sausage-veggies-and-quinoa-meal-prep/
+src Food Lovin Family | https://www.foodlovinfamily.com/chicken-sausage-meal-prep-bowls/
+ok  Gimme Delicious (5 servings) uses 450 g sausage, 1 cup quinoa to 2 cups water, roasts at 200°C (400°F) for 20 minutes, keeps 4 days; Food Lovin Family (serves 4) uses 340 g sausage, 3 cups cooked quinoa, 200°C for 25 minutes, lemon dressing. Ours (6 sausages, 1 1/2 cups quinoa to 3 cups water, 220°C for 25 minutes, lemon dressing, keeps 4 days) agrees.
+# chicken-shawarma-prep-bowls
+src Damn Delicious | https://damndelicious.net/2017/09/04/chicken-shawarma-meal-prep/
+src The Girl on Bloor | https://thegirlonbloor.com/chicken-shawarma-meal-prep-bowls/
+ok  Damn Delicious (serves 4) uses 680 g thighs, 1/4 cup oil, 1 lemon, 2 tsp cumin, 2 tsp chili powder, 1 cup rice, cucumber and tomato; The Girl on Bloor (serves 4) uses 450 g thighs, 2 tbsp oil, 4 garlic cloves, 1/2 tsp each of six spices, oven at 200°C (400°F), keeps 3 to 4 days. Ours (1 kg thighs, 3 tbsp oil, 4 garlic, 6 tsp of spices, 220°C, keeps 4 days) matches per kilogram.
+ok  Both cook the chicken through and slice it; ours states 74°C.
+# chicken-shawarma-wraps-with-garlic-sauce
+src Not Quite Nigella | https://www.notquitenigella.com/2026/02/04/chicken-shawarma/
+src Simple Home Edit | https://simplehomeedit.com/recipe/chicken-shawarma-with-garlic-yoghurt-sauce/
+ok  Simple Home Edit (serves 4) uses 500 g thighs, 3 tbsp oil, 2 tbsp lemon juice, about 7 tsp spices, garlic sauce of 1 cup yogurt with 2 tbsp toum; Not Quite Nigella (4 wraps) uses 900 g thighs, about 5 tbsp spices, garlic toum on the pita. Ours (700 g, 2 tbsp spice blend, 3 tbsp oil, 5 garlic cloves, yogurt and mayo garlic sauce) agrees.
+fix Cook step 15 -> 25 minutes: roast at 230°C (450°F) for 25 to 30 minutes or grill 5 to 6 minutes a side: Simple Home Edit roasts thighs 25 to 30 minutes at 240°C and Not Quite Nigella 30 to 40 minutes at 220°C, ours said 15
+# chicken-souvlaki-plate-with-lemon-potatoes
+src RecipeTin Eats | https://www.recipetineats.com/chicken-souvlaki-tzatziki/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/souvlaki.html
+src RecipeTin Eats (potatoes) | https://www.recipetineats.com/greek-lemon-potatoes/
+ok  RecipeTin Eats (serves 4) uses 750 g chicken, 2 tbsp oil, 1/4 cup lemon juice, 3 garlic cloves, 2 tbsp oregano, 3 minutes a side; Once Upon a Chef (serves 4 to 6) uses 900 g chicken, 6 tbsp oil, 4 garlic cloves, 5 to 7 minutes total, tzatziki of 1 1/2 cups yogurt and 1 cucumber. Ours (700 g, 2 tbsp oil, 1 lemon, 2 garlic, 10 minutes) agrees.
+ok  RecipeTin Eats lemon potatoes (1.2 kg) use 1/2 cup oil, 1 1/2 cups stock, 1/3 cup lemon juice, 200°C for 50 minutes or more. Ours (900 g, 3 tbsp oil, 1/2 cup broth, 1 lemon, 220°C for 45 minutes until the liquid is absorbed) is lighter on liquid but works.
+fix Grill step: "cooked through" -> "74°C (165°F) inside": neither source gives a temperature and ours had none
+# chicken-supreme-with-mushroom-cream
+src Girl Gone Gourmet | https://www.girlgonegourmet.com/chicken-and-mushroom-supreme/
+src Natasha's Kitchen | https://natashaskitchen.com/chicken-with-mushroom-white-wine-cream-sauce/comment-page-1
+ok  Girl Gone Gourmet (serves 4) uses 2 breasts, 1/4 cup cream and 1 cup veloute, chicken to 74°C (165°F); Natasha's Kitchen (serves 6) uses 4 breasts, 1/4 cup wine, 1/4 cup broth, 1 cup cream, 4 cups mushrooms. Ours (4 supremes, 300 g mushrooms, 180 ml cream, 200°C roast to 74°C) is in range.
+fix Dry white wine 1/2 cup removed, Chicken broth 1/2 cup -> 1 cup plus 1 tsp white wine vinegar: Natasha's Kitchen deglazes with wine and broth, ours may not use alcohol
+# chicken-tagine-with-olives-and-lemon
+src Food Network (Tyler Florence) | https://foodnetwork.com/recipes/tyler-florence/chicken-tagine-with-green-olives-and-preserved-lemon-recipe-1953250.amp
+src Alexandra Cooks | https://alexandracooks.com/2014/03/12/chicken-with-preserved-lemons-green-olives/
+ok  Tyler Florence (serves 4 to 6) uses 10 chicken pieces, 1 onion, 4 garlic cloves, 1 tsp ginger, saffron, 1 cup stock, 1/2 cup olives, 1 preserved lemon, braises 30 to 35 minutes; Alexandra Cooks (serves 2) uses 4 bone-in pieces, 1/4 to 1/2 cup water, a handful of olives, 30 to 40 minutes. Ours (8 bone-in thighs, 2 onions, 1 cup broth, 3/4 cup olives, 35 minutes) agrees, with no alcohol in either source.
+# chicken-tamale-pie
+src How Sweet Eats | https://www.howsweeteats.com/2017/10/chicken-tamale-pie/print/
+src Jo Cooks | https://www.jocooks.com/?p=12014
+ok  How Sweet Eats (serves 6) uses 1 cup flour, 1 cup cornmeal, 1 tbsp baking powder, 3/4 cup milk, 1 egg, 1/2 cup butter, 1 1/2 cups chicken, 425°F bake of 25 to 30 minutes; Jo Cooks (serves 8) uses 1/2 cup cornmeal, 1 tbsp baking powder, 1 egg, 4 tbsp butter, 2 cups chicken, 200°C (400°F) for 20 to 25 plus 15 minutes. Ours (1 1/2 cups cornmeal and masa, 2 tsp baking powder, 1 cup milk, 1 egg, 3 tbsp butter, 500 g chicken, 200°C for 30 minutes until set) is in range.
+# chicken-thighs-with-pesto-cream
+src Le Creme de la Crumb | https://lecremedelacrumb.com/creamy-pesto-parmesan-chicken/comment-page-1/
+src Chelsea's Messy Apron | https://www.chelseasmessyapron.com/creamy-pesto-chicken/
+ok  Le Creme de la Crumb (serves 4) uses 1/3 cup pesto, 1/3 cup broth, 1/3 cup cream, 1/4 cup parmesan; Chelsea's Messy Apron (serves 4) uses 1/3 cup pesto, 3/4 cup broth, 3/4 cup cream, 1/4 cup parmesan. Ours (1/4 cup pesto, 1/4 cup broth, 1/2 cup cream, 30 g parmesan, 8 thighs) agrees.
+fix Chicken step: "cooked through" -> "74°C (165°F) inside": neither source gives a temperature and ours had none
+# chicken-tikka-cauliflower-bowls
+src RecipeTin Eats | https://www.recipetineats.com/chicken-tikka-masala/comment-page-3/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/chicken-tikka-masala.html
+ok  RecipeTin Eats (serves 4 to 5) uses 600 g thighs, 1/2 cup yogurt, 400 ml passata, 100 ml cream, 80 g butter, sears the chicken then simmers it in the sauce; Once Upon a Chef (serves 4 to 6) uses 900 g chicken, 1/2 cup yogurt, 14 oz tomatoes, 1 1/4 cups cream, broils 7 to 8 minutes. Ours (700 g, 1/2 cup yogurt, 1 cup tomato purée, 1/2 cup cream, 2 tbsp butter) is in range.
+ok  Both finish the chicken in the sauce until fully cooked; ours states 74°C. The cauliflower is riced in ours instead of rice, which is the stated twist of the dish.
+# chicken-tikka-wraps
+src Hint of Healthy | https://www.hintofhealthy.com/chicken-tikka-wraps/
+src Great British Chefs | https://greatbritishchefs.com/recipes/chicken-tikka-wraps-recipe
+ok  Hint of Healthy (serves 4) uses 2 breasts, 3 tbsp yogurt and 3 tsp tikka powder, 230°C for 5 to 8 minutes; Great British Chefs (serves 4) uses 4 breasts, 160 g yogurt and 1/2 cucumber for the raita, 200°C for 10 to 15 minutes. Ours (500 g thighs, 1/4 cup yogurt, 3 tbsp tikka paste, 1 cup yogurt for raita) agrees.
+fix Cook step: "cooked through" -> "74°C (165°F) inside": Hint of Healthy gives 165°F; ours gave no temperature
+# chicken-tortilla-soup
+src Well Plated | https://www.wellplated.com/chicken-tortilla-soup/
+src Taste of Home | https://www.tasteofhome.com/recipes/chicken-tortilla-soup
+ok  Well Plated (serves 6) uses 570 g chicken breasts, 4 cups broth, a 28 oz can of tomatoes, 1 can beans, simmers 15 minutes, bakes tortilla strips at 190°C (375°F) for 8 to 10 minutes; Taste of Home (serves 8) uses 5 cups broth, 2 cans tomatoes, shredded chicken, simmers 10 minutes. Ours (500 g chicken, 1.5 L broth, 796 ml tomatoes, beans, corn, 200°C strips for 8 minutes, 74°C) is in range, a little brothier.
+# chicken-vermicelli-bowls-bun-ga
+src RecipeTin Eats | https://www.recipetineats.com/vietnamese-chicken-noodle-bowl/
+src Feasting at Home | https://www.feastingathome.com/vietnamese-vermicelli-bowl
+ok  RecipeTin Eats (serves 4) uses 600 to 800 g thighs, 1 lemongrass stalk, 2 garlic, 2 tbsp fish sauce, 2 tbsp brown sugar, 200 g vermicelli, nuoc cham of 1/4 cup fish sauce with 1/2 cup water; Feasting at Home (serves 4) uses 450 to 570 g chicken, 3 lemongrass stalks, 8 oz noodles, 1 tbsp fish sauce in the dressing. Ours (600 g, 1 lemongrass, 3 tbsp fish sauce in total, 250 g noodles, 1/3 cup water) agrees.
+fix Grill step: "cooked through" -> "74°C (165°F) inside": neither source gives a temperature and ours had none
+# chicken-waldorf-salad
+src Choose MyPlate | https://choosemyplate.gov/recipes/myplate-cnpp/chicken-waldorf-salad
+src Easy Chicken Recipes | https://easychickenrecipes.com/waldorf-chicken-salad/
+ok  Easy Chicken Recipes (serves 4) uses 2 cups chicken, 2 apples, 3 celery ribs, 1 cup grapes, 2/3 cup walnuts, 1/2 cup mayo plus 1/2 cup Greek yogurt, 2 tbsp lemon juice; Choose MyPlate uses 3 cups chicken, 1 apple, 1 cup grapes, 1 cup celery, 1/2 cup walnuts, 1/3 cup mayo plus 1/3 cup yogurt, 2 tsp lemon juice. Ours (400 g cooked chicken, 2 apples, 2 celery, 1 cup grapes, 1/2 cup walnuts, 1/3 cup yogurt plus 1/4 cup mayo, 1/2 lemon) is in range.
+# chicken-with-creamy-garlic-mushrooms
+src Budget Bytes | https://www.budgetbytes.com/creamy-garlic-mushroom-chicken/
+src Cafe Delites | https://cafedelites.com/chicken-thighs
+ok  Budget Bytes (serves 4) uses 4 thighs, 225 g mushrooms, 1/2 cup broth, 1 cup half-and-half, 1/4 cup parmesan, 165°F; Cafe Delites (serves 6) uses 700 g thighs, 250 g mushrooms, 4 garlic cloves, 1 1/2 cups cream, 1/2 cup parmesan, 74°C (165°F). Ours (8 thighs, 300 g mushrooms, 5 garlic, 1/2 cup broth, 180 ml cream, 30 g parmesan) is in range, a little lighter on cream.
+fix Chicken step: "cooked through" -> "74°C (165°F) inside": both sources give 165°F; ours gave no temperature
+# chicken-yakisoba
+src Budget Bytes | https://www.budgetbytes.com/chicken-yakisoba/
+src Just One Cookbook | https://www.justonecookbook.com/chicken-yakisoba
+ok  Budget Bytes (serves 6) uses 340 g chicken, 2 ramen packs, 1/2 head cabbage, 1/4 cup soy, 1/4 cup Worcestershire, 2 tbsp ketchup, 1 tbsp sugar; Just One Cookbook (single serving) uses 140 g thigh, 2 cabbage leaves, 1/4 onion, 1 carrot piece. Ours (400 g thighs, 4 noodle packs, 3 cups cabbage, 3 tbsp Worcestershire, 2 tbsp soy, 1 tbsp ketchup, 1 tbsp oyster sauce) is in range; stir-fry order matches both and ours states 74°C.
+# chickpea-fajitas
+src Live Eat Learn | https://www.liveeatlearn.com/chickpea-fajitas/
+src Little Sunny Kitchen | https://littlesunnykitchen.com/chickpea-fajitas/
+ok  Live Eat Learn (serves 4) uses 2 cans chickpeas, 2 peppers plus mushrooms and zucchini, 1/4 cup oil, 1 tbsp chili powder, 1 tsp each cumin and smoked paprika, 200°C (400°F) for 20 to 25 minutes; Little Sunny Kitchen (serves 4) uses 1 can chickpeas, 4 peppers, 2 tbsp oil, 3 tbsp seasoning, 180°C for 15 minutes. Ours (2 cans, 3 peppers, 3 tbsp oil, 2 tsp chili powder, 1 tsp each cumin and paprika, 220°C for 25 minutes) is in range.
+# chickpea-noodle-soup
+src Simple Veganista | https://simple-veganista.com/chickpea-noodle-soup/
+src Minimalist Baker | https://minimalistbaker.com/1-pot-chickpea-noodle-soup/
+ok  Minimalist Baker (4 bowls) uses 1 can chickpeas, 5 carrots, 4 celery, 7 to 8 cups broth, 225 g pasta; Simple Veganista (4 generous servings) uses 2 cans, 3 carrots, 3 celery, 10 to 12 cups liquid, 340 to 450 g pasta. Ours had 1 can, 2 carrots, 2 celery, 2 L broth and 150 g pasta for 6, about half of what either source makes for 4.
+fix Chickpeas 1 can -> 2 cans, carrots 2 -> 3, celery 2 -> 3, broth 2 l -> 2.5 l, spaghetti 150 g -> 225 g: scaled to a real 6 servings, since both sources put about 1 can, 7 to 8 cups broth and 225 g pasta into 4 bowls
+# chickpea-pot-pie
+src Food With Feeling | https://foodwithfeeling.com/chickpea-puff-pastry-pot-pie/
+src From My Bowl | https://frommybowl.com/vegan-chickpea-pot-pie/comment-page-2/
+ok  Food With Feeling (serves 6) uses 2 cans chickpeas, 2 cups mixed vegetables, 1/3 cup butter, 1/3 cup flour, 1 1/2 cups broth plus 1/2 cup plant milk, 1 sheet puff pastry, 220°C (425°F) for 25 minutes; From My Bowl (serves 8) uses 1 1/2 cups chickpeas, 2 cups plant milk, 2 tbsp nutritional yeast, 2 tbsp chickpea flour, 220°C for 25 minutes. Ours (2 cans, mushrooms and vegetables, 1/4 cup butter and flour, 3 cups liquid, 2 tbsp nutritional yeast, 200°C for 30 minutes) is in range.
+# chickpea-salad-sandwiches
+src Rainbow Plant Life | https://rainbowplantlife.com/chickpea-salad-sandwich/
+src Taste of Home | https://www.tasteofhome.com/recipes/dilly-chickpea-salad-sandwiches/
+ok  Rainbow Plant Life (5 to 6 sandwiches) uses 2 cans chickpeas, 1/3 to 1/2 cup vegan mayo, 1 tsp Dijon, 1 lemon, pickles, celery, red onion, dill, keeps 5 to 6 days; Taste of Home (serves 6) uses 1 can, 1/2 cup vegan mayo, 3 tbsp mustard, 2 tbsp dill. Ours (1 can, 3 tbsp mayo, 1 tsp Dijon, 1/2 lemon, 8 slices of bread, keeps 4 days) is in range per can, slightly lighter on mayo.

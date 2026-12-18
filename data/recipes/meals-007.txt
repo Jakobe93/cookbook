@@ -53,7 +53,7 @@ Olive oil | 6 tbsp | S
 Salt | taste | S
 - Potatoes | 45 | Heat the oven to 220°C (425°F). Toss potato wedges with 3 tbsp oil, the juice of one lemon, the broth, 2 garlic cloves, 1 tsp oregano and salt. Roast, turning once, until golden and the liquid is absorbed.
 - Marinate | 20 | Toss the cubed chicken with 2 tbsp oil, the juice of one lemon, 2 garlic cloves, 2 tsp oregano and salt. 20 minutes works; 2 hours or more in the fridge (up to a day) gives the best flavour.
-- Grill | 10 | Thread onto skewers and grill or broil until charred and cooked through.
+- Grill | 10 | Thread onto skewers and grill or broil until charred and 74°C (165°F) inside.
 - Plate | | Mix the yogurt with grated cucumber and the last garlic clove. Serve the skewers with the potatoes, tzatziki and a Greek salad of tomato, onion, feta, oil and lemon.
 
 # tonkotsu-style-pork-ramen | 4 | Medium
@@ -341,7 +341,7 @@ Vegetable oil for frying | 1 l | S
 Salt | taste | S
 - Marinate | 15 | Cut the chicken into strips and toss with the garlic, ginger, spices, half the lemon juice and salt. 15 minutes works; 2 hours or more in the fridge (up to a day) gives the best flavour.
 - Batter | | Stir in the chickpea and rice flours with just enough water to make a thick coating batter.
-- Fry | 10 | Fry in batches at 180°C (350°F) until crisp, golden and cooked through.
+- Fry | 10 | Fry in batches at 180°C (350°F) until crisp, golden and cooked through, 74°C (165°F) inside.
 - Chutney | | Blend the mint, cilantro, chili, yogurt, the rest of the lemon juice and salt until smooth. Serve with the pakora.
 
 # fluffy-buttermilk-pancakes | 4 | Easy
