@@ -1,0 +1,221 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# arugula-salad-with-lemon-and-parmesan
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/arugula-salad-with-shaved-parmesan-lemon-olive-oil.html
+src Food Network (Ina Garten) | https://www.foodnetwork.com/recipes/ina-garten/arugula-with-parmesan-recipe-1944150
+ok  Once Upon a Chef: 5 oz arugula, 1 tbsp lemon, 3 tbsp oil, 50 g parmesan for 4. Ina Garten: 8 oz arugula, 1/4 cup lemon, 1/2 cup oil, 4 oz parmesan for 6. Ours (6 cups, 2 tbsp lemon, 3 tbsp oil, 50 g) sits between them.
+
+# asian-sesame-slaw
+src Just One Cookbook | https://www.justonecookbook.com/recipes/asian-coleslaw/
+src foodiecrush | https://www.foodiecrush.com/asian-slaw/
+ok  Just One Cookbook: 1 head cabbage, 1/2 cup vinegar, 2 tbsp sesame oil, 30 min chill. foodiecrush: 4 cups napa for 4, 2 tbsp rice vinegar, 3 tbsp sesame oil, 3 tbsp seeds. Ours (6 cups cabbage for 6, 3 tbsp vinegar, 3 tbsp total oil, 1 tbsp seeds) is within range.
+
+# baked-potatoes-with-sour-cream-and-chives
+src Food Network (Nigella Lawson) | https://www.foodnetwork.com/recipes/baked-potatoes-with-chive-sour-cream-recipe-2014211
+src Baked by Bree | https://bakedbree.com/baked-potatoes-with-garlic-herb-sour-cream
+ok  Nigella: 4 potatoes, 400°F for 1 hr 15 min, 1 1/4 cups sour cream. Baked by Bree: 5 large russets, 375°F for 75-90 min, 1 cup sour cream, rubbed with oil and salt. Ours (425°F, 60 min, 1/2 cup sour cream, 2 tbsp butter) fits for 4 russets at the higher oven temperature.
+
+# beet-and-arugula-salad
+src Food Network (Giada De Laurentiis) | https://www.foodnetwork.com/recipes/giada-de-laurentiis/beet-and-goat-cheese-arugula-salad-recipe-1944138?ic1=obinsite
+src Love & Lemons | https://www.loveandlemons.com/beet-salad/
+ok  Giada: 6 medium beets, 6 cups arugula, 1/4 cup balsamic, 1/3 cup oil, 3 oz goat cheese for 4. Love & Lemons: 4-5 medium beets, 1/4 cup walnuts, 2 oz goat cheese for 4. Our dressing, arugula, cheese and walnuts agree.
+fix Roasted beets 3 -> Beets, medium 4: Giada uses 6 and Love & Lemons 4-5 medium beets for 4 servings
+fix Added a Roast step (foil, 200°C (400°F), 55 min): Love & Lemons roasts the beets 35-60 min at 400°F in foil and ours never said how the beets get cooked
+
+# blistered-shishito-peppers
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/blistered-shishito-peppers.html
+src Love & Lemons | https://www.loveandlemons.com/shishito-peppers-recipe/
+ok  Once Upon a Chef: 1/2 lb for 4, 1 tbsp oil, flaky salt. Love & Lemons: 8 oz. Ours (225 g, 1 tbsp oil, 1/2 tsp flaky salt) agrees.
+fix Blister timer 5 -> 7 min: both sources cook 6-8 min on the stovetop
+
+# bombay-potatoes
+src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/bombay-potatoes
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/bombay-potatoes
+ok  Indian Healthy Recipes: 500 g potatoes for 3, 2-3 tbsp oil, 1/2 tsp each cumin and mustard seed, 1 onion, tomatoes. Chili Pepper Madness: 1.5 lb for 4, 2 tbsp oil, 1 tsp each seeds, 1 tsp turmeric, 1 tsp garam masala. Ours (680 g, 3 tbsp oil, 1 tsp seeds, par-boil then fry) matches.
+
+# braised-chickpeas-with-tomato
+src Rainbow Plant Life | https://rainbowplantlife.com/tomato-fennel-braised-chickpeas/
+src Waitrose | https://www.waitrose.com/home/recipes/recipe_directory/b/braised-tomatoeschickpeasandspinach.html
+ok  Rainbow Plant Life: 2 cans chickpeas, 1 1/2 cups broth, 3-5 tbsp oil, 4 garlic cloves, smoked paprika, lemon at the end, 4 servings. Waitrose: 1 can chickpeas, 500 g tomatoes, 150 g spinach, 2 tbsp oil, 20 min simmer. Ours (2 cans, 1 1/2 cups crushed tomatoes, 2 cups spinach, 2 tbsp oil, 15 min) is within range. Their wine is not used in ours.
+
+# braised-red-cabbage
+src Food Network (Marisol von Appen) | https://www.foodnetwork.com/recipes/braised-red-cabbage-with-apples-recipe-1938070.amp
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/8139-braised-red-cabbage
+fix Apple 1 -> 2: Food Network uses 3 apples for 6, ATK 1 for 4 (about 1 1/2 for 6)
+fix Braise timer 45 -> 60 min: ATK simmers 45 min covered plus 25-30 uncovered, Food Network 1 1/2-2 hours; 45 min was too short for very tender cabbage
+ok  Vinegar 1/4 cup, sugar 2 tbsp and a 3 lb-size cabbage for 6 agree with Food Network (2/3 cup vinegar, 2 tbsp sugar) and ATK (1 1/2 tbsp sugar for 4).
+
+# brioche-buns
+src Preppy Kitchen | https://preppykitchen.com/brioche-buns/
+src The Country Cook | https://www.thecountrycook.net/homemade-brioche-buns/
+ok  Preppy Kitchen: 8 buns, about 390 g flour, 2 1/4 tsp yeast, 2 tbsp sugar, 3/4 cup milk, 2 eggs, 4 tbsp butter, 400°F for 12-15 min. Country Cook: 3 1/4 cups flour, 3 eggs, 8 tbsp butter, 375°F for 16-18 min. Ours (3 1/2 cups flour, 2 eggs, 1/4 cup butter, 190°C (375°F), 16 min) agrees.
+
+# broccoli-bacon-salad
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/creamy-broccoli-salad-with-bacon-cheddar-almonds.html
+src The Kitchn | https://www.thekitchn.com/broccoli-bacon-salad-recipe-23572660
+ok  Once Upon a Chef: 9 cups broccoli, 1 cup mayo, 2 tbsp vinegar, 3 tbsp sugar, 6 slices bacon for 6-8. The Kitchn: 6 cups broccoli, 1/2 cup mayo plus 1/2 cup yogurt, 3 tbsp vinegar, 2 tbsp sugar. Ours dressing ratios are in range.
+fix Bacon: added a Bacon step (cook until crisp, at least 71°C (160°F)) and ingredient now "Bacon slices": both sources cook the bacon and ours said "cooked" with no step
+
+# brown-rice-pilaf
+src Taste of Home | https://www.tasteofhome.com/recipes/brown-rice-pilaf/
+src Food Network (Geoffrey Zakarian) | https://www.foodnetwork.com/recipes/geoffrey-zakarian/classic-brown-rice-pilaf-19590066.amp
+ok  Taste of Home: 2 1/2 cups liquid per 1 1/4 cups rice, 35-40 min. Zakarian: 1 cup rice for 4, 2 1/2-3 cups stock, 45 min, 10 min rest. Our 45 min simmer and 10 min rest agree.
+fix Rice 1 1/2 cup -> 1 cup and broth 3 cup -> 2 1/2 cup: Zakarian uses 1 cup rice for 4 and Taste of Home 1 1/4 cups for 6, so 1 1/2 cups was too much for 4
+
+# bulgur-pilaf
+src Live Eat Learn | https://www.liveeatlearn.com/bulgur-pilaf/
+src Foolproof Living | https://foolproofliving.com/moms-bulgur-pilaf
+ok  Foolproof Living: 1 cup coarse bulgur to 2 cups liquid, 10-12 min simmer, 10 min rest. Live Eat Learn: 1 1/2 cups bulgur to 2 1/2 cups water, 15-20 min. Ours (1 cup to 2 cups, 15 min, 10 min rest) agrees.
+fix Tomato paste 1 tbsp -> 2 tbsp: both sources use 2 tbsp per cup of bulgur
+
+# buttered-peas-with-mint
+src Food Network (Nancy Fuller) | https://www.foodnetwork.com/recipes/nancy-fuller/butter-mint-peas-2426827
+src Williams Sonoma | https://www.williams-sonoma.com/m/recipe/english-peas-and-fresh-mint.html
+ok  Nancy Fuller: 2 lb frozen peas, 6 tbsp butter, 1 shallot, 2 tbsp mint for 8, peas cooked about 4 min. Williams Sonoma: 3 tbsp butter, 2 tsp mint for 4, 3-4 min. Ours (3 cups peas, 2 tbsp butter, 4 min) agrees.
+
+# caesar-salad
+src Jessica Gavin | https://www.jessicagavin.com/classic-caesar-salad/
+src The Mediterranean Dish | https://www.themediterraneandish.com/caesar-salad/
+ok  Jessica Gavin: 1/2 cup oil, 2 tbsp lemon, 1 tsp mustard, 3 tbsp parmesan for 4. Mediterranean Dish: 1/3 cup oil, 2 tbsp lemon, 375°F croutons 15-20 min for 8. Our oil, lemon, anchovy and crouton amounts agree.
+fix Egg yolk 1 -> Mayonnaise 2 tbsp: both sources whisk in a raw yolk, which we cannot use; Jessica Gavin offers mayonnaise as the substitute
+
+# caprese-salad
+src Love & Lemons | https://www.loveandlemons.com/CAPRESE-SALAD/
+src RecipeTin Eats | https://www.recipetineats.com/caprese-salad/
+ok  Love & Lemons: 3-4 tomatoes, 8 oz mozzarella for 4-6. RecipeTin Eats: 500 g tomatoes, 220 g mozzarella, 1/2 cup basil, 2.5 tbsp oil for 6. Ours (3 tomatoes, 250 g, 1/2 cup basil, 3 tbsp oil) agrees.
+
+# cauliflower-mash
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/mashed-cauliflower.html/comment-page-13
+src Cookie and Kate | https://cookieandkate.com/mashed-cauliflower-recipe/
+ok  Once Upon a Chef: 2 lb cauliflower, 3 tbsp butter, 20 min cook for 4. Cookie and Kate: 2 lb, 2 tbsp butter, 4 oz cream cheese, steam 11-13 min. Ours (1 head, 2 tbsp butter, 2 tbsp cream cheese, 2 tbsp parmesan, steam 12 min) is in range.
+
+# charred-broccolini-with-lemon
+src Leite's Culinaria | https://leitesculinaria.com/275070/recipes-skillet-charred-broccolini.html
+src Food Network (Mary McCartney) | https://www.foodnetwork.com/recipes/lemon-garlic-broccolini-9842934.amp
+ok  Leite's: 10-12 oz for 2, 3 tbsp oil, 4 cloves garlic, lemon at end. McCartney: 8 oz, 1 tbsp oil, 1 garlic clove, lemon. Ours (2 bunches for 4, 2 tbsp oil, 2 cloves, 1 lemon) agrees.
+fix Char step: added 2 tbsp water, cover and steam 2 min before charring, timer 6 -> 8: both sources steam covered so the stems cook through
+
+# charro-beans
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/charro-beans/
+src Isabel Eats | https://www.isabeleats.com/charro-beans
+ok  Chili Pepper Madness (canned option): three 15 oz cans for 8, 1/2-1 cup broth, 1 tsp cumin, 3 slices bacon, simmer about 10 min. Isabel Eats: 8 oz bacon, 3 tomatoes, 1/2 tsp cumin, 4 cups bean liquid for 8. Ours (two 540 ml cans for 6, 1 cup broth, 20 min) agrees.
+fix Bacon step now says cook until crisp and cooked through (at least 71°C (160°F)): pork step needed a temperature
+
+# cheddar-bay-style-biscuits
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/cheddar-bay-biscuits.html
+src The Recipe Rebel | https://www.thereciperebel.com/cheddar-bay-biscuits/
+fix Buttermilk 3/4 cup -> 1 cup: both sources use 1 cup for 2 cups flour and 1/2 cup butter; 3/4 cup would give a dry dough
+ok  Once Upon a Chef: 425°F, 17-20 min, 1 cup cheese. Recipe Rebel: 12 biscuits, 1 tbsp baking powder, 400°F, 10-15 min, about 150 g cheese. Ours (450°F, 12 min, 1 tbsp baking powder, 150 g cheese) agrees.
+
+# cheesy-garlic-pull-apart-bread
+src Food Network (Kardea Brown) | https://www.foodnetwork.com/recipes/cheesy-pull-apart-garlic-bread-12821425.amp
+src Little Spoon Farm | https://littlespoonfarm.com/pull-apart-garlic-cheese-bread-recipe
+ok  Kardea Brown: 350°F, 4 tbsp butter, 5 cloves garlic, 4 oz mozzarella. Little Spoon Farm: 375°F, 8 tbsp butter, 2 cups mozzarella, 1/2 cup parmesan. Ours (175°C (350°F), 1/2 cup butter, 200 g mozzarella, 30 g parmesan) agrees.
+fix Bake 25 -> 40 min (foil 15 -> 30 min, then 10 uncovered): both sources bake 30 min in foil then 8-10 min uncovered
+
+# chimichurri
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/chimichurri-sauce.html
+src Cookie and Kate | https://cookieandkate.com/chimichurri-recipe/
+ok  Cookie and Kate: 1 cup parsley, 4 cloves garlic, 1/2 cup oil, 1/4 cup red wine vinegar, 1/2 tsp flakes; keeps 3-4 days in the fridge. Once Upon a Chef keeps it 3 days. Ours matches and keeps 3 days in the fridge.
+fix Salt 1 tsp -> 1/2 tsp: both sources use 1/2 tsp for about the same amount of oil and herbs
+
+# cilantro-lime-rice
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/cilantro-lime-rice.html
+src Budget Bytes | https://www.budgetbytes.com/cilantro-lime-rice/
+ok  Once Upon a Chef: 1 1/2 cups rice, 2 1/2 cups water, 1 tsp salt, 10-15 min for 4. Budget Bytes: 2 cups rice to 3 cups broth, 15 min, 5 min rest, 6 servings. Ours (1 1/2 cups rice, 2 1/4 cups water, 18 min, 5 min rest) agrees.
+
+# classic-stuffing
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/classic-stuffing-3364173.amp
+src Culinary Hill | https://www.culinaryhill.com/classic-oven-baked-bread-stuffing/
+ok  Food Network Kitchen: 16 cups bread, 1 stick butter, 3 cups broth, 2 eggs, 375°F, 30 min covered plus 25-30 uncovered for 8-10. Culinary Hill: 1 lb bread, 2 cups broth, 3 eggs, 400°F, 25 min covered plus 15-20. Ours bread, butter, broth and egg amounts agree.
+fix Bake step now gives 190°C (375°F) and a 74°C (165°F) centre: the oven temperature was missing and the stuffing contains raw egg
+fix Sage 2 tbsp -> 1 tbsp: Food Network uses 1 tbsp for 16 cups of bread and Culinary Hill 1 tsp for about 1 lb
+
+# classic-tabbouleh
+src By the Forkful | https://www.bytheforkful.com/classic-tabbouleh-salad/
+src Gimme Some Oven | https://www.gimmesomeoven.com/tabbouleh
+ok  By the Forkful: 85 g fine bulgur, 150 g parsley, 15 g mint, 3 tomatoes, 60 ml lemon, 60 ml oil, 15-20 min soak for 6. Gimme Some Oven: 1/2 cup bulgur, 2-3 cups parsley, 1/2 cup mint, 2 tbsp each lemon and oil for 2-3. Ours (1/3 cup bulgur, 3 cups parsley, 1/3 cup each lemon and oil, 15 min soak) agrees.
+
+# coconut-lime-quinoa
+src Eat Yourself Skinny | https://www.eatyourselfskinny.com/coconut-lime-cilantro-quinoa/
+src Unsophisticook | https://unsophisticook.com/coconut-lime-quinoa/
+ok  Eat Yourself Skinny: 1 cup quinoa, 13.5 oz coconut milk, 1/4 cup cilantro, 15-20 min, 5 min rest for 4. Unsophisticook: 1 cup quinoa, 13.5 oz coconut milk plus 1/4 cup water, 15 min on the stovetop. Ours (1 cup quinoa, 1 cup coconut milk, 1 cup water, 15 min, 5 min rest) agrees.
+
+# coconut-rice
+src RecipeTin Eats | https://www.recipetineats.com/fluffy-coconut-rice/
+src Hot Thai Kitchen | https://hot-thai-kitchen.com/coconut-rice
+ok  RecipeTin Eats: 2 cups jasmine rice, 400 ml coconut milk, 1 cup water, 15 min rest. Hot Thai Kitchen: 1 cup rice, 3/4 cup water, 1/2 cup coconut milk, 20 min simmer, 10 min rest. Our liquid ratio (about 1.4 to 1) and rest agree.
+fix Sugar 1 tsp -> 1 1/2 tbsp: RecipeTin Eats uses 5 tsp per 2 cups rice and Hot Thai Kitchen 1 1/2 tbsp per cup, so about 4-7 tsp for 1 1/2 cups
+
+# colcannon
+src Food Network | https://www.foodnetwork.com/recipes/colcannon-recipe-1913556
+src Spend With Pennies | https://www.spendwithpennies.com/colcannon-recipe-cabbage-and-potatoes/
+ok  Food Network: 3 lb potatoes, 1 1/4 cups milk, 1 cup butter, 1 head cabbage for 6. Spend With Pennies: 3 lb, 1/2 cup cream, 1/4 cup plus 3 tbsp butter, 6 cups cabbage for 8. Ours (900 g, 3/4 cup milk, 1/3 cup butter, 3 cups greens) is in range.
+
+# corn-on-the-cob-with-herb-butter
+src Food Network (Nancy Fuller) | https://www.foodnetwork.com/recipes/nancy-fuller/herb-buttered-corn-on-the-cob-2587251
+src Love & Lemons | https://www.loveandlemons.com/?p=59204
+ok  Nancy Fuller herb butter: 1/3 cup butter per ear with garlic, parsley and basil; ours uses 1 tbsp butter per ear with chives, parsley and garlic.
+fix Boil timer 6 -> 4 min: Food Network boils 3-4 min and Love & Lemons 3-5 min, so 6 min overcooks
+
+# cornbread
+src Damn Delicious | https://damndelicious.net/2019/11/12/buttermilk-cornbread/
+src Food Network (Trisha Yearwood) | https://www.foodnetwork.com/recipes/trisha-yearwood/buttermilk-cornbread-3524168
+ok  Damn Delicious: 2 1/2 cups dry, 4 tsp baking powder, 2 cups buttermilk, 1 egg, 6 tbsp butter, 425°F, 25-30 min in a skillet. Trisha Yearwood: 450°F, 20 min in a 9 inch skillet. Ours (2 cups dry, 1 tbsp baking powder, 1 cup buttermilk plus 2 eggs, butter and honey, 200°C (400°F), 22 min) agrees.
+
+# cranberry-sauce
+src Natasha's Kitchen | https://natashaskitchen.com/cranberry-sauce-recipe-with-orange-honey/
+src Crazy for Crust | https://www.crazyforcrust.com/cranberry-sauce
+ok  Natasha's Kitchen: 12 oz cranberries, 2/3 cup honey, 1/4 cup each water and juice, cinnamon stick, 10 min. Crazy for Crust: 12 oz, 1 cup sugar, 1/2 cup each water and juice, 8-12 min. Ours (340 g, 3/4 cup sugar, 1/2 cup water, orange, 10 min) agrees.
+
+# creamed-corn
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/creamed-corn.html
+src A Couple Cooks | https://www.acouplecooks.com/creamed-corn/
+ok  Once Upon a Chef: 6 cups corn, 3/4 cup cream, corn simmered 8-10 min, 2 cups puréed. A Couple Cooks: 3 cups corn, 1/2 cup cream plus 1 cup milk, 1 1/2 tbsp sugar, 6-7 min plus a flour thickener. Ours (4 cups corn, 1/2 cup each cream and milk, about 11 min, partial blend or cornstarch) is in range.
+
+# creamed-spinach
+src Cookie and Kate | https://cookieandkate.com/creamed-spinach-recipe/
+src Well Plated | https://www.wellplated.com/creamed-spinach/
+ok  Cookie and Kate: 16 oz spinach, 2 tbsp butter, 4 oz cream cheese, 1/4 cup parmesan, 4-6 servings. Well Plated: 16 oz, 3 tbsp butter, 2-4 oz cream cheese, 1/2 cup parmesan, 4-6. Ours (450 g, 2 tbsp butter, 115 g cream cheese, 30 g parmesan plus 1/2 cup cream) agrees.
+
+# creamy-coleslaw
+src Love & Lemons | https://www.loveandlemons.com/coleslaw-recipe/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/classic-coleslaw.html
+ok  Love & Lemons: 3/4 cup mayo, 2 tbsp vinegar, 1 tbsp sugar, 1 tbsp mustard, 3/4 tsp celery seed, 8 cups cabbage for 6, chill 1 hour. Once Upon a Chef: 3/4 cup mayo plus 1/4 cup sour cream, 2 tbsp each vinegar and sugar, 7 cups for 6-8. Ours (3/4 cup mayo, 2 tbsp vinegar, 1 tbsp sugar, 6 cups cabbage plus carrots) agrees.
+
+# creamy-cucumber-dill-salad
+src Natasha's Kitchen | https://natashaskitchen.com/creamy-cucumber-salad-recipe/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/creamy-cucumber-salad.html
+ok  Natasha's Kitchen: 1 1/2 lb cucumbers, 1/2 cup sour cream, 1 tbsp dill for 6. Once Upon a Chef: 2 English cucumbers, 1/2 cup sour cream plus 1/4 cup mayo, 2 tbsp vinegar, 3/4 tsp sugar, 30 min salt and drain for 6-8. Ours (2 cucumbers, 1/2 cup sour cream, 1 tbsp vinegar, 1 tsp sugar, 20 min salting) is in range for 4.
+
+# creamy-polenta
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/quick-easy-polenta.html
+src The Mediterranean Dish | https://www.themediterraneandish.com/polenta-recipe
+ok  Mediterranean Dish: 1 cup cornmeal, 4 cups water, 1 tsp salt, 3 tbsp butter, 1/2 cup parmesan, about 45 min. Once Upon a Chef: 1 cup polenta to 4 cups liquid, 4 tbsp butter, 1/2 cup parmesan. Ours (1 cup, 5 cups liquid, 3 tbsp butter, 50 g parmesan, cook until no longer gritty) agrees.
+
+# crispy-hash-browns
+src Budget Bytes | https://www.budgetbytes.com/make-crispy-hash-browns/
+src Food Network | https://www.foodnetwork.com/recipes/crispy-hashbrowns-4649085.amp
+ok  Budget Bytes: 2 large russets (2 lb) for 4, 4 tbsp oil, squeeze dry, medium heat, first side until deep golden. Food Network: frozen shreds, 5 min then 3-5 min. Ours (3 russets, 1/4 cup oil, wrung dry, cooked until deep golden) agrees; the timers are for one large batch.
+
+# crispy-smashed-potatoes
+src Love & Lemons | https://www.loveandlemons.com/crispy-smashed-potatoes
+src The Kitchen Magpie | https://www.thekitchenmagpie.com/rosemary-garlic-smashed-potatoes/
+ok  Love & Lemons: 2 lb potatoes, boil 15-20 min, 425°F, roast 25-35 min. Kitchen Magpie: 2-3 lb, 400°F, 20 min plus 5 with parmesan, 1/4 cup oil. Ours (900 g, boil 18 min, 230°C (450°F), 30 min, 1/4 cup oil) agrees.
+
+# cucumber-raita
+src Veg Recipes of India | https://www.vegrecipesofindia.com/cucumber-raita-recipe/
+src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/cucumber-raita-recipe/
+ok  Both sources use roughly 1 cup cucumber to 1-1 1/2 cups yogurt, 1/2-1 tsp roasted cumin and 1-2 tbsp herbs; our yogurt to cucumber ratio and cumin ratio match.
+fix Yogurt 1 1/2 -> 3 cup, cucumber 1 -> 2, cumin 1/2 -> 1 tsp, mint 2 -> 3 tbsp, cilantro 1 -> 2 tbsp: both sources make about 2 servings from 1-1 1/2 cups yogurt, so 6 servings needed double ours
+
+# cumin-basmati-rice
+src Veg Recipes of India | https://www.vegrecipesofindia.com/jeera-rice-recipe-cumin-rice/
+src Whisk Affair | https://www.whiskaffair.com/jeera-rice-recipe-zeera/
+ok  Veg Recipes of India: soaked rice to 1 1/2-2 cups water per cup, 12-20 min. Whisk Affair: 1 cup to 2 cups water, 30 min soak, 20-25 min, 5 min rest, 4 servings. Ours (2 1/4 cups water for 1 1/2 cups soaked rice, 12 min, 10 min rest) agrees.
+fix Cumin seeds 1 tsp -> 2 tsp and oil 1 -> 2 tbsp: both sources use 2 tsp (or 2 tsp per 1 cup) cumin and 2 tbsp fat per cup of rice
+
+# cumin-black-beans
+src A Couple Cooks | https://www.acouplecooks.com/quick-cuban-black-beans/
+src Skinnytaste | https://www.skinnytaste.com/quick-and-deliciouso-cuban-style-black/
+ok  A Couple Cooks: two 15 oz cans, 1 tsp cumin, 2 tsp oregano, 1/2 cup bean liquid, 25 min total for 4. Skinnytaste: one can, 1/2 cup water, cumin and oregano by the pinch, 15 min simmer. Ours (two 540 ml cans, 1 1/2 tsp cumin, 1/2 cup broth) agrees.
+fix Simmer timer 10 -> 15 min: both sources simmer the beans about 15 min

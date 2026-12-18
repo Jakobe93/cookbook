@@ -91,7 +91,7 @@ Fresh parsley, chopped | 1 tbsp | V
 Garlic, grated | 1 clove | V
 Salt and pepper | taste | S
 - Butter | | Mash the butter with the herbs, garlic, salt and pepper.
-- Boil | 6 | Boil the corn in a big pot of water until tender.
+- Boil | 4 | Boil the corn in a big pot of water until tender.
 - Serve | | Spread the herb butter over the hot corn.
 
 # honey-glazed-carrots-and-parsnips | 4 | Easy
@@ -213,7 +213,7 @@ Salt and pepper | taste | S
 
 # braised-red-cabbage | 6 | Easy
 Red cabbage, shredded | 1 | V
-Apple, grated | 1 | V
+Apple, grated | 2 | V
 Onion, sliced | 1 | V
 Apple cider vinegar | 1/4 cup | P
 Brown sugar | 2 tbsp | P
@@ -222,7 +222,7 @@ Bay leaf | 1 | P
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Soften | 5 | Cook the onion in the oil until soft.
-- Braise | 45 | Add the cabbage, apple, vinegar, sugar, cloves, bay leaf, salt and 1/2 cup water. Cover and simmer gently, stirring now and then, until very tender.
+- Braise | 60 | Add the cabbage, apple, vinegar, sugar, cloves, bay leaf, salt and 1/2 cup water. Cover and simmer gently, stirring now and then, until very tender.
 - Finish | | Uncover and cook off any extra liquid. Taste for sweet-sour balance.
 
 # stir-fried-mixed-vegetables | 4 | Easy
@@ -455,10 +455,10 @@ Salt | 1/2 tsp | S
 
 # cumin-basmati-rice | 4 | Easy
 Basmati rice | 1 1/2 cup | P
-Cumin seeds | 1 tsp | P
+Cumin seeds | 2 tsp | P
 Bay leaf | 1 | P
 Green cardamom pods | 3 | P
-Vegetable oil | 1 tbsp | S
+Vegetable oil | 2 tbsp | S
 Water | 2 1/4 cup | S
 Salt | 1 tsp | S
 - Soak | 20 | Rinse the rice well and soak. Drain.
@@ -482,7 +482,7 @@ Salt | 1 tsp | S
 Jasmine rice | 1 1/2 cup | P
 Coconut milk (400 ml can) | 1 | P
 Water | 1/2 cup | S
-Sugar | 1 tsp | P
+Sugar | 1 1/2 tbsp | P
 Toasted coconut flakes | 2 tbsp | P
 Salt | 1/2 tsp | S
 - Rinse | | Rinse the rice until the water runs clear.

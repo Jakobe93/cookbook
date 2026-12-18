@@ -1,6 +1,6 @@
 # caesar-salad | 4 | Easy
 Romaine hearts | 2 | V
-Egg yolk | 1 | D
+Mayonnaise | 2 tbsp | P
 Anchovy fillets | 3 | M
 Garlic | 1 clove | V
 Lemon juice | 2 tbsp | V
@@ -11,7 +11,7 @@ Crusty bread, cubed | 2 cup | B
 Olive oil | 1/2 cup | S
 Salt and pepper | taste | S
 - Croutons | 10 | Toss the bread with 2 tbsp oil and a pinch of salt and bake at 200°C (400°F) until golden and crisp.
-- Dressing | | Mash the anchovies and garlic to a paste. Whisk in the yolk, lemon, mustard and Worcestershire, then slowly whisk in the rest of the oil until thick. Stir in half the parmesan and plenty of pepper.
+- Dressing | | Mash the anchovies and garlic to a paste. Whisk in the mayonnaise, lemon, mustard and Worcestershire, then slowly whisk in the rest of the oil until thick. Stir in half the parmesan and plenty of pepper.
 - Toss | | Tear the romaine, toss with the dressing and croutons and top with the rest of the parmesan.
 
 # simple-green-salad | 4 | Easy
@@ -167,7 +167,7 @@ Flaky salt and pepper | taste | S
 
 # broccoli-bacon-salad | 6 | Easy
 Broccoli florets, small | 5 cup | V
-Bacon slices, cooked and crumbled | 8 | M
+Bacon slices | 8 | M
 Cheddar, diced small | 100 g | D
 Red onion, diced | 1/2 | V
 Sunflower seeds | 1/4 cup | P
@@ -176,6 +176,7 @@ Mayonnaise | 3/4 cup | P
 Apple cider vinegar | 2 tbsp | P
 Sugar | 1 tbsp | P
 Salt and pepper | taste | S
+- Bacon | 8 | Cook the bacon in a skillet over medium heat until crisp and cooked through (at least 71°C (160°F)). Drain and crumble.
 - Dressing | | Whisk the mayo, vinegar, sugar, salt and pepper.
 - Toss | 60 | Toss the broccoli, onion, cheese, cranberries and dressing and chill.
 - Top | | Add the bacon and sunflower seeds just before serving so they stay crisp.
@@ -307,7 +308,7 @@ Butter | 1/2 cup | D
 Onion, diced | 1 | V
 Celery, diced | 3 | V
 Garlic, minced | 2 cloves | V
-Fresh sage, chopped | 2 tbsp | V
+Fresh sage, chopped | 1 tbsp | V
 Fresh thyme | 1 tbsp | V
 Vegetable broth | 2 1/2 cup | P
 Eggs | 2 | D
@@ -316,7 +317,7 @@ Salt and pepper | taste | S
 - Dry | 15 | Toast the bread cubes at 175°C (350°F) until dry.
 - Vegetables | 8 | Melt the butter and cook the onion, celery and garlic until soft. Add the sage and thyme.
 - Combine | | Toss the bread with the vegetables and parsley. Whisk the broth and eggs, pour over and toss until moist. Season.
-- Bake | 40 | Spread in a buttered dish, cover and bake 20 minutes, then uncover and bake until crisp on top.
+- Bake | 40 | Spread in a buttered dish, cover and bake at 190°C (375°F) for 20 minutes, then uncover and bake until crisp on top and the centre reaches 74°C (165°F).
 
 # cheddar-bay-style-biscuits | 12 | Easy
 All-purpose flour | 2 cup | P
@@ -324,7 +325,7 @@ Baking powder | 1 tbsp | P
 Garlic powder | 1/2 tsp | P
 Butter, cold | 1/2 cup | D
 Old cheddar, grated | 150 g | D
-Buttermilk | 3/4 cup | D
+Buttermilk | 1 cup | D
 Butter, melted | 3 tbsp | D
 Fresh parsley | 1 tbsp | V
 Garlic, minced | 1 clove | V
@@ -394,7 +395,7 @@ Ground cumin | 1 tsp | P
 Chicken broth | 1 cup | P
 Fresh cilantro | 1/4 cup | V
 Salt | taste | S
-- Brown | 6 | Cook the bacon until crisp, then add the onion, jalapeño and garlic and soften.
+- Brown | 6 | Cook the bacon until crisp and cooked through (at least 71°C (160°F)), then add the onion, jalapeño and garlic and soften.
 - Simmer | 20 | Add the tomatoes, cumin, beans and broth and simmer until brothy and flavourful.
 - Finish | | Season and stir in the cilantro.
 
@@ -428,11 +429,11 @@ Salt and pepper | taste | S
 - Mash | | Mash roughly with the butter, mint, lemon, salt and pepper until thick and chunky.
 
 # cucumber-raita | 6 | Easy
-Plain yogurt | 1 1/2 cup | D
-Cucumber, grated | 1 | V
-Ground cumin, toasted | 1/2 tsp | P
-Fresh mint, chopped | 2 tbsp | V
-Fresh cilantro | 1 tbsp | V
+Plain yogurt | 3 cup | D
+Cucumber, grated | 2 | V
+Ground cumin, toasted | 1 tsp | P
+Fresh mint, chopped | 3 tbsp | V
+Fresh cilantro | 2 tbsp | V
 Salt | 1/2 tsp | S
 - Squeeze | | Squeeze the grated cucumber to remove excess water.
 - Mix | 15 | Stir everything together and chill.
@@ -555,7 +556,7 @@ Shishito peppers | 225 g | V
 Lime | 1/2 | V
 Flaky salt | 1/2 tsp | S
 Vegetable oil | 1 tbsp | S
-- Blister | 5 | Heat a cast iron pan until very hot. Add the oil and peppers and cook, tossing rarely, until blistered and charred in spots.
+- Blister | 7 | Heat a cast iron pan until very hot. Add the oil and peppers and cook, tossing rarely, until blistered and charred in spots.
 - Season | | Squeeze lime over and sprinkle with flaky salt. About one in ten is spicy.
 
 # maple-roasted-acorn-squash | 4 | Easy
@@ -605,7 +606,7 @@ Lemon | 1 | V
 Red pepper flakes | pinch | P
 Olive oil | 2 tbsp | S
 Salt | taste | S
-- Char | 6 | Toss the broccolini with oil and salt and sear in a very hot pan, pressing down, until charred and tender-crisp.
+- Char | 8 | Toss the broccolini with oil and salt and sear in a very hot pan, pressing down, for 3 minutes. Add 2 tbsp water, cover and steam 2 minutes, then uncover and cook until charred and tender-crisp.
 - Garlic | 1 | Add the garlic and pepper flakes for the last minute.
 - Finish | | Squeeze lemon over and serve with lemon wedges.
 

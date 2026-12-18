@@ -110,11 +110,11 @@ Salt and pepper | taste | S
 - Fry | 12 | Fry the potatoes in the rest of the butter and the oil until golden on both sides. Return the onions, season and toss with parsley.
 
 # brown-rice-pilaf | 4 | Easy
-Long-grain brown rice | 1 1/2 cup | P
+Long-grain brown rice | 1 cup | P
 Onion, diced | 1/2 | V
 Carrot, diced | 1 | V
 Garlic, minced | 1 clove | V
-Vegetable broth | 3 cup | P
+Vegetable broth | 2 1/2 cup | P
 Fresh parsley | 2 tbsp | V
 Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
@@ -179,7 +179,7 @@ Salt and pepper | taste | S
 # bulgur-pilaf | 4 | Easy
 Coarse bulgur | 1 cup | P
 Onion, diced | 1/2 | V
-Tomato paste | 1 tbsp | P
+Tomato paste | 2 tbsp | P
 Vegetable broth | 2 cup | P
 Fine vermicelli or orzo (optional) | 1/4 cup | P
 Olive oil | 2 tbsp | S
@@ -270,7 +270,7 @@ Salt and pepper | taste | S
 - Dress | | Add the vinegar, oil, pepper and herbs and toss.
 
 # beet-and-arugula-salad | 4 | Easy
-Roasted beets, cut into wedges | 3 | V
+Beets, medium, scrubbed | 4 | V
 Baby arugula | 5 cup | V
 Goat cheese, crumbled | 100 g | D
 Walnuts, toasted | 1/3 cup | P
@@ -279,6 +279,7 @@ Honey | 1 tsp | P
 Dijon mustard | 1 tsp | P
 Olive oil | 1/4 cup | S
 Salt and pepper | taste | S
+- Roast | 55 | Wrap each beet in foil and roast at 200°C (400°F) until a knife slides in easily. Cool, peel and cut into wedges.
 - Dressing | | Whisk the balsamic, honey, mustard, oil, salt and pepper.
 - Assemble | | Toss the arugula with half the dressing, top with beets, goat cheese and walnuts and drizzle with the rest.
 
@@ -403,7 +404,7 @@ Parmesan, grated | 30 g | D
 Fresh parsley | 2 tbsp | V
 - Cut | | Heat the oven to 175°C (350°F). Cut the loaf in a crosshatch pattern without cutting through the bottom crust.
 - Fill | | Mix the butter, garlic and parsley and spoon into the cuts. Stuff the cuts with mozzarella and parmesan.
-- Bake | 25 | Wrap in foil and bake 15 minutes, then unwrap and bake until the cheese is melted and bubbly.
+- Bake | 40 | Wrap in foil and bake 30 minutes, then unwrap and bake 10 minutes more until the cheese is melted and bubbly.
 
 # parker-house-rolls | 16 | Medium
 All-purpose flour | 4 cup | P
@@ -488,7 +489,7 @@ Fresh cilantro | 2 tbsp | V
 Olive oil | 1 tbsp | S
 Salt | taste | S
 - Soften | 5 | Cook the onion in the oil, then the garlic, cumin and oregano.
-- Simmer | 10 | Add the beans and broth and simmer until saucy.
+- Simmer | 15 | Add the beans and broth and simmer until saucy.
 - Finish | | Stir in the lime and cilantro and season.
 
 # braised-chickpeas-with-tomato | 4 | Easy
@@ -550,7 +551,7 @@ Shallot, minced | 1 | V
 Red pepper flakes | 1/2 tsp | P
 Red wine vinegar | 1/4 cup | P
 Extra-virgin olive oil | 1/2 cup | S
-Salt | 1 tsp | S
+Salt | 1/2 tsp | S
 - Mix | | Stir the garlic, shallot, pepper flakes, vinegar and salt and let sit 10 minutes to mellow.
 - Herbs | 20 | Stir in the herbs and oil. Rest before serving; keeps 3 days in the fridge.
 
