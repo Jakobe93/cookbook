@@ -227,7 +227,7 @@ chicken-kyiv | Chicken and coating: 1,7-11 | Garlic butter: 2-6
 lake-superior-whitefish-with-lemon-caper-butter | Fish: 1,2,9,10 | Lemon caper butter: 3-6 | Sides: 7,8
 herb-crusted-rack-of-lamb | Lamb: 1,2,9,10 | Herb crust: 3-7 | Potatoes: 8
 bouillabaisse | Soup: 1-13,17,18 | Rouille toasts: 14-16
-chicken-supreme-with-mushroom-cream | Chicken: 1,11,12 | Mushroom cream: 2-8 | To finish: 9,10
+chicken-supreme-with-mushroom-cream | Chicken: 1,11,12 | Mushroom cream: 2-8,10 | To finish: 9
 short-rib-ragu-pappardelle | Ragù: 1-11,14,15 | To serve: 12,13
 porchetta-style-pork-roast | Pork: 1,8,9,10 | Herb paste: 2-7
 pork-belly-bao-buns | Braised pork: 1-7,14 | To fill: 8-13
