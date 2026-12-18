@@ -1,0 +1,116 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+// c039 two-source checks
+# mango-mousse-cake
+src Corrie Cooks | https://www.corriecooks.com/wprm_print/96996
+src Pure Indian Foods | https://blog.pureindianfoods.com/recipe/creamy-mango-mousse-cake/
+ok  Corrie Cooks (serves 6) uses 2 cups puree, 2 cups cream, 1/2 cup sugar, 2 tbsp gelatin in 1/4 cup water; Pure Indian Foods uses 2 cups puree, 1 1/2 cups cream, 7 g gelatin in 50 ml water plus a 1 cup puree gel topped with 1 1/2 tsp gelatin. Ours (1 1/2 cups puree and 1 1/2 cups cream with 1 tbsp gelatin in 3 tbsp water, topping 1/2 cup puree with 1 tsp gelatin) agrees.
+ok  Both chill the mousse at least 4 hours and use a springform pan; ours chills 2 hours before the glaze, then 4 hours more with the glaze, so the total is the same.
+# mango-sorbet
+src A Couple Cooks | https://www.acouplecooks.com/mango-sorbet
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/15636-mango-lime-sorbet
+ok  A Couple Cooks uses 1 lb frozen mango, 6 tbsp sugar, 3/4 cup water, 2 tbsp lime juice and a pinch of salt for 2 cups; ATK uses 25 oz mango, 1 1/4 cups sugar, 3/4 cup water, 1/4 cup lime juice for 1 quart. Our lime juice, salt and blend-then-freeze method agree.
+fix Sugar 1/3 cup -> 1/2 cup: scaled to our 4 cups (about 20 oz) of mango, A Couple Cooks uses about 1/2 cup and ATK about 1 cup; ours was below both and would freeze hard
+fix Water 1/3 cup -> 2/3 cup: scaled to 20 oz of mango, A Couple Cooks uses about 1 cup and ATK about 2/3 cup; 1/3 cup is too little to blend frozen mango smooth
+# mango-sticky-rice
+src Omnivore's Cookbook | https://omnivorescookbook.com/mango-sticky-rice/
+src Veg Recipes of India | https://www.vegrecipesofindia.com/mango-sticky-rice/
+ok  Omnivore's Cookbook uses 1 cup rice, 400 g can coconut milk, 1/4 cup sugar, 1/2 tsp salt, 2 tsp cornstarch, soak 1+ hour, steam 20-25 min (serves 4-6); Veg Recipes of India 1 cup rice, 1 cup coconut milk, 3 tbsp sugar, 1/4 tsp salt, 1 tsp starch, steam 20-22 min (serves 4).
+ok  Ours uses 1 1/2 cups rice with the 400 ml can and 1/3 cup sugar, which scales to the same rice-to-coconut-milk and sugar ratios; soak 4 hours, steam 25 min, sweeten the hot rice, thicken the rest of the milk for sauce. Matches.
+# maple-bacon-doughnuts
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/homemade-maple-bacon-doughnuts
+src SBS Food | https://www.sbs.com.au/food/recipe/maple-glazed-doughnuts-with-bacon/44w806bxr
+src Food Network | https://www.foodnetwork.com/recipes/maple-glazed-bacon-long-john-recipe-1925460
+ok  Sally's (4 cups flour, 1 cup milk, 1 Tbsp yeast, 1/3 cup sugar, 2 eggs, 6 Tbsp butter, fry 191°C 1 min a side, 12 doughnuts) scales to our 3 cups flour with 3/4 cup milk, 2 1/4 tsp yeast, 1/4 cup sugar, 1 egg, 1/4 cup butter. SBS fries at 170°C and Food Network at 188°C, so our 175°C and 1 minute a side is in range; 1 hour rise and 1.5 cm cut agree with SBS.
+fix Salt 1 tsp -> 1/2 tsp: Sally's uses 1/2 tsp for 4 cups flour, SBS 1 tsp for 600 g flour, Food Network 1 1/4 tsp for 6 2/3 cups; ours was double for 3 cups, and the bacon is salty too
+fix Bacon now bakes at 200°C (400°F) for 15 to 20 minutes until crisp and cooked through to 71°C (160°F): ours gave no temperature (Sally's and Food Network give none; SBS bakes at 180°C about 40 min); pork rule is 71°C
+# maple-cream-candies
+src Recipe Girl | https://www.recipegirl.com/wprm_print/maple-candy
+src Food52 | https://food52.com/recipes/33508-maple-candy
+src Mother Earth News | https://www.motherearthnews.com/real-food/maple-syrup-candy-recipe-zerz1606zfis/
+ok  Recipe Girl boils 2 cups syrup to 110°C (235°F), cools to 80°C (175°F) about 10 min, stirs about 3 min, makes 30 candies; Food52 boils to 235°F, cools to 88°C (190°F) before stirring; Mother Earth News boils to about 116°C and cools 3 to 5 min. Ours (113°C boil, cool to 75°C, stir 5 min, 24 candies from 2 cups) agrees.
+ok  The earlier flag that 75°C is too hot is not supported: both sources stir at a higher temperature (80°C and 88°C), so ours is slightly cooler, not hotter. No change.
+# maple-fudge
+src Ricardo | https://www.ricardocuisine.com/en/recipes/919-maple-syrup-fudge
+src Maple from Canada | https://www.maplefromcanada.co.uk/recipes/maple-fudge
+ok  Maple from Canada uses 500 ml maple syrup, 250 ml cream, 45 ml butter, 125 g walnuts for 16 squares, boils to 118°C, rests 5 min, whisks 5 min; Ricardo (mostly sugar plus 1/2 cup maple, 1 cup cream, 20 cm pan, 45 squares) boils to 116°C, cools to 55°C, beats 2-3 min.
+ok  Ours (2 cups syrup, 3/4 cup cream, 2 tbsp butter, boil to 114°C, cool to 50°C, beat, 20 cm pan, 36 squares) is a little lower on boil temperature and cream but inside the soft-ball range both use. No change.
+# maple-leaf-cream-cookies
+src Chatelaine | https://chatelaine.com/recipe/desserts/maple-cream-cookies/
+src Ricardo | https://ricardocuisine.com/en/recipes/3007-maple-leaf-cookies
+ok  Chatelaine uses 1 cup butter, 1 cup maple sugar, 2 1/2 cups flour, rolls 6 mm, 163°C for 12-14 min; Ricardo 1 cup butter, 1 cup maple sugar, 1/2 cup syrup, 3 1/4 cups flour, 180°C for 8-10 min at 3 mm. Ours (1 cup butter, 2 1/2 cups flour, brown sugar plus syrup, 3 mm, 175°C, 11 min) agrees on butter-to-flour and bake.
+ok  Filling: Chatelaine 1 2/3 cups icing sugar, 1/4 cup butter, 1 1/2 tbsp syrup; Ricardo 1/2 cup icing sugar, 1/3 cup butter and maple butter. Ours 1 1/2 cups icing sugar, 1/4 cup butter, 3 tbsp syrup is in range for 20 sandwiches.
+# maple-taffy-on-snow
+src Ricardo | https://www.ricardocuisine.com/en/recipes/3117-homemade-maple-taffy-on-snow
+src Global News | https://globalnews.ca/news/10240618/recipe-chef-j-c-poiriers-maple-taffy-on-snow/
+ok  Ricardo boils the syrup to 115°C (238°F) and pours onto packed snow; Global News boils 500 ml (2 cups) to 115°C (240°F) for 16 portions, pours lines on snow and sets 15-20 seconds. Ours (1 cup, 112-115°C, 8 servings, pour thin lines and roll on a stick) agrees.
+# maple-walnut-baked-pears
+src Mother Thyme | https://www.motherthyme.com/2017/12/maple-walnut-baked-pears.html
+src Natasha's Kitchen | https://natashaskitchen.com/baked-pears-recipe/
+ok  Mother Thyme (5 pears) uses 2 tbsp butter, 1 cup walnuts, 1/4 cup maple syrup, cinnamon, 190°C (375°F) for 30-40 min; Natasha's Kitchen (4 pears) 2 tbsp butter, 2 tbsp syrup, 1/4 cup nuts, 375°F for 25-30 min.
+ok  Ours (4 pears, 2 tbsp butter, 1/4 cup syrup, 1/2 cup walnuts, 190°C, 25 min until tender) sits between them. Matches.
+# maple-walnut-ice-cream
+src Brown Eyed Baker | https://www.browneyedbaker.com/maple-walnut-ice-cream/
+src Recipe Girl | https://www.recipegirl.com/maple-walnut-ice-cream/
+ok  Brown Eyed Baker uses 1 1/2 cups milk, 1 1/2 cups cream, 5 yolks, 3/4 cup maple syrup plus glazed walnuts for about 1 quart; Recipe Girl 1 1/8 cups each milk and cream, 3 yolks, 3/4 cup syrup, 3/4 cup walnuts for 8 servings. Ours (2 cups cream, 1 cup milk, 5 yolks, 3/4 cup syrup, 3/4 cup walnuts) agrees.
+fix Custard step now says to cook until it coats a spoon and reaches 77°C (170°F): ours gave no temperature; Brown Eyed Baker cooks to 77-79°C (170-175°F) and Recipe Girl to 82-85°C (180-185°F); custards must reach at least 74°C
+# matcha-swiss-roll
+src Just One Cookbook | https://www.justonecookbook.com/matcha-swiss-roll/
+src Not Quite Nigella | https://www.notquitenigella.com/2015/03/17/matcha-swiss-roll/print/
+ok  Just One Cookbook uses 4 eggs, 3/4 cup cake flour, 2 Tbsp matcha, 1/2 cup sugar, 2 Tbsp milk, a 25 x 38 cm pan, 190°C for 10-12 min, filling of 3/4 cup cream; Not Quite Nigella 4 whites and 2 yolks, 1/4 cup flour, 1/4 cup oil, 200°C for 10 min.
+ok  Ours (4 eggs, 1/2 cup flour, 3 tbsp milk, 2 tbsp oil, 25 x 38 cm pan, 175°C 13 min, roll warm in parchment, 1 1/4 cups cream filling) is an oil-and-meringue roll like both; slightly cooler oven, longer bake, more filling. Within normal variation.
+# mexican-wedding-cookies
+src Love and Lemons | https://www.loveandlemons.com/mexican-wedding-cookies
+src Taste of Home | https://www.tasteofhome.com/recipes/mexican-wedding-cakes
+ok  Love and Lemons uses 1 cup butter, 1/2 cup powdered sugar, 1 3/4 cups flour, 1 heaping cup pecans, 1/2 tsp salt, 1 tbsp balls, 350°F 13-16 min; Taste of Home 2 cups butter, 1 cup sugar, 4 cups flour, 1 cup pecans, 350°F 12-15 min, about 6 dozen.
+ok  Ours (1 cup butter, 1/2 cup icing sugar, 2 cups flour, 1 cup pecans, 175°C 14 min, roll in sugar twice) matches both ratios; 30 cookies at 2.5 cm is reasonable.
+# mille-feuille
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/mille-feuille-napoleon-pastry
+src RecipeTin Eats | https://www.recipetineats.com/mille-feuille/
+ok  Sally's uses 2 sheets puff pastry, 2 cups milk, 4 yolks, 1/2 cup sugar, 3 Tbsp cornstarch, 1 Tbsp butter, 1/2 cup whipped cream folded in, bakes at 204°C pressed under a pan about 27-29 min; RecipeTin Eats 1 cup milk plus cream, 3 yolks, 1/2 cup sugar, 180°C 30 min. Ours matches Sally's closely (2 cups milk, 5 yolks, 1/2 cup sugar, 1/4 cup cornstarch, 1/2 cup cream, 200°C).
+fix Pastry cream step now says cook until thick and bubbling, at least 74°C (165°F): ours had no temperature for the egg-yolk custard
+# millionaire-s-shortbread
+src Preppy Kitchen | https://preppykitchen.com/millionaires-shortbread/
+src Tesco | https://www.tesco.com/recipes/en-GB/recipe/salted-caramel-millionaires-shortbread
+ok  Preppy Kitchen (9 x 9 pan, 16 squares) uses 1 cup butter, 1/2 cup sugar, 2 cups flour, bakes 175°C 22 min; caramel is one can condensed milk with 1/2 cup butter, 1 cup brown sugar, 1/4 cup corn syrup cooked 6-10 min to 107°C. Tesco (16 squares) base 185 g butter, 75 g sugar, 250 g flour, 20-25 min; caramel 185 g butter, 75 g sugar, 3 tbsp golden syrup, 300 g condensed milk boiled 5-7 min; 150 g chocolate.
+ok  Ours (1/2 cup butter to 1 1/4 cups flour, 175°C 25 min, caramel with a 300 ml can, 1/2 cup butter, 1/2 cup brown sugar, 2 tbsp syrup cooked 8 min, 200 g chocolate, 20 cm pan) matches Tesco's UK-style ratios. No change.
+# mincemeat-tarts
+src Bake School | https://bakeschool.com/mincemeat-tarts/
+src Savor the Flavour | https://savortheflavour.com/mincemeat-tarts/
+ok  Bake School uses 312 g flour, 173 g butter, 105 ml water, 500 ml mincemeat, 200°C for 20-25 min, 22 tarts; Savor the Flavour 400°F about 20 min, 30 tarts. Ours (2 1/2 cups flour, 1 cup butter, 2 cups mincemeat, 200°C 20 min, 24 tarts) agrees.
+fix Mincemeat now says alcohol-free (in the ingredient name and a line in the Filling step): Savor the Flavour notes homemade mincemeat uses brandy and Bake School says to check the jar label; many jars contain brandy or rum and our rule is no alcohol
+# mint-chocolate-chip-ice-cream
+src Brown Eyed Baker | https://www.browneyedbaker.com/mint-chocolate-chip-ice-cream/
+src Alexandra's Kitchen | https://alexandracooks.com/2008/10/03/fresh-mint-chocolate-chip-ice-cream/?pfstyle=wp
+ok  Alexandra's Kitchen uses 2 cups cream, 1 cup half-and-half, 2 cups fresh mint steeped 30 min, 5 yolks, 3/4 cup sugar, 1 cup chopped chocolate, custard to 77°C (170°F); Brown Eyed Baker 2 cups cream, 1 1/2 cups milk, 4 yolks, 3/4 cup sugar, custard to 77°C.
+ok  Ours (2 cups cream, 1 cup milk, 5 yolks, 3/4 cup sugar, 1 cup mint, custard to 80°C, chocolate drizzled in at the end) agrees, and the custard temperature is above 74°C.
+# mississippi-mud-pie
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/mississippi-mud-pie.html
+src Budget Bytes | https://www.budgetbytes.com/mississippi-mud-pie
+ok  Once Upon a Chef (serves 8-10, 23 cm deep pie pan, 175°C) uses 30 Oreos with 5 tbsp butter, a brownie layer of 1/2 cup butter, 4 oz chocolate, 1 cup sugar, 3 eggs, 1/4 cup cocoa, 1/4 cup flour baked about 25 min, then 1 1/2 cups cream on top; Budget Bytes bakes the brownie layer 25-30 min and chills a 2-cup milk pudding at least 2 hours. Ours agrees on crust, butter, chocolate, sugar, eggs, cocoa, pudding and topping.
+fix All-purpose flour 1/4 cup added to the brownie layer: Once Upon a Chef uses 1/4 cup flour and Budget Bytes 3 tbsp for the same layer; ours had none, so the brownie layer had no flour to hold it together
+# mixed-berry-crisp
+src House of Nash Eats | https://houseofnasheats.com/mixed-berry-crisp/
+src Spend with Pennies | https://www.spendwithpennies.com/mixed-berry-crisp/
+ok  House of Nash Eats uses 6 cups berries, 1/2 cup sugar, 3 Tbsp flour, topping of 1 cup flour, 1 1/2 cups oats, 1 1/4 cups sugar, 3/4 cup butter, 190°C for 35-40 min, 20 cm pan, 6 servings; Spend with Pennies 6 cups berries, 1/4 cup sugar, 4 Tbsp flour, 2-quart dish, 30-35 min. Ours has the same berries, sugar, thickener and 190°C bake at 45 min for frozen berries.
+fix Dish 23 x 33 cm -> 23 cm square: both sources bake 6 cups of berries in a 20 cm or 2-quart dish; a 23 x 33 cm dish spreads them in a thin layer
+# mixed-berry-galette
+src Alexandra's Kitchen | https://alexandracooks.com/2021/06/06/mixed-berry-galette-with-foolproof-pastry/
+src Food Network | https://www.foodnetwork.com/fnk/recipes/triple-berry-galette-8862267
+ok  Alexandra's Kitchen (serves 8) uses 1 1/4 cups flour, 8 tbsp butter, 5 tbsp ice water, 3 cups berries, a 30-33 cm round, 200°C for 35 min; Food Network 2 cups flour, 8 tbsp butter plus shortening, 5 tbsp water, 1/2 cup sugar and 2 tbsp cornstarch for 1 1/2 lb berries, 400-425°F, 55-60 min.
+ok  Ours (1 1/4 cups flour, 1/2 cup butter, 4 tbsp water, 3 cups berries, 1/3 cup sugar, 2 tbsp cornstarch, 30 cm circle, 200°C 40 min, egg wash) agrees.
+# mochi-with-red-bean
+src Just One Cookbook | https://www.justonecookbook.com/wprm_print/daifuku-mochi
+src Woks of Life | https://thewoksoflife.com/red-bean-mochi/
+ok  Just One Cookbook (12 pieces) uses 3/4 cup mochiko, 1/4 cup sugar, 3/4 cup water, 1/2 cup starch, 1 1/2 cups anko, microwave 1 min, stir, 1 min, stir, 30 sec; Woks of Life uses equal parts flour and liquid and about 20-25 g of bean paste per small mochi.
+fix Glutinous rice flour 1 cup -> 3/4 cup: Just One Cookbook uses 3/4 cup flour for 3/4 cup water and Woks of Life uses flour and liquid about 1:1; ours was 1 cup flour to 3/4 cup water, too stiff to microwave and stretch
+# molasses-crinkle-cookies
+src Taste of Home | https://www.tasteofhome.com/recipes/molasses-crackle-cookies/
+src Lil' Luna | https://lilluna.com/molasses-crinkle-cookies/
+ok  Lil' Luna uses 3/4 cup butter, 1 cup brown sugar, 1 egg, 1/4 cup molasses, 2 1/4 cups flour, 2 tsp baking soda, 1 tsp each cinnamon and ginger, 1/2 tsp cloves, 350°F for 8-10 min, 30 cookies; ours has identical amounts and bake. Taste of Home 1 1/2 tsp soda for 2 cups flour is the same per cup.
+fix Chill step added (2 hours) and oven heating moved to the bake step: both sources chill the dough at least 2 hours; ours had none, so soft butter dough would spread flat and not crinkle
+# monster-cookies
+src Brown Eyed Baker | https://www.browneyedbaker.com/monster-cookies/
+src RecipeTin Eats | https://www.recipetineats.com/monster-cookies/
+src Two Peas & Their Pod | https://www.twopeasandtheirpod.com/monster-cookies/
+ok  Brown Eyed Baker (26 large cookies) uses 3 eggs, 1 cup each of white and brown sugar, 1/2 cup butter, 1 1/2 cups peanut butter, 2 tsp baking soda, 4 1/2 cups oats, 1/2 cup flour, 1 cup chips, 1 cup M&M's, 350°F; ours has the same eggs, butter, peanut butter, soda, oats and add-ins but no flour and 1 1/2 cups sugar. Close enough for a flourless version.
+fix Bake timer 11 -> 14 minutes: Brown Eyed Baker bakes 1/4 cup balls 15-17 min and RecipeTin Eats 3 tbsp balls 15 min at 180°C; ours are large balls (30 from the dough) and 11 min only suits Two Peas' 2 tbsp cookies at 10-12 min

@@ -481,11 +481,12 @@ Butter | 1/2 cup | D
 Sugar | 1 cup | P
 Eggs | 3 | D
 Cocoa powder | 1/4 cup | P
+All-purpose flour | 1/4 cup | P
 Chocolate pudding | 2 cup | D
 Whipping cream (35%) | 1 1/2 cup | D
 Chocolate shavings | 2 tbsp | P
 - Crust | 10 | Mix the crumbs and melted butter, press into a deep 23 cm pie plate and bake at 175°C (350°F).
-- Brownie layer | 30 | Melt the chocolate and butter, whisk in the sugar, eggs and cocoa, pour into the crust and bake until set. Cool completely.
+- Brownie layer | 30 | Melt the chocolate and butter, whisk in the sugar, eggs, cocoa and flour, pour into the crust and bake until set. Cool completely.
 - Pudding | 120 | Spread the cooled chocolate pudding over and chill.
 - Top | | Whip the cream, spread over the top and sprinkle with chocolate shavings.
 

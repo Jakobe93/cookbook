@@ -89,9 +89,10 @@ Egg | 1 | D
 Fancy molasses | 1/4 cup | P
 Sugar (for rolling) | 1/4 cup | P
 Salt | 1/4 tsp | S
-- Cream | 3 | Heat the oven to 175°C (350°F). Beat the butter and brown sugar, then the egg and molasses.
+- Cream | 3 | Beat the butter and brown sugar, then the egg and molasses.
 - Mix | | Stir in the flour, baking soda, spices and salt.
-- Bake | 10 | Roll into 3 cm balls, roll in sugar and bake until crackled on top and still soft. Cool on the pan.
+- Chill | 120 | Cover and chill the dough for at least 2 hours so the cookies don't spread.
+- Bake | 10 | Heat the oven to 175°C (350°F). Roll into 3 cm balls, roll in sugar and bake until crackled on top and still soft. Cool on the pan.
 
 # thumbprint-jam-cookies | 24 | Easy
 Butter, softened | 1 cup | D
@@ -134,7 +135,7 @@ Chocolate chips | 1 cup | P
 Salt | 1/4 tsp | S
 - Cream | 3 | Heat the oven to 175°C (350°F). Beat the peanut butter, butter and sugars, then the eggs and vanilla.
 - Mix | | Stir in the baking soda, salt and oats, then the candies and chocolate chips.
-- Bake | 11 | Scoop large balls onto lined pans, press a few extra candies on top and bake until just golden. Cool on the pan.
+- Bake | 14 | Scoop large balls onto lined pans, press a few extra candies on top and bake until just golden. Cool on the pan.
 
 # vegan-chocolate-chip-cookies | 20 | Easy
 All-purpose flour | 2 cup | P
@@ -509,14 +510,14 @@ Ground cinnamon | 1/2 tsp | P
 All-purpose flour | 2 1/2 cup | P
 Butter, cold, cubed | 1 cup | D
 Ice water | 8 tbsp | S
-Prepared mincemeat (jar) | 2 cup | P
+Prepared mincemeat (jar, alcohol-free) | 2 cup | P
 Apple, grated | 1 | V
 Orange zest | 1 tsp | V
 Egg | 1 | D
 Icing sugar | 2 tbsp | P
 Salt | 1 tsp | S
 - Pastry | 60 | Make the pastry, form two discs and chill.
-- Filling | | Stir the mincemeat with the grated apple and orange zest.
+- Filling | | Use a mincemeat labelled alcohol-free, since many jars contain brandy or rum. Stir the mincemeat with the grated apple and orange zest.
 - Shape | | Heat the oven to 200°C (400°F). Roll thin, cut 24 rounds for mini muffin cups and 24 small stars for tops. Fill and top with the stars.
 - Bake | 20 | Brush with egg and bake until golden. Cool and dust with icing sugar.
 

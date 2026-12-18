@@ -128,7 +128,7 @@ Walnuts, toasted and chopped | 3/4 cup | P
 Butter | 1 tbsp | D
 Salt | 1/4 tsp | S
 - Reduce | 5 | Simmer the maple syrup until reduced by a quarter for deeper flavour.
-- Custard | 8 | Heat the cream and milk, whisk the yolks with the maple and salt, temper and cook, stirring, until it coats a spoon.
+- Custard | 8 | Heat the cream and milk, whisk the yolks with the maple and salt, temper and cook, stirring, until it coats a spoon and reaches 77°C (170°F).
 - Chill | 240 | Strain and chill until very cold. Toss the walnuts in the melted butter and a pinch of salt.
 - Churn | 25 | Churn, folding in the walnuts at the end. Freeze until firm.
 
@@ -142,8 +142,8 @@ Lemon juice | 1 tbsp | V
 
 # mango-sorbet | 6 | Easy
 Frozen mango chunks | 4 cup | F
-Sugar | 1/3 cup | P
-Water | 1/3 cup | S
+Sugar | 1/2 cup | P
+Water | 2/3 cup | S
 Lime juice | 2 tbsp | V
 Salt | pinch | S
 - Syrup | 3 | Simmer the sugar and water until dissolved. Cool.
@@ -251,7 +251,7 @@ Brown sugar | 3/4 cup | P
 Butter, cold, cubed | 1/2 cup | D
 Sliced almonds | 1/3 cup | P
 Salt | 1/4 tsp | S
-- Fruit | | Heat the oven to 190°C (375°F). Toss the berries with the sugar, cornstarch and zest in a 23 x 33 cm dish.
+- Fruit | | Heat the oven to 190°C (375°F). Toss the berries with the sugar, cornstarch and zest in a 23 cm square dish.
 - Topping | | Rub the oats, flour, brown sugar, salt and butter into clumps and stir in the almonds. Scatter over.
 - Bake | 45 | Bake until golden and bubbling thickly at the edges.
 
@@ -495,11 +495,11 @@ Bacon slices | 8 | M
 Icing sugar | 2 cup | P
 Maple syrup | 1/3 cup | P
 Maple extract | 1/2 tsp | P
-Salt | 1 tsp | S
+Salt | 1/2 tsp | S
 - Dough | 8 | Mix the milk, yeast, sugar, egg and butter, then the flour and salt. Knead until smooth.
 - Rise | 60 | Cover and let rise until doubled.
 - Shape | 30 | Roll 1.5 cm thick, cut doughnuts with holes and let rise until puffy.
-- Fry | 15 | Fry at 175°C (350°F) until golden, about 1 minute per side. Drain. Meanwhile, bake the bacon until crisp and crumble it.
+- Fry | 15 | Fry at 175°C (350°F) until golden, about 1 minute per side. Drain. Meanwhile, bake the bacon on a rack at 200°C (400°F) for 15 to 20 minutes, until crisp and cooked through to 71°C (160°F), then crumble it.
 - Glaze | | Whisk the icing sugar, maple syrup and extract into a thick glaze. Dip the doughnuts and sprinkle with bacon.
 
 # kouign-amann | 12 | Hard
@@ -552,7 +552,7 @@ Whipping cream (35%) | 1/2 cup | D
 Icing sugar | 1 1/2 cup | P
 Milk (glaze) | 2 tbsp | D
 Dark chocolate, melted | 30 g | P
-- Pastry cream | 8 | Whisk the yolks, sugar and cornstarch, whisk in the hot milk and cook until thick. Stir in the butter and vanilla, press plastic on top and chill. Whip the cream and fold in.
+- Pastry cream | 8 | Whisk the yolks, sugar and cornstarch, whisk in the hot milk and cook until thick and bubbling, at least 74°C (165°F). Stir in the butter and vanilla, press plastic on top and chill. Whip the cream and fold in.
 - Pastry | 25 | Prick the sheets all over and bake at 200°C (400°F) between two pans (to keep them flat) until crisp and golden. Cool and cut into three equal rectangles.
 - Layer | | Layer pastry, cream, pastry, cream, finishing with the flattest pastry on top.
 - Glaze | 60 | Spread with the icing sugar whisked with milk. Pipe thin chocolate lines across and drag a toothpick through for the classic feathered look. Chill, then slice with a serrated knife.
