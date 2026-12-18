@@ -1,0 +1,208 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# lobster-ravioli-in-tomato-cream
+src Peel with Zeal | https://www.peelwithzeal.com/lobster-ravioli-sauce/
+src The Kitchen Magpie | https://www.thekitchenmagpie.com/lobster-ravioli-sauce/
+ok  Peel with Zeal (serves 4) uses 450 g fresh ravioli, 1/4 cup butter, shallot, 2 cloves garlic, 1/2 cup cream, 1/2 cup parmesan and a 3 to 5 minute simmer; Kitchen Magpie (serves 6) uses 2 cups cream with tomato paste. Ours (600 g ravioli, 180 ml cream, passata) is a lighter tomato-forward version within range.
+fix Brandy or dry white wine 3 tbsp -> Chicken or vegetable broth 3 tbsp: both sources deglaze with wine; no alcohol allowed, and Peel with Zeal itself offers chicken stock as the swap. Added a squeeze of lemon juice in the sauce step.
+# lobster-rolls
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/new-england-lobster-rolls.html
+src Dinner at the Zoo | https://www.dinneratthezoo.com/lobster-roll-recipe/
+ok  Once Upon a Chef uses 450 g cooked lobster, 1/4 cup mayo, 3 tbsp celery, chives, 6 buns with soft butter toasted 2 to 3 minutes per side; Dinner at the Zoo (serves 4) uses 680 g lobster, 1/4 cup mayo, 1 1/2 tbsp lemon juice, 1/4 cup celery. Ours uses cooked meat so no doneness temperature is needed; lobster, celery, lemon and chives agree.
+fix Mayonnaise 1/3 cup -> 1/4 cup: both sources use 1/4 cup mayo for 450 to 680 g lobster; 1/3 cup swamps the lobster
+fix Toast step timer 3 -> 5 min: both sources toast 2 to 3 minutes per side, so text now says about 2 minutes per side
+# lobster-thermidor
+src Wholesome Yum | https://www.wholesomeyum.com/lobster-thermidor/
+src Amanda's Cookin' | https://amandascookin.com/lobster-thermidor/
+ok  Wholesome Yum (serves 4, 2 lobsters) uses 3 tbsp butter, shallot, 1 cup cream, 1 tbsp Dijon, tarragon and parsley, broil about 5 minutes; Amanda's Cookin' uses 4 tbsp butter, 1/2 cup seafood stock, 1 cup gruyère, broil 2 to 3 minutes. Ours (2 lobsters, 3 tbsp butter, cream and stock, Gruyère and parmesan, 4 min broil) agrees.
+fix Brandy 2 tbsp removed, stock 1/2 cup -> 150 ml: both sources deglaze with white wine; no alcohol allowed, so the stock replaces it with a squeeze of lemon
+fix Sauce step: after whisking in the yolk, stir over low heat to 74°C (165°F) so the yolk is cooked (egg rule)
+fix Broil step: heat until bubbling, golden and 74°C (165°F) in the centre, since the filling holds cooked yolk and reheated seafood
+# lumberjack-breakfast
+src Martin's Potato Rolls | https://potatorolls.com/recipes/lumberjack-breakfast-plate/
+src Foodista | https://www.foodista.com/recipe/CGYRP3F8/lumberjack-breakfast
+ok  Martin's (serves 2) uses 4 eggs, 4 bacon, 4 sausage links, hash browns, fried in 20 minutes; Foodista (serves 6) uses 12 eggs, 12 pancakes, 450 g bacon, sausage, syrup. Ours for 4 (8 eggs, 8 bacon, 8 sausages, 600 g potatoes, pancakes, maple syrup) is in line.
+fix Meats step: sausages cooked to 71°C (160°F) and bacon until crisp; ours only said cooked through
+fix Eggs step: fried or scrambled until whites and yolks are firm / scrambled until set (Martin's cooks until whites set)
+# make-ahead-breakfast-bowls
+src Budget Bytes | https://www.budgetbytes.com/country-breakfast-bowls/
+src The Girl on Bloor | https://thegirlonbloor.com/breakfast-bowls/
+ok  Budget Bytes (serves 4) uses 900 g potatoes, 6 eggs, 1/4 cup salsa and 1/4 cup cheddar per bowl, keeps 4 days; The Girl on Bloor (serves 4) uses 2 potatoes, a pepper, 12 sausages, 6 eggs, keeps 3 to 4 days. Ours (700 g potatoes, 10 eggs, 6 sausages, 100 g cheese for 5 bowls) is in line and its 4 day keep and 71°C sausage note agree.
+fix Potatoes step 25 -> 35 min: Budget Bytes roasts cubes 40 to 45 min at 200°C, Girl on Bloor 30 min at 220°C; 25 min was too short for crisp potatoes, sausages still go in for the last 15 min
+fix Eggs: scramble until set and no longer runny (74°C (165°F)) instead of "just set", since both sources' bowls are reheated and egg must be fully cooked
+# mandarin-chicken
+src Taste of Home | https://www.tasteofhome.com/recipes/mandarin-orange-chicken
+src Easy Chicken Recipes | https://easychickenrecipes.com/mandarin-chicken/
+ok  Taste of Home (serves 8, 900 g chicken) uses 1 cup orange juice, 3/4 cup brown sugar, 1/4 cup soy, 3 tbsp rice vinegar, 2 tbsp cornstarch slurry; Easy Chicken Recipes (serves 4, 680 g) uses 1/3 cup juice, 1/4 cup soy, 2 tbsp sugar, 1 1/2 tbsp cornstarch. Ours (700 g thighs, 1/2 cup juice plus can syrup, 3 tbsp soy, 3 tbsp sugar, 1 tbsp vinegar) falls between them.
+ok  Both cook chicken to 74°C (165°F), ours states 74°C; 2 cloves garlic and 1 tsp ginger match; rice 1 1/2 cups to 2 1/4 cups water is the normal 1:1.5 for jasmine.
+# maple-glazed-arctic-char
+src Salt & Lavender | https://www.saltandlavender.com/wprm_print/brown-sugar-dijon-arctic-char
+src Food52 | https://food52.com/recipes/11336-oven-baked-maple-and-citrus-arctic-char-with-gremolata
+ok  Salt & Lavender (serves 4, 170 g fillets) bakes glazed char at 200°C for 10 to 15 min with 1 tbsp Dijon, 1/4 cup brown sugar, lemon; Food52 bakes 680 g char with 2 tbsp maple at 200°C for 20 min. Ours (3 tbsp maple, tamari, 1 tsp Dijon, 220°C, 10 min) agrees.
+fix Fish step: added "until it flakes and reaches 70°C (160°F)" because ours only said until it flakes and fish needs a stated temperature
+# maple-pecan-granola-with-yogurt
+src The Little Epicurean | https://www.thelittleepicurean.com/maple-pecan-granola/
+src Baking A Moment | https://bakingamoment.com/maple-granola/
+ok  Little Epicurean uses 5 cups oats, 2 cups pecans, 1/3 cup maple, 1/2 cup oil, 1/3 cup brown sugar, 1/2 tsp salt at 165°C for 40 to 45 min, keeps 1 month; Baking A Moment uses 4 cups oats, 1 cup pecans, 1/2 cup maple, 1/2 cup oil, 150°C for 30 min, keeps 2 weeks. Ours (3 cups oats, 1 cup pecans, 1/2 cup maple, 1/3 cup oil, 160°C, 30 min, stir every 10) agrees on ratios and salt; the 3 week keep sits between them.
+# margherita-flatbread
+src Yellow Bliss Road | https://www.yellowblissroad.com/margherita-flatbread
+src The Blond Cook | https://theblondcook.com/margherita-naan-pizza/
+ok  Yellow Bliss Road (serves 4) uses 2 naan, 225 g fresh mozzarella, 2 tomatoes, 1/4 cup basil, 425°F for 10 to 12 min; The Blond Cook (serves 4) uses 2 naan, 170 g mozzarella, 225 g tomatoes, 1/3 cup sauce, 400°F for 10 to 12 min. Ours (4 naan, 250 g mozzarella, 200 g tomatoes, 1/2 cup sauce) matches on toppings.
+fix Oven 230°C (450°F) -> 220°C (425°F): sources bake at 200 to 220°C; 230°C risks burning the naan edges
+fix Prep: added patting the mozzarella and tomatoes dry, since Yellow Bliss Road draws off their moisture to stop soggy flatbreads
+# maritime-seafood-chowder
+src Kelly Neil | https://kellyneil.com/cabot-links-seafood-chowder/
+src Taste of Home | https://www.tasteofhome.com/recipes/best-seafood-chowder/print
+ok  Kelly Neil (serves 8) uses 4 cups water, 2 potatoes, 3 cups cream, 12 scallops, about 150 g each of lobster and haddock, 18 shrimp, bacon, dill, 5 min seafood simmer; Taste of Home uses bacon, potatoes simmered 10 min, fish 10 min, milk and evaporated milk. Ours (750 ml stock, 500 g potatoes, 1 cup milk, 1 cup cream, 900 g seafood for 6, cornstarch) is in range.
+fix Seafood step: shrimp and scallops now cook until pink and opaque (74°C (165°F)); ours gave a temperature only for the fish
+# masala-omelette
+src Whisk Affair | https://www.whiskaffair.com/indian-masala-omelette/
+src Sailu's Food | https://www.sailusfood.com/masala-omelette-recipe-breakfast-india/
+ok  Whisk Affair (1 serving, 2 eggs) uses 2 tbsp onion, 1 tbsp seeded tomato, 1/2 tsp green chili, 1/8 tsp turmeric, 1 tbsp butter plus 1 tsp ghee; Sailu's Food (2 servings, 4 eggs) uses 2 tbsp onion, 2 green chilies, 1/4 tsp turmeric, 2 tbsp oil. Ours (3 eggs, 1/4 onion, 1 chili, pinch turmeric) matches on spices and onion.
+fix Tomato 1/2 -> 1/4: Whisk Affair uses only 1 tbsp seeded tomato per 2 eggs because wet tomato breaks the omelette; added "seeds removed"
+fix Butter 1 tsp -> 1 tbsp: sources use 1 tbsp butter or 2 tbsp oil per 2 to 4 eggs; 1 tsp is too little for a flip
+fix Cook step: cook until fully set with no runny egg (74°C (165°F)); Sailu's leaves the centre runny and Whisk Affair cooks until set, so ours needed the egg rule stated
+# mason-jar-thai-peanut-salads
+src Kath Eats | https://www.katheats.com/wprm_print/thai-crunch-mason-jar-salad-with-peanut-dressing
+src Nourished by Nic | https://nourishedbynic.com/mason-jar-peanut-salad/
+ok  Kath Eats (4 jars) uses 3/4 cup peanut butter with 1 tbsp soy, 1 tbsp honey, 1 garlic clove, 1/2 tsp ginger and carrot, cabbage, pepper layers; Nourished by Nic (2 jars) uses 1/4 cup peanut butter, 1 tbsp soy, 1 cup edamame, pepper, carrot, coleslaw mix, peanuts, dressing at the bottom. Ours (1/3 cup peanut butter, 3 tbsp soy for 5 jars, dressing first) is in range.
+fix Eat step: keeps 4 days -> 3 days: Nourished by Nic keeps versions with chicken only 3 days
+# massaman-beef-curry
+src RecipeTin Eats | https://www.recipetineats.com/massaman-curry/
+src No Recipes | https://norecipes.com/massaman-beef-curry-recipe/
+ok  RecipeTin (serves 4) uses 700 g chuck, 400 ml coconut milk plus 500 ml broth, 1 tbsp fish sauce, 1 tsp tamarind, 1 tbsp sugar, 2 potatoes; No Recipes (serves 4) uses 580 g chuck, 400 ml coconut milk plus 2 cups stock, 2 tbsp fish sauce, 1 tbsp tamarind, 2 tbsp coconut sugar, 70 g peanuts, 400 g potatoes. Ours (800 g beef, 800 ml coconut milk plus 1 cup water, 2 tbsp fish sauce, 1 tbsp tamarind, 2 tbsp sugar, 500 g potatoes) is on the rich side but within range.
+fix Braise 60 -> 90 min: RecipeTin braises chuck 1.5 to 2 hours and No Recipes 60 min plus 30 to 45 min more; 60 min plus 25 for the potatoes leaves chuck tough
+fix Braise step: beef is at least 63°C (145°F) inside; ours gave no temperature for the beef
+# matzo-ball-soup
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/matzo-ball-soup.html
+src Taste of Home | https://www.tasteofhome.com/recipes/matzo-ball-soup/
+ok  Once Upon a Chef (serves 10 to 12) uses 4 eggs and 1/2 cup oil per 2 bags of mix, rests 15 min, simmers the balls 30 min covered; Taste of Home (serves 12) uses 2 eggs, 2 tbsp oil, a 5 oz box of mix, chills 15 min, simmers 20 to 25 min covered. Ours (1 cup matzo meal, 4 eggs, 1/4 cup fat, 1/4 cup seltzer, 30 min chill, 30 min covered simmer) is the same egg:fat:meal ratio as a box mix.
+fix Soup step: chicken is cooked until tender and 74°C (165°F) in the thickest part, since ours had no poultry temperature
+fix Matzo balls step: balls are cooked through when no longer doughy and 74°C (165°F) in the centre, since the batter holds raw egg; Taste of Home also checks them with a toothpick
+# meatball-stroganoff
+src Taste of Home | https://www.tasteofhome.com/recipes/easy-meatball-stroganoff
+src The Cozy Cook | https://thecozycook.com/meatball-stroganoff/
+ok  Taste of Home (serves 4) uses 340 g cooked meatballs, 3 cups noodles, 1 1/2 cups beef broth, 3/4 cup sour cream, sour cream added at the end without boiling; The Cozy Cook (serves 6) uses 450 g meat, 340 g mushrooms, 3 tbsp butter, 3 tbsp flour, 2 cups broth, 2 tsp Worcestershire, 2 tsp Dijon, 1/2 cup sour cream. Ours (600 g meatballs, 250 g mushrooms, 2 tbsp butter and flour, 2 cups broth, 3/4 cup sour cream off the heat) agrees.
+fix Meatballs step: simmer until 74°C (165°F) in the centre; ours said only "hot through" and the ingredient allowed raw homemade meatballs, so it now says cooked homemade
+# meatza-meat-crust-pizza
+src Healthy Recipes Blog | https://healthyrecipesblogs.com/meatza/
+src An Edible Mosaic | https://www.anediblemosaic.com/meatza/
+ok  Healthy Recipes Blog (serves 4) presses 450 g beef about 3 mm thin, bakes 10 min at 200°C until fully cooked, then adds 1 cup mozzarella and broils; An Edible Mosaic bakes 450 g sausage about 20 min at 200°C, blots the liquid, then 5 min at 220°C with cheese. Ours (600 g beef, egg and parmesan binder, 220°C, 15 min, drain fat, 10 min with toppings, 71°C stated) agrees.
+# mediterranean-chickpea-salad-jars
+src The Girl on Bloor | https://thegirlonbloor.com/mediterranean-chickpea-salad-jars
+src Detoxinista | https://detoxinista.com/mediterranean-mason-jar-salads/
+ok  Girl on Bloor (5 jars) uses 2 cans chickpeas, 2 tbsp oil, 1/4 cup lemon juice, red onion, parsley, keeps up to 5 days; Detoxinista (3 to 4 jars) uses 1 can chickpeas, 5 tbsp oil, 3 tbsp red wine vinegar, 1 clove garlic, 1/2 tsp oregano, cucumber, tomatoes, olives, dressing on the bottom, greens on top, keeps 3 days. Ours (1/3 cup oil, 3 tbsp vinegar, dressing first, greens last, 5 days) matches the dressing ratio and layering.
+# mediterranean-couscous-salad
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/chickpea-couscous-salad
+src American Heart Association | https://recipes.heart.org/en/recipes/mediterranean-couscous-salad-with-chickpeas
+ok  Feel Good Foodie (serves 4) uses 1 1/2 cups couscous to 1 1/2 cups water, 1 can chickpeas, 1/4 cup oil, 1/4 cup lemon juice, 5 min stand; AHA (serves 4) uses 1 cup couscous, cucumber, chickpeas, olives, parsley, 1 1/2 tbsp oil, 1 tbsp lemon. Ours (1 1/2 cups couscous, 1 1/2 cups broth, 1/4 cup oil, 2 lemons) agrees.
+fix Toss step: "Keeps 4 days" -> keep the dressing separate and toss just before serving (4 days), 2 days once dressed, because Feel Good Foodie says the dressed salad turns mushy after about 2 days
+# mediterranean-mezze-plate
+src Dinner at the Zoo | https://www.dinneratthezoo.com/mezze-platter/
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/mezze-platter
+ok  Dinner at the Zoo (serves 8) uses 1 cup hummus, 3 pitas, 3/4 cup olives, 1/2 cup feta, 8 dolmas, 1 cup fresh vegetables; Feel Good Foodie (serves 6) uses 1 cup hummus, 1 cup baba ghanoush, 1 cup olives, 115 g feta, 3 cucumbers, 3 tomatoes. Ours for 4 (1 cup hummus, 1/2 cup baba ghanoush, 150 g feta, 12 dolmades, 4 pitas) is a generous platter within range.
+fix Pita step: warm at 200°C (400°F) for 3 to 5 min; Dinner at the Zoo warms brushed pita at 400°F for 3 to 5 min and ours gave no temperature
+fix Falafel step: bake at 200°C (400°F) until crisp and hot through; ours gave no temperature
+# mediterranean-naan-pizzas
+src A Cedar Spoon | https://www.acedarspoon.com/mediterranean-naan-bread-pizza
+src Powell Family Cooking | https://www.powellfamilycooking.com/mediterranean-pizza/
+ok  A Cedar Spoon (serves 4) uses 2 naan, 10 oz hummus, 1/2 cup olives, 1 cup cherry tomatoes, 4 oz feta, optional 175°C oven for 5 to 6 min; Powell Family (serves 4) uses 2 naan, 1 cup hummus, 1/2 cup olives, 1/2 cup feta, tomatoes, red onion, toast 190°C 5 to 8 min. Ours (4 naan, 100 g feta plus 100 g mozzarella, 200 g tomatoes, 1/4 cup olives, 220°C 10 min) agrees on toppings and oven.
+fix Hummus 1/2 cup -> 1 cup: both sources use 1 cup (280 to 300 g) hummus per 2 naan; 1/2 cup for 4 naan was too thin
+# mediterranean-tuna-salad-sandwiches
+src A Couple Cooks | https://www.acouplecooks.com/mediterranean-tuna-salad
+src Whole Foods Market | https://www.wholefoodsmarket.com/recipe/italian-tuna-sandwiches
+ok  A Couple Cooks (makes 4 sandwiches) uses 2 cans (140 g each) tuna, 3 tbsp capers, 1 tbsp olive oil, 2 tbsp white wine vinegar, 1 tbsp Dijon, 1 red pepper, keeps 3 days; Whole Foods (6 to 8 sandwiches) uses 3 cans (170 g) tuna, 1/2 red onion, 1/2 cup roasted red peppers, 1 tbsp oil, 1 tbsp vinegar. Ours (2 cans 170 g tuna plus 1/2 can cannellini for 4 sandwiches, 1 tbsp oil, lemon, Dijon, capers, onion, red peppers) matches in ratio.
+# menemen-turkish-scrambled-eggs
+src The Mediterranean Dish | https://www.themediterraneandish.com/menemen-recipe
+src Downshiftology | https://downshiftology.com/recipes/menemen/
+ok  The Mediterranean Dish (serves 4) uses 4 eggs, 2 tomatoes plus 3 tbsp paste, 1 onion, 1 green pepper, 2 tbsp oil, 1 tsp Aleppo, 5 to 7 min tomatoes; Downshiftology (serves 4) uses 4 eggs, 2 tomatoes, 1 Anaheim pepper, 2 tbsp oil, 1/2 tsp Aleppo, 3 to 4 min tomatoes. Ours (serves 2 with 4 eggs, 3 tomatoes, 1/2 onion, 1 pepper, 1 tbsp each oil and butter, 1/2 tsp Aleppo) agrees.
+fix Eggs step: stir until set and no longer runny (74°C (165°F)) instead of "just softly set"; both sources pull the eggs while barely set, which does not meet the egg rule
+# mexican-breakfast-torta
+src Nibbles and Feasts | https://nibblesandfeasts.com/2015/04/breakfast-torta-a-la-mexicana/
+src Mexican Food Journal | https://mexicanfoodjournal.com/wprm_print/5506
+ok  Nibbles and Feasts (makes 4) uses 4 eggs, 1 cup refried beans, 1 tomato, 1 jalapeño, 4 tsp cotija, cooks eggs about 5 min until set; Mexican Food Journal (makes 4) uses 4 eggs, 1 cup beans, 28 g cheese per torta, eggs about 3 min plus 2 min. Ours makes 2 with 4 eggs, 1/2 cup beans, 60 g cheese, so it is the eggier of the three, within range.
+fix Eggs step: scramble until set and no longer runny (74°C (165°F)) instead of "softly set", per the egg rule (both sources cook the eggs 5 minutes until set)
+# mexican-cauliflower-rice-bowls
+src Slender Kitchen | https://slenderkitchen.com/recipe/meal-prep-taco-bowls-with-cauliflower-rice
+src The Kitchn | https://www.thekitchn.com/recipe-cauliflower-rice-burrito-bowls-241995
+ok  Slender Kitchen (serves 4) uses 600 g ground turkey, 3 tbsp taco seasoning, 4 cups cauliflower rice, 1 lime, 1/4 cup cilantro, turkey 5 to 7 min until cooked through; The Kitchn (serves 4) uses 680 g riced cauliflower cooked 3 to 5 min, 1/3 cup cilantro, 1/4 cup lime juice, 1 can black beans, 1 avocado. Ours (450 g turkey, 2 tbsp seasoning, 700 g cauliflower, 2 limes, 1/2 cup cilantro) agrees and states the 74°C turkey temperature.
+# mexican-pizza
+src Preppy Kitchen | https://preppykitchen.com/mexican-pizza
+src The Cookie Rookie | https://www.thecookierookie.com/homemade-mexican-pizzas-recipe/
+ok  Preppy Kitchen (serves 4) uses 450 g beef, 8 flour tortillas, 454 g refried beans, 227 g enchilada sauce, 226 g cheese, bakes 8 min at 200°C; The Cookie Rookie (serves 8) uses 450 g beef cooked to 71°C, 16 tortillas, 285 g beans, 285 g sauce, 2 cups cheese, bakes 6 to 10 min at 175°C. Ours (400 g beef, 8 tortillas, 1 cup beans, 1/2 cup sauce, 200 g cheese, 200°C, 8 min, 71°C stated) agrees.
+# migas
+src Love and Lemons | https://www.loveandlemons.com/migas-recipe
+src Cookie and Kate | https://cookieandkate.com/migas-recipe/
+ok  Love and Lemons (serves 2) uses 5 eggs, 1/4 cup onion, 2 tomatoes, 1/2 to 1 jalapeño, 1/2 cup Monterey Jack, 1 tsp oil; Cookie and Kate (serves 4) uses 10 eggs, 1 cup cheddar, 1 bell pepper, tortilla chips, leaves eggs slightly glossy. Ours (5 eggs, 3 fried corn tortillas, 50 g cheese, onion, jalapeño, tomato) agrees on ratios.
+fix Eggs step: stir until set and no longer runny (74°C (165°F)) instead of "just set", since both sources leave the eggs glossy or soft and ours must be fully cooked
+# mini-freezer-chicken-pot-pies
+src Butter Your Biscuit | https://butteryourbiscuit.com/mini-freezer-chicken-pot-pies
+src The Slow Roasted Italian | https://theslowroasteditalian.com/mini-chicken-pot-pies
+ok  Butter Your Biscuit (14 pies) uses 3 cups cooked chicken, 1/3 cup butter, 2/3 cup flour, 4 cups broth plus 3/4 cup cream, bakes 30 to 35 min at 220°C, from frozen 15 min at 220°C then 40 to 45 min at 190°C; Slow Roasted Italian (12 pies) bakes 22 to 25 min at 220°C. Ours (6 pies, 600 g cooked chicken, 1/3 cup butter and flour, 750 ml broth and milk, 200°C 30 min, frozen 45 to 50 min) is in range.
+fix Bake step: pies are baked until golden and the filling is 74°C (165°F) in the centre, including from frozen; ours had no temperature for a filling of chicken and gravy that is reheated from frozen
+# mini-meatloaf-muffins
+src Downshiftology | https://downshiftology.com/recipes/mini-meatloaf-muffins/
+src Recipe Magik | https://recipemagik.com/easy-meatloaf-muffins-with-oatmeal/
+ok  Downshiftology (12 muffins) uses 680 g beef, 1/2 cup oats, 1/4 cup milk, 1 egg, glaze of 1/2 cup ketchup plus 1 tbsp sugar, bakes 25 to 30 min at 175°C to 70°C; Recipe Magik (12 muffins) uses 900 g meat, 1/2 cup oats, 2 eggs, bakes 15 min then 10 to 15 min more at 190°C. Ours (700 g beef, 1/2 cup oats, 1/4 cup milk, 1 egg, 1/2 cup ketchup glaze, 190°C, 22 min, 71°C stated) agrees.
+# misir-wat-spiced-red-lentils
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/misir-wat/
+src Holy Cow Vegan | https://holycowvegan.net/misir-wot-ethiopian-red-lentils/
+ok  Chili Pepper Madness (serves 4) uses 1 cup red lentils to 3 cups broth, 2 onions, 4 cloves garlic, 3 tbsp tomato paste, 2 tbsp berbere, 2 tbsp oil, simmer 30 to 40 min; Holy Cow Vegan (serves 8) uses 1 1/2 cups lentils to 2 3/4 cups water, 1 large onion cooked about 30 min, 1 tbsp berbere. Ours (1 1/2 cups lentils, 1 l broth, 2 onions, 4 cloves garlic, 2 tbsp berbere, 2 tbsp tomato paste, 25 min) agrees on lentil to liquid and spice; the 1/4 cup oil is on the generous traditional side.
+# miso-ramen-with-tofu
+src A Couple Cooks | https://www.acouplecooks.com/tofu-ramen/
+src My Plantiful Cooking | https://www.myplantifulcooking.com/vegan-miso-ramen/
+ok  A Couple Cooks (serves 4) uses 1 l vegetable broth with 4 tbsp miso in the broth, 225 g mushrooms, extra-firm tofu fried about 10 min, mirin and coconut milk; My Plantiful Cooking (serves 2) uses 1 l broth with 3 tbsp miso off the heat, corn, 3 garlic cloves, 2 tsp ginger, 1 tbsp soy. Ours (1.5 l broth, 400 g tofu, 3 garlic cloves, 1 tbsp ginger, tahini, corn, bok choy, miso added without boiling) agrees.
+fix White miso 1/4 cup -> 1/3 cup: sources use 3 to 4 tbsp miso per 1 l broth (0.75 to 1 tbsp per cup); 1/4 cup in 1.5 l was a weak broth
+# mongolian-beef
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/mongolian-beef.html
+src The Woks of Life | https://thewoksoflife.com/mongolian-beef-recipe/
+ok  Both sources (serves 4, 450 g flank) use 1/4 cup soy, 1/4 cup brown sugar, 3/4 cup hot water, 1/2 cup cornstarch for dredging, 1 tbsp slurry-style thickener, 3 garlic cloves, 1 tsp ginger, 4 scallions, and sear 1 minute per side. Ours at 600 g flank uses 1/3 cup each soy and sugar (a straight 1.33 scale), garlic, ginger and 6 green onions, which agrees.
+fix Water 1/3 cup -> 1 cup: both sources use 3/4 cup water for 1/4 cup soy; 1/3 cup water with 1/3 cup soy is a salty syrup
+fix Cornstarch 1/4 cup -> 1/3 cup: sources dredge the beef and also thicken the sauce with a cornstarch slurry; ours now does both, since the extra water needs thickening
+fix Sear step: beef cooked to at least 63°C (145°F) inside; ours gave no temperature
+# montreal-smoked-meat-sandwiches
+src HexClad | https://hexclad.com/blogs/recipes/montreal-style-smoked-meat-sandwiches
+src Cook What You Love | https://cookwhatyoulove.com/homemade-montreal-smoked-meat-recipe/
+ok  HexClad finishes the brisket by steaming to 90°C and serves it sliced thin on rye with yellow mustard and kosher dills plus a vinegar slaw (2/3 cup vinegar, 3 tbsp sugar for a whole cabbage); Cook What You Love steams to 93 to 96°C and piles the slices high. Ours (500 g sliced smoked meat for 4, rye, mustard, pickles, quick vinegar slaw) agrees on build and slaw ratio.
+fix Steam step: meat must be steaming hot and at least 74°C (165°F) in the centre; ours said only "hot", and our meat is store-bought and reheated
+# moo-shu-pork
+src The Woks of Life | https://thewoksoflife.com/moo-shu-pork-recipe/
+src Jo Cooks | https://www.jocooks.com/recipes/moo-shu-pork/
+ok  Woks of Life (serves 6) uses 340 g pork, 2 eggs, 3 cups cabbage plus carrots, shiitake, 2 tbsp soy, 1 tbsp hoisin in the stir-fry and 3 tbsp hoisin at the table; Jo Cooks (serves 4) uses 450 g pork, 225 g shiitake, 1/2 cup hoisin marinade, 3 tbsp oil. Ours (450 g pork, 3 eggs, 4 cups slaw mix, 150 g shiitake, 2 tbsp soy, 1/4 cup hoisin) agrees.
+fix Pork step: cook until browned and cooked through at 71°C (160°F); both sources give no pork temperature
+fix Eggs step: scramble until fully set and no longer runny (74°C (165°F)) before setting aside, since they go back into the hot stir-fry
+# moroccan-chicken-with-cauliflower-couscous
+src The Clever Kitchen | https://the-clever-kitchen.squarespace.com/recipes/moroccan-chicken-cauliflower-couscous-bowls
+src NZ Herald | https://nzherald.co.nz/eatwell/recipes/moroccan-cauliflower-couscous-with-moroccan-chicken/NAEWRF2HQCRQY4J46CFGMHDREU
+ok  Clever Kitchen (serves 4) uses 450 g chicken, cauliflower from 1 large head sauteed about 7 min, lemon zest and juice, parsley, 1/4 cup almonds, chicken baked to 74°C; NZ Herald uses 400 g thighs, 1 head cauliflower, 1/2 cup almonds, 2 tsp each paprika, cumin and coriander, mint, parsley and lemon. Ours (700 g thighs, 700 g riced cauliflower, 1 tsp each spice, 1/4 cup almonds, 6 min) agrees.
+fix Cook step: chicken seared until charred and 74°C (165°F) in the thickest part; ours said "cooked through" with no temperature
+# moroccan-lamb-tagine
+src RecipeTin Eats | https://www.recipetineats.com/Lamb-tagine/
+src NPR (Dorie Greenspan) | https://www.npr.org/2011/07/15/131215383/recipe-lamb-and-dried-apricot-tagine
+ok  RecipeTin (serves 5) uses 1 kg lamb shoulder in 3.5 cm cubes, 2 1/2 cups stock, 1 cup apricots, 2 onions, 3 garlic cloves, 1 1/2 tbsp tomato paste, bakes 45 min then 1 h more with apricots; NPR (serves 4) uses 800 g lamb, 1 3/4 cups broth, 115 g apricots, saffron, bakes 1 h 15 min at 160°C. Ours (1 kg lamb, 900 ml tomatoes and broth, 3/4 cup apricots, saffron, 90 min braise, apricots last 30) agrees.
+fix Braise step: lamb braised until very tender and at least 63°C (145°F) inside; ours gave no temperature
+# moroccan-spiced-salmon
+src Feasting at Home | https://www.feastingathome.com/simple-moroccan-salmon
+src Healthy Seasonal Recipes | https://www.healthyseasonalrecipes.com/sheet-pan-salmon-dinner-with-moroccan-spice/comment-page-1/
+ok  Feasting at Home (serves 2, 115 to 170 g fillets) uses 1/2 tsp each cinnamon and cumin, sears 2 to 3 min a side then 5 min at 175°C (130°F medium); Healthy Seasonal Recipes (serves 4, 680 g salmon) uses 2 tsp cumin, 1/2 tsp cinnamon, 1/2 tsp ginger with chickpeas, bakes 14 min at 220°C. Ours (4 fillets, 1 tsp each cumin, coriander, paprika, 1/4 tsp cinnamon, 200°C, 12 min, quinoa 1 cup to 2 cups water, chickpeas) agrees.
+fix Salmon step: bake until it flakes and reaches 70°C (158°F); ours had no fish temperature
+# moules-frites
+src Food Network (Geoffrey Zakarian) | https://www.foodnetwork.com/recipes/geoffrey-zakarian/classic-moules-frites-3128704
+src David Lebovitz | https://www.davidlebovitz.com/2013/10/moules-frites-mussels-french-fries/
+ok  Zakarian (serves 4) uses 900 g mussels, 1/2 cup shallots, 5 tbsp garlic, 1 cup white wine, 1/2 cup creme fraiche, steams about 3 min; Lebovitz (serves 4) uses 1.8 kg mussels, 60 g butter, 6 garlic cloves, wine and parsley, steams about 5 min covered and discards any that stay closed. Ours (2 kg mussels, 3 tbsp butter, 2 shallots, 4 cloves garlic, 1/2 cup cream, double-fried fries at 150°C then 185°C) agrees.
+fix Dry white wine or Belgian beer 1 cup -> fish or vegetable broth 1 cup plus 2 tsp lemon juice: both sources steam in 1 to 3 cups white wine; no alcohol allowed, so broth with lemon takes its place (Lebovitz also suggests a non-alcoholic swap)
+fix Mussels step: steam until the shells open wide (about 5 minutes) and discard any that stay closed, since both sources steam until opened and shellfish needs a stated doneness
+# moussaka
+src RecipeTin Eats | https://www.recipetineats.com/moussaka-greek-eggplant-beef-bake/
+src Feasting at Home | https://www.feastingathome.com/rustic-eggplant-moussaka/comment-page-7
+ok  RecipeTin (serves 6) uses 1 kg eggplant roasted at 240°C 15 to 20 min, 700 g mince, 400 g tomatoes, 3 tbsp paste, cinnamon, 60 g butter, 5 tbsp flour, 2 1/2 cups milk, whole egg plus yolk in the bechamel, 180°C for 30 to 40 min, rest 10 min; Feasting at Home (serves 8) uses 1.4 kg eggplant roasted at 200°C 20 to 30 min, 900 g meat, 3 tbsp paste, 2 cups milk, 350°F 50 to 60 min, rest 10 min. Ours (3 eggplants, 700 g meat, 796 ml tomatoes, 1/4 cup butter and flour, 3 cups milk, 220°C then 180°C 45 min, rest 20 min) agrees.
+fix Red wine 1/2 cup -> beef or vegetable broth 1/2 cup plus 1 1/2 tsp red wine vinegar: both sources use 1/2 cup wine in the meat sauce; no alcohol allowed
+fix Bake step: bake until deep golden and 74°C (165°F) in the centre, since the bechamel holds egg yolks; both sources bake 30 to 60 min at 180°C
+# muffuletta
+src Taste of Home | https://www.tasteofhome.com/recipes/muffuletta
+src Tasting Table | https://www.tastingtable.com/687355/how-to-make-muffuletta-sandwich
+ok  Taste of Home (serves 8) uses 1 lb loaf, 3/4 cup oil, 1/4 cup red wine vinegar, 1 cup stuffed olives, 225 g each of salami, ham, mortadella, Swiss and provolone, chills at least 3 hours; Tasting Table (serves 4) uses 1 cup stuffed olives, 1/4 cup giardiniera, 2 tbsp oil, 225 g each mortadella, soppressata and ham, 8 slices provolone, overnight chill optional. Ours (6 servings, 3 meats at 150 g each, 8 provolone, 1 cup olives, 1/4 cup giardiniera and oil) agrees on olive salad and meats.
+fix Press step: press in the fridge, 30 -> 60 min minimum, because Taste of Home chills at least 3 hours and Tasting Table suggests overnight; ours did not say to keep deli meat cold and 30 minutes is too short for the flavours to soak in
+# mujadara-lentils-and-rice
+src Cookie and Kate | https://cookieandkate.com/mujaddara-recipe/
+src The Mediterranean Dish | https://www.themediterraneandish.com/mujadara-lentils-and-rice/
+ok  Cookie and Kate (serves 4) uses 1 cup lentils, 1 cup rice, 2 onions in 1/3 cup oil cooked 20 to 30 min, 1 tbsp cumin, 5 cups water for brown rice; The Mediterranean Dish (serves 6) uses 1 cup lentils pre-boiled 10 to 12 min in 2 cups water, 1 cup white rice with 2 cups water, 1/4 cup oil, 2 onions cooked about 40 min. Ours (1 cup each, lentils pre-simmered, 2 cups water for the rice, 3 onions, 1/3 cup oil, 2 tsp cumin) agrees.

@@ -133,7 +133,7 @@ Salt | taste | S
 # miso-ramen-with-tofu | 4 | Easy
 Extra-firm tofu | 400 g | P
 Vegetable broth | 1.5 l | P
-White miso | 1/4 cup | P
+White miso | 1/3 cup | P
 Tahini | 2 tbsp | P
 Soy sauce | 2 tbsp | P
 Garlic | 3 cloves | V
@@ -355,7 +355,7 @@ Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Brown | 10 | Season the lamb and brown in batches in the oil.
 - Base | 8 | Cook the onions until soft, then the garlic, ginger and spices.
-- Braise | 90 | Return the lamb with the tomatoes, broth and saffron. Cover and simmer gently until tender, adding the apricots and honey for the last 30 minutes.
+- Braise | 90 | Return the lamb with the tomatoes, broth and saffron. Cover and simmer gently until very tender and at least 63°C (145°F) inside, adding the apricots and honey for the last 30 minutes.
 - Serve | 15 | Cook the quinoa or rice. Serve the tagine topped with almonds and cilantro.
 
 # garlic-shrimp-with-saffron-rice | 4 | Easy
@@ -769,7 +769,7 @@ Salt and pepper | taste | S
 
 # lobster-rolls | 4 | Easy
 Cooked lobster meat | 450 g | M
-Mayonnaise | 1/3 cup | P
+Mayonnaise | 1/4 cup | P
 Celery stalk | 1 | V
 Lemon | 1/2 | V
 Fresh chives | 1 tbsp | V
@@ -778,7 +778,7 @@ Split-top hot dog buns or brioche rolls | 4 | B
 Butter lettuce leaves | 4 | V
 Salt and pepper | taste | S
 - Salad | | Cut the lobster into chunks and gently mix with the mayonnaise, finely diced celery, lemon juice, chives, salt and pepper. Chill.
-- Toast | 3 | Butter the outsides of the buns and toast in a pan until golden.
+- Toast | 5 | Butter the outsides of the buns and toast in a pan, about 2 minutes per side, until golden.
 - Fill | | Line with lettuce and pile in the lobster.
 
 # bouillabaisse | 6 | Hard

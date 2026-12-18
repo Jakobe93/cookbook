@@ -183,7 +183,7 @@ Salt and pepper | taste | S
 
 # mongolian-beef | 4 | Easy
 Flank steak | 600 g | M
-Cornstarch | 1/4 cup | P
+Cornstarch | 1/3 cup | P
 Soy sauce | 1/3 cup | P
 Brown sugar | 1/3 cup | P
 Garlic | 4 cloves | V
@@ -192,9 +192,9 @@ Green onions | 6 | V
 Jasmine rice | 1 1/2 cup | P
 Vegetable oil | 3 tbsp | S
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
-- Coat | | Slice the steak thinly against the grain and toss with the cornstarch.
-- Sear | 5 | Fry the beef in the oil in a very hot pan in batches until crisp at the edges. Set aside.
-- Sauce | 3 | Cook the garlic and ginger in the pan for 30 seconds, add the soy sauce, sugar and 1/3 cup water and simmer until syrupy.
+- Coat | | Slice the steak thinly against the grain and toss with most of the cornstarch.
+- Sear | 5 | Fry the beef in the oil in a very hot pan in batches until crisp at the edges and cooked through, at least 63°C (145°F) inside. Set aside.
+- Sauce | 4 | Cook the garlic and ginger in the pan for 30 seconds, add the soy sauce, sugar and 1 cup water and simmer 2 minutes, then stir in the rest of the cornstarch mixed with 2 tbsp water and simmer until syrupy.
 - Toss | 1 | Toss in the beef and green onion pieces. Serve over rice.
 
 # chicken-satay-noodles | 4 | Easy
@@ -396,8 +396,8 @@ Hoisin sauce | 1/4 cup | P
 Sesame oil | 1 tsp | P
 Small flour tortillas or mandarin pancakes | 12 | B
 Vegetable oil | 2 tbsp | S
-- Eggs | 2 | Scramble the eggs in a little oil and set aside.
-- Pork | 4 | Stir-fry the pork in the rest of the oil until browned.
+- Eggs | 2 | Scramble the eggs in a little oil until fully set and no longer runny (74°C (165°F)) and set aside.
+- Pork | 4 | Stir-fry the pork in the rest of the oil until browned and cooked through, 71°C (160°F).
 - Vegetables | 4 | Add the garlic, ginger, sliced mushrooms and coleslaw mix and stir-fry until just wilted. Add the soy sauce, sesame oil, egg and green onions.
 - Serve | | Warm the wrappers, spread with hoisin and fill with the moo shu. Roll up and eat with your hands.
 

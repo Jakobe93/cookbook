@@ -114,15 +114,15 @@ Salt | pinch | S
 # masala-omelette | 1 | Easy
 Eggs | 3 | D
 Onion | 1/4 | V
-Tomato | 1/2 | V
+Tomato | 1/4 | V
 Green chili | 1 | V
 Fresh cilantro | 1 tbsp | V
 Ground turmeric | pinch | P
 Red chili powder | 1/4 tsp | P
-Butter or ghee | 1 tsp | D
+Butter or ghee | 1 tbsp | D
 Salt | taste | S
-- Mix | | Beat the eggs with the finely chopped onion, tomato, chili, cilantro, spices and salt.
-- Cook | 4 | Melt the butter in a nonstick pan over medium, pour in the eggs and let them set, then flip or fold. Serve with toast or roti.
+- Mix | | Beat the eggs with the finely chopped onion, seeded and chopped tomato, chili, cilantro, spices and salt.
+- Cook | 4 | Melt the butter in a nonstick pan over medium, pour in the eggs and let them set, then flip or fold. Cook until fully set with no runny egg (74°C (165°F)). Serve with toast or roti.
 
 # poha-flattened-rice-with-peas | 4 | Easy
 Thick poha (flattened rice) | 2 cup | P

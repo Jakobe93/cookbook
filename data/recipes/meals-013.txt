@@ -250,7 +250,7 @@ Sugar | 1 tsp | P
 Vegetable oil | 2 tbsp | S
 Salt | taste | S
 - Slaw | | Toss the coleslaw mix with the vinegar, oil, sugar and salt for a vinegar slaw.
-- Steam | 8 | Steam the smoked meat in a covered pan with a splash of water or over a steamer until hot and tender.
+- Steam | 8 | Steam the smoked meat in a covered pan with a splash of water or over a steamer until steaming hot, 74°C (165°F) in the centre, and tender.
 - Build | | Pile the meat high on rye spread with mustard. Serve with pickles and slaw.
 
 # peri-peri-chicken-with-rice | 4 | Medium
@@ -525,9 +525,9 @@ Maple syrup | 1/2 cup | P
 Vegetable oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Home fries | 20 | Cook the diced potatoes and onion in the oil, covered at first, until tender and crisp. Season.
-- Meats | 12 | Cook the bacon and sausages until browned and cooked through. Keep warm.
+- Meats | 12 | Cook the bacon until crisp and the sausages until browned and 71°C (160°F) inside. Keep warm.
 - Pancakes | 10 | Mix the flour, baking powder and a pinch of salt with the milk and 1 egg. Cook small pancakes in butter.
-- Eggs | 3 | Fry or scramble the rest of the eggs in butter. Serve everything with maple syrup.
+- Eggs | 3 | Fry the rest of the eggs until the whites and yolks are firm, or scramble until set, in butter. Serve everything with maple syrup.
 
 # eggs-in-purgatory | 2 | Easy
 Eggs | 4 | D
@@ -729,5 +729,5 @@ Vegetable oil | 2 tbsp | S
 Salt | taste | S
 - Crisp | 4 | Cut the tortillas into strips and fry in the oil until crisp.
 - Vegetables | 3 | Add the onion, jalapeño and tomato and cook until soft.
-- Eggs | 3 | Add the beaten, salted eggs and stir gently until just set. Fold in the cheese.
+- Eggs | 3 | Add the beaten, salted eggs and stir gently until set and no longer runny (74°C (165°F)). Fold in the cheese.
 - Serve | | Top with cilantro and salsa.

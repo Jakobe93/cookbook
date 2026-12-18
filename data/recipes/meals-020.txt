@@ -82,7 +82,7 @@ Salt | taste | S
 - Toss | | Add the chicken and toss. Serve over rice.
 
 # meatball-stroganoff | 4 | Easy
-Frozen cooked meatballs or homemade | 600 g | M
+Frozen cooked meatballs or cooked homemade | 600 g | M
 Egg noodles | 350 g | P
 Mushrooms | 250 g | V
 Onion | 1 | V
@@ -97,7 +97,7 @@ Fresh parsley | 2 tbsp | V
 Salt and pepper | taste | S
 - Noodles | 8 | Cook the noodles and drain.
 - Sauce | 10 | Brown the mushrooms and onion in the butter, add the garlic and flour, then the broth, Worcestershire and mustard and simmer until thick.
-- Meatballs | 10 | Add the meatballs and simmer until hot through.
+- Meatballs | 10 | Add the meatballs and simmer until hot through, 74°C (165°F) in the centre.
 - Finish | | Off the heat, stir in the sour cream and season. Serve over the noodles with parsley.
 
 # crispy-coated-baked-pork-chops | 4 | Easy
@@ -665,7 +665,7 @@ Fresh mint | 2 tbsp | V
 Olive oil | 3 tbsp | S
 Salt | taste | S
 - Quinoa | 15 | Rinse and simmer the quinoa in 2 cups water until absorbed.
-- Salmon | 12 | Rub the salmon with the spices, 1 tbsp oil and salt and bake at 200°C (400°F) until it flakes.
+- Salmon | 12 | Rub the salmon with the spices, 1 tbsp oil and salt and bake at 200°C (400°F) until it flakes and reaches 70°C (158°F).
 - Toss | | Toss the quinoa with the chickpeas, herbs, lemon zest and juice and the rest of the oil. Serve with the salmon.
 
 # cauliflower-topped-shepherd-s-pie | 6 | Medium

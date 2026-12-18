@@ -94,8 +94,8 @@ Salsa | 1/2 cup | P
 Smoked paprika | 1 tsp | P
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
-- Potatoes | 25 | Heat the oven to 220°C (425°F). Roast the diced potatoes and pepper with the oil, paprika and salt until crisp. Add the sliced sausages for the last 15 minutes. Make sure no pink is left in the sausage (71°C).
-- Eggs | 4 | Scramble the eggs until just set, folding in the spinach at the end.
+- Potatoes | 35 | Heat the oven to 220°C (425°F). Roast the diced potatoes and pepper with the oil, paprika and salt until crisp. Add the sliced sausages for the last 15 minutes. Make sure no pink is left in the sausage (71°C).
+- Eggs | 4 | Scramble the eggs until set and no longer runny (74°C (165°F)), folding in the spinach at the end.
 - Pack | | Divide among 5 containers and top with cheese. Pack the salsa separately. Keeps 4 days.
 
 # freezer-waffles | 6 | Easy
@@ -386,7 +386,7 @@ Tomato | 1 | V
 Pickled jalapeños | 2 tbsp | P
 Butter | 1 tbsp | D
 Salt | taste | S
-- Eggs | 3 | Scramble the eggs in the butter until softly set. Season.
+- Eggs | 3 | Scramble the eggs in the butter until set and no longer runny (74°C (165°F)). Season.
 - Toast | 2 | Split and toast the rolls.
 - Build | | Spread with warm beans, then fill with eggs, cheese, sliced avocado, tomato and jalapeños.
 
@@ -579,7 +579,7 @@ Provolone slices | 8 | D
 Olive oil | 1/4 cup | S
 - Olive salad | | Chop the olives, giardiniera, peppers and garlic and mix with the oregano, vinegar and oil.
 - Build | | Split the loaf and hollow out a little bread. Spread olive salad on both halves, then layer the meats and provolone.
-- Press | 30 | Close, wrap tightly and press under something heavy for at least 30 minutes so the flavours soak in. Cut into wedges. 30 minutes works; 1 hour or more in the fridge (up to a day) gives the best flavour.
+- Press | 60 | Close, wrap tightly and press under something heavy in the fridge for at least 1 hour so the flavours soak in. Cut into wedges. 3 hours or more in the fridge (up to a day) gives the best flavour.
 
 # croque-monsieur | 4 | Medium
 Sandwich bread slices | 8 | B

@@ -312,8 +312,8 @@ Onion | 1 | V
 Fresh parsley | 2 tbsp | V
 Salt and pepper | taste | S
 - Matzo ball mix | 30 | Whisk the eggs, chicken fat, seltzer, 1 tsp salt and half the dill, then stir in the matzo meal. Chill for 30 minutes.
-- Soup | 40 | Simmer the chicken, broth, sliced carrots, celery and onion until the chicken is tender. Shred the chicken and return it.
-- Matzo balls | 30 | With wet hands, roll the mix into 12 balls. Drop into a big pot of boiling salted water, cover and simmer until puffed and cooked through.
+- Soup | 40 | Simmer the chicken, broth, sliced carrots, celery and onion until the chicken is tender and 74°C (165°F) in the thickest part. Shred the chicken and return it.
+- Matzo balls | 30 | With wet hands, roll the mix into 12 balls. Drop into a big pot of boiling salted water, cover and simmer until puffed and cooked through, no longer doughy and 74°C (165°F) in the centre.
 - Serve | | Add the matzo balls to the soup and top with dill and parsley.
 
 # maritime-seafood-chowder | 6 | Medium
@@ -335,7 +335,7 @@ Salt and pepper | taste | S
 - Base | 10 | Cook the chopped bacon, then the onion and celery in the fat and butter until soft.
 - Potatoes | 15 | Add the diced potatoes, stock and thyme and simmer until tender.
 - Thicken | 3 | Whisk the cornstarch into the milk and stir in with the cream. Simmer until thick.
-- Seafood | 5 | Add the fish in chunks, scallops and shrimp and simmer gently until just cooked. Season and add the dill. The fish is done when it flakes easily (70°C). The scallops are done when just opaque in the centre.
+- Seafood | 5 | Add the fish in chunks, scallops and shrimp and simmer gently until just cooked. Season and add the dill. The fish is done when it flakes easily (70°C). The shrimp and scallops are done when pink and opaque all the way through (74°C (165°F)).
 
 # cauliflower-cheese-soup | 4 | Easy
 Cauliflower | 1 | V
@@ -424,8 +424,8 @@ Pita breads | 4 | B
 Fresh parsley | 2 tbsp | V
 Za'atar | 1 tsp | P
 Olive oil | 2 tbsp | S
-- Falafel | 15 | Bake the falafel until crisp.
-- Pita | 5 | Brush the pitas with oil, sprinkle with za'atar and warm in the oven. Cut into wedges.
+- Falafel | 15 | Bake the falafel at 200°C (400°F) until crisp and hot through.
+- Pita | 5 | Brush the pitas with oil, sprinkle with za'atar and warm in a 200°C (400°F) oven for 3 to 5 minutes. Cut into wedges.
 - Arrange | | Spread the hummus and baba ghanoush on a big platter and drizzle with oil. Arrange the falafel, feta, olives, cucumber, tomatoes, dolmades and pita around them. Scatter with parsley.
 
 # bulgogi-tofu-bowls | 4 | Easy
@@ -584,7 +584,7 @@ Fresh basil | 1/2 cup | V
 Garlic | 1 clove | V
 Olive oil | 2 tbsp | S
 Flaky salt | pinch | S
-- Prep | | Heat the oven to 230°C (450°F). Brush the flatbreads with oil mixed with the grated garlic.
+- Prep | | Heat the oven to 220°C (425°F). Pat the mozzarella and tomatoes dry. Brush the flatbreads with oil mixed with the grated garlic.
 - Top | | Spread with sauce and add torn mozzarella and halved tomatoes.
 - Bake | 10 | Bake until the cheese is bubbling and the edges are crisp. Top with basil and flaky salt.
 
@@ -642,7 +642,7 @@ Salt | 1 tsp | S
 
 # mediterranean-naan-pizzas | 4 | Easy
 Naan breads | 4 | B
-Hummus | 1/2 cup | P
+Hummus | 1 cup | P
 Feta, crumbled | 100 g | D
 Mozzarella, shredded | 100 g | D
 Cherry tomatoes | 200 g | V

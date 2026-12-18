@@ -599,7 +599,8 @@ Tomato paste | 2 tbsp | P
 Ground cinnamon | 1 tsp | P
 Ground allspice | 1/2 tsp | P
 Dried oregano | 1 tsp | P
-Red wine | 1/2 cup | P
+Beef or vegetable broth | 1/2 cup | P
+Red wine vinegar | 1 1/2 tsp | P
 Butter | 1/4 cup | D
 All-purpose flour | 1/4 cup | P
 Milk | 3 cup | D
@@ -609,10 +610,10 @@ Ground nutmeg | 1/4 tsp | P
 Olive oil | 1/3 cup | S
 Salt and pepper | taste | S
 - Eggplant | 25 | Slice the eggplants into 1 cm rounds, brush with oil, season and roast at 220°C (425°F) until golden and soft.
-- Meat sauce | 30 | Brown the meat with the onion and garlic, add the tomato paste, wine, tomatoes and spices and simmer until thick. Make sure no pink is left in the meat (71°C).
+- Meat sauce | 30 | Brown the meat with the onion and garlic, add the tomato paste, broth, vinegar, tomatoes and spices and simmer until thick. Make sure no pink is left in the meat (71°C).
 - Béchamel | 10 | Melt the butter, whisk in the flour, then the milk, and simmer until thick. Off the heat, whisk in the yolks, half the cheese and nutmeg.
 - Layer | | Lower the oven to 180°C (350°F). Layer eggplant, meat sauce, then eggplant again in a deep dish. Pour over the béchamel and sprinkle with the rest of the cheese.
-- Bake | 45 | Bake until deep golden. Rest 20 minutes so it slices cleanly.
+- Bake | 45 | Bake until deep golden and 74°C (165°F) in the centre. Rest 20 minutes so it slices cleanly.
 
 # beef-kafta-plates | 4 | Easy
 Lean ground beef | 600 g | M

@@ -183,12 +183,12 @@ Shallot | 1 | V
 Garlic | 2 cloves | V
 Butter | 2 tbsp | D
 Tomato passata | 1 1/2 cup | P
-Brandy or dry white wine | 3 tbsp | P
+Chicken or vegetable broth | 3 tbsp | P
 Heavy cream | 180 ml | D
 Fresh basil or chives | 2 tbsp | V
 Parmesan, grated | 30 g | D
 Salt and pepper | taste | S
-- Sauce | 10 | Soften the shallot and garlic in the butter, add the brandy and let it bubble, then the passata. Simmer, then stir in the cream.
+- Sauce | 10 | Soften the shallot and garlic in the butter, add the broth with a squeeze of lemon juice and let it bubble, then the passata. Simmer, then stir in the cream.
 - Ravioli | 4 | Cook the ravioli until they float.
 - Toss | | Gently toss the ravioli in the sauce. Top with herbs and parmesan.
 
@@ -532,7 +532,7 @@ Egg | 1 | D
 Salt and pepper | taste | S
 - Filling | 12 | Cook the vegetables in the butter, stir in the flour, then whisk in the broth and milk until thick. Add the chicken, peas and thyme, season and cool.
 - Assemble | | Divide among 6 foil ramekins or a muffin-size pot pie pan. Cut pastry lids, lay on top, crimp and cut a slit.
-- Bake or freeze | 30 | Brush with egg and bake at 200°C (400°F) until golden. To freeze, wrap unbaked and bake from frozen for 45 to 50 minutes.
+- Bake or freeze | 30 | Brush with egg and bake at 200°C (400°F) until golden and the filling is 74°C (165°F) in the centre. To freeze, wrap unbaked and bake from frozen for 45 to 50 minutes, until golden and 74°C (165°F) in the centre.
 
 # slow-cooker-italian-beef-sandwiches | 8 | Easy
 Beef chuck roast | 1.5 kg | M

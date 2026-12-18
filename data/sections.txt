@@ -374,7 +374,7 @@ soft-chicken-tacos-with-corn-salsa | Chicken: 1-4,13,14 | Corn salsa: 6-10 | To 
 baked-mac-and-cheese-with-crispy-topping | Pasta: 1 | Cheese sauce: 2-8,11 | Topping: 9,10
 chicken-noodle-casserole | Noodles and chicken: 1,2,10 | Sauce: 3-9,11,13 | Topping: 12
 sweet-and-sour-chicken | Chicken: 1,2,3,13,14 | Sauce and vegetables: 4-11 | To serve: 12
-meatball-stroganoff | Meatballs and noodles: 1,2 | Sauce: 3-11,13 | To finish: 12
+meatball-stroganoff | Meatballs and noodles: 2 | Sauce: 3-11,13 | To finish: 12
 french-bread-pizza | Bread: 1 | Garlic butter: 2,3 | Toppings: 4-7
 classic-chicken-cordon-bleu | Chicken: 1-6,11 | Dijon cream sauce: 7-10
 bbq-pork-ribs | Ribs: 1 | Dry rub: 2-7,10 | Glaze: 8,9
@@ -433,7 +433,7 @@ chicken-francaise | Chicken: 1-4,10,11 | Lemon sauce: 5-8 | To serve: 9
 maple-glazed-arctic-char | Fish: 1,10 | Maple glaze: 2-6 | Sides: 7,8,9
 pork-medallions-with-cider-cream | Pork: 1,10,11 | Cider cream: 2-9
 steak-diane | Steak: 1,12,13 | Diane sauce: 2-10 | To finish: 11
-lobster-thermidor | Lobster: 1,13,14 | Thermidor sauce: 2-9,12 | Topping: 10,11
+lobster-thermidor | Lobster: 1,12,13 | Thermidor sauce: 2-8,11 | Topping: 9,10
 crab-cakes-with-remoulade | Crab cakes: 1-9,14,16 | Remoulade: 10-13 | To serve: 15
 sea-bass-with-lemon-herb-butter | Fish: 1,10,11 | Lemon herb butter: 2-7 | Sides: 8,9
 eggplant-involtini | Eggplant: 1,10,11 | Filling: 2-7,9 | Sauce: 8
@@ -457,7 +457,7 @@ baja-fish-tacos | Fish and batter: 1-4,12,13 | Chipotle sauce: 7-9 | Tacos: 5,6,
 food-court-teriyaki-chicken | Chicken: 1,12 | Teriyaki sauce: 2-7 | To serve: 8-11
 tteokbokki-spicy-rice-cakes | Rice cakes: 1,2,10 | Sauce: 3-8 | To finish: 9,11
 paneer-butter-masala | Sauce: 2-13,15 | Paneer: 1 | To serve: 14
-moussaka | Eggplant: 1,17 | Meat sauce: 2-10,18 | Béchamel: 11-16
+moussaka | Eggplant: 1,18 | Meat sauce: 2-11,19 | Béchamel: 12-17
 double-decker-special-sauce-burgers | Burgers: 1-6,12 | Special sauce: 7-11
 rotisserie-style-chicken-with-dipping-sauce | Chicken: 1-6,13,14 | Dipping sauce: 7,8,9 | Sides: 10,11,12
 orange-beef | Beef: 1,2,3,13 | Orange sauce: 4-10 | To serve: 11,12

@@ -370,7 +370,7 @@ Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Potatoes | 25 | Heat the oven to 220°C (425°F). Roast the halved potatoes with 1 tbsp oil and salt.
 - Glaze | | Mix the maple syrup, tamari, mustard and garlic.
-- Fish | 10 | Add the char and oiled asparagus to the pan, brush the fish with glaze and roast until it flakes. Broil briefly to caramelise. Serve with lemon.
+- Fish | 10 | Add the char and oiled asparagus to the pan, brush the fish with glaze and roast until it flakes and reaches 70°C (158°F). Broil briefly to caramelise. Serve with lemon.
 
 # seafood-risotto | 4 | Medium
 Arborio rice | 1 1/2 cup | P
@@ -431,8 +431,7 @@ Cooked lobsters, halved | 2 | M
 Butter | 3 tbsp | D
 Shallot | 1 | V
 Cornstarch | 1 tbsp | P
-Brandy | 2 tbsp | P
-Fish or seafood stock | 1/2 cup | P
+Fish or seafood stock | 150 ml | P
 Heavy cream | 1/2 cup | D
 Dijon mustard | 1 tsp | P
 Egg yolk | 1 | D
@@ -442,9 +441,9 @@ Fresh tarragon or parsley | 1 tbsp | V
 Lemon | 1 | V
 Salt and pepper | taste | S
 - Prep | | Remove the lobster meat from the shells and cut into chunks. Keep the half-shells.
-- Sauce | 8 | Soften the shallot in the butter, add the brandy, then the stock. Whisk the cornstarch into the cream, add with the mustard and simmer until thick. Off the heat, whisk in the yolk, half the Gruyère and the herbs. Season.
+- Sauce | 8 | Soften the shallot in the butter, add the stock with a squeeze of lemon juice. Whisk the cornstarch into the cream, add with the mustard and simmer until thick. Off the heat, whisk in the yolk, half the Gruyère and the herbs, then stir over low heat until the sauce reaches 74°C (165°F). Season.
 - Fill | | Fold the lobster into the sauce and spoon into the shells. Top with the rest of the cheeses.
-- Broil | 4 | Broil until bubbling and golden. Serve with lemon.
+- Broil | 4 | Broil until bubbling, golden and 74°C (165°F) in the centre. Serve with lemon.
 
 # lobster-bisque | 6 | Hard
 Lobster shells and bodies (from 2 lobsters) | 2 | M
@@ -526,7 +525,8 @@ Mussels | 2 kg | M
 Butter | 3 tbsp | D
 Shallots | 2 | V
 Garlic | 4 cloves | V
-Dry white wine or Belgian beer | 1 cup | P
+Fish or vegetable broth | 1 cup | P
+Lemon juice | 2 tsp | P
 Fresh thyme | 3 | V
 Heavy cream | 1/2 cup | D
 Fresh parsley | 1/2 cup | V
@@ -535,7 +535,7 @@ Mayonnaise | 1/2 cup | P
 Vegetable oil for frying | 2 l | S
 Salt and pepper | taste | S
 - Frites | 8 | Cut the potatoes into thin fries, rinse and dry. Fry at 150°C (300°F) until soft but pale. Drain.
-- Mussels | 6 | Scrub the mussels. Soften the shallots and garlic in the butter in a big pot, add the wine and thyme, then the mussels. Cover and steam until open. Throw away any that stay closed.
+- Mussels | 6 | Scrub the mussels. Soften the shallots and garlic in the butter in a big pot, add the broth, lemon juice and thyme, then the mussels. Cover and steam until the shells open wide, about 5 minutes. Throw away any that stay closed.
 - Finish | 1 | Stir in the cream and parsley.
 - Crisp | 4 | Fry the fries again at 185°C (365°F) until crisp and golden. Salt and serve with the mussels and mayo.
 
