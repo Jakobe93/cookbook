@@ -58,7 +58,7 @@ puppy-chow-muddy-buddies | Cereal coated in chocolate and peanut butter and toss
 candy-apples | Apples dipped in a shiny, crunchy red cinnamon candy coating. A fall fair favourite.
 cake-pops | Balls of cake and frosting on sticks, dipped in candy melts and decorated.
 turtles-pecan-caramel-clusters | Pecans topped with soft caramel and milk chocolate. A homemade version of the Canadian classic.
-rum-free-rum-balls | No-bake balls of wafer crumbs, cocoa and pecans with rum flavour but no alcohol.
+rum-balls | No-bake balls of wafer crumbs, cocoa and pecans with rum flavour but no alcohol.
 cinnamon-rolls | Soft, fluffy rolls swirled with cinnamon sugar and topped with cream cheese icing.
 thunder-bay-persians | A Thunder Bay original: a fried cinnamon bun topped with sweet pink berry icing.
 churros-with-chocolate-sauce | Crispy fried dough sticks rolled in cinnamon sugar and dunked in thick chocolate sauce.

@@ -582,7 +582,7 @@ apple-dumplings | Pastry: 1,2,3,11 | Filling: 4-7 | Syrup: 8-10
 saskatoon-berry-crumble | Fruit: 1-4 | Crumble: 5-10
 cake-pops | Cake balls: 1,2 | Coating: 3-6
 turtles-pecan-caramel-clusters | Clusters: 1,2,3 | Chocolate: 4,5
-rum-free-rum-balls | Balls: 1-7 | Coating: 8
+rum-balls | Balls: 1-7 | Coating: 8
 cinnamon-rolls | Dough: 1-6,13 | Filling: 7-9 | Icing: 10-12
 thunder-bay-persians | Dough: 1-8,14 | Frying: 9 | Pink icing: 10-13
 churros-with-chocolate-sauce | Dough: 1-6,11 | Frying and coating: 7,8 | Chocolate sauce: 9,10

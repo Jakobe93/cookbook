@@ -359,7 +359,7 @@ Flaky salt | pinch | S
 - Caramel | 3 | Melt the caramels with the cream until smooth and spoon over each cluster.
 - Chocolate | 30 | Melt the chocolate, spoon over each cluster, sprinkle with flaky salt and chill until set.
 
-# rum-free-rum-balls | 30 | Easy
+# rum-balls | 30 | Easy
 Vanilla wafer crumbs | 2 1/2 cup | P
 Icing sugar | 1 cup | P
 Cocoa powder | 3 tbsp | P

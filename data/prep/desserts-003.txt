@@ -29,7 +29,7 @@ puppy-chow-muddy-buddies | keeps 7
 candy-apples | keeps 3
 cake-pops | keeps 7 ; ahead 2: Bake the cake ; ahead 3 @1-2: Make and roll the cake balls and refrigerate
 turtles-pecan-caramel-clusters | keeps 14
-rum-free-rum-balls | keeps 21 ; window 24-336h @1-3: Make the rum balls and store them airtight (they need a day to mellow)
+rum-balls | keeps 21 ; window 24-336h @1-3: Make the rum balls and store them airtight (they need a day to mellow)
 cinnamon-rolls | keeps 3 ; freezes 3 ; window 8-16h @1-4: Make, fill and pan the rolls, cover and refrigerate overnight; let them rise an hour at room temperature before baking
 thunder-bay-persians | keeps 2 ; freezes 2 ; window 8-24h @1-2: Make the dough and let it rise slowly in the fridge
 churros-with-chocolate-sauce | keeps 0
