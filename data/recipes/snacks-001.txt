@@ -100,7 +100,7 @@ Tortilla chips, gluten-free | 300 g | P
 # french-onion-dip | 8 | Easy
 Onions | 2 | V
 Butter | 2 tbsp | D
-Sour cream | 1 1/2 cup | D
+Sour cream | 1 cup | D
 Cream cheese | 125 g | D
 Garlic powder | 1/2 tsp | P
 Worcestershire sauce, gluten-free | 1 tsp | P
@@ -288,7 +288,7 @@ Salt | taste | S
 
 # edamame-hummus | 6 | Easy
 Edamame, shelled, frozen | 2 cup | F
-Tahini | 3 tbsp | P
+Tahini | 1/3 cup | P
 Lemon | 1 | V
 Garlic | 1 clove | V
 Fresh cilantro or mint | 1/4 cup | V
@@ -390,8 +390,8 @@ Ketchup and mustard | 1/2 cup | P
 
 # deviled-eggs | 12 | Easy
 Eggs | 12 | D
-Mayonnaise | 1/3 cup | P
-Dijon mustard | 1 tsp | P
+Mayonnaise | 1/2 cup | P
+Dijon mustard | 2 tsp | P
 White vinegar or pickle juice | 1 tsp | P
 Smoked paprika | pinch | P
 Fresh chives | 1 tbsp | V
@@ -604,7 +604,7 @@ Sour cream | 1/2 cup | D
 Vegetable oil | 3 tbsp | S
 - Beef | 8 | Brown the beef, drain, and add the taco seasoning with a splash of water. Make sure no pink is left in the meat (71°C).
 - Fill | | Heat the oven to 220°C (425°F). Warm the tortillas, fill each with a spoonful of beef and cheese, fold in half and lay on an oiled sheet pan.
-- Bake | 12 | Brush with oil and bake, flipping once, until crisp. Serve with guacamole, salsa and sour cream.
+- Bake | 18 | Brush with oil and bake, flipping once halfway, until crisp and golden. Serve with guacamole, salsa and sour cream.
 
 # crispy-wontons-with-sweet-chili | 6 | Easy
 Ground pork | 250 g | M
@@ -625,7 +625,7 @@ Fresh cheese curds | 400 g | D
 All-purpose flour | 1 cup | P
 Baking powder | 1 tsp | P
 Garlic powder | 1/2 tsp | P
-Cold milk or beer | 3/4 cup | D
+Cold milk or sparkling water | 3/4 cup | D
 Egg | 1 | D
 Ranch or marinara | 1/2 cup | P
 Vegetable oil for frying | 1 l | S

@@ -1,0 +1,191 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# chocolate-protein-bites
+src Oh Sweet Basil | https://ohsweetbasil.com/protein-no-bake-chocolate-energy-bites-recipe
+src Bless This Mess | https://www.blessthismessplease.com/chocolate-peanut-butter-protein-balls/
+ok  Oh Sweet Basil uses 1 cup oats, 1/2 cup nut butter, 1/4 cup honey, 1/4 cup protein powder, 1/2 cup chocolate chips for 12 balls; Bless This Mess 1 cup oats, 1 cup peanut butter, 1/3 cup honey, 16 bites. Ours (1 cup oats, 1/2 cup peanut butter, 1/4 cup honey, 16 balls) is in the same range.
+fix Chocolate protein powder 1/2 cup -> 1/4 cup: Oh Sweet Basil uses 1/4 cup and Bless This Mess 4 tbsp (1/4 cup) for 1 cup oats; 1/2 cup would be dry and chalky
+# chocolate-zucchini-bread
+src Love and Lemons | https://www.loveandlemons.com/chocolate-zucchini-bread/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/double-chocolate-zucchini-bread.html/comment-page-8
+ok  Once Upon a Chef (one loaf, 16 slices) uses 1 2/3 cups flour, 1/3 cup cocoa, 2 cups zucchini, 1/2 cup butter, about 3/4 cup sugar, 2 eggs, 1 cup chips, 350°F for 60 to 65 minutes; Love and Lemons (two loaves) 2 1/2 cups flour, 3 cups zucchini, 1 cup oil, 1 cup sugar, 3 eggs, 40 to 60 minutes. Ours (1 1/2 cups flour, 1 1/2 cups zucchini, 1/2 cup oil, 3/4 cup sugar, 2 eggs, 175°C, 55 minutes) matches the ratios.
+ok  Leavening: Once Upon a Chef uses 1/2 tsp soda plus 1/2 tsp baking powder per 1 2/3 cups flour; ours uses 1 tsp soda, helped by the yogurt and natural cocoa, so it is in range.
+# christmas-tree-veggie-platter
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/christmas-tree-vegetable-platter-dip
+src Lil Luna | https://lilluna.com/christmas-tree-veggie-platter/
+ok  Both build the tree from a broccoli triangle with cherry tomato ornaments and yellow pepper strips and a pepper star; Lil Luna uses 1 large crown broccoli, 1 cup tomatoes, 1 pepper for 12, Feel Good Foodie serves 10. Ours (2 broccoli, 20 tomatoes, 1 pepper, 1 cup hummus, serves 10) agrees.
+# cinnamon-apple-rings
+src Taste of Home | https://www.tasteofhome.com/recipes/apple-fritter-rings/print/
+src LMLD | https://lmld.org/fried-apple-rings/
+ok  Taste of Home uses 1 cup flour, 2/3 cup milk, 1 egg for 5 apples with 1/2 inch rings and 1/4 cup cinnamon sugar; LMLD 1 cup flour, 1 cup buttermilk, 1 egg, 3 to 4 apples, about 2 minutes frying. Ours (1/2 cup flour, 1/3 cup milk, 1 egg, 2 apples, 1 cm rings, sugar and cinnamon coating) scales correctly.
+fix Added Baking powder 1/2 tsp: Taste of Home uses 1 tsp and LMLD 1/4 tsp per cup of flour, ours had none so the coating would be flat; the batter step now lists it
+# cinnamon-sugar-pita-chips
+src Budget Bytes | https://www.budgetbytes.com/cinnamon-pita-crisps
+src My Sequined Life | https://www.mysequinedlife.com/homemade-cinnamon-sugar-pita-chips/
+ok  Budget Bytes uses 2 split pitas, 2 tbsp butter, 1 tbsp sugar, 1/2 tsp cinnamon at 400°F for 8 to 10 minutes; My Sequined Life 4 pitas, 3 tbsp melted butter or coconut oil, 4 tsp sugar, 1 tsp cinnamon, 8 to 13 minutes. Ours (4 split pitas, 3 tbsp fat, 3 tbsp sugar, 2 tsp cinnamon, 190°C for 10 minutes) is a little sweeter but within range and the oven setting is close.
+# cocktail-meatballs
+src Budget Bytes | https://www.budgetbytes.com/grape-jelly-meatballs/
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/grape-jelly-slow-cooker-meatballs-9840232.amp
+ok  Budget Bytes uses 454 g beef and pork, 1 egg, 1/3 cup crumbs, 3/4 cup grape jelly and 3/4 cup chili sauce for 24 meatballs, 400°F oven, 160 to 165°F; Food Network uses 1 cup jelly to 2 cups chili sauce for a 32 oz bag of meatballs. Scaled to our 750 g of meat, ours (1/2 cup crumbs, 1 egg, 1 cup jelly, 1 cup chili sauce) matches.
+ok  Ours already states 71°C for ground meat and bakes at 200°C (400°F), same as Budget Bytes.
+# coconut-shrimp
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/easy-coconut-shrimp/
+src Preppy Kitchen | https://preppykitchen.com/coconut-shrimp/
+ok  Sally's uses 454 g shrimp, 1/3 cup flour, 2 eggs, 3/4 cup panko, 1 cup sweetened coconut, pan-fried about 2 minutes per side, or oven 400°F about 17 minutes; Preppy Kitchen 900 g shrimp, 1 cup flour, 3 eggs, 1 1/4 cups each panko and coconut, fried at 350°F for 1 to 2 minutes. Ours (500 g, 1/2 cup flour, 2 eggs, 1/2 cup panko, 1 cup coconut, 175°C, oven 220°C for 10 to 12 minutes) agrees.
+ok  Doneness is already stated as pink and opaque, which meets the shellfish rule.
+# coffee-cake-muffins
+src Just a Taste | https://www.justataste.com/sour-cream-coffee-cake-muffins-with-streusel-topping/
+src Sugar Spun Run | https://sugarspunrun.com/coffee-cake-muffins/
+ok  Just a Taste uses 2 1/4 cups flour, 1 cup sugar, 1 cup sour cream, 2 eggs, 2 tsp baking powder plus 1/2 tsp soda, 350°F for 18 to 22 minutes, 12 muffins; Sugar Spun Run 1 3/4 cups flour, 1 cup sour cream, 1 egg, 350°F after a 425°F start, about 20 to 22 minutes. Ours (2 cups flour, 3/4 cup sour cream plus 1/3 cup milk, 1 egg, 2 tsp baking powder, 190°C for 22 minutes, 12) is a bit less sweet but within normal variation.
+ok  Streusel: Just a Taste uses 1/2 cup flour, 1/2 cup sugar, 4 tbsp butter, 1 tsp cinnamon; ours 1/3 cup flour, 1/2 cup brown sugar, 1/4 cup butter, 2 tsp cinnamon, layered the same way.
+# cottage-cheese-fruit-cups
+src Dairyland | https://dairyland.ca/en/recipes/berry-and-cottage-cheese-fruit-cups
+src The Picky Eater | https://pickyeaterblog.com/cottage-cheese-with-fruit/
+ok  The Picky Eater serves 2 with 1 cup cottage cheese, about 1 1/4 cups fruit and 1/2 tbsp honey; Dairyland serves 4 with 500 g cottage cheese, 2 cups berries and 1 tbsp maple syrup. Ours (1 cup cottage cheese, 1 1/2 cups fruit, 1 tsp honey, serves 2) agrees.
+# cowboy-caviar
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/cowboy-caviar.html
+src Cookie and Kate | https://cookieandkate.com/cowboy-caviar-recipe/
+ok  Once Upon a Chef uses 1 can black beans, 1 can black-eyed peas, 1 1/2 cups corn, 1 pepper, 1 cup red onion, 3 tbsp red wine vinegar, 2 tbsp lime juice, 1/2 cup oil, serves 8; Cookie and Kate 3 cans beans and peas, 1 1/2 cups corn, tomatoes, 1 pepper, 3 tbsp vinegar, 1/3 cup oil, at least 20 minutes marinating. Ours (2 cans, 1 cup corn, 2 peppers, tomatoes, 3 tbsp vinegar, 1/4 cup oil, 30 minute chill) agrees; red wine vinegar is vinegar, not wine, so it stays.
+# cranberry-nut-bread
+src Once Upon a Chef | https://www.onceuponachef.com/?p=13383
+src MyPlate | https://www.choosemyplate.gov/recipes/supplemental-nutrition-assistance-program-snap/cranberry-nut-bread
+ok  MyPlate uses 2 cups flour, 2/3 cup sugar, 1 1/2 tsp baking powder, 3/4 cup orange juice, 1/4 cup butter, 1 egg, 1 cup cranberries, 1/3 cup walnuts, 350°F for 50 to 60 minutes; Once Upon a Chef 2 cups flour, 1 cup plus 2 tbsp sugar, 1 cup liquid, 6 tbsp butter, 1 egg, 1 cup cranberries, 1/2 cup nuts, 375°F then 350°F for 65 minutes. Ours (2 cups flour, 3/4 cup sugar, 3/4 cup orange juice and water, 1/4 cup butter, 1 egg, 175°C for 60 minutes) agrees.
+ok  Ours has 1 1/2 cups cranberries against 1 cup in both sources, which is more fruit but still holds in this batter.
+# cranberry-orange-scones
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/glazed-cranberry-orange-scones
+src Natasha's Kitchen | https://natashaskitchen.com/cranberry-orange-scones-recipe/
+ok  Sally's (8 wedges) and Natasha's (12 wedges) both use 2 cups flour, 1/2 cup cold butter, 1/2 cup heavy cream plus 1 egg, 1 tbsp baking powder (Sally's 2 1/2 tsp), 400°F; ours matches on flour, butter, baking powder, sugar (1/3 cup between 3 tbsp and 1/2 cup), cranberries (3/4 cup dried like Natasha's), orange glaze and 200°C.
+fix Heavy cream 2/3 cup -> 1/2 cup: both sources use 1/2 cup cream with the egg for 2 cups flour, 2/3 cup would make the dough too wet to cut into wedges
+fix Salt 1/4 tsp -> 1/2 tsp: both sources use 1/2 tsp
+fix Bake time 18 -> 22 minutes: Sally's bakes 8 large wedges 22 to 25 minutes (Natasha's 12 smaller ones 15 to 17)
+# crescent-veggie-pizza
+src Dinner at the Zoo | https://www.dinneratthezoo.com/veggie-pizza
+src Kitchen Fun With My 3 Sons | https://kitchenfunwithmy3sons.com/crescent-roll-veggie-pizza/
+ok  Dinner at the Zoo uses 2 cans crescent dough, 12 oz cream cheese, 1/2 cup sour cream, 1 ranch packet, 375°F for 15 minutes, serves 12; Kitchen Fun uses 12 oz cream cheese, 3/4 cup sour cream, 1 cup cheddar, 350°F to package time. Ours (2 crescent sheets, 250 g cream cheese, 1/2 cup sour cream, ranch seasoning, 75 g cheddar, 190°C for 12 minutes, serves 12) is in range; the step already says bake until golden.
+# crispy-mini-tacos
+src Spend With Pennies | https://www.spendwithpennies.com/crispy-tacos/
+src Wide Open Country | https://www.wideopencountry.com/recipes/mini-beef-tacos
+ok  Spend With Pennies uses 1 lb beef, 2 tbsp taco seasoning, 18 small tortillas for 4 servings, 425°F for 18 to 22 minutes; Wide Open Country 20 mini corn tortillas, 425°F for 10 minutes then flipped for 8 more. Ours matches on beef, seasoning, tortillas and oven temperature, and already states 71°C for the beef.
+fix Bake time 12 -> 18 minutes: both sources bake at 425°F for about 18 minutes (18 to 22 and 10 + 8 with a flip); 12 would leave the tortillas soft
+# crispy-roasted-chickpeas
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/crispy-roasted-chickpeas.html
+src The Kitchn | https://www.thekitchn.com/how-to-make-crispy-roasted-chickpeas-in-the-oven-cooking-lessons-from-the-kitchn-219753
+ok  The Kitchn uses 2 cans, 2 tbsp oil, 1/2 to 3/4 tsp salt, 2 to 4 tsp spices added after roasting, 400°F for 20 to 30 minutes, shaking every 10; Once Upon a Chef 1 can, 1 tbsp oil, 1/2 tsp salt, 425°F for 20 to 25 minutes. Ours (2 cans, 2 tbsp oil, 1/2 tsp salt, 2 tsp spices tossed on after, 200°C for 30 minutes) agrees.
+# crispy-roasted-edamame
+src Our Best Bites | https://ourbestbites.com/crispy-roasted-edamame/
+src She Likes Food | https://www.shelikesfood.com/crispy-roasted-edamame/print/26060/
+ok  Our Best Bites uses a 12 oz bag (about 2 cups), 1 tbsp oil, 1 tsp salt, 1/2 tsp each garlic and onion powder, 425°F for 22 to 25 minutes; She Likes Food 2 cups, 1 tbsp oil plus 1/2 tsp sesame oil, 1/2 tsp garlic, 1/2 tsp salt, 425°F for about 20 minutes. Ours (2 cups, 1 tbsp sesame oil, 1/2 tsp garlic powder, 1/2 tsp salt, 200°C for 25 minutes, patted dry) agrees.
+# crispy-roasted-lentils
+src Ela Vegan | https://elavegan.com/crispy-roasted-lentils/
+src Plant-Based RD | https://plantbasedrdblog.com/2024/05/how-to-make-crispy-roasted-lentils/
+ok  Ela Vegan uses 3/4 cup dry lentils, 1 tbsp oil, 1/2 tsp salt, roasted at 190°C for 25 to 30 minutes; Plant-Based RD 3/4 cup, 1 tbsp oil, 425°F for 20 to 23 minutes. Scaled to our 1 cup, oil (2 tbsp) is a little generous but fine; salt, spices and 200°C for 25 minutes agree.
+fix Cook time 15 -> 20 minutes: Ela Vegan simmers brown lentils 20 to 25 minutes and Plant-Based RD 15 to 17 for small French lentils, so brown or green lentils need about 20
+# crispy-wontons-with-sweet-chili
+src Hot Thai Kitchen | https://hot-thai-kitchen.com/fried-wonton-recipe
+src Dinner at the Zoo | https://www.dinneratthezoo.com/fried-wonton-recipe
+ok  Hot Thai Kitchen uses 250 g pork for about 40 wontons with 1 tsp filling each, fried at 160°C for under a minute; Dinner at the Zoo 1 lb pork with 3/4 tsp filling per wrapper, 375°F for 3 to 5 minutes. Ours (250 g pork, 30 wrappers, 1 tsp filling, 180°C) agrees, and the pork is already taken to 71°C.
+# crostini-bar
+src Jessica Gavin | https://www.jessicagavin.com/how-to-make-crostini/
+src Gimme Some Oven | https://www.gimmesomeoven.com/crostini-recipe
+ok  Jessica Gavin uses 1 baguette and 1/4 cup olive oil for 24 slices; Gimme Some Oven 1 baguette, 1/4 inch slices, lightly brushed. Ours (2 baguettes, 1/3 cup oil, garlic rubbed on after toasting, as both suggest) matches.
+fix Toast step had no oven temperature: added 190°C (375°F) (Jessica Gavin 350°F for 10 to 12 minutes, Gimme Some Oven 375°F for 12 to 15), timer 10 -> 12 minutes, and flip halfway
+# crudite-platter-with-dip
+src Arthritis Foundation | https://www.arthritis.org/health-wellness/healthy-living/recipes/vegetarian/crudites-herb-garlic-yogurt-dip
+src The Recipe Critic | https://therecipecritic.com/greek-yogurt-dip/
+ok  The vegetable mix and herb, garlic and lemon yogurt dip match the Arthritis Foundation recipe (Greek yogurt with dill, chives and garlic, serves 8).
+fix Greek yogurt 1 cup -> 1 1/2 cup and herbs 3 tbsp -> 1/4 cup: Arthritis Foundation uses 2 cups yogurt for 8 and Recipe Critic 1 1/2 cups for 6, so 1 cup was only about 2 tbsp each for 8 people
+# cucumber-sushi-bites
+src Crafty Cooking Mama | https://www.craftycookingmama.com/cucumber-crab-sushi-with-spicy-mayo/
+src Belly Full | https://bellyfull.net/?p=78035
+ok  Crafty Cooking Mama uses 6 oz imitation crab, 1 1/2 tbsp mayo, 1 1/2 tbsp sriracha, 2 large cucumbers for 4; Belly Full 2 crab sticks, 1/4 cup mayo, 1 1/2 tsp sriracha, 1/2 avocado, 1 tsp soy for 6 boats. Ours (150 g crab, 2 tbsp mayo, 1 tsp sriracha, 1/2 avocado, tamari for dipping, serves 4) agrees.
+# cucumber-tomato-feta-cups
+src The Comfort of Cooking | https://www.thecomfortofcooking.com/?p=137
+src Cookin' Canuck | https://www.cookincanuck.com/?p=19162
+ok  Both use about 2 tsp to 1 tbsp of filling per cup: The Comfort of Cooking fills 15 cups from 2 cucumbers with tomato, onion, olives, feta, oregano and oil; Cookin' Canuck gets 12 cups from 1 English cucumber with about 2 tsp filling each. Our greek salad filling (tomatoes, feta, onion, olives, oregano, vinegar, oil) matches theirs.
+fix English cucumber 1 -> 2: our filling is about 1 1/2 cups, enough for 2 cucumbers (Comfort of Cooking fills 15 cups, about 1 cup of filling, from 2 cucumbers), one cucumber would leave most of it over
+# date-and-nut-bars
+src King Arthur | https://www.kingarthurbaking.com/recipes/no-bake-chocolate-and-date-energy-bars-recipe
+src Kitchen at Hoskins | https://www.kitchenathoskins.com/wprm_print/no-bake-date-and-nut-bars
+ok  Kitchen at Hoskins uses 18 Medjool dates (about 270 g), 1 1/2 cups almonds and cashews, 9x5 pan, chilled at least 4 hours, 12 bars; King Arthur 1 cup cashews with oats and honey, 8 1/2 x 4 1/2 pan, chilled about 1 hour, 8 bars. Ours (1 1/2 cups dates, 1 1/2 cups almonds and cashews, 20 cm pan, 1 hour chill, 12 bars) agrees.
+# deviled-eggs
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/deviled-eggs.html
+src Jessica Gavin | https://www.jessicagavin.com/deviled-eggs/
+ok  Once Upon a Chef boils the eggs 11 minutes then ice water; Jessica Gavin 12 minutes simmer then ice bath, so our 11 minutes is fine and the eggs are fully set.
+fix Mayonnaise 1/3 cup -> 1/2 cup and Dijon 1 tsp -> 2 tsp (for 12 eggs): Once Upon a Chef uses 3 tbsp mayo and 1 tsp mustard for 6 eggs, Jessica Gavin 1/4 cup mayo and 2 tsp Dijon for 6
+# dolmas-stuffed-grape-leaves
+src Budget Bytes | https://www.budgetbytes.com/dolmas-stuffed-grape-leaves/
+src The Mediterranean Dish | https://www.themediterraneandish.com/stuffed-grape-leaves-dolmades/
+ok  Budget Bytes uses about 40 leaves, 1 1/2 cups long-grain rice, 1 onion, 4 tbsp oil, 6 tbsp lemon juice, water to cover, simmered 30 to 40 minutes; The Mediterranean Dish 1 jar of leaves, 1 1/2 cups rice, herbs, lemon juice, simmered about 1 hour 15 minutes. Ours (40 leaves, 1 cup rice, 1/2 cup oil, 2 lemons, 45 minutes, weighed with a plate, loose rolls) agrees.
+# double-chocolate-muffins
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/double-chocolate-muffins/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/chocoholic-muffins.html
+ok  Sally's uses 2 cups flour, 1/2 cup cocoa, 1 cup sugar, 1 tsp soda, 1/2 cup oil, 2 eggs, 5 minutes at 425°F then 350°F for 15 to 16 minutes; Once Upon a Chef 1 3/4 cups flour, 2/3 cup cocoa, 1 cup liquid, 8 minutes at 425°F then 350°F for 12. Ours (1 3/4 cups flour, 1/2 cup cocoa, 3/4 cup sugar, 1 cup milk, 5 minutes at 200°C then 175°C for 15) agrees.
+# edamame-hummus
+src Cookie and Kate | https://cookieandkate.com/edamame-hummus-recipe/
+src The Woks of Life | https://thewoksoflife.com/edamame-hummus/
+ok  Cookie and Kate boils frozen edamame 4 to 6 minutes, The Woks of Life 5 minutes; ours boils 4. Oil (3 tbsp), lemon, garlic, water and cumin are within their ranges.
+fix Tahini 3 tbsp -> 1/3 cup: Cookie and Kate uses 1/3 cup and The Woks of Life 1/4 cup for 1 1/2 cups edamame, so 3 tbsp for our 2 cups was too little to make it creamy
+# elote-cups
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/esquites
+src RecipeTin Eats | https://recipetineats.com/mexican-corn-salad/
+ok  Tastes Better From Scratch uses 3 cups corn, 1 tbsp butter, mayo and crema 1 tbsp per serving, 1/3 cup cotija, cooked 5 to 8 minutes; RecipeTin Eats 5 cups corn, 2 tbsp butter, 1/4 cup mayo, 1/4 cup sour cream, 5 minutes browning. Ours (3 cups corn, 1 tbsp butter, 2 tbsp mayo, 2 tbsp sour cream, 50 g cotija, 6 minutes charring) agrees.
+# everything-bagel-bites
+src Wellness by Kay | https://wellnessbykay.com/cream-cheese-stuffed-everything-bagel-bites/
+src Skinnytaste | https://www.skinnytaste.com/stuffed-bagel-balls
+ok  Wellness by Kay and Skinnytaste both use 1 cup flour, 1 cup Greek yogurt, 2 tsp baking powder, 4 to 5 tbsp cream cheese, 8 balls, 375°F for 25 to 27 minutes. Ours has 1 1/2 cups flour to 1 cup yogurt for 16 smaller balls (drier, easier to handle), 2 tsp baking powder, 100 g cream cheese and 22 minutes at 190°C, which is right for the smaller size.
+# falafel-bites-with-tahini
+src RecipeTin Eats | https://www.recipetineats.com/falafel-recipe/comment-page-8/
+src Love and Lemons | https://www.loveandlemons.com/FALAFEL
+ok  RecipeTin Eats (225 g dried chickpeas) fries at 180 to 190°C for about 4 minutes, 1/2 tsp baking powder, 1 1/2 tsp salt, tahini sauce 4 tbsp tahini, 2 tbsp lemon, 4 tbsp water; Love and Lemons 1 cup chickpeas, 1/2 cup onion, 3 garlic, 1 tsp each cumin and coriander. Ours matches on spices, onion, garlic, baking powder, frying temperature and tahini sauce.
+fix Parsley 1/2 cup -> 1 cup and cilantro 1/2 cup -> 1 cup: both sources use 1 cup of each per cup of dried chickpeas, ours had half the herbs and would not be green
+# french-onion-dip
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/french-onion-dip.html
+src RecipeTin Eats | https://recipetineats.com/homemade-french-onion-dip/
+ok  Once Upon a Chef cooks 3 cups onion in 3 tbsp butter about 20 minutes, RecipeTin Eats 2 1/2 cups onion 25 to 30 minutes; both use 4 oz cream cheese with only 3/4 to 1 cup sour cream and mayo (about 2 1/4 cups of dip). Ours cooks the onions 30 minutes and has 125 g cream cheese, matching.
+fix Sour cream 1 1/2 cup -> 1 cup: both sources make about 2 1/4 cups from 2 1/2 to 3 cups of onion with 3/4 to 1 cup sour cream and mayo, so 1 1/2 cups of sour cream drowned our two onions
+# fried-calamari
+src The Mediterranean Dish | https://themediterraneandish.com/fried-calamari-recipe/comment-page-4
+src Billy Parisi | https://www.billyparisi.com/fried-calamari/
+ok  The Mediterranean Dish (1 lb squid) uses 1 1/2 cups flour, 1/3 cup cornstarch, a 30 minute milk soak, oil at 350 to 365°F, about 3 minutes; Billy Parisi 1 lb, 1 1/2 cups flour, 1/2 cup cornstarch, 20 minute buttermilk soak, 350°F, up to 3 minutes. Ours (500 g, oat milk soak 15 minutes, paprika and garlic powder) agrees on method and the flour to cornstarch ratio.
+fix Flour 3/4 cup -> 1 1/2 cups and cornstarch 1/4 cup -> 1/3 cup: both sources use 1 1/2 cups flour and 1/3 to 1/2 cup cornstarch per pound of squid, ours had half
+fix Fry step 190°C (375°F) for 1 1/2 minutes -> 175°C (350°F) for 2 to 3 minutes: both sources fry at 350°F for up to 3 minutes; also added doneness, until the squid is opaque and cooked through (74°C (165°F))
+# fried-cheese-curds
+src Berly's Kitchen | https://www.berlyskitchen.com/fried-cheese-curds/
+src Food Network | https://www.foodnetwork.com/recipes/amanda-freitag/fried-cheese-curds-3168939.amp
+ok  Berly's Kitchen uses 1 cup flour, 1 1/2 tsp baking powder, 1 cup buttermilk and beer, 1 lb curds, oil at 375°F for about 1 minute; Food Network 1 cup flour, 1 1/2 tsp baking powder, 1 cup club soda, 1 lb curds, 360°F for about 1 minute. Ours (1 cup flour, 1 tsp baking powder, 3/4 cup liquid plus egg, 400 g curds, 185°C for 1 minute) agrees.
+fix Cold milk or beer -> cold milk or sparkling water: no alcohol; Berly's Kitchen and Food Network both say club soda works in the batter
+# frozen-banana-bites
+src Weelicious | https://weelicious.com/frozen-chocolate-peanut-butter-banana-bites-recipe/
+src Oprah Daily | https://www.oprah.com/food/frozen-chocolate-peanut-butter-banana-bites-recipe
+ok  Weelicious uses 2 bananas, 5 tbsp peanut butter, 1 cup chocolate chips with 1 tbsp coconut oil, 1 hour freeze before and after dipping; Oprah Daily 3 bananas, 1/3 cup peanut butter, 6 oz chocolate, freeze about 2 hours. Ours (2 bananas, 1/2 cup chips for half-dipping, 2 tbsp peanut butter, optional sandwiching, 1 hour freeze) agrees.
+# frozen-grapes
+src The Harvest Kitchen | https://www.theharvestkitchen.com/how-to-freeze-grapes/
+src Healthy Little Foodies | https://www.healthylittlefoodies.com/frozen-grapes/
+ok  Both freeze washed, dried seedless grapes on a tray then bag them; neither needs lime or sugar, which stay optional in ours.
+fix Freeze time 120 -> 180 minutes: The Harvest Kitchen says 3 to 4 hours (overnight is better), 2 hours is not solid
+fix Young children: "cut in half" -> cut lengthwise into quarters for children under 4: Healthy Little Foodies says grapes for under 4s must be quartered lengthways (choking hazard)
+# fruit-and-nut-clusters
+src Handmade Charlotte | https://www.handmadecharlotte.com/60650/
+src Cook Nourish Bliss | https://cooknourishbliss.com/2018/01/31/dark-chocolate-fruit-nut-clusters/
+ok  Handmade Charlotte uses 1 cup chocolate chips with 1 cup of nuts, seeds and cranberries for 12 clusters; Cook Nourish Bliss 8 oz chocolate with 1 cup nuts and 1/2 cup cranberries for 20, chilled about 1 hour. The mix of almonds, pecans or cashews, cranberries and pumpkin seeds matches.
+fix Dark chocolate 150 g -> 225 g: ours had about 1 2/3 cups of nuts, fruit and seeds, and the sources use 170 to 225 g chocolate for 1 to 1 1/2 cups; 150 g would not hold the clusters together
+fix Set time 20 -> 60 minutes: Cook Nourish Bliss chills about 1 hour until set
+# fruit-platter-with-yogurt-dip
+src Mel's Kitchen Cafe | https://www.melskitchencafe.com/fresh-fruit-with-honey-yogurt-dip-sugar-rush-reinvented-8/
+src American Heart Association | https://recipes.heart.org/en/recipes/sliced-fruit-with-honey-vanilla-yogurt-dip
+ok  Mel's Kitchen Cafe uses 2 cups Greek yogurt, 1/4 to 1/2 cup honey and cinnamon for 8; the AHA recipe 1 1/2 cups yogurt, 1 tbsp honey and 1 tsp vanilla for 4. The fruit selection and honey and vanilla yogurt flavour agree.
+fix Greek yogurt 1 1/2 cup -> 2 cup and honey 3 tbsp -> 1/4 cup: for 10 servings the sources use 1 1/2 to 2 cups of dip per 4 to 8 people, so 1 1/2 cups was too little; honey keeps the same ratio as Mel's vanilla version
+# furikake-snack-mix
+src Just One Cookbook | https://www.justonecookbook.com/furikake-chex-mix
+src Metropolitan Market | https://www.metropolitan-market.com/recipes/furikake-snack-mix
+ok  Both use cereal squares, pretzels, butter, corn syrup, sugar, soy sauce and furikake at 250°F (120°C); our 1/3 cup butter, 1/4 cup syrup, 1/4 cup sugar and 1 tbsp soy for about 8 cups agree with their ratios scaled down.
+fix Bake time 35 -> 60 minutes, stirring every 15 minutes instead of 10: both sources bake at 250°F for 1 hour, tossing every 15 minutes, 35 minutes would leave it soft
+# game-day-snack-stadium
+src King Soopers | https://www.kingsoopers.com/bl/diy/snack-stadium
+src SheKnows | https://www.sheknows.com/food-and-recipes/articles/1026799/super-bowl-stadium-appetizer-platter-recipe/
+ok  Neither page gives amounts. Both build the field from guacamole and dips with end zones of salsa or cheese dip and chips, subs, veg and popcorn as the stands (SheKnows serves about 12); ours (seven-layer dip field, guacamole and queso end zones, 16 servings) is the same build.
+fix Stands step: added reheating the wings and pigs in a blanket to 74°C (165°F), keeping hot food at 60°C (140°F) or above and cold dips at 4°C (40°F) or below, and discarding after 2 hours (the build has hot and cold food standing for a game)
+# garlic-knots
+src Damn Delicious | https://damndelicious.net/2014/04/14/easy-garlic-parmesan-knots/
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/garlic-knots-recipe/
+ok  Damn Delicious uses 1 lb pizza dough cut into 12 knots, 1/4 cup butter, 2 tbsp parmesan and parsley, 400°F; Sally's 16 knots from yeast dough, 5 tbsp butter with 3 garlic cloves, 400°F, 30 to 45 minute rest. Ours (450 g dough, 12 knots, 1/4 cup butter, 4 cloves, 200°C, 15 minute rest) agrees.
+fix Bake time 14 -> 18 minutes: Damn Delicious bakes 18 to 22 minutes at 400°F and Sally's 20 to 23, 14 would leave the middle doughy

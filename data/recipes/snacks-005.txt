@@ -82,7 +82,7 @@ Garam masala | 1/2 tsp | P
 Chili powder | 1/2 tsp | P
 Olive oil | 2 tbsp | S
 Salt | 1/2 tsp | S
-- Cook | 15 | Simmer the lentils in water until just tender but holding their shape. Drain and dry very well on a towel.
+- Cook | 20 | Simmer the lentils in water until just tender but holding their shape. Drain and dry very well on a towel.
 - Roast | 25 | Toss with the oil and roast at 200°C (400°F), shaking every 8 minutes, until crunchy.
 - Season | | Toss with the spices and salt while warm.
 
@@ -224,13 +224,14 @@ Salt | 1/4 tsp | S
 # cinnamon-apple-rings | 4 | Easy
 Apples | 2 | V
 All-purpose flour | 1/2 cup | P
+Baking powder | 1/2 tsp | P
 Milk | 1/3 cup | D
 Egg | 1 | D
 Sugar | 1/4 cup | P
 Ground cinnamon | 1 tsp | P
 Butter | 2 tbsp | D
 - Rings | | Core the apples and slice into 1 cm rings.
-- Batter | | Whisk the flour, milk and egg into a smooth batter.
+- Batter | | Whisk the flour, baking powder, milk and egg into a smooth batter.
 - Fry | 8 | Dip the rings and fry in the butter until golden on both sides.
 - Coat | | Toss in the cinnamon sugar while warm.
 
@@ -426,7 +427,7 @@ Pretzels | 3 cup | P
 Popcorn | 6 cup | P
 Shredded lettuce (for turf) | 4 cup | V
 - Build the stadium | 20 | Use a large rectangular tray or a box lined with foil. Line the middle with a long shallow dish of seven-layer dip and the edges with green lettuce "turf".
-- Stands | | Fill rows of loaf pans or containers around the field with wings, chips, pigs in a blanket, subs, vegetables, pretzels and popcorn, like stadium seats.
+- Stands | | Fill rows of loaf pans or containers around the field with wings, chips, pigs in a blanket, subs, vegetables, pretzels and popcorn, like stadium seats. Reheat the wings and pigs in a blanket until steaming hot (74°C (165°F)) and keep them at 60°C (140°F) or above. Keep the dips and vegetables cold at 4°C (40°F) or below, and replace anything left out for more than 2 hours.
 - Fill | | Tuck bowls of guacamole and queso into the end zones. Refill as the game goes on.
 
 # crostini-bar | 10 | Easy
@@ -442,7 +443,7 @@ Prosciutto | 100 g | M
 Arugula | 1 cup | V
 Honey | 2 tbsp | P
 Balsamic glaze | 2 tbsp | P
-- Toast | 10 | Slice the baguettes thinly on an angle, brush with oil and toast until golden. Rub with a cut garlic clove.
+- Toast | 12 | Heat the oven to 190°C (375°F). Slice the baguettes thinly on an angle, brush with oil and toast, flipping halfway, until golden and crisp. Rub with a cut garlic clove.
 - Set out | | Set out the toasts with bowls of goat cheese, fig jam, ricotta, bruschetta, tapenade, prosciutto, arugula, honey and balsamic so guests build their own.
 
 # poutine-bar | 8 | Medium

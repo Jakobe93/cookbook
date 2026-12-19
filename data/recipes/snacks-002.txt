@@ -191,7 +191,7 @@ Marinara sauce | 1 cup | P
 Salt | pinch | S
 - Shape | | Heat the oven to 200°C (400°F). Cut the dough into 12 pieces, roll each into a rope and tie in a loose knot. Set on a lined pan.
 - Rise | 15 | Let them puff for 15 minutes.
-- Bake | 14 | Bake until golden.
+- Bake | 18 | Bake until golden.
 - Garlic butter | 2 | Melt the butter with the minced garlic and salt and brush over the hot knots. Sprinkle with parsley and parmesan. Serve with marinara.
 
 # pao-de-queijo-brazilian-cheese-bread | 24 | Easy
