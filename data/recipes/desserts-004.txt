@@ -115,8 +115,9 @@ Cornstarch | 1 tsp | P
 Baking soda | 1/2 tsp | P
 Rainbow sprinkles | 1/2 cup | P
 Salt | 1/4 tsp | S
-- Dough | 3 | Heat the oven to 175°C (350°F). Beat the butter and sugar, then the egg and vanilla. Stir in the flour, cornstarch, baking soda and salt, then the sprinkles.
-- Bake | 10 | Scoop onto lined pans, press a few more sprinkles on top and bake until just set but still pale. Cool on the pan.
+- Dough | 3 | Beat the butter and sugar, then the egg and vanilla. Stir in the flour, cornstarch, baking soda and salt, then the sprinkles.
+- Chill | 60 | Scoop onto lined pans, press a few more sprinkles on top and chill 1 hour so the cookies hold their shape. Heat the oven to 175°C (350°F) near the end.
+- Bake | 10 | Bake until just set but still pale. Cool on the pan.
 
 # maple-leaf-cream-cookies | 20 | Medium
 Butter, softened | 1 cup | D
@@ -723,7 +724,7 @@ Ground cinnamon | 1 tsp | P
 Eggs | 3 | D
 Vegetable oil | 1 cup | S
 Ripe bananas, mashed | 2 cup | V
-Crushed pineapple (398 ml can), undrained | 1 | P
+Crushed pineapple, undrained | 1 cup | P
 Pecans, chopped | 1 1/2 cup | P
 Vanilla extract | 2 tsp | P
 Cream cheese, softened | 340 g | D
@@ -763,7 +764,7 @@ Eggs | 4 | D
 Vanilla extract | 1 tbsp | P
 Milk | 1 cup | D
 Rainbow sprinkles | 1/2 cup | P
-Butter, softened (frosting) | 1 1/2 cup | D
+Butter, softened (frosting) | 1 cup | D
 Icing sugar | 4 cup | P
 Whipping cream (35%) | 3 tbsp | D
 Salt | 1/2 tsp | S
@@ -791,7 +792,7 @@ Pecans, chopped | 1 cup | P
 Salt | 1/2 tsp | S
 - Batter | 5 | Heat the oven to 175°C (350°F) and line three 23 cm round pans. Melt the chocolate in the boiling water. Beat the butter and sugar, then the yolks, vanilla and chocolate. Add the flour, baking soda and salt alternately with the buttermilk. Whip the whites to stiff peaks and fold in.
 - Bake | 30 | Bake until springy. Cool completely.
-- Frosting | 12 | Cook the evaporated milk, yolks, brown sugar and butter, stirring, until thickened and golden. Stir in the coconut and pecans and cool until spreadable.
+- Frosting | 12 | Cook the evaporated milk, yolks, brown sugar and butter, stirring, until thickened and golden and an instant-read thermometer reads 74°C (165°F). Stir in the coconut and pecans and cool until spreadable.
 - Assemble | | Spread the coconut-pecan frosting between the layers and on top, leaving the sides bare.
 
 # opera-cake | 12 | Hard

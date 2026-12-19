@@ -26,7 +26,7 @@ Whipped cream or berries | 1 cup | D
 Salt | 1/4 tsp | S
 - Melt | 3 | Heat the oven to 175°C (350°F) and line a 20 cm round pan with parchment. Melt the chocolate and butter together.
 - Mix | 2 | Whisk in the sugar, then the eggs one at a time, then the vanilla, salt and sifted cocoa until glossy.
-- Bake | 25 | Pour into the pan and bake until the top forms a thin crust and the middle is just set.
+- Bake | 30 | Pour into the pan and bake until the top forms a thin crust, the middle is just set and an instant-read thermometer in the centre reads at least 93°C (200°F).
 - Cool | 60 | Cool in the pan; it sinks a little. Dust with cocoa and serve with whipped cream or berries.
 
 # 5-minute-mug-cake | 1 | Easy
@@ -271,7 +271,7 @@ Cream of tartar | 1/4 tsp | P
 - Base | 5 | Melt the cream cheese, butter and milk over low heat, whisking until smooth. Cool slightly, then whisk in the yolks, sifted flour and cornstarch, and lemon juice.
 - Meringue | 5 | Whip the whites with the cream of tartar to foamy, then add the sugar gradually and whip just to soft, glossy peaks. Not stiff, or it cracks.
 - Fold | | Fold the meringue into the batter in three additions until smooth. Pour into the pan and tap to remove bubbles.
-- Bake | 70 | Set in a water bath and bake 20 minutes at 160°C, then lower to 140°C (285°F) until puffed, golden and springy. Leave in the turned-off oven 10 minutes, then unmould. It jiggles beautifully.
+- Bake | 70 | Set in a water bath and bake 20 minutes at 160°C, then lower to 140°C (285°F) until puffed, golden and springy, a skewer comes out clean and the centre reads at least 74°C (165°F). Leave in the turned-off oven 10 minutes, then unmould. It jiggles beautifully.
 
 # strawberry-shortcake | 8 | Easy
 All-purpose flour | 2 cup | P
@@ -345,7 +345,7 @@ Sugar (topping) | 6 tbsp | P
 Salt | pinch | S
 - Infuse | 15 | Heat the oven to 150°C (300°F). Heat the cream with the split vanilla bean until steaming, then let it steep.
 - Custard | | Whisk the yolks, sugar and salt, then slowly whisk in the warm cream. Strain into six ramekins.
-- Bake | 40 | Set in a roasting pan, add hot water halfway up and bake until set at the edges with a wobble in the centre.
+- Bake | 40 | Set in a roasting pan, add hot water halfway up and bake until set at the edges with a slight wobble in the centre and the centre reads 74°C (165°F) on an instant-read thermometer.
 - Chill | 240 | Cool, then chill at least 4 hours.
 - Torch | | Sprinkle each with an even layer of sugar and caramelize with a torch until amber and glassy. Let it harden a minute.
 
@@ -493,7 +493,7 @@ Vanilla extract | 2 tsp | P
 Salt | pinch | S
 - Caramel | 8 | Cook the sugar and water without stirring until deep amber. Pour into a 23 cm round cake pan and swirl to coat the bottom.
 - Custard | | Heat the oven to 160°C (325°F). Blend the condensed milk, evaporated milk, eggs, vanilla and salt until smooth. Strain over the caramel.
-- Bake | 60 | Cover with foil, set in a water bath and bake until set with a slight jiggle in the middle.
+- Bake | 60 | Cover with foil, set in a water bath and bake until set with a slight jiggle in the middle and the centre reads 74°C (165°F).
 - Chill and flip | 360 | Cool, then chill at least 6 hours. Run a knife around and flip onto a plate with a rim to catch the caramel.
 
 # chocolate-mousse | 6 | Medium
@@ -599,7 +599,7 @@ Vanilla extract | 1 tsp | P
 All-purpose flour | 1 1/4 cup | P
 Cocoa powder | 1/2 cup | P
 Baking soda | 1/2 tsp | P
-Vanilla ice cream, softened | 4 cup | D
+Vanilla ice cream, softened | 2 cup | D
 Mini chocolate chips | 1/2 cup | P
 Salt | 1/4 tsp | S
 - Cookies | 11 | Heat the oven to 175°C (350°F). Beat the butter and sugars, then the egg and vanilla. Stir in the flour, cocoa, baking soda and salt. Roll 16 balls, flatten and bake until just set. Cool completely.
@@ -659,9 +659,9 @@ Dark chocolate, shaved | 30 g | P
 # frozen-chocolate-bananas | 6 | Easy
 Bananas | 3 | V
 Dark chocolate | 170 g | P
-Coconut oil | 1 tsp | P
+Coconut oil | 1 tbsp | P
 Chopped peanuts, sprinkles or coconut | 1/2 cup | P
-- Prep | 60 | Peel and halve the bananas crosswise, push a stick into each and freeze on parchment.
+- Prep | 120 | Peel and halve the bananas crosswise, push a stick into each and freeze on parchment until rock hard, at least 2 hours.
 - Dip | 3 | Melt the chocolate with the coconut oil. Dip or spoon over each frozen banana.
 - Coat | 30 | Roll at once in toppings before it sets. Freeze until firm.
 

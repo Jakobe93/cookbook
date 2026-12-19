@@ -1,0 +1,246 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# coffee-cake-with-streusel
+src Taste of Home | https://www.tasteofhome.com/recipes/sour-cream-streusel-coffee-cake/
+src Food Network (Ina Garten) | https://www.foodnetwork.com/recipes/ina-garten/sour-cream-coffee-cake-recipe-1945713.amp?ic1=amp_prev_recipe
+ok  Ina Garten uses 2 1/2 cups flour, 1 1/2 sticks butter, 1 1/2 cups sugar, 3 eggs, 1 1/4 cups sour cream, 2 tsp baking powder + 1/2 tsp soda, 350°F for 50-60 min; Taste of Home uses 3 cups flour, 1 cup butter, 2 cups sugar, 4 eggs, 2 cups sour cream, 1 tsp soda, 60-65 min in a tube pan.
+ok  Scaled to our 2 cups flour, both land at roughly 1 cup sour cream, 2-2 1/2 eggs and 3/4-1 tsp leavening; ours (2 eggs, 1 cup sour cream, 1 1/2 tsp baking powder + 1/2 tsp soda, 175°C/350°F, 45 min in a 23 cm square) agrees. Streusel sugar makes up for the lighter batter sugar.
+
+# cream-puffs
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/cream-puffs.html
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/cream-puffs-and-eclairs-recipe
+ok  Once Upon a Chef uses 3/4 cup water + 1/4 cup milk, 1/2 cup butter, 1 cup flour, 4 eggs, 400°F (200°C) 22-25 min for 24 puffs; King Arthur uses 1 cup water, 1/2 cup butter, 1 1/4 cups flour, 4 eggs for 12 puffs, 425°F then 350°F for 40 min.
+ok  Both fill with whipped cream (King Arthur 2 cups cream, 1/4 cup sugar, 1 tsp vanilla) and dry the shells after poking a hole. Ours (1 cup water, 1/2 cup butter, 1 cup flour, 4 eggs, 200°C 30 min, 2 cups cream, 1/3 cup icing sugar) matches.
+
+# creme-brulee
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/creme-brulee.html
+src RecipeTin Eats | https://www.recipetineats.com/creme-brulee/
+ok  Once Upon a Chef uses 2 cups cream, 6 yolks, 1/2 cup sugar for 4 ramekins at 165°C (325°F) for 30-40 min; RecipeTin Eats uses 2 cups cream, 5 yolks, 1/4 cup sugar at 130°C for 35-40 min. Scaled to our 2 1/2 cups cream, ours (6 yolks, 1/2 cup sugar, 150°C, 40 min) sits between them.
+fix Bake step: added that the custard is done when the centre reads 74°C (165°F) on an instant-read thermometer: neither source gives a temperature, but egg custards must reach 74°C for safety; it still wobbles slightly at that point.
+
+# danish-pastries
+src Natasha's Kitchen | https://natashaskitchen.com/cream-cheese-danish-recipe/
+src The Recipe Critic | https://therecipecritic.com/cheese-danish/
+ok  Natasha's Kitchen uses 2 puff pastry sheets, 8 oz (225 g) cream cheese, 1/4 cup sugar, 1 yolk, 1/2 tsp vanilla, 1 tsp lemon zest, 400°F for 18-20 min for 12 danishes; The Recipe Critic uses 2 sheets, 8 oz cream cheese, 1/3 cup sugar, 375°F for 13-15 min.
+ok  Ours (2 sheets, 225 g cream cheese, 1/4 cup sugar, 1 yolk, 200°C/400°F for 18 min, 12 pastries, egg wash and glaze) agrees.
+
+# date-squares-matrimonial-cake
+src Joy of Baking | https://joyofbaking.com/DateSquares.html
+src Art and the Kitchen | https://www.artandthekitchen.com/matrimonial-squares-date-squares/
+ok  Joy of Baking uses 3 cups dates, 1 cup water, 2 cups oats, 1 cup flour, 3/4 cup brown sugar, 1/2 tsp soda, 1 cup butter in a 23 cm pan at 350°F for 30-40 min (20 squares); Art and the Kitchen uses 3 cups oats, 2 1/2 cups flour, 2 cups brown sugar, 2 cups butter, 1 lb dates, 350°F for 30 min (32 squares).
+ok  Scaled to our 20 cm pan, Joy of Baking is about 2.4 cups dates, 1.6 cups oats, 0.8 cup flour, 0.8 cup butter; ours (2 1/2 cups dates, 1 1/2 cups oats, 1 1/4 cups flour, 3/4 cup butter, 175°C 30 min) agrees.
+
+# double-chocolate-cookies
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/double-chocolate-chip-cookies-recipe/comment-page-12/
+src Sugar Spun Run | https://sugarspunrun.com/double-chocolate-chunk-cookies
+ok  Sally's uses 1/2 cup butter, 1 cup total sugar, 1 egg, 1 cup flour, 2/3 cup cocoa, 1 tsp soda, 1 1/4 cups chips, 350°F for 11-12 min; Sugar Spun Run uses 1 cup butter, 1 2/3 cups sugar, 2 eggs, 3 cups flour, 1/2 cup cocoa, 1 tsp soda + 1/2 tsp baking powder, 350°F for 10 min.
+fix Flour 1 3/4 cup -> 2 1/4 cup: per 1 cup butter Sally's works out to 2 cups flour + 1 1/3 cups cocoa and Sugar Spun Run to 3 cups flour + 1/2 cup cocoa, so ours was lighter on dry ingredients than both and would spread thin.
+
+# english-toffee
+src Le Crème de la Crumb | https://www.lecremedelacrumb.com/easy-homemade-english-toffee
+src Savor the Best | https://savorthebest.com/english-toffee
+ok  Le Crème de la Crumb uses 1 cup butter, 1 cup sugar, golden colour (about 300°F), 1 cup almonds; Savor the Best uses 1 lb butter, 2 2/3 cups sugar, 1/3 cup water, 1/2 tsp salt, cooked to 300-310°F. Ours (1 cup butter, 1 cup sugar, 3 tbsp water, 150°C/302°F) agrees.
+fix Milk chocolate chips 1 cup -> 1 1/2 cup: Le Crème de la Crumb uses 2 cups chocolate per 1 cup butter and Savor the Best 16 oz (about 2 2/3 cups) per 2 cups butter, so 1 cup would barely cover the toffee.
+
+# eton-mess
+src delicious. magazine | https://www.deliciousmagazine.co.uk/recipes/eton-mess/
+src Food Network (Nigella Lawson) | https://www.foodnetwork.com/recipes/nigella-lawson/eton-mess-recipe-1937474.amp
+ok  delicious. uses 500 g strawberries, 400 ml double cream, 1 tbsp sugar, about 16 small meringues for 4-6; Nigella uses 4 cups strawberries, 2 cups cream, 2 tsp sugar, 4 meringue nests for 4 (6 cups, 3 cups, 6 nests for 6).
+ok  Ours (3 cups strawberries, 1 1/2 cups cream, 6 meringue nests, 2 tbsp sugar for 6) is on the generous-meringue, lighter-cream side but within the range of both.
+
+# finnish-cinnamon-buns-korvapuusti
+src Not Quite Nigella | https://notquitenigella.com/2017/07/11/korvapuusti-finnish-cinnamon-buns
+src Foreign Fork | https://foreignfork.com/cinnamon-bun-recipe/
+ok  Not Quite Nigella uses 2 1/4 cups flour, 1/2 cup milk, 125 g butter, 3 tsp yeast, 1/2 cup sugar, 1 egg, 1 tbsp cardamom, 225°C for 10 min (12 buns); Foreign Fork uses 4-5 cups flour, 1 cup milk, 4 tbsp butter, 1/2 cup sugar, 1 tbsp cardamom, 400°F for 10-15 min (14 buns).
+ok  Ours (3 1/2 cups flour, 1 cup milk, 1/3 cup butter, 1/3 cup sugar, 2 tsp cardamom, 2 1/4 tsp yeast, 200°C 14 min, ears pressed in) agrees on liquid ratio, yeast and shaping.
+
+# flan
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/latin-flan.html
+src Preppy Kitchen | https://preppykitchen.com/flan
+ok  Preppy Kitchen uses 3/4 cup sugar, 5 eggs, one 14 oz condensed milk, one 12 oz evaporated milk, 1 tbsp vanilla, 350°F for 35-40 min in an 8-9 inch pan (serves 8); Once Upon a Chef uses the same two cans with 7 eggs/yolks, 1/2 cup milk, 300°F for 75-90 min. Ours (3/4 cup sugar, same cans, 5 eggs, 160°C/325°F, 60 min, 23 cm pan) agrees.
+fix Bake step: added that the custard is done when the centre reads 74°C (165°F): neither source gives a temperature, but egg custards must reach 74°C for safety; it will still jiggle slightly.
+
+# flourless-chocolate-cake
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/flourless-chocolate-cake.html
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/flourless-chocolate-cake-recipe
+ok  Once Upon a Chef uses 170 g chocolate, 12 tbsp butter, 1 1/4 cups sugar, 5 eggs, 1/2 cup cocoa in a 23 cm pan at 175°C for 32-35 min; King Arthur uses 170 g chocolate, 113 g butter, 3/4 cup sugar, 3 eggs, 1/2 cup cocoa in a 20 cm pan at 190°C for 25 min. Ours (225 g chocolate, 1/2 cup butter, 3/4 cup sugar, 4 eggs, 1/2 cup cocoa, 20 cm pan) agrees.
+fix Bake step 25 -> 30 min and added "centre reads at least 93°C (200°F)": King Arthur tests doneness with a thermometer at 93°C (200°F) at 190°C for 25 min, and ours bakes 15°C cooler. This also covers egg safety.
+
+# flourless-peanut-butter-cookies
+src Budget Bytes | https://www.budgetbytes.com/flourless-peanut-butter-cookies/
+src Cooking Classy | https://www.cookingclassy.com/3-ingredient-peanut-butter-cookies/
+ok  Budget Bytes uses 1 cup peanut butter, 3/4 cup white + 2/3 cup icing sugar, 1 egg, 1/2 tsp baking powder, 350°F for 12 min (12 cookies); Cooking Classy uses 1 cup peanut butter, 1 cup sugar, 1 egg, 350°F for 10-11 min (15 cookies).
+ok  Ours (1 cup peanut butter, 3/4 cup brown sugar, 1 egg, 1/2 tsp baking soda, 175°C/350°F, 10 min, 18 smaller cookies with chips) agrees.
+
+# french-apple-tart
+src Food Network (Jacques Torres) | https://www.foodnetwork.com/recipes/apple-tart-runway-recipe-1956540
+src Just One Cookbook | https://www.justonecookbook.com/wprm_print/easy-apple-tart
+ok  Torres uses 1 puff pastry sheet, 4-5 apples sliced 1/4 inch, 1/4 cup apricot jam + 1 tbsp water, 400°F (200°C), serves 8; Just One Cookbook uses 1 sheet, 2 apples, 2 tbsp sugar, 1/4 tsp cinnamon, 1 1/2 tbsp butter, 400°F. Ours (1 sheet, 4 apples, 3 tbsp sugar, 3 tbsp butter, 1/4 cup jam, 200°C) agrees.
+fix Bake 35 -> 28 min ("25 to 30 minutes"): Torres bakes about 25 min and Just One Cookbook 22-25 min at the same 200°C, so 35 min would burn the pastry.
+
+# french-macarons
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/french-macarons-recipe
+src Preppy Kitchen | https://preppykitchen.com/french-macarons/
+ok  Both use about equal weights of almond flour, icing sugar, egg whites and sugar: King Arthur 85 g almond, 100 g icing sugar, 75 g whites, 75 g sugar; Preppy Kitchen 168 g almond, 120 g icing sugar, 100 g whites, 100 g sugar. Oven 132-160°C, 15-20 min, rest 30-40 min until a skin forms. Ours matches on whites, method, oven (150°C, 17 min) and rest (40 min).
+fix Almond flour 1 cup -> 1 1/2 cup: Preppy Kitchen uses 168 g (1 1/2 cups) for 3 whites and King Arthur about 1.1 g per g of white; 1 cup was too little.
+fix Icing sugar 1 3/4 cup -> 1 cup: Preppy Kitchen uses 1 cup (120 g) and King Arthur 100 g per 75 g whites; 1 3/4 cups would make the batter far too sweet and heavy.
+fix Sugar 1/4 cup -> 1/2 cup: both sources use about as much sugar as egg white (Preppy Kitchen 100 g for 100 g whites), needed for a stable meringue.
+
+# fresh-fruit-tart
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/classic-french-fruit-tart.html
+src Brown Eyed Baker | https://www.browneyedbaker.com/fresh-fruit-tart-with-pastry-cream/
+ok  Brown Eyed Baker uses 1 1/4 cups flour, 8 tbsp butter, 1 yolk for the crust (375°F, 30 min then 5-8 min without weights) and 2 cups milk/half-and-half, 5 yolks, 1/2 cup sugar, 3 tbsp cornstarch for the cream; Once Upon a Chef uses 2 cups milk, 1 egg + 2 yolks, 1/2 cup sugar, 3 tbsp cornstarch. Ours (1 1/4 cups flour, 1/2 cup butter, 190°C; 1 1/2 cups milk, 4 yolks, 1/3 cup sugar, 3 tbsp cornstarch) agrees once scaled.
+fix Pastry cream step: added "the cream reaches 74°C (165°F)": neither source gives a temperature, but egg-yolk cream must reach 74°C for safety.
+
+# frozen-chocolate-bananas
+src Jessica Gavin | https://www.jessicagavin.com/chocolate-covered-bananas/
+src A Couple Cooks | https://www.acouplecooks.com/chocolate-covered-bananas/
+ok  Jessica Gavin uses 6 bananas, 1 cup chips (about 170 g), 1/4 cup coconut oil, 1 cup peanuts, freezing 2-4 hours; A Couple Cooks uses 2 bananas, 1 1/2 cups chips, 1 tbsp coconut oil, toppings, freeze 45 min as slices.
+fix Coconut oil 1 tsp -> 1 tbsp: both use at least 1 tbsp (Jessica Gavin 4 tbsp) for 170-250 g chocolate; 1 tsp would give a thick coating that cracks off.
+fix Prep timer 60 -> 120 min "until rock hard, at least 2 hours": Jessica Gavin freezes banana halves 2-4 hours; only 1 hour leaves the centres soft and the coating slides off.
+
+# frozen-key-lime-bars
+src Food Network (Jeff Mauro) | https://www.foodnetwork.com/recipes/jeff-mauro/5-ingredient-quick-frozen-key-lime-pie-5365049.amp
+src Taste of Home | https://www.tasteofhome.com/recipes/frosty-key-lime-pie/print
+ok  Jeff Mauro's frozen pie uses one 14 oz can condensed milk, 1/2 cup lime juice, 1 tbsp zest, 1 cup whipped cream folded in (more as topping), graham crust, freeze 3-4 hours; Taste of Home uses one can, 6 tbsp lime juice, 2 cups whipped cream, freeze overnight.
+ok  Ours (1 can, 1/2 cup juice, 1 tbsp zest, 1 cup cream folded in, baked graham crust, freeze 6 hours, 16 bars from a 20 cm pan) agrees. Egg-free, so no safety issue.
+
+# frozen-yogurt-bark
+src Tennessee WFH recipes | https://www.tn.gov/wfhtn/resources/recipes/desserts/frozen-yogurt-bark.html
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/frozen-yogurt-bark/?load_all_comments=1
+ok  Tennessee uses 1 1/2 cups Greek yogurt, 2 tbsp honey, about 1 1/4 cups fruit and nuts for 8 servings, frozen thin on parchment; Feel Good Foodie uses 2 cups yogurt, about 1 cup toppings, freeze about 3 hours, 12 pieces.
+ok  Ours (2 cups yogurt, 3 tbsp honey, 1 1/2 cups berries plus chips and seeds, 3 hours, 8 servings) agrees.
+
+# fruit-popsicles
+src Taste of Home | https://www.tasteofhome.com/recipes/strawberry-citrus-freezer-pops/
+src Whole Foods Market | https://www.wholefoodsmarket.com/recipes/strawberry-orange-pops
+ok  Taste of Home uses 2 cups strawberries + 2 cups clementines with 6 tbsp orange juice and 1 tbsp sugar for 10 pops; Whole Foods uses 1 quart strawberries + 12 oz orange juice concentrate for 10-12 pops, frozen 3-4 hours.
+ok  Ours (2 cups fruit, 1 cup orange juice, 2 tbsp maple syrup, kiwi, blueberries, 8 pops, freeze until solid) agrees, and stays vegan.
+
+# fudgy-brownies
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/best-brownie-recipe.html
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/seriously-fudgy-homemade-brownies/comment-page-29/
+ok  Sally's uses 3/4 cup butter, 4 oz chocolate, 1 2/3 cups sugar, 3 eggs, 1 cup flour, 1 cup cocoa, 9-inch pan, 350°F for 28-30 min (16); Once Upon a Chef uses 1 cup butter, 8 oz chocolate, 2 cups sugar, 4 eggs, 1 cup flour, 9x13 pan, 45 min (24).
+ok  Per egg ours (3/4 cup butter, 170 g chocolate, 1 1/4 cups sugar, 3 eggs, 3/4 cup flour + 1/4 cup cocoa, 20 cm pan, 175°C 28 min) is in line with both.
+
+# funfetti-birthday-cake
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/funfetti-layer-cake/comment-page-3/
+src Crazy for Crust | https://www.crazyforcrust.com/homemade-funfetti-cake/comment-page-1/
+ok  Crazy for Crust uses 2 cups flour, 2 tsp baking powder, 1 cup butter, 1 1/2 cups sugar, 4 eggs, 1 cup buttermilk (two 9-inch rounds at 350°F); Sally's uses 3 3/4 cups cake flour, 1 1/4 cups butter, 2 cups sugar, 4 eggs, 1 1/2 cups buttermilk (three rounds, 25-28 min). Ours (2 1/2 cups flour, 2 1/2 tsp baking powder, 1 cup butter, 1 3/4 cups sugar, 4 eggs, 1 cup milk, 175°C 30 min) agrees.
+fix Frosting butter 1 1/2 cup -> 1 cup: Crazy for Crust uses 1 cup butter to 4 cups icing sugar and Sally's 1 1/2 cups to 5 1/2 cups; ours had 1 1/2 cups butter for only 4 cups sugar, which would be greasy and slump.
+
+# funfetti-cookies
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/soft-baked-sprinkle-sugar-cookies
+src Preppy Kitchen | https://preppykitchen.com/funfetti-cookies/
+ok  Sally's uses 1/2 cup butter, 3/4 cup sugar, 1 egg, 1 1/2 cups flour, 1/4 tsp soda + 1 1/2 tsp baking powder, 1/2 cup sprinkles, 350°F 11-12 min (15-16); Preppy Kitchen uses the same butter/sugar/egg/flour with 1 tbsp cornstarch, 1/2 tsp soda, 350°F 11 min (16). Scaled 1.5x to our 24, ours (3/4 cup butter, 1 cup sugar, 1 egg, 2 1/4 cups flour, 1/2 tsp soda, 175°C 10 min) agrees.
+fix Added a 60-minute Chill step (scoop onto lined pans, chill, then bake): both sources chill the dough 1-2 hours so the buttery cookies don't spread flat; ours had no chill.
+
+# funnel-cakes
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/homemade-funnel-cakes
+src Taste of Home | https://www.tasteofhome.com/recipes/funnel-cakes/print
+ok  Sally's uses 2 1/2 cups flour, 1 1/4 tsp baking powder, 2 eggs, 1 1/2 cups milk, 1/4 cup sugar, oil at 375°F (191°C), 1/3 cup batter, 1-2 min per side (8); Taste of Home uses 3 cups flour, 3 tsp baking powder, 2 eggs, 2 cups liquid, 375°F, 2 min per side (8 cakes).
+ok  Ours (1 1/2 cups flour, 1 tsp baking powder, 1 egg, 1 cup milk, 190°C/375°F, 6 servings) agrees on ratios and oil temperature.
+
+# german-chocolate-cake
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/german-chocolate-cake.html
+src Tasting Table | https://www.tastingtable.com/675677/old-fashioned-german-chocolate-cake-recipe
+ok  Once Upon a Chef uses 4 oz chocolate, 1/2 cup water, 1 cup butter, 2 cups sugar, 4 eggs, 2 1/4 cups flour, 1 tsp soda, 1 cup buttermilk, 350°F 25-30 min for 3 layers; frosting 4 yolks, 12 oz evaporated milk, 1 1/2 cups brown sugar, 3/4 cup butter, 2 1/2 cups coconut, 2 cups pecans. Tasting Table's frosting is similar (4 yolks, 3/4 cup evaporated milk, 1 1/3 cups sugar, 2 1/2 cups coconut). Ours agrees on the cake and is about two-thirds scale on the frosting for 12 servings.
+fix Frosting step: added "until an instant-read thermometer reads 74°C (165°F)": the frosting is cooked egg yolk and neither source gives a temperature.
+
+# gingerbread-cake
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/gingerbread-cake
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/gingerbread-cake.html
+ok  Sally's uses 2 cups flour, 1 tsp soda, 3/4 cup molasses, 3/4 cup hot water, 1/2 cup butter, 1/3 cup brown sugar, 1 egg, 350°F 35 min; Once Upon a Chef uses 1 3/4 cups flour, 1 tsp soda, 2/3 cup molasses, 2/3 cup boiling water, 4 tbsp butter, 2/3 cup brown sugar, 1 egg, 9-inch square 30-35 min (16).
+ok  Ours (2 1/2 cups flour, 1 1/2 tsp soda, 3/4 cup molasses, 1 cup hot water, 1/2 cup butter, 1/2 cup sugar, 1 egg, 23 cm square, 175°C 40 min) agrees per cup of flour.
+
+# gingerbread-cookies
+src Saveur | https://www.saveur.com/spiced-gingerbread-cookies-recipe/
+src Food Network | https://www.foodnetwork.com/recipes/gingerbread-cookie-cutouts-4643159
+ok  Saveur uses 3 1/2 cups flour, 3/4 cup butter, 3/4 cup brown sugar, 3/4 cup molasses, 1 egg, 1/2 tsp soda, 350°F 8-9 min, chill at least 1 hour; Food Network (large batch) uses fats, sugar and syrup at about 0.9, 0.4 and 0.6 cup per 3 cups flour, 350°F, chill 2 hours. Ours (3 cups flour, 3/4 cup butter, 3/4 cup brown sugar, 1/2 cup molasses, 1 egg, 175°C 9 min, 60 min chill) agrees.
+fix Royal icing: replaced the raw egg white with 2 tbsp meringue powder + 3 tbsp water: Saveur's icing uses raw egg whites, which we can't serve; Food Network uses meringue powder (about 2 tbsp per 1 1/2 cups icing sugar).
+
+# grilled-peaches-with-mascarpone
+src Emeril Lagasse | https://www.emerils.com/print/127844
+src Cook With Manali | https://www.cookwithmanali.com/grilled-peaches-with-mascarpone/
+ok  Emeril uses 6 peaches, 6 tbsp honey, 8 oz mascarpone; Manali uses 3 peaches, 4 oz (1/2 cup) mascarpone, 3.5 tbsp honey, 2 tbsp butter. Ours (4 peaches, 1/2 cup mascarpone, 3 tbsp honey, 1 tbsp butter) agrees.
+fix Grill step 5 -> 8 min, "about 3 minutes cut-side down until charred, then flip and grill 4 to 5 minutes more until softened": Emeril grills 2-3 min then about 5 more, Manali 9-11 min total; 5 minutes on one side leaves firm peaches.
+
+# grilled-pineapple-with-honey-lime
+src Food Network (Rachael Ray) | https://www.foodnetwork.com/recipes/rachael-ray/pineapple-spears-with-lime-and-honey-recipe-1945636
+src Live Eat Learn | https://www.liveeatlearn.com/honey-lime-grilled-pineapple/
+ok  Rachael Ray grills 1 pineapple cut in spears about 5 minutes with lime juice, zest and a honey drizzle; Live Eat Learn uses 1 pineapple, 2 tbsp honey, 1 tbsp lime juice, grills about 3 minutes per side, serves with ice cream.
+ok  Ours (1 pineapple, 3 tbsp honey, 1 lime, 1 tbsp butter, 8 min over high heat, yogurt or ice cream) agrees.
+
+# gulab-jamun
+src Indian Healthy Recipes | https://indianhealthyrecipes.com/gulab-jamun-recipe-using-milk-powder/
+src Veg Recipes of India | https://www.vegrecipesofindia.com/wprm_print/milk-powder-gulab-jamun
+ok  Indian Healthy Recipes uses 1 cup milk powder, 5 tbsp flour, a large pinch of soda, 1 tsp ghee, 1 tbsp curd + 2 tbsp milk, syrup 1 1/4-1 1/2 cups sugar to 1 1/2 cups water, 14-18 jamuns, soak about 3 hours; Veg Recipes of India uses 1 cup milk powder, 1/4 cup flour, a pinch of soda, 1 tsp oil, 1-2 tbsp curd, 1 1/2 cups sugar to 1 cup water, 14 jamuns, low-heat frying.
+fix Ghee 2 tbsp -> 1 tsp: both sources use only 1 tsp fat per cup of milk powder; 2 tbsp makes the dough greasy and the balls fall apart in the oil.
+fix Baking soda 1/4 tsp -> 1/8 tsp: both use a pinch (about 1/8 tsp); too much soda makes them crack and taste soapy.
+
+# homemade-caramels
+src Just a Taste | https://www.justataste.com/salted-caramels/
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/moms-caramels-recipe
+ok  Just a Taste uses 1 cup cream, 5 tbsp butter, 1 1/2 cups sugar, 1/4 cup corn syrup, 1/4 cup water, cooked to 248°F in an 8-inch pan (40 pieces); King Arthur cooks a larger batch to 248°F too. Ours (1 cup cream, 1/3 cup butter, 1 1/2 cups sugar, 1/2 cup corn syrup, 1/4 cup water, 120°C/248°F, 20 cm pan, 64 pieces) agrees.
+ok  Our step already states the 120°C (248°F) firm-ball stage for chewy caramels.
+
+# homemade-marshmallows
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/homemade-marshmallows-recipe
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/homemade-marshmallows/
+ok  King Arthur uses 3 packets (21 g) gelatin, 1 cup water total, 1 1/2 cups sugar, 1 cup corn syrup, syrup to 240°F, whip 3-10 min; Sally's uses the same 21 g gelatin, 1 cup water, 1 1/2 cups sugar, 1 cup corn syrup, 235-240°F, whip 10-15 min, 9x13 pan (54-60 pieces). Ours matches on sugar, syrup, water, 115°C (240°F) and whip time.
+fix Gelatin 3 tbsp -> 2 1/4 tbsp: three packets is 21 g, about 2 1/4 tbsp; 3 tbsp is about a third more and gives rubbery marshmallows.
+
+# homemade-peanut-butter-cups
+src RecipeTin Eats | https://www.recipetineats.com/homemade-reeses-peanut-butter-cups/
+src Sugar Spun Run | https://sugarspunrun.com/homemade-peanut-butter-cups/
+ok  RecipeTin Eats uses 1 cup peanut butter, 4 tbsp butter, 1/4 cup brown sugar, 1 cup icing sugar, 500 g chocolate (30-36 mini cups); Sugar Spun Run uses 1 cup peanut butter, 3 tbsp butter, 3 tbsp brown sugar, 1 cup powdered sugar, 3 cups chocolate chips + 1 tsp shortening (20 cups). Ours halves the filling for 12 cups with 340 g chocolate, within range.
+fix Icing sugar 1/4 cup -> 1/2 cup: both sources use 1 cup icing sugar per 1 cup peanut butter, so 1/2 cup peanut butter needs 1/2 cup; with 1/4 cup the filling is too soft to roll into discs.
+
+# hummingbird-cake
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/hummingbird-cake.html
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/hummingbird-cake/
+ok  Both use 3 cups flour, 3 eggs, 1-1 1/2 cups oil, 1 1/2-2 cups bananas, 1 tsp baking soda at 350°F in three 8-9 inch pans for 25-30 min (12-16 servings); frosting Sally's 16 oz cream cheese, 1/2 cup butter, 4 cups icing sugar. Ours (3 cups flour, 2 cups sugar, 3 eggs, 1 cup oil, 2 cups bananas, 175°C 28 min) agrees.
+fix Crushed pineapple "398 ml can, undrained" -> "1 cup, undrained": both sources use one 8 oz can (about 1 cup); a 398 ml can is nearly double and would make the batter too wet.
+
+# ice-cream-cake
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/ice-cream-cake/
+src Spend With Pennies | https://www.spendwithpennies.com/oreo-fudge-ice-cream-cake/
+ok  Sally's uses 10 Oreos + 2 tbsp butter, 1 1/2 qt of each of two ice creams in a 9x3 pan (1 qt each in a 9x2 pan), 1 cup hot fudge, 2 cups cream whipped with 1/3 cup icing sugar, freeze 12 hours (10-12 servings); Spend With Pennies uses 33 Oreos, 6 tbsp butter, 3 cups ice cream, 2 cups fudge, 4 hours freezing.
+ok  Ours (30 cookies, 1/4 cup butter, 8 cups ice cream in a 23 cm springform, 3/4 cup fudge, 1 1/2 cups cream, 12 servings) agrees.
+
+# ice-cream-sandwiches
+src Inspired Taste | https://inspiredtaste.net/24043/chocolate-cookie-ice-cream-sandwiches
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/cookie-ice-cream-sandwiches/
+ok  Inspired Taste uses 8 tbsp butter, 1 cup sugar, 1 egg, 1 1/4 cups flour, 6 tbsp cocoa, 1/2 tsp soda, 350°F 9-12 min (20 cookies, 10 sandwiches); Sally's uses 3/4 cup butter, 1 1/4 cups sugar, 2 1/4 cups flour, 350°F 12-13 min (24 cookies). Ours cookie dough (1/2 cup butter, 3/4 cup sugar, 1 egg, 1 1/4 cups flour, 1/2 cup cocoa, 1/2 tsp soda, 175°C 11 min) agrees.
+fix Vanilla ice cream 4 cup -> 2 cup: Inspired Taste uses 2 cups for 10 sandwiches and Sally's 3 cups for 12 (about 3-4 tbsp to 1/4 cup each); 4 cups for 8 sandwiches (1/2 cup each) would squeeze out of 8 cm cookies.
+
+# japanese-cotton-cheesecake
+src Just One Cookbook | https://www.justonecookbook.com/souffle-japanese-cheesecake
+src RecipeTin Japan | https://japan.recipetineats.com/japanese-cheesecake-cotton-cheesecake/
+ok  Just One Cookbook uses 300 g cream cheese, 4 tbsp butter, 200 ml cream, 6 eggs, 2/3 cup cake flour, 3/4 cup sugar total, 160°C 70-75 min then 150°C about 10 min in a water bath, rest 15-20 min in the oven; RecipeTin Japan uses 250 g cream cheese, 60 g butter, 3 eggs, 30 g flour + cornflour, 160°C 20 min then 140°C 40 min, rest 30 min. Ours (225 g cream cheese, 5 eggs, 1/3 cup flour + 2 tbsp cornstarch, 2/3 cup sugar, 160°C then 140°C) agrees.
+fix Bake step: added "a skewer comes out clean and the centre reads at least 74°C (165°F)": it is a jiggly egg-heavy cake and neither source gives a temperature; this keeps the eggs safe.
+
+# keto-peanut-butter-cookies
+src The Big Man's World | https://thebigmansworld.com/keto-peanut-butter-cookies/
+src Kirbie's Cravings | https://kirbiecravings.com/3-ingredient-keto-peanut-butter-cookies/
+ok  The Big Man's World uses 1 cup peanut butter, 2/3 cup allulose, 1 egg, 350°F for 10-12 min (12 cookies); Kirbie's Cravings uses 1 cup peanut butter, 1/2 cup sweetener, 1 egg, 350°F for 10-11 min (12 cookies).
+ok  Ours (1 cup natural peanut butter, 1/2 cup sweetener, 1 egg, 1/2 tsp soda, 175°C/350°F, 10 min, 16 smaller cookies) agrees and stays low-carb and gluten-free.
+
+# key-lime-pie
+src Brown Eyed Baker | https://www.browneyedbaker.com/key-lime-pie-recipe/
+src Sally's Baking Addiction | https://www.sallysbakingaddiction.com/key-lime-pie
+ok  Brown Eyed Baker uses one 14 oz can condensed milk, 4 yolks, 1/2 cup lime juice, 2 cups crumbs, 1/2 cup butter, 350°F filling 15-17 min; Sally's uses two cans, 4 yolks, 1 cup lime juice, 160 g crumbs, 5 tbsp butter, 350°F filling 18-20 min. Ours (two cans, 4 yolks, 1 1/2 cups crumbs, 1/3 cup butter, 175°C 15 min) agrees on everything but the lime juice.
+fix Lime juice 2/3 cup -> 1 cup: both sources use 1/2 cup juice per can of condensed milk (Sally's 1 cup for two cans), so 2/3 cup for two cans would be too sweet and soft.
+fix Bake step: added "the centre reads 74°C (165°F)": the filling is baked egg yolk and neither source gives a temperature.
+
+# kheer-cardamom-rice-pudding
+src Veg Recipes of India | https://www.vegrecipesofindia.com/rice-kheer-recipe-chawal-ki-kheer/
+src The Forked Spoon | https://theforkedspoon.com/kheer-recipe/
+ok  Veg Recipes of India uses 1/4 cup basmati, 4 cups milk, 6 tbsp sugar, 1/2 tsp cardamom, saffron, 3 tbsp nuts, 1 tbsp raisins, 1 tbsp rose water (5 servings, about 30 min); The Forked Spoon uses 1/4 cup rice, 4 cups milk, 6 tbsp sugar, 1/2 tsp cardamom, nuts (4 servings, about 1 hour).
+ok  Ours (1/3 cup rice, 5 cups milk, 1/2 cup sugar, 1/2 tsp cardamom, saffron, 1/4 cup nuts, 45 min) keeps the same 1:15 rice to milk and 1:10 sugar to milk ratios.
+
+# kouign-amann
+src Brown Eyed Baker | https://www.browneyedbaker.com/kouign-amann/
+src The Recipe Critic | https://therecipecritic.com/kouign-amman
+ok  Brown Eyed Baker uses 2 1/2 cups flour, 1 cup water, 2 tsp yeast, 227 g butter, 1 1/2 cups sugar, 4 turns, 12 pastries in a muffin pan at 400°F then 350°F for 40-45 min; The Recipe Critic uses 2 1/3 cups flour, 1 cup water, 1 1/4 tsp yeast, 1 cup + 3 tbsp butter, 1/2 cup+ sugar, 375°F for 30-35 min until the centre is 212°F (100°C).
+ok  Ours (3 cups flour, 1 cup water, 2 tsp yeast, 1 cup butter, 1 cup sugar, 3 turns, 12 in muffin cups) agrees on dough, butter and lamination.
+fix Bake 25 -> 35 min ("30 to 35 minutes"): both sources bake 30-45 min at 175-190°C; 25 min would leave the layers raw and the caramel pale.

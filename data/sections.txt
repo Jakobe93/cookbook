@@ -510,7 +510,7 @@ homemade-maki-platter | Sushi rice: 1,2,3,16 | Fillings: 4-9 | Spicy mayo: 10,11
 tea-sandwich-platter | Bread: 1,2 | Cucumber: 3,4,5 | Egg salad: 6,7,11 | Salmon and ham: 8,9,10
 poutine-bar | Fries: 1,11 | Gravy: 3,4,5,6,12 | Toppings: 2,7-10
 sugar-cookies-with-icing | Cookies: 1-6,11 | Icing: 7-10
-gingerbread-cookies | Cookies: 1-9,12 | Royal icing: 10,11
+gingerbread-cookies | Cookies: 1-9,13 | Royal icing: 10-12
 thumbprint-jam-cookies | Cookies: 1-5,7 | Filling: 6
 almond-crescent-cookies | Cookies: 1-6,8 | Coating: 7
 french-macarons | Shells: 1-6 | Buttercream: 7,8,9

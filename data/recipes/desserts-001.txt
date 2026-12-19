@@ -1,5 +1,5 @@
 # double-chocolate-cookies | 24 | Easy
-All-purpose flour | 1 3/4 cup | P
+All-purpose flour | 2 1/4 cup | P
 Cocoa powder | 1/2 cup | P
 Baking soda | 1 tsp | P
 Butter, softened | 1 cup | D
@@ -58,12 +58,13 @@ Brown sugar | 3/4 cup | P
 Fancy molasses | 1/2 cup | P
 Egg | 1 | D
 Icing sugar | 1 1/2 cup | P
-Egg white | 1 | D
+Meringue powder | 2 tbsp | P
+Water (icing) | 3 tbsp | S
 Salt | 1/2 tsp | S
 - Dough | 3 | Beat the butter and brown sugar, then the molasses and egg. Stir in the flour, spices, baking soda and salt.
 - Chill | 60 | Wrap in two discs and chill.
 - Cut and bake | 9 | Heat the oven to 175°C (350°F). Roll to 5 mm, cut into people and shapes and bake until firm at the edges. Cool.
-- Decorate | 60 | Beat the egg white with the icing sugar into a stiff royal icing and pipe on faces and buttons. Let dry.
+- Decorate | 60 | Beat the meringue powder, water and icing sugar until stiff peaks form (about 5 minutes) for a royal icing and pipe on faces and buttons. Let dry.
 
 # shortbread-cookies | 24 | Easy
 Butter, softened | 1 cup | D
@@ -193,10 +194,10 @@ Salt | 1/4 tsp | S
 - Second bake | 20 | Lay the slices flat and bake, flipping halfway, until dry and crisp. Cool completely.
 
 # french-macarons | 24 | Hard
-Almond flour | 1 cup | P
-Icing sugar | 1 3/4 cup | P
+Almond flour | 1 1/2 cup | P
+Icing sugar | 1 cup | P
 Egg whites, room temperature | 3 | D
-Sugar | 1/4 cup | P
+Sugar | 1/2 cup | P
 Cream of tartar | 1/4 tsp | P
 Gel food colouring | 1/4 tsp | P
 Butter, softened | 1/2 cup | D
@@ -362,12 +363,12 @@ Butter, melted | 1/3 cup | D
 Sugar | 2 tbsp | P
 Sweetened condensed milk (300 ml cans) | 2 | D
 Egg yolks | 4 | D
-Key lime or regular lime juice | 2/3 cup | V
+Key lime or regular lime juice | 1 cup | V
 Lime zest | 1 tbsp | V
 Whipping cream (35%) | 1 cup | D
 - Crust | 10 | Heat the oven to 175°C (350°F). Mix the crumbs, butter and sugar, press into a 23 cm pie plate and bake until fragrant.
 - Filling | | Whisk the condensed milk, yolks, lime juice and zest until smooth and slightly thickened.
-- Bake | 15 | Pour into the crust and bake until set at the edges with a slight wobble in the middle.
+- Bake | 15 | Pour into the crust and bake until set at the edges with a slight wobble in the middle and the centre reads 74°C (165°F).
 - Chill | 240 | Cool, then chill well. Top with whipped cream and more zest.
 
 # strawberry-rhubarb-pie | 8 | Medium
@@ -466,7 +467,7 @@ Apricot jam | 1/4 cup | P
 Ground cinnamon | 1/4 tsp | P
 - Prep | | Heat the oven to 200°C (400°F). Roll the pastry into a rectangle on a lined pan and score a 1 cm border. Prick the inside with a fork.
 - Arrange | | Peel, core and slice the apples very thinly and shingle them in tight overlapping rows inside the border.
-- Bake | 35 | Brush with the butter, sprinkle with the sugar and cinnamon and bake until the pastry is puffed and the apple edges caramelize.
+- Bake | 28 | Brush with the butter, sprinkle with the sugar and cinnamon and bake 25 to 30 minutes, until the pastry is puffed and the apple edges caramelize.
 - Glaze | | Warm the jam with a splash of water, strain and brush over the hot apples.
 
 # fresh-fruit-tart | 8 | Hard
@@ -485,7 +486,7 @@ Apricot jam | 1/4 cup | P
 Salt | pinch | S
 - Sweet pastry | 30 | Pulse the flour, icing sugar, salt and butter, add the yolk and a splash of cold water to form a dough. Press into a 23 cm tart tin and chill.
 - Bake the shell | 25 | Line with foil and weights and bake at 190°C (375°F) 15 minutes, then remove the weights and bake until golden. Cool.
-- Pastry cream | 8 | Whisk the yolks, sugar and cornstarch. Heat the milk, whisk it in, then cook, whisking, until thick and bubbling. Stir in the vanilla and butter.
+- Pastry cream | 8 | Whisk the yolks, sugar and cornstarch. Heat the milk, whisk it in, then cook, whisking, until thick and bubbling and the cream reaches 74°C (165°F). Stir in the vanilla and butter.
 - Chill | 120 | Press plastic onto the cream and chill until cold. Spread into the shell.
 - Top | | Arrange the fruit in neat rings and brush with warm, strained apricot jam so it shines.
 

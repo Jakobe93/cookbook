@@ -196,7 +196,7 @@ Honey | 3 tbsp | P
 Vanilla extract | 1/2 tsp | P
 Fresh thyme or basil | 1 tbsp | V
 Crushed pistachios | 2 tbsp | P
-- Grill | 5 | Brush the cut sides with butter and grill cut-side down over medium-high heat until charred and softened.
+- Grill | 8 | Brush the cut sides with butter and grill cut-side down over medium-high heat about 3 minutes until charred, then flip and grill 4 to 5 minutes more until softened.
 - Cream | | Stir the mascarpone with 1 tbsp honey and the vanilla.
 - Serve | | Top each peach with a spoonful of mascarpone, drizzle with honey and scatter with herbs and pistachios.
 
@@ -276,7 +276,7 @@ Butter | 1 cup | D
 Sugar | 1 cup | P
 Water | 3 tbsp | S
 Vanilla extract | 1 tsp | P
-Milk chocolate chips | 1 cup | P
+Milk chocolate chips | 1 1/2 cup | P
 Almonds, finely chopped and toasted | 3/4 cup | P
 Salt | 1/2 tsp | S
 - Cook | 15 | Melt the butter, sugar, water and salt and cook over medium heat, stirring, until it reaches 150°C (300°F) and is the colour of a paper bag.
@@ -646,8 +646,8 @@ Salt | 1/2 tsp | S
 # gulab-jamun | 20 | Medium
 Milk powder | 1 cup | D
 All-purpose flour | 1/4 cup | P
-Baking soda | 1/4 tsp | P
-Ghee or butter, melted | 2 tbsp | D
+Baking soda | 1/8 tsp | P
+Ghee or butter, melted | 1 tsp | D
 Milk | 1/4 cup | D
 Sugar | 1 1/2 cup | P
 Water | 1 1/2 cup | S
