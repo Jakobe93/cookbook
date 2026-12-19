@@ -353,7 +353,7 @@ Oatmeal Scotchies,Cookies,Everyday,American,155,0.25,"Vegetarian, Kid-friendly",
 White Chocolate Cranberry Cookies,Cookies,Holiday,American,90,0.30,"Vegetarian, Kid-friendly",Idea
 Melting Moments,Cookies,Party,Australian,130,0.45,Vegetarian,Idea
 Butter Pecan Cookies,Cookies,Holiday,American,230,0.30,Vegetarian,Idea
-Biscochitos,Cookies,Holiday,Mexican,110,0.15,"Vegetarian, Dairy-free, Kid-friendly",Idea
+Biscochitos,Cookies,Holiday,Mexican,110,0.15,"Vegetarian, Dairy-free",Idea
 Carmelitas,Bars & Squares,"Everyday, Party",American,133,1.15,Vegetarian,Idea
 Mint Chocolate Brownies,Bars & Squares,"Holiday, Party",American,305,0.70,Vegetarian,Idea
 Coconut Dream Bars,Bars & Squares,"Everyday, Holiday",American,113,0.95,Vegetarian,Idea
@@ -562,7 +562,7 @@ Arroz Doce (Portuguese Rice Pudding),Puddings & Custards,"Holiday, Everyday",Por
 Pisang Goreng (Indonesian Fried Bananas),Fruit Desserts,"Everyday, Party",Indonesian,25,0.80,"Vegan, Dairy-free",Idea
 Syrnyky (Ukrainian Farmer's Cheese Pancakes),Pastries & Doughnuts,"Brunch, Everyday",Ukrainian,45,0.60,Vegetarian,Idea
 Atayef (Lebanese Stuffed Pancakes),Pastries & Doughnuts,"Holiday, Party",Lebanese,100,0.55,Vegetarian,Idea
-Kaiserschmarrn,Pastries & Doughnuts,"Brunch, Everyday",Austrian,40,0.90,"Vegetarian, Kid-friendly",Idea
+Kaiserschmarrn,Pastries & Doughnuts,"Brunch, Everyday",Austrian,40,0.90,Vegetarian,Idea
 Galaktoboureko,Puddings & Custards,"Party, Holiday",Greek,165,0.90,Vegetarian,Idea
 Om Ali,Puddings & Custards,"Party, Holiday",Egyptian,45,1.00,Vegetarian,Idea
 Dutch Appeltaart,Pies & Tarts,"Holiday, Party",Dutch,210,0.75,Vegetarian,Idea
@@ -593,7 +593,7 @@ Bara Brith,Cakes & Cupcakes,"Everyday, Holiday",British,600,0.55,"Vegetarian, Da
 Runeberg Cakes,Cakes & Cupcakes,"Holiday, Party",Finnish,85,0.90,Vegetarian,Idea
 Bublanina,Cakes & Cupcakes,"Everyday, Brunch",Czech,68,0.45,"Vegetarian, Kid-friendly",Idea
 Krumkake,Cookies,Holiday,Norwegian,80,0.30,Vegetarian,Idea
-Fritule,Pastries & Doughnuts,"Holiday, Party",Croatian,90,0.30,"Vegetarian, Kid-friendly",Idea
+Fritule,Pastries & Doughnuts,"Holiday, Party",Croatian,90,0.30,Vegetarian,Idea
 Joe Froggers,Cookies,Holiday,American,310,0.30,"Vegetarian, Kid-friendly",Idea
 Lemon Sponge Pie,Pies & Tarts,"Everyday, Holiday",Pennsylvania Dutch,390,0.60,Vegetarian,Idea
 Figgy Duff,Puddings & Custards,Holiday,Canadian,115,0.40,Vegetarian,Idea
@@ -827,7 +827,7 @@ Struffoli (Italian Honey Balls),Pastries & Doughnuts,"Holiday, Party",Italian,10
 Verdens Beste Kake (Norwegian World's Best Cake),Cakes & Cupcakes,"Party, Holiday",Norwegian,235,0.70,Vegetarian,Idea
 Sugar Plums,Candy & Confections,"Holiday, Party",American,25,0.30,"Vegetarian, Gluten-free, Dairy-free, Kid-friendly",Idea
 Homemade Candy Corn,Candy & Confections,"Holiday, Party",American,125,0.20,"Vegetarian, Gluten-free",Idea
-Joulutorttu (Finnish Christmas Prune Pastries),Pastries & Doughnuts,Holiday,Finnish,270,0.40,"Vegetarian, Kid-friendly",Idea
+Joulutorttu (Finnish Christmas Prune Pastries),Pastries & Doughnuts,Holiday,Finnish,270,0.40,Vegetarian,Idea
 Panettone,Cakes & Cupcakes,Holiday,Italian,760,0.85,Vegetarian,Idea
 Pan de Muerto,Pastries & Doughnuts,Holiday,Mexican,600,0.70,Vegetarian,Idea
 Fried Ice Cream,Frozen Treats,"Party, Date Night",Mexican,205,1.10,"Vegetarian, Kid-friendly",Idea
@@ -948,7 +948,7 @@ Flan de Coco (Coconut Flan),Puddings & Custards,"Party, Holiday",Caribbean,400,1
 Flan de Queso (Cream Cheese Flan),Puddings & Custards,"Party, Holiday",Mexican,360,0.95,"Vegetarian, Gluten-free",Idea
 Sonhos (Portuguese Dream Doughnuts),Pastries & Doughnuts,"Brunch, Holiday, Party",Portuguese,75,0.35,"Vegetarian, Kid-friendly",Idea
 Majarete (Caribbean Corn Pudding),Puddings & Custards,"Everyday, Party",Caribbean,150,0.85,"Vegetarian, Gluten-free, Kid-friendly",Idea
-Pavê de Chocolate (Brazilian Chocolate Icebox Dessert),Puddings & Custards,"Party, Holiday",Brazilian,310,0.85,"Vegetarian, Kid-friendly",Idea
+Pavê de Chocolate (Brazilian Chocolate Icebox Dessert),Puddings & Custards,"Party, Holiday",Brazilian,310,0.85,Vegetarian,Idea
 Pets de Soeur (Quebec Brown Sugar Pinwheels),Pastries & Doughnuts,"Everyday, Brunch",Québécois,60,0.25,"Vegetarian, Kid-friendly",Idea
 Hoosier Sugar Cream Pie,Pies & Tarts,"Everyday, Holiday",American,350,0.60,Vegetarian,Idea
 Maple Cream Pie,Pies & Tarts,"Holiday, Date Night",Canadian,490,0.95,Vegetarian,Idea

@@ -1033,7 +1033,7 @@ Brunswick Stew,Budget,"Lunch, Dinner","Everyday, Game Day",Southern,Chicken,50,3
 Stuffed Pepper Soup,Meal Prep,"Lunch, Dinner",Everyday,American,Ground beef,45,2.80,Kid-friendly,"Garlic Bread, Simple Green Salad",Idea
 Kapuśniak (Polish Sauerkraut Soup with Kielbasa),Budget,"Lunch, Dinner",Everyday,Polish,Pork sausage,55,3.90,,Dinner Rolls,Idea
 Caldo de Res (Mexican Beef & Vegetable Soup),Family-Friendly,"Lunch, Dinner",Everyday,Mexican,Beef,165,4.80,"Gluten-free, Dairy-free",Mexican Red Rice,Idea
-Nikujaga (Japanese Beef & Potato Stew),Family-Friendly,"Lunch, Dinner",Everyday,Japanese,Beef,75,4.00,"Dairy-free, Kid-friendly","Spinach Gomae (Japanese Sesame Spinach), Sunomono (Japanese Cucumber Salad)",Idea
+Nikujaga (Japanese Beef & Potato Stew),Family-Friendly,"Lunch, Dinner",Everyday,Japanese,Beef,75,4.00,Dairy-free,"Spinach Gomae (Japanese Sesame Spinach), Sunomono (Japanese Cucumber Salad)",Idea
 Fasolada (Greek White Bean Soup),Plant-Based,"Lunch, Dinner",Everyday,Greek,Beans,35,3.90,Vegan,Greek Salad,Idea
 Nasi Lemak (Malaysian Coconut Rice Breakfast),Restaurant-Style,Breakfast,Brunch,Malaysian,Eggs,70,3.00,Dairy-free,,Idea
 "Tapsilog (Beef Tapa, Garlic Rice and Egg)",Restaurant-Style,Breakfast,Brunch,Filipino,Beef,280,4.00,Dairy-free,Atchara (Filipino Pickled Green Papaya),Idea
@@ -1215,7 +1215,7 @@ British Fish Pie,Family-Friendly,Dinner,Everyday,British,Fish,70,5.00,Kid-friend
 Honey Walnut Shrimp,Takeout Fakeout,Dinner,"Everyday, Date Night",Chinese,Shrimp,30,4.50,Kid-friendly,"Garlic Bok Choy, Stir-Fried Mixed Vegetables",Idea
 Maple Glazed Salmon,Quick & Easy,Dinner,Everyday,Canadian,Salmon,30,5.75,Dairy-free,"Garlic Roasted Asparagus, Lemon Garlic Green Beans",Idea
 Sambal Udang (Malaysian Sambal Shrimp),Quick & Easy,Dinner,Everyday,Malaysian,Shrimp,30,5.00,Dairy-free,"Smashed Cucumber Salad, Garlic Stir-Fried Lettuce",Idea
-Hambagu (Japanese Hamburg Steak Bento),Family-Friendly,Lunch,Everyday,Japanese,Ground beef,80,2.75,Kid-friendly,"Japanese Potato Salad, Sunomono (Japanese Cucumber Salad)",Idea
+Hambagu (Japanese Hamburg Steak Bento),Family-Friendly,Lunch,Everyday,Japanese,Ground beef,80,2.75,,"Japanese Potato Salad, Sunomono (Japanese Cucumber Salad)",Idea
 Shogayaki (Japanese Ginger Pork Bento),Quick & Easy,Lunch,Everyday,Japanese,Pork,55,3.25,Dairy-free,"Miso Soup, Spinach Gomae (Japanese Sesame Spinach)",Idea
 Jjajangmyeon (Korean Black Bean Noodles),Takeout Fakeout,Lunch,Everyday,Korean,Pork,45,3.00,Dairy-free,Musaengchae (Korean Spicy Radish Salad),Idea
 Taiwanese Three-Cup Chicken (San Bei Ji),Quick & Easy,Lunch,Everyday,Taiwanese,Chicken,35,3.25,Dairy-free,Garlic Bok Choy,Idea
