@@ -48,7 +48,7 @@ Olive oil | 1/4 cup | S
 Salt | taste | S
 - Roast garlic | 40 | Cut the top off the garlic head, drizzle with oil, wrap in foil and roast at 200°C (400°F) until soft and golden.
 - Blend | | Squeeze out the cloves and blend with the drained beans, tahini, lemon juice, rosemary, most of the oil and salt until smooth.
-- Serve | | Drizzle with the rest of the oil. Serve with vegetables or gluten-free crackers.
+- Serve | | Drizzle with the rest of the oil. Serve with vegetables or gluten-free crackers. Because the roasted garlic is stored in oil, keep leftovers in the fridge and use within 4 days.
 
 # mini-crab-cakes | 24 | Medium
 Lump crab meat | 450 g | M
@@ -97,7 +97,7 @@ Salt | 1/2 tsp | S
 - Cabbage | 10 | Toss the cabbage with the salt, wait 10 minutes and squeeze dry.
 - Filling | | Mix with the pork, green onions, ginger, garlic, 1 tbsp soy sauce and the sesame oil.
 - Fold | 25 | Put a spoonful on each wrapper, wet the edge, fold and pleat to seal. Stand them up so they have a flat bottom.
-- Cook | 10 | Fry in the oil until the bottoms are golden, add the water, cover and steam until the water is gone and they're cooked through. Uncover and crisp the bottoms again.
+- Cook | 10 | Fry in the oil until the bottoms are golden, add the water, cover and steam until the water is gone and they're cooked through (the filling should reach 71°C (160°F)). Uncover and crisp the bottoms again.
 - Dip | | Serve with the rest of the soy sauce mixed with the vinegar and chili oil.
 
 # vegetable-gyoza | 6 | Medium
@@ -278,13 +278,13 @@ Vegetable oil for frying | 1 l | S
 Salt | 1 tsp | S
 - Soak | 15 | Cut the chicken into small bite-size pieces and soak in the buttermilk with a pinch of salt. 15 minutes works; 1 hour or more in the fridge (up to a day) gives the best flavour.
 - Coat | | Toss in the flour mixed with the cornstarch, spices and salt.
-- Fry | 5 | Fry at 180°C (350°F) in batches until golden and cooked through. Or air-fry at 200°C (400°F) for 10 minutes, sprayed with oil.
+- Fry | 5 | Fry at 180°C (350°F) in batches until golden and cooked through to 74°C (165°F) in the thickest piece. Or air-fry at 200°C (400°F) for 10 minutes, sprayed with oil, until it reaches 74°C (165°F).
 - Serve | | Serve with dipping sauce.
 
 # scallion-pancake-wedges | 4 | Medium
 All-purpose flour | 2 cup | P
-Boiling water | 3/4 cup | S
-Cold water | 1/4 cup | S
+Boiling water | 2/3 cup | S
+Cold water | 1 tbsp | S
 Green onions | 6 | V
 Sesame oil | 2 tbsp | P
 Vegetable oil | 1/4 cup | S
@@ -292,7 +292,7 @@ Soy sauce | 3 tbsp | P
 Rice vinegar | 1 tbsp | P
 Chili crisp | 1 tsp | P
 Salt | 1 tsp | S
-- Dough | 30 | Stir the boiling water into the flour, then the cold water, and knead into a smooth dough. Rest, covered.
+- Dough | 30 | Stir the boiling water into the flour, then the cold water, and knead into a smooth dough, adding a splash more cold water only if it is dry. Rest, covered.
 - Laminate | 10 | Divide into 4. Roll each thin, brush with sesame oil, sprinkle with salt and green onions, then roll up like a cigar, coil into a snail and roll flat again.
 - Fry | 15 | Fry each in vegetable oil over medium until golden and flaky on both sides.
 - Serve | | Cut into wedges and serve with soy sauce mixed with the vinegar and chili crisp.
@@ -432,7 +432,7 @@ Salt | 1/2 tsp | S
 
 # savoury-zucchini-muffins | 12 | Easy
 All-purpose flour | 2 cup | P
-Baking powder | 2 tsp | P
+Baking powder | 1 tbsp | P
 Zucchini, grated and squeezed | 1 1/2 cup | V
 Old cheddar, shredded | 150 g | D
 Green onions | 3 | V

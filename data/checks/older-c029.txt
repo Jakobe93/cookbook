@@ -1,0 +1,182 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# pear-and-cheddar-slices
+src Food Network | https://www.foodnetwork.com/recipes/fresh-goat-cheese-pears-and-candied-walnuts-with-lavender-honey-recipe-2013078
+src Quicke's | https://www.quickes.co.uk/blogs/recipes/baked-pear-bites-canapes
+ok  Quicke's uses 2 pears, 100 g cheese, 20 g walnuts and honey to taste (about 50 g cheese and 10 g walnuts per pear); Food Network uses 3 pears, 12 oz cheese, 1/2 cup walnuts, 1 tbsp honey per round. Ours (1 pear, 60 g cheddar, 2 tbsp walnuts, 1 tsp honey for 2) is in range.
+ok  Both sources are a simple assembly of sliced pear, cheese, honey and walnuts with no cooking, which matches our two steps.
+# pierogi-bites-with-sour-cream
+src Food.com | https://www.food.com/recipe/pan-fried-pierogies-288114
+src Tasting Table | https://www.tastingtable.com/1846164/potato-cheddar-pierogies-recipe
+ok  Food.com uses 24 oz (680 g) frozen pierogies, 2 tbsp butter plus 2 tbsp oil, 1/2 large onion, boil 4-5 min until they float; Tasting Table 1 onion with 3 tbsp butter, onions 5 min, 2 min a side. Ours (600 g, 2 tbsp butter, 1 onion, boil 5 min, onion 10 min, fry 6 min) agrees.
+fix Bacon: it was listed (optional) but no step used it, so added to the Onions step: cook the chopped bacon until crisp first, use a little of the fat with the butter, and scatter it on top when serving
+# pigs-in-a-blanket
+src Brown Eyed Baker | https://www.browneyedbaker.com/pigs-in-a-blanket/
+src Dinner at the Zoo | https://www.dinneratthezoo.com/pigs-in-a-blanket
+ok  Brown Eyed Baker bakes at 400°F (204°C) 15-20 min; Dinner at the Zoo at 375°F 13-15 min. Ours (190°C/375°F, 15 min) agrees; both cut each crescent triangle into thirds.
+fix Sausages 32 -> 24: both sources get 24 strips from each 8-triangle can of crescent dough (48 from 2 cans), and ours uses 1 can, so 32 sausages would run out of dough
+# pimento-cheese-dip
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/pimento-cheese.html
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/pimento-cheese-dip
+ok  Once Upon a Chef uses 8 oz (227 g) cheddar, 8 oz cream cheese, 1/2 cup mayo, 4 oz jar pimentos; Tastes Better From Scratch 1 cup cheddar, 4 oz cream cheese, 1/2 cup mayo, 3 tbsp pimentos. Ours (300 g cheddar, 125 g cream cheese, 1/3 cup mayo, 1/2 cup pimentos) agrees.
+ok  Neither source needs a long chill (Once Upon a Chef gives none, Tastes Better says serve cold); our 30 minutes is fine.
+# pistachio-date-balls
+src Skinnytaste | https://www.skinnytaste.com/wprm_print/pistachio-date-balls
+src Detoxinista | https://detoxinista.com/pistachio-date-balls/
+ok  Detoxinista uses 1 cup pistachios to 1 cup Medjool dates for about 15 balls; Skinnytaste 1 1/2 cups dates (about 16) for 18 balls, coated in ground pistachios and chilled 15 min. Ours (1 cup each, 16 balls, pistachio coating, chill) agrees.
+# pizza-muffins
+src Love Bakes Good Cakes | https://www.lovebakesgoodcakes.com/pizza-muffins/
+src Taste of Home | https://www.tasteofhome.com/recipes/pepperoni-pizza-muffins
+ok  Love Bakes Good Cakes uses 2 cups dry (flour plus cornmeal), 2 tsp baking powder, 2 eggs, 1 1/2 cups milk, 3/4 cup mozzarella, 350°F 23-25 min for 12; Taste of Home 3 cups baking mix, 350°F 17-20 min. Ours (2 cups flour, 2 tsp baking powder, 1 cup milk, 1 egg, 190°C/375°F 20 min) is within normal variation.
+# pizza-pinwheels
+src Taste of Home | https://www.tasteofhome.com/recipes/pizza-pinwheels
+src I Heart Naptime | https://www.iheartnaptime.net/easy-pizza-pinwheels
+ok  Taste of Home uses 1 tube (13.8 oz) pizza crust, 1 cup mozzarella, 1 cup pepperoni, 400°F 8-10 min; I Heart Naptime 1 can crescent dough, 1/2 cup sauce, 1 cup mozzarella, 350°F 10-12 min, about 12 slices. Ours (1 package dough, 1/3 cup sauce, 150 g cheese, 200°C 14 min, 16 slices) agrees; "until golden and bubbling" covers the slightly longer time.
+# pizza-scrolls
+src Create Bake Make | https://createbakemake.com/hawaiian-pizza-scrolls/
+src Donna Hay | https://www.donnahay.com.au/recipes/lunch/picnic-food/ham-and-pineapple-pizza-scrolls
+ok  Create Bake Make rolls to 30 x 40 cm, 1/4 cup sauce, about 125 g cheese, 100 g ham, cuts 12, bakes 25 min at 210°C fan; Donna Hay 20 x 35 cm, 100 g ham, 120 g cheese, cuts 8, 180°C 30-35 min. Ours (30 x 40 cm, 12 slices, 100 g ham, 200 g cheese, 200°C 20 min) agrees.
+# plantain-chips
+src Tasting Table | https://www.tastingtable.com/2059765/3-ingredient-spicy-plantain-chips-recipe
+src Food Network | https://www.foodnetwork.com/recipes/plantain-chips-recipe-1948358.amp
+ok  Tasting Table fries 1/16 in slices at 350°F for 2-3 min a batch (2 plantains, 1/2 tsp salt, serves 4); Food Network 1/8 in slices at 360°F for about 1 min. Ours (3 plantains, 175°C/350°F, batches, 1 tsp salt) agrees.
+# popcorn-chicken
+src RecipeTin Eats | https://www.recipetineats.com/popcorn-chicken/
+src Natasha's Kitchen | https://natashaskitchen.com/popcorn-chicken-recipe/
+ok  RecipeTin Eats uses 500 g chicken, 3/4 cup buttermilk (1 hour soak), flour plus cornstarch, 180°C oil for 2-2.5 min a batch; Natasha's Kitchen 1 cup buttermilk per 3 lb, 350°F oil. Ours (500 g, 1/2 cup buttermilk, 3/4 cup flour + 1/4 cup cornstarch, 180°C) agrees.
+fix Fry step: added a doneness temperature, chicken cooked to 74°C (165°F) in the thickest piece for both the fried and the air-fried option (Natasha's Kitchen gives 165°F)
+# popcorn-three-ways
+src Bob's Red Mill | https://www.bobsredmill.com/recipes/how-to-make/popcorn-three-ways/
+src Cook With Kushi | https://www.cookwithkushi.com/wprm_print/stovetop-flavored-popcorn-parmesan-popcorn
+ok  Cook With Kushi pops 1/2 cup kernels in 3 tbsp oil with 2-3 tbsp butter and 1/2 cup parmesan (serves 8); Bob's Red Mill uses 4 cups popped corn with 1/4 cup butter and 1/4 cup parmesan or 1/4 cup sugar plus 1 tsp cinnamon per flavour. Ours (1/2 cup kernels, 3 tbsp oil, 3 tbsp butter, parmesan, cinnamon sugar) agrees.
+# pork-potstickers
+src The Woks of Life | https://thewoksoflife.com/easiest-pork-and-cabbage-potstickers-ever/
+src The Cozy Cook | https://thecozycook.com/potstickers/
+ok  Woks of Life uses 225 g pork, 3 cups napa cabbage, 1 tbsp sesame oil, 1/4 cup water to steam about 3 min; Cozy Cook 1/2 lb pork, 1 1/2 cups cabbage, 30 wrappers, fry 2-4 min, steam 8 min with 1/2 cup water, 6 servings. Ours (400 g pork, 2 cups cabbage, 30 wrappers, 1/2 cup water) is on the meaty side but agrees; method order matches (salt and squeeze cabbage, fry, add water, cover, crisp).
+fix Cook step: added the safety temperature, the filling must reach 71°C (160°F) (neither source gives one; ground pork needs 71°C)
+# potato-croquettes
+src Spanish Sabores | https://spanishsabores.com/potato-croquettes-recipe/
+src Spain on a Fork | https://spainonafork.com/?p=16734
+ok  Spanish Sabores uses 1 1/2 lb potatoes, 1 egg, 1/2 cup flour, 2 eggs, 3/4 cup breadcrumbs for 20 croquettes, fried 3-4 min; Spain on a Fork 500 g potatoes, 1 egg, 1/2 cup flour, 1 cup crumbs for 14. Ours (900 g, 2 yolks, butter, 1/2 cup flour, 2 eggs, 1 1/2 cups crumbs, 16 logs, 180°C) agrees; flour-egg-crumb coating and chilling match.
+# poutine-bar
+src Food Network | https://www.foodnetwork.com/recipes/poutine-recipe-1973715
+src Spend With Pennies | https://www.spendwithpennies.com/homemade-poutine/
+ok  Food Network uses 2 tbsp butter, 2 tbsp flour, 4 cups stock reduced by half and 2 cups curds for 4; Spend With Pennies 1/4 cup butter, 1/4 cup flour, about 2 1/4 cups broth, 8 oz curds for 2. Ours (3 tbsp butter and flour to 3 cups broth, 500 g curds for 8) keeps the same 1 tbsp flour per cup and the hot gravy over curds.
+fix Fries step: added the double-fry temperatures and times, 175°C (350°F) for about 8 min until pale, then 190°C (375°F) for 6 to 8 min until golden, as Food Network does (ours only said double-fried)
+# prosciutto-wrapped-melon
+src Food Network | https://www.foodnetwork.com/recipes/melon-and-prosciutto-wraps-recipe-2009525
+src Recipe Girl | https://www.recipegirl.com/prosciutto-wrapped-melon/
+ok  Recipe Girl uses 1/2 melon cut into 12 pieces with 6 slices prosciutto halved lengthwise (6 servings); Food Network 1 melon (two halves), 24 slices, 48 pieces. Ours (1 cantaloupe, 24 wedges, 12 slices halved) is the same proportion.
+# pub-cheese-dip-with-pretzels
+src A Spicy Perspective | https://www.aspicyperspective.com/irish-pub-cheese/
+src The Country Cook | https://www.thecountrycook.net/beer-cheese-dip-pub-style/
+ok  A Spicy Perspective uses 14 oz cheddar, 4 oz cream cheese, 1/2 cup beer, 1 clove garlic, 1 1/2 tsp mustard; The Country Cook 16 oz cheddar, 8 oz cream cheese, 1/2 cup beer, 2 tsp Dijon, 2 tsp Worcestershire, serves 8 and chill 1 hour. Ours (250 g cheddar, 125 g cream cheese, 1/3 cup liquid) is in proportion.
+fix Beer or chicken broth 1/3 cup -> Vegetable broth 1/3 cup: both sources use raw beer, which is not allowed; The Country Cook offers broth instead, and chicken broth would break the Vegetarian tag, so vegetable broth. Step text changed from beer to broth
+# puff-pastry-cheese-twists
+src Bake Play Smile | https://bakeplaysmile.com/puff-pastry-cheese-twists/
+src Food Network | https://www.foodnetwork.com/recipes/cheese-twists-recipe2-1957890.amp
+ok  Bake Play Smile uses 2 sheets pastry, 160 g cheese, 10 strips a sheet, 190°C fan 15-20 min; Food Network 1 package pastry, 1 cup parmesan, 12 strips, 375°F 12-15 min. Ours (1 package, 100 g cheese plus paprika, 200°C 14 min, 24 twists) agrees.
+# pulla-finnish-cardamom-bread
+src Wholefully | https://wholefully.com/pulla-bread
+src Beyond Kimchee | https://www.beyondkimchee.com/finnish-cardamom-bread-recipe-pulla/
+ok  Wholefully uses 5 cups flour, 1 cup milk, 1/2 cup sugar, 7 tbsp butter, 2 eggs, 1 tbsp cardamom, 2 loaves; Beyond Kimchee 8 cups flour, 2 cups milk, 1 cup sugar, 1 cup butter, 4 eggs, 2 loaves. Ours (4 1/2 cups flour, 1 1/4 cups milk, 1/2 cup sugar, 1/2 cup butter, 2 tsp cardamom, 2 braids) agrees.
+fix Bake 22 -> 25 min and added "sounds hollow when tapped": Wholefully bakes 25-30 min at 400°F and Beyond Kimchee 25-30 min at 375°F for loaves this size; 22 min risks a doughy middle
+# pumpkin-hummus
+src The Mediterranean Dish | https://www.themediterraneandish.com/pumpkin-hummus
+src The Endless Meal | https://www.theendlessmeal.com/creamy-pumpkin-hummus/
+ok  Mediterranean Dish uses 15 oz chickpeas, 15 oz pumpkin, 3 tbsp tahini, 1 lemon, 1/2 tsp each cumin and smoked paprika (serves 6); Endless Meal 14 oz chickpeas, 15 oz pumpkin, 1/2 cup tahini, 1 tsp cumin. Ours (540 ml chickpeas, 3/4 cup pumpkin, 1/4 cup tahini, 1 lemon, same spices) is a chickpea-forward version that agrees.
+fix Blend step: added 2 to 4 tbsp water or chickpea liquid, because both sources blend in chickpea liquid or 1/4+ cup water to get it smooth and ours had no liquid besides the oil drizzle
+# pumpkin-spice-muffins
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/pumpkin-muffins-recipe/
+src Love and Lemons | https://www.loveandlemons.com/pumpkin-muffins
+ok  Sally's uses 1 3/4 cups flour, 1 tsp baking soda, 1 cup sugar, 1 1/2 cups pumpkin, 1/2 cup oil, 2 eggs, 1/4 cup milk, 3 tsp spice, 425°F then 350°F, 12 muffins; Love and Lemons 1 3/4 cups flour, 1 cup pumpkin, 1/3 cup oil, 2 eggs, 350°F 18-20 min. Ours (1 3/4 cups flour, 1 tsp soda, 3/4 cup brown sugar, 1 cup pumpkin, 1/2 cup oil, 190°C 22 min) agrees.
+# queso-dip
+src RecipeTin Eats | https://www.recipetineats.com/queso-dip/
+src Eat the Love | https://www.eatthelove.com/queso-recipe/
+ok  RecipeTin Eats uses 2 1/2 cups cheddar (about 250 g), 375 g evaporated milk, 1 tbsp cornflour; Eat the Love 8 oz cheese, 12 oz evaporated milk, 1 tbsp cornstarch; both add cheese slowly over low heat. Ours uses the same 1 tbsp cornstarch and handful-at-a-time melting.
+fix Evaporated milk 1 cup -> 1 1/2 cups: both sources use a full 12-13 oz can (about 1 1/2 cups) for 225-250 g cheese, ours had 350 g cheese in only 1 cup, which would be a stiff paste
+# rainbow-fruit-kabobs
+src LMLD | https://lmld.org/rainbow-fruit-kabobs/
+src I Heart Naptime | https://www.iheartnaptime.net/fruit-skewers/
+ok  LMLD uses 1 cup each strawberries, mandarin, pineapple, green grapes, purple grapes and 3/4 cup blueberries for 16 skewers; I Heart Naptime 8 skewers with 8 pieces of each fruit. Ours (1 cup each, 2 mandarins, rainbow order, 8 servings) agrees.
+# ranch-dip-with-veggies
+src Natasha's Kitchen | https://natashaskitchen.com/ranch-dip/
+src Love and Lemons | https://www.loveandlemons.com/ranch-dressing/
+ok  Natasha's Kitchen uses 1 cup sour cream, 1/3 cup mayo, 1/3 cup chives, 1 tsp garlic powder, chill 2 hours; Love and Lemons 1/2 cup sour cream, 1/4 cup mayo, 1/2 tsp garlic powder, 1/4 tsp onion powder, 1 tbsp each fresh herbs. Ours (1 cup sour cream, 1/2 cup mayo, herbs, 1/2 tsp each powder, lemon, 30 min chill) is the same 2:1 sour cream to mayo and agrees.
+# ranch-oyster-crackers
+src Budget Bytes | https://www.budgetbytes.com/ranch-oyster-crackers/
+src The Cozy Cook | https://thecozycook.com/ranch-oyster-crackers/
+ok  Budget Bytes uses 10 oz crackers, 1/2 cup butter, 3 tbsp ranch seasoning, 250°F 10 min, stir, 10 more; Cozy Cook 9 oz crackers, 1/2 cup oil, 2 tbsp seasoning, 250°F 15 + 10 min. Ours (about 6 oz, 1/3 cup oil, 2 tbsp seasoning, 120°C/250°F) matches the ratio and temperature.
+fix Bake 15 -> 20 min, stir once halfway: both sources bake 20-25 min at 250°F to dry the coating
+# relish-tray
+src Dinner at the Zoo | https://www.dinneratthezoo.com/the-best-relish-tray
+src The Suburban Soapbox | https://thesuburbansoapbox.com/relish-tray/
+ok  Dinner at the Zoo (serves 6) uses 1 cup olives, 1/2 cup each carrots and celery, 1/2 cup dill pickles and about 2 1/2 cups other pickled vegetables; Suburban Soapbox (serves 10) 1 cup each of pickles, gherkins, olives, 1 cup cheese cubes, 4 radishes. Ours for 8 agrees; both keep wet items separate and chill until serving.
+# rice-cakes-with-avocado
+src California Avocado | https://californiaavocado.com/recipe/fruity-california-avocado-rice-cakes/
+src Fit Chef | https://fitchef.com/recipes/rice-cakes-avocado-sriracha/
+ok  California Avocado uses 1 avocado for 4 rice cakes; Fit Chef 1/2 avocado for 2 rice cakes, mashed with a little sriracha; both are a no-cook topping. Ours (1 avocado, 4 cakes, lime, tomato, seasoning) agrees.
+# roasted-garlic-white-bean-hummus
+src I Heart Naptime | https://www.iheartnaptime.net/white-bean-hummus-recipe
+src Sweet Peas and Saffron | https://sweetpeasandsaffron.com/roasted-garlic-and-white-bean-hummus/
+ok  Sweet Peas and Saffron uses a 19 oz can, 2 tbsp tahini, 2 tbsp lemon juice, 3 tbsp oil, 1 head garlic roasted 40 min at 400°F; I Heart Naptime a 15 oz can, 1/2 head garlic, 1 1/2 tbsp lemon, 3 tbsp oil, 400°F 20-30 min. Ours (540 ml can, 2 tbsp tahini, 1 lemon, 1/4 cup oil, garlic at 200°C 40 min) agrees.
+fix Serve step: added "refrigerate and use within 4 days" because roasted garlic is stored in oil; Sweet Peas and Saffron gives the same 4 days
+# roasted-pumpkin-seeds
+src Natasha's Kitchen | https://natashaskitchen.com/2012/11/05/roasted-pumpkin-seeds/
+src University of Illinois Extension | https://extension.illinois.edu/lmw/recipes/roasted-pumpkin-seeds
+ok  Natasha's Kitchen uses 1 1/2 cups seeds, 2 tsp oil, boil 10 min in salted water, bake 300°F 30-40 min; Illinois Extension 2 cups, 1 tbsp oil, boil 10 min, bake 350°F 15-25 min stirring. Ours (1 1/2 cups, 1 tbsp oil, boil 10 min, 175°C/350°F 20 min) agrees.
+# roasted-red-pepper-hummus
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/easy-roasted-red-pepper-hummus.html
+src The Mediterranean Dish | https://www.themediterraneandish.com/roasted-red-pepper-hummus-recipe/
+ok  Once Upon a Chef uses 2 cans chickpeas, 1/4 cup tahini, 2/3 cup roasted peppers, 1/4 cup lemon juice, 3 tbsp oil; Mediterranean Dish 2 cups chickpeas, 5 tbsp tahini, 2 peppers, 1 lemon. Ours (1 can, 1/4 cup tahini, 3/4 cup peppers, 1 lemon, 2 tbsp oil) is a pepper-forward version of the same ratio and agrees.
+# rosemary-focaccia
+src The Kitchn | https://www.thekitchn.com/how-to-make-simple-herb-and-salt-focaccia-186606
+src Sip and Feast | https://www.sipandfeast.com/easy-no-knead-focaccia/
+ok  Kitchn uses 4 cups flour, 1 3/4 cups water, 2 1/4 tsp yeast, 2 tsp salt, 4 1/2 tbsp oil, 2 hour rise, 450°F then 375°F for 20-25 min; Sip and Feast 600 g flour, 480 g water (80%), 1 tsp yeast, 2 tsp salt, 450°F 25-28 min. Ours keeps the same yeast, salt, rise and 230°C oven.
+fix Warm water 2 cups -> 1 3/4 cups: Kitchn uses 1 3/4 cups for 4 cups flour and Sip and Feast 80% hydration; 2 cups is about 95% and too slack to handle
+fix Pan step: 23 x 33 cm (9 x 13 in) -> 33 x 46 cm (13 x 18 in) half-sheet pan: Kitchn splits 4 cups of flour across two 9 x 13 pans and Sip and Feast uses 14 x 14 in for 600 g, so 4 cups in one 9 x 13 would be a very thick loaf
+# rosemary-parmesan-crackers
+src Bites with Bri | https://biteswithbri.com/parmesan-rosemary-crackers/
+src Miss in the Kitchen | https://www.missinthekitchen.com/homemade-rosemary-cheese-crackers/
+ok  Bites with Bri uses 3/4 cup flour, 4 tbsp butter, 2 tbsp water, rolled 1/16 in, 300°F 25-30 min; Miss in the Kitchen 1 cup flour, 1/2 cup parmesan, 1/2 cup butter, 2 tbsp milk, 350°F 15 min. Ours (1 1/4 cups flour, 60 g parmesan, 1/4 cup butter, 1/3 cup water, 180°C/350°F 18 min, rolled very thin) is leaner but crisp when rolled thin, and temperature and time agree.
+# rosemary-roasted-cashews
+src Recipe Girl | https://www.recipegirl.com/rosemary-maple-cashews/
+src Vanilla And Bean | https://vanillaandbean.com/sweet-and-spicy-maple-roasted-rosemary-cashews/
+ok  Recipe Girl uses 4 cups cashews, 2 1/2 tbsp maple, 1 1/4 tbsp oil, 1/2 tbsp rosemary, 1/8 tsp cayenne; Vanilla And Bean 2 cups, 3 tbsp maple, 4 tsp oil, 1 tbsp rosemary, 1/4 tsp cayenne, 375°F 15-18 min. Ours amounts (2 cups, 1 tbsp maple, 1 tbsp oil, 1 tbsp rosemary, pinch cayenne) agree.
+fix Method order: both sources toss the cashews with the maple, oil and cayenne BEFORE roasting (so the maple sets as a glaze) and add salt right after; ours tossed after roasting. Now coat, roast at 175°C (350°F) 15 min stirring halfway, then finish with the salt and rest of the rosemary
+# salsa-fresca-and-tortilla-chips
+src Love and Lemons | https://www.loveandlemons.com/pico-de-gallo/
+src Natasha's Kitchen | https://natashaskitchen.com/pico-de-gallo/
+ok  Love and Lemons uses 2 cups tomato, 3/4 cup onion, 1/2 cup cilantro, 1/4 cup lime juice, 2 cloves garlic, 1 jalapeño, 1/2 tsp salt (serves 6-8); Natasha's Kitchen 1 lb tomatoes, 1/2 onion, 1/2 cup cilantro, 2 tbsp lime juice, 1 jalapeño (serves 6). Ours (5 tomatoes, 1/2 onion, 1 jalapeño, 1/2 cup cilantro, 1 lime, 1 garlic clove) agrees.
+# sausage-cheese-balls
+src Betty Crocker | https://www.bettycrocker.com/recipes/original-sausage-cheese-balls/8e572ffa-ed75-4e5c-b15b-306da671ef99
+src A Spicy Perspective | https://www.aspicyperspective.com/easy-retro-sausage-balls/
+ok  Betty Crocker uses 1 lb raw sausage, 3 cups baking mix, 16 oz cheddar plus parmesan, 1/2 cup milk, 1-inch balls, 350°F 20-25 min; A Spicy Perspective 1 lb sausage, 2 cups mix, 2 cups cheddar, 8 oz cream cheese, 350°F 20-22 min. Ours (450 g sausage, 1 1/2 cups mix, 250 g cheddar, 190°C 20 min) agrees.
+fix Bake step: added the safety temperature, balls cooked to 71°C (160°F) in the centre (Betty Crocker gives 160°F; sausage is raw pork)
+# savoury-zucchini-muffins
+src Evergreen Kitchen | https://evergreenkitchen.ca/savory-zucchini-muffins/
+src Bites with Bri | https://biteswithbri.com/savory-zucchini-muffins/
+ok  Evergreen Kitchen uses 2 1/2 cups flour, 3/4 cup milk, 2 eggs, 1 3/4 cups cheddar, 12 muffins, 425°F then 350°F about 25 min; Bites with Bri 2 cups flour, 3/4 cup milk, 2 eggs, 6 tbsp butter, 2 cups cheddar, 375°F 17-19 min. Ours (2 cups flour, 3/4 cup milk, 2 eggs, 1/3 cup oil, 150 g cheddar, 190°C 22 min) agrees.
+fix Baking powder 2 tsp -> 1 tbsp: both sources use 1 tbsp (3 tsp) for 2 to 2 1/2 cups flour; 2 tsp would give dense muffins with this much cheese and zucchini
+# scallion-pancake-wedges
+src The Kitchn | https://www.thekitchn.com/thekitchn/how-to/how-to-make-scallion-pancakes-107405
+src Red House Spice | https://redhousespice.com/spring-onion-pancake/
+ok  Kitchn uses 2 1/2 cups flour with 3/4 cup boiling plus 2 tbsp cool water, 4 pancakes, rolled and coiled; Red House Spice 250 g flour with 160 g hot water, 4 pancakes, rest 15 min. Both finish by frying 2-3 min a side. Ours (4 pancakes, 6 green onions, sesame oil layer, soy-vinegar dip) agrees on method.
+fix Boiling water 3/4 cup -> 2/3 cup and cold water 1/4 cup -> 1 tbsp: Red House Spice uses 160 g water for 250 g flour (64%) and Kitchn about 66%; ours was about 96% and would be a batter, not a rollable dough. Dough step now says add a splash more only if dry
+# scotch-eggs
+src Food Network | https://www.foodnetwork.com/recipes/scotch-eggs-recipe-2122394.amp
+src British Lion Eggs | https://www.egginfo.co.uk/recipes/scotch-eggs
+ok  Food Network wraps 8 hard-cooked eggs in 1 lb pork, fries at 350°F for 3-5 min then bakes 10 min at 375°F; British Lion Eggs fries 8 min at 160°C. Ours (500 g sausage, 6 eggs, flour-egg-panko coating, fry 170°C 8 min, sausage to 71°C) agrees.
+fix Eggs step: 6 1/2 min -> 10 min (hard-boiled, firm yolks): Food Network uses hard-cooked eggs and a soft-boiled yolk breaks the rule that egg dishes cook until set
+# seasoned-pretzel-bites
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/moms-seasoned-pretzels
+src Striped Spatula | https://stripedspatula.com/ranch-pretzels/
+ok  Striped Spatula uses 16 oz mini pretzels, 3/4 cup butter and oil, 1 tbsp dill, 1 tsp garlic powder, 250°F 20-30 min stirring every 10; Sally's 12-16 oz pretzels, 3/4 cup oil, 2 tsp dill, 200°F 50-60 min. Ours (about 6 oz pretzels, 1/3 cup oil, 1 tsp dill, 120°C/250°F 20 min stirring twice) agrees.
+# senbei-japanese-rice-crackers
+src Just One Cookbook | https://www.justonecookbook.com/rice-cracker-recipe
+src MasterClass | https://www.masterclass.com/articles/rice-cracker-recipe
+ok  MasterClass uses 1 cup cooked rice, 3 tbsp rice flour, 1 tbsp soy, 2 tsp mirin, oven 375°F about 16 min then brush with glaze and bake 1-2 min more; Just One Cookbook bakes oven-style crackers at 400°F 15 min. Ours (2 cups rice, 2 tbsp starch, 150°C dry then 200°C glaze) is a slower dry-then-crisp method but agrees on soy-mirin glaze applied at the end.
+fix Glaze step: mirin is rice wine, so the soy sauce, mirin and sugar are now simmered 2 minutes in a small pan before brushing on (simmered mirin is allowed; both sources just brush it raw)
+# seven-layer-dip
+src Budget Bytes | https://www.budgetbytes.com/7-layer-dip/
+src Natasha's Kitchen | https://natashaskitchen.com/7-layer-dip/
+ok  Budget Bytes uses 32 oz refried beans, 2 1/2 cups guacamole, 1 1/2 cups sour cream, 1 1/2 cups cheese (15 servings); Natasha's Kitchen 16 oz beans, 2 cups sour cream, 2-3 cups guacamole, 2 cups cheese (12 servings). Ours (398 ml beans, 1 cup sour cream, 1 1/2 cups guacamole, 150 g cheese for 10) is in proportion; layer order agrees.

@@ -169,7 +169,7 @@ Egg | 1 | D
 # rosemary-focaccia | 12 | Medium
 All-purpose or bread flour | 4 cup | P
 Instant yeast | 2 tsp | P
-Warm water | 2 cup | S
+Warm water | 1 3/4 cup | S
 Olive oil | 1/2 cup | S
 Fresh rosemary | 3 | V
 Garlic | 2 cloves | V
@@ -177,7 +177,7 @@ Flaky sea salt | 1 tsp | S
 Salt | 2 tsp | S
 - Mix | 5 | Stir the flour, yeast, salt and water into a shaggy, sticky dough. No kneading needed.
 - Rise | 120 | Cover and leave at room temperature until doubled, folding the dough over itself a few times in the first hour. (Or refrigerate overnight for more flavour.)
-- Pan | 30 | Pour half the oil into a 23 x 33 cm (9 x 13 in) pan, tip in the dough and stretch it gently to the corners. Let it puff up for 30 minutes.
+- Pan | 30 | Pour half the oil into a 33 x 46 cm (13 x 18 in) half-sheet pan, tip in the dough and stretch it gently to the corners. Let it puff up for 30 minutes.
 - Dimple | | Heat the oven to 230°C (450°F). Drizzle with the rest of the oil, press deep dimples all over with oiled fingers and scatter with rosemary, sliced garlic and flaky salt.
 - Bake | 22 | Bake until deep golden and crisp underneath.
 
@@ -221,7 +221,7 @@ Salt | 1 tsp | S
 - Rise | 75 | Cover and leave until doubled.
 - Braid | 15 | Divide in two. Split each half into 3 ropes and braid into a loaf. Set on lined pans.
 - Proof | 30 | Let rise until puffy. Heat the oven to 190°C (375°F).
-- Bake | 22 | Brush with beaten egg, sprinkle with pearl sugar or almonds and bake until golden brown.
+- Bake | 25 | Brush with beaten egg, sprinkle with pearl sugar or almonds and bake until deep golden brown and the loaves sound hollow when tapped on the bottom.
 
 # hot-cross-buns | 12 | Medium
 All-purpose flour | 4 cup | P
