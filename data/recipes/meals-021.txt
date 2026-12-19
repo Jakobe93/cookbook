@@ -291,11 +291,11 @@ Salt and pepper | taste | S
 # vegan-enchiladas-verdes | 4 | Easy
 Corn tortillas | 12 | B
 Black beans (540 ml can) | 1 | P
-Sweet potato | 1 | V
+Sweet potato | 2 | V
 Baby spinach | 150 g | V
 Onion | 1/2 | V
 Ground cumin | 1 tsp | P
-Salsa verde | 2 cup | P
+Salsa verde | 3 cup | P
 Raw cashews | 1/2 cup | P
 Lime | 1 | V
 Avocado | 1 | V
@@ -691,7 +691,7 @@ Pickled ginger | 1/4 cup | P
 Sesame seeds | 1 tbsp | P
 Vegan mayonnaise | 2 tbsp | P
 Sriracha | 1 tsp | P
-- Rice | 20 | Cook the rice and fold in the vinegar and sugar.
+- Rice | 20 | Rinse the rice until the water runs clear, then cook it covered with 1 7/8 cups water until tender and fold in the vinegar and sugar.
 - Tofu | 8 | Cube and pan-fry the tofu, then glaze with the soy sauce and maple syrup.
 - Bowls | 3 | Boil the edamame. Top the rice with tofu, edamame, cucumber, avocado, shredded carrot, nori strips and pickled ginger.
 - Finish | | Drizzle with sriracha mayo and sprinkle with sesame seeds.

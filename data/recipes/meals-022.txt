@@ -33,7 +33,7 @@ Vegetable oil | 2 tbsp | S
 Salt | taste | S
 - Marinate | 15 | Rub the chicken with the turmeric, cumin, garlic, ginger, the juice of one lime, 1 tbsp oil and salt. 15 minutes works; 1 hour or more in the fridge (up to a day) gives the best flavour.
 - Coconut rice | 18 | Simmer the rinsed rice with the coconut milk, 1/2 cup water and salt, covered, until tender.
-- Chicken | 12 | Cook the chicken in the rest of the oil until golden and cooked through. Add the green beans to the pan for the last 5 minutes.
+- Chicken | 12 | Cook the chicken in the rest of the oil until golden and cooked through to 74°C (165°F). Add the green beans to the pan for the last 5 minutes.
 - Serve | | Slice the chicken and serve over the rice with lime wedges and cilantro.
 
 # pernil-puerto-rican-roast-pork | 10 | Medium
@@ -353,7 +353,7 @@ Vegetable oil | 1/3 cup | S
 Salt and pepper | taste | S
 - Bread | | Pound the veal thin, season and coat in flour, egg and the breadcrumbs mixed with half the parmesan.
 - Fry | 6 | Shallow-fry until golden, about 2 minutes a side.
-- Bake | 10 | Lay in a baking dish, top with sauce, mozzarella and the rest of the parmesan and bake at 220°C (425°F) until bubbling.
+- Bake | 10 | Lay in a baking dish, top with sauce, mozzarella and the rest of the parmesan and bake at 220°C (425°F) until bubbling and the veal reaches at least 63°C (145°F).
 - Serve | 10 | Cook the spaghetti, toss with warm sauce and serve with the veal and basil.
 
 # maple-glazed-arctic-char | 4 | Easy

@@ -100,8 +100,8 @@ Salt and pepper | taste | S
 - Serve | | Season well and serve with sour cream and dill.
 
 # wonton-soup | 4 | Medium
-Ground pork | 300 g | M
-Shrimp, peeled and finely chopped | 150 g | M
+Ground pork | 200 g | M
+Shrimp, peeled and finely chopped | 100 g | M
 Green onions | 4 | V
 Fresh ginger, grated | 1 tbsp | V
 Soy sauce | 3 tbsp | P
@@ -112,9 +112,9 @@ Baby bok choy | 4 | V
 White pepper | 1/4 tsp | P
 Salt | taste | S
 - Filling | | Mix the pork, shrimp, half the green onions, half the ginger, 1 tbsp soy sauce, 1 tsp sesame oil and the white pepper until sticky.
-- Fold | 25 | Put a teaspoon of filling on each wrapper, wet the edges, fold into a triangle and bring the two corners together.
+- Fold | 25 | Put about 1 1/2 teaspoons of filling on each wrapper, wet the edges, fold into a triangle and bring the two corners together.
 - Broth | 5 | Simmer the broth with the rest of the ginger and soy sauce.
-- Cook | 5 | Boil the wontons in a separate pot of water until they float, about 4 minutes, and the filling is cooked through (71°C). Add the bok choy to the broth for the last 2 minutes.
+- Cook | 5 | Boil the wontons in a separate pot of water until they float, about 4 minutes, and the filling is cooked through (74°C (165°F)) with the shrimp pink and opaque. Add the bok choy to the broth for the last 2 minutes.
 - Serve | | Put the wontons in bowls, ladle over the broth and bok choy and finish with sesame oil and green onions.
 
 # roasted-red-pepper-soup | 4 | Easy

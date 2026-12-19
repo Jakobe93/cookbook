@@ -101,7 +101,7 @@ cedar-plank-salmon | Salmon: 1,2,9,10 | Maple glaze: 3-7 | To serve: 8
 shrimp-and-chorizo-tacos-with-mango-slaw | Shrimp and chorizo: 1,2,11,12 | Mango slaw: 3-8 | To serve: 9,10
 osso-buco | Braise: 1-11,15,16 | Gremolata: 12,13 | To serve: 14
 korean-fried-chicken-sandwiches | Fried chicken: 1-4,14,15 | Gochujang glaze: 5-8 | Slaw: 10,11,12 | To build: 9,13
-wild-mushroom-pappardelle | Pasta and mushrooms: 1-5,11,12 | Sauce: 6-9 | To finish: 10
+wild-mushroom-pappardelle | Pasta and mushrooms: 1-7,12,13 | Sauce: 8-10 | To finish: 11
 chicken-saltimbocca | Chicken: 1-4,9,10 | Pan sauce: 5-7 | Spinach: 8
 smash-burgers-with-special-sauce | Burgers: 1,2,3,4,11,12 | Special sauce: 7-10 | Toppings: 5,6
 grilled-swordfish-with-salsa-verde | Swordfish and potatoes: 1,9,10,11 | Salsa verde: 2-8
@@ -232,7 +232,7 @@ short-rib-ragu-pappardelle | Ragù: 1-11,14,15 | To serve: 12,13
 porchetta-style-pork-roast | Pork: 1,8,9,10 | Herb paste: 2-7
 pork-belly-bao-buns | Braised pork: 1-8,15 | To fill: 9-14
 lobster-ravioli-in-tomato-cream | Ravioli: 1 | Tomato cream sauce: 2-7,10 | To finish: 8,9
-venison-medallions-with-blueberry-sauce | Venison: 1,10,11 | Blueberry sauce: 2-9
+venison-medallions-with-blueberry-sauce | Venison: 1,11,12 | Blueberry sauce: 2-10
 beef-burrito-freezer-pack | Filling: 1-8 | To roll: 9
 chicken-shawarma-prep-bowls | Chicken: 1-8,14,15 | Bowls: 9-13
 turkey-meatballs-with-rice-and-broccoli | Meatballs: 1-5 | Glaze: 6-9 | To pack: 10,11,12

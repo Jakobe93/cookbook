@@ -1,0 +1,188 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# turkish-eggs-c-lb-r
+src The Mediterranean Dish | https://www.themediterraneandish.com/cilbir-turkish-poached-eggs
+src Cafe Delites | https://cafedelites.com/turkish-eggs-cilbir/
+ok  Mediterranean Dish (serves 2) uses 2 eggs, 1 cup Greek yogurt, 1 to 2 cloves garlic, 3 tbsp oil or butter, 2 tsp Aleppo pepper, 1 to 2 tbsp vinegar in the water; Cafe Delites (serves 1) uses 2 eggs, 1/2 cup yogurt, 1 clove garlic, 3 1/2 tbsp butter, 2 tbsp vinegar. Ours (4 eggs, 1 cup yogurt, 3 tbsp butter, 1 tbsp vinegar for 2) agrees.
+fix Poach step 3 min -> 5 min until whites and yolks are fully set (74°C (165°F)): both sources leave the yolk runny after 2 to 4 min, but our rule is no undercooked eggs
+# turmeric-chicken-with-coconut-rice
+src Budget Bytes | https://www.budgetbytes.com/turmeric-chicken/
+src Patient.info | https://patient.info/recipes/high-protein-recipes/spiced-coconut-chicken-and-rice
+ok  Budget Bytes (serves 6) uses 2 lb (900 g) chicken, 1/2 tbsp turmeric, 1/2 tsp cumin, 2 cups jasmine rice to 3 cups water (1:1.5), 400 ml coconut milk; Patient.info uses 900 g thighs, 1 tsp turmeric, 400 ml coconut milk plus 120 ml water for 1 1/3 cups jasmine rice. Ours (700 g thighs, 2 tsp turmeric, 1 1/2 cups rice with 400 ml coconut milk plus 1/2 cup water, about 1:1.5) agrees.
+fix Chicken step: neither source gives a temperature, so added cook to 74°C (165°F) (Health Canada poultry rule)
+# udon-beef-stir-fry
+src NoRecipes | https://norecipes.com/beef-yaki-udon/
+src Tasting Table | https://www.tastingtable.com/1175646/beef-and-udon-noodle-stir-fry-recipe
+ok  NoRecipes (serves 3) uses 200 g sliced beef, 400 g cooked udon, 2 tbsp oyster sauce, 1 tbsp oil, 7 minutes cook; Tasting Table (serves 4) uses 1 lb (450 g) beef, 14 oz (400 g) udon, 6 tbsp soy, 1 tbsp oyster sauce, 2 tbsp oil, about 15 minutes cook. Ours (400 g beef, 4 udon blocks, 3 tbsp soy, 2 tbsp oyster, 2 tbsp oil) sits inside that range.
+fix Beef step: added cook to at least 63°C (145°F), since neither source states a temperature
+# udon-noodle-soup
+src Just One Cookbook | https://www.justonecookbook.com/udon-noodle-soup
+src A Spicy Perspective | https://www.aspicyperspective.com/easy-udon-soup-recipe/
+ok  Just One Cookbook (serves 2) uses 2 1/3 cups dashi, 1 1/2 tbsp soy, 1 tbsp mirin, 1 tsp sugar, about 500 g frozen udon, 1 minute noodle cook; scaled to our 1.5 l that is about 4 tbsp soy, 2 3/4 tbsp mirin. A Spicy Perspective uses 10 cups liquid, 6 tbsp soy, 4 tbsp mirin, mushrooms, 5 min simmer, 1 to 2 min noodles. Ours (1.5 l, 1/4 cup soy, 3 tbsp mirin, 1 tsp sugar) matches.
+# upgraded-instant-ramen-with-egg-and-greens
+src Budget Bytes | https://www.budgetbytes.com/quick-ramen-bowl/
+src Japanese Cooking 101 | https://japanesecooking101.com/wprm_print/instant-ramen-with-bok-choy-and-egg
+ok  Budget Bytes (1 to 2 servings) uses 1 pack ramen, 1 egg, a handful of spinach, 1 green onion, noodles boiled about 3 minutes; Japanese Cooking 101 (1 serving) uses 1 pack, 1 head bok choy, 1 egg, 1 green onion, 1 tsp sesame oil, package time of 3 minutes. Ours (1 pack, 1 egg, 1 cup greens, 1 green onion, 1/2 tsp sesame oil, noodles 3 minutes) agrees.
+fix Egg step 6 1/2 min -> 10 min until white and yolk are fully set: both sources leave the yolk runny, but our rule is no undercooked eggs
+# upma
+src Veg Recipes of India | https://www.vegrecipesofindia.com/upma-savoury-south-indian-breakfast-recipe-made-with-semolina/
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/vegetable-upma-17149684
+ok  Veg Recipes of India (serves 3) uses 1 cup rava to 2 1/2 cups water, 2 tbsp oil, 1 tsp mustard seeds, 10 to 12 cashews, 8 to 12 curry leaves, 2 to 3 min steam; Food Network (serves 4 to 6) uses 1 cup semolina, 2 1/2 cups water, 2 tbsp oil, 1/2 cup peas, 1 carrot, roasted 5 min, cooked covered 5 min. Ours (1 cup, 2 1/2 cups water, 2 tbsp oil, roasted semolina, 2 min covered) agrees.
+# veal-parmesan
+src Recipe Girl | https://recipegirl.com/veal-parmesan/
+src A Spicy Perspective | https://www.aspicyperspective.com/veal-parmesan
+ok  Recipe Girl (serves 4) uses four 4 oz cutlets, 1/2 cup flour, 2 eggs, 3/4 cup breadcrumbs, 2 tbsp Parmesan, 1 cup marinara, 2 oz mozzarella, fry 2 to 3 min a side; A Spicy Perspective (serves 6 to 8) uses 1 1/2 lb veal, 1 1/2 cups panko, 24 oz marinara, 2 cups cheese, fry 2 to 3 min a side, bake 350°F 5 to 10 min. Ours (600 g veal, 1 cup crumbs, 2 eggs, 2 cups marinara, 200 g mozzarella, fry 2 min a side, bake 220°C) agrees; 220°C is hotter than the 175°C bake but fine for a short melt.
+fix Bake step: added until veal reaches at least 63°C (145°F); neither source gives a temperature
+# vegan-banana-pancakes
+src Love and Lemons | https://loveandlemons.com/vegan-banana-pancakes
+src Rainbow Plant Life | https://rainbowplantlife.com/vegan-banana-pancakes/
+ok  Love and Lemons uses 2 cups flour, 2 tsp baking powder plus 1/2 tsp soda, 3/4 cup plus 2 tbsp almond milk, 1/2 cup mashed banana, 2 tbsp oil, 1/3 cup batter, 1 1/2 min a side; Rainbow Plant Life uses 1 3/4 cups flour, 1 tbsp baking powder plus 1/4 tsp soda, 1 1/2 cups soy milk with 1 tbsp vinegar, 3 bananas, 3 tbsp vegan butter. Ours (1 1/2 cups flour, 1 tbsp baking powder, 1 1/4 cups milk, 1 tsp vinegar, 1 banana mashed, 1 tbsp oil) sits between the two and agrees.
+# vegan-bibimbap
+src Connoisseurus Veg | https://www.connoisseurusveg.com/wprm_print/vegan-bibimbap
+src Korean Bapsang | https://www.koreanbapsang.com/tofu-bibimbap/
+ok  Connoisseurus Veg (serves 4) uses 454 g tofu, 1/4 cup gochujang with 2 tbsp vinegar, 2 tbsp sesame oil, 2 tbsp water, 2 carrots, 1 zucchini, 3 cups spinach, 8 oz shiitake, sprouts, tofu 10 min; Korean Bapsang (serves 4) uses 8 oz tofu, 2 tbsp gochujang, 2 carrots, 1 zucchini and cooks rice with a little less water than usual. Ours (400 g tofu, 3 tbsp gochujang, 1 tbsp vinegar, 2 cups rice to 2 1/2 cups water, same vegetables) agrees; the rice ratio is the normal 1:1.25 for rinsed short-grain.
+# vegan-breakfast-hash
+src Sweet Simple Vegan | https://sweetsimplevegan.com/sweet-potato-black-bean-breakfast-hash/
+src Kitchen Treaty | https://www.kitchentreaty.com/wprm_print/32688
+ok  Sweet Simple Vegan (serves 4) uses 2 medium sweet potatoes, 1 onion, 1 tbsp oil, about 1 3/4 cups black beans, 2 cups kale, 1/2 tsp cumin, 1/4 tsp smoked paprika, 30 min total; Kitchen Treaty uses 12 oz sweet potato, one 15 oz can black beans, 2 cups kale, 1 tbsp oil, 20 to 25 min total. Ours (700 g Yukon Gold plus 1 sweet potato, 540 ml can beans, 2 cups kale, 3 tbsp oil, about 24 min) is a heartier potato-based version for 4 with the same beans, kale and spices, and agrees.
+# vegan-enchiladas-verdes
+src Oh She Glows | https://ohsheglows.com/next-level-vegan-enchiladas/
+src Minimalist Baker | https://minimalistbaker.com/sweet-potato-black-bean-enchiladas/
+ok  Oh She Glows (6 enchiladas) uses 2 cups diced sweet potato, 1 can black beans, 2 cups spinach, 2 1/2 cups sauce, 350°F for 20 to 25 min; Minimalist Baker (10 enchiladas) uses 3 cups sweet potato, 1 can beans, 2 cups kale, 3 cups sauce, 350°F for 15 to 20 min. Ours baked at 190°C for 20 min is in range.
+fix Sweet potato 1 -> 2: both sources use about 2 to 3 cups cubed sweet potato for 6 to 10 enchiladas; one potato is too little filling for our 12
+fix Salsa verde 2 cup -> 3 cup: both sources use 2 1/2 to 3 cups sauce for 6 to 10 enchiladas, so 12 need about 3 cups
+# vegan-freezer-burritos
+src Neighborfood | https://neighborfoodblog.com/sweet-potato-black-bean-burrito
+src The Kitchn | https://www.thekitchn.com/recipe-makeahead-roasted-vegetable-burritos-recipes-from-the-kitchn-200281
+ok  Neighborfood (10 burritos) uses 1 cup long-grain rice to 2 1/4 cups water, 2 very large sweet potatoes, 2 cans black beans, 10 large tortillas; The Kitchn (8 burritos) uses 1 cup rice, 1 can beans, 8 large tortillas, freeze up to 3 months wrapped in foil. Ours (1 1/2 cups rice to 3 cups water, 2 sweet potatoes, 2 cans beans, 10 tortillas, foil, 3 months) agrees.
+fix Microwave reheat 2 to 3 min -> 3 to 4 min covered with a damp paper towel, flipping halfway: The Kitchn needs 2 min plus 1 to 2 more from frozen, Neighborfood 1.5 to 2 min from the freezer; 2 to 3 min leaves a frozen burrito cold in the middle
+# vegan-french-toast
+src Rainbow Plant Life | https://rainbowplantlife.com/simple-vegan-french-toast
+src Loving It Vegan | https://lovingitvegan.com/vegan-french-toast/
+ok  Rainbow Plant Life (serves 4) uses 1 1/2 cups milk, 1/4 cup chickpea flour, 1 tbsp maple syrup, 1 tsp cinnamon, 8 to 10 thick slices, about 2 min then 1 to 2 min per side; Loving It Vegan (6 slices) uses 1 cup milk, 4 tbsp chickpea flour, 1 tbsp maple syrup, 1 tsp vanilla, 1/2 tsp cinnamon.
+fix Plant milk 1 cup -> 1 1/2 cup: Rainbow Plant Life uses 1 1/2 cups for 8 to 10 slices and Loving It Vegan 1 cup for only 6, so 1 cup does not soak 8 slices
+fix Chickpea flour 3 tbsp -> 4 tbsp: both sources use 4 tbsp (1/4 cup) chickpea flour per 1 to 1 1/2 cups milk
+# vegan-jambalaya
+src Simple Veganista | https://simple-veganista.com/vegan-jambalaya/
+src Holy Cow Vegan | https://holycowvegan.net/vegan-jambalaya/
+ok  Simple Veganista (serves 6 to 8) uses 1 1/2 cups long-grain rice, 3 1/2 to 4 cups broth, one 14 oz can crushed tomatoes, one can kidney beans, 3 to 4 vegan sausages, 20 to 25 min covered simmer; Holy Cow Vegan (serves 8) uses 2 cups rice, 3 cups stock plus tomatoes, 14 oz sausage, 15 min simmer plus 10 min rest. Ours (1 1/2 cups rice, 750 ml broth plus a 796 ml can of tomatoes, one can kidney beans, 4 sausages, 25 min simmer) agrees.
+# vegan-lasagna-with-cashew-ricotta
+src Nora Cooks | https://www.noracooks.com/best-vegan-lasagna/comment-page-25/
+src Delish Knowledge | https://delishknowledge.com/wprm_print/vegan-spinach-lasagna-with-cashew-ricotta
+ok  Nora Cooks (serves 8, 12 noodles, 9x13) uses 1 cup cashews, 14.5 oz tofu, 1/2 cup nutritional yeast, 3 tbsp lemon juice, 3 cups spinach, about 1.5 l marinara, 350°F covered 40 min then uncovered 20 min, rest 15 min; Delish Knowledge (serves 6) uses 1 cup cashews, 8 oz tofu, 1/4 cup nutritional yeast, 3 tbsp lemon juice, 350°F 45 to 50 min. Ours (12 noodles, 1 1/2 cups cashews, 300 g tofu, 1/4 cup yeast, 1 lemon, 1 l marinara plus vegetables, 190°C for 25 covered then uncovered, 15 min rest) agrees; our noodles are precooked so a shorter bake is right.
+# vegan-pad-see-ew
+src Connoisseurus Veg | https://www.connoisseurusveg.com/wprm_print/vegan-pad-see-ew
+src Jessica in the Kitchen | https://jessicainthekitchen.com/wprm_print/vegan-pad-see-ew
+ok  Connoisseurus Veg (serves 4) uses 8 oz wide dried noodles, 8 oz tofu, 6 stalks Chinese broccoli, 3 garlic cloves, 2 tbsp vegan oyster sauce, 2 tbsp soy, 1 tbsp dark soy, 2 tsp sugar, 2 tsp rice vinegar, 2 1/2 tbsp oil, tofu 10 min, noodles 1 to 2 min; Jessica in the Kitchen (serves 2 to 3) uses 12 oz tofu, 4 tbsp vegan oyster sauce, 3 tsp sugar. Ours (450 g fresh noodles, 300 g tofu, 300 g greens, 2 tbsp oyster sauce, 2 tbsp dark plus 1 tbsp light soy, 2 tsp sugar, 3 tbsp oil) agrees.
+# vegan-sushi-bowls
+src Minimalist Baker | https://minimalistbaker.com/vegan-sushi-bowl/
+src Umami Girl | https://umamigirl.com/wprm_print/vegan-sushi-bowls
+ok  Minimalist Baker (serves 4) uses 1 cup sushi rice to 1 1/4 cups water, 14 oz tofu, 1 cucumber, 1 avocado, 1 cup carrots; Umami Girl (serves 4) uses 2 cups rice to 2 1/2 cups water, 1/4 cup seasoned rice vinegar, 14 oz tofu, 2 cups edamame, 2 avocados, rice simmered 15 to 20 min. Ours matches on vinegar (3 tbsp plus 1 tbsp sugar for 1 1/2 cups rice), tofu (300 g) and toppings.
+fix Rice step had no water amount: added "1 7/8 cups water" (1 1/2 cups rice at the 1:1.25 both sources use) and rinsing, covered 15 to 20 min
+# vegetable-korma-cashew-cream
+src Nora Cooks | https://www.noracooks.com/wprm_print/easy-vegetable-korma
+src Running on Real Food | https://runningonrealfood.com/vegetable-korma/
+ok  Nora Cooks (serves 8) uses 3/4 cup cashews blended with 1 cup coconut milk, 2 tsp garam masala, 1 tbsp curry powder, 1 tsp each turmeric and coriander, 2 tbsp oil, vegetables simmered 10 min; Running on Real Food (serves 6) uses 1 cup cashews with 1 cup water, 2 tsp each cumin and turmeric, 2 cups cauliflower, 3 potatoes, 2 carrots, 1 cup peas, 10 to 20 min simmer. Ours (3/4 cup cashews, 1 cup coconut milk plus 1 cup cream, 2 tsp garam masala, 1 tsp each coriander and cumin, vegetables simmered 18 min) agrees for 4 servings; basmati 1:1.5 is normal.
+# vegetable-lo-mein
+src The Woks of Life | https://thewoksoflife.com/vegetable-lo-mein/
+src Well Plated | https://www.wellplated.com/veggie-lo-mein-recipe/
+ok  Woks of Life (serves 4) uses 1 lb (450 g) noodles, 2 tbsp light soy, 1 tbsp dark soy, 1 tsp sesame oil, 1 tsp sugar, 1 tbsp oil, mushrooms, pepper, carrot, snow peas, bok choy, 30 sec to 1 min stir-fry steps; Well Plated (serves 4) uses 6 oz noodles, 2 tbsp soy, 3 tsp sesame oil, 8 oz mushrooms, 2 peppers, 2 cups snap peas. Ours (350 g noodles, 3 tbsp soy, 2 tbsp hoisin, 1 tbsp sesame oil, 1 tsp sugar, similar vegetables) agrees; sources' Shaoxing wine and eggs are not in ours (vegan, no alcohol).
+# veggie-packed-turkey-bolognese
+src Well Plated | https://www.wellplated.com/turkey-bolognese/
+src Hungry Healthy Happy | https://hungryhealthyhappy.com/easy-turkey-bolognese/
+ok  Well Plated (serves 4) uses 1 lb turkey, 3 carrots, 1 onion, one 14.5 oz can crushed tomatoes, 3 tbsp paste, 10 oz pasta, 10 min simmer; Hungry Healthy Happy (serves 4) uses 500 g turkey, 400 g tomatoes, 2 tbsp purée, mushrooms, carrot, 10 min simmer. Scaled to 6, ours (600 g turkey, 796 ml tomatoes, 2 tbsp paste, 450 g pasta, 20 min simmer) agrees, and the 74°C doneness is already stated.
+# veggie-quesadillas
+src Love and Lemons | https://www.loveandlemons.com/mix-match-veggie-quesadillas/
+src The Anthony Kitchen | https://www.theanthonykitchen.com/veggie-quesadillas
+ok  Love and Lemons (serves 4) uses 8 small tortillas, 3 cups cheese, 3/4 cup black beans, 1/2 cup corn, 1/2 pepper, 1 to 2 min per side in a dry pan; The Anthony Kitchen (serves 4) uses 6 tortillas, 2 cups Monterey Jack, 1 cup black beans, 2/3 cup corn, 1/2 tsp cumin, about 2 to 3 min per quesadilla. Ours (4 large tortillas, 200 g Jack, 1 can beans, 1 cup corn, 1 tsp cumin, pan-cooked) is a fuller filling per large tortilla but within range.
+# velvet-chicken-corn-soup
+src RecipeTin Eats | https://www.recipetineats.com/chinese-chicken-corn-soup/
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/chinese-chicken-corn-soup-19484794
+ok  RecipeTin Eats (2 to 4) uses 500 ml stock, 420 g creamed corn, 1 tsp cornstarch, 1 egg, 1 cup shredded chicken, about 5 min; Food Network (serves 4) uses about 1.4 l liquid, 10 oz diced chicken tossed in cornstarch, 1/4 cup plus 1 tsp cornstarch, corn purée plus 1/2 cup kernels, 1 egg poured in last, chicken cooked about 3 min. Ours (1.25 l broth, 250 g chicken velveted in cornstarch, creamed plus whole corn, 3 tbsp cornstarch, egg white ribbons, chicken at 74°C) agrees.
+# venison-medallions-with-blueberry-sauce
+src Hunter Angler Gardener Cook | https://honest-food.net/venison-recipe-blueberry-sauce/comment-page-1/
+src Deliciously Yorkshire | https://deliciouslyorkshire.co.uk/recipes/venison-medallions-with-blueberries/
+ok  Hunter Angler Gardener Cook (serves 2) uses 1/2 lb venison, 1/2 cup stock, 1/2 cup blueberries, sear on very hot pan then rest; Deliciously Yorkshire (serves 2) uses 125 g blueberries, simmer 10 min, medallions 3 to 5 min a side then rest 5 min. Ours (700 g venison, 1 cup berries, 1/2 cup broth, 2 to 3 min a side with the venison temperature already given by its placeholder, rest) agrees.
+fix Red wine 1/2 cup -> extra beef broth 1/2 cup plus red wine vinegar 1 1/2 tsp: no alcohol rule; both sources use wine (or sherry), our replacement is broth with 1 tbsp red wine vinegar per cup
+# vietnamese-caramel-pork
+src RecipeTin Eats | https://www.recipetineats.com/vietnamese-caramel-pork/comment-page-6/
+src Saveur | https://www.saveur.com/braised-caramelized-vietnamese-coco-pork-belly-thit-kho-recipe
+ok  RecipeTin Eats (serves 4) uses 1 kg pork, 1/2 cup sugar, 1.5 cups coconut water, 1.5 tbsp fish sauce, simmered uncovered 1.5 hours; Saveur uses 1 1/2 lb pork belly, 2 tbsp fish sauce, 1 3/4 cups coconut soda, braised about 2 hours. Our sugar (1/3 cup) and coconut water (1 cup) match for 700 g.
+fix Simmer 25 min -> 75 min: both sources simmer pork shoulder or belly 1.5 to 2 hours until tender, 25 min leaves the pork tough; added 1/4 cup water if it dries out
+fix Fish sauce 3 tbsp -> 2 tbsp: RecipeTin uses 1.5 tbsp for 1 kg and Saveur 2 tbsp for 680 g, 3 tbsp reduces to a very salty glaze
+fix Simmer step: added pork must reach at least 71°C (160°F) (Health Canada pork rule)
+# vietnamese-fresh-spring-rolls
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/vietnamese-summer-rolls.html
+src Natasha's Kitchen | https://natashaskitchen.com/fresh-spring-rolls/
+ok  Once Upon a Chef (12 rolls) uses 12 rice papers, 24 medium cooked shrimp halved, 3 oz vermicelli, 1 1/2 cups carrot, 1 cup cucumber, 1 cup each mint and cilantro, peanut sauce of 1/3 cup peanut butter, 1/4 cup hoisin, 1/2 cup water, 1 tbsp sriracha; Natasha's Kitchen (15 rolls) uses 1 lb shrimp, 3 oz vermicelli, 2 carrots, 1/2 cucumber, 1 cup cilantro. Ours (12 wrappers, 300 g cooked shrimp, 100 g vermicelli, 2 carrots, 1/2 cucumber, 1/4 cup peanut butter, 3 tbsp hoisin) agrees.
+# west-african-peanut-stew
+src Simple Veganista | https://simple-veganista.com/west-african-peanut-stew/
+src Rainbow Plant Life | https://rainbowplantlife.com/vegan-west-african-peanut-stew/comment-page-3/
+ok  Simple Veganista (serves 4 to 6) uses 2 to 3 lb sweet potatoes, 3/4 cup peanut butter, 4 cups broth, one 15 oz can tomatoes, 15 min simmer; Rainbow Plant Life (serves 6) uses 1 lb sweet potatoes, 1/2 cup peanut butter, 4 cups broth, 28 oz tomatoes, a can of beans, 5 cups kale, 20 to 25 min simmer. Ours (2 sweet potatoes, 1/2 cup peanut butter, 1 l broth, 796 ml tomatoes, chickpeas, 3 cups greens, 25 min simmer) agrees.
+# western-omelette
+src Well Plated | https://www.wellplated.com/western-omelette/
+src Lil' Luna | https://lilluna.com/western-omelette/
+ok  Well Plated (1 omelette) uses 3 eggs, 1/2 cup mixed peppers, 1/4 cup ham, 1/4 cup cheese, 2 tbsp butter, peppers sauteed 4 min then ham 1 min; Lil' Luna (3 omelettes) uses 6 eggs, 1/2 cup peppers, 3 oz ham, 1/4 cup cheese, peppers 3 to 4 min plus ham 2 min. Ours (5 eggs for 2, 100 g ham, 60 g cheddar, 1/2 pepper, 1/4 onion, 1 tbsp butter) agrees.
+fix Egg step: "soft round" -> cook until fully set with no runny egg (74°C (165°F)): both sources stop at nearly set, our rule is no undercooked eggs
+# white-bean-and-kale-stew
+src Love and Lemons | https://www.loveandlemons.com/kale-mushroom-white-bean-stew/
+src Kitchen Treaty | https://www.kitchentreaty.com/hearty-tuscan-bean-stew/print/
+ok  Love and Lemons (serves 4 to 6) uses 1 can beans, 4 cups broth, one 14 oz can tomatoes, 1 onion, 1 carrot, 4 garlic cloves, 1 tbsp rosemary, 1 bunch kale, simmer 10 min then kale 5 min; Kitchen Treaty (serves 6) uses 3 cans beans, 2 cups broth, 4 garlic cloves, 1/4 tsp red pepper flakes, simmer 20 to 25 min, kale 3 to 4 min. Ours (2 cans beans, 1 l broth, 398 ml tomatoes, 2 carrots, 4 garlic cloves, 1/4 tsp pepper flakes, 20 min, kale 4 min) agrees.
+# white-chicken-chili
+src Natasha's Kitchen | https://natashaskitchen.com/wprm_print/easy-white-chicken-chili-stovetop-recipe
+src Well Plated | https://www.wellplated.com/white-chicken-chili/
+ok  Natasha's Kitchen (serves 6) uses 2 chicken breasts simmered 20 to 25 min, 30 oz white beans, 2 cups broth, 8 oz cream cheese; Well Plated (serves 6) uses 1 1/2 lb chicken, 2 cans beans, two 4.5 oz cans green chiles, 4 cups broth, 2 tsp cumin, 1 tsp oregano, 12 to 14 min. Ours (700 g chicken, 2 cans beans, 2 cans chilies, 1 l broth, 2 tsp cumin, 1 tsp oregano, 125 g cream cheese, 25 min) agrees and already states 74°C.
+# wild-blueberry-pancakes
+src Food Network | https://www.foodnetwork.com/recipes/blueberry-buttermilk-pancakes-recipe2-1941526.amp.html
+src Sweet Cayenne | https://sweetcayenne.com/wprm_print/my-favorite-wild-blueberry-buttermilk-pancakes
+ok  Food Network (4 to 6) uses 2 cups flour, 1/4 cup sugar, 2 1/4 tsp baking powder, 1/2 tsp soda, 2 cups buttermilk, 2 eggs, 1/4 cup butter, 1 cup berries; Sweet Cayenne (12 pancakes) uses 1 1/3 cups flour, 2 1/2 tsp baking powder, 1 1/4 cups buttermilk, 2 eggs, 2 tbsp butter, 1 1/2 cups frozen wild blueberries. Ours (1 1/2 cups flour, 2 tsp baking powder, 1/2 tsp soda, 1 1/2 cups buttermilk, 1 egg, 3 tbsp butter, 1 cup berries) agrees.
+fix Cook step: added "cook until golden and set in the centre" so the egg is fully cooked; neither source states more than bubbles and 2 to 3 min a side
+# wild-mushroom-pappardelle
+src Olive Magazine | https://www.olivemagazine.com/recipes/vegetarian/wild-mushroom-pappardelle
+src Rachel Phipps | https://www.rachelphipps.com/?p=18079
+ok  Olive Magazine (serves 2) uses 300 g mushrooms, 125 g pappardelle, 150 ml double cream, 50 g parmesan, thyme, garlic, wine plus 200 ml stock; Rachel Phipps (serves 2) uses 200 g pappardelle, mushrooms, thyme, 4 tbsp stock, 1 tbsp cream. Ours (400 g pappardelle, 450 g mushrooms, 1/2 cup cream, 60 g parmesan for 4) agrees.
+fix Dry white wine 1/2 cup -> vegetable broth 1/2 cup plus white wine vinegar 1 tsp: no alcohol rule; both sources use white wine, replacement is broth with 1 tsp vinegar per 1/2 cup, reduced like the wine
+# wonton-soup
+src RecipeTin Eats | https://www.recipetineats.com/wonton-soup/
+src Jessica Gavin | https://www.jessicagavin.com/wonton-soup-recipe-thats-easy-to-make/
+ok  RecipeTin Eats uses 200 g pork plus 200 g prawns for about 50 wontons (about 8 g each), 6 to 8 wontons per bowl, boil about 4 min until they float, 3 cups broth for 2; Jessica Gavin uses 1 lb pork plus 8 oz shrimp for about 50 wontons with 1 1/2 tsp filling and a shrimp each, boil 3 to 4 min. Ours had 450 g filling for only 30 wrappers, about 15 g each, which is too much to fold.
+fix Ground pork 300 g -> 200 g and shrimp 150 g -> 100 g: 300 g filling is about 10 g per wonton for 30 wrappers, in line with the sources' 8 to 10 g; the old 450 g would not fit in 30 wrappers
+fix Fold step: "a teaspoon of filling" -> "about 1 1/2 teaspoons" to match the new amount
+fix Cook step: filling temperature 71°C -> 74°C (165°F) with shrimp pink and opaque, because the filling now contains shrimp (74°C rule)
+# yogurt-parfait-jars
+src Wholefully | https://wholefully.com/meal-prep-fruit-yogurt-parfaits
+src Well Plated | https://www.wellplated.com/wprm_print/yogurt-parfait
+ok  Wholefully (4 pint jars) uses 4 cups yogurt, 4 cups fruit, 2 cups granola, keeps 4 to 5 days; Well Plated (2 servings) uses 1 3/4 cups yogurt, 2 cups fruit, 1/2 cup granola, granola added at serving, keeps 4 days. Ours (3/4 cup yogurt, 1/2 cup berries, 1/4 cup granola per jar, granola kept separate, 4 days) agrees; berries are on the lighter side but fine.
+# yu-xiang-eggplant-with-pork
+src RecipeTin Eats | https://www.recipetineats.com/chinese-eggplant-and-minced-pork/
+src The Woks of Life | https://thewoksoflife.com/fish-fragrant-eggplant-yuxiang-qiezi/
+ok  RecipeTin Eats (serves 4 to 5) uses 450 to 500 g eggplant, 100 g pork, 1 tbsp doubanjiang, 1 tbsp light soy plus 1/2 tsp dark, 3 1/2 tsp black vinegar, 1 1/2 tbsp sugar, 1 1/2 tsp cornstarch, 1/2 cup water; Woks of Life (serves 4) uses 500 g eggplant, 4 oz pork, 1 tbsp bean sauce, 1 tbsp soy, 2 tsp sugar, 1 tsp rice vinegar, 1/2 cup stock, 2 tsp cornstarch. Our eggplant, pork (200 g) and doubanjiang are in range; pork is 71°C already.
+fix Soy sauce 2 tbsp -> 1 tbsp: both sources use only 1 tbsp soy beside the bean paste, 2 tbsp makes it too salty
+fix Chinese black vinegar 2 tbsp -> 1 tbsp: RecipeTin uses 3 1/2 tsp and Woks of Life 1 tsp for the same amount of eggplant
+fix Cornstarch 1 tsp -> 1 1/2 tsp and water 1/3 cup -> 1/2 cup: both sources use 1/2 cup liquid with 1 1/2 to 2 tsp cornstarch
+# za-atar-chicken-with-couscous
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/zaatar-chicken-thighs-with-pearl-couscous-13295695
+src Something Nutritious | https://somethingnutritiousblog.com/zaatar-chicken-and-couscous-with-olive-salsa/
+ok  Food Network (serves 4) uses 8 thighs (about 2 1/2 lb), 5 tbsp za'atar, 7 tbsp olive oil, 1 1/2 cups pearl couscous with 1 3/4 cups broth, 1/4 cup each parsley and mint; Something Nutritious (serves 5 to 6) uses 1 tbsp za'atar plus 1 tsp on the chicken, 1 1/2 cups couscous to 3 cups broth, 35 min. Ours uses fine couscous (1 1/2 cups to 1 1/2 cups boiling broth, which is the normal 1:1), 700 g thighs, 2 tbsp za'atar, 4 tbsp oil, and agrees.
+fix Cook step: added cook to 74°C (165°F); neither source gives a temperature
+# zha-jiang-mian
+src Red House Spice | https://redhousespice.com/zha-jiang-mian/
+src Made With Lau | https://www.madewithlau.com/recipes/zha-jiang-mian
+ok  Red House Spice (serves 4) uses 10 oz pork, 4 tbsp yellow bean paste plus 2 tbsp sweet flour sauce, 2/3 cup water, 15 min simmer for ground meat, 4 noodle portions, cucumber, radish, sprouts; Made With Lau (serves 4) uses 1/2 lb pork, 1 tbsp hoisin plus 1 tbsp bean sauce, 1 lb noodles, cucumber. Ours (400 g pork, 1/4 cup sweet bean sauce plus 2 tbsp soybean paste, 400 g noodles, 12 min simmer, 71°C stated) agrees.
+# zucchini-fritters-with-yogurt-sauce
+src Food Network (Michael Symon) | https://www.foodnetwork.com/recipes/michael-symon/zucchini-fritters-with-feta-and-dill-2111879
+src What's Gaby Cooking | https://whatsgabycooking.com/zucchini-fritters-with-yogurt-feta-dipping-sauce/
+ok  Food Network (about 8 fritters) uses 2 medium zucchini, 4 oz feta, 1 egg, 3 tbsp flour, 1 1/2 tbsp dill, 1 tbsp mint, 1 tsp salt to draw out water, fry 4 to 6 min a side; What's Gaby Cooking (serves 6) uses 2 zucchini plus potato and onion, 2 eggs, 1/3 cup flour, 1/2 cup yogurt sauce, 3 min a side. Ours (3 zucchini, 100 g feta, 2 eggs, 1/2 cup flour, 10 min salting, 3/4 cup yogurt) agrees.
+fix Fry step: added "and set in the centre" so the egg in the batter is fully cooked
+# zuppa-toscana
+src Budget Bytes | https://www.budgetbytes.com/zuppa-toscana-2/
+src Well Plated | https://www.wellplated.com/zuppa-toscana/
+ok  Budget Bytes (serves 8) uses 1/2 lb sausage, 1 lb potatoes, 4 cups liquid, 1/2 lb kale, 2 cups half-and-half, 15 min simmer; Well Plated (serves 4) uses 1 lb sausage, 4 slices bacon, 6 cups broth, 10 oz potato, 6 cups kale, 1/2 cup half-and-half, 6 to 8 min simmer. Ours (450 g sausage, 4 bacon, 3 potatoes, 1.5 l broth, 3 cups kale, 1 cup cream, 15 min, 71°C stated) agrees for 6.
+# ambrosia-salad
+src Spend With Pennies | https://www.spendwithpennies.com/ambrosia-salad/
+src The Kitchen Magpie | https://www.thekitchenmagpie.com/original-ambrosia-salad-nanas-5-cup-salad/
+ok  Spend With Pennies (serves 8) uses 1 cup each sour cream, marshmallows, coconut, pineapple tidbits and mandarin oranges; The Kitchen Magpie (serves 6) uses 11 oz mandarins, 8 oz pineapple, 1 cup marshmallows, 1 cup coconut, 1 cup sour cream. Ours (2 cans mandarins, 1 can pineapple, 2 cups marshmallows, 1 cup coconut, cherries, 1 cup sour cream plus 1/2 cup whipped cream) is a bigger batch of the same recipe for 8 and agrees.
+fix Chill 120 min -> 240 min: Spend With Pennies chills at least 4 hours and Kitchen Magpie 3 to 4 hours so the marshmallows soften
+# apple-walnut-slaw
+src Cooking Classy | https://www.cookingclassy.com/apple-cranberry-almond-coleslaw/comment-page-2/
+src Heart and Stroke | https://www.heartandstroke.ca/healthy-living/recipes/soups-and-salads/cabbage-apple-slaw
+ok  Cooking Classy (serves 8) uses 6 to 7 cups cabbage, 2 apples, 3/4 cup yogurt, 1/4 cup mayo, 1/4 cup honey, 2 tbsp cider vinegar, 3/4 cup nuts, 3/4 cup cranberries; Heart and Stroke (serves 6 to 8) uses 4 cups cabbage, 1 apple, 1/3 cup cranberries, 3 tbsp cider vinegar, 3 tbsp nuts. Ours (4 cups cabbage, 2 apples, 1/3 cup yogurt, 1/4 cup mayo, 2 tbsp vinegar, 1 tbsp honey, 1/2 cup walnuts, 1/3 cup cranberries for 6) agrees.
