@@ -287,7 +287,7 @@ Beef drippings or vegetable oil | 1/4 cup | S
 Salt | 1/2 tsp | S
 - Batter | 30 | Whisk the flour, eggs, milk and salt until smooth. Rest at room temperature.
 - Heat | 10 | Heat the oven to 230°C (450°F). Put 1 tsp drippings in each cup of a muffin tin and heat in the oven until smoking hot.
-- Bake | 22 | Quickly pour the batter into the hot fat, filling cups halfway, and bake without opening the door until tall and deep golden.
+- Bake | 22 | Quickly pour the batter into the hot fat, filling cups halfway, and bake without opening the door until tall, deep golden and set through.
 
 # dinner-rolls | 16 | Medium
 All-purpose flour | 3 cup | P
@@ -463,7 +463,7 @@ Cinnamon stick | 1 | P
 
 # turkey-gravy | 8 | Easy
 Turkey pan drippings | 1/4 cup | M
-All-purpose flour | 1/4 cup | P
+All-purpose flour | 1/3 cup | P
 Turkey or chicken broth, hot | 3 cup | P
 Fresh thyme or sage | 1 tsp | V
 Soy sauce | 1 tsp | P
@@ -590,13 +590,13 @@ Collard green bunches | 2 | V
 Smoked turkey leg or ham hock | 1 | M
 Onion, diced | 1 | V
 Garlic, minced | 3 cloves | V
-Chicken broth | 4 cup | P
+Chicken broth | 8 cup | P
 Apple cider vinegar | 2 tbsp | P
 Red pepper flakes | 1/2 tsp | P
 Sugar | 1 tsp | P
 Vegetable oil | 1 tbsp | S
 Salt and pepper | taste | S
-- Broth | 45 | Soften the onion and garlic in the oil, add the broth and smoked turkey and simmer to build flavour.
+- Broth | 45 | Soften the onion and garlic in the oil, add the broth and smoked turkey and simmer to build flavour. The meat should be tender and at least 74°C (165°F).
 - Greens | 60 | Strip the stems, slice the leaves into ribbons and add with the pepper flakes and sugar. Simmer until silky and tender.
 - Finish | | Pull the meat off the bone into the pot, stir in the vinegar and season. Serve with the pot liquor.
 

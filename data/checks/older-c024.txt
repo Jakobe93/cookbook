@@ -1,0 +1,175 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# roasted-butternut-squash
+src Budget Bytes | https://www.budgetbytes.com/roasted-butternut-squash/
+src Spend With Pennies | https://www.spendwithpennies.com/roasted-butternut-squash/
+ok  Budget Bytes roasts 1 squash (about 1.3 kg) with 1/4 cup oil at 400°F (200°C) for about 35 min, stirring halfway; Spend With Pennies 1 squash with 2 tbsp oil at 425°F (220°C) for 25 to 30 min, serves 6. Ours (1 squash, 2 tbsp oil, 220°C, 30 min, serves 4) agrees.
+ok  Both use 1-inch cubes in a single layer and roast until browned at the edges; ours adds sage, paprika and maple after roasting, which is a normal variation.
+# roasted-cauliflower-with-tahini
+src Taste of Home | https://www.tasteofhome.com/recipes/roasted-cauliflower-with-tahini-yogurt-sauce/
+src A Beautiful Plate | https://www.abeautifulplate.com/roasted-cauliflower-lemon-tahini/comment-page-1/
+ok  A Beautiful Plate roasts 1 head with 2 tbsp oil at 450°F (230°C) for 25 min (serves 3); sauce is 1/4 cup tahini, 2 tbsp lemon juice, 1 small garlic clove and water added from 1 tbsp until thin like hummus. Taste of Home bakes wedges at 375°F for 40 to 45 min with 3 tbsp oil. Ours (1 head, 3 tbsp oil, 220°C, 25 min, 3 tbsp tahini, 2 tbsp lemon, 1 clove garlic, 2 tbsp water) agrees.
+# roasted-radishes
+src Love and Lemons | https://www.loveandlemons.com/roasted-radishes/
+src Budget Bytes | https://www.budgetbytes.com/roasted-radishes/
+ok  Love and Lemons roasts 9 to 12 halved radishes cut-side down at 450°F (230°C) for 10 to 15 min with a squeeze of lemon; Budget Bytes 2 lb at 400°F (200°C) for about 40 min with 1.5 tbsp oil, serves 4. Ours (450 g, 2 tbsp oil, 220°C, 20 min, cut-side down, lemon after) falls between them and agrees.
+# roasted-root-vegetables
+src Well Plated | https://www.wellplated.com/roasted-root-vegetables/
+src Love and Lemons | https://www.loveandlemons.com/roasted-root-vegetables/
+ok  Well Plated (serves 6) uses 2 beets, 1 onion, 1 sweet potato, 2 parsnips or carrots, a turnip, 4 tbsp oil and 1 1/2 tbsp herbs at 425°F (220°C) for 25 to 35 min on two pans, keeping beets apart; Love and Lemons 425°F for 25 to 50 min. Ours (6 servings, 4 tbsp oil, 220°C, 40 min, beets in their own corner) agrees.
+# rosti
+src RecipeTin Eats | https://www.recipetineats.com/potato-rosti/comment-page-6/
+src Gypsy Plate | https://gypsyplate.com/swiss-potato-rosti/
+ok  RecipeTin Eats uses 1 kg raw grated potato, 26 cm pan, medium-low heat, 12 min a side, serves 4 to 6; Gypsy Plate 2 lb raw potato, 10 inch pan, 12 to 15 min then about 15 min, serves 2 to 4. Both say Swiss cooks traditionally par-cook and cool the potatoes, which is what ours does (680 g, 25 cm pan, 12 min then 10 min, serves 4); the shorter second side suits par-cooked potato.
+# saffron-rice
+src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/saffron-rice/
+src The Mediterranean Dish | https://www.themediterraneandish.com/saffron-rice/
+ok  Indian Healthy Recipes uses 1 cup basmati with 1 1/2 to 2 cups liquid, 1/4 tsp saffron, 13 to 15 min on low and a 10 min rest; Mediterranean Dish 1 cup rice, 1 1/2 cups broth plus 3 tbsp saffron water, 15 to 20 min and a 5 min rest. Ours (1 1/2 cups rice, 2 1/4 cups broth plus 2 tbsp saffron water, 15 min, 10 min rest) matches the ratio of about 1 2/3 cups liquid per cup of rice.
+# sauteed-spinach-with-garlic
+src RecipeTin Eats | https://www.recipetineats.com/garlic-sauteed-spinach/
+src Jessica Gavin | https://www.jessicagavin.com/sauteed-spinach-with-garlic/
+ok  RecipeTin Eats wilts about 8 handfuls of spinach with 1 tbsp oil and 2 garlic cloves in about 2 min (serves 2 to 3); Jessica Gavin 1 lb spinach, 2 tbsp oil, 1 tbsp garlic and a little lemon juice, 2 to 3 min wilting plus 30 to 60 sec for the garlic (serves 4). Ours (300 g baby spinach, 2 tbsp oil, 3 cloves, lemon, 3 min) is a lighter portion for 4 but the method and timing agree.
+# scalloped-potatoes
+src Spend With Pennies | https://www.spendwithpennies.com/scalloped-potatoes-recipe/
+src Cooking Classy | https://www.cookingclassy.com/scalloped-potatoes/
+ok  Spend With Pennies (serves 6) uses 3 lb potatoes, 3 cups liquid thickened with 1/4 cup flour, 350°F (175°C), 45 min covered then 35 to 45 min uncovered, 15 to 20 min rest; Cooking Classy 2 3/4 lb potatoes, 2 3/4 cups milk, 5 oz cheddar, 55 to 70 min. Ours (1.2 kg, 3 cups milk and cream, 2 tbsp cornstarch which equals about 1/4 cup flour, 150 g cheese, 190°C, 40 min covered plus uncovered to golden, 10 min rest) agrees.
+# seasoned-potato-wedges
+src RecipeTin Eats | https://www.recipetineats.com/seasoned-oven-baked-potato-wedges/
+src Love and Lemons | https://www.loveandlemons.com/baked-potato-wedges/
+ok  RecipeTin Eats uses 4 large potatoes cut in 8 wedges, 3 tbsp oil, 1 1/2 tsp paprika, 1 tsp garlic powder, 1/2 tsp onion powder at 220°C for 35 to 45 min; Love and Lemons 4 russets, 2 tbsp oil, 425°F for 40 to 45 min. Ours (4 russets, 3 tbsp oil, 1 tsp each paprika and garlic powder, 220°C, 35 min, flipped halfway) is at the short end of the time but cooks until crisp, so agrees.
+# sesame-green-beans
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/4099-sesame-green-beans
+src Food Network | https://www.foodnetwork.com/recipes/rachael-ray/sesame-green-beans-recipe-1940089
+ok  America's Test Kitchen uses 1 lb beans, 1 tbsp soy, 2 tsp honey, 2 tsp sesame oil, 2 tsp sesame seeds, 4 tsp oil, about 12 min in the pan; Rachael Ray 1 1/2 lb beans steamed 2 min then stir-fried 2 min with 1 tbsp oil, 1 tsp sesame oil, 2 tbsp seeds. Ours (450 g, 1 tbsp tamari, 1 tsp maple, 1 tsp sesame oil, 1 tbsp seeds, blanch then stir-fry) agrees.
+# simple-green-salad
+src Kitchen Sanctuary | https://www.kitchensanctuary.com/simple-green-salad-with-vinaigrette-dressing/
+src Food Network | https://www.foodnetwork.com/recipes/simple-green-salad-with-a-classic-vinaigrette-5518827.amp
+ok  Kitchen Sanctuary (serves 6) uses 3 tbsp olive oil with 1 tbsp lemon juice plus 1 tsp white wine vinegar and 1 tbsp honey, about 2 1/4 parts oil to 1 part acid, dressing added just before serving; Food Network 3 tbsp oil, 2 tbsp white wine vinegar, 2 tsp Dijon, 1 small shallot (about 3 tbsp). Ours (1/3 cup oil to 2 tbsp red wine vinegar, 1 tsp Dijon, 1 tsp maple, tossed with just enough to coat) agrees; it makes a little extra dressing.
+# smashed-cucumber-salad
+src RecipeTin Eats | https://www.recipetineats.com/smashed-cucumber-salad/
+src Chelsea's Messy Apron | https://www.chelseasmessyapron.com/smashed-cucumber-salad-recipe/
+ok  RecipeTin Eats uses 500 g cucumbers, 3/4 tsp salt for 20 min, 1 1/2 tbsp rice vinegar, 2 tsp sesame oil, 2 tsp soy, 1/2 tsp sugar (serves 4 to 5); Chelsea's Messy Apron 2 lb, 1 tsp salt, 1 1/2 tbsp rice vinegar, 2 tsp sesame oil, 2 tsp soy, 2 1/2 tsp sugar (serves 4). Ours (2 English cucumbers, 1 tsp salt and 15 min drain, 2 tbsp vinegar, 1 tbsp soy, 1 tbsp sesame oil, 1 tsp sugar, 2 cloves garlic) is a little heavier on the dressing but within range.
+# southern-collard-greens
+src House of Nash Eats | https://houseofnasheats.com/southern-collard-greens-recipe/
+src Grandbaby Cakes | https://grandbaby-cakes.com/collard-greens-recipe/
+ok  Both simmer the smoked meat 45 to 60 min first, then the greens 60 to 90 min (House of Nash Eats) or about 2 hours (Grandbaby Cakes), with 1/2 to 1 cup onion, 1 to 2 tbsp sugar, 2 tsp to 1/4 cup cider vinegar and 1/2 to 1 tsp pepper flakes. Ours (45 min plus 60 min, 1 onion, 1 tsp sugar, 2 tbsp vinegar, 1/2 tsp flakes, 6 servings) agrees on those.
+fix Chicken broth 4 cup -> 8 cup: both sources use about 12 to 14 cups liquid for 3 lb of collards (4 to 4 1/2 cups per lb); 4 cups would barely cover 2 bunches and leave no pot liquor
+fix Broth step: added that the smoked meat must be tender and at least 74°C (165°F), since ours gave no safe temperature
+# spinach-salad-with-warm-bacon-dressing
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/spinach-salad-warm-bacon-dressing.html
+src Spend With Pennies | https://www.spendwithpennies.com/spinach-salad-with-warm-bacon-dressing/
+ok  Once Upon a Chef (serves 4) uses 8 slices bacon, 1/4 cup shallot, 2 1/2 tbsp vinegar, 1 1/2 tbsp honey, 1 1/2 tsp Dijon, 4 tbsp bacon fat, 8 cups baby spinach, 2 cups mushrooms, 3 boiled eggs; Spend With Pennies 6 slices, 2 tbsp shallot, 2 tbsp red wine vinegar, 1 tbsp Dijon, 1 1/2 tsp sugar, 2 to 3 tbsp olive oil. Ours (6 slices, 1 shallot, 3 tbsp vinegar, 1 tsp Dijon, 1 tsp maple, 3 tbsp fat, 8 cups spinach, 1 cup mushrooms, 2 eggs) agrees.
+fix Bacon step: now says cook the bacon until crisp and well done, at least 71°C (160°F), because pork must state a safe temperature
+# steamed-broccoli-with-lemon
+src Taste of Home | https://www.tasteofhome.com/recipes/steamed-lemon-broccoli
+src Healthy Seasonal Recipes | https://www.healthyseasonalrecipes.com/?p=8441
+ok  Taste of Home steams 1 large bunch 5 to 6 min (serves 4) and finishes with lemon zest and juice; Healthy Seasonal Recipes steams 5 cups florets 3 1/2 to 4 1/2 min, then tosses with 1 tbsp oil, 1 1/2 tsp juice, 1/2 tsp zest and a rounded 1/4 tsp salt. Ours (2 heads, 5 min, 2 tbsp oil, zest and juice of 1 lemon, 1/2 tsp flaky salt) agrees for the larger batch.
+# steamed-jasmine-rice
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/perfect-jasmine-rice.html
+src Hungry Huy | https://www.hungryhuy.com/how-to-cook-jasmine-rice/
+ok  Once Upon a Chef uses 1 1/2 cups unrinsed rice, 2 3/4 cups water, 3/4 tsp salt, 15 min covered on low; Hungry Huy uses rinsed rice, 2 cups rice to 26 fl oz (about 3 1/4 cups) water, about 4 1/2 min to a boil, 10 min covered on low and a 5 min rest. Ours has the same rinse, 15 min and rest.
+fix Water 1 3/4 cup -> 2 1/2 cup: both sources use about 1 2/3 to 1 5/6 cups water per cup of rice (2 3/4 cups for 1 1/2 cups rice, 3 1/4 cups for 2 cups rinsed); 1 3/4 cups for 1 1/2 cups rice would leave it hard and undercooked
+# sticky-rice
+src Hot Thai Kitchen | https://hot-thai-kitchen.com/sticky-rice-7-ways
+src Hungry in Thailand | https://hungryinthailand.com/how-to-make-thai-sticky-rice/
+ok  Hot Thai Kitchen uses 1/3 to 1/2 cup rice per person, a 3 to 4 hour or longer soak, and 20 to 30 min on a steamer rack (cone steamer 15 min, flip, 10 min more); Hungry in Thailand 3 cups rice for 4 people, soak at least 4 hours, 20 min in a regular steamer or 15 plus 5 to 7 min in a bamboo basket. Ours (2 cups for 4, 4 hour soak, 25 min steam with one flip) agrees.
+# stir-fried-mixed-vegetables
+src The Woks of Life | https://thewoksoflife.com/everyday-vegetable-stir-fry/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/chinese-vegetable-stir-fry.html
+ok  Woks of Life (serves 4) stir-fries about 5 cups of mixed vegetables in 2 tbsp oil for 4 to 5 min with 1/3 cup sauce and 2 tsp cornstarch; Once Upon a Chef 1 lb broccoli plus mushrooms and pepper, 1/3 cup soy sauce and 3 tbsp water with 1 tbsp cornstarch, 5 to 6 min. Ours (about 5 cups vegetables, 2 tbsp oil, 2 tbsp tamari plus 3 tbsp water, 1 tsp cornstarch, 3 then 2 then 1 min) agrees. Both sources use sherry or Shaoxing wine; ours correctly has none.
+# sweet-potato-casserole-with-pecans
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/sweet-potato-casserole/
+src Taste of Home | https://www.tasteofhome.com/recipes/sweet-potato-casserole-with-pecans
+ok  Sally's (serves 8) uses 2 lb (908 g) sweet potatoes, 1/3 cup butter, 1/2 cup brown sugar, 2 eggs, 1/2 cup cream, 1 tsp vanilla, 350°F (175°C) for 30 to 40 min; Taste of Home 3 cups mash, 1 cup sugar, 3 eggs, 1/2 cup milk, 1/4 cup butter, 325°F for 45 to 50 min until 160°F. Ours matches on eggs, milk, vanilla, oven and a pecan topping.
+fix Sweet potatoes 1.4 kg -> 900 g: Sally's uses 908 g (about 4 cups mash) for 8 servings with the same 2 eggs and 1/2 cup milk; 1.4 kg would be over 5 cups of mash and too little binder and sugar
+fix Brown sugar 1/4 cup -> 1/2 cup: Sally's uses 1/2 cup for 4 cups of mash, Taste of Home 1 cup for 3 cups
+fix Bake step: now bakes until set with the centre at least 74°C (165°F), because the casserole contains raw eggs
+# sweet-potato-fries
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/baked-sweet-potato-fries/
+src Cookie and Kate | https://cookieandkate.com/baked-sweet-potato-fries/
+ok  Sally's (serves 4) uses 1 to 2 tbsp cornstarch, 2 tbsp oil, 1/2 tsp salt at 425°F (220°C), 25 to 30 min, flipping once; Cookie and Kate 2 lb potatoes, 1 tbsp cornstarch, 2 tbsp oil, 425°F for 30 to 38 min. Ours (3 potatoes, 1 tbsp cornstarch, 2 tbsp oil, 220°C, 25 min, flipped once, salted after) agrees; 25 min is at the short end but it cooks until crisp.
+# three-bean-salad
+src Love and Lemons | https://www.loveandlemons.com/three-bean-salad/
+src The Cookie Rookie | https://www.thecookierookie.com/3-bean-salad-recipe/
+ok  Love and Lemons (serves 4 to 6) uses 8 oz green beans, 1 1/2 cups each chickpeas and kidney beans, 1/4 cup oil, 1/4 cup cider vinegar, a little sweetener, chilled at least 1 hour; Cookie Rookie (serves 8) 6 tbsp vinegar, 3 tbsp oil, 6 tbsp sugar and honey, rests 8 hours. Ours (2 cups green beans, two 540 ml cans, 1/4 cup oil, 1/3 cup vinegar, 2 tbsp sugar, 60 min chill) agrees.
+# tomato-cucumber-salad
+src Love and Lemons | https://www.loveandlemons.com/cucumber-tomato-salad/
+src Wholesome Yum | https://www.wholesomeyum.com/cucumber-tomato-salad/
+ok  Love and Lemons (serves 4) uses 1 large English cucumber, 2 large tomatoes, 1/2 cup red onion, 1 tbsp lemon juice plus 1 tbsp red wine vinegar, 2 tbsp oil, salting and a 10 min rest; Wholesome Yum 3 cups tomato, 2 cups cucumber, 1/2 onion, 3 tbsp oil, 2 tbsp vinegar. Ours has the same vegetables, oil amount and 10 min salt rest.
+fix Red wine vinegar 1 tbsp -> 2 tbsp: both sources use 2 tbsp of acid for the same amount of vegetables with 2 to 3 tbsp oil; ours was 3 parts oil to 1 part vinegar, much oilier
+# turkey-gravy
+src Once Upon a Chef | https://onceuponachef.com/recipes/homemade-turkey-gravy.html
+src Well Plated | https://www.wellplated.com/turkey-gravy-recipe/
+ok  Once Upon a Chef makes about 3 cups (9 servings of 1/3 cup) from 1/4 cup flour and 2 1/2 cups drippings and broth, 5 min simmer; Well Plated 1/4 cup flour to 2 cups liquid for 6 servings, 4 to 5 min simmer. Ours has the same 8 min simmer and no alcohol (both sources add brandy or cognac as an option, which we leave out).
+fix All-purpose flour 1/4 cup -> 1/3 cup: ours has 3 cups hot broth plus drippings (over 3 cups liquid) for 1/4 cup flour, thinner than the sources (1/4 cup flour per 2 to 2 1/2 cups); 1/3 cup gives the same thickness, and the roux is still browned
+# twice-baked-potatoes
+src Budget Bytes | https://www.budgetbytes.com/twice-baked-potatoes-2/
+src Cooking Classy | https://www.cookingclassy.com/twice-baked-potatoes/
+ok  Budget Bytes (serves 8) uses 4 russets baked at 400°F for 50 to 60 min, 4 tbsp butter, 1/2 cup sour cream, 1/4 cup milk, 140 g cheddar, 3 green onions, second bake 20 min at 400°F; Cooking Classy 4 large russets 75 to 80 min, 1/2 cup sour cream, 4 tbsp butter, 6 oz cheddar, second bake 10 to 15 min at 350°F. Ours (4 russets, 200°C for 60 min, 1/2 cup sour cream, 3 tbsp butter, 1/4 cup milk, 150 g cheddar, 20 min second bake) agrees.
+# tzatziki-sauce
+src Budget Bytes | https://www.budgetbytes.com/tzatziki-greek-yogurt-sauce/
+src Cookie and Kate | https://cookieandkate.com/how-to-make-tzatziki/comment-page-1/
+ok  Budget Bytes uses 1 1/2 cups Greek yogurt, 1/2 grated cucumber squeezed dry (about 1/2 cup), 1 garlic clove, 1 tbsp each dill, lemon juice and oil, 1/2 tsp salt, chilled 30 min (serves 6); Cookie and Kate 1 1/2 cups yogurt, 2 cups grated cucumber, 1 clove garlic, 2 tbsp herbs, 1 tbsp lemon, 2 tbsp oil, 1/2 tsp salt. Ours matches except 2 cloves garlic instead of 1, which suits the 30 min chill.
+# vegetable-spring-rolls
+src Veg Recipes of India | https://www.vegrecipesofindia.com/spring-rolls-recipe-veg-spring-rolls/
+src Kitchen Sanctuary | https://www.kitchensanctuary.com/vegetable-spring-rolls/
+ok  Veg Recipes of India uses about 1 tbsp filling per wrapper, a stir-fry of about 4 to 5 min, sealing with a flour paste and frying at 180 to 190°C; Kitchen Sanctuary a heaped tablespoon of filling per roll, fried 2 to 3 min per batch with the filling cooled first. Ours (2 tbsp filling in a 16-wrapper batch, cool and drain, seal with cornstarch paste, fry at 175°C in batches, 10 min total) agrees; 175°C is the usual 350°F.
+# watermelon-feta-salad
+src Love and Lemons | https://www.loveandlemons.com/watermelon-salad-feta/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/watermelon-feta-salad.html/comment-page-1
+ok  Love and Lemons (serves 4) uses 5 cups watermelon, 1/3 cup feta, 1/3 cup mint, 1/4 cup red onion, 3 tbsp lime juice and 2 tbsp oil; Once Upon a Chef 4 cups watermelon, 3/4 cup feta, 2 tbsp mint, 2 tbsp lemon juice and 1/4 cup oil. Ours (4 cups watermelon, 1/2 cup feta, 1/4 cup mint, 1/4 onion, 1 tbsp lime, 2 tbsp oil) agrees; its 2:1 oil to acid matches Once Upon a Chef.
+# whole-wheat-roti
+src King Arthur | https://www.kingarthurbaking.com/recipes/roti-recipe
+src Cook With Manali | https://www.cookwithmanali.com/roti-recipe/
+ok  King Arthur uses 2 cups flour, 3/4 cup hot water, 1 tsp salt, 2 tbsp oil, rests the dough 30 to 60 min; Cook With Manali 2 cups (270 g) atta, 3/4 cup plus 1 tbsp water, 20 to 30 min rest, a 15 to 30 sec first side then about 30 sec, puffed over flame or pressed with a cloth. Ours agrees on flour, water, 20 min rest and cooking.
+fix Divide into 8 balls -> 12 balls: both sources get 12 rotis of 5 to 6 inches (about 35 g dough each) from 2 cups flour; 8 balls would be 55 g each and not roll thin at 15 cm
+# wild-rice-pilaf
+src Jo Cooks | https://www.jocooks.com/recipes/wild-rice-pilaf/
+src Well Plated | https://www.wellplated.com/wild-rice-pilaf/
+ok  Jo Cooks (serves 6) uses 1 cup rice to 2 1/2 cups broth, 40 to 45 min simmer, drained, with 1/2 cup each cranberries and pecans, 1/4 cup parsley; Well Plated (serves 4) 1 cup rice to 2 cups broth, 50 min simmer plus 10 min rest, 1/2 cup cranberries, 1/4 cup parsley, 1/4 cup pecans. Ours (1 1/2 cups rice to 3 cups broth, 45 min, drain extra, 1/3 cup cranberries and pecans, 6 servings) agrees.
+# yorkshire-puddings
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/the-best-yorkshire-pudding-7422677
+src Spend With Pennies | https://www.spendwithpennies.com/yorkshire-pudding/
+ok  Food Network Kitchen makes 12 from 1 cup flour, 1 cup milk, 3 eggs, 1/4 cup beef fat (1 tsp per cup), batter rest 30 min, tin heated 5 to 6 min, 400°F for about 20 min; Spend With Pennies 8 from 1 1/4 cups each flour and milk, 3 eggs, 425°F for 20 min then 350°F for 18 to 23 min. Ours (12 from 1 cup flour, 1 cup milk, 4 eggs, 1/4 cup fat, 30 min rest, 230°C, 22 min) agrees; the 4th egg is a classic equal-volume batter.
+fix Bake step: now bakes until tall, deep golden and set through, because the batter contains raw eggs
+# air-fryer-pickles
+src Well Plated | https://www.wellplated.com/air-fryer-pickles/
+src Taste of Home | https://www.tasteofhome.com/recipes/air-fryer-pickles/print/
+ok  Well Plated uses 2 cups pickle chips, 1/4 cup flour, 1 egg and about 2/3 cup crumbs at 400°F (200°C) for 8 to 10 min without flipping; Taste of Home 32 slices, 1/2 cup flour, 3 eggs, 2 cups panko at 400°F for 5 to 7 min a side. Ours (2 cups chips, 1/3 cup flour, 1 egg, 1 cup panko, 200°C, 8 min, flipped once) agrees.
+# almond-butter-stuffed-dates
+src Project Meal Plan | https://projectmealplan.com/almond-butter-stuffed-dates/
+src The Roasted Root | https://theroastedroot.net/chocolate-covered-almond-butter-stuffed-dates
+ok  Project Meal Plan uses 1/2 tbsp almond butter per large Medjool date and a pinch of salt; The Roasted Root 1 to 2 tsp per date for 16 dates, 1/2 cup chocolate chips with 1 tsp coconut oil for drizzling, flaky salt, 30 to 60 min in the fridge to set. Ours (12 dates, 1 tsp each, 30 g dark chocolate drizzled, flaky salt, chill) agrees; the chocolate is a lighter drizzle.
+# antipasto-skewers
+src The Mediterranean Dish | https://www.themediterraneandish.com/easy-antipasto-skewers/
+src Love and Lemons | https://loveandlemons.com/antipasto-skewers
+ok  Mediterranean Dish makes 10 skewers with one each of herb, prosciutto, artichoke, mozzarella, tomato and olive; Love and Lemons 30 skewers with 1 to 2 tortellini, tomato, basil and other fillings, 3 tbsp dressing to toss the tortellini and 3/4 cup total, assembled up to 1 day ahead and kept covered in the fridge (leftovers 2 to 3 days). Ours (12 skewers, 24 tortellini, 1/4 cup dressing) agrees.
+fix Marinate step: now says marinate in the fridge, because the dressing has garlic and herbs in oil
+fix Serve step: added keep refrigerated and eat within 4 days, because the dressed skewers hold oil with garlic and herbs
+# ants-on-a-log
+src I Heart Naptime | https://www.iheartnaptime.net/ants-on-a-log/
+src Julie's Eats and Treats | https://www.julieseatsandtreats.com/ants-on-a-log
+ok  I Heart Naptime uses 3 celery sticks cut in half, 1/4 cup peanut butter and 1/4 cup raisins (serves 6); Julie's Eats and Treats 3 celery sticks, 1/4 cup peanut butter, 1/4 cup raisins (serves 2). Ours (4 stalks in 10 cm lengths, 1/3 cup peanut butter, 1/4 cup raisins, serves 4) agrees.
+# apple-cinnamon-muffins
+src Budget Bytes | https://www.budgetbytes.com/apple-cinnamon-muffins/
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/apple-cinnamon-crumb-muffins
+ok  Budget Bytes uses 1 3/4 cups flour, 3/4 cup total sugar, 2 eggs, about 1 1/4 cups wet ingredients, 2 small apples, 350°F (175°C) for 26 to 28 min; Sally's 1 3/4 cups flour, 3/4 cup sugar, 2 eggs, 1 1/2 cups apples, 425°F for 5 min then 350°F for 15 to 18 min, crumb topping of flour, sugar and butter. Ours (2 cups flour, 2/3 cup sugar, 2 tsp baking powder, 1 egg, 3/4 cup milk, 1/3 cup butter, 2 apples, 190°C for 22 min) agrees; 2 tsp baking powder is standard for 2 cups flour with no acidic dairy.
+# apple-nachos
+src Amanda's Cookin' | https://amandascookin.com/apple-nachos/
+src I Heart Naptime | https://www.iheartnaptime.net/wprm_print/apple-nachos
+ok  Amanda's Cookin' uses 4 apples, 1 tbsp lemon juice, 1/4 cup peanut butter and 1/4 cup mini chocolate chips, peanut butter microwaved 30 to 60 sec; I Heart Naptime 2 apples, 3 to 4 tbsp peanut butter melted 20 sec, honey and chocolate chips (serves 4). Ours (2 apples, 3 tbsp peanut butter warmed briefly, 2 tbsp chips, granola, coconut, lemon) agrees.
+# apple-slices-with-peanut-butter
+src Food.com | https://www.food.com/recipe/apples-and-peanut-butter-apple-slices-218390
+src Every Day Eileen | https://www.everydayeileen.com/peanut-butter-apple-slices/
+ok  Food.com uses 1 apple with 2 to 4 tbsp peanut butter; Every Day Eileen 2 large apples with 1/3 cup peanut butter, lemon juice and toppings (serves 4). Ours (2 apples, 1/4 cup peanut butter, lemon, cinnamon, granola, serves 2) agrees.
+# arancini-risotto-balls
+src RecipeTin Eats | https://www.recipetineats.com/cheesy-italian-arancini-balls/
+src The Mediterranean Dish | https://www.themediterraneandish.com/arancini/comment-page-1/
+ok  RecipeTin Eats binds cooled risotto with 1 egg and cheese, chills 3 hours or overnight, coats in 1/2 cup flour, 2 eggs and 2 cups panko; Mediterranean Dish 18 balls around mozzarella cubes (4 oz), 1/2 cup flour, 2 eggs, 2 cups panko, fried at 350°F (175°C) for 3 to 4 min a batch. Ours (3 cups cold risotto, 1 egg in the mix, 100 g mozzarella, flour, 2 eggs, 1 1/2 cups crumbs, 175°C, 20 min chill, 10 min in batches) agrees for a smaller batch.
+# artichoke-pesto-dip
+src Lemon Tree Dwelling | https://www.lemontreedwelling.com/wprm_print/cheesy-pesto-artichoke-dip-2
+src Sweet and Savory by Shinee | https://www.sweetandsavorybyshinee.com/pesto-artichoke-dip/
+ok  Lemon Tree Dwelling (serves 8) uses 8 oz cream cheese, 1/2 cup artichoke hearts, 1/3 cup pesto, 1 cup shredded cheese, baked at 400°F for 15 to 20 min; Sweet and Savory by Shinee 15 oz artichokes, 8 oz cream cheese, 4 oz Parmesan, 2 tbsp pesto, 375°F for 15 to 20 min. Ours (398 ml can artichokes, 1/3 cup pesto, 125 g cream cheese, 1/4 cup yogurt, 30 g Parmesan, 190°C for 15 min or served cold) agrees; the yogurt makes it lighter.
+# baba-ganoush
+src Love and Lemons | https://www.loveandlemons.com/baba-ganoush/comment-page-2/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/baba-ganoush.html
+ok  Love and Lemons (serves 4) uses 2 medium eggplants, 1/4 cup tahini, 3 tbsp lemon juice, 2 tbsp oil, 2 garlic cloves, 1/2 tsp salt, roasted or grill-charred until collapsed, drained 20 min; Once Upon a Chef 4 lb eggplant, 1/4 cup plus 2 tbsp tahini, 1/4 cup lemon juice, 2 garlic cloves, 1/2 tsp cumin, 2 tbsp oil. Ours (2 eggplants, 1/4 cup tahini, 1 lemon, 1 clove garlic, 1/4 tsp cumin, 2 tbsp oil, charred, drained 10 min) agrees.

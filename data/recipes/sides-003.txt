@@ -263,7 +263,7 @@ Ripe tomatoes, cut into wedges | 3 | V
 English cucumber, sliced | 1 | V
 Red onion, thinly sliced | 1/4 | V
 Fresh basil or parsley | 1/4 cup | V
-Red wine vinegar | 1 tbsp | P
+Red wine vinegar | 2 tbsp | P
 Olive oil | 3 tbsp | S
 Salt and pepper | taste | S
 - Combine | | Toss the tomatoes, cucumber and onion with salt and let sit 10 minutes so the juices run.
@@ -322,7 +322,7 @@ Hard-boiled eggs, sliced | 2 | D
 Mushrooms, sliced | 1 cup | V
 Red onion, thinly sliced | 1/4 | V
 Salt and pepper | taste | S
-- Bacon | 8 | Cook the bacon until crisp. Remove, leaving 3 tbsp fat in the pan.
+- Bacon | 8 | Cook the bacon until crisp and well done (at least 71°C (160°F)). Remove, leaving 3 tbsp fat in the pan.
 - Dressing | 1 | Soften the shallot in the fat, then whisk in the vinegar, mustard, maple syrup, salt and pepper.
 - Toss | | Pour the warm dressing over the spinach, mushrooms and onion and toss so the spinach just wilts. Top with eggs and bacon.
 
@@ -429,7 +429,7 @@ Vegetable oil | 1 tsp | S
 Salt | 1/2 tsp | S
 - Dough | 5 | Mix the flour and salt, add water gradually and knead into a soft, smooth dough. Rub with oil.
 - Rest | 20 | Cover and rest.
-- Roll | | Divide into 8 balls and roll each thin, about 15 cm, dusting with flour.
+- Roll | | Divide into 12 balls and roll each thin, about 15 cm, dusting with flour.
 - Cook | 2 | Cook on a hot dry pan until bubbles form, flip, then press gently with a towel until it puffs. Keep warm in a cloth.
 
 # homemade-pita-bread | 8 | Medium
