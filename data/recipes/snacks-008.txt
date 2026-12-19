@@ -836,6 +836,7 @@ Water | 3/4 cup | S
 Salt | 1/2 tsp | S
 Baby spinach | 250 g | V
 Garlic cloves, minced | 2 | V
+Eggs | 2 | D
 Black pepper | 1/4 tsp | S
 Aleppo pepper or mild chili flakes | 1/2 tsp | P
 Feta, crumbled | 200 g | D
@@ -844,7 +845,7 @@ Olive oil, for cooking | 4 tbsp | P
 Lemon wedges | 1 | V
 - Dough | 8 | Mix the flour, 1/3 cup olive oil, water and salt, then knead 5 minutes until smooth and not sticky.
 - Rest | 20 | Cover the dough and rest it 20 minutes.
-- Fill | 12 | Chop the spinach and scrunch it with the garlic, pepper and Aleppo pepper to wilt it, then stir in the feta. Cut the dough into 4 pieces and roll each into a thin rectangle about 35 x 20 cm. Spread a quarter of the filling over half of each, add a quarter of the mozzarella, fold the dough over and press the edges to seal.
+- Fill | 12 | Chop the spinach and scrunch it with the garlic, eggs, pepper and Aleppo pepper to wilt it, then stir in the feta. Cut the dough into 4 pieces and roll each into a thin rectangle about 35 x 20 cm. Spread a quarter of the filling over half of each, add a quarter of the mozzarella, fold the dough over and press the edges to seal. This uses raw eggs; for young kids, pregnancy or older adults, use pasteurized eggs.
 - Cook | 24 | Heat 1 tablespoon of the cooking oil in a large skillet over medium-high heat. Cook each gözleme about 3 minutes per side, pressing lightly, until deep golden and crisp, adding oil for each one. Cut into 8 pieces and serve hot with lemon wedges.
 
 # pholourie-trinidadian-split-pea-fritters | 8 | Medium

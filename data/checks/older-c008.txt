@@ -83,7 +83,8 @@ fix Toast 3 -> 5 minutes: both sources pre-bake the bread 5 to 7 minutes before 
 src A Couple Cooks | https://www.acouplecooks.com/vegetarian-french-onion-soup/
 src Sunglow Kitchen | https://www.sunglowkitchen.com/wprm_print/flavorful-french-onion-soup-without-wine
 ok  A Couple Cooks (serves 6) uses 3 lb onions, 40 to 45 min caramelizing, flour 1 tbsp, about 9 cups liquid, then broils 1 to 3 min; Sunglow Kitchen (serves 4) 3 lb onions, 45 to 50 min, 2 tbsp flour, 6 cups broth, 30 min simmer, broil about 1 min. Ours (1 kg onions, 50 min, 1 tbsp flour, 1.25 l broth, broil 4 min) agrees on method.
-fix Dry white wine 1/2 cup removed: replaced with 1/2 cup broth plus 1 tsp white wine vinegar for deglazing (no alcohol). A Couple Cooks deglazes with sherry or wine, Sunglow Kitchen uses broth and finishes with vinegar and no wine
+ok  A Couple Cooks deglazes with wine or sherry; ours deglazes with 1/2 cup dry white wine, with a vegetable broth and white wine vinegar swap listed (Sunglow Kitchen uses broth and vinegar and no wine)
+
 # fried-cabbage-with-bacon
 src Well Plated | https://www.wellplated.com/fried-cabbage/
 src Wholesome Yum | https://www.wholesomeyum.com/fried-cabbage/
@@ -97,7 +98,8 @@ fix Brine step now says to marinate in the fridge: ours said "30 minutes works" 
 src I Heart Naptime | https://www.iheartnaptime.net/fish-and-chips-recipe/
 src Taste of Home | https://www.tasteofhome.com/recipes/batter-fried-fish/print/
 ok  I Heart Naptime (serves 4) uses 1 1/2 lb white fish, 1 cup flour for the batter plus 1/2 cup to dredge, 1 tsp baking soda and 1 1/4 cups cold light beer or sparkling water, oil at 350 to 375°F, 2 min a side; Taste of Home 1/2 lb cod with a cornstarch and 1/3 cup club soda batter, 2 to 3 min a side until it flakes. Ours (600 g fish, 3/4 cup flour batter with 3/4 cup sparkling water, 180°C, 70°C check) agrees.
-fix Cold sparkling water or beer -> Cold sparkling water: no alcohol in recipes; both sources are happy with sparkling water or club soda
+ok  I Heart Naptime uses cold light beer or sparkling water in the batter; ours uses cold light beer, with sparkling water listed as the alcohol-free swap
+
 # fried-rice-freezer-packs
 src Freezer Meals 101 | https://freezermeals101.com/chicken-fried-rice-freezer-meal/
 src Damn Delicious | https://damndelicious.net/2017/08/29/freezer-shrimp-fried-rice/
@@ -112,12 +114,14 @@ src NHS Healthier Families | https://www.nhs.uk/healthier-families/recipes/healt
 src Food Network (Ree Drummond) | https://www.foodnetwork.com/recipes/ree-drummond/full-english-breakfast-9631116
 ok  NHS (serves 4) uses 4 back bacon rashers, 8 tomato halves, 250 g mushrooms, 420 g baked beans, 4 eggs; Food Network (serves 5) 5 sausages, 3 bacon slices, 8 mushrooms, 5 eggs, beans simmered 10 min. Ours (8 sausages, 8 bacon slices, 4 eggs, 250 g mushrooms, 398 ml beans, 2 tomatoes) matches the usual 2 sausages and 2 rashers each.
 fix Sausages and bacon: added 71°C (160°F): both are raw pork and our steps said only "cooked through" or nothing
-fix Eggs: now fry "until the whites and yolks are set": NHS cooks them until set, and runny yolks are not allowed in our recipes
+ok  NHS fries the eggs about 2 minutes until set; ours matches
+
 # gallo-pinto-with-eggs
 src Skinnytaste | https://www.skinnytaste.com/gallo-pinto/
 src The Cookful | https://thecookful.com/gallo-pinto
 ok  Skinnytaste (5 servings) uses 3 cups cooked rice, 2 cups black beans with 1/4 cup of their liquid, 1 tbsp Salsa Lizano, a little onion and pepper, 15 min total; The Cookful (6 servings) 2 cups dry rice, one 14 oz can of beans, 2 tbsp Lizano, fried eggs on top. Ours (3 cups rice, one 540 ml can, 2 tbsp sauce, 4 eggs) agrees.
-fix Eggs step: now "fry the eggs until the whites and yolks are set": The Cookful serves runny sunny-side-up eggs, which our recipes do not allow
+ok  The Cookful serves sunny-side-up eggs with runny yolks; ours fries them until the whites are set and the yolks runny, with a safety sentence
+
 # garlic-butter-noodles-with-peas
 src Food52 | https://food52.com/recipes/78579-buttery-garlic-noodles-with-peas
 src The Kitchn | https://www.thekitchn.com/garlic-butter-pasta-267634
@@ -169,8 +173,9 @@ fix Soy sauce 3 tbsp -> 1/3 cup and Sugar 1 tsp -> 1 tbsp: both sources season a
 src The Woks of Life | https://thewoksoflife.com/cantonese-steamed-fish/
 src Red House Spice | https://redhousespice.com/chinese-steamed-fish/
 ok  Woks of Life (serves 2) uses 10 oz fish, 1 1/2 tbsp soy plus 2 tbsp hot water, a pinch of sugar, 2 tbsp oil for the aromatics and 1 tbsp sizzling oil, steamed 7 to 10 min; Red House Spice (serves 2) a 400 g fish, 3 tbsp soy, 1/2 tsp sugar, 1 1/2 tbsp oil, steamed 8 min. Ours (4 fillets, 3 tbsp tamari, 1 tsp sugar, 2 tbsp water, 3 tbsp oil, 10 min) agrees.
-fix Rice wine or dry sherry 1 tbsp -> Vegetable broth or water 1 tbsp plus a few drops of rice vinegar: no alcohol in recipes; Red House Spice says the wine is optional and can be skipped
 fix Steam step: "until just opaque" -> "until opaque and 70°C (158°F) in the thickest part": Woks of Life checks with a knife, and fish must reach 70°C
+ok  Woks of Life uses rice wine in the sauce (Red House Spice says it is optional); ours uses 1 tbsp dry sherry (rice wine contains wheat, so it would break the gluten-free tag), with vegetable broth and rice vinegar listed as the alcohol-free swap
+
 # gingerbread-pancakes
 src Ahead of Thyme | https://www.aheadofthyme.com/gingerbread-pancakes/
 src Kitchen Treaty | https://www.kitchentreaty.com/gingerbread-pancakes

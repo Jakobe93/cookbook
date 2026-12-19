@@ -292,7 +292,8 @@ fix Food.com uses already cooked shrimp; I cook raw shrimp in the sauce until pi
 src Caroline's Cooking | https://www.carolinescooking.com/empanada-gallega/
 src Spanish Sabores | https://spanishsabores.com/baked-tuna-empanada-recipe-empanada-de-atun/
 ok  Dough, filling and shaping follow Caroline's Cooking (1 3/4 cups flour, 1/4 cup olive oil, 1/2 tsp paprika, 1 can tuna, 1 large onion, 1 large red pepper, 2 tomatoes, 1 hard-boiled egg, 190°C (375°F), about 40 minutes); Spanish Sabores bakes at 175°C for 40 minutes with a tomato sauce filling, and cooks the vegetables down in the same way
-fix Caroline's uses 3 tbsp white wine in the dough (Spanish Sabores uses cider or wine); I replaced it with water to keep all alcohol out. I added the salt for the filling and split the dough rest so it overlaps the filling. The egg wash is baked until deep golden. Squares cut from the smaller pie, 2 per serving
+ok  Caroline's Cooking uses 3 tbsp white wine in the dough (Spanish Sabores uses cider or wine); ours matches, with a water swap listed
+ok  I added the salt for the filling and split the dough rest so it overlaps the filling. The egg wash is baked until deep golden. Squares cut from the smaller pie, 2 per serving
 
 # koulouri-greek-sesame-bread-rings
 src Dimitra's Dishes | https://www.dimitrasdishes.com/koulouria-thessalonikis-greek-sesame-bread-rings/
@@ -328,7 +329,7 @@ ok  Sprinkles and Sprouts (summary only, its full text is not to be copied) uses
 # fried-ricotta-stuffed-zucchini-blossoms
 src Well Seasoned Studio | https://www.wellseasonedstudio.com/fried-stuffed-squash-blossoms/
 src Food Network (Debi Mazar) | https://www.foodnetwork.com/recipes/fried-squash-blossoms-2106656.amp
-fix Followed Well Seasoned Studio (10 blossoms, 3/4 cup ricotta, 3 tbsp Parmesan, 2 tbsp sage, lemon zest, 3/4 cup flour, 10 oz club soda, oil at 190-205°C, 1-2 min per side). Left out its raw egg yolk because the quick fry might not cook it to 74°C; the filling holds from the 1-hour chill and Food Network's version has no egg either (ricotta only, about 2 min total fry). Food Network's batter uses lager beer and gives no oil temperature; I kept club soda (no alcohol) and chose 190°C, the low end of Well Seasoned's range.
+ok  Followed Well Seasoned Studio (10 blossoms, 3/4 cup ricotta, 3 tbsp Parmesan, 1 egg yolk, 2 tbsp sage, lemon zest, 3/4 cup flour, 10 oz club soda, oil at 190-205°C, 1-2 min per side); ours matches including the raw yolk in the filling, with a pasteurized-egg safety sentence. Food Network's batter uses lager beer and gives no oil temperature; I kept club soda (no alcohol) and chose 190°C, the low end of Well Seasoned's range.
 
 # air-fryer-jalapeno-fries
 src Amanda's Cookin' | https://amandascookin.com/air-fryer-jalapeno-fries/

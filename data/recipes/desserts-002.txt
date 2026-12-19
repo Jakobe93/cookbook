@@ -494,7 +494,7 @@ Vanilla extract | 2 tsp | P
 Salt | pinch | S
 - Caramel | 8 | Cook the sugar and water without stirring until deep amber. Pour into a 23 cm round cake pan and swirl to coat the bottom.
 - Custard | | Heat the oven to 160°C (325°F). Blend the condensed milk, evaporated milk, eggs, vanilla and salt until smooth. Strain over the caramel.
-- Bake | 60 | Cover with foil, set in a water bath and bake until set with a slight jiggle in the middle and the centre reads 74°C (165°F).
+- Bake | 60 | Cover with foil, set in a water bath and bake until set with a slight jiggle in the middle.
 - Chill and flip | 360 | Cool, then chill at least 6 hours. Run a knife around and flip onto a plate with a rim to catch the caramel.
 
 # chocolate-mousse | 6 | Medium

@@ -17,7 +17,7 @@ src Food52 | https://food52.com/recipes/83755-eggs-kejriwal-recipe/amp
 src Soho House | https://www.sohohouse.com/house-notes/issue-006/food-and-drink/kejriwal-recipe-dishoom
 ok  Both print Dishoom's recipe per person: 80 g mature cheddar, 2 green onions, 1 green chili and plenty of pepper pressed into a paste on 1-2 slices of lightly toasted bread, 1 tsp oil and one egg per slice, about 10 g cheese saved for the eggs, ketchup on the side; we double it for 2
 ok  Both bake the cheese toast on a hot tray at 240°C for 6-8 minutes and finish the eggs in the oven for 2 minutes; we use the broiler (3-4 minutes) for the toast and a lid for the eggs, since heating an oven to 240°C would take this well past 15 minutes
-fix Both sources keep the yolk runny; we cover the pan 4-5 minutes until the yolks are firm all the way through, since this app serves egg dishes cooked through
+ok  Both sources keep the yolk runny (Dishoom finishes the eggs 2 minutes in the oven); ours covers the pan 2 to 3 minutes until the whites are set and the yolks runny, with a safety sentence
 
 # japanese-mayo-egg-toast
 src Japanese Cooking 101 | https://japanesecooking101.com/wprm_print/egg-and-mayo-toast

@@ -123,7 +123,7 @@ fix Eggs covered and cooked until the yolks are firm (Unicorns' longer time), no
 src Beyond Kimchee | https://www.beyondkimchee.com/express-egg-rice
 src Maangchi | https://www.maangchi.com/recipe/gyeranbap
 ok  Seasoning follows Beyond Kimchee (per bowl: 1 cup hot rice, 1/2 tbsp butter, 2 tsp each soy sauce, sesame oil and sesame seeds, one or two fried eggs, kimchi on the side); Maangchi uses 1 cup rice and one egg per serving with soy sauce, sesame oil, sesame seeds and crushed roasted seaweed, which we scatter on top
-fix Both sources leave the yolk runny to mix into the rice; we flip the eggs and cook until the yolks are firm, then chop them into the rice
+ok  Both sources leave the yolk runny to mix into the rice; ours fries the eggs until the whites are set and the yolks runny, then the yolks are broken into the rice, with a safety sentence
 
 # banh-mi-op-la-vietnamese-fried-egg-baguette
 src Cooking Therapy | https://www.cooking-therapy.com/banh-mi-op-la/

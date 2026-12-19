@@ -69,7 +69,7 @@ fix Walnuts are 2 cups, between Dinner, then Dessert's 1 1/2 cups and New Englan
 src Taste of Home | https://www.tasteofhome.com/recipes/eggnog-pie
 src Crazy for Crust | https://www.crazyforcrust.com/eggnog-pie/
 ok  Follows Taste of Home (1 tbsp gelatin in 1/4 cup water, 1/3 cup sugar, 2 tbsp cornstarch, 2 cups eggnog boiled 2 minutes, 1 cup cream folded in; crust baked at 220°C with weights 20-25 minutes plus 3-6 without). Crazy for Crust uses 1 2/3 cups eggnog with a pudding mix, a 9-inch crust, 1 cup cream on top and at least 4 hours of chilling
-fix Rum extract left out and replaced with extra vanilla (1 tsp more) since the pie works without it (Tastes Better From Scratch calls it optional). The eggnog is boiled for 2 minutes, which is cooked; use store-bought (pasteurized) eggnog and check the label for alcohol since some brands contain it. Chill time of 4 hours is from Crazy for Crust because Taste of Home gives none
+ok  Taste of Home uses 1 tsp vanilla and 1 tsp rum extract stirred in once the filling has cooled; ours matches, with a vanilla swap listed for the rum extract. The eggnog is boiled for 2 minutes, which is cooked; use store-bought (pasteurized) eggnog. Chill time of 4 hours is from Crazy for Crust because Taste of Home gives none
 
 # chocolate-panna-cotta
 src Caroline's Cooking | https://www.carolinescooking.com/chocolate-panna-cotta/
@@ -127,7 +127,7 @@ ok  Tasty Oven (2 1/2 cups pineapple, 1/4 cup juice, 1/2 cup cream of coconut, 1
 src Brown Eyed Baker | https://www.browneyedbaker.com/eggnog-cheesecake-bars/comment-page-2/
 src Cookie Madness | https://www.cookiemadness.net/2008/12/23/eggnog-flavored-cheesecake-bars
 ok  Brown Eyed Baker uses 12 graham crackers (1 1/2 cups crumbs), 3/4 cup plus 3 tbsp sugar, 4 tbsp butter, 16 oz cream cheese, 2 eggs plus 1 yolk, 3/4 cup eggnog, 1 tsp vanilla, 4 1/2 tsp flour and 1/2 tsp nutmeg in a water bath at 175°C (350°F), 40-45 minutes; Cookie Madness uses 1/2 cup eggnog, 16 oz cream cheese, 3 eggs and 1 tbsp flour at the same temperature, baked 28-33 minutes without a water bath, which is why we chose the water bath times
-fix Left out the optional 4 tsp brandy (the page says it can be omitted), and listed pasteurized store-bought eggnog; the nutmeg is 1/2 tsp in the filling per the base source plus about 1/2 tsp to dust the tops
+ok  Brown Eyed Baker adds 4 tsp brandy (optional) with the eggnog; ours matches, with an apple juice swap listed, and uses pasteurized store-bought eggnog; the nutmeg is 1/2 tsp in the filling plus about 1/2 tsp to dust the tops
 
 # gingerbread-cookie-bars
 src Sally's Baking Addiction | https://sallysbakingaddiction.com/gingerbread-cookie-bars/

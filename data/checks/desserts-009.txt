@@ -2,8 +2,8 @@
 # galette-des-rois
 src Ricardo | https://ricardocuisine.com/en/recipes/8947-galette-des-rois-the-best
 src Pardon Your French | https://www.pardonyourfrench.com/galette-des-rois/
-ok  Follows Ricardo (2 tbsp cornstarch, 1/2 cup sugar split, 1 egg, 1/2 cup milk, 1 tsp vanilla boiled 1 minute; 1/2 cup butter and 3/4 cup ground almonds; two 25 cm circles 5 mm thick, frozen 30 minutes; 190°C on the bottom rack for 45 minutes, cooled 1 hour). Ricardo's 2 tbsp dark rum is left out; the frangipane works without it
 ok  Ricardo calls for 1 kg pastry; two 25 cm circles at 5 mm use about 800 g, the size of two grocery boxes. Pardon Your French also bakes at 190°C (30 minutes, smaller 24 cm rounds), uses a whole almond as the fève and keeps its frangipane up to 3 days
+ok  Follows Ricardo (2 tbsp cornstarch, 1/2 cup sugar split, 1 egg, 1/2 cup milk, 2 tbsp dark rum, 1 tsp vanilla boiled 1 minute; 1/2 cup butter and 3/4 cup ground almonds; two 25 cm circles 5 mm thick, frozen 30 minutes; 190°C on the bottom rack for 45 minutes, cooled 1 hour); the rum is back, with an apple juice swap listed
 
 # cookies-and-cream-cupcakes
 src Sally's Baking Addiction | https://sallysbakingaddiction.com/cookies-cream-oreo-cupcakes/

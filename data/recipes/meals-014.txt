@@ -28,7 +28,7 @@ Lemon | 1/2 | V
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Greens | 10 | Cook the sliced leek and grated zucchini in the oil until soft, then the garlic and cumin. Add the kale and spinach with a splash of water and cook until wilted. Season and add lemon juice.
-- Eggs | 8 | Make 6 wells, crack in the eggs, cover and cook on low until the whites are set and the yolks are firm (no runny yolk).
+- Eggs | 4 | Make 6 wells, crack in the eggs, cover and cook on low about 4 minutes, until the whites are set and the yolks are still runny. For young kids, pregnancy or older adults, cook until the yolk is firm.
 - Serve | | Top with feta and herbs.
 
 # ful-medames-fava-beans | 4 | Easy
@@ -229,7 +229,7 @@ Salt and pepper | taste | S
 - Sausages | 15 | Cook the sausages in the oil over medium, turning, until browned and 71°C (160°F) inside. Keep warm in a low oven.
 - Bacon and pudding | 6 | Cook the bacon and black pudding in the same pan until the bacon is cooked through (71°C/160°F).
 - Mushrooms and tomatoes | 6 | Cook the sliced mushrooms in the butter and the halved tomatoes cut-side down until soft. Warm the beans.
-- Eggs and toast | 3 | Fry the eggs until the whites and yolks are set and toast the bread. Plate everything together.
+- Eggs and toast | 3 | Fry the eggs over medium heat for about 2 minutes until set and toast the bread. Plate everything together.
 
 # irish-boxty-with-eggs | 4 | Medium
 Russet potatoes | 4 | V
@@ -290,9 +290,9 @@ Diced ham | 100 g | M
 Mozzarella, shredded | 150 g | D
 Green bell pepper | 1/4 | V
 Butter | 1 tbsp | D
-- Eggs | 3 | Heat the oven to 200°C (400°F). Scramble the eggs in the butter until set with no liquid egg left.
+- Eggs | 3 | Heat the oven to 200°C (400°F). Scramble the eggs in the butter until just set.
 - Top | | Split and lightly toast the muffins. Spread with sauce and top with egg, ham, diced pepper and cheese.
-- Bake | 8 | Bake until the cheese is bubbling and the egg is hot throughout, 74°C (165°F).
+- Bake | 8 | Bake until the cheese is bubbling.
 
 # breakfast-sliders | 6 | Easy
 Slider buns (a pack of 12) | 12 | B
@@ -643,5 +643,5 @@ Green onions | 2 | V
 Paprika | 1/4 tsp | P
 Salt and pepper | taste | S
 - Nests | 20 | Heat the oven to 220°C (425°F). Squeeze the hash browns dry, mix with half the cheese, the butter, salt and pepper and press into the bottom and sides of 12 greased muffin cups. Bake until golden and crisp.
-- Eggs | 15 | Lower the oven to 180°C (350°F). Crack an egg into each nest, season, top with the rest of the cheese and bake until the whites are set and the yolks are firm (no runny yolk), 15 to 18 minutes.
+- Eggs | 12 | Lower the oven to 180°C (350°F). Crack an egg into each nest, season, top with the rest of the cheese and bake 12 to 15 minutes, until the whites are set and the yolks are still a little jiggly. For young kids, pregnancy or older adults, cook until the yolk is firm.
 - Serve | | Sprinkle with paprika and green onions.

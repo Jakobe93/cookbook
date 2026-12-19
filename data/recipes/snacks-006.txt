@@ -372,7 +372,7 @@ Soft white sandwich bread | 8 | B
 Maple syrup, to serve | 1/4 cup | P
 - Mixes | 3 | Melt 3 tbsp of the butter and stir in 3 tbsp of the sugar, the brown sugar and 1 tbsp of the cinnamon until spreadable. Mix the rest of the sugar and cinnamon in a shallow dish, and whisk the eggs and milk in another.
 - Roll | 7 | Cut the crusts off the bread and flatten each slice to about 3 mm with a rolling pin. Spread thinly with the cinnamon butter and roll up tightly.
-- Cook | 10 | Melt the rest of the butter in a large non-stick pan over medium heat. Dip each roll in the egg mixture and lay it seam-side down. Cook, turning, until golden and a little crisp on all sides and the egg coating is fully set with no wet spots, 1 to 2 minutes per side. Use two batches in a small pan.
+- Cook | 10 | Melt the rest of the butter in a large non-stick pan over medium heat. Dip each roll in the egg mixture and lay it seam-side down. Cook, turning, until golden and a little crisp on all sides, 1 to 2 minutes per side. Use two batches in a small pan.
 - Coat | 3 | Roll each one in the cinnamon sugar while warm and serve with maple syrup for dipping.
 
 # applesauce-muffins | 12 | Easy
@@ -784,6 +784,7 @@ Yellow onions, thinly sliced | 2 | V
 Sugar | 1/4 tsp | P
 Shallots, chopped | 2 | V
 Garlic cloves, chopped | 2 | V
+Dry red wine (or beef broth + a splash of red wine vinegar) | 2 tbsp | P
 Beef broth | 3 cup | P
 Slider-size sweet dinner rolls, in one slab | 16 | B
 Mayonnaise | 1/4 cup | P
@@ -791,7 +792,7 @@ Deli roast beef, thinly sliced | 450 g | M
 Mild provolone, sliced | 200 g | D
 Sesame seeds | 1 tbsp | P
 - Onions | 12 | Heat the oven to 175°C (350°F) and butter a rimmed baking sheet. Heat the oil and 2 tbsp of the butter in a large skillet over medium-high, cook the onions 5 minutes, add the sugar and cook about 5 minutes more until golden. Move them to a plate.
-- Jus | 15 | Lower the heat to medium, add the shallots to the same pan and cook 3 minutes until soft, then the garlic for 1 minute. Pour in the broth, scrape up the browned bits and simmer until reduced by about half, 10 to 12 minutes. Strain and keep warm.
+- Jus | 15 | Lower the heat to medium, add the shallots to the same pan and cook 3 minutes until soft, then the garlic for 1 minute. Pour in the wine and broth, scrape up the browned bits and simmer until reduced by about half, 10 to 12 minutes. Strain and keep warm.
 - Assemble | 8 | Slice the slab of rolls in half sideways and set the bottoms on the sheet. Spread with mayonnaise, then layer the roast beef, onions and provolone. Put the tops on, brush with the rest of the butter, melted, and sprinkle with sesame seeds.
 - Bake | 14 | Bake uncovered 12 to 15 minutes, until the cheese has melted and the tops are golden.
 - Serve | 2 | Cut the sliders apart with a serrated knife and serve with little cups of the warm jus for dipping.

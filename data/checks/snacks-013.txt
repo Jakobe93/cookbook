@@ -158,8 +158,8 @@ ok  The 4 tsp of flour added to the hot mix, then the rest after chilling, is fr
 # glamorgan-sausages-welsh-cheese-and-leek-bites
 src Woman & Home | https://www.womanandhome.com/us/recipes/glamorgan-sausages-recipe/
 src Visit Wales | https://www.wales.com/visit/food-and-drink/welsh-recipes/glamorgan-sausages
-fix Neither source gives an internal temperature. I fried then baked until the egg-and-cheese centre is piping hot (74°C), Health Canada's temperature for egg dishes, because the egg is only partly cooked by quick frying.
 ok  Woman & Home: 100 g leek, 275 g breadcrumbs total, 250 g Caerphilly, 2 + 2 eggs, shallow fry. Visit Wales: 2 leeks, 100 g breadcrumbs plus extra for coating, 200 g Caerphilly, 2 eggs, fried and then baked at 190°C. I used 150 g leek, 210 g breadcrumbs, 250 g cheese and 1 1/2 tsp mustard (sources use 1 and 2 tsp), and the 190°C bake from Visit Wales.
+ok  Neither source gives an internal temperature; ours fries then bakes until hot and golden, with no 74°C check added
 
 # homemade-yogurt-melts
 src My Kids Lick the Bowl | https://mykidslickthebowl.com/baby-yogurt-melts/

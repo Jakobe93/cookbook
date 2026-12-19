@@ -50,7 +50,7 @@ ok  Eating Bird Food uses 1/2 frozen banana, 1 to 2 tbsp peanut butter, 1 scoop 
 src The Mediterranean Dish | https://www.themediterraneandish.com/green-shakshuka-recipe/
 src Olive and Mango | https://oliveandmango.com/green-shakshuka
 ok  The Mediterranean Dish uses 4 eggs for 4 over about 500 g greens (kale, spinach) covered 4 minutes; Olive and Mango 4 to 6 eggs, 8 cups greens, a leek, 1/4 cup feta. Ours (6 eggs, 200 g spinach, 2 cups kale, leek, zucchini, 75 g feta) agrees.
-fix Eggs step now cooks until whites set and yolks firm (no runny yolk): both sources are written for runny yolks, which our egg rule does not allow (Olive and Mango gives about 5 minutes covered for firm yolks; our 8 minutes covers it)
+ok  The Mediterranean Dish covers the pan about 4 minutes for runny yolks (Olive and Mango also leaves them soft); ours cooks until the whites are set and the yolks runny, with a safety sentence
 
 # grilled-chicken-with-strawberry-salsa
 src Mel's Kitchen Cafe | https://www.melskitchencafe.com/grilled-chili-lime-chicken-with-strawberry-avocado-salsa/
@@ -116,8 +116,8 @@ ok  Crazy for Crust uses 450 g turkey, 4 cups broccoli, 1/2 cup soy sauce with w
 src Just One Cookbook | https://www.justonecookbook.com/gyudon
 src The Woks of Life | https://thewoksoflife.com/gyudon-recipe-beef-rice/
 ok  Just One Cookbook uses 225 g beef, 1/2 onion, 1/2 cup dashi, 3 tbsp soy sauce, 2 tbsp mirin, 1 tbsp sugar for 2 (3 to 4 minutes covered); The Woks of Life 450 g beef, 2 onions, 1 cup dashi, 2 tbsp each soy sauce and mirin for 4. Ours (500 g, 1 onion, 1 cup dashi, 1/4 cup soy sauce, 1/4 cup mirin, 1 tbsp sugar, 2 cups rice to 2 1/2 cups water) agrees; mirin simmered in the sauce is allowed.
-fix Egg changed from "raw or soft-poached" to fried or poached until the white and yolk are set: our egg rule allows no raw or runny egg (Woks of Life fries sunny-side up, Just One Cookbook adds a raw yolk as a variation)
 fix Beef step now says no longer pink and cooked through (at least 63°C (145°F)): ours had no beef temperature
+ok  Woks of Life fries the egg sunny-side up and Just One Cookbook adds a raw yolk as a variation; ours tops each bowl with a raw or soft-poached egg, with a pasteurized-egg safety sentence
 
 # hainanese-chicken-rice
 src Omnivore's Cookbook | https://omnivorescookbook.com/hainanese-chicken-rice/
@@ -179,7 +179,7 @@ ok  Crazy for Crust uses 450 g sausage, 340 to 510 g hash browns, 6 eggs, 1/2 cu
 src Mel's Kitchen Cafe | https://www.melskitchencafe.com/hash-brown-veggie-egg-cups/
 src Sunset | https://sunset.com/recipe/hash-brown-egg-nests
 ok  Mel's Kitchen Cafe uses 3 cups hash browns and 2 tbsp butter for 12 cups, crusts 10 to 15 minutes at 400°F, eggs 13 to 15 minutes at 375°F; Sunset one egg per nest for 12, crusts at 425°F, eggs 15 to 18 minutes at 325°F. Ours (3 cups hash browns, 2 tbsp butter, 12 eggs, 220°C (425°F) crusts, 180°C (350°F) eggs) agrees.
-fix Eggs step: bake until whites set -> whites set and yolks firm, 15 to 18 minutes (timer 12 -> 15): Sunset leaves the yolks jiggly and Mel's sets only the centre; our egg rule allows no runny yolk, which needs longer than 12 minutes
+ok  Sunset leaves the yolks jiggly and Mel's Kitchen Cafe sets only the centre; ours bakes 12 to 15 minutes until the whites are set and the yolks a little jiggly, with a safety sentence
 
 # hawaiian-pizza
 src Sally's Baking Addiction | https://sallysbakingaddiction.com/hawaiian-pizza

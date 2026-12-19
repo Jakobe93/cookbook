@@ -150,25 +150,29 @@ fix Bake step: added the filling must be hot and set, 74°C (165°F), since it h
 src Once Upon a Chef | https://onceuponachef.com/recipes/eggs-benedict.html
 src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/eggs-benedict-recipe-1928006.amp
 ok  Once Upon a Chef (serves 4) uses 8 eggs, 3 yolks, 1 1/2 tbsp lemon juice, 12 tbsp butter, 8 slices Canadian bacon, 4 muffins; Food Network (serves 6) 12 eggs, 2 yolks, 1 1/3 cups butter, 12 slices bacon. Ours (8 eggs, 3 yolks, 1/2 cup butter, 1/2 lemon, 8 bacon slices, 4 muffins) agrees.
-fix Hollandaise now cooked: whisk yolks with lemon juice over barely simmering water to 74°C (165°F), then add hot butter, timer 5 -> 8; Once Upon a Chef blends raw yolks with hot butter, which leaves them undercooked (Food Network does cook them over water)
-fix Poach step: 3 minutes -> until whites and yolks are fully set, about 5 minutes, timer 4 -> 5: both sources leave a runny yolk, which our egg rule does not allow
 fix Bacon step: added cooked through, 71°C (160°F): peameal is raw pork, and the sources only warm pre-cooked Canadian bacon
+ok  Once Upon a Chef blends the raw yolks, lemon juice and cayenne in a blender and pours in hot bubbling butter; ours matches, with a pasteurized-egg safety sentence
+ok  Once Upon a Chef poaches 3 to 4 minutes until the whites are set and the yolks still runny; ours poaches 3 minutes to match, with a safety sentence
+
 # eggs-florentine
 src Love and Lemons | https://www.loveandlemons.com/eggs-florentine/
 src Tastes Better From Scratch | https://tastesbetterfromscratch.com/eggs-florentine/
 ok  Love and Lemons (serves 4) uses 8 eggs, 3 yolks, 1/2 cup butter, 1 tbsp lemon juice, 10 oz spinach, 2 garlic cloves, poached 3 1/2 to 4 min; Tastes Better 4 yolks, 4 tbsp butter, 10 cups baby spinach, poached 3 to 4 min. Ours (8 eggs, 3 yolks, 1/2 cup butter, 300 g spinach) agrees.
-fix Hollandaise now cooked: whisk yolks with lemon juice over barely simmering water to 74°C (165°F), then add hot butter, timer 5 -> 8; both sources use raw yolks that are only warmed by hot butter
-fix Poach step: now until whites and yolks are fully set, about 5 minutes, timer 4 -> 5 (ours gave no time; both sources leave a runny yolk, not allowed)
+ok  Love and Lemons blends the raw yolks with lemon juice in a blender and pours in hot butter; ours matches, with a pasteurized-egg safety sentence
+ok  Love and Lemons poaches 3 1/2 to 4 minutes; ours poaches the same time until the whites are set and the yolks still runny, with a safety sentence
+
 # eggs-in-purgatory
 src The Mediterranean Dish | https://www.themediterraneandish.com/eggs-in-purgatory
 src Preppy Kitchen | https://preppykitchen.com/eggs-in-purgatory/
 ok  The Mediterranean Dish (serves 4) uses 28 oz tomatoes, 3 tbsp oil, 4 eggs, simmer sauce about 20 min; Preppy Kitchen (serves 4) 2 cans (29 oz) tomatoes, 2 tbsp oil, 6 eggs, covered 4 to 6 min. Ours (796 ml crushed tomatoes, 2 tbsp oil, 3 garlic cloves, 1 tsp pepper flakes, 4 eggs for 2) agrees on the sauce.
-fix Eggs step: until whites set and yolks runny -> until whites and yolks fully set, 74°C (165°F), timer 7 -> 8: both sources serve runny yolks, but our egg rule allows no undercooked egg
+ok  Both sources serve the eggs with runny yolks (Preppy Kitchen covers the pan 4 to 6 minutes); ours cooks until the whites are set and the yolks runny, with a safety sentence
+
 # english-muffin-breakfast-pizzas
 src Our Best Bites | https://ourbestbites.com/english-muffin-breakfast-pizzas/
 src Real Mom Kitchen | https://www.realmomkitchen.com/english-muffin-breakfast-pizzas
 ok  Our Best Bites (6 muffins, 12 halves) uses 4 eggs, 12 ham slices, 3/4 to 1 cup cheese, 400°F for 15 min; Real Mom Kitchen (3 muffins) 6 eggs, 1 cup ham, 1 cup cheddar, 350°F for 10 min. Ours (4 muffins, 4 eggs, 100 g ham, 150 g mozzarella, 400°F for 8 min) agrees.
-fix Egg step: just set -> set with no liquid egg left, and Bake step: egg hot throughout at 74°C (165°F); ours gave no doneness for the egg
+ok  Ours scrambles the eggs until just set and bakes until the cheese is bubbling, with no extra egg doneness added
+
 # escovitch-fish
 src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/escovitch-fish-19549636
 src Global Table Adventure | https://globaltableadventure.com/recipe/recipe-jamaican-escovitch-fish/
@@ -196,7 +200,8 @@ fix Simmer step: pork must be tender and at least 71°C (160°F); ours gave no t
 src Canada Beef | https://canadabeef.ca/recipes/pan-seared-filet-mignon-with-herbed-butter-baste/
 src Food Network | https://www.foodnetwork.com/recipes/the-perfect-filet-mignon-11974001
 ok  Canada Beef (serves 2) sears 3 min, flips and bastes with 2 tbsp butter and thyme for 3 min, then 400°F for 4-5 min to at least 63°C, rests 5 min; Food Network (serves 2) sears and bastes with butter and thyme, then a shallot pan sauce with 1/4 cup broth and 3 tbsp butter. Ours (3 min a side, baste, 200°C oven, 5 min rest, 3 tbsp butter in all) agrees; doneness uses the app's temperature setting.
-fix Dry red wine 1/2 cup -> red wine vinegar 1 1/2 tsp, beef broth 1/2 cup -> 1 cup (jus step updated): no alcohol allowed; per the house rule red wine becomes broth plus 1 tbsp red wine vinegar per cup. The dish name still says Red Wine Jus; I cannot change a name in a fix block, so the main session should decide whether to rename it
+ok  Food Network's pan sauce is built on wine and broth; ours uses 1/2 cup dry red wine and 1/2 cup beef broth, with a broth and red wine vinegar swap listed
+
 # finnish-meat-pies-lihapiirakka
 src Hunter Angler Gardener Cook | https://honest-food.net/lihapiirakka-finnish-meat-pies
 src CookEatShare | https://app.cookeatshare.com/recipes/lihapiirakka-finnish-meat-pie-327111/cook

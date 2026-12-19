@@ -156,7 +156,7 @@ src The BakerMama | https://thebakermama.com/recipes/french-toast-roll-ups/
 src Spend With Pennies | https://www.spendwithpennies.com/french-toast-roll-ups/
 ok  Amounts follow The BakerMama (8 slices; 3 tbsp butter with 3 tbsp sugar, 2 tbsp brown sugar and 1 tbsp cinnamon for the filling; 2 eggs and 1/4 cup milk; 2 tbsp sugar and 2 tsp cinnamon to coat; 3 tbsp butter in the pan over medium, 1-2 minutes per side; keeps 3 days, freezes 2 months)
 ok  Spend With Pennies makes 16 with 2 eggs, 4 tbsp milk and 1/3 cup sugar with 1 tsp cinnamon to coat, filled with cream cheese, jam or Nutella and browned on all sides over low-medium heat; keeps 3-4 days
-fix Cooked until the egg coating is fully set with no wet spots, so no egg is left undercooked, since both sources only say golden
+ok  Both sources cook the rolls until golden; ours matches, with no extra doneness wording
 
 # applesauce-muffins
 src Sally's Baking Addiction | https://sallysbakingaddiction.com/applesauce-muffins/print/103300/
@@ -333,7 +333,7 @@ src Natasha's Kitchen | https://natashaskitchen.com/french-dip-sliders-recipe/
 src Taste of Home | https://www.tasteofhome.com/recipes/french-dip-sliders/print/
 ok  Sliders follow Natasha's Kitchen (16 rolls, 1/4 cup mayo, 1 lb roast beef, 9 slices provolone, onions browned in oil and 2 tbsp butter with 1/4 tsp sugar, tops brushed with 2 tbsp melted butter and sesame seeds, 350°F 12-15 minutes); Taste of Home also bakes at 350°F, about 20 minutes covered and uncovered
 ok  Natasha's makes the jus from a packet mix and 3 cups water; the jus here is Taste of Home's from-scratch version (shallots and garlic, 3 cups beef broth, reduced by half and strained), simmered in the onion pan to pick up its browned bits
-ok  Taste of Home adds 2 tbsp red wine to its jus; left out, since the reduced broth works without it
+ok  Taste of Home adds 2 tbsp red wine to its jus; ours matches, with a broth and red wine vinegar swap listed
 
 # italian-sliders
 src Chelsea's Messy Apron | https://chelseasmessyapron.com/hot-italian-sliders

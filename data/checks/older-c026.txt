@@ -152,7 +152,8 @@ fix Fry step 190°C (375°F) for 1 1/2 minutes -> 175°C (350°F) for 2 to 3 min
 src Berly's Kitchen | https://www.berlyskitchen.com/fried-cheese-curds/
 src Food Network | https://www.foodnetwork.com/recipes/amanda-freitag/fried-cheese-curds-3168939.amp
 ok  Berly's Kitchen uses 1 cup flour, 1 1/2 tsp baking powder, 1 cup buttermilk and beer, 1 lb curds, oil at 375°F for about 1 minute; Food Network 1 cup flour, 1 1/2 tsp baking powder, 1 cup club soda, 1 lb curds, 360°F for about 1 minute. Ours (1 cup flour, 1 tsp baking powder, 3/4 cup liquid plus egg, 400 g curds, 185°C for 1 minute) agrees.
-fix Cold milk or beer -> cold milk or sparkling water: no alcohol; Berly's Kitchen and Food Network both say club soda works in the batter
+ok  Berly's Kitchen uses buttermilk and beer in the batter and Food Network club soda; ours uses cold milk or beer, with sparkling water listed as the alcohol-free swap
+
 # frozen-banana-bites
 src Weelicious | https://weelicious.com/frozen-chocolate-peanut-butter-banana-bites-recipe/
 src Oprah Daily | https://www.oprah.com/food/frozen-chocolate-peanut-butter-banana-bites-recipe

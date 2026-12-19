@@ -301,8 +301,8 @@ ok  Left out Half Baked Harvest's herb butter drizzle to keep them simple for ki
 # egg-in-a-hole
 src Julie's Eats & Treats | https://www.julieseatsandtreats.com/egg-in-hole
 src Dinner, then Dessert | https://dinnerthendessert.com/egg-in-a-hole/
-fix Both sources leave the yolk runny (Dinner, then Dessert flips after 2 minutes and cooks 1 minute more; Julie's Eats & Treats goes up to 3 minutes only for "over hard"). Because it is a kids' snack I cook the egg until the yolk is firm, following Health Canada's advice to cook eggs until firm.
 ok  Dinner, then Dessert is the base: 4 slices bread, 2 tbsp butter, 4 eggs, 1/4 tsp each salt and pepper, a 5 cm (2 inch) cutter, medium-high heat. Julie's Eats & Treats uses medium heat and 2 tbsp butter for one slice; I used medium so the bread does not burn while the yolk sets.
+ok  Both sources leave the yolk runny (Dinner, then Dessert flips after 2 minutes and cooks 1 minute more; Julie's Eats & Treats cooks about 1 minute a side for over easy); ours follows that, with a safety sentence for young kids, pregnancy and older adults
 
 # hidden-veggie-turkey-meatballs
 src The Slow Roasted Italian | https://www.theslowroasteditalian.com/wprm_print/munchkin-meatballs-baked-turkey-and-vegetable-meatballs

@@ -228,9 +228,9 @@ Lemon | 1/2 | V
 Garlic | 1 clove | V
 Cayenne pepper | pinch | P
 Salt and pepper | taste | S
-- Hollandaise | 8 | Melt the butter until hot. Whisk the yolks with the lemon juice and salt in a heatproof bowl set over barely simmering water until thick and 74°C (165°F). Take off the heat and whisk in the hot butter in a thin stream until thick. Add cayenne.
+- Hollandaise | 5 | Melt the butter in a small pot until hot and bubbling. In a blender, blend the yolks, lemon juice and salt about 15 seconds until frothy. With the blender on low, slowly pour in the hot butter until the sauce thickens. Add cayenne. This uses raw eggs; for young kids, pregnancy or older adults, use pasteurized eggs.
 - Spinach | 2 | Wilt the spinach with the garlic and a knob of butter. Season and squeeze out the liquid.
-- Poach | 5 | Poach the eggs in gently simmering water with the vinegar until the whites and yolks are fully set, about 5 minutes.
+- Poach | 4 | Poach the eggs in gently simmering water with the vinegar for 3 1/2 to 4 minutes, until the whites are set and the yolks still runny. For young kids, pregnancy or older adults, cook until the yolk is firm.
 - Assemble | | Toast the muffins, top with spinach, an egg and hollandaise.
 
 # crab-cake-benedict | 4 | Hard
@@ -418,7 +418,7 @@ Salt | taste | S
 - Base | 5 | Cook the onion, pepper and garlic in the oil until soft.
 - Beans | 3 | Add the beans with a little of their liquid and simmer until slightly reduced.
 - Rice | 5 | Add the rice and sauce and stir-fry until the rice is evenly coloured and hot. Stir in the cilantro.
-- Eggs | 3 | Fry the eggs until the whites and yolks are set and serve on top with sour cream.
+- Eggs | 3 | Fry the eggs sunny-side up until the whites are set and the yolks are still runny, and serve on top with sour cream. For young kids, pregnancy or older adults, cook until the yolk is firm.
 
 # kaya-toast-with-soft-eggs | 2 | Easy
 White sandwich bread slices | 4 | B

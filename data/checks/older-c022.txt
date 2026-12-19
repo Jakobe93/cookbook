@@ -45,7 +45,7 @@ src Omnivore's Cookbook | https://omnivorescookbook.com/egg-fried-rice/
 src Red House Spice | https://redhousespice.com/egg-fried-rice/
 ok  Omnivore's Cookbook: 3 cups rice, 4 eggs, 2 tbsp oil, 4 green onions. Red House Spice: 3 cups rice, 2 eggs, 1 1/2 tbsp oil, 1 scallion. Scaled to 4 cups of rice, ours (3 eggs, 2 tbsp oil, 3 green onions, 1/2 cup peas) is in range.
 fix Soy sauce 2 tbsp -> 1 tbsp: Red House Spice uses 1 tsp soy for 3 cups rice and Omnivore's only 1/2 tsp salt, so 2 tbsp for 4 cups was far saltier than either
-fix Eggs step "until just set" -> "until fully set, 74°C (165°F)": scrambled eggs must be fully cooked and ours gave no temperature
+ok  Both sources scramble the eggs only until just set in the wok; ours matches, with no extra doneness added
 
 # fluffy-steamed-buns-mantou
 src Red House Spice | https://redhousespice.com/mantou-steamed-buns/
@@ -109,7 +109,7 @@ ok  Once Upon a Chef: 2 cups flour, 3/4 cup water, 3 tbsp yogurt, 1 tsp yeast, 6
 src Natasha's Kitchen | https://natashaskitchen.com/classic-risotto-recipe/
 src We Are Not Martha | https://wearenotmartha.com/garlic-parmesan-risotto/
 ok  Natasha's Kitchen: 2 cups Arborio, 7-8 cups stock (3.5-4 cups per cup of rice), 20-25 min of stirring. We Are Not Martha: 1 1/2 cups Arborio, 5 cups broth, 1 cup parmesan, add broth 1 cup at a time. Ours matches on rice, parmesan and stirring time.
-fix Dry white wine 1/2 cup removed: replaced by 1/2 cup more hot broth (broth now 5 1/2 cups) plus 1 tsp lemon juice, as Natasha's Kitchen suggests (broth + 1 tsp lemon juice) and We Are Not Martha allows lemon juice instead; the Wine step is now a Deglaze step
+ok  Natasha's Kitchen and We Are Not Martha add wine to the toasted rice; ours uses 1/2 cup dry white wine in a Wine step, with a hot vegetable broth and lemon juice swap listed (broth back to 5 cups)
 
 # garlic-parmesan-zucchini
 src Damn Delicious | https://damndelicious.net/2014/06/21/baked-parmesan-zucchini/

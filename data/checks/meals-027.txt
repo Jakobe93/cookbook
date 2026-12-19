@@ -73,8 +73,8 @@ fix Shrimp cooked until pink and opaque all through, 74°C, Health Canada's temp
 src Just One Cookbook | https://www.justonecookbook.com/hamburger-steak-hambagu/
 src No Recipes | https://norecipes.com/hamburg-steak-hambagu/
 ok  Patties follow Just One Cookbook (3/4 lb beef-pork mix 2:1, 142 g sautéed onion, 1/3 cup panko, 2 tbsp milk, 1 egg; 4 patties chilled 30 minutes, browned 3 minutes a side, steamed covered 5-7 minutes; sauce of 1 tbsp butter, 3 tbsp each ketchup and tonkatsu sauce, 1-3 tbsp water). No Recipes (500 g beef for 6) browns 3 then 2 minutes and steams with water 5-6 minutes, the same method
-ok  Just One Cookbook's red wine (3 tbsp to steam, 3 tbsp in the sauce) is left out and replaced by beef broth, the swap the recipe itself suggests. Nutmeg is 1/4 tsp, between Just One Cookbook's 1/2 tsp and No Recipes' 1/8 tsp; salt is 1/4 tsp table salt, Just One Cookbook's 1/2 tsp kosher salt converted
 fix Neither gives a temperature; we cook the patties to 71°C, Health Canada's temperature for ground meat. Rice and broccoli amounts are mine (Just One Cookbook suggests serving with rice and steamed broccoli)
+ok  Just One Cookbook's red wine (3 tbsp to steam, 3 tbsp in the sauce) is back, with beef broth listed as the alcohol-free swap, as the recipe itself suggests. Nutmeg is 1/4 tsp, between Just One Cookbook's 1/2 tsp and No Recipes' 1/8 tsp; salt is 1/4 tsp table salt, Just One Cookbook's 1/2 tsp kosher salt converted
 
 # shogayaki-japanese-ginger-pork-bento
 src Just One Cookbook | https://www.justonecookbook.com/ginger-pork-shogayaki
@@ -317,7 +317,7 @@ src Best Health | https://www.besthealthmag.ca/?p=67163761
 src Drizzle and Dip | https://drizzleanddip.com/2017/11/14/barley-breakfast-bowl-with-halloumi-avocado-egg-tahini-dressing/
 ok  Best Health: 1 cup quinoa simmered in 2 cups water with 1/2 tsp salt for 12-14 minutes, 2 tbsp oil, 10 cherry tomatoes blistered about 3 minutes, 2 cups spinach, 2 fried eggs, 4 thick slices halloumi seared about 1 minute a side, 1 avocado, for 2 bowls
 ok  Drizzle and Dip builds the same bowl on barley, with 30-50 g fried halloumi, half an avocado and a boiled egg each, finished with a squeeze of lemon, which we add; it keeps cooked grains up to 4 days in the fridge
-fix Best Health fries the eggs until the whites are set but the yolks still runny; we flip them and cook until the yolks are firm (74°C), as Health Canada advises
+ok  Best Health fries the eggs until the whites are set but the yolks still runny; ours matches, with a safety sentence
 
 # bostock-french-almond-brioche-toast
 src America's Test Kitchen | https://www.americastestkitchen.com/recipes/16964-almond-bostock

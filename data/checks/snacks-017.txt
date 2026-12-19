@@ -24,8 +24,8 @@ ok  Base is Center Cut Cook (8 oz cream cheese, 1 tbsp milk, 2 tbsp each of carr
 # ham-and-cheddar-frittata-squares
 src Inquiring Chef | https://inquiringchef.com/ham-and-cheese-frittata/
 src Food Network | https://www.foodnetwork.com/recipes/ina-garten/zucchini-and-gruyere-frittata-squares-5505844.amp
-fix Baked until the centre reads 74°C, Health Canada's temperature for egg dishes, since Inquiring Chef says only "just set but still jiggles slightly" and Ina Garten says "just set".
 ok  Base is Inquiring Chef (10 eggs, 2 tbsp milk, 1/2 tsp kosher salt, 8 oz ham, 6 oz cheddar, 8 inch square pan, 175°C/350°F, 30 to 35 minutes). Ina Garten's Food Network squares bake 12 eggs with 3/4 cup half-and-half in a sheet pan at the same temperature for 30 to 35 minutes and cut into 30 squares; I cut ours into 16 snack-sized squares.
+ok  Inquiring Chef says only "just set but still jiggles slightly" and Ina Garten says "just set"; ours bakes until puffed and just set with a slight jiggle, with no 74°C check added
 
 # ham-and-cheddar-biscuits-with-honey-dijon-butter
 src Food Network | https://www.foodnetwork.com/recipes/sunny-anderson/sunnys-ham-and-cheese-biscuits-with-honey-dijon-butter-7521143
@@ -319,7 +319,7 @@ fix Hadia's gives no frying time, so I used Feel Good Foodie's 2 to 3 minutes. I
 src Food Network | https://www.foodnetwork.com/recipes/gyeran-mari-korean-rolled-omelet-18572638
 src Drive Me Hungry | https://drivemehungry.com/gyeran-mari-korean-rolled-egg-omelet
 ok  Scaled up from Food Network (4 eggs, 2 tbsp each carrot, onion and scallion, 1/2 tsp salt in the eggs plus 1/4 tsp for the vegetables, 1/2 tbsp oil, 2 minutes softening the vegetables, two pours, 3/4 inch slices) to 6 eggs. Drive Me Hungry uses 5 eggs, 2 1/2 tbsp each of carrot, ham and green onion, 1 2/3 tbsp water, 1/2 tsp salt, 1 tbsp oil for wiping, medium heat, three or more layers and 1 inch slices
-fix Both sources roll while the egg is still wet (Drive Me Hungry says about 70% cooked), so I added a final 1 to 2 minutes per side to cook the roll through to 74°C and use one extra egg layer instead. I added 1 tbsp water from Drive Me Hungry; the 3 day fridge life is mine
+ok  Both sources roll while the egg is still wet (Drive Me Hungry says about 70% cooked) and slice the roll without a further cook; ours matches, with 3 egg layers as in Drive Me Hungry and a safety sentence. I added 1 tbsp water from Drive Me Hungry; the 3 day fridge life is mine
 
 # kisir-turkish-bulgur-salad-lettuce-cups
 src The Mediterranean Dish | https://www.themediterraneandish.com/kisir-bulgur-salad/

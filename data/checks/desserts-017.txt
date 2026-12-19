@@ -53,7 +53,7 @@ src New England Today | https://newengland.com/recipe/grape-nut-pudding
 src Food.com | https://www.food.com/amp/recipe/grape-nuts-pudding-43245
 ok  New England Today (base) uses 4 cups milk, 1 cup cereal, 4 eggs, a scant 1/2 cup sugar, 2 1/2 tsp vanilla, 1/4 tsp salt and 1/2 tsp nutmeg, cooled 15 minutes, baked at 350°F in a water bath 50 to 60 minutes until the center is nearly set, rested 20 minutes
 ok  Food.com uses 1 quart milk, 1 cup cereal, 4 eggs, 1/2 cup sugar and 1 tbsp vanilla, baked at 350°F in a water bath with no bake time given; it agrees on the amounts, so I used a full 1/2 cup sugar and kept the lower vanilla
-fix  Added "reaches 74°C", Health Canada's temperature for egg dishes, since neither source gives one. The simmering step is from New England Today (Food.com scalds the milk and soaks 5 minutes)
+ok  Neither source gives a temperature; ours bakes until the center barely jiggles and a knife comes out clean, with no 74°C check added. The simmering step is from New England Today (Food.com scalds the milk and soaks 5 minutes)
 
 # oatmeal-pie
 src Melissa's Southern Style Kitchen | https://www.melissassouthernstylekitchen.com/oatmeal-pie/

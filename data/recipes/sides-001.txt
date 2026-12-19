@@ -545,14 +545,14 @@ Arborio rice | 1 1/2 cup | P
 Butter | 3 tbsp | D
 Shallot, minced | 1 | V
 Garlic, minced | 4 cloves | V
-Lemon juice | 1 tsp | V
-Chicken or vegetable broth, hot | 5 1/2 cup | P
+Dry white wine (or hot vegetable broth + 1 tsp lemon juice) | 1/2 cup | P
+Chicken or vegetable broth, hot | 5 cup | P
 Parmesan, grated | 75 g | D
 Fresh parsley | 2 tbsp | V
 Salt and pepper | taste | S
 - Base | 3 | Soften the shallot and garlic in half the butter, then stir in the rice for 2 minutes.
-- Deglaze | 2 | Add 1/2 cup of the hot broth and the lemon juice and stir until absorbed.
-- Stir | 20 | Add the rest of the hot broth a ladle at a time, stirring often and letting each addition absorb, until the rice is creamy and just tender.
+- Wine | 2 | Add the wine and stir until absorbed.
+- Stir | 20 | Add the hot broth a ladle at a time, stirring often and letting each addition absorb, until the rice is creamy and just tender.
 - Finish | 2 | Off the heat, beat in the rest of the butter and the parmesan. Season and rest 2 minutes. Top with parsley.
 
 # quinoa-pilaf-with-herbs | 4 | Easy
@@ -578,7 +578,7 @@ Soy sauce | 1 tbsp | P
 Toasted sesame oil | 1 tsp | P
 Vegetable oil | 2 tbsp | S
 Salt and white pepper | taste | S
-- Eggs | 1 | Scramble the eggs in half the oil in a very hot wok until fully set, 74°C (165°F), then remove.
+- Eggs | 1 | Scramble the eggs in half the oil in a very hot wok until just set, then remove.
 - Fry | 5 | Fry the rice in the rest of the oil, pressing and tossing, until hot and slightly crisp. Add the peas and white parts of the onions.
 - Season | 1 | Add the soy sauce, sesame oil and eggs and toss. Top with the green onions.
 

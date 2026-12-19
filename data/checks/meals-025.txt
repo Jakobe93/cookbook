@@ -51,7 +51,7 @@ src Eating Bird Food | https://www.eatingbirdfood.com/wprm_print/40570
 src Live Eat Learn | https://www.liveeatlearn.com/egg-white-oatmeal/
 ok  Eating Bird Food: per serving 1/2 cup oats, 1/2 banana, 1/2 tsp cinnamon, a pinch of salt and 1 cup water or milk cooked 6-7 min over medium-high, then 1/4 cup egg whites stirred in constantly 1-2 min, topped with peanut butter; ours is that doubled
 ok  Live Eat Learn: per serving 1/2 cup oats and 1 cup water with 2 egg whites (about 1/3 cup) stirred into the hot oats, plus an extra 30 seconds of cooking for food safety; it matches our amounts
-fix We stir the whites over the heat a minute longer than Eating Bird Food, until no glossy white is left and it reaches 74°C, and use pasteurized carton whites, as Health Canada advises for egg dishes
+ok  Eating Bird Food stirs the whites in constantly for 1-2 minutes; ours matches, with carton whites
 
 # huevos-a-la-mexicana
 src Rick Bayless | https://rickbayless.com/recipe/scrambled-eggs-with-mexican-flavors
@@ -172,7 +172,7 @@ src Mission Food | https://mission-food.com/wprm_print/galette-complete-ham-egg-
 src Food52 | https://food52.com/recipes/77747-ham-egg-gruyere-galette-complete
 ok  Mission Food: 1 cup (120 g) buckwheat flour, 3/4 tsp kosher salt (our 1/2 tsp table salt), 2 eggs, 1 cup milk and 1 tbsp melted butter, chilled 2 hours to overnight and thinned with about 6 tbsp water, making 8 crêpes of a scant 1/3 cup; per galette 1 slice (30 g) ham, 30-55 g Emmental, Gruyère or Comté and 1 egg, cheese melted about 5 minutes
 ok  Food52 uses a water-based buckwheat batter also rested 2 hours or overnight and the same build: crêpe crater side down in butter, ham, grated Gruyère and a fried egg, edges folded into a square
-fix Mission Food cooks the egg to your liking and Food52 slides it on with the white nearly set; we cover it until the yolk is fully set
+ok  Mission Food cooks the egg to your liking and Food52 slides it on with the white nearly set; ours fries it covered until the white is set and the yolk still runny, with a safety sentence
 
 # newfoundland-fish-and-brewis
 src Rock Recipes | https://www.rockrecipes.com/?p=50238
@@ -186,7 +186,7 @@ src Get Cracking (Les Oeufs) | https://www.lesoeufs.ca/recipes/baked-egg-bread-b
 src Just a Taste | https://www.justataste.com/baked-eggs-bread-bowls-recipe
 ok  Les Oeufs: 4 kaiser rolls hollowed to a 1 cm wall, a slice of Black Forest ham and an egg in each, 1/2 cup cheddar in all, 20-25 min at 180°C (350°F) with the tops added for the last 5 min, finished with 1/4 cup roasted red pepper salsa
 ok  Just a Taste: 6 dinner rolls with cheese and an egg in each, also 20-25 min at 350°F with the tops toasted for the last 5 min, finished with chives
-fix Both bake until the whites are set and leave the yolks to taste; we bake up to 30 minutes until the yolks are firm (74°C)
+ok  Both sources bake until the whites are set and leave the yolks to taste (20-25 minutes); ours matches, with a safety sentence
 
 # new-zealand-bacon-and-egg-pie
 src RNZ | https://www.rnz.co.nz/collections/recipes/best-bacon-and-egg-pie

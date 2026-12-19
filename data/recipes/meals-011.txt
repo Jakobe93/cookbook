@@ -827,8 +827,8 @@ Fresh parsley | 2 tbsp | V
 Beef tenderloin steaks | 2 | M
 Shallot | 1 | V
 Garlic | 1 clove | V
-Red wine vinegar | 1 1/2 tsp | P
-Beef broth | 1 cup | P
+Dry red wine (or beef broth + 1 1/2 tsp red wine vinegar) | 1/2 cup | P
+Beef broth | 1/2 cup | P
 Fresh thyme | 2 | V
 Butter | 3 tbsp | D
 Asparagus | 250 g | V
@@ -836,7 +836,7 @@ Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Season | 20 | Season the steaks well and let them sit at room temperature.
 - Sear | 10 | Sear in 1 tbsp oil in a very hot oven-safe pan, 3 minutes a side, then baste with 1 tbsp butter and thyme. Finish in a 200°C (400°F) oven to {red:3}, then rest 5 minutes; it climbs to {redfinal}.
-- Jus | 6 | Soften the shallot and garlic in the pan, add the broth and vinegar and boil until reduced by half. Swirl in 1 tbsp butter.
+- Jus | 6 | Soften the shallot and garlic in the pan, add the wine and broth and boil until reduced by half. Swirl in 1 tbsp butter.
 - Asparagus | 4 | Cook the asparagus in the rest of the oil and butter. Serve with the steaks and jus.
 
 # chicken-supreme-with-mushroom-cream | 4 | Medium

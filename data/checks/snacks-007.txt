@@ -300,7 +300,7 @@ ok  Dinner at the Zoo matches the bacon-in-thirds wrap and ketchup and brown sug
 src The Mediterranean Dish | https://www.themediterraneandish.com/gambas-al-ajillo-spanish-shrimp/
 src Gimme Some Oven | https://www.gimmesomeoven.com/gambas-al-ajillo-spanish-garlic-shrimp
 ok  Amounts and method follow The Mediterranean Dish (1 lb shrimp, 1/2 cup olive oil, 10 garlic cloves, 1 tsp sweet Spanish paprika, juice of 1/2 lemon, 1/2 cup parsley; garlic 30 to 60 seconds, shrimp about 3 minutes; serves 6); Gimme Some Oven uses 1 lb shrimp in 1 cup oil with 12 garlic cloves and cooks the shrimp 1 to 2 minutes
-ok  Both finish with 2 tbsp dry sherry or white wine off the heat; it is left out as the dish works without it, and 1 tbsp sherry vinegar stands in, as The Mediterranean Dish suggests (Gimme Some Oven suggests lemon). Pepper flakes are 1/2 tsp, between the 1 tsp and 1/4 tsp the two use
+ok  Both finish with 2 tbsp dry sherry or white wine off the heat; ours matches, with 1 tbsp sherry vinegar listed as the alcohol-free swap (The Mediterranean Dish suggests it, Gimme Some Oven suggests lemon). Pepper flakes are 1/2 tsp, between the 1 tsp and 1/4 tsp the two use
 
 # pesto-puff-pastry-christmas-tree
 src At the Immigrant's Table | https://immigrantstable.com/pesto-and-cheese-puff-pastry-christmas-tree/

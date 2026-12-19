@@ -98,7 +98,8 @@ src Chasing the Donkey | https://www.chasingthedonkey.com/croatian-cooking-mamas
 src Sustain My Cooking Habit | https://sustainmycookinghabit.com/croatian-fritule-recipe/
 ok  Base is Chasing the Donkey: 500 g (3 1/2 cups) flour, 20 g fresh yeast, 2 egg yolks, 80 g raisins, zest of 1 lemon, 50 g sugar, 20 g melted butter, 150-200 ml warm milk, 1 tsp salt, about 500 ml frying oil, powdered sugar; rest about 30 minutes; spoon into oil until golden
 ok  Sustain My Cooking Habit uses 5 cups flour, 1 egg, 5 tbsp butter, 1 1/2 cups milk, quick-rise yeast, and a risen dough dropped by tablespoon; I took the middle on butter (2 tbsp) and milk
-fix  Both sources add rakija, brandy or rum (a splash in the dough and the rest poured over the finished fritule); I left it out entirely. Fresh yeast replaced by instant yeast (20 g fresh is about 2 1/4 tsp). Neither source gives an oil temperature or time, so 175°C (350°F) and 3 to 4 minutes are my own, and rise is 45 minutes instead of the sources' 30 minute rest because instant yeast needs it to puff
+ok  Both sources add rakija or brandy (Chasing the Donkey: 50 ml, half in the dough and half poured over the finished fritule); ours matches (1/4 cup), with an apple juice swap listed
+fix Fresh yeast replaced by instant yeast (20 g fresh is about 2 1/4 tsp). Neither source gives an oil temperature or time, so 175°C (350°F) and 3 to 4 minutes are my own, and rise is 45 minutes instead of the sources' 30 minute rest because instant yeast needs it to puff
 
 # joe-froggers
 src House of Nash Eats | https://houseofnasheats.com/joe-froggers-cookies/

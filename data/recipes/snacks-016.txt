@@ -731,7 +731,8 @@ Vegetable oil for frying | 1 l | S
 
 # empanada-gallega-squares-galician-tuna-pie | 12 | Medium
 Active dry yeast | 1/2 tsp | P
-Warm water | 7 tbsp | S
+Warm water | 1/4 cup | S
+Dry white wine (or water) | 3 tbsp | P
 All-purpose flour | 1 3/4 cup | P
 Salt | 3/4 tsp | S
 Sweet paprika | 1/2 tsp | P
@@ -741,7 +742,7 @@ Red bell pepper, finely diced | 200 g | V
 Tomatoes | 2 | V
 Canned tuna in oil | 140 g | P
 Eggs | 2 | D
-- Dough | 15 | Stir the yeast into 1/4 cup of the warm water and leave 10 minutes until foamy. Whisk the flour, 1/2 tsp of the salt and the paprika, then add the yeast water, 1/4 cup of the olive oil and the other 3 tbsp warm water. Mix to a dough, adding a splash more water only if dry, and knead about 5 minutes until smooth.
+- Dough | 15 | Stir the yeast into the warm water and leave 10 minutes until foamy. Whisk the flour, 1/2 tsp of the salt and the paprika, then add the yeast water, 1/4 cup of the olive oil and the white wine. Mix to a dough, adding a splash of water only if dry, and knead about 5 minutes until smooth.
 - Filling | 30 | Cover the dough and rest it 30 minutes. Meanwhile hard-boil 1 egg (10 minutes in simmering water), cool, peel and dice. Drain the tuna and pour its oil into a wide skillet, topping up with olive oil to 1/4 cup in total. Cook the onion and pepper over medium heat 10 to 12 minutes until soft, not brown. Grate in the tomato flesh, cook 2 minutes more, then break in the tuna and the remaining 1/4 tsp salt, and take off the heat. Cool, tilt the pan to drain extra oil, then fold in the diced egg.
 - Assemble | 20 | Heat the oven to 190°C (375°F) and line a baking sheet with parchment. Halve the dough and roll one half to about 20 x 28 cm for the base and the other to about 18 x 25 cm for the top. Lay the base on the sheet, spread the filling over it leaving a 2 cm border, cover with the top, stretch gently to meet the base and crimp the edges to seal. Cut a small steam hole in the middle.
 - Bake | 40 | Beat the second egg and brush it over the whole pie. Bake about 40 minutes until deep golden.
@@ -842,6 +843,7 @@ Ground nutmeg | pinch | P
 Zucchini (squash) blossoms | 10 | V
 Fresh ricotta | 3/4 cup | D
 Parmesan, finely grated | 3 tbsp | D
+Egg yolk | 1 | D
 Fresh sage, finely chopped | 2 tbsp | V
 Lemon, zested (plus a little extra zest to finish) | 1 | V
 Salt | 3/4 tsp | S
@@ -850,7 +852,7 @@ All-purpose flour | 3/4 cup | P
 Cold club soda | 1 1/4 cup | P
 Flaky sea salt | 1 pinch | S
 Vegetable oil for frying | 3 cup | S
-- Filling | 8 | Stir the ricotta, Parmesan, sage, the zest of the lemon, 1/4 tsp of the salt and the pepper until smooth. Spoon into a zip-top bag and snip off one corner.
+- Filling | 8 | Stir the ricotta, Parmesan, egg yolk, sage, the zest of the lemon, 1/4 tsp of the salt and the pepper until smooth. Spoon into a zip-top bag and snip off one corner. This uses raw eggs; for young kids, pregnancy or older adults, use pasteurized eggs.
 - Stuff and chill | 62 | Gently open each blossom, snap out the stamen inside and wipe the petals clean (rinse only if you must, then pat completely dry). Pipe in 1 to 2 tbsp of filling, press any torn petals back around it and twist the tips closed. Chill on a plate for 1 hour so the filling firms up.
 - Batter and oil | 5 | Whisk the flour and the remaining 1/2 tsp salt, then whisk in the cold club soda until no lumps are left. Pour the oil into a large heavy skillet to about 2.5 cm deep and heat to 190°C (375°F) on a thermometer. Never leave hot oil alone and keep children back.
 - Fry | 12 | Dip each blossom in the batter, let the excess drip off and lower it into the oil. Fry 3 or 4 at a time, about 1 to 2 minutes per side, until deep golden and crisp. Drain on a rack, sprinkle with flaky salt and extra lemon zest while hot and eat right away.
