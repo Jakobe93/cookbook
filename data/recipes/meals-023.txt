@@ -79,17 +79,17 @@ Vegetable oil | 3 tbsp | S
 
 # slow-cooker-mongolian-beef | 6 | Easy
 Flank steak | 1 kg | M
-Cornstarch | 1/4 cup | P
-Soy sauce | 1/2 cup | P
+Cornstarch | 1/3 cup | P
+Soy sauce | 3/4 cup | P
 Brown sugar | 1/2 cup | P
 Garlic | 5 cloves | V
 Fresh ginger, grated | 1 tbsp | V
-Water | 1/2 cup | S
+Water | 3/4 cup | S
 Green onions | 6 | V
 Jasmine rice | 2 cup | P
 Broccoli | 1 | V
 - Coat | | Slice the steak into strips and toss with the cornstarch.
-- Cook | 300 | Whisk the soy sauce, sugar, garlic, ginger and water in the slow cooker, add the beef and cook on low for 4 to 5 hours.
+- Cook | 300 | Whisk the soy sauce, sugar, garlic, ginger and water in the slow cooker, add the beef and cook on low for 4 to 5 hours until tender and at least 63°C (145°F) inside.
 - Finish | 10 | Stir in the green onion pieces. Cook the rice and steam the broccoli. Pack together. Keeps 4 days.
 
 # sheet-pan-shrimp-and-broccoli-prep | 4 | Easy
@@ -146,7 +146,7 @@ Basmati rice | 2 cup | P
 Fresh cilantro | 1/4 cup | V
 Salt | taste | S
 - Load | | Put the chopped onions, garlic, ginger, spices, cinnamon and tomatoes in the slow cooker. Add the lamb and salt and stir.
-- Cook | 360 | Cook on low for 6 hours until tender.
+- Cook | 360 | Cook on low for 6 hours until tender and at least 63°C (145°F) inside.
 - Finish | 10 | Stir in the coconut milk and spinach. Cook the rice and pack with the curry and cilantro.
 
 # big-batch-taco-meat | 10 | Easy
@@ -507,7 +507,7 @@ Pickled ginger | 1/4 cup | P
 Wasabi | 1 tsp | P
 Salt | 1 tsp | S
 - Rice | 25 | Rinse the rice well and cook it. Fold in the vinegar, sugar and salt and cool to room temperature under a damp towel.
-- Spicy salmon | | Finely chop the salmon and mix with the mayo and sriracha.
+- Spicy salmon | | Use sushi-grade salmon that was frozen at -20°C for 7 days (Health Canada guidance for fish eaten raw), keep it cold and eat the rolls the same day. Finely chop the salmon and mix with the mayo and sriracha.
 - Roll | 20 | Lay a nori sheet on a bamboo mat. With wet hands, spread a thin layer of rice over it, leaving a strip at the top. Line salmon, cucumber and avocado across the bottom and roll up tightly. Sprinkle with sesame seeds.
 - Slice | | Slice each roll into 8 with a wet sharp knife. Serve with soy sauce, ginger and wasabi.
 

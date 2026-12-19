@@ -564,7 +564,7 @@ Salt | taste | S
 - Guanciale | 8 | Cook the guanciale in a dry pan until crisp. Take off the heat.
 - Egg mix | | Whisk the eggs, yolks, cheeses and most of the pepper into a thick paste.
 - Pasta | 9 | Cook the spaghetti in salted water. Save a cup of water.
-- Toss | 2 | Add the pasta to the guanciale pan off the heat, then pour in the egg mixture with a splash of pasta water and toss fast until silky and creamy, not scrambled. Add more water if needed. Top with pepper.
+- Toss | 2 | Add the pasta to the guanciale pan off the heat, then pour in the egg mixture with a splash of hot pasta water and toss fast. Set the pan over the lowest heat and keep tossing until the sauce thickens and reaches 74°C (165°F), then take it off right away: silky and creamy, not scrambled. Add more water if needed. Top with pepper.
 
 # eggplant-involtini | 4 | Medium
 Eggplants | 2 | V

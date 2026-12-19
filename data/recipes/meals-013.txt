@@ -617,7 +617,7 @@ Salt | taste | S
 - Confit | 20 | Slice the potatoes and onion thinly and cook gently in the oil with salt over medium-low until tender but not browned. Drain, saving the oil.
 - Soak | 10 | Beat the eggs with salt, fold in the warm potatoes and onion and let it sit.
 - Cook | 8 | Heat 2 tbsp of the oil in a 23 cm (9 in) nonstick pan, add the mixture and cook over medium-low until the edges set.
-- Flip | 4 | Slide onto a plate, flip back into the pan and cook until just set inside. Serve warm or at room temperature, in wedges.
+- Flip | 4 | Slide onto a plate, flip back into the pan and cook until set through (a toothpick in the centre comes out clean, no runny egg). Serve warm or at room temperature, in wedges.
 
 # quiche-lorraine | 6 | Medium
 Frozen deep-dish pie crust | 1 | F

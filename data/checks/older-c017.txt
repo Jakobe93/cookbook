@@ -1,0 +1,233 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# slow-cooker-honey-garlic-chicken
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/slow-cooker-honey-garlic-chicken-8351528
+src I Wash You Dry | https://iwashyoudry.com/slow-cooker-honey-garlic-chicken-thighs/
+ok  Food Network (4 to 6 servings) uses 2 lb thighs, 1/3 cup honey, 1/2 cup soy sauce, 6 garlic, 2 tbsp cornstarch; I Wash You Dry (6 servings) 2 lb thighs, 1/3 cup each honey and soy, 2 tbsp ketchup, 5 tsp garlic, 2 tbsp cornstarch. Ours (1.2 kg, 1/2 cup honey and soy, 1/4 cup ketchup, 6 garlic, 2 tbsp cornstarch) is in proportion and keeps the 74°C check.
+fix Cook 300 -> 360 min (6 hours on low): both sources cook thighs on low for 6 hours (Food Network 6 to 8), ours stopped at 5
+fix Ginger 1 tsp -> 2 tsp: Food Network uses 2 tbsp and I Wash You Dry 2 tsp, 1 tsp was too faint against 1.2 kg of chicken
+
+# slow-cooker-italian-beef-sandwiches
+src The Magical Slow Cooker | https://www.themagicalslowcooker.com/italian-beef-sandwiches
+src Spend With Pennies | https://www.spendwithpennies.com/crock-pot-italian-beef-sandwiches/
+ok  The Magical Slow Cooker (6 servings, up to 12 small sandwiches) uses 3 to 4 lb chuck, 15 oz broth, 1 cup pepperoncini plus 1/4 cup juice, 6 garlic; Spend With Pennies (12 servings) 4 lb chuck, 2 cups broth, 16 oz pepperoncini. Ours (1.5 kg, 2 cups broth, 1 cup pepperoncini, 5 garlic, 8 servings) matches.
+fix Cook 480 -> 540 min (9 hours on low): both sources cook chuck 9 to 10 hours on low (6-7 or 5-6 hours on high), 8 hours is short for a 1.5 kg roast to shred
+fix Cook step: added "well above 63°C (145°F)" for the beef, ours gave no beef temperature
+
+# slow-cooker-lamb-curry
+src Fuss Free Flavours | https://fussfreeflavours.com/slow-cooker-lamb-curry/
+src Kitchen Sanctuary | https://www.kitchensanctuary.com/lamb-curry
+ok  Fuss Free Flavours (6 servings) uses 600 g lamb, 2 tbsp curry powder, 1 tsp garam masala, 2 tsp cumin, cinnamon stick, 440 g tomatoes, 400 g coconut milk, 6+ hours on low; Kitchen Sanctuary (8 servings) 1.5 kg shoulder, 2 tbsp each curry powder and garam masala, 400 ml tomatoes, 400 ml coconut milk, 6 to 8 hours on low. Ours (1 kg, 2 tbsp curry powder, 2 tsp garam masala, 796 ml tomatoes, 1 cup coconut milk, 6 hours) matches.
+fix Cook step: lamb is tender and at least 63°C (145°F) inside; ours gave no lamb temperature
+
+# slow-cooker-mongolian-beef
+src Dinner at the Zoo | https://dinneratthezoo.com/slow-cooker-mongolian-beef
+src Dizzy Busy and Hungry | https://dizzybusyandhungry.com/slow-cooker-mongolian-beef/
+ok  Dinner at the Zoo (5 servings) uses 1 1/2 lb flank, 1/4 cup cornstarch, 1/2 cup soy, 1/3 cup brown sugar, 1/2 cup water, low 4 to 5 hours; Dizzy Busy and Hungry (4 servings) 1 lb flank, 1/4 cup cornstarch, 1/2 cup soy, 1/3 cup sugar, 1/4 cup water, low 4 to 5 hours. Ours (1 kg, 1/2 cup sugar, 4 to 5 hours) agrees on sugar and time.
+fix Soy sauce 1/2 cup -> 3/4 cup and Water 1/2 cup -> 3/4 cup: both sources use 1/2 cup soy for only 1 to 1 1/2 lb (about 450 to 680 g) of flank; ours has 1 kg
+fix Cornstarch 1/4 cup -> 1/3 cup: scaled to 1 kg of flank and the extra sauce, they use 1/4 cup for 450 to 680 g
+fix Cook step: beef is tender and at least 63°C (145°F); ours gave no beef temperature
+
+# slow-cooker-salsa-chicken
+src Skinnytaste | https://www.skinnytaste.com/slow-cooker-salsa-chicken-with-black-beans-and-corn/comment-page-1/
+src Taste of Home | https://www.tasteofhome.com/recipes/slow-cooker-southwestern-chicken?cpi=1
+ok  Skinnytaste (4 servings) uses 450 g breasts, 1 1/4 cups salsa, 1 can black beans, 2 cups corn; Taste of Home (6 servings) 6 breasts (680 g), 16 oz jar salsa, 1 can beans, 2 cans corn. Ours (1 kg, 2 cups salsa, 1 can beans, 1 cup corn, 74°C check) agrees on proportions.
+fix Cook 240 -> 360 min (6 hours on low, high 3 hours): both sources cook breasts 6 hours on low (Taste of Home 6 to 8), and ours has more chicken (1 kg) than either, 4 hours was short
+
+# slow-cooker-salsa-verde-pork
+src Taste of Home | https://www.tasteofhome.com/recipes/low-slow-pork-verde/print/
+src 12 Tomatoes | https://12tomatoes.com/slow-cooker-verde-pulled-pork
+ok  Taste of Home (8 servings) uses a 3 1/2 to 4 lb shoulder, 16 oz salsa verde, 1 onion, 2 tsp cumin, 1 tsp oregano, 5 to 6 hours on low; 12 Tomatoes (8 servings) 3 to 4 lb shoulder, 16 oz salsa verde, 2 tsp cumin, 1 tsp oregano, low until fork-tender. Ours (1.5 kg, 2 cups salsa verde, 2 tsp cumin, 1 tsp oregano, 6 hours) agrees.
+fix Cook step: added "at least 71°C (160°F) inside": pork must reach 71°C and ours gave no pork temperature
+
+# smash-burgers-with-special-sauce
+src CBC The Goods | https://amp.cbc.ca/life/thegoods/smash-burgers-1.5026594
+src Food Network Kitchen | https://www.foodnetwork.com/fnk/recipes/smash-burgers-with-griddled-onions-and-spicy-special-sauce-9335645
+ok  CBC (1 lb for 4 patties) uses 1/2 cup mayo and 1/4 cup ketchup for 2 burgers, sears 45 to 60 seconds, then 15 seconds with cheese; Food Network (4 servings) 1 1/2 lb beef at 20% fat, 1/4 cup mayo, sears 1 to 2 minutes, then about 1 minute with cheese. Ours (600 g in 8 loose balls, 2 minutes, 30 seconds with cheese, 1/3 cup mayo sauce) agrees, and keeps the 71°C no-pink check (both sources serve them medium-rare).
+
+# smoked-salmon-bagels
+src Jo Cooks | https://www.jocooks.com/recipes/salmon-cream-cheese-bagel/
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/smoked-salmon-bagel/?load_all_comments=1
+ok  Jo Cooks (2 bagels) uses 5 oz salmon, 4 oz cream cheese, 2 tsp capers, red onion; Feel Good Foodie (2 bagels) 4 oz salmon, 4 oz cream cheese, 1 tbsp dill, 1 to 2 tbsp lemon, cucumber, capers. Ours (200 g salmon, 1 tbsp capers, dill, lemon, cucumber, onion for 4 bagels) matches except the cream cheese.
+fix Cream cheese 125 g -> 250 g: both sources use 4 oz (113 g) for 2 bagels, which is about 225 g for 4; 125 g could not be "spread thickly"
+
+# smoked-salmon-scrambled-eggs
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/5241-smoked-salmon-scrambled-eggs-with-chive-butter
+src Life as a Strawberry | https://www.lifeasastrawberry.com/smoked-salmon-scrambled-eggs/
+ok  America's Test Kitchen (4 to 6 servings) uses 12 eggs, 4 tbsp butter, 2 oz salmon, chives; Life as a Strawberry (2 servings) 4 eggs, 1 oz (2 tbsp) cream cheese, 2 oz salmon, 1 tbsp butter, low heat 3 to 7 minutes. Ours (5 eggs, 100 g salmon, 2 tbsp cream cheese, 1 tbsp butter, low heat) agrees.
+fix Scramble step: "until creamy curds form" -> "until creamy curds form and no runny egg is left (74°C (165°F))": America's Test Kitchen leaves the eggs moist, but egg dishes must be cooked until set
+
+# smoked-salmon-sm-rrebr-d
+src Kitchen Stories | https://www.kitchenstories.com/en/recipes/smoked-salmon-smorrebrod-6c8f
+src Tasting Table | https://tastingtable.com/687314/how-to-make-an-open-faced-smoked-salmon-sandwich
+ok  Tasting Table (4 open sandwiches) uses 4 slices Danish rye, 8 oz salmon, 1/3 cup sour cream, radishes, dill, lemon; Kitchen Stories (2 pieces) 2 slices rye, 4 slices salmon, cream cheese and yogurt spread, lemon, chives. Ours (4 rye slices, 200 g salmon, 3 tbsp cream cheese or butter, dill, lemon) agrees; the 10-minute hard-boiled egg is a traditional topping and fully set.
+
+# smoked-sausage-and-pepper-rice-skillet
+src Budget Bytes | https://www.budgetbytes.com/cajun-sausage-and-rice-skillet
+src The Slow Roasted Italian | https://www.theslowroasteditalian.com/cajun-sausage-and-rice-skillet/
+ok  Budget Bytes (4 servings) uses 14 oz sausage, 1 cup rice, 1 1/2 cups broth, a 15 oz can of tomatoes, 20 minutes covered; The Slow Roasted Italian (4 to 6) 12 oz sausage, 1 1/2 cups rice, 1 1/2 cups stock, 15 oz tomatoes, 2 tbsp tomato paste, 20 minutes covered. Ours (400 g, 1 cup rice, 1 1/2 cups broth, 398 ml tomatoes, 20 minutes) matches.
+fix Rice step: added "then rest covered 5 minutes", timer 20 -> 25: both sources rest the rice covered 5 minutes after 20 minutes of simmering
+
+# smoked-trout-salad
+src Chatelaine | https://www.chatelaine.com/recipe/salads/smoked-trout-with-horseradish-salad/
+src The Happy Foodie | https://thehappyfoodie.co.uk/recipes/smoked-trout-horseradish-and-new-potato-salad/
+ok  Chatelaine (4 servings) uses 300 g hot-smoked trout, 8 mini potatoes boiled 8 to 10 minutes, 1/4 cup sour cream plus 2 tbsp mayo, 1 1/2 tbsp horseradish, 3 tbsp lemon juice; The Happy Foodie (4) 400 g trout, 700 g potatoes, 4 tbsp creme fraiche, 4 tbsp horseradish. Ours (250 g trout, 400 g potatoes, 1/3 cup sour cream, 1 tbsp horseradish, lemon) is in the same range.
+
+# smoked-turkey-and-apple-paninis
+src Cookin' Canuck | https://www.cookincanuck.com/turkey-panini-recipe-apple-cheddar-arugula/comment-page-1/
+src Mel's Kitchen Cafe | https://www.melskitchencafe.com/smoked-turkey-brie-and-apple-panini/
+ok  Cookin' Canuck (2 sandwiches) uses 3 tsp stone-ground mustard, 3 oz turkey, 1 oz cheddar, 1/2 apple, 1/2 cup arugula, pressed 5 minutes; Mel's (4 servings) 1 apple, 4 oz brie, grilled 2 to 3 minutes a side. Scaled to 4 sandwiches ours (300 g turkey, 8 cheddar slices, 1 apple, 2 tbsp mustard, 6 minutes) agrees.
+
+# smoothie-bowls
+src Well Plated | https://www.wellplated.com/smoothie-bowl/
+src Budget Bytes | https://www.budgetbytes.com/how-to-make-smoothie-bowls/
+ok  Budget Bytes (2 bowls) uses 1 banana, 1 cup frozen berries, 1/4 cup almond milk, 1 1/2 tbsp peanut butter, 1/2 tbsp chia, 1/4 cup granola; Well Plated (1 bowl) 1/2 banana, 1 cup berries, 1/2 cup almond milk, 1 tbsp nut butter. Ours (2 bananas, 1 1/2 cups berries, 1/2 cup milk, 1 tbsp peanut butter, 1/2 cup granola for 2) has the same fruit-to-liquid ratio (about 7 to 1) and is a little thicker and bigger.
+
+# sofritas-burrito-bowls
+src Rainbow Plant Life | https://rainbowplantlife.com/sofritas
+src Nora Cooks | https://www.noracooks.com/sofritas-recipe/comment-page-1/
+ok  Rainbow Plant Life (4 servings) uses 12 to 16 oz tofu, 1 chipotle, 2 tbsp tomato paste, 1 1/2 tsp cumin, 1 tsp oregano, 4 garlic, 1/2 cup water; Nora Cooks (4) 14.5 oz tofu, 1 chipotle plus 2 tbsp adobo, 2 tbsp tomato paste, 3 garlic, 1/4 cup water. Ours (450 g tofu, 2 chipotles, 2 tbsp paste, 1 tsp each cumin and oregano, 2 garlic, 1/2 cup water) matches.
+fix Sofritas step: added "squeeze or press the tofu dry" first, timer 12 -> 20: both sources press or squeeze the tofu, and brown it 5 to 12 minutes then simmer the sauce 10 to 20 minutes
+
+# soft-boiled-eggs-and-soldiers
+src Egg Farmers of Canada | https://eggs.ca/recipes/perfect-soft-boiled-eggs-with-toast-soldiers/
+src Delicious Magazine | https://www.deliciousmagazine.co.uk/recipes/boiled-egg-with-soldiers/
+ok  Delicious (1 egg, 1 slice) boils a medium egg 4 minutes for runny yolks, 5 firmer, 7 for a firm yolk, add 1 minute for large; Egg Farmers of Canada (2 eggs) 3 to 6 minutes. Ours (2 eggs and 2 slices a person, buttered toast strips, egg cups) matches.
+fix Boil 6 -> 8 minutes, yolks just set: both sources serve runny yolks at 3 to 5 minutes, which our egg rule does not allow; Delicious gives a firm yolk at 7 minutes for a medium egg, so 8 for large
+
+# soft-chicken-tacos-with-corn-salsa
+src Ambitious Kitchen | https://ambitiouskitchen.com/street-corn-chicken-tacos
+src Creme de la Crumb | https://www.lecremedelacrumb.com/chicken-tacos
+ok  Ambitious Kitchen (4 servings, 8 tortillas) uses 1 lb thighs, 1 tsp cumin plus other spices, 2 ears corn, 165°F chicken; Creme de la Crumb (4) 1 1/2 lb chicken, 2 tsp cumin, 1 tsp chile powder, 2 ears corn, 1/4 red onion, lime, cilantro. Ours (600 g thighs, 2 tsp chili powder, 1 tsp cumin, 1 1/2 cups corn, 1/4 red onion, 2 limes, 74°C check) agrees.
+
+# sopa-de-fideo
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/sopa-de-fideo-17121913
+src Preppy Kitchen | https://preppykitchen.com/sopa-de-fideo/
+ok  Food Network (6 servings) uses 7 oz fideo, 6 cups broth, 1/4 cup oil, 1 3/4 lb tomatoes, toasts 3 to 4 minutes, simmers 15 to 20; Preppy Kitchen (4) 8 oz fideo, 4 to 6 cups broth, 3 tbsp oil, 2 tomatoes, 2 tsp cumin, toasts 4 to 5 minutes, simmers 10 to 12. Ours (200 g, 1.25 l broth, 2 tbsp oil, 3 tomatoes, 4 minutes toast, 10 minutes simmer) agrees.
+
+# southwest-chicken-quinoa-salad
+src The Wooden Skillet | https://thewoodenskillet.com/wprm_print/southwest-quinoa-salad-with-chicken
+src Chelsea's Messy Apron | https://chelseasmessyapron.com/tex-mex-quinoa-salad-with-a-cilantro-lime-vinaigrette
+ok  The Wooden Skillet (10 servings) uses 1 lb chicken cooked to 165°F, 2 cups cooked quinoa, 1 can each corn and black beans, 1 cup cherry tomatoes; Chelsea's Messy Apron (4 as a side) 1/2 cup raw quinoa, 3/4 cup beans, 3/4 cup corn, 2 limes, 2 tbsp oil. Ours (500 g chicken to 74°C, 1 cup quinoa in 2 cups water, 1 can beans, 1 cup corn, 250 g tomatoes, 2 limes) is a main-dish version in proportion.
+
+# soy-ginger-tuna-steaks
+src Tasting Table | https://www.tastingtable.com/1796075/soy-ginger-marinated-tuna-steaks-recipe/?mode=print
+src Food.com | https://www.food.com/recipe/soy-ginger-seared-ahi-tuna-394573?nav=recipe
+ok  Tasting Table (2 steaks, 1 lb) uses 3 tbsp soy, a 1 inch piece of ginger, 2 garlic, marinates 30 minutes; Food.com (2 steaks) 2 tbsp soy, 1 tsp ginger, 1 tbsp honey, marinates 30 minutes at room temperature or up to 2 hours in the fridge. Ours (4 steaks, 1/4 cup soy, 1 tbsp ginger, 1 tsp honey, 1 tbsp rice vinegar) matches in ratio.
+fix Sear step: "1 to 2 minutes a side, leaving the middle pink" -> "3 to 4 minutes a side, until it reaches 70°C (158°F)", timer 3 -> 8: fish must reach 70°C; Food.com sears 3 to 5 minutes a side (Tasting Table's pink centre is not used)
+fix Marinate step: "in the fridge" now applies to the whole time (10 minutes to 1 hour): Food.com only allows room temperature for 30 minutes, and ours did not say where the first 10 minutes happen
+
+# spaghetti-alle-vongole
+src Food Network (Jamie Oliver) | https://www.foodnetwork.com/recipes/jamie-oliver/spaghetti-vongole-2124492.amp
+src The Happy Foodie | https://thehappyfoodie.co.uk/recipes/spaghetti-alle-vongole
+ok  Jamie Oliver (4 servings) uses 1 kg small clams, 400 g spaghetti, 4 garlic, 250 ml wine, clams open in 3 to 4 minutes; The Happy Foodie (4) 750 g to 1 kg clams, 275 g spaghetti, 2 garlic, 175 ml wine, juice of 1/2 lemon, 2 to 3 minutes covered. Ours (1 kg clams, 400 g spaghetti, 5 garlic, 1/3 cup oil, 5 minutes) agrees; the sauce amount of 1/2 cup liquid is in range.
+fix Dry white wine 1/2 cup -> chicken or vegetable broth 1/2 cup plus 1 tsp lemon juice in the Steam step: no alcohol in recipes, both sources steam the clams in white wine
+
+# spaghetti-bolognese
+src Leite's Culinaria | https://leitesculinaria.com/352637/recipes-spaghetti-bolognese.html
+src Whole Foods Market | https://www.wholefoodsmarket.com/recipes/spaghetti-bolognese
+ok  Leite's (6 servings) uses 740 g beef, 1 2/3 cups milk, 1 2/3 cups stock, 14 oz tomatoes, simmers 1 1/2 hours; Whole Foods (6) 1 lb beef plus 1/2 lb pork, 1 cup milk, 56 oz tomatoes, simmers 2 to 3 hours, 1 lb pasta. Ours (500 g beef plus 250 g pork, 796 ml tomatoes, 600 g spaghetti, 71°C no-pink check) matches on meat and pasta; both sources use wine, ours has none (as required).
+fix Milk 1/2 cup -> 1 cup: Whole Foods uses 1 cup and Leite's 1 2/3 cups for the same 700 to 750 g of meat; ours was half of the lowest
+fix Meat step timer 10 -> 15 minutes: the extra milk takes longer to cook away
+fix Simmer 40 -> 90 minutes: Leite's simmers 1 1/2 hours and Whole Foods 2 to 3 hours, 40 minutes is too short for a Bolognese to thicken and tenderize
+
+# spaghetti-carbonara
+src RecipeTin Eats | https://www.recipetineats.com/carbonara/comment-page-3/
+src The Kitchn | https://www.thekitchn.com/carbonara-recipe-23613143
+ok  RecipeTin Eats (4 servings) uses 400 g spaghetti, 175 g guanciale, 2 eggs plus 2 yolks, 100 g cheese; The Kitchn (6) 1 lb spaghetti, 8 oz guanciale, 4 eggs plus 2 yolks, 1 tsp coarse pepper. Ours (400 g spaghetti, 150 g guanciale, 2 eggs plus 3 yolks, 90 g cheese, 2 tsp pepper) matches.
+fix Toss step: after combining, set the pan on the lowest heat and toss until the sauce thickens and reaches 74°C (165°F): both sources only warm the eggs with the pasta's heat, but eggs must be cooked to 74°C; The Kitchn also finishes on the lowest heat for 1 to 2 minutes
+
+# spaghetti-pie
+src Spend With Pennies | https://www.spendwithpennies.com/spaghetti-pie/comment-page-1/
+src The Cozy Cook | https://thecozycook.com/spaghetti-pie/
+ok  Spend With Pennies (6 servings) uses 6 oz spaghetti, 2 eggs, 1/2 cup parmesan, 2 tbsp butter, 1 cup ricotta, 1 lb beef, 2 cups sauce, 1 cup mozzarella, 350°F for 25 to 30 minutes; The Cozy Cook (8) 8 oz spaghetti, 2 eggs, 3 tbsp butter, 1 cup ricotta, 1 lb beef, 24 oz marinara, 1 1/2 cups mozzarella, 350°F for 30 minutes. Ours (250 g, 2 eggs, 2 tbsp butter, 450 g beef, 2 cups marinara, 150 g mozzarella, 180°C 25 minutes, 71°C check) matches.
+
+# spaghetti-with-lentil-meatballs
+src A Mindful Mom | https://amindfullmom.com/lentil-meatballs/comment-page-1/
+src Forks Over Knives | https://forksoverknives.com/recipes/vegan-pasta-noodles/spaghetti-marinara-with-lentil-balls
+ok  A Mindful Mom (6 servings) uses 1 cup dry lentils, 1/4 cup oats, 1 flax egg (1 tbsp flax plus 3 tbsp water), 400°F for 15 minutes; Forks Over Knives uses 1 cup dry lentils, 3 tbsp tamari, 2 tbsp tomato paste, 1 tbsp nutritional yeast, 20 balls of 2 tbsp, 1 lb spaghetti with 6 cups marinara. Ours (540 ml can lentils, 1/2 cup oats plus walnuts, 1 tbsp flax plus 3 tbsp water, 2 tbsp nutritional yeast, 20 balls at 200°C for 25 minutes, 400 g spaghetti, 700 ml marinara) is in range; the longer bake suits 2 tbsp balls.
+
+# spam-musubi
+src Jessica Gavin | https://www.jessicagavin.com/spam-musubi/
+src Hungry Huy | https://www.hungryhuy.com/spam-musubi/
+ok  Jessica Gavin (8 musubi) uses 2 cups short-grain rice, 12 oz Spam, 1/4 cup each soy and brown sugar, 1 tbsp mirin, 8 slices; Hungry Huy (8) 2 cups cooked rice, 1 can Spam, 1 tbsp each soy, oyster sauce and sugar, 8 slices. Ours (2 cups rice, 340 g Spam in 8 slices, 3 tbsp tamari, 2 tbsp sugar, 1 tbsp mirin, 8 nori halves) agrees; the Spam is already cooked.
+
+# spanakopita
+src RecipeTin Eats | https://www.recipetineats.com/spanakopita-greek-spinach-pie/
+src Spend With Pennies | https://www.spendwithpennies.com/spanakopita/
+ok  RecipeTin Eats (4 to 5 servings) uses 300 g spinach, 175 g feta, 1/2 cup yoghurt, 1 egg, 16 sheets filo, 120 g butter, 220°C for 25 minutes; Spend With Pennies (12, 9x13) 20 oz frozen spinach, 12 oz feta, 3 eggs, 16 oz phyllo, 325°F for 1 hour. Scaled to 8 servings ours (600 g fresh spinach, 300 g feta, 1 cup ricotta, 2 eggs, 16 sheets, 1/2 cup butter, 9x13, 180°C for 45 minutes) is between the two.
+
+# spanish-chickpea-and-spinach-stew
+src Spanish Sabores | https://spanishsabores.com/espinacas-con-garbanzos-spinach-chickpeas/
+src The Mediterranean Dish | https://www.themediterraneandish.com/spanish-chickpea-stew-espinacas-con-garbanzos
+ok  Spanish Sabores (4 servings) uses 18 oz chickpeas, 10 oz spinach, 2 slices bread, 2 tbsp sherry vinegar, 1 tsp cumin, 1 tsp smoked paprika, 3 garlic; The Mediterranean Dish (4 as dinner) 1 lb chickpeas, 8 to 10 oz spinach, 2 slices bread, 2 tbsp vinegar, 1 1/4 tsp cumin, 1/2 tsp smoked paprika, simmer 10 plus 5 minutes. Ours (2 cans, 300 g spinach, 1 tsp cumin, 2 tsp paprika, 5 garlic, 10 minutes) agrees on those.
+fix Vinegar 1 tbsp -> 2 tbsp: both sources use 2 tbsp sherry or red wine vinegar for about 1 lb of chickpeas
+fix Bread 1 -> 2 slices (also in the Picada step): both sources use 2 slices for the picada paste
+
+# spanish-rice-with-chorizo
+src The Cooking Collective | https://www.thecookingcollective.com.au/one-pan-spanish-chorizo-rice/
+src The Wholesome Dish | https://www.thewholesomedish.com/one-pot-wonder-spanish-rice-with-chorizo/comment-page-3/
+ok  The Cooking Collective (6 servings) uses 350 g chorizo, 1 1/2 cups rice, 3 cups stock plus 1/3 cup tomato paste, 10 to 15 minutes covered, 1 cup peas; The Wholesome Dish (4) 3/4 lb chorizo, 1/2 cup rice, 1 cup broth plus canned tomatoes and beans, 20 minutes. Ours (200 g chorizo, 1 1/2 cups rice, 500 ml broth plus a 398 ml can of tomatoes, 20 minutes, peas in the last 5) is within the same 1 to 2.5 liquid ratio; the chorizo is cured and ready to eat.
+fix Serve step: added "rest covered 5 minutes", timer 5: both sources turn off the heat and rest the rice covered 5 minutes
+
+# spanish-tortilla
+src Smitten Kitchen | https://smittenkitchen.com/2007/09/tortilla-de-patatas/
+src The Mediterranean Dish | https://www.themediterraneandish.com/spanish-tortilla-recipe
+ok  Smitten Kitchen (8 servings) uses 1 1/4 to 1 1/2 lb Yukon Golds, 1 small onion, 7 eggs, 1 cup oil, 15 minutes in the oil; The Mediterranean Dish (6) 1 lb potatoes, 1 onion, 6 eggs, 1 cup oil, 20 minutes in the oil. Ours (700 g potatoes, 1 onion, 6 eggs, 1 cup oil, 20 minutes, 23 cm pan) agrees; the potato-to-egg ratio is a little higher than theirs but in the traditional range.
+fix Flip step: "until just set inside" -> "until set through (a toothpick in the centre comes out clean, no runny egg)": Smitten Kitchen cooks 3 to 4 minutes more for fully set, and egg dishes must be set
+
+# spicy-crispy-chicken-sandwich
+src Damn Delicious | https://damndelicious.net/2021/07/06/fried-chicken-sandwiches/
+src Two Peas and Their Pod | https://www.twopeasandtheirpod.com/fried-chicken-sandwich
+ok  Damn Delicious (6 servings) uses 6 thighs, 1 1/4 cups buttermilk, 1 cup flour plus 3/4 cup cornmeal, 360°F oil; Two Peas (4) 4 thighs, 1 cup buttermilk, 1 1/2 cups flour plus 2 tbsp cornstarch, 350°F oil, 4 to 5 minutes. Ours (4 thighs, 1 cup buttermilk, 1 1/2 cups flour, 175°C (350°F) oil) agrees.
+fix Baking powder 2 tsp added to the dredge: both sources add 2 tsp baking powder for a crisp, craggy crust and ours had none
+fix Fry step: "80°C inside" -> "at least 74°C (165°F) inside": poultry must reach 74°C
+fix Brine step: "in the fridge" now covers the whole soak, including the 30 minute option: Damn Delicious and Two Peas both marinate in the fridge for 2 to 4 hours or more
+
+# spicy-salmon-sushi-rolls
+src Izzy Cooking | https://izzycooking.com/spicy-salmon-roll/
+src Cozymeal | https://www.cozymeal.com/recipes/r/spicy-salmon-roll
+ok  Izzy Cooking (3 rolls) uses 1 1/2 cups rice with 1 1/2 cups water, 4 oz sashimi-grade salmon, 2 tsp mayo, 1 tsp sriracha, 24 pieces; Cozymeal (6) 1 cup rice, 1/4 cup vinegar, 2 tbsp sugar, 200 g sushi-grade salmon, 3 tbsp Japanese mayo, 4 nori sheets, 6 pieces per roll. Ours (2 cups rice, 1/4 cup vinegar, 2 tbsp sugar, 300 g salmon, 3 tbsp mayo, 1 tbsp sriracha, 4 sheets, 8 pieces) is within their range.
+fix Spicy salmon step: added to use sushi-grade salmon frozen at -20°C for 7 days (Health Canada guidance for fish eaten raw), keep it cold and eat the same day: Izzy Cooking calls for sashimi-grade salmon and Cozymeal says to check with your fishmonger; ours said nothing about handling raw fish
+
+# spicy-sausage-rigatoni
+src Sugar Spun Run | https://sugarspunrun.com/rigatoni/
+src Spicy Southern Kitchen | https://spicysouthernkitchen.com/italian-sausage-rigatoni-with-spicy-cream-sauce/
+ok  Sugar Spun Run (6 servings) uses 12 oz rigatoni, 1 lb sausage, a 28 oz can of crushed tomatoes plus 8 oz sauce, 1/3 cup cream, 10 minutes simmer; Spicy Southern Kitchen (5) 12 oz rigatoni, 1 lb sausage, 14.5 oz tomatoes plus 8 oz sauce, 1/2 cup cream, 15 minutes. Ours (400 g rigatoni, 450 g sausage to 71°C, 796 ml tomatoes, 1/3 cup cream, 10 minutes) matches.
+
+# spicy-shrimp-lettuce-tacos
+src The Recipe Critic | https://therecipecritic.com/cilantro-lime-shrimp-lettuce-wraps/
+src Hungry Happens | https://hungryhappens.net/low-carb-spicy-shrimp-tacos/
+ok  The Recipe Critic (4 servings) uses 1 lb shrimp, 1 tbsp smoked paprika, 1/2 tsp cumin, 3 tbsp lime juice, cooks 2 to 4 minutes until opaque; Hungry Happens (4) 24 shrimp, 1 tsp chili powder, 1/2 tsp paprika, 1/2 cup Greek yogurt crema with lime, 1 to 2 minutes a side. Ours (500 g shrimp, 2 tsp chili powder, 1 tsp paprika, 2 limes, 1/3 cup sour cream crema, 4 minutes) agrees.
+fix Shrimp step: "until pink" -> "until pink and opaque": shrimp must be cooked until pink and opaque, which The Recipe Critic also uses as its doneness sign
+
+# spicy-tuna-poke-bowls
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/tuna-poke-bowls.html
+src Skinnytaste | https://www.skinnytaste.com/spicy-tuna-poke-bowls
+ok  Once Upon a Chef (4 to 6 servings) uses 1 lb sushi-grade tuna, 6 tbsp soy, 1 tbsp sesame oil, 3 scallions, marinates 15 minutes to 1 hour in the fridge; Skinnytaste (2) 1/2 lb tuna, 2 tbsp soy, 1 tsp sesame oil, 2 tbsp mayo plus 2 tsp sriracha, 1 cup rice. Ours (450 g tuna, 3 tbsp soy, 1 tbsp sesame oil, 3 green onions, 2 tbsp mayo, 1 1/2 cups rice) agrees.
+fix Tuna step: "Chill briefly" -> "Refrigerate 15 minutes, up to 1 hour", timer 10 -> 15, plus "keep the tuna cold and eat the bowls the same day": Once Upon a Chef marinates 15 minutes to 1 hour in the fridge and uses sushi-grade tuna
+
+# spicy-tuna-wraps
+src Chelsea's Messy Apron | https://chelseasmessyapron.com/sriracha-tuna-salad-wraps
+src Gimme Delicious | https://gimmedelicious.com/spicy-sriracha-tuna-wraps/
+ok  Chelsea's Messy Apron (4 wraps) uses two 5 oz cans tuna, 1/3 cup mayo, 2 1/2 tsp sriracha, 1 cup each carrot and cucumber, avocado; Gimme Delicious (2 wraps) 1 can tuna, 2 tbsp mayo, 2 tbsp sriracha. Ours (170 g can tuna for 2, 2 tbsp mayo, 1 tbsp sriracha, soy sauce, rice, nori) matches; the tuna is canned and already cooked.
+
+# spinach-and-feta-omelette
+src Australian Eggs | https://www.australianeggs.org.au/recipes-and-cooking/feta-and-spinach-omelette/
+src The Mom 100 | https://themom100.com/recipe/spinach-feta-omelet
+ok  Australian Eggs (2 servings) uses 4 eggs, 30 g feta, 1/2 bunch spinach, cooks 5 minutes until set then 2 to 3 minutes under the grill; The Mom 100 (1) 2 to 3 eggs, 1 cup spinach, 1/4 cup feta, 1 tbsp butter, about 1 minute in an 8 inch pan. Ours (3 eggs, 40 g spinach, 30 g feta, 1 tsp butter, 2 minutes) agrees; the eggs are set before folding.
+
+# spinach-and-feta-stuffed-pork-tenderloin
+src Taste of Home | https://www.tasteofhome.com/recipes/spinach-stuffed-pork-tenderloin/print
+src Neighborfood | https://neighborfoodblog.com/wprm_print/mediterranean-stuffed-pork-tenderloin
+ok  Taste of Home (4 servings) uses a 1 lb tenderloin, roasted at 425°F for 25 to 30 minutes to 160°F; Neighborfood (4) 1 1/2 lb tenderloin, 5 cups spinach, 3 oz feta, 4 oz sun-dried tomatoes, 15 minutes at 425°F then 20 to 30 at 375°F to 145°F. Ours (700 g, 150 g spinach, 100 g feta, 1/4 cup sun-dried tomatoes, 200°C, 71°C pork token) agrees.
+fix Roast timer 25 -> 35 minutes: a stuffed 700 g tenderloin needs sear plus 25 to 30 minutes in the oven (Taste of Home 25 to 30 at 425°F, Neighborfood 35 to 45 at lower heat); the 71°C pork check stays
+
+# spinach-artichoke-stuffed-chicken
+src Jessica Gavin | https://www.jessicagavin.com/spinach-artichoke-stuffed-chicken/
+src Lil' Luna | https://lilluna.com/spinach-artichoke-stuffed-chicken/
+ok  Jessica Gavin (4 servings) uses 4 breasts, 6 oz cream cheese, 3/4 cup artichoke, 1/2 cup mozzarella, 1/4 cup parmesan, sears 8 minutes then bakes 10 to 15 at 375°F; Lil' Luna (4) 1 lb chicken, 8 oz cream cheese, 15 oz artichokes, 375°F for 25 minutes to 165°F. Ours (4 breasts, 125 g cream cheese, 398 ml artichokes, 75 g mozzarella, 30 g parmesan, sear then 200°C to 74°C) agrees.
+
+# spinach-ricotta-ravioli-with-brown-butter
+src Budget Bytes | https://www.budgetbytes.com/ravioli-with-sage-brown-butter-sauce/
+src A Mummy Too | https://www.amummytoo.co.uk/wprm_print/spinach-and-ricotta-ravioli-with-sage-butter-recipe
+ok  Budget Bytes (2 servings) uses 9 oz ravioli, 4 tbsp butter, 1 tbsp parmesan, cooks 3 minutes then browns the butter 2 to 3 minutes; A Mummy Too (about 4) 100 g butter, 15 g sage, 1 tbsp lemon juice, ravioli 4 minutes. Ours (700 g ravioli, 1/3 cup butter, 10 sage leaves, 1/2 lemon, 40 g parmesan, 4 minutes each) agrees.

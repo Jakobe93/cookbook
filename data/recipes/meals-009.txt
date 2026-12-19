@@ -131,7 +131,7 @@ Salt | taste | S
 - Chorizo | 4 | Fry the sliced chorizo in the oil until it releases its red oil.
 - Base | 6 | Add the onion and pepper and cook until soft, then the garlic, paprika and rice.
 - Simmer | 20 | Add the tomatoes and broth, season, cover and cook on low until the rice is tender. Scatter the peas over for the last 5 minutes.
-- Serve | | Fluff and top with parsley.
+- Serve | 5 | Rest, covered, for 5 minutes, then fluff and top with parsley.
 
 # cuban-black-bean-soup | 6 | Easy
 Black beans (540 ml cans) | 3 | P
@@ -444,7 +444,7 @@ Celery stalk | 1 | V
 Garlic | 3 cloves | V
 Tomato paste | 2 tbsp | P
 Crushed tomatoes (796 ml can) | 1 | P
-Milk | 1/2 cup | D
+Milk | 1 cup | D
 Beef broth | 1/2 cup | P
 Bay leaf | 1 | P
 Spaghetti | 600 g | P
@@ -452,8 +452,8 @@ Parmesan, grated | 60 g | D
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Soffritto | 8 | Cook the finely chopped onion, carrot and celery in the oil until soft.
-- Meat | 10 | Add the meats and cook until browned, then the garlic and tomato paste. Add the milk and simmer until it disappears (this makes it tender). Make sure no pink is left in the meat (71°C).
-- Simmer | 40 | Add the tomatoes, broth and bay leaf and simmer gently, stirring now and then, until rich and thick.
+- Meat | 15 | Add the meats and cook until browned, then the garlic and tomato paste. Add the milk and simmer until it disappears (this makes it tender). Make sure no pink is left in the meat (71°C).
+- Simmer | 90 | Add the tomatoes, broth and bay leaf and simmer gently, stirring now and then, until rich and thick.
 - Pasta | 10 | Cook the spaghetti, toss with the sauce and a splash of pasta water and top with parmesan.
 
 # stuffed-shells-with-meat-sauce | 6 | Easy
@@ -691,9 +691,9 @@ Snap peas | 300 g | V
 Jasmine rice | 1 1/2 cup | P
 Green onions | 2 | V
 Vegetable oil | 1 tbsp | S
-- Marinate | 10 | Mix the soy sauce, ginger, garlic, vinegar and honey and turn the tuna in half of it. 10 minutes works; up to 1 hour in the fridge, no longer, or the vinegar starts to firm the fish.
+- Marinate | 10 | Mix the soy sauce, ginger, garlic, vinegar and honey and turn the tuna in half of it. Marinate in the fridge for 10 minutes up to 1 hour, no longer, or the vinegar starts to firm the fish.
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
-- Sear | 3 | Sear the tuna in the oil in a smoking-hot pan, 1 to 2 minutes a side, leaving the middle pink.
+- Sear | 8 | Sear the tuna in the oil in a smoking-hot pan, 3 to 4 minutes a side, until it reaches 70°C (158°F).
 - Serve | 3 | Stir-fry the snap peas quickly. Slice the tuna, drizzle with the rest of the marinade and sprinkle with sesame seeds and green onions.
 
 # southwest-chicken-quinoa-salad | 4 | Easy

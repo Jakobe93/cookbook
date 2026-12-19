@@ -222,6 +222,7 @@ Chicken thighs, boneless | 4 | M
 Buttermilk | 1 cup | D
 Hot sauce | 3 tbsp | P
 All-purpose flour | 1 1/2 cup | P
+Baking powder | 2 tsp | P
 Cayenne pepper | 2 tsp | P
 Paprika | 2 tsp | P
 Garlic powder | 1 tsp | P
@@ -232,9 +233,9 @@ Mayonnaise | 1/3 cup | P
 Shredded lettuce | 1 cup | V
 Vegetable oil for frying | 1 l | S
 Salt | taste | S
-- Brine | 30 | Soak the chicken in the buttermilk, hot sauce and salt. 30 minutes works; 2 hours or more in the fridge (up to a day) gives the best flavour.
-- Dredge | | Mix the flour with 1 tsp each cayenne and paprika, the garlic powder and salt. Drizzle in a few spoonfuls of the buttermilk to make craggy bits, then coat the chicken well.
-- Fry | 12 | Fry at 175°C (350°F) until deep golden and 80°C inside.
+- Brine | 30 | Soak the chicken in the buttermilk, hot sauce and salt in the fridge. 30 minutes works; 2 hours or more (up to a day) gives the best flavour.
+- Dredge | | Mix the flour with the baking powder, 1 tsp each cayenne and paprika, the garlic powder and salt. Drizzle in a few spoonfuls of the buttermilk to make craggy bits, then coat the chicken well.
+- Fry | 12 | Fry at 175°C (350°F) until deep golden and at least 74°C (165°F) inside.
 - Spicy oil | | Whisk 3 tbsp of the hot frying oil with the rest of the cayenne and paprika and the brown sugar, and brush over the chicken.
 - Build | | Serve on toasted buns with mayo, lettuce and pickles.
 
@@ -540,7 +541,7 @@ Salt | pinch | S
 
 # smoked-salmon-bagels | 4 | Easy
 Bagels | 4 | B
-Cream cheese | 125 g | D
+Cream cheese | 250 g | D
 Smoked salmon | 200 g | M
 Capers | 1 tbsp | P
 Red onion | 1/4 | V

@@ -481,7 +481,7 @@ Eggs | 4 | D
 Bread slices | 4 | B
 Butter | 2 tbsp | D
 Salt and pepper | taste | S
-- Boil | 6 | Lower the eggs into boiling water and cook for 6 minutes for runny yolks.
+- Boil | 8 | Lower the eggs into boiling water and cook for 8 minutes, until the whites are firm and the yolks are just set (no runny egg).
 - Soldiers | 2 | Toast and butter the bread and cut into strips.
 - Serve | | Set the eggs in egg cups, slice off the tops, season and dip the soldiers in.
 
