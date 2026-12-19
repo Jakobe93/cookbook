@@ -333,7 +333,7 @@ fix Taste of Home uses only 1 egg and Jo Cooks uses 4 eggs for 4 cups of riced c
 # tamagoyaki-japanese-rolled-omelette
 src Just One Cookbook | https://www.justonecookbook.com/wprm_print/199886
 src No Recipes | https://norecipes.com/wprm_print/tamagoyaki-japanese-rolled-omelette
-fix Both sources stop while the egg is "still wet" or just not runny. I cook the last layer until the roll is firm in the middle and no wet egg is left, to reach Health Canada's 74°C for egg dishes.
+ok  Both sources stop each layer while the egg is "not runny on top anymore, but still wet" before rolling; ours matches for every layer including the last, with an egg safety note
 ok  Norecipes is the base: 4 eggs, 2 tsp sugar, 1/2 tsp light soy sauce, 1/8 tsp salt, thin layers rolled over medium-low heat. Just One Cookbook uses 3 eggs with 1 1/2 tsp sugar, 1 tsp soy sauce, a pinch of salt and optional water over medium heat, so I took 1 tsp soy sauce for 4 eggs and left out the water.
 ok  A round or square non-stick pan works if there is no tamagoyaki pan; Just One Cookbook uses 3 to 4 layers, Norecipes keeps layering until the egg is used up.
 

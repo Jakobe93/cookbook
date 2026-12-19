@@ -52,7 +52,8 @@ src No Recipes | https://norecipes.com/tebasaki-japanese-chicken-recipe/
 src RecipeTin Japan | https://japan.recipetineats.com/nagoya-style-fried-chicken-wings/
 ok  Method follows No Recipes (800 g wings, 1/4 cup sugar, 3 tbsp soy sauce, 1 tsp ginger, a clove of garlic, 1 tbsp black vinegar, 1 tbsp potato starch, 160°C (320°F) for 10 minutes then a hotter second fry for 2 to 3 minutes, tossed in the glaze with sesame seeds and pepper)
 ok  RecipeTin Japan fries wingettes at 160°C for about 5 minutes, rests 10 to 15 minutes, then 180°C (356°F) for 3 to 4 minutes, and brushes with a soy, mirin, garlic and ginger sauce; I used 180°C (a middle point between 180°C and No Recipes' 190°C) for 3 minutes
-fix Left out the sake both sources use (No Recipes has 1/3 cup, RecipeTin Japan 1 tbsp plus mirin) and put in water so the glaze has no alcohol; used grated ginger rather than squeezed ginger juice; wings cooked to 74°C, Health Canada's poultry temperature, neither source gives one
+ok  No Recipes puts 1/3 cup sake in the glaze with the sugar, soy sauce, ginger and garlic (RecipeTin Japan uses 1 tbsp plus mirin); ours matches No Recipes, with a water swap listed
+fix Used grated ginger rather than squeezed ginger juice; wings cooked to 74°C, Health Canada's poultry temperature, neither source gives one
 
 # korokke-japanese-beef-and-potato-croquettes
 src Just One Cookbook | https://www.justonecookbook.com/korokke/

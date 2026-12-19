@@ -288,7 +288,7 @@ src Tastes of Lizzy T | https://www.tastesoflizzyt.com/vanilla-frozen-custard/
 src Food Network | https://www.foodnetwork.com/recipes/ree-drummond/frozen-custard-8044797.amp
 ok  Follows Tastes of Lizzy T (2 cups heavy cream, 1 cup whole milk, 2/3 cup sugar, pinch of salt, 6 yolks tempered with 1/2 cup hot cream, 2 tsp vanilla; cooked until it coats a spoon, strained, chilled 3-4 hours, churned 20-30 minutes and served soft or firmed in the freezer)
 ok  Ree Drummond on Food Network uses 5 yolks, 1 cup sugar, half-and-half and cream with a vanilla bean, cooks the yolks on low until they coat a spoon, chills 2 hours and churns, matching our method
-fix Custard cooked to 74°C (165°F), Health Canada's temperature for egg dishes, since neither source gives a temperature
+ok  Tastes of Lizzy T and Ree Drummond both cook the yolks until the custard coats a spoon, with no temperature; ours matches, with an egg safety note
 
 # strawberries-and-cream-paletas-paletas-de-fresa-con-crema
 src Caroline's Cooking | https://carolinescooking.com/paletas-de-fresa-con-crema-mexican-strawberry-popsicles

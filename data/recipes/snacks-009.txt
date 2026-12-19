@@ -752,16 +752,16 @@ Toasted sesame oil | 1 tbsp | P
 Salt | 1/4 tsp | S
 Black pepper | pinch | S
 Soy sauce | 1/4 cup | P
-Water | 1/4 cup | S
-Brown sugar | 3 tbsp | P
+Sake (or water) | 1/4 cup | P
+Mirin (or rice vinegar plus 1 extra tbsp brown sugar) | 1/4 cup | P
+Brown sugar | 2 tbsp | P
 Honey | 2 tbsp | P
-Rice vinegar | 2 tbsp | P
 Cornstarch | 1 tsp | P
 Sesame seeds | 1 tsp | P
 Green onion, sliced | 1 | V
 - Season | 5 | Toss the wings with the garlic, half of the ginger, sesame oil, salt and pepper.
 - Bake | 45 | Heat the oven to 220°C (425°F). Spread the wings on a parchment-lined baking sheet and bake 30 minutes, flip, and bake 15 minutes more, until golden and cooked through to 74°C.
-- Sauce | 7 | While the wings finish, simmer the soy sauce, water, brown sugar, honey, vinegar and the rest of the ginger in a saucepan over medium heat. Stir the cornstarch into 1 tbsp cold water, whisk it in and simmer 1 to 2 minutes until glossy and slightly thick.
+- Sauce | 7 | While the wings finish, simmer the soy sauce, sake, mirin, brown sugar, honey and the rest of the ginger in a saucepan over medium heat. Stir the cornstarch into 1 tbsp cold water, whisk it in and simmer 1 to 2 minutes until glossy and slightly thick.
 - Glaze | 5 | Toss the hot wings in the sauce, return them to the oven or under the broiler 3 minutes until sticky, and top with sesame seeds and green onion.
 
 # sun-dried-tomato-hummus | 10 | Easy
@@ -794,7 +794,7 @@ Water | 1 1/2 cup | S
 Nutritional yeast | 1/4 cup | P
 Oil-packed sun-dried tomatoes, rinsed | 1 tbsp | P
 Cayenne pepper hot sauce (like Frank's RedHot) | 2 tsp | P
-White vinegar | 1 tsp | P
+White wine vinegar (or white vinegar) | 1 tsp | P
 Fire-roasted diced tomatoes, well drained | 2/3 cup | P
 Pickled jalapeños, chopped (optional) | 2 tbsp | P
 - Sauté | 8 | Warm the oil in a saucepan over medium heat. Cook the onion with a pinch of salt about 5 minutes until soft, then add the potato, garlic, spices and salt and cook 1 to 2 minutes.
@@ -833,11 +833,11 @@ Milk | 1 tbsp | D
 
 # taralli | 8 | Medium
 All-purpose flour | 3 cup | P
-Water | 3/4 cup | S
+Dry white wine (or water) | 3/4 cup | P
 Olive oil | 1/2 cup | P
 Fennel seeds | 2 tbsp | P
 Salt | 1 tbsp | S
-- Dough | 12 | Mix the flour, water, olive oil, fennel seeds and 1 tsp of the salt until a dough forms, then knead 8 to 10 minutes until smooth, firm and slightly tacky. Cover so it does not dry out.
+- Dough | 12 | Mix the flour, wine, olive oil, fennel seeds and 1 tsp of the salt until a dough forms, then knead 8 to 10 minutes until smooth, firm and slightly tacky. Cover so it does not dry out.
 - Shape | 25 | Roll walnut-sized pieces into ropes about 12 cm long and 1 cm thick. Overlap the ends slightly, press to seal into rings and set them on parchment. Heat the oven to 190°C (375°F).
 - Boil | 12 | Bring a large pot of water to a boil with the remaining 2 tsp salt. Boil 5 or 6 rings at a time for 1 to 2 minutes, just until they float, then lift out onto a clean towel to drain.
 - Bake | 32 | Arrange the rings on lined sheets and bake 30 to 35 minutes, until golden and hard.

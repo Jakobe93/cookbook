@@ -285,8 +285,8 @@ ok  Reserved marinade is blended and set aside before it meets raw chicken (as i
 src Just One Cookbook | https://www.justonecookbook.com/teriyaki-wings/
 src White on Rice Couple | https://whiteonricecouple.com/teriyaki-chicken-wings/
 ok  Marinade aromatics and sauce follow Just One Cookbook (2 lb wings, 1 tbsp sesame oil, 1 tsp ginger, 2 garlic, 2 tbsp honey, 2 tbsp brown sugar, 1/4 cup soy); honey, sugar and soy match, and the oven method (425°F, 30 minutes, flip, 10 to 20 minutes) comes from the second source, since the original cooks the wings in a Dutch oven
-fix Sake and mirin are alcohol, so they are replaced with water and rice vinegar, and the brown sugar raised from 2 to 3 tbsp to make up for the sweetness of the mirin; cornstarch (1 tsp, as in the second source) thickens the sauce instead of a long reduction. Cooked to 74°C
-ok  The second source printed no units for its soy, sake and sugar (read as 1/4 cup each); we use 1/4 cup soy and 1/4 cup water. This is an unverified reading, flagged for review
+ok  Just One Cookbook's sauce uses 1/4 cup each of sake, mirin and soy sauce with 2 tbsp each honey and brown sugar; ours matches, with water and rice vinegar swaps listed. Cornstarch (1 tsp, as in the second source) thickens the sauce; wings cooked to 74°C
+ok  The second source printed no units for its soy, sake and sugar (read as 1/4 cup each), which matches Just One Cookbook's 1/4 cup each; this is still a reading of the second source, flagged for review
 
 # sun-dried-tomato-hummus
 src Minimalist Baker | https://minimalistbaker.com/simple-sun-dried-tomato-hummus/
@@ -299,7 +299,7 @@ src Cookie and Kate | https://cookieandkate.com/vegan-queso-recipe/comment-page-
 src Well Plated | https://www.wellplated.com/vegan-queso/
 ok  Follows Cookie and Kate (2 tbsp oil, 1 onion, 1 cup grated potato, 4 garlic cloves, 1/2 tsp of each spice, 1 cup cashews, 1 1/2 cups water, 1/4 cup nutritional yeast, 2/3 cup tomatoes; simmer until the potato is tender)
 ok  Well Plated uses 1 cup soaked cashews and 1/4 cup nutritional yeast for about 6 cups of queso, the same cashew and yeast amounts, which supports our 1 cup and 1/4 cup; leftovers keep up to 5 days in both
-ok  Unsoaked cashews are simmered until soft, as in Cookie and Kate; white wine vinegar was swapped for plain white vinegar (no alcohol); the blender is vented and covered with a towel because the mixture is hot
+ok  Unsoaked cashews are simmered until soft, as in Cookie and Kate; the white wine vinegar is kept, with plain white vinegar listed as a swap; the blender is vented and covered with a towel because the mixture is hot
 
 # roasted-carrot-hummus
 src The Mediterranean Dish | https://www.themediterraneandish.com/roasted-carrot-hummus/
@@ -316,7 +316,7 @@ ok  The Real Food Dietitians whips 8 oz goat cheese with 4 oz cream cheese and h
 # taralli
 src Sip and Feast | https://www.sipandfeast.com/taralli/
 src Delicious. magazine | https://www.deliciousmagazine.co.uk/recipes/fennel-taralli-biscuits/
-fix  Both sources use dry white wine (180 g with 390 g flour at Sip and Feast; 100 ml with 250 g flour at Delicious). I used the same amount of water instead so the recipe has no alcohol; the dough works the same but tastes a little less winey
+ok  Both sources use dry white wine (180 g with 390 g flour at Sip and Feast; 100 ml with 250 g flour at Delicious); ours uses 3/4 cup dry white wine in the dough, with a water swap listed
 ok  Flour, oil and fennel follow Sip and Feast (3 cups flour, 1/2 cup oil, 2 tbsp fennel, 1 tsp salt in the dough, 2 tsp in the boiling water, boil 1-2 minutes, bake at 190°C/375°F 30-35 minutes); Delicious has a similar ratio (250 g flour, 80 ml oil, 2 tsp fennel) and bakes at 200°C for 25-30 minutes
 
 # olive-oil-crackers

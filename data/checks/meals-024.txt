@@ -117,7 +117,7 @@ fix Beef heated until steaming (74°C), as reheated leftovers need, and eggs coo
 src Turkeys for Life | https://www.turkeysforlife.com/2018/03/sucuk-eggs-sucuklu-yumurta.html
 src Unicorns in the Kitchen | https://www.unicornsinthekitchen.com/?p=54121
 ok  Amounts follow Turkeys for Life (150 g sucuk and 4 eggs for 2, fried about a minute a side in a little sunflower oil, eggs cooked over low heat with chili flakes, eaten with fresh bread); Unicorns in the Kitchen fries the sucuk 1-2 minutes a side in butter, then covers the eggs 5-7 minutes for set yolks, served with crusty bread
-fix Eggs covered and cooked until the yolks are firm (Unicorns' longer time), not left runny for dipping
+ok  Turkeys for Life turns the heat low and fries the eggs until the whites are set, about 3 or 4 minutes, leaving the yolks soft for dipping; ours matches, with a yolk safety note (Unicorns in the Kitchen covers them 5-7 minutes for set yolks)
 
 # gyeran-bap-korean-egg-rice
 src Beyond Kimchee | https://www.beyondkimchee.com/express-egg-rice

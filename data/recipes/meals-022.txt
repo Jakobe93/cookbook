@@ -198,7 +198,7 @@ Eggs | 4 | D
 Jasmine rice | 1 1/2 cup | P
 Vegetable oil | 1/4 cup | S
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
-- Eggs | 4 | Fry the eggs in hot oil until the edges are crisp and lacy and the whites and yolk are set. Set aside.
+- Eggs | 4 | Fry the eggs in hot oil until the edges are crisp and lacy and the whites are set but the yolk is still soft. Set aside. For young kids, pregnancy or older adults, cook until the yolk is firm.
 - Pork | 6 | Pound the garlic and chilies. Fry them with the shallots in 1 tbsp oil, then add the pork and cook until browned. Make sure no pink is left in the meat (71°C).
 - Sauce | 1 | Add the sauces and sugar, then toss in the basil until wilted. Serve over rice with a fried egg.
 
@@ -414,7 +414,7 @@ Butter | 3 tbsp | D
 Shallot | 1 | V
 Garlic | 2 cloves | V
 Mushrooms | 150 g | V
-Extra beef broth | 3 tbsp | P
+Brandy or cognac (or extra beef broth) | 1/4 cup | P
 Beef broth | 1/2 cup | P
 Dijon mustard | 1 tbsp | P
 Worcestershire sauce, gluten-free | 1 tbsp | P
@@ -423,7 +423,7 @@ Fresh chives | 1 tbsp | V
 Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
 - Sear | 6 | Pound the steaks to 1.5 cm thick, season and sear in the oil and 1 tbsp butter over high heat, 1 to 2 minutes a side, to {red:5}. Set aside; it finishes in the sauce.
-- Sauce | 3 | Add the rest of the butter, shallot, garlic and mushrooms. Cook until the mushrooms brown, then add the extra broth and scrape up the browned bits.
+- Sauce | 3 | Add the rest of the butter, shallot, garlic and mushrooms. Cook until the mushrooms brown, then add the cognac, bring to a boil and cook 1 to 2 minutes until reduced by half, scraping up the browned bits.
 - Finish | 4 | Add the broth, mustard, Worcestershire and cream and simmer until thick. Return the steaks and juices for a minute to warm through ({redfinal}), and top with chives.
 
 # lobster-thermidor | 4 | Hard

@@ -94,7 +94,7 @@ fix Pork stir-fried until no pink is left (71°C), Health Canada's temperature f
 src RecipeTin Eats | https://www.recipetineats.com/taiwanese-three-cup-chicken/
 src The Woks of Life | https://thewoksoflife.com/2019/03/three-cup-chicken-san-bei-ji/
 ok  Follows RecipeTin Eats (serves 4: 600 g thigh, 6 ginger slices, 1 1/2 tbsp garlic, 2 dried chilies, 2 tbsp light and 2 tsp dark soy, 2 tsp sugar, 1 1/2 tbsp sesame oil, 1 cup Thai basil; simmered about 5 minutes to a thin syrup). The Woks of Life uses bone-in wings with 1 tbsp sesame oil, 1 1/2 tbsp light soy, 2 tsp sugar, 1/4 cup each water and Shaoxing wine, covered 15-20 minutes then reduced
-ok  Rice wine left out: we use 1/4 cup low-sodium chicken stock, the alcohol-free swap RecipeTin Eats gives itself
+ok  RecipeTin Eats uses 2 tbsp Chinese cooking wine or Taiwanese rice wine (or chicken stock; for non-alcoholic, 1/4 cup low-sodium stock); ours matches, with the stock swap listed
 fix Chicken cooked to 74°C, Health Canada's temperature for poultry, as neither source gives one; rice amount is mine (RecipeTin Eats serves it over white rice)
 
 # lu-rou-fan-taiwanese-braised-pork-rice
@@ -235,7 +235,7 @@ ok  Both sources make aioli with a raw egg yolk (Pizarro: 1 yolk, 1 garlic clove
 src The Mediterranean Dish | https://www.themediterraneandish.com/strapatsada-greek-tomato-feta-scrambled-eggs/
 src Caroline's Cooking | https://www.carolinescooking.com/greek-eggs-with-tomato-strapatsada/
 ok  Follows The Mediterranean Dish (serves 2: 5 eggs, 1/2 tsp salt, 1/4 tsp pepper, 2 tbsp olive oil, 1 cup cherry tomatoes cooked 5 minutes over medium, 1 garlic clove, 2 tbsp each tomato paste and water, 1/2 cup feta, 1 tbsp parsley, crusty bread); Caroline's Cooking uses 1 grated tomato, garlic and oregano cooked 3-5 minutes in 1 tbsp oil for 2 eggs, then the eggs over medium-low, topped with 3 tbsp feta
-fix Both sources stop at soft, just-set curds; we cook the eggs until no runny egg is left (74°C), Health Canada's guidance for egg dishes
+ok  Both sources stop at soft, just-set curds (The Mediterranean Dish: "cooking slowly until the eggs are just set and form soft, pillowy curds"); ours matches, with an egg safety note
 
 # tiganites-greek-pancakes-with-honey-and-walnuts
 src My Greek Dish | https://www.mygreekdish.com/?p=3260
@@ -381,7 +381,7 @@ src Feel Good Foodie | https://feelgoodfoodie.net/wprm_print/eggs-sweet-potato-b
 src The Roasted Root | https://www.theroastedroot.net/ultimate-healthy-breakfast-bowls
 ok  Feel Good Foodie, per bowl: 1 egg, 1 tbsp oil, 1 small diced sweet potato pan-cooked 15-20 minutes, 1 garlic clove, 3 cups kale wilted about 2 minutes, 1/8 tsp pepper flakes, 1/4 avocado, 1/2 tsp each salt and pepper; keeps 2-3 days; we double it for 2, use two eggs a bowl and halve the black pepper
 ok  The Roasted Root: diced sweet potato pan-cooked 15-20 minutes until crisp and tender, greens wilted about 2 minutes, 6 eggs for 2-3 bowls (2-3 eggs each), so two eggs a bowl fits
-fix Feel Good Foodie soft-boils the egg (5 minutes off the boil); we leave it 12 minutes so the yolk is fully firm, as Health Canada advises
+ok  Feel Good Foodie soft-boils the egg (5 minutes off the boil); ours matches, with a yolk safety note
 
 # tortilla-egg-wraps-with-mushrooms-and-olives
 src Bowl of Delicious | https://www.bowlofdelicious.com/tortilla-egg-wraps/

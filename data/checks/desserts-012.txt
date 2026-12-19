@@ -276,7 +276,7 @@ src Smitten Kitchen | https://smittenkitchen.com/2020/12/vanilla-custard-slices/
 src SBS Food | https://www.sbs.com.au/food/recipe/vanilla-slice/six7czj89
 ok  Pastry, custard and chill follow Smitten Kitchen (2 sheets baked weighted 18-20 minutes plus 5-10 uncovered at 190°C, 3/4 cup sugar, 6 tbsp cornstarch, 2 eggs, 2 cups milk, 3/4 cup cream, 3 tbsp butter, chill at least 4 hours, 8x8 inch pan)
 ok  SBS uses 500 ml milk, 300 ml cream, 3 yolks and custard powder, baked at 200°C for 25-30 minutes, chilled about 3 hours and says it keeps 2 days; same method, so I kept the Smitten amounts and 2 days
-fix Custard is cooked to a bubbling simmer and at least 74°C, Health Canada's temperature for egg dishes, since neither source gives one
+ok  Smitten Kitchen cooks the custard to a bubbling simmer until thick with no temperature; ours matches, with an egg safety note
 
 # caneles-de-bordeaux
 src Tasting Table | https://www.tastingtable.com/858727/canneles-de-bordeaux-recipe/

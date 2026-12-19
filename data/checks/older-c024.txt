@@ -99,8 +99,9 @@ fix Red wine vinegar 1 tbsp -> 2 tbsp: both sources use 2 tbsp of acid for the s
 # turkey-gravy
 src Once Upon a Chef | https://onceuponachef.com/recipes/homemade-turkey-gravy.html
 src Well Plated | https://www.wellplated.com/turkey-gravy-recipe/
-ok  Once Upon a Chef makes about 3 cups (9 servings of 1/3 cup) from 1/4 cup flour and 2 1/2 cups drippings and broth, 5 min simmer; Well Plated 1/4 cup flour to 2 cups liquid for 6 servings, 4 to 5 min simmer. Ours has the same 8 min simmer and no alcohol (both sources add brandy or cognac as an option, which we leave out).
+ok  Once Upon a Chef makes about 3 cups (9 servings of 1/3 cup) from 1/4 cup flour and 2 1/2 cups drippings and broth, 5 min simmer; Well Plated 1/4 cup flour to 2 cups liquid for 6 servings, 4 to 5 min simmer. Ours has the same 8 min simmer and, like Once Upon a Chef, whisks in 1 tbsp cognac or brandy with the drippings, with a broth and lemon swap listed
 fix All-purpose flour 1/4 cup -> 1/3 cup: ours has 3 cups hot broth plus drippings (over 3 cups liquid) for 1/4 cup flour, thinner than the sources (1/4 cup flour per 2 to 2 1/2 cups); 1/3 cup gives the same thickness, and the roux is still browned
+
 # twice-baked-potatoes
 src Budget Bytes | https://www.budgetbytes.com/twice-baked-potatoes-2/
 src Cooking Classy | https://www.cookingclassy.com/twice-baked-potatoes/

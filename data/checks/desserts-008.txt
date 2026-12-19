@@ -203,7 +203,7 @@ ok  Brooklyn Farm Girl uses the same water and oats, soaked 20 minutes as we do,
 src Spanish Sabores | https://spanishsabores.com/tarta-de-santiago-recipe-spanish-almond-cake/
 src Food52 | https://food52.com/recipes/22940-tarta-de-santiago-almond-cake
 ok  Amounts and method follow Spanish Sabores (2 cups blanched almonds ground, 1 1/4 cups sugar, 5 whole eggs beaten with the sugar, zest of half a lemon, 1 tsp cinnamon; buttered 25 cm springform at 175°C for 30-40 minutes, cooled in the pan, stencilled cross); Food52 keeps the same roughly equal weights of almonds and sugar (125 g each with 3 eggs, separated) in an 18 cm tin at 175°C for 30-35 minutes
-ok  Spanish Sabores adds 1 tbsp orujo or another liquor, or an extract; we left the alcohol out and used 1 tsp vanilla, since the cake works without it (Food52 uses none)
+ok  Spanish Sabores adds 1 tbsp orujo (or vodka, Cointreau, amaretto, grappa, or vanilla or almond extract) after the lemon zest; ours matches, with a vanilla extract swap listed (Food52 uses none)
 
 # torta-caprese-chocolate-almond-cake
 src America's Test Kitchen | https://www.americastestkitchen.com/recipes/11241-torta-caprese/print
@@ -349,7 +349,7 @@ src Recipes from Italy | https://www.recipesfromitaly.com/torta-della-nonna-gran
 src Food52 | https://food52.com/recipes/42032-torta-della-nonna
 ok  Follows Recipes from Italy (250 g flour, 100 g sugar, 120 g butter, 1 egg and 1 yolk, 1/2 tsp baking powder, lemon zest; cream of 4 yolks, 100 g sugar, 40 g flour, 500 ml milk; 80 g pine nuts; 22 cm pan; 170°C for 45 minutes)
 ok  Food52 makes a larger tart in the same 2:1 lidded way (400 g flour, 1 litre milk, 8 yolks, 120 g pine nuts) at 180°C for 45-50 minutes; we bake at 175°C, between the two
-fix Pastry cream is cooked until it bubbles, then 1 minute more, so the yolks are well past 74°C; Recipes from Italy only says to cook until thick
+ok  Recipes from Italy cooks the pastry cream until thick; ours matches, with an egg safety note
 
 # jam-crostata-crostata-di-marmellata
 src Tara's Multicultural Table | https://tarasmulticulturaltable.com/crostata-di-marmellata-italian-jam-tart/

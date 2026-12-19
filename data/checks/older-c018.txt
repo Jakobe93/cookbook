@@ -3,7 +3,8 @@
 src The Cookie Rookie | https://thecookierookie.com/steak-and-eggs
 src Wholesome Yum | https://www.wholesomeyum.com/steak-and-eggs/
 ok  Cookie Rookie uses 1 1/2 lb steak, 3 tbsp butter and 1 tbsp oil for 3 (1/2 lb steak and 2 eggs each), sear 3-5 min a side; Wholesome Yum 8 oz sirloin and 4 eggs for 2, sear 60-90 sec a side. Ours (300 g steak, 4 eggs, 1 tbsp butter, 3-4 min a side) agrees.
-fix Eggs: cook until whites and yolks are firm (covered, 3 -> 4 min); both sources leave the yolks runny, which our no-undercooked-egg rule does not allow
+ok  Cookie Rookie covers the eggs and cooks them 2-3 minutes "to your liking" and Wholesome Yum leaves the yolks runny; ours matches, with a yolk safety note
+
 # steak-and-sweet-potato-prep-boxes
 src Iowa Girl Eats | https://iowagirleats.com/steak-and-sweet-potato-bowls-with-avocado-cilantro-drizzle/
 src Jar of Lemons | https://www.jaroflemons.com/steak-potatoes-meal-prep-bowls/
@@ -13,7 +14,8 @@ fix Steak: "to medium" -> "to 63°C (145°F)": Iowa Girl Eats gives 145°F for m
 src Dinner at the Zoo | https://www.dinneratthezoo.com/steak-diane/
 src The Recipe Critic | https://therecipecritic.com/steak-diane/
 ok  Dinner at the Zoo (serves 4) uses 1 1/2 lb tenderloin, 1/2 cup broth, 1/4 cup cream, 2 tsp each Dijon and Worcestershire, 8 oz mushrooms; Recipe Critic 4 x 4 oz steaks, 1 cup broth, 3/4 cup cream. Ours (700 g, 1/2 cup broth, 1/3 cup cream, 150 g mushrooms) is within range.
-fix Brandy or cognac 3 tbsp -> extra beef broth 3 tbsp, no flaming: both sources use cognac but say broth can replace it; our rules allow no alcohol
+ok  Dinner at the Zoo pours 1/4 cup cognac into the pan and reduces it by half in 1 to 2 minutes, with no flambé; ours matches, with an extra beef broth swap listed (both sources say broth can replace it)
+
 # steak-fajita-bowls-no-rice
 src The Almond Eater | https://thealmondeater.com/steak-fajita-bowls/
 src Real Simple Good | https://realsimplegood.com/steak-fajita-bowls/
@@ -96,7 +98,8 @@ ok  Oh My Veggies (4 wraps) uses 1 large sweet potato, 15 oz beans, 425°F roast
 src Well Plated | https://www.wellplated.com/sweet-potato-hash/
 src Paleo Running Momma | https://www.paleorunningmomma.com/paleo-sweet-potato-sausage-breakfast-hash/
 ok  Well Plated (serves 4) uses 1 lb sweet potatoes (2 medium), 8 oz sausage, 2 peppers, 4 eggs, sausage cooked through 6-8 min; Paleo Running Momma browns sweet potato about 5 min covered, adds sausage and kale, then eggs in wells. Ours (2 sweet potatoes, 4 sausages, 2 cups kale, 4 eggs) agrees; sausage 71°C already stated.
-fix Eggs: cook until whites and yolks are firm (6 -> 9 minutes covered): both sources leave runny yolks, which the no-undercooked-egg rule does not allow
+ok  Both sources leave the yolks runny (Well Plated: lightly runny yolks, 10 to 15 minutes in the oven; Paleo Running Momma: eggs in wells); ours matches, cooking about 6 minutes covered, with a yolk safety note
+
 # sweet-potato-toast-with-almond-butter
 src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/sweet-potato-toast-with-almond-butter-banana-and-toasted-coconut-chips-3631070
 src Food.com | https://www.food.com/recipe/sweet-potato-toast-with-almond-butter-chia-banana-534019
@@ -133,7 +136,8 @@ src Just One Cookbook | https://justonecookbook.com/recipes/tamagoyaki-japanese-
 ok  No Recipes uses 4 eggs, 2 tsp sugar, 1/2 tsp light soy, medium-low heat, about 4 min; Just One Cookbook 3 eggs, 3 tbsp dashi (1 tbsp per egg), 2 tsp sugar, 1 tsp soy, 1 tsp mirin, medium heat. Ours (4 eggs, soy 1 tsp, medium-low) agrees on method.
 fix Sugar 1 tsp -> 2 tsp: both sources use 2 tsp for 3-4 eggs
 fix Mirin 1 tbsp removed and Dashi or water 3 tbsp -> 4 tbsp: mirin is not simmered in a sauce here, so no alcohol; 1 tbsp liquid per egg matches Just One Cookbook
-fix Roll step: finish the last roll until no runny egg is left (74°C (165°F)): both sources roll while the top is still wet, but our egg rule needs it set
+ok  Both sources roll each layer while the top is still wet; ours matches, with an egg safety note
+
 # tandoori-chicken-naan-wraps
 src Moribyan | https://moribyan.com/tandoori-chicken-naan-wraps
 src Leite's Culinaria | https://leitesculinaria.com/print/tandoori-chicken-wraps
@@ -186,4 +190,4 @@ fix Teriyaki sauce: add Water 1/3 cup and Cornstarch 1 tsp -> 1 tbsp: sources us
 src Grantourismo | https://grantourismotravels.com/thai-pad-kra-pao-recipe/
 src Hungry in Thailand | https://hungryinthailand.com/wprm_print/pad-kra-pao-recipe-authentic-thai-basil-pork
 ok  Grantourismo (serves 2) uses 300 g pork, 5 garlic, 6 chillies, 1 tbsp each oyster and soy sauce, 2 tsp fish sauce; Hungry in Thailand (serves 2) 12 oz pork, 4 garlic, 4 chilies, 2 tbsp each soy and oyster sauce, 1/2 tbsp fish sauce, 1 1/2 tbsp sugar. Ours (500 g pork, 6 garlic, 4 chilies, 2 tbsp oyster sauce, 1 tbsp each tamari and fish sauce, 2 tsp sugar) agrees; pork 71°C already stated.
-fix Eggs: fry until whites and yolks are set: both sources leave soft yolks, which the no-undercooked-egg rule does not allow
+ok  Grantourismo says to fry the eggs to your liking, "we like our yolks soft", and Hungry in Thailand leaves the yolks soft too; ours matches, with a yolk safety note

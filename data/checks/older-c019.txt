@@ -93,7 +93,7 @@ ok  Well Plated (serves 4) uses a 28 oz can of crushed tomatoes, 3-4 cups broth,
 src The Kitchn | https://www.thekitchn.com/tonkotsu-ramen-recipe-23636995
 src Sous Chef | https://www.souschef.co.uk/blogs/recipes/recipe-tonkotsu-ramen/
 ok  The Kitchn (serves 4) uses 6 cups pork stock, 450 g pork shoulder, 4 eggs boiled 8 min, 4 portions of noodles; Sous Chef (serves 4) 1.2 l stock, 450 g pork belly, 4 soft-boiled eggs, 360 g noodles, 4 spring onions. Ours is a quick style (2 l of chicken broth and soy milk, 300 g ground pork plus 300 g sliced pork, 4 noodle portions) with similar toppings.
-fix Jammy eggs 6 1/2 min -> "Soy eggs" boiled 10 min until the yolks are set: our rules allow no undercooked eggs, the sources' soft-boiled eggs are not safe for us
+ok  The Kitchn boils its eggs 8 minutes and Sous Chef soft-boils them; ours boils the eggs 6 1/2 minutes for jammy yolks, with a yolk safety note
 fix Sliced pork now seared until caramelised and cooked through (71°C): the step had no pork temperature
 
 # tourtiere

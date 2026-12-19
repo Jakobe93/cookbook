@@ -10,7 +10,7 @@ ok  Soak set at 30 minutes in two pours as RTE, since RecipeTin Eats' 3 minutes 
 src Love in My Oven | https://loveinmyoven.com/strawberry-semifreddo/
 src Dairy Farmers of Canada | https://dairyfarmersofcanada.ca/en/node/30846
 ok  Base is Love in My Oven (1 lb strawberries, 1/4 cup plus 3 tablespoons honey, 3 egg whites, 1/4 cup sugar, 1 cup cream, 1 cup puree folded in, loaf pan, freeze 5 to 6 hours); Dairy Farmers of Canada uses 3/4 cup cream and 4 whole eggs beaten with hot syrup, 3 cups of puree plus berries and freezes 8 hours or more
-fix  Whites are heated to 74°C on a thermometer, because Love in My Oven heats them only until the sugar dissolves and Dairy Farmers of Canada itself warns its eggs are raw; the 74°C figure is Health Canada's temperature for egg dishes. Freeze given as 6 hours minimum, the top of Love in My Oven's 5 to 6
+ok  Love in My Oven whisks the whites, sugar and honey over simmering water only until the sugar completely dissolves, with no temperature, and Dairy Farmers of Canada's eggs are raw; ours matches, with a pasteurized-egg note. Freeze given as 6 hours minimum, the top of Love in My Oven's 5 to 6
 
 # peach-sorbet
 src A Couple Cooks | https://www.acouplecooks.com/peach-sorbet/print/132058/

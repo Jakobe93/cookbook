@@ -345,7 +345,7 @@ fix Leite's Culinaria needs no chill, but Pardon Your French chills the dough 1 
 src Little Sunny Kitchen | https://littlesunnykitchen.com/german-stollen-recipe/
 src King Arthur Baking | https://www.kingarthurbaking.com/recipes/christmas-stollen-recipe
 ok  Little Sunny Kitchen (base, one loaf of 12 slices): 2 cups flour, 1 1/4 tsp yeast, 1/2 cup warm milk, 1/4 cup sugar, 6 tbsp butter plus 2 tbsp to brush, 1 egg, 113 g marzipan, fruit soaked at least 2 hours, baked at 180°C (350°F) for 35 to 40 minutes to 88°C (190°F). King Arthur makes three loaves with 420 g flour, 3/4 cup water, 113 g butter, 1 egg, 191 g almond paste and 3 cups fruit, baked at 350°F for 30 to 35 minutes to 190°F; per loaf its ratios are close to ours.
-fix Both sources soak the fruit in rum or juice; we use orange juice only (no alcohol). Little Sunny Kitchen says it keeps about a week without the alcohol, so keeps 7 and freezes 3 months, matching King Arthur's freezer advice.
+ok  Little Sunny Kitchen soaks the fruit and nuts in 1/4 cup rum (or orange or apple juice) for at least 2 hours; ours matches, with an orange juice swap listed. Keeps 7 and freezes 3 months, matching King Arthur's freezer advice
 
 # brunsviger-danish-brown-sugar-cake
 src Scandi Kitchen | https://www.scandikitchen.co.uk/brunsviger-cake-brunswick-bun/

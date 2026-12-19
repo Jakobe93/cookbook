@@ -75,7 +75,7 @@ Furikake | 1 tbsp | P
 Green onions | 1 | V
 Vegetable oil | 1 tbsp | S
 - Mix | | Beat the eggs with the dashi, soy sauce and sugar without making them foamy.
-- Roll | 8 | Oil a small pan over medium-low. Pour in a thin layer, and when almost set, roll it to one end. Oil the pan, add another layer, lift the roll so egg flows under, and roll again. Repeat, then cook the finished roll a minute more on each side until no runny egg is left (74°C (165°F)).
+- Roll | 8 | Oil a small pan over medium-low. Pour in a thin layer, and when almost set, roll it to one end. Oil the pan, add another layer, lift the roll so egg flows under, and roll again. Repeat until the egg is used up. For young kids, pregnancy or older adults, cook until the eggs are fully set.
 - Rest | 2 | Rest the roll, then slice. Serve over rice with furikake and green onions.
 
 # korean-egg-bread-gyeran-ppang | 6 | Easy
@@ -474,7 +474,7 @@ Cherry tomatoes | 150 g | V
 Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
 - Steak | 8 | Season the steak and sear in the oil over high heat, 3 to 4 minutes a side, to {red}, basting with the butter and smashed garlic at the end. Rest.
-- Eggs | 4 | Fry the eggs in the same pan, covered, until the whites and yolks are firm. Blister the tomatoes alongside.
+- Eggs | 3 | Fry the eggs in the same pan, covered, 2 to 3 minutes, until the whites are set and the yolks still runny. Blister the tomatoes alongside. For young kids, pregnancy or older adults, cook until the yolk is firm.
 - Serve | | Slice the steak and serve with the eggs and tomatoes.
 
 # keto-breakfast-casserole | 8 | Easy

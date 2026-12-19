@@ -39,7 +39,7 @@ ok  Follows America's Test Kitchen (1 head iceberg, 2 tbsp oyster sauce, 2 tsp s
 src Omnivore's Cookbook | https://omnivorescookbook.com/stir-fried-water-spinach/
 src Saveur | https://www.saveur.com/stir-fried-water-spinach-with-garlic-and-chiles-recipe
 ok  Follows Omnivore's Cookbook's garlic version scaled up a third for 4 (its recipe: 10 oz trimmed water spinach for 2 to 4, 1 to 2 tbsp oil, 2 to 3 dried chilies, 6 garlic cloves added half at the start and half at the end, 1/4 tsp salt, stems 1 minute before the leaves); Saveur cooks 1 bunch for 4 with 4 garlic cloves, 2 Thai chilies, soy sauce and vinegar, covered 3 to 4 minutes until just wilted
-ok  Omnivore's Cookbook uses 2 tbsp Shaoxing wine or stock; we use vegetable stock, which the source gives as the swap, so there is no alcohol
+ok  Omnivore's Cookbook uses 2 tbsp Shaoxing wine or stock (3 tbsp scaled up a third for 4); ours matches, with a vegetable stock swap listed
 
 # do-chua-vietnamese-pickled-carrots-and-daikon
 src America's Test Kitchen | https://www.americastestkitchen.com/recipes/12582-daikon-carrot-pickle-do-chua

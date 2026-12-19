@@ -159,7 +159,7 @@ src Delicious magazine | https://www.deliciousmagazine.co.uk/recipes/old-fashion
 src Tesco Real Food | https://www.tesco.com/recipes/en-GB/recipe/christmas-pudding
 ok  Delicious: for an 800 ml bowl about 2 eggs, 50 g flour, 25 g breadcrumbs, 100 g sugar, 300 g dried fruit and nuts, 1 grated apple, steamed 5-5 1/2 h until a skewer comes out clean, then 1-2 h more to reheat. Tesco: 1.2 L basin, 2 eggs, 50 g flour, 110 g breadcrumbs, 225 g sugar, about 500 g fruit, 1 apple, steamed 8 h on low, 2 h to reheat. Ours (2 eggs, 3/4 cup flour, 1 cup breadcrumbs, 3/4 cup dark sugar, about 375 g fruit and peel, 1 apple, 1.5 L basin) has the same egg count and fruit-to-batter feel.
 fix Steam 240 min -> 360 min, add "until a skewer in the centre comes out clean", re-steam 1 hour -> 2 hours: both sources steam 5 to 8 hours even for smaller 800 ml to 1.2 L basins, so 4 hours is short for our 1.5 L basin with eggs
-fix Orange juice or brandy -> Orange juice (ingredient and Soak step); Brandy or custard sauce -> Custard sauce (ingredient and Serve step): no alcohol allowed; Delicious and Tesco use brandy and Guinness, which we leave out
+ok  Delicious soaks the fruit in brandy and serves the pudding with warmed brandy set alight; ours matches, with orange juice and custard sauce swaps listed. Guinness is not in our recipe
 
 # sticky-rice-pudding-with-coconut
 src Woman & Home | https://womanandhome.com/recipes/coconut-and-sticky-rice-pudding
@@ -171,12 +171,12 @@ ok  Ours (1 cup rice, 3 cups water, 400 ml coconut milk, 1/2 cup sugar, pandan o
 src Once Upon a Chef | https://www.onceuponachef.com/recipes/sticky-toffee-pudding.html
 src Delicious magazine | https://www.deliciousmagazine.co.uk/recipes/the-best-sticky-toffee-pudding/
 ok  Once Upon a Chef: 1 1/2 cups dates, 1 cup water, 1 2/3 cups flour, 1 1/2 tsp baking powder + 1 tsp baking soda, 1/2 cup butter, 3/4 cup sugar, 2 eggs, 9-inch pan, 175°C (350°F) for 30-35 min; sauce 1/2 cup butter, 1 1/3 cups sugar, 3/4 cup cream, simmer 2 min. Delicious: 160 g dates, 90 g butter, 150 g sugar, 2 eggs, 175 g flour, 170°C for 50 min, sauce 225 g sugar, 100 g butter, 275 ml cream, serves 8.
-ok  Ours (1 1/2 cups dates, 1 cup boiling water, 1 tsp soda, 1 1/4 cups flour, 1/4 cup butter, 3/4 cup sugar, 2 eggs, 175°C, 35 min, sauce 1/2 cup butter + 1 cup sugar + 1 cup cream) agrees; butter in the cake is lower than both but the date purée keeps it moist. No alcohol (sources' whisky and brandy are left out).
+ok  Ours (1 1/2 cups dates, 1 cup boiling water, 1 tsp soda, 1 1/4 cups flour, 1/4 cup butter, 3/4 cup sugar, 2 eggs, 175°C, 35 min, sauce 1/2 cup butter + 1 cup sugar + 1 cup cream) agrees; butter in the cake is lower than both but the date purée keeps it moist. Once Upon a Chef puts 1/4 cup whisky in the sauce; ours matches, with an apple juice swap listed
 
 # strawberries-romanoff
 src Natasha's Kitchen | https://natashaskitchen.com/strawberries-romanoff-recipe/
 src Not Quite Nigella | https://www.notquitenigella.com/2018/09/22/strawberries-romanoff-recipe/print/
-ok  Natasha's Kitchen: 680 g strawberries, 4 tbsp sugar, 2 tbsp Grand Marnier, 1 cup cream, 1/4 cup powdered sugar, 1/4 cup sour cream, macerate 1-2 h, serves 6. Not Quite Nigella: 250 g strawberries, 4 tbsp sugar, 4 tbsp Grand Marnier, 1 cup cream, 1/3 cup sour cream, 1/4 cup icing sugar, soak 1 h. Both use liqueur; ours keeps orange juice and zest as the alcohol-free stand-in.
+ok  Natasha's Kitchen: 680 g strawberries, 4 tbsp sugar, 2 tbsp Grand Marnier, 1 cup cream, 1/4 cup powdered sugar, 1/4 cup sour cream, macerate 1-2 h, serves 6. Not Quite Nigella: 250 g strawberries, 4 tbsp sugar, 4 tbsp Grand Marnier, 1 cup cream, 1/3 cup sour cream, 1/4 cup icing sugar, soak 1 h. Both use liqueur; ours uses 2 tbsp Grand Marnier as Natasha's does, with an orange juice swap listed (the zest stays)
 fix Icing sugar 2 tbsp -> 1/4 cup and Sugar 2 tbsp -> 3 tbsp: both sources use 1/4 cup powdered sugar for 1 cup of cream and 4 tbsp sugar for the berries, so ours was about half as sweet
 
 # strawberry-frozen-yogurt

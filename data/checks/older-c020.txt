@@ -3,7 +3,8 @@
 src The Mediterranean Dish | https://www.themediterraneandish.com/cilbir-turkish-poached-eggs
 src Cafe Delites | https://cafedelites.com/turkish-eggs-cilbir/
 ok  Mediterranean Dish (serves 2) uses 2 eggs, 1 cup Greek yogurt, 1 to 2 cloves garlic, 3 tbsp oil or butter, 2 tsp Aleppo pepper, 1 to 2 tbsp vinegar in the water; Cafe Delites (serves 1) uses 2 eggs, 1/2 cup yogurt, 1 clove garlic, 3 1/2 tbsp butter, 2 tbsp vinegar. Ours (4 eggs, 1 cup yogurt, 3 tbsp butter, 1 tbsp vinegar for 2) agrees.
-fix Poach step 3 min -> 5 min until whites and yolks are fully set (74°C (165°F)): both sources leave the yolk runny after 2 to 4 min, but our rule is no undercooked eggs
+ok  The Mediterranean Dish poaches each egg about 2 to 3 minutes for firm whites around a runny yolk and Cafe Delites leaves the yolk runny too; ours matches, poaching about 3 minutes, with a yolk safety note
+
 # turmeric-chicken-with-coconut-rice
 src Budget Bytes | https://www.budgetbytes.com/turmeric-chicken/
 src Patient.info | https://patient.info/recipes/high-protein-recipes/spiced-coconut-chicken-and-rice
@@ -22,7 +23,8 @@ ok  Just One Cookbook (serves 2) uses 2 1/3 cups dashi, 1 1/2 tbsp soy, 1 tbsp m
 src Budget Bytes | https://www.budgetbytes.com/quick-ramen-bowl/
 src Japanese Cooking 101 | https://japanesecooking101.com/wprm_print/instant-ramen-with-bok-choy-and-egg
 ok  Budget Bytes (1 to 2 servings) uses 1 pack ramen, 1 egg, a handful of spinach, 1 green onion, noodles boiled about 3 minutes; Japanese Cooking 101 (1 serving) uses 1 pack, 1 head bok choy, 1 egg, 1 green onion, 1 tsp sesame oil, package time of 3 minutes. Ours (1 pack, 1 egg, 1 cup greens, 1 green onion, 1/2 tsp sesame oil, noodles 3 minutes) agrees.
-fix Egg step 6 1/2 min -> 10 min until white and yolk are fully set: both sources leave the yolk runny, but our rule is no undercooked eggs
+ok  Budget Bytes lets the egg sit about 6 minutes until the white is set and the yolk is still runny (or a 6-minute soft-boiled egg) and Japanese Cooking 101 leaves it runny too; ours boils the egg 6 1/2 minutes for a jammy yolk, with a yolk safety note
+
 # upma
 src Veg Recipes of India | https://www.vegrecipesofindia.com/upma-savoury-south-indian-breakfast-recipe-made-with-semolina/
 src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/vegetable-upma-17149684

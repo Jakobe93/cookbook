@@ -358,7 +358,7 @@ ok  Pinch of Yum makes its 6-8 tacos from one can of blended beans with salsa an
 # sweet-and-sour-tofu
 src Omnivore's Cookbook | https://omnivorescookbook.com/sweet-and-sour-tofu
 src The Hidden Veggies | https://thehiddenveggies.com/sweet-and-sour-tofu/
-ok  Omnivore's Cookbook is the base for 4: 450 g extra-firm tofu salted 15-20 minutes, 1 Tbsp oil and 4 Tbsp cornstarch to coat, seared in 1/4 cup oil 4-5 then 3-4 minutes; sauce of 2 Tbsp each ketchup, rice vinegar, soy sauce and water, 3 Tbsp brown sugar and 1/2 Tbsp cornstarch; 2 garlic, 2 tsp ginger, half a small onion and 1 pepper stirred in for about 30 seconds; served over rice. Its 2 Tbsp Shaoxing wine is left out (pineapple juice takes its place), since the sauce works without it
+ok  Omnivore's Cookbook is the base for 4: 450 g extra-firm tofu salted 15-20 minutes, 1 Tbsp oil and 4 Tbsp cornstarch to coat, seared in 1/4 cup oil 4-5 then 3-4 minutes; sauce of 2 Tbsp each ketchup, rice vinegar, soy sauce and water, 3 Tbsp brown sugar, 1/2 Tbsp cornstarch and 2 Tbsp Shaoxing wine; 2 garlic, 2 tsp ginger, half a small onion and 1 pepper stirred in for about 30 seconds; served over rice. Ours matches, with pineapple juice listed as the wine swap
 ok  The Hidden Veggies (8 servings) makes a similar ketchup, vinegar, brown sugar and soy sauce with pineapple juice and adds 1 1/2 cups pineapple to the stir-fry, so I added 1 cup pineapple for 4; it serves over rice (2 cups dry for 8, so 1 1/2 cups for 4 is in line)
 
 # baked-feta-pasta

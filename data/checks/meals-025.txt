@@ -351,7 +351,7 @@ ok  Follows Sprinkles and Sprouts (12 oz pasta, 1/3 cup salted butter, 10 sliced
 src The Woks of Life | https://thewoksoflife.com/stir-fried-tomato-and-egg/
 src Red House Spice | https://redhousespice.com/tomato-egg-stir-fry/
 ok  Follows The Woks of Life (500 g tomatoes, 1 scallion, 4 eggs, 3/4 tsp salt split, 1/4 tsp white pepper, 1/2 tsp sesame oil, 3 tbsp oil split, 2 tsp sugar, 1/4 cup water, covered 1 to 2 minutes; serves 2 with rice). Red House Spice uses the same 4 eggs and 1/4 cup water for 2 with 310 g tomatoes, garlic and only a pinch of sugar
-ok  The Woks of Life beats 1 tsp Shaoxing wine into the eggs; we leave it out, as Red House Spice makes the dish without it
+ok  The Woks of Life beats 1 tsp Shaoxing wine into the eggs and removes the scrambled eggs from the wok immediately, with no doneness wording; ours matches, with a vegetable broth swap listed (Red House Spice makes the dish without it)
 
 # oyakodon-japanese-chicken-and-egg-rice-bowl
 src Just One Cookbook | https://justonecookbook.com/oyakodon

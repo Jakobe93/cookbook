@@ -347,7 +347,8 @@ src My Baking Addiction | https://www.mybakingaddiction.com/homemade-vanilla-pud
 src King Arthur Baking | https://kingarthurbaking.com/recipes/simple-stovetop-vanilla-pudding-recipe
 src Savor the Best | https://savorthebest.com/homemade-vanilla-pudding/
 ok  Base is My Baking Addiction: 3 cups milk, 3 tbsp cornstarch, 3/4 cup sugar, 3 yolks, 1 tbsp butter, 1 tsp vanilla, tempered, serves 6, chilled several hours. Savor the Best matches the ratio (2 cups milk, 3 tbsp cornstarch, 1/2 cup sugar, 3 yolks, 10-12 minutes cooking, 2-4 hours chill).
-fix King Arthur uses 1/2 cup cornstarch for about 3 1/2 cups of liquid with 6 yolks and sweetened condensed milk, a much thicker and richer pudding, so I used the base amounts and checked a third source. Neither main source gives a temperature, so I added that the pudding must simmer (above 74°C) for the yolks.
+fix King Arthur uses 1/2 cup cornstarch for about 3 1/2 cups of liquid with 6 yolks and sweetened condensed milk, a much thicker and richer pudding, so I used the base amounts and checked a third source
+ok  Neither main source gives a temperature; the pudding simmers and coats a spoon as the sources say, with an egg safety note
 
 # pear-cobbler
 src Tasting Table | https://www.tastingtable.com/2296740/classic-pear-cobbler-recipe/
