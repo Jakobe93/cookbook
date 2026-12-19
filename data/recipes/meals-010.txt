@@ -119,7 +119,7 @@ Sriracha | 1 tsp | P
 Fresh cilantro | 1/4 cup | V
 Roasted peanuts | 1/4 cup | P
 Vegetable oil | 1 tbsp | S
-- Sauce | | Whisk the peanut butter, tamari, lime juice, vinegar, ginger, garlic, sriracha and warm water until smooth.
+- Sauce | | Whisk the peanut butter, tamari, lime juice, vinegar, ginger, garlic, sriracha and 3 tbsp warm water until smooth.
 - Chicken | 8 | Slice the chicken thinly and stir-fry in the oil until cooked. The chicken is done at 74°C, with no pink left.
 - Zoodles | 2 | Add the spiralized zucchini, sliced pepper and grated carrot and toss for a minute or two until just warm.
 - Toss | | Toss with the sauce and top with cilantro and peanuts.
@@ -623,9 +623,9 @@ Extra-firm tofu | 400 g | P
 Vegetable broth | 2 l | P
 Onion | 1 | V
 Fresh ginger | 1 | V
-Star anise | 3 | P
-Cinnamon stick | 1 | P
-Whole cloves | 3 | P
+Star anise | 4 | P
+Cinnamon stick | 2 | P
+Whole cloves | 4 | P
 Tamari | 3 tbsp | P
 Shiitake mushrooms | 150 g | V
 Flat rice noodles | 250 g | P
@@ -635,7 +635,7 @@ Limes | 2 | V
 Jalapeño | 1 | V
 Vegetable oil | 1 tbsp | S
 - Char | 6 | Char the halved onion and ginger in a dry pan. Toast the spices.
-- Broth | 25 | Simmer the broth with the onion, ginger, spices and tamari. Strain.
+- Broth | 30 | Simmer the broth with the onion, ginger, spices and tamari. Strain.
 - Tofu | 8 | Slice the tofu and pan-fry in the oil until golden. Slice the mushrooms and add to the broth for the last 5 minutes.
 - Serve | 5 | Cook the noodles and divide among bowls. Add tofu, ladle over the hot broth and serve with sprouts, herbs, lime and jalapeño.
 

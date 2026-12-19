@@ -1,0 +1,228 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# thai-beef-salad
+src RecipeTin Eats | https://www.recipetineats.com/thai-beef-salad/
+src Cafe Delites | https://cafedelites.com/thai-beef-salad/
+ok  RecipeTin Eats (serves 2) uses 200-250 g steak, 2 tbsp fish sauce, 3 tbsp lime juice, 2 1/4 tsp sugar, 2 min a side, 10 min rest; Cafe Delites (serves 4) 450 g steak, 4 tbsp fish sauce, 5 tbsp lime juice, 4 1/2 tsp sugar, 5 min rest. Ours (500 g steak, 3 tbsp fish sauce, 3 limes, 1 tbsp sugar, rest, slice thin) is within normal variation.
+ok  Both sources slice the rested steak thinly and toss it with the same salad (greens, cucumber, cherry tomatoes, red onion, mint, cilantro, peanuts) as ours. Ours cooks the steak to the {red} doneness token, which supplies the safe 63°C+ temperature (the sources stop at medium rare, so we keep ours).
+
+# thai-green-curry-with-vegetables
+src Rainbow Plant Life | https://rainbowplantlife.com/vegan-thai-green-curry
+src Skinnytaste | https://www.skinnytaste.com/tofu-green-curry-with-vegetables/
+ok  Rainbow Plant Life (serves 5) uses 400 g tofu, 4-5 tbsp store-bought paste, 600 ml coconut milk plus 240 ml broth, about 300 g vegetables, 6-8 min simmer; Skinnytaste (serves 4) 400 g tofu, 4-6 tbsp paste, 400 ml coconut milk, 4-6 min simmer. Ours (400 g tofu, 400 ml coconut milk, lots of vegetables, 10 min simmer) matches Skinnytaste on liquid.
+fix Curry paste 3 tbsp -> 4 tbsp: Skinnytaste uses 4-6 tbsp for 4 servings and Rainbow Plant Life 4-5 tbsp for 5, so 3 tbsp is under both
+
+# thai-peanut-chicken-wraps
+src Well Plated | https://www.wellplated.com/asian-chicken-wraps-thai-peanut-sauce/
+src Ambitious Kitchen | https://www.ambitiouskitchen.com/crunchy-rainbow-thai-peanut-chicken-wraps/
+ok  Well Plated (4 wraps) uses 450 g chicken, 1/3 cup peanut butter, 2 tbsp soy sauce, 2 tbsp honey, 1 tbsp sriracha, 1 tbsp lime juice; Ambitious Kitchen (serves 4) 450 g chicken, 1/3 cup peanut butter, 2 tbsp soy sauce, 1 tbsp honey, 2 tbsp warm water. Ours (400 g cooked chicken, 1/4 cup peanut butter, 2 tbsp soy sauce, 1 tbsp maple syrup, lime, sriracha, warm water) agrees.
+ok  Ours uses already-cooked chicken, so no cooking temperature is needed; both sources cook the chicken until fully done first.
+
+# thai-peanut-chicken-zoodles
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/peanut-chicken-zucchini-noodles
+src Le Creme de la Crumb | https://www.lecremedelacrumb.com/thai-peanut-chicken-zucchini-noodle-bowls
+ok  Sally's (serves 4) uses 1/2 cup peanut butter, 1/3 cup soy sauce, 2 tbsp rice vinegar, 2 tsp ginger, 680 g zucchini, zucchini cooked about 3 min; Le Creme de la Crumb (serves 4) 1/3 cup peanut butter, 4 tbsp soy sauce, 4 tbsp water, 2-3 zucchini, 4-6 min a side for chicken. Ours (1/3 cup peanut butter, 3 tbsp tamari, 1 tbsp vinegar, 4 zucchini, chicken to 74°C) agrees.
+fix Warm water (no amount) -> 3 tbsp warm water: Le Creme de la Crumb thins 1/3 cup peanut butter and 4 tbsp soy sauce with 4 tbsp water, ours gave no amount
+
+# thai-yellow-curry-chicken
+src Hot Thai Kitchen | https://hot-thai-kitchen.com/yellow-curry-chicken
+src Pinch of Yum | https://pinchofyum.com/thai-yellow-chicken-curry-with-potatoes
+ok  Hot Thai Kitchen (serves 3-4) uses 1 3/4 cups coconut milk, 5-6 tbsp paste, 300 g potatoes, 1-1 1/2 cups water, 1-2 tbsp fish sauce, 45-50 min simmer for bone-in thighs; Pinch of Yum (serves 6) 450 g chicken breast, 2-3 tbsp paste, 400 ml coconut cream, 1/2-1 cup water, 20-30 min simmer. Ours (600 g boneless thighs, 3 tbsp paste, 400 ml coconut milk, 1/2 cup water, 20 min, 74°C) agrees.
+fix Brown sugar 1 tsp -> 1 tbsp: Hot Thai Kitchen uses 1 1/2 tbsp for 3-4 servings and Pinch of Yum 1-2 tbsp for 6, so 1 tsp leaves the curry unbalanced
+
+# three-bean-vegan-chili
+src The Conscientious Eater | https://theconscientiouseater.com/vegan-three-bean-chili/
+src Tasting Table | https://www.tastingtable.com/cook/recipes/three-bean-chili-recipe-vegan
+ok  Conscientious Eater (serves 6) uses three 15 oz cans of beans, a 28 oz can of tomatoes plus 15 oz tomato sauce, 1 cup broth, 2 tbsp chili powder, 1 1/2 tsp cumin, 15 min simmer; Tasting Table (serves 10-12) 4 1/2 cups beans, 28 oz tomatoes, 8 cups water, 2 tsp cumin, 2 tsp smoked paprika, 1 1/2 cups corn. Ours (three 540 ml cans, 796 ml tomatoes, 500 ml broth, 2 tbsp chili powder, 2 tsp cumin, 1 tsp smoked paprika, corn, 30 min) agrees.
+
+# tofu-katsu-curry
+src Vegan Richa | https://www.veganricha.com/vegan-tofu-katsu-curry/
+src Cooking with Ayeh | https://cookingwithayeh.com/wprm_print/katsu-curry-with-crispy-tofu-katsu
+ok  Cooking with Ayeh (serves 5) uses 500 g tofu, 90 g curry roux in 3 cups water, 1/2 cup flour, 1/2 cup milk, 1 cup panko, 15 min then 5 min simmer; Vegan Richa (serves 4) 400 g tofu, 1 cup panko, 3-5 min a side. Ours (450 g tofu, 1/3 cup flour, 1/2 cup plant milk, 1 1/2 cups panko, 100 g roux) agrees apart from the two points below.
+fix Water 600 ml -> 750 ml: Ayeh uses 90 g roux in about 710 ml water (plus extra), ours packed 100 g roux into 600 ml, which is about 30% thicker
+fix Tofu step now says to press the tofu 15 minutes before cutting: both sources press the tofu first, ours only said "pressed" without a step
+
+# tofu-pho
+src Love and Lemons | https://www.loveandlemons.com/vegan-pho
+src Connoisseurus Veg | https://www.connoisseurusveg.com/wprm_print/easy-vegan-pho
+ok  Love and Lemons (serves 4) uses 8 cups water, 4 star anise, 4 cloves, 2 cinnamon sticks, 1/4 cup tamari, 8 oz noodles, 30 min simmer; Connoisseurus Veg (serves 4) 2 quarts stock, 8 star anise, 6 cloves, 2 cinnamon sticks, 2 tbsp soy sauce, 8 oz noodles, 30 min simmer. Ours matches on broth 2 l, tamari, 250 g noodles, 400 g tofu, 150 g shiitake.
+fix Star anise 3 -> 4, cinnamon stick 1 -> 2, cloves 3 -> 4: both sources use at least 4 star anise, 2 cinnamon sticks and 4 cloves for the same 2 l of broth
+fix Broth simmer 25 -> 30 minutes: both sources simmer the spiced broth 30 minutes
+
+# tofu-ricotta-stuffed-shells
+src Minimalist Baker | https://minimalistbaker.com/easy-vegan-stuffed-shells/
+src The Hidden Veggies | https://thehiddenveggies.com/stuffed-shells/
+ok  Minimalist Baker (serves 6) uses 170 g dry jumbo shells, 200 g tofu plus cashews, 5 oz spinach, about 2 1/2 cups marinara, 190°C (375°F); Hidden Veggies (serves 8) 450 g shells, 800 g tofu, 26 oz sauce, 177°C (350°F), 8 min shell boil. Ours (24 shells, 450 g tofu, 1/2 cup cashews, 700 ml marinara, 190°C) agrees on ratios and oven temperature.
+fix Bake 25 -> 40 minutes (25 covered, then 10-15 uncovered): Minimalist Baker bakes 35 minutes and Hidden Veggies 50 minutes, 25 minutes was too short to heat 24 cold-filled shells through
+
+# tofu-shakshuka
+src Connoisseurus Veg | https://www.connoisseurusveg.com/vegan-shakshuka/
+src Crowded Kitchen | https://www.crowdedkitchen.com/vegan-shakshuka
+ok  Connoisseurus Veg (serves 4) uses 800 g tomatoes, 2 peppers, 3 garlic cloves, 2 tsp cumin, 1 tbsp paprika, 2 tbsp oil, 10-15 min simmer; Crowded Kitchen (serves 4) 400 g tofu, 28 oz tomatoes, 1 pepper, 2 tsp paprika, 1 tsp cumin, 10 min simmer. Ours (450 g tofu, 796 ml tomatoes, 1 pepper, 3 cloves, 1 tsp cumin, 2 tbsp oil, 10 min) agrees.
+fix Smoked paprika 1 tsp -> 2 tsp: Crowded Kitchen uses 2 tsp and Connoisseurus Veg 1 tbsp for the same 28 oz of tomatoes
+
+# tofu-tikka-masala
+src Well Plated | https://www.wellplated.com/tofu-tikka-masala/
+src Rainbow Plant Life | https://rainbowplantlife.com/tofu-tikka-masala
+ok  Well Plated (serves 6) uses 700 g tofu, 28 oz crushed tomatoes plus 14 oz broth, 3 1/2 tsp garam masala, 1 1/2 tsp turmeric, 15 min simmer; Rainbow Plant Life (serves 6) 800 g tofu, 454 g tomatoes, 400 ml coconut milk, 1 tbsp garam masala. Ours (450 g tofu, 680 ml tomato purée, 1 cup coconut milk, 3 tsp garam masala, 2 tsp paprika, 1/2 tsp turmeric, 15 min) agrees per serving.
+
+# tofu-vegetable-fried-rice
+src Omnivore's Cookbook | https://omnivorescookbook.com/tofu-fried-rice/
+src Sneaky Veg | https://www.sneakyveg.com/vegetable-and-tofu-fried-rice/
+ok  Omnivore's Cookbook (serves 4) uses 3 cups cold day-old rice, 1 cup frozen vegetables, 3 tbsp soy sauce in total, 4 tbsp oil, 1 tsp sesame oil; Sneaky Veg (serves 4) 400 g tofu, about 500 g cooked rice, 1 tbsp soy sauce, 1 tbsp sesame oil. Ours (4 cups cooked rice, 400 g tofu, 1 1/2 cups peas and carrots, 3 tbsp soy sauce, 1 tsp sesame oil, 3 tbsp oil) agrees and stays vegan.
+
+# tom-kha-gai
+src The Woks of Life | https://thewoksoflife.com/tom-kha-gai-thai-coconut-chicken-soup/
+src Hot Thai Kitchen | https://hot-thai-kitchen.com/tom-ka-gai
+ok  Woks of Life (serves 4) uses 340 g chicken, 400 ml coconut milk with 3 cups stock, 3 tbsp fish sauce, 3 lime leaves, 3 tbsp lime juice, chicken 8 min; Hot Thai Kitchen (serves about 4) 450 g chicken, 1 1/2 cups coconut milk with 2 cups stock, 2 tbsp fish sauce, 1 tsp sugar, 5 lime leaves, 2 1/2 tbsp lime juice. Ours matches on chicken, mushrooms, fish sauce, sugar, lime leaves, 74°C.
+fix Coconut milk 2 cans (800 ml) -> 1 can (400 ml) and chicken broth 500 ml -> 750 ml: both sources use only 355-400 ml coconut milk, ours had twice that against too little broth, and total liquid now matches Woks of Life (1.15 l)
+
+# tom-yum-soup
+src RecipeTin Eats | https://www.recipetineats.com/tom-yum-soup-thai/
+src Hot Thai Kitchen | https://hot-thai-kitchen.com/tom-yum-goong
+ok  RecipeTin Eats (serves 2) uses 300 g shrimp, 875 ml liquid, 3 tbsp fish sauce, 3 tbsp lime juice, 5 lime leaves, 1.5 tbsp chili paste for the creamy version; Hot Thai Kitchen (serves 4) 4 cups stock, 12-15 shrimp, 3 tbsp fish sauce, 1/2 cup lime juice, 1/4 cup nam prik pao, 8 galangal slices. Ours (450 g shrimp, 1.25 l broth, 3 tbsp fish sauce, 5 lime leaves) agrees on those.
+fix Limes 2 -> 3: Hot Thai Kitchen uses 1/2 cup lime juice and RecipeTin Eats 6 tbsp scaled to 4 servings, 2 limes (about 4 tbsp) was too little sour
+fix Nam prik pao 1 tbsp -> 2 tbsp: Hot Thai Kitchen uses 1/4 cup for 4 servings, RecipeTin Eats 3 tbsp for the creamy version at 4 servings
+fix Shrimp now cook "until pink and opaque": the safe-cooking wording for shellfish
+
+# tomato-bisque
+src Taste of Home | https://www.tasteofhome.com/recipes/creamy-tomato-bisque
+src Well Plated | https://www.wellplated.com/tomato-bisque/
+ok  Well Plated (serves 4) uses a 28 oz can of crushed tomatoes, 3-4 cups broth, 1 onion, 2 carrots, 1 tsp sugar, 1/2 cup cream, 30 min simmer; Taste of Home (serves 8) 14 1/2 oz can of tomatoes plus 2 fresh tomatoes, 2 cups water with bouillon, 2 cups half-and-half, 15-20 min simmer. Ours (796 ml tomatoes, 500 ml broth, 1 onion, 1 carrot, 1 tsp sugar, 1/2 cup cream, 20 min) agrees; ours has no sherry, which Taste of Home lists as optional.
+
+# tonkotsu-style-pork-ramen
+src The Kitchn | https://www.thekitchn.com/tonkotsu-ramen-recipe-23636995
+src Sous Chef | https://www.souschef.co.uk/blogs/recipes/recipe-tonkotsu-ramen/
+ok  The Kitchn (serves 4) uses 6 cups pork stock, 450 g pork shoulder, 4 eggs boiled 8 min, 4 portions of noodles; Sous Chef (serves 4) 1.2 l stock, 450 g pork belly, 4 soft-boiled eggs, 360 g noodles, 4 spring onions. Ours is a quick style (2 l of chicken broth and soy milk, 300 g ground pork plus 300 g sliced pork, 4 noodle portions) with similar toppings.
+fix Jammy eggs 6 1/2 min -> "Soy eggs" boiled 10 min until the yolks are set: our rules allow no undercooked eggs, the sources' soft-boiled eggs are not safe for us
+fix Sliced pork now seared until caramelised and cooked through (71°C): the step had no pork temperature
+
+# tourtiere
+src King Arthur | https://www.kingarthurbaking.com/recipes/christmas-tourtiere-recipe
+src Taste of Home | https://www.tasteofhome.com/recipes/canadian-meat-pie/print/
+ok  King Arthur (one 9 inch pie) uses 900 g ground pork or pork and beef, 340 g potatoes, 1 1/2 cups onion, 1/2 tsp cloves, 1/4 tsp allspice, 35 min simmer, 190°C (375°F) for 45 min; Taste of Home (serves 8) 340 g beef plus 340 g pork, 1/4 cup water, 190°C (375°F) for 30-35 min. Ours (1 kg meat, 1 potato, 2 crusts, cinnamon, cloves, allspice, savory, 1 cup broth, 25 min filling, 71°C) agrees.
+ok  Ours bakes at 200°C (400°F) for 40 min against 190°C (375°F) in both sources; the filling is already cooked so this only browns the crust, and we keep it.
+
+# trout-amandine
+src Tasting Table | https://tastingtable.com/1638244/classic-trout-amandine-recipe
+src Savor the Best | https://savorthebest.com/trout-amandine/
+ok  Tasting Table (serves 2) uses 2 fillets, 1/4 cup butter, 3 tbsp sliced almonds, 3-4 min plus 2-3 min a side; Savor the Best (serves 4) four 6 oz fillets, 8 tbsp butter, 1/2 cup almonds, 2-3 min a side for rainbow trout, 4 tsp lemon juice. Ours matches on fillets, almonds, lemon, cook time and 70°C doneness, and swaps flour for almond flour to stay low-carb.
+fix Butter 4 tbsp -> 8 tbsp (2 tbsp to fry, 6 tbsp for the almond butter): Savor the Best uses 8 tbsp and Tasting Table 1/4 cup per 2 fillets for the sauce, 2 tbsp could not toast 1/2 cup almonds
+
+# trout-with-warm-lentil-salad
+src World Cancer Research Fund | https://www.wcrf.org/recipes/trout-with-a-warm-lentil-salad/
+src Great British Chefs | https://www.greatbritishchefs.com/recipes/trout-with-lentils-recipe
+ok  Great British Chefs (serves 4) uses 200 g Puy lentils, 2 tsp Dijon, 2 tbsp vinegar, 125 ml oil, shallot and carrot, 150 g trout fillets; WCRF (serves 2) 100 g Puy lentils, 1 tsp Dijon, 1 tbsp vinegar, 20-30 min lentil simmer. Ours (1 cup lentils, 1 tbsp Dijon, 2 tbsp vinegar, 3 tbsp oil, 22 min, trout to 70°C) agrees; the sources leave trout slightly pink, ours keeps the safe 70°C.
+
+# truffle-tagliatelle
+src Italy Abroad | https://italyabroad.com/recipes/truffle-tagliatelle
+src Great British Chefs | https://www.greatbritishchefs.com/recipes/white-truffle-parmesan-tagliatelle-recipe
+ok  Italy Abroad (serves 4) uses 250 g dry tagliatelle, 40 g truffle butter, optional Parmigiano, pasta water to loosen, pasta tossed in the pan; Great British Chefs (serves 4) about 800 g fresh pasta, 50 g butter, 50 g Parmesan, truffle oil to taste, 1 min boil. Ours (450 g fresh tagliatelle, 4 tbsp butter, 80 g Parmesan, 2 tsp truffle oil, mushrooms, 3 min) agrees per serving.
+
+# tteokbokki-spicy-rice-cakes
+src Maangchi | https://www.maangchi.com/recipe/tteokbokki
+src Korean Bapsang | https://www.koreanbapsang.com/tteokbokki/
+ok  Korean Bapsang (serves 3) uses 450 g rice cakes, 3 cups broth, 3 tbsp gochujang, 1-3 tsp gochugaru, 1 tbsp soy sauce, 2 tbsp sugar, 8-10 min then 4-6 min simmer, boiled eggs; Maangchi (serves 3-4) 450 g rice cakes, 2 1/2 cups stock, 1/3 cup gochujang, 1 tbsp gochugaru, 1 tbsp sugar, 225 g fish cakes, 10-15 min simmer. Ours (500 g rice cakes, 200 g fish cakes, 3 cups broth, 3 tbsp gochujang, 1 tbsp gochugaru, 2 tbsp sugar, eggs boiled 9 min) agrees.
+
+# tuna-noodle-casserole
+src Spend with Pennies | https://www.spendwithpennies.com/easy-tuna-casserole/
+src Food Network | https://www.foodnetwork.com/recipes/tuna-noodle-casserole-13691817.amp
+ok  Food Network (Mary Berg, serves 6) uses 300 g pasta, 4 tbsp butter, 1/4 cup flour, 500 ml broth plus 250 ml milk, 2 cans tuna (170 g), 1 cup peas, 175°C (350°F) for 25-30 min; Spend with Pennies (serves 6) 170 g noodles, 1 can tuna, soup sauce, 218°C (425°F) for 18-20 min. Ours (300 g noodles, 3 tbsp butter and flour, 500 ml milk plus 250 ml broth, 2 cans, 190°C (375°F), 20 min) sits between them.
+
+# tuna-onigiri
+src Just One Cookbook | https://www.justonecookbook.com/tuna-mayo-onigiri/
+src No Recipes | https://norecipes.com/tuna-mayo-onigiri/
+ok  No Recipes (serves 3, 6 onigiri) uses 1 1/2 cups rice cooked in 1 2/3 cups water, 85 g tuna, 3 tbsp Japanese mayo, 1 tsp soy sauce; Just One Cookbook (3 onigiri) 80 g tuna, 1 tbsp mayo, 1/4 tsp soy sauce, 150 g rice. Ours (2 cups rice for about 8 onigiri, 170 g tuna, 3 tbsp mayo, 1 tsp tamari) agrees.
+fix Rice step now says to cook it with 2 1/4 cups water: ours gave no water, No Recipes uses about 1.1 cups water per cup of sushi rice
+fix "Eat the same day" -> "Keep cool with an ice pack and eat within 6 hours": Just One Cookbook gives that limit for mayo-tuna rice balls
+
+# tuna-pasta-salad
+src Budget Bytes | https://www.budgetbytes.com/tuna-pasta-salad/
+src Well Plated | https://www.wellplated.com/tuna-pasta-salad/
+ok  Budget Bytes (serves 6) uses 340 g shells, two 142 g cans of tuna, 3/4 cup mayo, 2 tbsp lemon juice, 1 cup frozen peas added in the last 1-2 min, 1/2 cup red onion; Well Plated (6-8 servings) 227 g pasta, three 113 g cans of tuna, 2/3 cup yogurt dressing, 1/4 cup lemon juice. Ours (300 g pasta, two 170 g cans, 1/2 cup mayo, 1/2 lemon, 1 cup peas, celery, pickles, cheese) is within normal variation.
+
+# tuna-salad-lettuce-cups
+src Tasting Table | https://www.tastingtable.com/658008/tuna-lettuce-wraps-recipe
+src The Lemon Bowl | https://thelemonbowl.com/wprm_print/healthy-tuna-salad-lettuce-cups
+ok  Tasting Table (serves 2) uses 2 cans of tuna, 1/3 cup mayo, 1/3 cup celery, 1/4 cup red onion, 1 tsp mustard, 1 tbsp lemon juice, 6 butter lettuce leaves; The Lemon Bowl (1 serving) 5 oz tuna, 1 tbsp mayo plus 2 tbsp Greek yogurt, 1 tbsp Dijon, 2 tbsp onion, 2 tbsp pickles. Ours matches on celery, onion, pickle, mustard, lemon and lettuce.
+fix Mayonnaise 3 tbsp -> 5 tbsp: Tasting Table uses 1/3 cup (5 1/3 tbsp) and The Lemon Bowl 3 tbsp creamy base per 140 g tuna, so 3 tbsp for two 170 g cans was dry
+
+# turkey-and-cheese-roll-ups
+src HappiHomemade | https://happihomemade.com/turkey-roll-ups/
+src Nutrition to Fit | https://nutritiontofit.com/turkey-and-cheese-roll-ups/
+ok  HappiHomemade uses 57 g turkey, 2 cheese slices and 1 1/2 tbsp cream cheese per tortilla roll; Nutrition to Fit 56 g turkey and 28 g provolone per roll, fridge up to 2 days. Ours is the no-tortilla version (200 g turkey, 6 cheese slices, 3 tbsp cream cheese for 2) and the amounts per serving agree. Nothing is cooked.
+
+# turkey-and-hummus-bento-boxes
+src Hormel | https://www.hormelfoods.com/recipe/turkey-med-bento-box
+src Fresenius Kidney Care | https://www.freseniuskidneycare.com/recipes-and-nutrition/recipes/m/mediterranean-bento-lunch
+ok  Hormel box uses 3 slices turkey, 1/3 cup hummus, 2 mini pitas, cucumber, tomatoes, olives, kept covered in the fridge up to 1 day; Fresenius (1 serving) 85 g turkey, 2 tbsp hummus, 1 pita, 1 cup grapes, tomato, cucumber, olives. Ours (75 g turkey, 1/4 cup hummus, 1/2 pita, vegetables, olives, grapes and almonds per box) agrees.
+fix Storage "Keeps 4 days" -> "Keeps 3 days": Hormel keeps its turkey and hummus box only 1 day, 3 days is a safer limit for deli turkey with cut vegetables
+
+# turkey-and-wild-rice-soup
+src The Cookie Rookie | https://www.thecookierookie.com/turkey-wild-rice-soup-recipe/
+src Taste of Home | https://www.tasteofhome.com/recipes/turkey-wild-rice-soup
+ok  The Cookie Rookie (serves 8) uses 1 cup dry wild rice, 4-5 cups broth, 3 cups cooked turkey, 1 cup cream or coconut milk, 30-40 min covered simmer; Taste of Home (serves 12) 2 cups cooked wild rice, 4 cups broth, 2 cups turkey, 2 cups half-and-half. Ours (3/4 cup rice, 400 g cooked turkey, 2 l broth, 1/2 cup coconut milk, 40 min) agrees per serving, with a thinner broth.
+
+# turkey-avocado-wraps
+src Mel's Kitchen Cafe | https://www.melskitchencafe.com/turkey-avocado-veggie-wraps/
+src Taste of Home | https://www.tasteofhome.com/recipes/avocado-turkey-wraps/
+ok  Mel's Kitchen Cafe (4 wraps) uses 227 g turkey, 1 avocado mashed with 1 tbsp lime juice, 4 cups spinach, 4 tortillas; Taste of Home (2 wraps) 113 g turkey, 1/2 avocado, 8 tomato slices. Ours (300 g turkey, 2 avocados, 1/2 lime, 2 cups spinach, tomato, onion, 1 tbsp Dijon, 4 tortillas) is richer in avocado but within normal variation. Nothing is cooked.
+
+# turkey-burger-bowls
+src Bucket List Tummy | https://www.bucketlisttummy.com/turkey-burger-bowls/
+src Family Food on the Table | https://www.familyfoodonthetable.com/turkey-burger-salad-bowls/
+ok  Bucket List Tummy (serves 4) uses 1 lb ground turkey with 3/4 tsp garlic powder, 1/2 tsp salt, cooked 4-7 min; Family Food on the Table (serves 4) 1 lb turkey, patties 6-7 min plus 5-6 min, "cooked through". Ours (600 g turkey, garlic and onion powder, patties 10 min to 74°C, sweet potato at 220°C) agrees, and 74°C is the right ground turkey temperature.
+
+# turkey-club-sandwiches
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/turkey-club-11459790
+src The Kitchen Magpie | https://www.thekitchenmagpie.com/turkey-club-sandwich/
+ok  Food Network Kitchen (1 triple-decker) uses 3 toast slices, 3 bacon slices, thick mayo, 4 tomato slices, lettuce; Kitchen Magpie (1 double) 2 slices bread, 2 bacon, 2 turkey, 1-2 tbsp mayo. Ours (3 bread slices and 2 bacon per sandwich, 1/4 cup mayo for 4, 75 g turkey, cheese) agrees; neither source uses cheese, which is a common club addition.
+fix Bacon step now says "crisp and well done (71°C)": pork needs a stated temperature, ours had none
+
+# turkey-cranberry-brie-sandwiches
+src Mel's Kitchen Cafe | https://www.melskitchencafe.com/turkey-cranberry-brie-panini/
+src Dizzy Busy and Hungry | https://dizzybusyandhungry.com/turkey-and-brie-grilled-cheese/
+ok  Dizzy Busy and Hungry (serves 4) uses 227 g brie, 8 slices sourdough, 1/3 cup cranberry sauce, 12-16 turkey slices, 12 min total in a hot oven; Mel's (1 sandwich) 2 turkey slices, 2-3 tbsp cranberry sauce, brie, butter on the outside, about 5 min. Ours (400 g turkey, 200 g brie, 1/2 cup cranberry sauce, 8 slices, 2 tbsp butter, 6 min in a pan) agrees. Deli turkey, so no cooking temperature is needed.
+
+# turkey-kofta-with-tahini
+src Urban Farm and Kitchen | https://urbanfarmandkitchen.com/turkey-kofta-pita-wraps/
+src Platings and Pairings | https://www.platingsandpairings.com/wprm_print/turkey-kofta
+ok  Urban Farm and Kitchen (serves 4) uses 454 g turkey, 1/2 onion, 1 tsp each cumin, coriander and paprika, 1/3 cup tahini with 2 tbsp lemon juice, 3-4 min a side to 74°C (165°F); Platings and Pairings (serves 4) 680 g turkey, 1 tbsp each cumin, coriander, paprika, 1/4 cup tahini, about 4 min a side. Ours (600 g, 1/2 onion, 1 tsp spices, 1/4 cup tahini, 12 min) agrees.
+fix Cook step now states "done at 74°C (165°F), with no pink left": ours said only "cooked through"
+
+# turkey-meatballs-with-rice-and-broccoli
+src Sodexo Mindful | https://www.mindful.sodexo.com/recipes/bulgogi-meatballs-with-rice-broccoli
+src Cook Smarts | https://mealplans.cooksmarts.com/recipes/842-teriyaki-turkey-meatballs
+ok  Cook Smarts (serves 4) uses 454 g turkey, 1 egg, 1/4 cup panko, 190°C (375°F) for 20-25 min, brown rice 1 part to 2 parts water for about 45 min; Sodexo (serves 4) 300 g turkey, 175°C (350°F) 10-15 min, 1 cup brown rice in 2 1/2 cups water. Ours (900 g, 1/2 cup crumbs, 1 egg, 200°C, 18 min to 74°C, 1 1/2 cups rice in 3 cups water, 40 min) agrees.
+fix Glaze soy sauce 1/4 -> 1/3 cup, honey 2 -> 3 tbsp, cornstarch 1 tsp -> 1 tbsp, plus 1/2 cup water in the simmer: Cook Smarts uses 1/4 cup soy sauce, 3 tbsp sugar, 1 tbsp cornstarch and about 1/3 cup water for 454 g, ours was about half that for 900 g
+
+# turkey-meatloaf
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/turkey-meatloaf.html
+src Preppy Kitchen | https://preppykitchen.com/turkey-meatloaf/
+ok  Once Upon a Chef (serves 6) uses 900 g turkey, 2 eggs, 3/4 cup breadcrumbs, 175°C (350°F) for 45 min, glaze of 2/3 cup ketchup; Preppy Kitchen (serves 6-8) 900 g turkey, 2 eggs, 1 cup panko with 1/2 cup milk, 165°F (74°C) in the centre. Ours (900 g, 1/2 cup oats in almond milk, 180°C, 55 min to 74°C, ketchup glaze) agrees.
+fix Egg 1 -> 2: both sources bind 900 g of turkey with 2 eggs
+
+# turkey-pesto-burgers
+src Le Creme de la Crumb | https://www.lecremedelacrumb.com/garlic-pesto-turkey-burgers
+src The Lemon Bowl | https://thelemonbowl.com/grilled-turkey-burgers-with-pesto-arugula-and-mozzarella/?pp=0
+ok  Le Creme de la Crumb (serves 4) uses 1 lb turkey, 1/2 cup pesto, 1/2 cup Parmesan, 1/2 cup mayo, 5-6 min a side; The Lemon Bowl (serves 4) 567 g turkey, 1/4 cup pesto, 1/4 cup Parmesan, mozzarella slices in the last minute, 3-4 min a side. Ours (600 g, 1/4 cup pesto, 30 g Parmesan, 125 g mozzarella, 74°C, 10 min) agrees.
+
+# turkey-stuffed-acorn-squash
+src Taste of Home | https://www.tasteofhome.com/recipes/turkey-stuffed-acorn-squash
+src iFoodReal | https://ifoodreal.com/turkey-stuffed-acorn-squash/
+ok  Taste of Home (serves 4) uses 2 squash, 2 cups turkey, 2 cups stuffing, 175°C (350°F) 30 min then 25-30 min filled; iFoodReal (serves 6) 3 squash, 454 g turkey cooked 7 min, 230°C (450°F) 30 min then 25 min filled. Ours (2 squash, 450 g turkey, 1 cup wild rice, 200°C for 35 min, then 10 min filled, 74°C) agrees; the filling is already cooked so a shorter second bake is fine.
+
+# turkey-taco-rice-prep-boxes
+src Kerrie Kelly | https://kerriekelly.com/2022/07/turkey-taco-meal-prep-bowls/
+src Tasty | https://tasty.co/recipe/weekday-meal-prep-turkey-taco-bowls
+ok  Kerrie Kelly (serves 4) uses 340 g turkey, 2 tbsp taco seasoning, 2/3 cup water, 1 cup uncooked rice, 340 g corn, keeps 4 days; Tasty (serves 4) 455 g turkey, 1 tbsp seasoning, 2 cups cooked rice, black beans, corn, salsa, cheese, keeps 4 days. Ours (900 g for 5 boxes, 1 1/2 cups rice in 3 cups water, beans, corn, salsa, 74°C, keeps 4 days) agrees except the seasoning.
+fix Taco seasoning 3 -> 4 tbsp: Kerrie Kelly uses 2 tbsp per 340 g, so 900 g of turkey needs about 5 tbsp and 3 tbsp was under-seasoned
+
+# turkey-taco-soup
+src Recipe Runner | https://reciperunner.com/turkey-taco-soup/
+src Skinnytaste | https://www.skinnytaste.com/turkey-chili-taco-soup/
+ok  Recipe Runner (serves 6) uses 454 g turkey, 3 cups broth, 28 oz tomatoes, two cans of beans, 1 cup corn, about 2 tbsp seasoning, 30 min simmer; Skinnytaste (serves 9) 590 g turkey, 2 1/2 cups broth, 10 oz tomatoes, corn, two cans of beans, 2 tbsp plus 1 1/2 tsp taco seasoning, 10-15 min. Ours (500 g, 1 l broth, 796 ml tomatoes, 1 can beans, 1 cup corn, 2 tbsp seasoning, 20 min, 74°C) agrees.
+
+# turkey-zucchini-skillet
+src iFoodReal | https://ifoodreal.com/turkey-zucchini/
+src The Yummy Bowl | https://theyummybowl.com/ground-turkey-zucchini-skillet/
+ok  The Yummy Bowl (serves 4) uses 454 g turkey, 2 zucchini, 1 pepper, 1 tbsp tomato paste, 1/2 cup water, 5-7 min for the turkey, 5-7 min for the vegetables; iFoodReal (serves 6) 900 g turkey, about 1.2 kg zucchini, turkey 5-7 min then zucchini 3-4 min. Ours (500 g, 3 zucchini, 1 pepper, 398 ml tomatoes, 8 min each, 74°C, melted Monterey Jack) agrees.

@@ -155,7 +155,7 @@ Cherry tomatoes | 250 g | V
 Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
 - Kofta | | Grate the onion and squeeze out the juice. Mix with the turkey, 2 garlic cloves, the spices, most of the herbs, salt and pepper. Shape into 12 long kofta on skewers.
-- Cook | 12 | Brush with oil and grill or broil, turning, until cooked through.
+- Cook | 12 | Brush with oil and grill or broil, turning, until cooked through. The kofta are done at 74°C (165°F), with no pink left.
 - Tahini | | Whisk the tahini with lemon juice, the last garlic clove, salt and water until pourable.
 - Serve | | Serve with a chopped salad of cucumber, tomato and the rest of the herbs, and drizzle with tahini.
 
@@ -277,7 +277,7 @@ Salt and pepper | taste | S
 # trout-amandine | 4 | Easy
 Rainbow trout fillets | 4 | M
 Almond flour | 1/4 cup | P
-Butter | 4 tbsp | D
+Butter | 8 tbsp | D
 Sliced almonds | 1/2 cup | P
 Lemon | 1 | V
 Fresh parsley | 2 tbsp | V
@@ -285,7 +285,7 @@ Green beans | 400 g | V
 Salt and pepper | taste | S
 - Beans | 5 | Steam the green beans until crisp-tender.
 - Trout | 6 | Season the trout, dust with almond flour and fry in 2 tbsp butter until golden, about 2 to 3 minutes a side. The fish is done when it flakes easily (70°C).
-- Almonds | 2 | Melt the rest of the butter, add the almonds and cook until golden and nutty. Add the lemon juice and parsley.
+- Almonds | 2 | Melt the remaining 6 tbsp butter, add the almonds and cook until golden and nutty. Add the lemon juice and parsley.
 - Serve | | Spoon the almond butter over the trout and beans.
 
 # vegan-enchiladas-verdes | 4 | Easy
@@ -359,9 +359,9 @@ Yukon Gold potato | 1 | V
 Jasmine rice | 1 1/2 cup | P
 Vegetable oil | 1/2 cup | S
 Salt | taste | S
-- Curry | 25 | Soften the onion in 1 tbsp oil, add the diced carrot and potato and 600 ml water and simmer until tender. Stir in the roux until thick.
+- Curry | 25 | Soften the onion in 1 tbsp oil, add the diced carrot and potato and 750 ml water and simmer until tender. Stir in the roux until thick.
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
-- Katsu | 10 | Cut the pressed tofu into 4 slabs, season, then coat in flour, plant milk and panko. Shallow-fry until golden.
+- Katsu | 10 | Press the tofu for 15 minutes between towels under a heavy pot, then cut it into 4 slabs, season it and coat in flour, plant milk and panko. Shallow-fry until golden.
 - Serve | | Slice the katsu and serve over rice with the curry.
 
 # mushroom-and-bok-choy-noodles | 4 | Easy
@@ -630,7 +630,7 @@ Salt and pepper | taste | S
 - Shells | 9 | Cook the shells until just tender and rinse in cold water.
 - Ricotta | | Blend the soaked cashews with the lemon juice, nutritional yeast and garlic, then crumble in the tofu and pulse until it looks like ricotta. Mix in the spinach, seasoning, salt and pepper.
 - Fill | | Heat the oven to 190°C (375°F). Spread half the marinara in a dish, fill the shells and arrange them on top. Cover with the rest of the sauce and the cheese.
-- Bake | 25 | Cover and bake until hot, then uncover until melted. Top with basil.
+- Bake | 40 | Cover and bake 25 minutes until hot and bubbling, then uncover and bake 10 to 15 minutes more until the cheese melts. Top with basil.
 
 # west-african-peanut-stew | 6 | Easy
 Natural peanut butter | 1/2 cup | P
@@ -717,7 +717,7 @@ Chicken thighs, boneless | 600 g | M
 Thai yellow curry paste | 3 tbsp | P
 Coconut milk | 400 ml | P
 Fish sauce | 1 tbsp | P
-Brown sugar | 1 tsp | P
+Brown sugar | 1 tbsp | P
 Yukon Gold potatoes | 2 | V
 Onion | 1 | V
 Carrot | 1 | V

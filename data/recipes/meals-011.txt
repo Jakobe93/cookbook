@@ -1,6 +1,6 @@
 # thai-green-curry-with-vegetables | 4 | Easy
 Extra-firm tofu | 400 g | P
-Thai green curry paste, vegan | 3 tbsp | P
+Thai green curry paste, vegan | 4 tbsp | P
 Coconut milk | 400 ml | P
 Tamari | 1 tbsp | P
 Brown sugar | 1 tsp | P
@@ -458,8 +458,8 @@ Salt and pepper | taste | S
 
 # tom-kha-gai | 4 | Easy
 Chicken thighs, boneless | 450 g | M
-Coconut milk (400 ml cans) | 2 | P
-Chicken broth | 500 ml | P
+Coconut milk (400 ml can) | 1 | P
+Chicken broth | 750 ml | P
 Lemongrass stalks | 2 | V
 Fresh galangal or ginger | 1 | V
 Kaffir lime leaves | 5 | V
