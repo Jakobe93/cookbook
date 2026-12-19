@@ -431,7 +431,8 @@ Cooked lobsters, halved | 2 | M
 Butter | 3 tbsp | D
 Shallot | 1 | V
 Cornstarch | 1 tbsp | P
-Fish or seafood stock | 150 ml | P
+Dry white wine (or fish or seafood stock + 1 tsp lemon juice) | 1/4 cup | P
+Fish or seafood stock | 1/2 cup | P
 Heavy cream | 1/2 cup | D
 Dijon mustard | 1 tsp | P
 Egg yolk | 1 | D
@@ -441,9 +442,9 @@ Fresh tarragon or parsley | 1 tbsp | V
 Lemon | 1 | V
 Salt and pepper | taste | S
 - Prep | | Remove the lobster meat from the shells and cut into chunks. Keep the half-shells.
-- Sauce | 8 | Soften the shallot in the butter, add the stock with a squeeze of lemon juice. Whisk the cornstarch into the cream, add with the mustard and simmer until thick. Off the heat, whisk in the yolk, half the Gruyère and the herbs, then stir over low heat until the sauce reaches 74°C (165°F). Season.
+- Sauce | 8 | Soften the shallot in the butter, add the wine and a squeeze of lemon juice and boil gently 2 to 3 minutes, then add the stock and bring back to a boil. Whisk the cornstarch into the cream, add with the mustard and simmer until thick. Off the heat, whisk in the yolk, half the Gruyère and the herbs. Season. This uses raw eggs; for young kids, pregnancy or older adults, use pasteurized eggs.
 - Fill | | Fold the lobster into the sauce and spoon into the shells. Top with the rest of the cheeses.
-- Broil | 4 | Broil until bubbling, golden and 74°C (165°F) in the centre. Serve with lemon.
+- Broil | 4 | Broil until bubbling and golden. Serve with lemon.
 
 # lobster-bisque | 6 | Hard
 Lobster shells and bodies (from 2 lobsters) | 2 | M
@@ -454,7 +455,8 @@ Carrot | 1 | V
 Celery stalk | 1 | V
 Garlic | 2 cloves | V
 Tomato paste | 2 tbsp | P
-Seafood stock (for deglazing) | 3/4 cup | P
+Dry white wine (or seafood stock + 1 tsp lemon juice) | 1/3 cup | P
+Dry sherry (or seafood stock + 1 tsp lemon juice) | 1/3 cup | P
 Seafood stock | 1.25 l | P
 Fresh thyme | 3 | V
 Long-grain rice | 1/4 cup | P
@@ -462,7 +464,7 @@ Heavy cream | 3/4 cup | D
 Cayenne pepper | pinch | P
 Salt | taste | S
 - Shells | 10 | Break up the shells and cook in the butter with the vegetables and garlic until fragrant. Add the tomato paste.
-- Deglaze | 3 | Add the 3/4 cup stock mixed with 1 1/2 tsp lemon juice, scrape up any browned bits and let it bubble.
+- Deglaze | 3 | Add the wine and sherry, scrape up any browned bits and cook until almost evaporated.
 - Simmer | 40 | Add the stock, thyme and rice and simmer. The rice thickens the soup.
 - Blend and strain | 10 | Remove the large shell pieces, blend what's left and strain well through a fine sieve.
 - Finish | 5 | Stir in the cream, season with cayenne and salt, and add the chopped lobster meat and heat through to 74°C (165°F).
@@ -525,8 +527,7 @@ Mussels | 2 kg | M
 Butter | 3 tbsp | D
 Shallots | 2 | V
 Garlic | 4 cloves | V
-Fish or vegetable broth | 1 cup | P
-Lemon juice | 2 tsp | P
+Dry white wine (or fish or vegetable broth + 2 tsp lemon juice) | 1 cup | P
 Fresh thyme | 3 | V
 Heavy cream | 1/2 cup | D
 Fresh parsley | 1/2 cup | V
@@ -535,7 +536,7 @@ Mayonnaise | 1/2 cup | P
 Vegetable oil for frying | 2 l | S
 Salt and pepper | taste | S
 - Frites | 8 | Cut the potatoes into thin fries, rinse and dry. Fry at 150°C (300°F) until soft but pale. Drain.
-- Mussels | 6 | Scrub the mussels. Soften the shallots and garlic in the butter in a big pot, add the broth, lemon juice and thyme, then the mussels. Cover and steam until the shells open wide, about 5 minutes. Throw away any that stay closed.
+- Mussels | 6 | Scrub the mussels. Soften the shallots and garlic in the butter in a big pot, add the wine and thyme, then the mussels. Cover and steam until the shells open wide, about 5 minutes. Throw away any that stay closed.
 - Finish | 1 | Stir in the cream and parsley.
 - Crisp | 4 | Fry the fries again at 185°C (365°F) until crisp and golden. Salt and serve with the mussels and mayo.
 

@@ -146,7 +146,7 @@ src Kawaling Pinoy | https://www.kawalingpinoy.com/?p=3316
 src Panlasang Pinoy | https://panlasangpinoy.com/how-to-cook-longsilog/
 ok  Longganisa halves Kawaling Pinoy (2 lb ground pork, 1 cup brown sugar, 1 head garlic, 2 tbsp soy sauce, 1 tbsp vinegar, 1 tbsp salt, 2 tsp pepper, 1 tbsp cornstarch; rolled in plastic, simmered covered in water halfway up the sausages, then browned in oil), so it is the sweet style; cooked keeps 3 days or freezes 2 months, uncooked freezes 4 months
 ok  Plate follows Panlasang Pinoy's longsilog for 4 (1/2 lb skinless longanisa browned, simmered in 1/2 cup water until dry, then fried; 4 cups leftover rice stir-fried about 3 minutes with 5 crushed garlic cloves, salt and pepper; spiced vinegar on the side)
-fix Panlasang Pinoy fries 2 sunny-side-up eggs with runny yolks; we fry one egg per person and flip it until the yolk is firm, and heat the leftover rice to 74°C
+ok  Panlasang Pinoy fries sunny-side-up eggs with runny yolks, one egg per person; ours matches, with a safety line for young kids, pregnancy and older adults. The leftover rice is heated to 74°C
 
 # mohinga-burmese-fish-noodle-soup
 src What To Cook Today | https://whattocooktoday.com/mohinga.html

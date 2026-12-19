@@ -64,7 +64,7 @@ fix Maureen's 2 tsp kosher salt is more than Chatelaine's 1/2 tsp (plus flaky sa
 src Delicious. magazine | https://www.deliciousmagazine.co.uk/recipes/chicken-briouats/
 src Chefadora | https://www.chefadora.com/recipe/moroccan-spiced-chicken-briouats-ramadan-special-3wy6fhsf6e
 ok  Base is Delicious. magazine (125 g thigh and 125 g breast minced, onion, garlic, 100 g dried apricots, saffron, 50 g butter and honey in the filling, 2 eggs, 15 filo sheets cut into 3 strips, layered 3 deep, about 15 briouats, 200°C). Chefadora uses 250 g chicken, 1 tbsp filling per triangle and bakes at 180°C for 20-25 minutes; I baked at 190°C (375°F) for 12 to 15 minutes, between Delicious' 5-8 minutes and Chefadora's 20-25.
-fix Delicious uses 40 g sugar, 1 1/2 tsp each of salt and pepper and clarified butter. I used 2 tbsp sugar (about 25 g), 1 tsp salt and 1/2 tsp pepper, which suits 250 g chicken better, and plain melted butter for brushing. I also set the eggs in the warm filling over low heat and cook the chicken until no pink is left (74°C, Health Canada's temperature for poultry), rather than baking raw egg in the parcels.
+fix Delicious uses 40 g sugar, 1 1/2 tsp each of salt and pepper and clarified butter. I used 2 tbsp sugar (about 25 g), 1 tsp salt and 1/2 tsp pepper, which suits 250 g chicken better, and plain melted butter for brushing. The chicken is cooked until no pink is left (74°C, Health Canada's temperature for poultry), and the 2 eggs are stirred into the cooked filling and baked in the parcels, as Delicious does
 
 # sotteok-sotteok-korean-rice-cake-and-sausage-skewers
 src My Korean Kitchen | https://mykoreankitchen.com/sotteok-sotteok/

@@ -587,7 +587,7 @@ Salt and pepper | taste | S
 - Base | 6 | Cook the onion, carrots and celery in the oil until soft. Add the garlic.
 - Chicken | 20 | Add the broth and chicken and simmer until cooked through, 74°C (165°F). Shred the chicken.
 - Orzo | 8 | Add the orzo and simmer until tender. Return the chicken. The chicken is done at 74°C, with no pink left.
-- Avgolemono | 2 | Whisk the eggs with the lemon juice, then slowly whisk in two ladles of hot broth. Stir back into the pot over low heat, stirring, until it reaches 74°C (165°F) and turns silky. Do not boil. Season and add dill.
+- Avgolemono | 2 | Whisk the eggs with the lemon juice, then slowly whisk in two ladles of hot broth. Stir back into the pot off the heat until silky. Do not boil. Season and add dill.
 
 # grilled-tilapia-with-mango-salsa | 4 | Easy
 Tilapia fillets | 4 | M

@@ -133,7 +133,7 @@ src Sunset | https://sunset.com/recipe/hungarian-peppers-eggs
 src Xpatloop | https://xpatloop.com/channels/2017/08/recipe-of-the-week--hungarian-lecso-with-eggs.html
 ok  Sunset: 3/4 lb yellow banana or bell peppers, 1 Hungarian wax pepper or 2 Fresno chilies, 1/2 lb tomatoes (half cooked, half for garnish), 1 tbsp olive oil and 1 onion cooked over high heat 7-9 minutes, then 8 eggs beaten with 2 tbsp water, 1/2 tsp salt and 1/8 tsp pepper; serves 4
 ok  Xpatloop: onions, bell peppers and tomatoes simmered covered until soft, then 8 eggs stirred in and cooked covered 5 minutes, served with fresh bread; we keep Sunset's quicker, drier method and Xpatloop's bread
-fix Sunset cooks the eggs 1-2 minutes until softly set; we cook them 3-4 minutes until fully set, as Health Canada asks for egg dishes
+ok  Sunset cooks the eggs 1-2 minutes until softly set; ours now matches, with a safety line for young kids, pregnancy and older adults
 
 # oladi-ukrainian-kefir-pancakes
 src No Frills Kitchen | https://nofrillskitchen.com/oladi-recipe/

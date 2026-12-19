@@ -527,7 +527,7 @@ Salt and pepper | taste | S
 - Home fries | 20 | Cook the diced potatoes and onion in the oil, covered at first, until tender and crisp. Season.
 - Meats | 12 | Cook the bacon until crisp and the sausages until browned and 71°C (160°F) inside. Keep warm.
 - Pancakes | 10 | Mix the flour, baking powder and a pinch of salt with the milk and 1 egg. Cook small pancakes in butter.
-- Eggs | 3 | Fry the rest of the eggs until the whites and yolks are firm, or scramble until set, in butter. Serve everything with maple syrup.
+- Eggs | 3 | Fry the rest of the eggs in butter over medium until the whites have set, 1 to 2 minutes, or scramble until set. Serve everything with maple syrup. For young kids, pregnancy or older adults, cook until the yolk is firm.
 
 # eggs-in-purgatory | 2 | Easy
 Eggs | 4 | D
@@ -605,7 +605,7 @@ Butter | 1 tbsp | D
 Fresh chives | 1 tsp | V
 Salt and pepper | taste | S
 - Mushrooms | 5 | Brown the sliced mushrooms and shallot in half the butter with the thyme leaves. Season and set aside.
-- Eggs | 3 | Melt the rest of the butter and add the beaten, seasoned eggs. Stir quickly with a fork while shaking the pan, then let it cook until the top is fully set with no runny egg (74°C (165°F)).
+- Eggs | 2 | Melt the rest of the butter and add the beaten, seasoned eggs. Stir quickly with a fork while shaking the pan, then let it cook until set with a soft top. For young kids, pregnancy or older adults, cook until the eggs are fully set.
 - Fold | 1 | Add the mushrooms and cheese, fold into thirds and roll onto a plate. Top with chives.
 
 # spanish-tortilla | 6 | Medium
@@ -729,5 +729,5 @@ Vegetable oil | 2 tbsp | S
 Salt | taste | S
 - Crisp | 4 | Cut the tortillas into strips and fry in the oil until crisp.
 - Vegetables | 3 | Add the onion, jalapeño and tomato and cook until soft.
-- Eggs | 3 | Add the beaten, salted eggs and stir gently until set and no longer runny (74°C (165°F)). Fold in the cheese.
+- Eggs | 3 | Add the beaten, salted eggs and stir gently until just set and still glossy. Fold in the cheese. For young kids, pregnancy or older adults, cook until the eggs are fully set.
 - Serve | | Top with cilantro and salsa.

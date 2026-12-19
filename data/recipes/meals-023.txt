@@ -599,8 +599,7 @@ Tomato paste | 2 tbsp | P
 Ground cinnamon | 1 tsp | P
 Ground allspice | 1/2 tsp | P
 Dried oregano | 1 tsp | P
-Beef or vegetable broth | 1/2 cup | P
-Red wine vinegar | 1 1/2 tsp | P
+Red wine (or beef or vegetable broth + 1 1/2 tsp red wine vinegar) | 1/2 cup | P
 Butter | 1/4 cup | D
 All-purpose flour | 1/4 cup | P
 Milk | 3 cup | D
@@ -610,7 +609,7 @@ Ground nutmeg | 1/4 tsp | P
 Olive oil | 1/3 cup | S
 Salt and pepper | taste | S
 - Eggplant | 25 | Slice the eggplants into 1 cm rounds, brush with oil, season and roast at 220°C (425°F) until golden and soft.
-- Meat sauce | 30 | Brown the meat with the onion and garlic, add the tomato paste, broth, vinegar, tomatoes and spices and simmer until thick. Make sure no pink is left in the meat (71°C).
+- Meat sauce | 30 | Brown the meat with the onion and garlic, add the tomato paste, wine, tomatoes and spices and simmer until thick. Make sure no pink is left in the meat (71°C).
 - Béchamel | 10 | Melt the butter, whisk in the flour, then the milk, and simmer until thick. Off the heat, whisk in the yolks, half the cheese and nutmeg.
 - Layer | | Lower the oven to 180°C (350°F). Layer eggplant, meat sauce, then eggplant again in a deep dish. Pour over the béchamel and sprinkle with the rest of the cheese.
 - Bake | 45 | Bake until deep golden and 74°C (165°F) in the centre. Rest 20 minutes so it slices cleanly.
@@ -1094,6 +1093,7 @@ Fresh red chili, chopped (optional) | 1 | V
 # macanese-pork-chop-buns | 4 | Easy
 Thin boneless pork loin chops, 1 cm thick | 600 g | M
 Light soy sauce | 2 tbsp | P
+Shaoxing wine (or chicken broth + 1/4 tsp rice vinegar) | 2 tbsp | P
 Garlic, minced | 4 cloves | V
 Sugar | 1 tsp | P
 Black pepper | 1/4 tsp | S
@@ -1105,7 +1105,7 @@ Vegetable oil | 2 tbsp | S
 Lettuce leaves | 4 | V
 Tomato, sliced | 1 | V
 Onion, thinly sliced | 75 g | V
-- Marinate | 60 | Mix the soy sauce, garlic, sugar, pepper, salt and five-spice. Put the chops in a zip-top bag with the marinade, press out the air, massage to coat and refrigerate at least 1 hour, ideally overnight.
+- Marinate | 60 | Mix the soy sauce, Shaoxing wine, garlic, sugar, pepper, salt and five-spice. Put the chops in a zip-top bag with the marinade, press out the air, massage to coat and refrigerate at least 1 hour, ideally overnight.
 - Toast | 4 | Split the rolls and butter the cut sides. Heat a cast-iron pan over medium heat and toast the buttered sides until golden. Set aside.
 - Sear | 10 | Pat the chops dry. Add the oil to the pan, lay in the chops and press them flat with a spatula. Cook 3 to 4 minutes a side, until well browned and 71°C (160°F) in the centre, in batches if needed. Rest 3 minutes.
 - Build | 3 | Fill each roll with lettuce, a pork chop, tomato and a generous pile of sliced onion.

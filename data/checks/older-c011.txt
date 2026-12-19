@@ -112,8 +112,9 @@ fix Cod step: added "70°C (158°F)" for doneness: Health Canada wants fish at 7
 src The Mediterranean Dish | https://www.themediterraneandish.com/avgolemono-soup/
 src Food Network (Jeff Mauro) | https://www.foodnetwork.com/recipes/jeff-mauro/greek-lemon-chicken-soup-aka-avgolemono-5630754
 ok  Mediterranean Dish (serves 6) uses 2 eggs, 1/2 cup lemon juice, 2 l broth, 1 cup rice, 2 chicken breasts, 20 minute simmer, eggs tempered with 2 ladles of hot broth; Food Network (6 to 8) 3 eggs, 4 qt stock, 1 cup orzo or rice, orzo 5 to 8 minutes, chicken to 71°C, then 10 minutes stirring until thickened. Ours (2 eggs, 2 l broth, 2 lemons, 3/4 cup orzo, 2 ladles of broth for tempering) agrees.
-fix Avgolemono step: now heat gently, stirring, until the soup reaches 74°C (165°F) without boiling, instead of "off the heat": egg dishes must reach 74°C, Food Network also cooks it about 10 minutes until thickened
+ok  Avgolemono step: eggs are tempered with hot broth and stirred back in off the heat until silky, as in the sources; ours matches
 fix Chicken step: added "cooked through, 74°C (165°F)": the step cooking the chicken had no temperature
+
 # lemon-garlic-shrimp-orzo
 src Well Plated | https://www.wellplated.com/lemon-shrimp-pasta/
 src Damn Delicious | https://damndelicious.net/2014/08/15/one-pot-lemon-orzo-shrimp/
@@ -128,7 +129,8 @@ fix Marinate step: "10 minutes works; 2 hours or more in the fridge" -> "Marinat
 src Korean Vegan | https://thekoreanvegan.com/the-best-sweet-green-pea-risotto-recipe-vegan/
 src Williams Sonoma | https://www.williams-sonoma.com/m/recipe/lemon-and-pea-risotto.html
 ok  Korean Vegan (serves 4) uses 1 cup rice, 4 cups broth, 1 shallot, 2 garlic, 2 tbsp vegan butter, 25 minute cook, lemon zest and mint; Williams Sonoma (serves 4) 1 1/2 cups Arborio, 1.25 l broth, 1 cup shallots, 2 cups peas, lemon zest. Ours (1 1/2 cups rice, 1.25 l broth, 1 1/2 cups peas for 4, peas added for the last 3 minutes) agrees.
-fix Dry white wine 1/2 cup -> Vegetable broth 1/2 cup with 1 tsp lemon juice: no alcohol in any form (both sources use wine)
+ok  Both sources add dry white wine after toasting the rice; ours matches, with a broth and lemon swap listed
+
 # lemon-pepper-salmon-prep-boxes
 src Sweet Peas and Saffron | https://sweetpeasandsaffron.com/wprm_print/baked-lemon-pepper-salmon
 src Cooking Classy | https://www.cookingclassy.com/?p=19787
@@ -195,5 +197,5 @@ ok  The Cookie Rookie (serves 6) uses 450 g beef, 3 tbsp taco seasoning, 340 g c
 src Spend With Pennies | https://www.spendwithpennies.com/lobster-bisque/
 src Coley Cooks | https://coleycooks.com/lobster-bisque/
 ok  Spend With Pennies (serves 4) uses 225 g lobster meat plus shells, 2 cups broth, 2 oz tomato paste, 1 1/2 cups cream, 15 minute simmer; Coley Cooks (6 to 8) 280 g lobster meat, 6 cups stock, 3 tbsp tomato paste, 1 cup cream, 20 minute simmer, puree and strain. Ours (250 g meat, 1.25 l stock, 2 tbsp paste, 3/4 cup cream, 40 minute simmer with rice, blend and strain) agrees.
-fix Brandy 1/4 cup and Dry white wine 1/2 cup -> Seafood stock (for deglazing) 3/4 cup with 1 1/2 tsp lemon juice: no alcohol in any form (both sources use wine and sherry), and the flambé-style bubbling step is gone
+ok  Spend With Pennies cooks 1/3 cup white wine and 1/3 cup sherry until almost evaporated; ours matches, with a stock and lemon swap listed
 fix Finish step: lobster meat now heated to 74°C (165°F): shellfish step needed a stated temperature

@@ -40,7 +40,7 @@ src King Arthur Baking | https://www.kingarthurbaking.com/recipes/maple-cream-pi
 src House of Nash Eats | https://houseofnasheats.com/maple-cream-pie/
 ok  King Arthur (base) uses a cream cheese crust (6 tbsp butter, 3 oz cream cheese, 1 1/4 cups flour) baked at 375°F, a filling of 2 cups milk, 1 cup cream, 1 cup brown sugar, 1/2 cup maple syrup, 4 yolks, 1/3 cup cornstarch, and a 6 hour minimum chill; I followed all of these
 ok  House of Nash Eats uses a graham crust, 1 1/4 cups maple syrup reduced by half, 4 yolks, 1/4 cup cornstarch, 2 cups milk and 1 cup cream, boiled 1 minute and chilled 3 to 4 hours; it agrees on yolks, milk and cream and on boiling the custard, and its whipped cream topping is 1 cup cream with 3 tbsp icing sugar (I used 2 tbsp, as King Arthur's optional topping does)
-fix  Left out the 2 tsp of bourbon in King Arthur's whipped cream option (no alcohol) and the optional maple flavour and torched-sugar topping. Custard is boiled for a full minute, well past 74°C, which neither source states
+ok  King Arthur's whipped cream option uses 2 tsp bourbon; ours matches, with a vanilla swap listed. The optional maple flavour and torched-sugar topping are left out. Custard is boiled for a full minute, well past 74°C, which neither source states
 
 # hello-dolly-bars-magic-bars
 src Lil' Luna | https://lilluna.com/hello-dolly-bars/

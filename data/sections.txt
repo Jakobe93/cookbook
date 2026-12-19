@@ -433,7 +433,7 @@ chicken-francaise | Chicken: 1-4,11,12 | Lemon sauce: 5-9 | To serve: 10
 maple-glazed-arctic-char | Fish: 1,10 | Maple glaze: 2-6 | Sides: 7,8,9
 pork-medallions-with-cider-cream | Pork: 1,10,11 | Cider cream: 2-9
 steak-diane | Steak: 1,12,13 | Diane sauce: 2-10 | To finish: 11
-lobster-thermidor | Lobster: 1,12,13 | Thermidor sauce: 2-8,11 | Topping: 9,10
+lobster-thermidor | Lobster: 1,13,14 | Thermidor sauce: 2-9,12 | Topping: 10,11
 crab-cakes-with-remoulade | Crab cakes: 1-9,14,16 | Remoulade: 10-13 | To serve: 15
 sea-bass-with-lemon-herb-butter | Fish: 1,10,11 | Lemon herb butter: 2-7 | Sides: 8,9
 eggplant-involtini | Eggplant: 1,10,11 | Filling: 2-7,9 | Sauce: 8
@@ -457,7 +457,7 @@ baja-fish-tacos | Fish and batter: 1-4,12,13 | Chipotle sauce: 7-9 | Tacos: 5,6,
 food-court-teriyaki-chicken | Chicken: 1,12 | Teriyaki sauce: 2-7 | To serve: 8-11
 tteokbokki-spicy-rice-cakes | Rice cakes: 1,2,10 | Sauce: 3-8 | To finish: 9,11
 paneer-butter-masala | Sauce: 2-13,15 | Paneer: 1 | To serve: 14
-moussaka | Eggplant: 1,18 | Meat sauce: 2-11,19 | Béchamel: 12-17
+moussaka | Eggplant: 1,17 | Meat sauce: 2-10,18 | Béchamel: 11-16
 double-decker-special-sauce-burgers | Burgers: 1-6,12 | Special sauce: 7-11
 rotisserie-style-chicken-with-dipping-sauce | Chicken: 1-6,13,14 | Dipping sauce: 7,8,9 | Sides: 10,11,12
 orange-beef | Beef: 1,2,3,13 | Orange sauce: 4-10 | To serve: 11,12
@@ -530,7 +530,7 @@ saskatoon-berry-pie | Pastry: 1,2,3,9 | Filling: 4-7 | Egg wash: 8
 french-apple-tart | Tart: 1-4,6 | Glaze: 5
 fresh-fruit-tart | Sweet pastry: 1-4,13 | Pastry cream: 5-10 | Topping: 11,12
 portuguese-custard-tarts-pasteis-de-nata | Shells: 1 | Syrup: 4,5,6,7 | Custard: 2,3,8,9 | To serve: 10
-mincemeat-tarts | Pastry: 1,2,3,9 | Filling: 4,5,6 | To finish: 7,8
+mincemeat-tarts | Pastry: 1-3,9 | Filling: 4-6 | To finish: 7,8
 nanaimo-bars | Base: 1-7 | Filling: 8-11 | Topping: 12,13
 lemon-bars | Crust: 1,2,3,9 | Filling: 4-7 | To finish: 8
 date-squares-matrimonial-cake | Date filling: 1,2,3 | Oat crumb: 4-9

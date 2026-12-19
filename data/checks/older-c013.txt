@@ -22,7 +22,8 @@ ok  Ours bakes hotter (250°C / 475°F, 12 min, on a preheated pan) but the doug
 src America's Test Kitchen | https://www.americastestkitchen.com/recipes/362-perfect-cheese-omelet-with-sauteed-mushroom-and-thyme-filling
 src Three Many Cooks | https://threemanycooks.com/recipes/morning-food/omelet-with-mushrooms-and-gruyere/
 ok  America's Test Kitchen (serves 1) uses 3 eggs, 1/2 tbsp butter for the omelette, 1 tbsp butter for 2 oz mushrooms, shallot and thyme, 3 tbsp grated Gruyère; Three Many Cooks uses 2 eggs, 1/2 cup mushrooms, 1/4 cup Gruyère. Ours (3 eggs, 80 g mushrooms, 30 g Gruyère, 1 tbsp butter) agrees.
-fix Eggs step "set with a soft top" -> "cook until fully set, no runny egg (74°C (165°F))", timer 2 -> 3 min: both sources leave the top moist, but eggs must be cooked until set
+ok  Eggs step: both sources leave the top moist (set with a soft top); ours matches, with a safety line for young kids, pregnancy and older adults
+
 # mushroom-barley-soup
 src VegNews | https://vegnews.com/vegan-recipes/barley-soup-with-porcini-and-dill
 src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/healthy-dried-mushroom-and-barley-soup-8723630
@@ -32,7 +33,8 @@ fix Pearl barley 3/4 cup -> 1 cup: both sources use 1 cup barley for 4 servings 
 src Ela Vegan | https://elavegan.com/vegan-mushroom-bourguignon/comment-page-2/
 src Whole Foods Market | https://www.wholefoodsmarket.com/recipes/mushroom-bourguignon
 ok  Whole Foods (serves 4) uses 1 3/4 lb mushrooms, 1/4 cup tomato paste, 1 1/2 cups broth, thyme, 20 min simmer; Ela Vegan uses 10 oz mushrooms and 600 g potatoes for 3 with plant milk in the mash. Ours (900 g mushrooms, 2 tbsp paste, 900 g potatoes, 30 min braise) is in range.
-fix Dry red wine 500 ml removed; broth 1 cup -> 3 cups and added red wine vinegar 2 tbsp: no alcohol allowed, so broth plus 1 tbsp red wine vinegar per cup replaces the wine (both sources use wine)
+ok  Both sources braise in red wine (500 ml here with 1 cup broth); ours matches, with a broth and vinegar swap listed
+
 # mushroom-shawarma-wraps
 src America's Test Kitchen | https://www.americastestkitchen.com/recipes/17852-mushroom-shawarma
 src The Mediterranean Dish | https://www.themediterraneandish.com/vegan-shawarma/

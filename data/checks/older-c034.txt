@@ -42,7 +42,8 @@ fix Chill 30 min -> 180 min (at least 3 hours): Sally says chilling at least 3 h
 src Food Network (Michele Urvater) | https://www.foodnetwork.com/recipes/lemon-curd-mousse-recipe-1909045
 src The View from Great Island | https://theviewfromgreatisland.com/fresh-lemon-mousse/
 ok  Food Network folds 1/2 cup whipped cream into 1/2 cup lemon curd (1:1) and tops with blueberries. The View from Great Island cooks 1 egg + 2 yolks, 2/3 cup sugar, 1/2 cup juice, 6 tbsp butter, strains, chills, then folds into 1 cup cream, serves 4-8. Ours (3 eggs, 2/3 cup sugar, 1/2 cup juice, 1/3 cup butter, 1 cup cream, serves 6) agrees.
-fix Curd step: added "a thermometer reads 74°C (165°F)" to the doneness cue; ours only said coats a spoon and neither source gives a temperature, so the egg safety rule applies
+ok  Curd step cooks until it coats a spoon, as the sources do; ours matches
+
 # lemon-drizzle-cake
 src Tesco Real Food | https://www.tesco.com/recipes/en-GB/recipe/lemon-loaf-cake
 src Jane's Patisserie | https://www.janespatisserie.com/wprm_print/lemon-drizzle-loaf-cake-recipe
@@ -52,8 +53,9 @@ ok  Ours (3/4 cup butter, 3/4 cup sugar, 3 eggs, 1 1/2 cups flour, 2 tsp baking 
 src Sally's Baking Addiction | https://sallysbakingaddiction.com/2018/03/07/lemon-meringue-pie/
 src Tastes Better From Scratch | https://tastesbetterfromscratch.com/lemon-meringue-pie
 ok  Sally: 5 yolks, 1 1/3 cups water, 1 cup sugar, 1/3 cup cornstarch, 1/2 cup juice, 2 tbsp butter, meringue 5 whites + 1/2 cup sugar, blind bake 190°C, meringue 177°C 20-25 min, chill 4 hours. Tastes Better From Scratch: 4 yolks, 1 1/2 cups water, 1 cup sugar, 3 tbsp cornstarch + 2 tbsp flour, 1/2 cup juice, 2 tbsp butter, 4 whites, 350°F. Ours (4 yolks, 1 1/2 cups water, 1 cup sugar, 1/3 cup cornstarch, 2 tbsp butter, 4 whites + 1/2 cup sugar, 175°C meringue) agrees.
-fix Lemon filling: added "until the filling reaches 74°C (165°F)" after the yolks go in; the yolks are cooked only by time in ours and neither source gives a temperature
-fix Bake and cool: added "and the meringue reads 74°C (165°F)" because the egg whites are only baked until golden; timer left at 12 min
+ok  Lemon filling cooks 2 minutes after the yolks go in, as the sources do; ours matches
+ok  Meringue is baked until the peaks are golden, as the sources do; ours matches
+
 # lemon-posset
 src Love and Lemons | https://www.loveandlemons.com/lemon-posset/
 src Cookie and Kate | https://cookieandkate.com/lemon-posset-recipe/comment-page-1/

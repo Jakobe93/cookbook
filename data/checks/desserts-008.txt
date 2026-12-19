@@ -318,7 +318,7 @@ ok  Follows The Mediterranean Dish (3/4 cup ghee, 3 tbsp sugar, 1 egg, 2 tsp ora
 src Bigger Bolder Baking | https://www.biggerbolderbaking.com/melomakarona-greek-honey-cookies/
 src The Mediterranean Dish | https://www.themediterraneandish.com/melomakarona-greek-cookies
 ok  Follows Bigger Bolder Baking (3/4 cup olive oil, 6 tbsp orange juice, 1/4 cup sugar, 2 cups flour, 1 1/4 tsp baking powder, 1/2 tsp baking soda, 1-tablespoon ovals, 190°C 10-15 minutes, cooled cookies dipped in 1 1/2 cups honey simmered with 1/4 cup water, walnut and sesame topping, 25 cookies, 5 days in a single layer); The Mediterranean Dish uses the same olive oil and orange juice dough scaled to 60 (7 1/2 cups flour), bigger cookies at 175°C for 20-25 minutes, dropped hot into a cooled honey and sugar syrup and topped with walnuts
-ok  Left out Bigger Bolder Baking's optional 1 1/2 tbsp cognac (and The Mediterranean Dish's brandy); the dough works without it
+ok  Bigger Bolder Baking adds 1 1/2 tbsp cognac (The Mediterranean Dish uses brandy); ours matches, with an orange juice swap listed
 
 # nankhatai
 src Veg Recipes of India | https://www.vegrecipesofindia.com/nankhatai-recipe/

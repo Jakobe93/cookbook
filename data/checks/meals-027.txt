@@ -101,7 +101,7 @@ fix Chicken cooked to 74°C, Health Canada's temperature for poultry, as neither
 src Red House Spice | https://redhousespice.com/lu-rou-fan/
 src The Woks of Life | https://thewoksoflife.com/2015/06/lu-rou-fan-taiwanese-braised-pork-rice-bowl/
 ok  Follows Red House Spice (serves 4: 450 g skin-on belly in strips, 140 g shallots fried in 250 ml oil about 7 minutes, 5 garlic, 20 g rock sugar or 1 tbsp sugar, 2 tbsp light and 1 tbsp dark soy, 1/2 tsp five-spice, 1/4 tsp white pepper, 5 shiitake with their water, 4 hard-boiled eggs, simmered covered at least 1 hour). The Woks of Life (1 lb belly, 3 tbsp light and 2 tbsp dark soy, 2 cups water, 4 eggs) simmers 1 1/2 hours, then reduces about 5 minutes
-ok  Both use Shaoxing wine (2 tbsp and 1/4 cup); it is left out, as Red House Spice says it can be skipped for an alcohol-free version. Water amount (Red House Spice only says to cover) is checked against The Woks of Life's 2 cups
+ok  Both use Shaoxing wine (2 tbsp and 1/4 cup); Red House Spice adds 2 tbsp with the soy sauces in the braise, and ours matches, with a broth and rice vinegar swap listed. Water amount (Red House Spice only says to cover) is checked against The Woks of Life's 2 cups
 fix Egg boiling time (10-12 minutes until firm) and rice amount are mine, as neither source gives them; reheating to 74°C added for packed lunches
 
 # chicken-nanban-japanese-fried-chicken-with-tartar-sauce

@@ -166,7 +166,7 @@ src Just One Cookbook | https://www.justonecookbook.com/mitarashi-dango/
 src MasterClass | https://www.masterclass.com/articles/mitarashi-dango-recipe
 ok  Dough and glaze follow Just One Cookbook (2/3 cup joshinko, 3/4 cup shiratamako, 2/3 cup boiling water, 16 pieces of about 20 g, boiled until floating then 1 to 2 minutes, ice bath, 4 tbsp sugar, 2 tbsp soy sauce, 2/3 cup water, 2 tbsp starch); MasterClass uses the same two flours with warm water and a thicker sauce, boiled 1 minute after floating
 ok  Boil after floating set at 2 minutes (top of Just One Cookbook's range) so the centre is cooked. Dough makes 15 balls (3 on each of 5 skewers) rather than 16.
-fix Mirin (2 tbsp in the glaze in both sources) left out because it contains alcohol, and the sugar raised from 4 to 5 tbsp and water to 3/4 cup to make up the sweetness and volume; flavour is slightly less deep but it works without
+ok  Glaze follows Just One Cookbook (4 tbsp sugar, 2 tbsp mirin, 2 tbsp soy sauce, 2/3 cup water, 2 tbsp starch); both sources use 2 tbsp mirin, and ours matches, with an apple juice swap listed
 ok  Cooked dango go hard in the fridge according to Just One Cookbook, so keeps 0: eat the day they are made
 
 # pan-de-elote-mexican-sweet-corn-cake

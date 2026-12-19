@@ -220,7 +220,7 @@ src Food Network | https://www.foodnetwork.com/recipes/montreal-smoked-meat-hash
 src Safeway | https://www.safeway.ca/recipes/smoked-meat-hash-poached-eggs/
 ok  Food Network (Nadia G): 1 1/2 lb diced mini potatoes cooked 15-20 min over medium after 3 min of garlic, 1/2 onion and 1/2 red pepper, 1 lb diced smoked meat, 4 fried eggs, and a blended sauce of 2 tbsp citrus champagne vinegar (our white wine vinegar), ginger, chipotle, 6 cherry peppers, 4 San Marzano tomatoes, garlic, green onion and the other 1/2 red pepper
 ok  Safeway makes a quicker smoked meat hash with 2 large parboiled potatoes, 3 oz smoked meat, green pepper and shallot, topped with 4 poached eggs for 4; it backs up one egg each over browned potatoes, and we keep Food Network's larger amount of meat
-fix Food Network cooks the eggs until the whites are set and Safeway poaches them to taste; we cover them until the yolks are set
+ok  Food Network fries the eggs on medium-low until the whites have set, 2 to 3 minutes, uncovered; ours matches, with a safety line for young kids, pregnancy and older adults
 
 # breakfast-lasagna
 src Cheerful Cook | https://cheerfulcook.com/breakfast-lasagna/

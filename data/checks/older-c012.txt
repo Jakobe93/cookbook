@@ -3,7 +3,8 @@
 src Peel with Zeal | https://www.peelwithzeal.com/lobster-ravioli-sauce/
 src The Kitchen Magpie | https://www.thekitchenmagpie.com/lobster-ravioli-sauce/
 ok  Peel with Zeal (serves 4) uses 450 g fresh ravioli, 1/4 cup butter, shallot, 2 cloves garlic, 1/2 cup cream, 1/2 cup parmesan and a 3 to 5 minute simmer; Kitchen Magpie (serves 6) uses 2 cups cream with tomato paste. Ours (600 g ravioli, 180 ml cream, passata) is a lighter tomato-forward version within range.
-fix Brandy or dry white wine 3 tbsp -> Chicken or vegetable broth 3 tbsp: both sources deglaze with wine; no alcohol allowed, and Peel with Zeal itself offers chicken stock as the swap. Added a squeeze of lemon juice in the sauce step.
+ok  Both sources deglaze with brandy or wine; ours matches, with a broth and lemon swap listed
+
 # lobster-rolls
 src Once Upon a Chef | https://www.onceuponachef.com/recipes/new-england-lobster-rolls.html
 src Dinner at the Zoo | https://www.dinneratthezoo.com/lobster-roll-recipe/
@@ -14,21 +15,24 @@ fix Toast step timer 3 -> 5 min: both sources toast 2 to 3 minutes per side, so 
 src Wholesome Yum | https://www.wholesomeyum.com/lobster-thermidor/
 src Amanda's Cookin' | https://amandascookin.com/lobster-thermidor/
 ok  Wholesome Yum (serves 4, 2 lobsters) uses 3 tbsp butter, shallot, 1 cup cream, 1 tbsp Dijon, tarragon and parsley, broil about 5 minutes; Amanda's Cookin' uses 4 tbsp butter, 1/2 cup seafood stock, 1 cup gruyère, broil 2 to 3 minutes. Ours (2 lobsters, 3 tbsp butter, cream and stock, Gruyère and parmesan, 4 min broil) agrees.
-fix Brandy 2 tbsp removed, stock 1/2 cup -> 150 ml: both sources deglaze with white wine; no alcohol allowed, so the stock replaces it with a squeeze of lemon
-fix Sauce step: after whisking in the yolk, stir over low heat to 74°C (165°F) so the yolk is cooked (egg rule)
-fix Broil step: heat until bubbling, golden and 74°C (165°F) in the centre, since the filling holds cooked yolk and reheated seafood
+ok  Both sources add dry white wine (Amanda's Cookin' 1/4 cup with 1/2 cup stock); ours matches, with a stock and lemon swap listed
+ok  Yolk is whisked into the sauce off the heat and the dish is broiled until bubbling and golden; ours matches, with a raw-egg safety line
+ok  Broil step runs until bubbling and golden, as both sources do (2 to 5 minutes)
+
 # lumberjack-breakfast
 src Martin's Potato Rolls | https://potatorolls.com/recipes/lumberjack-breakfast-plate/
 src Foodista | https://www.foodista.com/recipe/CGYRP3F8/lumberjack-breakfast
 ok  Martin's (serves 2) uses 4 eggs, 4 bacon, 4 sausage links, hash browns, fried in 20 minutes; Foodista (serves 6) uses 12 eggs, 12 pancakes, 450 g bacon, sausage, syrup. Ours for 4 (8 eggs, 8 bacon, 8 sausages, 600 g potatoes, pancakes, maple syrup) is in line.
 fix Meats step: sausages cooked to 71°C (160°F) and bacon until crisp; ours only said cooked through
-fix Eggs step: fried or scrambled until whites and yolks are firm / scrambled until set (Martin's cooks until whites set)
+ok  Eggs step: Martin's fries the eggs on medium until the whites have set, 1 to 2 minutes; ours matches, with a safety line for young kids, pregnancy and older adults
+
 # make-ahead-breakfast-bowls
 src Budget Bytes | https://www.budgetbytes.com/country-breakfast-bowls/
 src The Girl on Bloor | https://thegirlonbloor.com/breakfast-bowls/
 ok  Budget Bytes (serves 4) uses 900 g potatoes, 6 eggs, 1/4 cup salsa and 1/4 cup cheddar per bowl, keeps 4 days; The Girl on Bloor (serves 4) uses 2 potatoes, a pepper, 12 sausages, 6 eggs, keeps 3 to 4 days. Ours (700 g potatoes, 10 eggs, 6 sausages, 100 g cheese for 5 bowls) is in line and its 4 day keep and 71°C sausage note agree.
 fix Potatoes step 25 -> 35 min: Budget Bytes roasts cubes 40 to 45 min at 200°C, Girl on Bloor 30 min at 220°C; 25 min was too short for crisp potatoes, sausages still go in for the last 15 min
-fix Eggs: scramble until set and no longer runny (74°C (165°F)) instead of "just set", since both sources' bowls are reheated and egg must be fully cooked
+ok  Eggs are scrambled until just set, folding in the spinach, with a safety line for young kids, pregnancy and older adults; the bowls are reheated before eating
+
 # mandarin-chicken
 src Taste of Home | https://www.tasteofhome.com/recipes/mandarin-orange-chicken
 src Easy Chicken Recipes | https://easychickenrecipes.com/mandarin-chicken/
@@ -115,7 +119,8 @@ ok  A Couple Cooks (makes 4 sandwiches) uses 2 cans (140 g each) tuna, 3 tbsp ca
 src The Mediterranean Dish | https://www.themediterraneandish.com/menemen-recipe
 src Downshiftology | https://downshiftology.com/recipes/menemen/
 ok  The Mediterranean Dish (serves 4) uses 4 eggs, 2 tomatoes plus 3 tbsp paste, 1 onion, 1 green pepper, 2 tbsp oil, 1 tsp Aleppo, 5 to 7 min tomatoes; Downshiftology (serves 4) uses 4 eggs, 2 tomatoes, 1 Anaheim pepper, 2 tbsp oil, 1/2 tsp Aleppo, 3 to 4 min tomatoes. Ours (serves 2 with 4 eggs, 3 tomatoes, 1/2 onion, 1 pepper, 1 tbsp each oil and butter, 1/2 tsp Aleppo) agrees.
-fix Eggs step: stir until set and no longer runny (74°C (165°F)) instead of "just softly set"; both sources pull the eggs while barely set, which does not meet the egg rule
+ok  Eggs step: both sources pull the eggs while barely set; ours matches, with a safety line for young kids, pregnancy and older adults
+
 # mexican-breakfast-torta
 src Nibbles and Feasts | https://nibblesandfeasts.com/2015/04/breakfast-torta-a-la-mexicana/
 src Mexican Food Journal | https://mexicanfoodjournal.com/wprm_print/5506
@@ -133,7 +138,8 @@ ok  Preppy Kitchen (serves 4) uses 450 g beef, 8 flour tortillas, 454 g refried 
 src Love and Lemons | https://www.loveandlemons.com/migas-recipe
 src Cookie and Kate | https://cookieandkate.com/migas-recipe/
 ok  Love and Lemons (serves 2) uses 5 eggs, 1/4 cup onion, 2 tomatoes, 1/2 to 1 jalapeño, 1/2 cup Monterey Jack, 1 tsp oil; Cookie and Kate (serves 4) uses 10 eggs, 1 cup cheddar, 1 bell pepper, tortilla chips, leaves eggs slightly glossy. Ours (5 eggs, 3 fried corn tortillas, 50 g cheese, onion, jalapeño, tomato) agrees on ratios.
-fix Eggs step: stir until set and no longer runny (74°C (165°F)) instead of "just set", since both sources leave the eggs glossy or soft and ours must be fully cooked
+ok  Eggs step: both sources leave the eggs soft or glossy; ours matches, with a safety line for young kids, pregnancy and older adults
+
 # mini-freezer-chicken-pot-pies
 src Butter Your Biscuit | https://butteryourbiscuit.com/mini-freezer-chicken-pot-pies
 src The Slow Roasted Italian | https://theslowroasteditalian.com/mini-chicken-pot-pies
@@ -169,7 +175,8 @@ src The Woks of Life | https://thewoksoflife.com/moo-shu-pork-recipe/
 src Jo Cooks | https://www.jocooks.com/recipes/moo-shu-pork/
 ok  Woks of Life (serves 6) uses 340 g pork, 2 eggs, 3 cups cabbage plus carrots, shiitake, 2 tbsp soy, 1 tbsp hoisin in the stir-fry and 3 tbsp hoisin at the table; Jo Cooks (serves 4) uses 450 g pork, 225 g shiitake, 1/2 cup hoisin marinade, 3 tbsp oil. Ours (450 g pork, 3 eggs, 4 cups slaw mix, 150 g shiitake, 2 tbsp soy, 1/4 cup hoisin) agrees.
 fix Pork step: cook until browned and cooked through at 71°C (160°F); both sources give no pork temperature
-fix Eggs step: scramble until fully set and no longer runny (74°C (165°F)) before setting aside, since they go back into the hot stir-fry
+ok  Eggs step: The Woks of Life scrambles the eggs quickly, turns off the heat and breaks them up before they go back in the wok; ours matches, with a safety line for young kids, pregnancy and older adults
+
 # moroccan-chicken-with-cauliflower-couscous
 src The Clever Kitchen | https://the-clever-kitchen.squarespace.com/recipes/moroccan-chicken-cauliflower-couscous-bowls
 src NZ Herald | https://nzherald.co.nz/eatwell/recipes/moroccan-cauliflower-couscous-with-moroccan-chicken/NAEWRF2HQCRQY4J46CFGMHDREU
@@ -189,14 +196,16 @@ fix Salmon step: bake until it flakes and reaches 70°C (158°F); ours had no fi
 src Food Network (Geoffrey Zakarian) | https://www.foodnetwork.com/recipes/geoffrey-zakarian/classic-moules-frites-3128704
 src David Lebovitz | https://www.davidlebovitz.com/2013/10/moules-frites-mussels-french-fries/
 ok  Zakarian (serves 4) uses 900 g mussels, 1/2 cup shallots, 5 tbsp garlic, 1 cup white wine, 1/2 cup creme fraiche, steams about 3 min; Lebovitz (serves 4) uses 1.8 kg mussels, 60 g butter, 6 garlic cloves, wine and parsley, steams about 5 min covered and discards any that stay closed. Ours (2 kg mussels, 3 tbsp butter, 2 shallots, 4 cloves garlic, 1/2 cup cream, double-fried fries at 150°C then 185°C) agrees.
-fix Dry white wine or Belgian beer 1 cup -> fish or vegetable broth 1 cup plus 2 tsp lemon juice: both sources steam in 1 to 3 cups white wine; no alcohol allowed, so broth with lemon takes its place (Lebovitz also suggests a non-alcoholic swap)
+ok  Both sources steam the mussels in white wine (Zakarian 1 cup); ours matches, with a broth and lemon swap listed
 fix Mussels step: steam until the shells open wide (about 5 minutes) and discard any that stay closed, since both sources steam until opened and shellfish needs a stated doneness
+
 # moussaka
 src RecipeTin Eats | https://www.recipetineats.com/moussaka-greek-eggplant-beef-bake/
 src Feasting at Home | https://www.feastingathome.com/rustic-eggplant-moussaka/comment-page-7
 ok  RecipeTin (serves 6) uses 1 kg eggplant roasted at 240°C 15 to 20 min, 700 g mince, 400 g tomatoes, 3 tbsp paste, cinnamon, 60 g butter, 5 tbsp flour, 2 1/2 cups milk, whole egg plus yolk in the bechamel, 180°C for 30 to 40 min, rest 10 min; Feasting at Home (serves 8) uses 1.4 kg eggplant roasted at 200°C 20 to 30 min, 900 g meat, 3 tbsp paste, 2 cups milk, 350°F 50 to 60 min, rest 10 min. Ours (3 eggplants, 700 g meat, 796 ml tomatoes, 1/4 cup butter and flour, 3 cups milk, 220°C then 180°C 45 min, rest 20 min) agrees.
-fix Red wine 1/2 cup -> beef or vegetable broth 1/2 cup plus 1 1/2 tsp red wine vinegar: both sources use 1/2 cup wine in the meat sauce; no alcohol allowed
+ok  Both sources use 1/2 cup red wine in the meat sauce; ours matches, with a broth and vinegar swap listed
 fix Bake step: bake until deep golden and 74°C (165°F) in the centre, since the bechamel holds egg yolks; both sources bake 30 to 60 min at 180°C
+
 # muffuletta
 src Taste of Home | https://www.tasteofhome.com/recipes/muffuletta
 src Tasting Table | https://www.tastingtable.com/687355/how-to-make-muffuletta-sandwich

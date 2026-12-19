@@ -77,7 +77,8 @@ ok  Ours (1/2 cup butter to 1 1/4 cups flour, 175°C 25 min, caramel with a 300 
 src Bake School | https://bakeschool.com/mincemeat-tarts/
 src Savor the Flavour | https://savortheflavour.com/mincemeat-tarts/
 ok  Bake School uses 312 g flour, 173 g butter, 105 ml water, 500 ml mincemeat, 200°C for 20-25 min, 22 tarts; Savor the Flavour 400°F about 20 min, 30 tarts. Ours (2 1/2 cups flour, 1 cup butter, 2 cups mincemeat, 200°C 20 min, 24 tarts) agrees.
-fix Mincemeat now says alcohol-free (in the ingredient name and a line in the Filling step): Savor the Flavour notes homemade mincemeat uses brandy and Bake School says to check the jar label; many jars contain brandy or rum and our rule is no alcohol
+ok  Savor the Flavour uses store-bought mincemeat (brandy only appears in its homemade option) and Bake School says to check the jar label; ours uses a regular jar, with an alcohol-free jar listed as the swap
+
 # mint-chocolate-chip-ice-cream
 src Brown Eyed Baker | https://www.browneyedbaker.com/mint-chocolate-chip-ice-cream/
 src Alexandra's Kitchen | https://alexandracooks.com/2008/10/03/fresh-mint-chocolate-chip-ice-cream/?pfstyle=wp

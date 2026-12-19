@@ -277,7 +277,7 @@ fix  The Mediterranean Dish uses labneh; we use thick full-fat Greek yogurt (eas
 src Cooking With Ayeh | https://cookingwithayeh.com/mirza-ghasemi/
 src Unicorns in the Kitchen | https://www.unicornsinthekitchen.com/mirza-ghasemi-eggplants-tomatoes/
 ok  Base follows Cooking With Ayeh: 700 g eggplant, 350 g Roma tomatoes, 3 eggs, 1 tbsp tomato paste, 2 tbsp olive oil, oven option 180°C (350°F) for 30 to 40 minutes, 15-minute covered simmer; Unicorns in the Kitchen uses 3 eggplants, 4 tomatoes, 3 eggs, 3 tbsp oil and 7 garlic cloves, so we took 5 garlic cloves and 3/4 tsp turmeric (Ayeh 1 tsp, Unicorns 1/2 tsp) as the middle
-fix  Both sources leave the eggs soft or runny; we cook them until completely set (74°C, Health Canada's temperature for egg dishes). Total time is longer than either source because we roast the eggplants in the oven
+ok  Both sources leave the eggs soft or runny (Cooking With Ayeh: soft and creamy, stirred slowly, not scrambled); ours matches, with a safety line for young kids, pregnancy and older adults. Total time is longer than either source because we roast the eggplants in the oven
 
 # spinach-borani-persian-spinach-yogurt-dip
 src Unicorns in the Kitchen | https://www.unicornsinthekitchen.com/?p=1321

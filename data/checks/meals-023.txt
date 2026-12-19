@@ -122,7 +122,7 @@ ok  Shaoxing wine is left out of the braise (The Woks of Life uses 1/4 cup, Red 
 src Omnivore's Cookbook | https://omnivorescookbook.com/pork-chop-bun/
 src The Woks of Life | https://thewoksoflife.com/pork-chop-bun/
 ok  Follows Omnivore's Cookbook (2 tbsp light soy, 4 garlic cloves, 1 tsp sugar, 1/4 tsp each pepper and salt, 1/8 tsp five-spice for 4 chops 1 cm thick, marinated 1 hour to overnight, seared in 2 tbsp oil pressed flat; buttered toasted Portuguese rolls, tomato, lettuce); The Woks of Life marinates 6 chops 2 hours to overnight with 1 tbsp soy, 1 garlic clove, 1/2 tsp each sugar and salt, 1/8 tsp five-spice and fries them in a corn-flake crust 2-3 minutes a side, served with sliced onion as ours is
-ok  Shaoxing wine is left out of the marinade (Omnivore's uses 2 tbsp, The Woks of Life 1 tbsp); soy and garlic carry the flavour without it
+ok  Shaoxing wine is in the marinade (Omnivore's uses 2 tbsp, The Woks of Life 1 tbsp); ours uses 2 tbsp, with a broth and rice vinegar swap listed
 fix Cooked to 71°C, Health Canada's temperature for pork; Omnivore's Cookbook takes the chops off at 60°C to rest up to 63-65°C, and The Woks of Life gives no temperature
 
 # durban-chicken-bunny-chow
