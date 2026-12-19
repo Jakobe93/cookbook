@@ -39,7 +39,7 @@ irish-barmbrack-tea-fruit-loaf | keeps 7 ; freezes 3 ; window 8-24h @1: Soak the
 
 irish-apple-cake-with-custard-sauce | keeps 3 ; window 0-48h @1: Make the custard and refrigerate
 
-dundee-cake | keeps 7 ; freezes 3 ; window 8-24h @1: Soak the fruit overnight
+dundee-cake | keeps 42 ; freezes 3 ; window 8-24h @1: Soak the fruit overnight
 
 banbury-cakes | keeps 3 ; freezes 3
 
