@@ -16,13 +16,13 @@ fix Brown step "no pink (71°C)" -> "no pink and 74°C (165°F)": chicken livers
 # dry-fried-szechuan-green-beans
 src Omnivore's Cookbook | https://omnivorescookbook.com/szechuan-dry-fried-green-beans/
 src Red House Spice | https://redhousespice.com/dry-fried-green-beans/
-ok  Omnivore's Cookbook: 1 lb beans, 2-3 tbsp oil, 3 dried chilies, 1/4 tsp ground Sichuan pepper, 3 cloves garlic, 1 tsp ginger, 1 tbsp soy, 1 tsp sugar, 6-12 min to char the beans. Red House Spice: 350 g beans, 6 chilies, 1 tsp whole peppercorns, 1 tbsp garlic, 1 tsp ginger, 12-15 min. Ours (450 g beans, 3 tbsp oil, 6 chilies, 1 tsp peppercorns, 4 cloves garlic, 1 tbsp tamari, 1 tsp sugar, 8 min) agrees; both sources add pork and Shaoxing wine, which ours leaves out to stay vegan and alcohol-free.
+ok  Omnivore's Cookbook: 1 lb beans, 2-3 tbsp oil, 3 dried chilies, 1/4 tsp ground Sichuan pepper, 3 cloves garlic, 1 tsp ginger, 1 tbsp soy, 1 tsp sugar, 2 tbsp Shaoxing wine added with the beans and soy, 6-12 min to char the beans. Red House Spice: 350 g beans, 6 chilies, 1 tsp whole peppercorns, 1 tbsp garlic, 1 tsp ginger, 12-15 min. Ours (450 g beans, 3 tbsp oil, 6 chilies, 1 tsp peppercorns, 4 cloves garlic, 1 tbsp tamari, 1 tsp sugar, 8 min) agrees, with the Shaoxing wine and a broth swap listed; both sources add pork, which ours leaves out to stay vegan
 
 # duchess-potatoes
 src Preppy Kitchen | https://preppykitchen.com/duchess-potatoes/
 src The Kitchen Magpie | https://www.thekitchenmagpie.com/duchess-potatoes/
 ok  Preppy Kitchen: 900 g potatoes, 4 tbsp butter, 3 yolks, 425°F, 20 min for 6. Kitchen Magpie: 2 lb potatoes, 6 tbsp butter, 2 yolks, 420°F, 15-20 min. Ours (900 g, 1/4 cup butter, 3 yolks, 220°C/425°F, 20 min) matches.
-fix Bake step: added "and the middle reaches 74°C (165°F)": the yolks and egg wash must cook through and neither source gives a safe temperature
+ok  Bake until the ridges are deep golden, as both sources do, with no added 74°C reading
 
 # edamame-succotash
 src Love and Lemons | https://www.loveandlemons.com/edamame-corn-succotash/
@@ -38,7 +38,7 @@ ok  Sudachi: 200 g pods per 6 as a small snack, boil about 3 min (5 for large po
 src The Woks of Life | https://thewoksoflife.com/egg-drop-soup/
 src Budget Bytes | https://www.budgetbytes.com/2011/11/easy-egg-drop-soup/
 ok  Woks of Life: 4 cups stock, 3 tbsp cornstarch in 1/3 cup water, 3 eggs, for 6. Budget Bytes: 6 cups liquid, 1-2 tbsp cornstarch, 2 eggs. Ours (4 cups broth, 2 tbsp cornstarch, 3 eggs) sits between them.
-fix Eggs step: added "keep the soup at a gentle simmer until the eggs are fully set, 74°C (165°F)": neither source gives an egg temperature and ours had none
+ok  Egg is drizzled into the simmering soup to form ribbons, as both sources do; no added 74°C reading
 
 # egg-fried-rice-side
 src Omnivore's Cookbook | https://omnivorescookbook.com/egg-fried-rice/

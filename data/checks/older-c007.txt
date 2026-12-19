@@ -29,8 +29,9 @@ fix Mix step: added that the chicken must be cooked to 74°C (165°F) and chille
 src RecipeTin Eats | https://www.recipetineats.com/dan-dan-noodles-spicy-sichuan-noodles/comment-page-3/
 src Christie at Home | https://christieathome.com/blog/dan-dan-noodles
 ok  RecipeTin Eats (serves 4) uses 250 g pork, 500 g noodles, 2 tbsp sesame paste, 4 tbsp soy, 3 tbsp chili oil, 1 tsp Sichuan pepper, 3 tsp sugar; Christie at Home (serves 4) 225 g pork, 450 g noodles, 2 tbsp sesame paste, 2-3 tbsp chili oil, 2 tsp black vinegar. Ours (250 g pork, 400 g noodles, 3 tbsp tahini, 3 tbsp soy, 1 tbsp vinegar, 3 tbsp chili oil) agrees.
-fix Shaoxing wine 1 tbsp -> vegetable broth 1 tbsp plus a few drops of the black vinegar in the pork step: no alcohol allowed; RecipeTin itself offers extra stock instead of the wine
+ok  RecipeTin Eats adds Shaoxing wine to the pork; ours now matches (1 tbsp), with a vegetable broth and black vinegar swap listed
 fix Sauce step: "a spoonful of hot water" -> 2 tbsp hot water per bowl: RecipeTin loosens the sauce with 185 ml stock and Christie with 1/2 cup noodle water for 4 bowls, a spoonful is too thick
+
 # detroit-style-pizza
 src King Arthur Baking | https://www.kingarthurbaking.com/recipes/weeknight-detroit-pizza-recipe
 src Tastes Better From Scratch | https://tastesbetterfromscratch.com/detroit-style-pizza
@@ -40,7 +41,8 @@ ok  Ours (2 1/2 cups flour, 1 cup water, 1 tsp salt, 350 g cheese, 1 cup sauce, 
 src Tasting Table | https://www.tastingtable.com/2193709/diner-style-home-fries-recipe/
 src Food Network | https://www.foodnetwork.com/recipes/ree-drummond/farmers-breakfast-3753523
 ok  Tasting Table (serves 4) uses 680 g Yukon Gold potatoes, 1/4 cup oil, onion and peppers, about 20 min in the pan; Food Network (Ree Drummond) parboils potatoes then pan-fries 10-15 min, sausage 3 min a side, bacon 7-10 min a side, eggs 2 min then 45 s flipped. Ours (700 g potatoes, 5 min parboil, 2 tbsp oil, 20 min fry) agrees.
-fix Eggs step: "any style" -> flip once and cook until whites and yolks are set with nothing runny; ours allowed runny eggs, and Food Network cooks the eggs through
+ok  Food Network fries the eggs 2 minutes, flips and cooks 45 seconds more; ours now matches, with the soft-yolk safety sentence
+
 # diner-style-hot-chicken-sandwich
 src Peter's Food Adventures | https://petersfoodadventures.com/hot-chicken-sandwich/
 src HelloFresh Canada | https://www.hellofresh.ca/recipes/hot-chicken-sandwich-60d1b93d17e83732b511f0ff
@@ -86,8 +88,9 @@ ok  Omnivore's Cookbook (serves 2-4) uses 340 g fresh noodles, 170 g chicken, 2 
 src Food Network (Laura Calder) | https://www.foodnetwork.com/recipes/duck-a-lorange-2119102
 src SBS Food (Adam Liaw) | https://www.sbs.com.au/food/the-cook-up-with-adam-liaw/recipe/quick-duck-a-la-orange/tl84u2vgz
 ok  Food Network (2 servings) uses 2 breasts, juice of 1 orange, 1/2 cup broth, 1 tbsp vinegar, 1 1/2 tbsp butter, skin side down 8-10 min; SBS (2 servings) 2 breasts started skin side down in a cold pan over medium-low, 1/4 cup sugar, 2 tbsp vinegar, 1 orange, 1 cup stock, 25 g butter. Ours (4 breasts, 2 oranges of juice, 2 tbsp sugar, 2 tbsp vinegar, 3/4 cup broth, cold-pan render) agrees.
-fix Grand Marnier or orange liqueur 2 tbsp -> orange juice 2 tbsp (sauce step updated to match): no alcohol allowed; SBS makes the sauce with no liqueur at all
+ok  Food Network adds 2 tbsp Grand Marnier or orange liqueur to the sauce; ours now matches, with an orange juice swap listed (SBS makes the sauce with no liqueur)
 fix Butter 1 tbsp -> 2 tbsp: both sources use about 3 tbsp per 4 servings to finish the sauce; ours also has cornstarch so 2 tbsp is enough
+
 # duck-confit-with-lentils
 src Delicious Magazine | https://www.deliciousmagazine.co.uk/recipes/confit-duck-with-lentils/
 src RecipeTin Eats | https://www.recipetineats.com/duck-confit/
@@ -110,12 +113,14 @@ fix Masala step: "a splash of water" -> 1 cup water: Manali uses 1 cup water for
 src I Heart Umami | https://iheartumami.com/egg-drop-noodle-soup/
 src The Woks of Life | https://thewoksoflife.com/egg-drop-soup/
 ok  I Heart Umami (1 serving) uses 2 cups stock plus 1/2 cup water, 2 eggs, 1 noodle bundle, no cornstarch; Woks of Life (serves 6) 1 l stock, 3 eggs, 3 tbsp cornstarch in 1/3 cup water, 1/2 tsp sesame oil, 1/8 tsp white pepper. Ours (1.5 l broth, 4 eggs, 2 tbsp cornstarch, 200 g noodles, 1 tsp sesame oil, 1/4 tsp white pepper) is in range.
-fix Egg drop step: added keep at a gentle simmer until the egg is set, 74°C (165°F); ours gave no doneness for the egg
+ok  Egg is drizzled into the simmering soup to form ribbons, as both sources do; no added 74°C reading
+
 # egg-foo-young
 src The Woks of Life | https://thewoksoflife.com/egg-foo-young/
 src CopyKat Recipes | https://copykat.com/easy-egg-foo-young-recipe/
 ok  Woks of Life (serves 4) uses 6 eggs, 2 cups bean sprouts, 280 g protein, 3 cups stock with 3 tbsp cornstarch for the gravy, patties about 3/4 cup each, 2-3 min a side; CopyKat (serves 4) 6 eggs, 1/2 cup cooked chicken or shrimp, 1/2 cup mushrooms, gravy of 1 cup stock, 1 tbsp oyster sauce and 1 tbsp cornstarch, 2-3 min a side. Ours (8 eggs, 2 cups sprouts, 150 g shrimp or ham, 1 cup broth, 1 tbsp cornstarch) agrees, with more egg and less protein.
-fix Fry step: added the egg must be set all the way through, 74°C (165°F); ours only said golden
+ok  Fry until puffed and golden on both sides, as both sources do, with no added 74°C reading
+
 # egg-salad-sandwiches
 src Once Upon a Chef | https://www.onceuponachef.com/recipes/classic-egg-salad.html
 src A Family Feast | https://www.afamilyfeast.com/classic-egg-salad/comment-page-2/

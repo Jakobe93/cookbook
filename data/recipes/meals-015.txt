@@ -173,7 +173,7 @@ Vegetable oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Home fries | 20 | Parboil the diced potatoes for 5 minutes, drain, then fry with the onion in the oil until golden and crisp. Season with plenty of pepper.
 - Meats | 12 | Cook the bacon and sausages. Keep warm in a low oven. Make sure no pink is left in the sausage (71°C).
-- Eggs | 4 | Fry the eggs in butter, flipping once, until the whites and yolks are set with nothing runny.
+- Eggs | 4 | Fry the eggs in butter any style you like; for over easy, cook 2 minutes, flip and cook 45 seconds more, leaving the yolks runny. For young kids, pregnancy or older adults, cook until the yolk is firm.
 - Plate | | Serve with buttered toast, tomato slices and ketchup.
 
 # breakfast-crunchwrap | 4 | Medium
@@ -248,9 +248,9 @@ Butter | 1/2 cup | D
 Lemon | 1 | V
 Vegetable oil | 2 tbsp | S
 Salt | taste | S
-- Crab cakes | 15 | Gently mix the crab, mayo, 1 egg, mustard, seasoning, half the panko and green onions. Shape 8 patties, coat in the rest of the panko and chill. Fry in the oil until golden and 74°C (165°F) in the centre.
-- Hollandaise | 8 | Whisk the yolks with half the lemon juice and salt in a heatproof bowl set over barely simmering water until thick and 74°C (165°F). Take off the heat and whisk in the hot melted butter in a thin stream until thick.
-- Poach | 5 | Poach the eggs in simmering water with the vinegar until the whites and yolks are fully set.
+- Crab cakes | 15 | Gently mix the crab, mayo, 1 egg, mustard, seasoning, half the panko and green onions. Shape 8 patties, coat in the rest of the panko and chill. Fry in the oil 3 to 4 minutes a side until golden.
+- Hollandaise | 8 | Beat the yolks with half the lemon juice and a pinch of salt. Whisk in the hot melted butter one spoonful at a time so the yolks warm gradually without scrambling, then pour it all back into the pan off the heat and stir until thick. This uses raw eggs; for young kids, pregnancy or older adults, use pasteurized eggs.
+- Poach | 5 | Poach the eggs in barely simmering water with the vinegar for 3 to 5 minutes, depending on how runny you want the yolk. For young kids, pregnancy or older adults, cook until the yolk is firm.
 - Assemble | | Top each crab cake with a poached egg and hollandaise. Serve with lemon wedges.
 
 # huevos-divorciados | 2 | Easy

@@ -318,7 +318,7 @@ Salt and pepper | taste | S
 - Dry | 15 | Toast the bread cubes at 175°C (350°F) until dry.
 - Vegetables | 8 | Melt the butter and cook the onion, celery and garlic until soft. Add the sage and thyme.
 - Combine | | Toss the bread with the vegetables and parsley. Whisk the broth and eggs, pour over and toss until moist. Season.
-- Bake | 40 | Spread in a buttered dish, cover and bake at 190°C (375°F) for 20 minutes, then uncover and bake until crisp on top and the centre reaches 74°C (165°F).
+- Bake | 40 | Spread in a buttered dish, cover and bake at 190°C (375°F) for 20 minutes, then uncover and bake until crisp and golden on top.
 
 # cheddar-bay-style-biscuits | 12 | Easy
 All-purpose flour | 2 cup | P
@@ -495,7 +495,7 @@ Green onions | 2 | V
 Salt and white pepper | taste | S
 - Simmer | 5 | Simmer the broth with the ginger, then remove it.
 - Thicken | 1 | Whisk the cornstarch with 3 tbsp water and stir in until the broth turns glossy.
-- Eggs | | Stir the soup in a circle and slowly drizzle in the beaten eggs so they form silky ribbons. Keep the soup at a gentle simmer until the eggs are fully set, 74°C (165°F).
+- Eggs | | Stir the soup in a circle and slowly drizzle in the beaten eggs so they form silky ribbons.
 - Season | | Add the tamari, sesame oil, white pepper and green onions.
 
 # vegetable-spring-rolls | 16 | Medium
@@ -660,13 +660,14 @@ Fresh ginger, minced | 1 tbsp | V
 Dried red chilies | 6 | P
 Szechuan peppercorns | 1 tsp | P
 Preserved mustard greens or chopped olives (optional) | 2 tbsp | P
+Shaoxing wine (or vegetable broth + 1 tsp rice vinegar) | 2 tbsp | P
 Tamari | 1 tbsp | P
 Sugar | 1 tsp | P
 Vegetable oil | 3 tbsp | S
 Salt | 1/2 tsp | S
 - Blister | 8 | Dry the beans well. Fry in the oil over medium-high, stirring, until wrinkled and blistered. Remove.
 - Aromatics | 1 | In the remaining oil, fry the chilies and peppercorns until fragrant, then the garlic, ginger and mustard greens.
-- Toss | 1 | Return the beans with the tamari, sugar and salt and toss over high heat.
+- Toss | 1 | Return the beans with the Shaoxing wine, tamari, sugar and salt and toss over high heat.
 
 # roasted-radishes | 4 | Easy
 Radishes, halved | 450 g | V

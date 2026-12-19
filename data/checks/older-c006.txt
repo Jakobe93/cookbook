@@ -37,7 +37,8 @@ fix Slow cook timer 25 -> 40 minutes: Scandi Cuisine simmers 40 to 45 minutes an
 src Food.com | https://www.food.com/recipe/bacon-eggs-and-toast-my-version-470629
 src Just A Pinch | https://www.justapinch.com/recipes/breakfast/egg-breakfast/fried-eggs-and-bacon.html
 ok  Food.com serves 1 with 2 eggs, 2 to 3 slices bacon, 2 slices bread, 1 1/2 tbsp butter; Just A Pinch serves 2 to 4 with 6 to 8 slices bacon, 4 eggs, 4 slices bread, cooked on medium then low. Ours (6 bacon, 4 eggs, 4 bread for 2) agrees.
-fix Eggs: "fry the eggs to how you like them" -> "until the whites and yolks are fully set": Food.com leaves yolks runny, which breaks the no undercooked eggs rule
+ok  Food.com fries the eggs to taste with runny yolks; ours now matches, with the soft-yolk safety sentence
+
 # classic-blt
 src Budget Bytes | https://www.budgetbytes.com/classic-blt-sandwich/
 src The Kitchen Magpie | https://www.thekitchenmagpie.com/classic-blt-sandwich-recipe/
@@ -112,15 +113,17 @@ ok  Lindsay Pleskot uses 1/2 cup cottage cheese and 1 sliced tomato per slice of
 src Tastes Better From Scratch | https://tastesbetterfromscratch.com/crab-cake-benedict/
 src Tasty | https://www.tasty.co/recipe/crab-cakes-eggs-benedict
 ok  Tastes Better From Scratch uses 1 lb crab, 2 tbsp mayo, 2 eggs, 4 yolks and 4 tbsp butter for hollandaise, 4 servings; Tasty 2 cans crab, 3 tbsp mayo, 3/4 cup panko, hollandaise of 1 yolk and 1/2 cup butter, crab cakes 3 to 4 minutes a side. Ours (300 g crab for 8 small cakes, 3 tbsp mayo, 1/2 cup panko, 3 yolks, 1/2 cup butter) agrees.
-fix Crab cake step: added "74°C (165°F) in the centre" because the cakes hold a raw egg
-fix Hollandaise now cooked: whisk yolks with lemon juice over barely simmering water to 74°C (165°F), then butter; both sources blend raw yolks with hot butter, which leaves them undercooked
-fix Poach step: eggs poached until whites and yolks are fully set, about 5 minutes (both sources leave a runny yolk, not allowed)
+ok  Crab cakes fry 3 to 4 minutes a side until golden, as Tastes Better From Scratch does, with no temperature
+ok  Hollandaise: both sources warm raw yolks with hot melted butter; ours now does the same, with a raw-egg safety sentence
+ok  Poached 3 to 5 minutes for a runny yolk, as Tastes Better From Scratch does, with the soft-yolk safety sentence
+
 # crab-cakes-with-remoulade
 src Brown Eyed Baker | https://www.browneyedbaker.com/?p=18107
 src Food Network (Tyler Florence) | https://www.foodnetwork.com/recipes/tyler-florence/the-ultimate-crab-cakes-with-remoulade-recipe-1941281.amp
 ok  Brown Eyed Baker (serves 4, 8 cakes) uses 1 lb crab, 1 1/2 cups panko, 4 tbsp oil, chilled 30 minutes, 3 to 6 minutes a side; Tyler Florence 1 lb crab, fried about 5 minutes a side. Ours (450 g crab, 8 cakes, 3/4 cup panko, 20 minute chill, 4 minutes a side) agrees.
 fix Mayonnaise 1/3 cup -> 2/3 cup: cakes take 3 tbsp, which left only about 2 tbsp for the remoulade; Brown Eyed Baker uses 1/2 cup remoulade for 4 and Tyler Florence 2 cups for 6 to 8
-fix Fry step: added "74°C (165°F) in the centre" because the cakes hold a raw egg
+ok  Fry step cooks the cakes until deep golden, about 4 minutes a side, as Brown Eyed Baker does, with no added 74°C reading
+
 # crab-salad-rolls
 src Lord Byron's Kitchen | https://www.lordbyronskitchen.com/crab-salad-rolls/
 src America's Test Kitchen | https://www.americastestkitchen.com/recipes/16875-crab-rolls
@@ -134,7 +137,8 @@ fix Cook step: added "then cook until the second side is set through": Sugar Fre
 src Mel's Kitchen Cafe | https://www.melskitchencafe.com/strawberries-and-cream-stuffed-french-toast/
 src I Am Baker | https://iambaker.net/stuffed-french-toast
 ok  I Am Baker (serves 4) uses 8 slices, 4 oz cream cheese, 2 tbsp confectioners' sugar, 8 strawberries, 2 eggs, 1/2 cup milk, 3 tbsp butter, 3 to 4 minutes a side; Mel's (serves 6) 227 g cream cheese, 4 eggs, 1 1/2 cups milk, 2 to 3 minutes a side. Ours (8 slices, 125 g cream cheese, 3 eggs, 2/3 cup milk) agrees.
-fix Cook step: egg custard is now cooked until fully set (74°C (165°F)) as well as golden; neither source gives a safe doneness cue
+ok  Cook until golden on both sides with the filling warm, as I Am Baker does (3 to 4 minutes a side); no added 74°C reading
+
 # cream-of-mushroom-soup
 src Well Plated | https://www.wellplated.com/mushroom-soup/
 src RecipeTin Eats | https://www.recipetineats.com/mushroom-soup/
@@ -162,7 +166,8 @@ fix Fry step: added "reaches 70°C (158°F)" so the fish has a stated doneness t
 src Tastes Better From Scratch | https://tastesbetterfromscratch.com/fish-and-chips
 src Food Network (Anne Burrell) | https://www.foodnetwork.com/recipes/anne-burrell/fish-and-chips-recipe-1949104
 ok  Tastes Better From Scratch (1 1/2 lb fish) uses 1 cup flour, 1/2 cup cornstarch, 1 1/2 tsp baking powder, 1 cup liquid, oil at 175°C (350°F) for 5 to 7 minutes; Anne Burrell 2 cups flour, 1 bottle liquid, chips at 160°C (325°F) then 190°C (375°F). Ours (700 g fish, 1 cup batter flour, 1 tsp baking powder, 1 cup liquid, chips 150°C then 180°C, fish 180°C, 70°C) agrees.
-fix Cold beer or sparkling water -> cold sparkling water (ingredient and batter step): no alcohol; Tastes Better From Scratch says club soda or sparkling water works the same
+ok  Anne Burrell's batter uses cold beer; ours now uses 1 cup cold beer, with a sparkling water swap listed (Tastes Better From Scratch says club soda or sparkling water works the same)
+
 # crispy-fried-chicken-bucket
 src Once Upon a Chef | https://www.onceuponachef.com/recipes/fried-chicken.html
 src Brown Eyed Baker | https://www.browneyedbaker.com/?p=25581
@@ -171,12 +176,14 @@ ok  Once Upon a Chef (3 1/2 to 4 lb chicken, serves 4 to 6) uses 2 cups buttermi
 src The Kitchn | https://www.thekitchn.com/croissant-breakfast-sandwich-265098
 src The Forked Spoon | https://theforkedspoon.com/croissant-breakfast-sandwich-recipe/
 ok  The Forked Spoon (4 croissants) uses 6 eggs, 6 oz ham, 6 cheese slices, 1 tbsp butter, 1 tsp Dijon each; The Kitchn (6 croissants) 12 eggs, 4 oz ham, 6 oz cheddar, 2 tbsp Dijon. Ours has 1 egg per croissant, a normal single-egg diner build, with the same fillings.
-fix Egg step: eggs cooked until whites and yolks are fully set; The Kitchn stops with the eggs slightly wet which breaks the no undercooked eggs rule
+ok  The Kitchn stops with the eggs scrambled slightly wet; ours now matches, with the soft-yolk safety sentence
+
 # croque-madame
 src Tastes Better From Scratch | https://tastesbetterfromscratch.com/croque-madame/
 src Saveur | https://www.saveur.com/article/recipes/croque-madame-sandwich
 ok  Tastes Better From Scratch (serves 4) uses 8 slices, 8 ham slices, 6 oz Gruyère, 1/4 cup each butter and flour with 1 1/2 cups milk, oven 220°C (425°F) 5 to 6 minutes then broil; Saveur (serves 6) 3 tbsp butter, 3 tbsp flour, 2 cups milk. Ours (200 g Gruyère, 2 tbsp butter and flour, 1 1/4 cups milk, 200°C then broil) agrees.
-fix Egg step: both fry the eggs with runny yolks; ours now fries until whites and yolks are fully set (no undercooked eggs rule)
+ok  Both fry the eggs with runny yolks; ours now matches, with the soft-yolk safety sentence
+
 # croque-monsieur
 src PBS Food | https://www.pbs.org/food/recipes/croque-monsieur
 src RecipeTin Eats | https://recipetineats.com/croque-monsieur-french-ham-cheese-sandwich

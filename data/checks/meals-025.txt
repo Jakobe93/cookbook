@@ -17,7 +17,7 @@ src Feel Good Foodie | https://feelgoodfoodie.net/recipe/scrambled-eggs-with-cot
 src Well Plated | https://www.wellplated.com/cottage-cheese-eggs/
 ok  Feel Good Foodie: 4 eggs, 1/2 cup cottage cheese and 1 tbsp butter for 2, cooked over medium 3-5 min by pushing the edges in, served with toast and chives; we follow its amounts with less butter
 ok  Well Plated: 3 eggs, 1/2 cup low-fat cottage cheese and 1/2 tbsp butter, turned to low once the butter melts, 3-5 min, no added salt because the cottage cheese is salty; we use its butter, low heat and only a pinch of salt
-fix Both take the eggs off while still a little wet; we cook until no runny egg is left, as Health Canada advises for egg dishes
+ok  Both sources take the eggs off the heat while still a little wet; ours now matches, with the soft-egg safety sentence
 
 # smoked-salmon-egg-wraps
 src Eggland's Best | https://www.egglandsbest.com/recipes/egg-wraps-with-smoked-salmon

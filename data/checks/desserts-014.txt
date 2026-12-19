@@ -106,7 +106,7 @@ ok  Once Upon a Chef (base): 2 cups milk, 4 eggs, 4 oz chocolate, 1 cup sugar, 2
 src Little Sunny Kitchen | https://littlesunnykitchen.com/croissant-bread-pudding/
 src The Recipe Critic | https://therecipecritic.com/croissant-bread-pudding/
 fix Little Sunny Kitchen (base) uses 6 eggs, 1 cup each milk and cream, only 1/4 cup sugar and 1 tsp vanilla for 8 cups of croissant; The Recipe Critic uses 8 eggs, 4 cups of liquid and 2 cups sugar for 12 croissants plus a butter sauce, so I used 1/2 cup sugar, 2 tsp vanilla and 1 tsp cinnamon as a middle and left out the sauce
-ok  Bake covered 30 minutes, then uncovered 10 to 15, until the centre reaches 70°C (160°F) (Little Sunny Kitchen); I state 74°C (165°F), Health Canada's temperature for egg dishes, and The Recipe Critic bakes 45 to 50 minutes at the same 180°C (350°F)
+ok  Bake covered 30 minutes, then uncovered 10 to 15, until the centre reaches 70°C (160°F), as Little Sunny Kitchen says; ours now matches, and The Recipe Critic bakes 45 to 50 minutes at the same 180°C (350°F)
 
 # chai-rice-pudding
 src Food52 | https://food52.com/recipes/20863-chai-tea-rice-pudding

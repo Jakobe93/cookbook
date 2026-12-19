@@ -115,7 +115,7 @@ fix Rice amount is mine (Just One Cookbook serves it with rice and cabbage); the
 src Korean Bapsang | https://koreanbapsang.com/dak-galbi/
 src My Korean Kitchen | https://mykoreankitchen.com/dak-galbi/
 ok  Follows Korean Bapsang (serves 4: 1 lb thighs, 8 oz each cabbage and rice cakes soaked 20 minutes, 6 oz sweet potato, 6-8 perilla leaves, 2 scallions; sauce of 2 tbsp gochugaru, 1 tbsp sugar plus 1/2 tbsp syrup, 1 tsp curry powder, 2 tbsp soy, 2 tbsp gochujang, 1 tbsp garlic, 1 tsp ginger, 1 tbsp sesame oil; 5 minutes, then 3-4 more with perilla and scallions). My Korean Kitchen (500 g thighs for 3, 3 tbsp gochujang, 1 tbsp gochugaru) cooks 3-4 minutes then 10-15 on medium, marinating 30 minutes to overnight
-ok  Korean Bapsang's 2 tbsp rice wine is left out (the author says it can be omitted) and replaced with 2 tbsp water; its syrup is replaced with sugar, its own suggestion. Perilla is optional, as it can be hard to find
+ok  Korean Bapsang's sauce uses 2 tbsp rice wine; ours now matches, with a water swap listed; its syrup is replaced with sugar, its own suggestion. Perilla is optional, as it can be hard to find
 fix Chicken cooked to 74°C, Health Canada's temperature for poultry, since neither source gives one; rice amount is mine (both serve it with rice)
 
 # jangjorim-korean-soy-braised-beef-and-eggs-with-rice
@@ -141,7 +141,7 @@ ok  Salt and pepper amounts are mine, as Panlasang Pinoy says "to taste"; the eg
 src Cooking Therapy | https://www.cooking-therapy.com/wprm_print/vietnamese-grilled-lemongrass-pork-chop-with-broken-rice-com-suon-nuong
 src Fifteen | https://www.fifteen.net/wprm_print/com-tam-suon-recipe-vietnamese-broken-rice-with-pork-chops
 ok  Doubled from Cooking Therapy (serves 2: 1 lb chops; 2 garlic, 2 lemongrass, 1 shallot, 3 tbsp each fish sauce and soy, 1 tbsp oyster sauce, 3 tbsp oil, 1 tbsp each honey and brown sugar; marinated 3 hours or overnight; baked at 375°F 15 minutes, flipped and brushed, 15 more; 2 tbsp oil poured over green onions). Fifteen marinates in honey, oyster and fish sauce, then bakes at 200°C 10 + 5 + 5 minutes with brushing, and cooks broken rice 1:1 with water 15 minutes
-fix Cooking Therapy takes the pork to 145°F; we use 71°C, Health Canada's temperature for pork. Both serve a fried egg cooked to taste; ours is fried until the yolk is firm. Neither gives amounts for the fish sauce dip, so it is left out and pickled carrots and daikon are suggested as a side
+ok  Cooking Therapy takes the pork to 145°F; we use 71°C, Health Canada's temperature for pork. Both serve a fried egg cooked to taste; ours now fries it to taste with the soft-yolk safety sentence. Neither gives amounts for the fish sauce dip, so it is left out and pickled carrots and daikon are suggested as a side
 
 # bistek-tagalog-filipino-beef-steak-and-onions
 src Kawaling Pinoy | https://www.kawalingpinoy.com/bistek/

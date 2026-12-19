@@ -50,7 +50,7 @@ src The Mediterranean Dish | https://www.themediterraneandish.com/crema-catalana
 src Tastes Better From Scratch | https://tastesbetterfromscratch.com/crema-catalana/
 ok  Base is The Mediterranean Dish: 4 cups milk, 8 yolks, 3/4 cup sugar (1/2 cup custard, 1/4 cup topping), 3 tbsp cornstarch, 1/2 tsp salt, lemon and orange strip, cinnamon stick; 6 ramekins; cooked about 5 minutes until it bubbles; chilled at least 4 hours; keeps 4 days
 ok  Tastes Better From Scratch uses 3 cups milk, 6 yolks, 3/4 cup sugar and about 3 tbsp cornstarch (same 2 yolks per cup of milk) and cooks 7-10 minutes; same chill time
-fix  Custard is cooked until it bubbles, which is above 74°C (Health Canada's temperature for egg dishes); neither source gives a thermometer reading
+ok  The Mediterranean Dish cooks the custard until it bubbles; ours matches, with no added 74°C reading
 
 # torrijas
 src The Mediterranean Dish | https://www.themediterraneandish.com/torrijas-spanish-french-toast/

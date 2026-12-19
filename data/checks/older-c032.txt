@@ -105,7 +105,7 @@ src Sugar Spun Run | https://sugarspunrun.com/eclairs-recipe/
 src King Arthur | https://www.kingarthurbaking.com/recipes/cream-puffs-and-eclairs-recipe
 ok  Sugar Spun Run (14 eclairs) uses 1 cup water, 1/2 cup butter, 1 cup flour, 4 eggs, 200°C for 30 minutes; King Arthur (20 to 24) uses 1 cup water, 1/2 cup butter, 1 1/4 cups flour, 4 eggs, 220°C then 175°C for 40 minutes. Ours (1 cup water, 1/2 cup butter, 1 cup flour, 4 eggs, 200°C 30 minutes, 12 eclairs) agrees.
 ok  Pastry cream: Sugar Spun Run uses 2 cups cream and milk, 5 yolks, 1/3 cup plus 3 tbsp sugar, 3 tbsp cornstarch; ours 2 cups milk, 4 yolks, 1/2 cup sugar, 3 tbsp cornstarch. Glaze: King Arthur 170 g chocolate to 1/2 cup cream; ours 115 g to 1/2 cup.
-fix Pastry cream: cook until thick, bubbling and at least 74°C (165°F), so the yolks are cooked and the cornstarch is done (ours only said "until thick")
+ok  Pastry cream cooks until thick, as Sugar Spun Run does; ours now matches, with no added 74°C reading
 
 # chocolate-fudge
 src Brown Eyed Baker | https://www.browneyedbaker.com/classic-fudge/
@@ -135,9 +135,9 @@ src RecipeTin Eats | https://www.recipetineats.com/chocolate-mousse/
 src Cooking Classy | https://www.cookingclassy.com/chocolate-mousse/comment-page-4/
 src Blue Bowl Recipes | https://bluebowlrecipes.com/chocolate-mousse-no-raw-eggs/
 ok  RecipeTin Eats (serves 4) uses 125 g dark chocolate, 10 g butter, 3 eggs, 3 tbsp sugar, 1/2 cup cream; Cooking Classy (6) uses 200 g chocolate, 4 yolks, 1/4 cup sugar, 2 cups cream; Blue Bowl (8) uses 120 g chocolate, 3 yolks, 2 tbsp butter, 1/2 cup cream. Ours (200 g chocolate, 2 tbsp butter, 4 eggs, 3 tbsp sugar, 1 cup cream for 6) is in the same range.
-fix Raw yolks and raw whites: RecipeTin Eats folds in raw eggs, which breaks the egg rule. Cooking Classy cooks the yolks to 71°C and Blue Bowl to 74°C (165°F), so ours now cooks the yolks with half the sugar and 1/4 cup cream to 74°C (165°F)
-fix Whites: whisked with the sugar and salt over simmering water to 74°C (165°F), then whipped to glossy stiff peaks (a Swiss meringue), instead of whipping them raw
-fix Whipped cream: now 3/4 cup (the other 1/4 cup goes into the yolk base); total cream stays 1 cup
+ok  RecipeTin Eats folds in raw whisked yolks and raw whipped whites; ours now matches, with a raw-egg safety sentence
+ok  Whites are beaten with the sugar to firm peaks and folded in, as RecipeTin Eats does; no Swiss meringue
+ok  All 1 cup cream is whipped to stiff peaks, as RecipeTin Eats does
 
 # chocolate-peanut-butter-cupcakes
 src Sally's Baking Addiction | https://sallysbakingaddiction.com/peanut-butter-cupcakes/print/66519/
@@ -155,7 +155,7 @@ fix Icing sugar 1 1/4 cup -> 2 cup: both sources use 2 1/2 to 3 cups sugar for 1
 src PBS Food | https://www.pbs.org/food/recipes/chocolate-pots-de-creme
 src Downshiftology | https://downshiftology.com/recipes/chocolate-pots-de-creme/
 ok  PBS (6 servings) uses 2 1/2 cups cream, 170 g chocolate, 4 yolks, 4 tsp sugar, 163°C water bath for 30 to 40 minutes, chill at least 4 hours; Downshiftology (6) uses 2 cups cream and milk, 170 g chocolate, 5 yolks, no sugar. Ours (1 1/2 cups cream, 1/2 cup milk, 170 g chocolate, 5 yolks, 1/4 cup sugar, 150°C, 35 minutes) agrees.
-fix Bake: added "centre reads 74°C (165°F)" because ours only said "set at the edges with a slight wobble", and baked custard must reach 74°C; Downshiftology also thickens the yolks on the stove
+ok  Bake until set at the edges with a slight wobble, as PBS does; ours matches, with no added 74°C reading
 
 # chocolate-pudding-from-scratch
 src Once Upon a Chef | https://www.onceuponachef.com/recipes/chocolate-pudding.html

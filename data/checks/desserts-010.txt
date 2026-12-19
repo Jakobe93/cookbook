@@ -109,7 +109,7 @@ src Preppy Kitchen | https://preppykitchen.com/divinity-recipe/
 src Taste of Home | https://www.tasteofhome.com/recipes/grandma-s-divinity
 ok  Base is Preppy Kitchen (2 egg whites, 2 1/4 cups sugar, 1/2 cup water, 1/2 cup corn syrup, 1/4 tsp salt, 2 tsp vanilla, 1 1/2 cups pecans, syrup to 255°F, beat 4 to 5 minutes, drop onto sheets, keeps 2 weeks)
 ok  Taste of Home uses 3 cups sugar, 2/3 cup water, 1/2 cup corn syrup, 1 cup pecans, a syrup of 252°F and beats 5 to 6 minutes; we used 123°C (253°F), between the two printed temperatures, with Preppy Kitchen's amounts
-fix  Both sources use two raw egg whites cooked only by the hot syrup. To follow the no-raw-egg rule we use carton pasteurized egg whites (1/4 cup replaces 2 large whites). Some carton whites will not whip, so the ingredient names one sold for whipping; 2 tbsp meringue powder in 1/4 cup water also works
+ok  Both sources whip two raw egg whites that are cooked by the hot syrup; ours now matches (2 egg whites), with a raw-egg safety sentence
 
 # no-churn-chocolate-peanut-butter-ice-cream
 src Food Network | https://www.foodnetwork.com/recipes/valerie-bertinelli/no-churn-chocolate-peanut-butter-ice-cream-12667983

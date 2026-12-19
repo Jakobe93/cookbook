@@ -127,7 +127,7 @@ ok  Once Upon a Chef: 1 1/2 cups rice, 2 1/2 cups water, 1 tsp salt, 10-15 min f
 src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/classic-stuffing-3364173.amp
 src Culinary Hill | https://www.culinaryhill.com/classic-oven-baked-bread-stuffing/
 ok  Food Network Kitchen: 16 cups bread, 1 stick butter, 3 cups broth, 2 eggs, 375°F, 30 min covered plus 25-30 uncovered for 8-10. Culinary Hill: 1 lb bread, 2 cups broth, 3 eggs, 400°F, 25 min covered plus 15-20. Ours bread, butter, broth and egg amounts agree.
-fix Bake step now gives 190°C (375°F) and a 74°C (165°F) centre: the oven temperature was missing and the stuffing contains raw egg
+ok  Bake step gives 190°C (375°F) with the oven temperature the sources use; no 74°C centre reading, as neither source gives one
 fix Sage 2 tbsp -> 1 tbsp: Food Network uses 1 tbsp for 16 cups of bread and Culinary Hill 1 tsp for about 1 lb
 
 # classic-tabbouleh

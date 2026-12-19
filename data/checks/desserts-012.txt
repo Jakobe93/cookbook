@@ -162,8 +162,8 @@ ok  Culinary Ginger uses a puff pastry base with 1 1/2 cups ricotta, 1 1/2 tbsp 
 src Once Upon a Chef | https://www.onceuponachef.com/recipes/chocolate-souffles.html
 src Sally's Baking Addiction | https://sallysbakingaddiction.com/chocolate-souffle
 ok  Roux-based chocolate base follows Once Upon a Chef: 2 tbsp butter, 1 tbsp flour, 1 tbsp cocoa, 1/2 cup milk, 115 g (4 oz) bittersweet chocolate, 3 eggs, 1/3 cup sugar in the whites, 190°C (375°F), four 180 ml (6 oz) ramekins. Sally's has the same yield, ramekin size, 3 eggs and 113 g chocolate, 1/2 cup butter-chocolate base instead of a roux, and bakes at 191°C (375°F) after a brief 204°C start
-ok  Once Upon a Chef offers 2 tbsp liqueur or rum as optional; left out and replaced by the extra 2 tbsp of milk the source itself suggests (150 ml milk total). Butter and sugar are listed as totals (1 tbsp + 2 tbsp butter, 25 g + 65 g sugar)
-fix Once Upon a Chef bakes 15 minutes until "slightly wobbly" and Sally's 13-14 minutes until the centre "barely jiggles". Neither gives a doneness check for eggs, so this says 15 to 17 minutes until a skewer comes out with only moist crumbs and no wet batter (the eggs are baked until set per Health Canada guidance)
+ok  Once Upon a Chef adds 2 tbsp liqueur or rum to the milk (optional, or 2 tbsp extra milk); ours now has 120 ml milk plus 2 tbsp liqueur or rum, with a milk swap listed
+ok  Once Upon a Chef bakes 15 minutes until risen, set outside and wobbling gently; ours now matches, with the soft-egg safety sentence
 
 # caramel-slice
 src RecipeTin Eats | https://recipetineats.com/caramel-slice
@@ -262,7 +262,7 @@ src David Lebovitz | https://www.davidlebovitz.com/cinnamon-ice-cream-recipe/
 src Recipe Girl | https://www.recipegirl.com/cinnamon-ice-cream/
 ok  Follow David Lebovitz (1 cup milk, 2 cups cream, 3/4 cup sugar, 5 yolks, 10 cinnamon sticks steeped 1 hour, custard strained into cold cream, chilled then churned)
 ok  Recipe Girl uses 4 yolks, 3 cups cream, 1 cup milk, 3/4 cup sugar and 2 tsp ground cinnamon, cooks the custard until thick and chills it at least 8 hours; ours chills at least 4 hours as a middle
-fix Cooked the custard to 74°C (165°F), the Health Canada temperature for egg dishes, since neither source gives one
+ok  David Lebovitz cooks the custard until it coats a spatula, with no temperature; ours now matches
 
 # cinnamon-twists
 src A Spicy Perspective | https://www.aspicyperspective.com/easy-cinnamon-twists/
@@ -386,5 +386,5 @@ ok  Sugar set at 1/4 cup (about 50 g), as SBS, since there is no meringue here
 src Leite's Culinaria | https://leitesculinaria.com/103466/recipes-creme-caramel.html
 src The Novice Chef | https://thenovicechefblog.com/classic-creme-caramel/
 ok  Base is Leite's Culinaria (1/2 cup sugar and 3 tablespoons water for the caramel; 1 1/2 cups milk, 3 1/2 tablespoons cream, 4 eggs, scant 2/3 cup sugar, vanilla; 150°C (300°F), water bath halfway up, 30 to 45 minutes, centre 76 to 79°C, chilled overnight); The Novice Chef bakes at the same 150°C (300°F) for 40 to 45 minutes in a water bath, with 2 1/2 cups milk to 3 eggs and 2 yolks and chills 3 to 4 hours
-fix  Sugar listed as one total (1/2 cup caramel plus 10 tablespoons custard, about 1 1/8 cups). Doneness given as "at least 74°C" (Health Canada's temperature for egg dishes), lower than Leite's 76 to 79°C, so check with a thermometer and do not overbake; chill given as 4 hours minimum as Novice Chef (3 to 4) while Leite's says overnight
+fix  Sugar listed as one total (1/2 cup caramel plus 10 tablespoons custard, about 1 1/8 cups). Doneness now follows Leite's: the centre reads 76 to 79°C; chill given as 4 hours minimum as Novice Chef (3 to 4) while Leite's says overnight
 ok  Used granulated sugar for the caramel rather than blitzing to superfine; it works with the no-stir method

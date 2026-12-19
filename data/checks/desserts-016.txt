@@ -121,7 +121,7 @@ fix Neither source gives a temperature for the custard; I cooked it to 74°C, He
 src Delicious magazine | https://www.deliciousmagazine.co.uk/recipes/dundee-cake/
 src The Daring Gourmet | https://www.daringgourmet.com/dundee-cake/
 ok  Base is Delicious magazine: 300 g raisins/currants/sultanas, 100 g glace cherries, 150 g butter, 150 g light brown sugar, 3 eggs, 225 g flour, 1 tsp baking powder, 1 tsp nutmeg, 25 g ground almonds, 25 g chopped almonds, 160°C, about 2 hours. The Daring Gourmet uses 3/4 cup butter, 1 cup brown sugar, 3 eggs, 1 1/2 cups flour, 1 tsp baking powder, about 2 1/2 cups dried fruit, 150°C (300°F), 100-120 minutes in a similar-size tin
-fix Delicious soaks the fruit in 6 tbsp whisky and feeds the cake with more; I left out all alcohol (The Daring Gourmet says traditional Dundee cake has none) and used 3 tbsp orange juice. Delicious mentions candied peel in the method but not the ingredient list, so I added about 50 g. Delicious calls for 100 g whole almonds on top; I used 40 g, about 30 almonds, which covers the top. Without the whisky feeding, the keeping time is 1 week at room temperature rather than weeks
+fix Delicious soaks the fruit in 3 tbsp whisky and feeds the cake with 3 tbsp more (1 tbsp on days 1, 3 and 5); ours now matches, with an orange juice swap listed. Delicious mentions candied peel in the method but not the ingredient list, so I added about 50 g. Delicious calls for 100 g whole almonds on top; I used 40 g, about 30 almonds, which covers the top
 
 # banbury-cakes
 src Little Sugar Snaps | https://www.littlesugarsnaps.com/banbury-cakes/
@@ -228,7 +228,7 @@ ok  Boiling the syrup 1 minute and scraping hourly for 2 hours then 3 to 4 hours
 # chocolate-frozen-custard
 src The View from Great Island | https://theviewfromgreatisland.com/chocolate-frozen-custard-recipe/
 src America's Test Kitchen | https://www.americastestkitchen.com/recipes/8467-old-fashioned-chocolate-frozen-custard
-fix Cooked to 74°C (165°F), Health Canada's temperature for egg dishes; The View from Great Island gives no temperature (coats the spoon, about 12 minutes) and America's Test Kitchen cooks to 82°C (180°F)
+ok  The View from Great Island cooks the custard until it coats the spoon, about 12 minutes, with no temperature; ours now matches
 ok  Amounts follow The View from Great Island (6 yolks, 1/2 cup sugar, 1/2 cup cocoa, 2 cups cream, 1 cup milk, 1 tsp vanilla, 1/4 tsp salt, about 1 quart); America's Test Kitchen also uses 6 yolks for 1 quart but less cocoa and some bittersweet chocolate. I left out the optional corn syrup in Great Island and America's Test Kitchen's milk powder and corn syrup
 
 # butterscotch-fudge
@@ -259,7 +259,7 @@ ok  Mother Earth News uses a little over a quart of berries, only 3/4 cup sugar,
 # chocolate-silk-pie
 src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/chocolate-silk-pie-recipe-2119381.amp
 src Live Well Bake Often | https://www.livewellbakeoften.com/french-silk-pie/
-fix Eggs are cooked to 74°C (165°F), Health Canada's temperature for egg dishes; Food Network does not give a temperature and Live Well Bake Often stops at 71°C (160°F)
+ok  Food Network whisks the eggs over simmering water until thick and pale with no temperature; ours matches
 ok  Base Food Network: 4 eggs, 3/4 cup sugar, 2 tbsp water, 10 tbsp butter, 1 cup cream, 3 oz chocolate, chilled 2-3 hours. Live Well Bake Often uses 8 oz chocolate with 1 cup butter and chills 6 hours or more; I used 115 g chocolate and 4 hours as the middle of both. Blind-baked crust (200°C/400°F, 15 + 15-20 min) follows Live Well Bake Often
 
 # italian-ricotta-pie

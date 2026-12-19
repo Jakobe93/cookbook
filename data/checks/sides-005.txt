@@ -239,7 +239,7 @@ src Dinner at the Zoo | https://www.dinneratthezoo.com/southern-cornbread-dressi
 src Add a Pinch | https://addapinch.com/southern-cornbread-dressing/
 ok  Dinner at the Zoo uses a 9-inch square cornbread, 5 slices stale bread, 10 tbsp butter (4 for the onion and celery, 6 melted into the broth), 1 large onion, 1 cup celery, 3 1/2 cups broth, 5 eggs, 1 tbsp fresh sage and 2 tbsp parsley in a 9 x 13 pan, 350°F for 45 minutes; it says salt and pepper to taste, so we give a modest 1/2 tsp each because broth is salty
 ok  Add a Pinch makes two 9 x 13 pans from a full cornbread, 3 biscuits, 3 eggs, 4 cups cream of chicken soup and 6 cups stock at 350°F for 30-45 minutes until set; it supports making ahead (up to 2 days unbaked). Freezes 2 months is from Dinner at the Zoo; Add a Pinch keeps leftovers up to a week, we say 4 days
-fix Baked until the centre reaches 74°C, Health Canada's temperature for stuffing and egg dishes, since neither source gives one
+ok  Both sources bake until set, with no thermometer reading; ours now matches
 
 # yellow-squash-casserole
 src Well Plated | https://www.wellplated.com/squash-casserole/

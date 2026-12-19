@@ -412,7 +412,7 @@ Salt and pepper | taste | S
 - Mash | 20 | Boil the potatoes until tender, drain, steam-dry and press through a ricer.
 - Mix | | Beat in the butter, yolks, parmesan, nutmeg, salt and pepper until smooth.
 - Pipe | | Heat the oven to 220°C (425°F). Pipe rosettes with a large star tip onto a lined pan and brush gently with egg.
-- Bake | 20 | Bake until the ridges are deep golden and the middle reaches 74°C (165°F).
+- Bake | 20 | Bake until the ridges are deep golden.
 
 # hasselback-potatoes | 4 | Medium
 Yukon Gold potatoes | 6 | V

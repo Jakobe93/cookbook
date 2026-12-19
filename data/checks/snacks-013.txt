@@ -224,14 +224,14 @@ fix  Neither source gives a doneness cue for the squid beyond colour; I added "o
 src Tasting Table | https://www.tastingtable.com/642619/elegant-baked-clams-casino-recipe
 src Food Network | https://www.foodnetwork.com/recipes/clams-casino-7550993.amp
 ok  Tasting Table is the base: 12 clams, 170 g (6 oz) bacon, 1/4 cup each red and green pepper, 1 shallot, 1 cup panko, 1/4 cup butter, 2 tbsp parmesan, 1 tbsp Worcestershire, salted-water soak of 30 minutes, broil 5 minutes to open and 5 to 7 minutes to finish. Food Network (Aaron May) uses 16 clams with 4 oz bacon, 1/2 cup breadcrumbs and 1/3 cup parmesan, broiling 6 to 8 minutes to open and 2 to 3 minutes to brown, so the method matches.
-fix  Left out the 2 tbsp dry white wine (Tasting Table) and the 3 oz vermouth (Food Network) to keep it alcohol-free; the lemon juice in the crumbs replaces the acidity. Added "74°C" as the Health Canada temperature for shellfish and "throw away any clam that stays shut"; neither source gives a final temperature. I also dropped the rock salt bed for crumpled foil.
+ok  Tasting Table mixes 2 tbsp dry white wine into the breadcrumb topping; ours now matches, with a broth swap listed (Food Network's vermouth is not used). Kept the 74°C shellfish temperature and the throw-away-shut-clams line; neither source gives a final temperature. Rock salt bed replaced by crumpled foil
 
 # crab-stuffed-mushrooms
 src Well Plated | https://www.wellplated.com/crab-stuffed-mushrooms/
 src Downshiftology | https://downshiftology.com/recipes/crab-stuffed-mushrooms/
 ok  Well Plated is the base: 16 oz mushrooms, 3 tbsp Greek yogurt, 1 egg yolk, 2 cloves garlic, 1/2 tsp Old Bay, 2 tbsp breadcrumbs, 2 green onions, 1/3 cup cheddar, 1/4 cup parmesan, 8 oz crab, baked at 350°F for 20 to 25 minutes.
 ok  Downshiftology uses 20 mushrooms with 8 oz crab and 4 oz cream cheese baked at 400°F for 20 to 25 minutes; same crab-to-mushroom ratio and bake time as mine. Its recipe card prints 200°F, a typo.
-fix  Added a 74°C check since the filling holds a raw egg yolk and crab; neither source gives a temperature.
+ok  Well Plated bakes 20 to 25 minutes until the filling is hot, with no temperature; ours matches
 
 # gobi-manchurian
 src Veg Recipes of India | https://www.vegrecipesofindia.com/gobi-manchurian-dry-recipe/

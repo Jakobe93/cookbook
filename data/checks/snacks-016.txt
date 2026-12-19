@@ -91,7 +91,7 @@ src My Korean Kitchen | https://mykoreankitchen.com/dakgangjeong-soy-garlic-frie
 src Beyond Kimchee | https://www.beyondkimchee.com/crispy-korean-chicken-nuggets
 ok  Base is My Korean Kitchen: boneless thighs in a cornstarch coating, fried twice at 175°C (4-5 minutes, then 2-3), soy, brown sugar, honey and garlic glaze thickened with a cornstarch slurry; halved to 450 g chicken.
 ok  Beyond Kimchee fries twice too, at 170°C for 2-3 minutes then 190°C for about 2 minutes, with a gochujang glaze; I kept the base's single 175°C temperature, which sits between them.
-fix Left out the rice wine (2 tbsp in the marinade, 2 tbsp in the sauce) and the mirin in Beyond Kimchee; the sauce uses 2 tbsp water in total instead. Added the 74°C poultry temperature that neither source states.
+ok  My Korean Kitchen uses rice wine in the marinade and sauce (halved here to 1 tbsp each), with 1 tbsp water in the sauce; ours now matches, with a water swap listed. Beyond Kimchee's mirin is not used. The 74°C poultry temperature is kept; neither source states one
 
 # hobak-jeon-korean-egg-battered-zucchini-rounds
 src Korean Bapsang | https://www.koreanbapsang.com/hobak-jeon-pan-fried-zucchini-in-egg-batter/

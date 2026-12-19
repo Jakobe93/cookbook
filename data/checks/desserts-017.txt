@@ -268,7 +268,7 @@ src The Recipe Critic | https://therecipecritic.com/chocolate-pecan-pie/
 ok  Base is Well Plated's maple version: 2 cups pecans, 6 tbsp butter, 3 eggs, 1 cup maple syrup, 1/2 cup brown sugar, 2 tbsp flour, blind-baked 9-inch crust, filling baked 40-50 minutes until set with a slight jiggle
 ok  The Recipe Critic uses 4 eggs, 1 cup corn syrup, 1 cup brown sugar, 1 cup chocolate and bakes 15 minutes at 190°C (375°F) then 35-40 at 175°C (350°F); we take its two-stage oven for a more even set
 ok  The sources disagree on chocolate: Well Plated uses 1/3 cup chips melted in, the Recipe Critic 1 cup scattered in; we use 1/2 cup melted in as a middle
-fix  Baked until the centre reads at least 74°C, Health Canada's temperature for egg dishes; Well Plated's own doneness mark is about 93°C (200°F), and the pie only needs to be set with a slight jiggle
+ok  Well Plated bakes until set with a slight jiggle; ours matches, with no added 74°C reading
 
 # mexican-chocolate-cookies
 src Hola Jalapeno | https://www.holajalapeno.com/mexican-chocolate-cookies-recipe/

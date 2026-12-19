@@ -586,12 +586,13 @@ Garlic, grated | 1 | V
 Fresh parsley, chopped | 1/4 cup | V
 Parmesan, finely grated | 2 tbsp | D
 Worcestershire sauce | 1 tbsp | P
+Dry white wine (or chicken broth + 1 tsp lemon juice) | 2 tbsp | P
 Lemon | 1 | V
 Salt | 1/2 tsp | S
 Black pepper | 1/4 tsp | S
 - Purge | 30 | Dissolve the coarse salt in a large bowl of very cold water, scrub the clams and soak them for 30 minutes so they spit out any sand. Lift them out without stirring up the bottom.
 - Open | 12 | Set the oven to high broil. Spread the clams on a baking sheet and broil for about 5 minutes, until the shells pop open; throw away any that stay shut. Cool a few minutes, then pry off and discard the top shells and loosen each clam, keeping as much juice in the bottom shell as you can.
-- Topping | 15 | Cook the bacon in a skillet over medium heat for about 10 minutes until the edges crisp, then add the peppers and shallot for 2 minutes. Lift out with a slotted spoon and keep the drippings. Mix the panko, melted butter, garlic, half the parsley, parmesan, Worcestershire, the juice of half the lemon, salt and pepper.
+- Topping | 15 | Cook the bacon in a skillet over medium heat for about 10 minutes until the edges crisp, then add the peppers and shallot for 2 minutes. Lift out with a slotted spoon and keep the drippings. Mix the panko, melted butter, garlic, half the parsley, parmesan, Worcestershire, the wine, the juice of half the lemon, salt and pepper.
 - Fill | 5 | Nestle the clams on a bed of crumpled foil on a baking sheet so they stay level. Press the panko mixture onto each clam, top with the bacon mixture and drizzle with a little bacon drippings.
 - Broil | 7 | Broil about 15 cm below the element for 5 to 7 minutes, until the crumbs are browned and the clams are steaming hot (74°C). Scatter with the rest of the parsley and serve with wedges from the other half of the lemon.
 
@@ -611,7 +612,7 @@ Fresh parsley, chopped | 1 tbsp | V
 - Prep | 15 | Heat the oven to 175°C (350°F). Wipe the mushrooms clean with a damp paper towel and pop out the stems.
 - Filling | 8 | Whisk the yogurt, egg yolk, garlic, seafood seasoning and salt. Stir in the breadcrumbs, green onions, cheddar and parmesan, then fold in the crab gently so the lumps stay whole.
 - Stuff | 7 | Mound the filling into each cap and set the caps snugly in one layer in a baking dish.
-- Bake | 25 | Bake 20 to 25 minutes, until the mushrooms are browned and the filling is hot in the middle (74°C). Leave any liquid in the dish, rest 5 minutes and scatter with parsley.
+- Bake | 25 | Bake 20 to 25 minutes, until the mushrooms are browned and the filling is hot in the middle. Leave any liquid in the dish, rest 5 minutes and scatter with parsley.
 
 # gobi-manchurian | 4 | Medium
 Cauliflower, small head, cut into small florets | 600 g | V

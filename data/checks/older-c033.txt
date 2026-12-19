@@ -15,7 +15,7 @@ ok  Both fill with whipped cream (King Arthur 2 cups cream, 1/4 cup sugar, 1 tsp
 src Once Upon a Chef | https://www.onceuponachef.com/recipes/creme-brulee.html
 src RecipeTin Eats | https://www.recipetineats.com/creme-brulee/
 ok  Once Upon a Chef uses 2 cups cream, 6 yolks, 1/2 cup sugar for 4 ramekins at 165°C (325°F) for 30-40 min; RecipeTin Eats uses 2 cups cream, 5 yolks, 1/4 cup sugar at 130°C for 35-40 min. Scaled to our 2 1/2 cups cream, ours (6 yolks, 1/2 cup sugar, 150°C, 40 min) sits between them.
-fix Bake step: added that the custard is done when the centre reads 74°C (165°F) on an instant-read thermometer: neither source gives a temperature, but egg custards must reach 74°C for safety; it still wobbles slightly at that point.
+ok  Bake until set at the edges with a slight wobble, as both sources do, with no temperature
 
 # danish-pastries
 src Natasha's Kitchen | https://natashaskitchen.com/cream-cheese-danish-recipe/

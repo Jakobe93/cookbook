@@ -340,7 +340,7 @@ src Taste | https://tastecooking.com/recipes/creamy-mushroom-hand-pies/
 src 101 Cookbooks | https://www.101cookbooks.com/mushroom-hand-pies/
 ok  Mushroom filling (450 g mushrooms, 3 tbsp butter, 3 garlic cloves, thyme, 1 1/2 tbsp flour, 1/2 cup milk), puff pastry squares and 220°C (425°F) for 20 to 25 minutes follow Taste, which makes about 8 pies
 ok  101 Cookbooks also uses 450 g mushrooms roasted with miso and Gruyere in all-butter dough at 200°C (400°F) for 15 to 20 minutes, so it supports the filling quantity but not the puff pastry timing
-fix Taste uses 1/4 cup dry white wine; left out and replaced with vegetable broth since the dish works without it
+ok  Taste whisks 1/4 cup dry white wine into the flour and butter a little at a time before the milk; ours now matches, with a vegetable broth and lemon swap listed
 
 # homemade-beef-jerky
 src Once Upon a Chef | https://www.onceuponachef.com/recipes/the-best-homemade-beef-jerky-recipe.html

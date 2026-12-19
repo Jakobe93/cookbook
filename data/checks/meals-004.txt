@@ -8,7 +8,7 @@ ok  600 g thin-sliced steak seared fast on high, peppers, onion and mushrooms, p
 # crustless-spinach-quiche
 src Downshiftology | https://downshiftology.com/recipes/crustless-quiche-spinach-gruyere/
 src The Forked Spoon | https://theforkedspoon.com/crustless-spinach-quiche/
-fix Added the doneness test (knife comes out clean, 74°C for egg dishes per Health Canada) and 30-40 minutes
+ok  Bake until just set in the middle, 30 to 35 minutes as Downshiftology does; no added knife test or 74°C reading
 ok  8 eggs with 1 cup cream, squeezed spinach and Gruyère at 180°C (350°F) match Downshiftology (6 eggs, 1 cup cream, 350°F 30-35 minutes)
 
 # chicken-thighs-with-toum-and-roasted-cauliflower

@@ -399,17 +399,18 @@ Butter, softened and divided | 3 tbsp | D
 Sugar | 90 g | P
 All-purpose flour | 1 tbsp | P
 Cocoa powder | 1 tbsp | P
-Whole milk | 150 ml | D
+Whole milk | 120 ml | D
+Orange liqueur, coffee liqueur or rum (or 2 tbsp extra whole milk) | 2 tbsp | P
 Vanilla extract | 1 tsp | P
 Salt | 1/4 tsp | S
 Bittersweet chocolate, chopped | 115 g | P
 Eggs, separated | 3 | D
 Icing sugar, for dusting | 1 tbsp | P
 - Ramekins | 5 | Heat the oven to 190°C (375°F) with a rack in the middle. Brush four 180 ml (6 oz) ramekins thickly with 1 tbsp of the butter, coat with 2 tbsp (25 g) of the sugar, and tap out the extra. Set them on a baking sheet.
-- Chocolate base | 8 | Melt the remaining 2 tbsp butter in a saucepan over medium heat, whisk in the flour and cook about 1 minute until bubbling. Whisk in the cocoa, then the milk, vanilla and salt, and stir about 2 minutes until thick and smooth. Off the heat, whisk in the chocolate until melted, then whisk in the egg yolks one at a time.
+- Chocolate base | 8 | Melt the remaining 2 tbsp butter in a saucepan over medium heat, whisk in the flour and cook about 1 minute until bubbling. Whisk in the cocoa, then the milk, liqueur (or the extra milk), vanilla and salt, and stir about 2 minutes until thick and smooth. Off the heat, whisk in the chocolate until melted, then whisk in the egg yolks one at a time.
 - Whites | 7 | Beat the egg whites in a very clean bowl until soft peaks form, about 1 minute. Add the remaining sugar (about 65 g) gradually and beat about 2 1/2 more minutes, until medium peaks form that hold but droop slightly.
 - Fold | 5 | Whisk a third of the whites into the chocolate base to loosen it, then gently fold that into the rest of the whites until just combined. Fill the ramekins to about 3 mm below the rim and wipe the rims clean.
-- Bake | 16 | Bake without opening the door until the soufflés are risen and firm at the edges, and a skewer pushed into the centre comes out with only moist crumbs, not wet batter, 15 to 17 minutes. Dust with icing sugar and serve at once, because they sink as they cool.
+- Bake | 15 | Bake 15 minutes without opening the door, until the soufflés are risen, set on the outside and wobble gently when the pan is shaken; a wobbly centre is expected. Dust with icing sugar and serve at once, because they sink as they cool. For young kids, pregnancy or older adults, cook until the yolk is firm.
 
 # caramel-slice | 16 | Medium
 All-purpose flour | 1 cup | P
@@ -642,7 +643,7 @@ Whipping cream (35%) | 2 cup | D
 Egg yolks | 5 | D
 Ground cinnamon (optional) | 1/2 tsp | P
 - Steep | 65 | Warm the milk, sugar, salt, cinnamon sticks and 1 cup of the cream until steaming, cover, take off the heat and steep for 1 hour.
-- Custard | 15 | Pour the remaining cream through a sieve into a bowl set in ice water. Reheat the infused milk and remove the cinnamon sticks. Whisk the yolks, slowly whisk in some of the warm milk, then return everything to the pan and cook over medium heat, stirring constantly, until it coats a spatula and reaches 74°C (165°F). Strain into the cold cream and stir until cool.
+- Custard | 15 | Pour the remaining cream through a sieve into a bowl set in ice water. Reheat the infused milk and remove the cinnamon sticks. Whisk the yolks, slowly whisk in some of the warm milk, then return everything to the pan and cook over medium heat, stirring constantly, until it coats a spatula. Strain into the cold cream and stir until cool.
 - Chill | 240 | Stir in the ground cinnamon if you like. Cover and chill at least 4 hours, ideally overnight.
 - Churn | 25 | Churn in an ice cream maker until it looks like soft serve.
 - Freeze | 120 | Scoop into a container and freeze at least 2 hours to firm up.
@@ -957,5 +958,5 @@ Eggs | 4 | D
 Vanilla extract | 2 tsp | P
 - Caramel | 8 | Heat the oven to 150°C (300°F) and put four 9 cm (3 1/2-inch) ramekins in a roasting pan. Stir 1/2 cup of the sugar and the water over medium-high heat until dissolved, then stop stirring and cook 4 to 7 minutes until deep copper. Keep children back; hot sugar burns badly. Pour at once into the ramekins, dividing evenly.
 - Custard | 12 | Warm the milk, cream and vanilla in a saucepan over medium-low heat until hot but not boiling. Whisk the eggs with the remaining sugar until pale, then slowly pour in the hot milk, whisking constantly. Ladle into the ramekins.
-- Bake | 40 | Pour hot water into the pan to come halfway up the ramekins. Bake 30 to 45 minutes, until the edges are set and the centres still wobble slightly (the centre reads at least 74°C).
+- Bake | 40 | Pour hot water into the pan to come halfway up the ramekins. Bake 30 to 45 minutes, until the edges are set and the centres still wobble slightly (the centre reads 76 to 79°C).
 - Chill | 240 | Lift the ramekins out and cool on a rack for 30 minutes, then cover and chill at least 4 hours, or overnight. Run a knife around each custard, set a plate over the ramekin, flip, and let the caramel run over.

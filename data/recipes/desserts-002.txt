@@ -345,7 +345,7 @@ Sugar (topping) | 6 tbsp | P
 Salt | pinch | S
 - Infuse | 15 | Heat the oven to 150°C (300°F). Heat the cream with the split vanilla bean until steaming, then let it steep.
 - Custard | | Whisk the yolks, sugar and salt, then slowly whisk in the warm cream. Strain into six ramekins.
-- Bake | 40 | Set in a roasting pan, add hot water halfway up and bake until set at the edges with a slight wobble in the centre and the centre reads 74°C (165°F) on an instant-read thermometer.
+- Bake | 40 | Set in a roasting pan, add hot water halfway up and bake until set at the edges with a slight wobble in the centre.
 - Chill | 240 | Cool, then chill at least 4 hours.
 - Torch | | Sprinkle each with an even layer of sugar and caramelize with a torch until amber and glassy. Let it harden a minute.
 
@@ -504,10 +504,9 @@ Sugar | 3 tbsp | P
 Whipping cream (35%) | 1 cup | D
 Vanilla extract | 1 tsp | P
 Salt | pinch | S
-- Melt | 3 | Melt the chocolate and butter and let cool slightly.
-- Cook the yolks | 5 | In a heatproof bowl over barely simmering water, whisk the yolks, half the sugar and 1/4 cup of the cream until thick and 74°C (165°F). Whisk into the chocolate with the vanilla and cool to room temperature.
-- Whip | 5 | Whip the remaining 3/4 cup cream to soft peaks. In a clean heatproof bowl over barely simmering water, whisk the whites, salt and remaining sugar until the sugar dissolves and they reach 74°C (165°F), then whip off the heat to glossy stiff peaks.
-- Fold | | Fold the cream into the chocolate, then the whites in two additions, until no streaks remain.
+- Melt | 3 | Melt the chocolate and butter and let cool to room temperature, but keep it pourable.
+- Whip | 5 | Separate the eggs while cold. Whip the cream to stiff peaks, stopping before it turns lumpy. In a clean bowl beat the whites, salt and sugar to firm peaks.
+- Fold | 5 | Whisk the yolks until even and fold them into the whipped cream with the vanilla. Fold in the cooled chocolate, then a quarter of the whites to loosen it, then fold in the rest gently until no white lumps remain. This uses raw eggs; for young kids, pregnancy or older adults, use pasteurized eggs.
 - Chill | 240 | Spoon into glasses and chill until set.
 
 # chia-seed-pudding-parfaits | 4 | Easy

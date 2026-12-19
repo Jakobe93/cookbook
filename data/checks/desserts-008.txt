@@ -59,7 +59,7 @@ ok  The Mediterranean Dish uses 1 1/2 cups seeds with the same 3/4 cup honey, to
 src The Petite Cook | https://www.thepetitecook.com/traditional-italian-chocolate-salami/
 src Recipes from Italy | https://www.recipesfromitaly.com/?p=9896
 ok  Amounts and method follow The Petite Cook (300 g biscuits, 200 g dark chocolate, 150 g butter, 110 g sugar, 4 tbsp milk, no eggs; chilled at least 2-3 hours; keeps 5-6 days, freezes a month); Recipes from Italy uses 220 g biscuits, 100 g chocolate plus 50 g cocoa, 100 g butter, 60 g sugar and 50 ml milk with 40 g pistachios, also egg-free, chilled at least 4 hours
-ok  Both list rum or Marsala as optional; it is left out because the log sets and tastes right without it. Optional pistachios come from Recipes from Italy
+ok  Both list rum or Marsala as optional (1 tbsp at The Petite Cook, stirred in with the chocolate and milk); ours now has it, with an apple juice swap listed. Optional pistachios come from Recipes from Italy
 
 # peach-slump
 src Life's Little Sweets | https://www.lifeslittlesweets.com/?p=94459
@@ -108,7 +108,7 @@ ok  Always Use Butter gives 4 days in a bag and 3 months frozen and warns they d
 src The Polonist | https://www.polonist.com/chrusciki-faworki-polish-angel-wings/
 src Natasha's Kitchen | https://natashaskitchen.com/angel-wing-cookies/
 ok  Amounts follow The Polonist (300 g flour, 1/2 tsp sugar, 1/4 tsp salt, 4 yolks, 1 tbsp vodka or vinegar, 5 heaped tbsp sour cream; optional 45-60 minute chill and beating with a rolling pin; 3-4 by 9-10 cm strips with a 2 cm slit; 180°C for 30-60 seconds a side; about 40; up to a week in a dry place)
-ok  We used the vinegar rather than the vodka, which The Polonist offers as an equal swap
+ok  The Polonist uses 1 tbsp vodka (or vinegar as an equal swap); ours now uses the vodka, with a vinegar swap listed
 ok  Natasha's Kitchen uses 6 yolks with cream and butter, 1-inch strips fried at about 188°C for 15 seconds a side, keeps 3 days loosely covered and lets the dough wait overnight in the fridge; we fried at The Polonist's 180°C and said 5 days, between the two
 
 # oliebollen-dutch-doughnuts
@@ -294,7 +294,7 @@ ok  Brown Eyed Baker's 3 tbsp whiskey left out; King Arthur uses none
 src The Kitchn | https://www.thekitchn.com/fig-cookies-cucidati-23245908
 src Brown Eyed Baker | https://www.browneyedbaker.com/cucidati-italian-fig-cookies/
 ok  Dough, filling, shaping and bake follow The Kitchn (1/2 cup butter, 2 eggs, 2 1/4 cups flour, 1/3 cup sugar, 1 tsp baking powder; 20 figs, 6 dates, walnuts, almonds, golden raisins, marmalade, honey; 175°C for 12 plus 8-10 minutes; 2 cups icing sugar glaze with lemon juice and milk; 32 cookies, 1 week airtight, 3 months frozen, dough and filling 2 days ahead); Brown Eyed Baker fills a shortening dough with the same fig, date, raisin, walnut, marmalade and honey filling, bakes at 190°C for 12-15 minutes and ices with 2 cups icing sugar and milk
-ok  The Kitchn's 2 tbsp brandy left out and replaced with 2 tbsp orange juice to keep the filling soft; Brown Eyed Baker's filling has no alcohol. The Kitchn's 1 tsp kosher salt (split between dough and filling) is given as 1/2 tsp table salt
+ok  The Kitchn's filling uses 2 tbsp brandy; ours now matches, with an orange juice swap listed. Brown Eyed Baker's filling has no alcohol. The Kitchn's 1 tsp kosher salt (split between dough and filling) is given as 1/2 tsp table salt
 
 # lebkuchen
 src Preppy Kitchen | https://preppykitchen.com/lebkuchen/
