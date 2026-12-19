@@ -440,7 +440,7 @@ Butter | 2 tbsp | D
 Shallot | 1 | V
 Garlic | 2 cloves | V
 Tomato paste | 1/3 cup | P
-Chicken or vegetable broth | 1/4 cup | P
+Vodka (or vegetable broth) | 1/4 cup | P
 Heavy cream | 180 ml | D
 Red pepper flakes | 1/4 tsp | P
 Parmesan, grated | 60 g | D
@@ -448,7 +448,7 @@ Fresh basil | 1/4 cup | V
 Salt | taste | S
 - Pasta | 11 | Cook the penne in salted water. Save a cup of pasta water.
 - Sauce base | 5 | Melt the butter, soften the shallot and garlic, then fry the tomato paste and pepper flakes, stirring, until it darkens to brick red.
-- Broth | 2 | Add the broth and stir until it mostly cooks off. Add the cream.
+- Vodka | 2 | Add the vodka and stir until it mostly cooks off. Add the cream.
 - Toss | | Toss the pasta with the sauce, parmesan and a splash of pasta water until glossy. Top with basil.
 
 # salmon-burgers-with-dill-sauce | 4 | Easy
@@ -765,5 +765,5 @@ Milk | 2 tbsp | D
 Butter | 2 tbsp | D
 Salt and pepper | taste | S
 - Ketchup rice | 6 | Cook the diced onion, carrot and mushrooms in 1 tbsp butter until soft. Add the peas and rice, then the ketchup and soy sauce and stir-fry until evenly red. Shape into two mounds on plates.
-- Omelette | 3 | Beat 2 eggs with 1 tbsp milk and a pinch of salt. Melt half the remaining butter in a nonstick pan, add the eggs and stir quickly, then let it cook until the top is fully set with no runny egg (74°C (165°F)).
+- Omelette | 2 | Beat 2 eggs with 1 tbsp milk and a pinch of salt. Melt half the remaining butter in a nonstick pan, add the eggs and stir quickly, then let it cook until the top is soft and just set. For young kids, pregnancy or older adults, cook until the eggs are fully set.
 - Drape | | Slide the omelette over one mound of rice. Repeat for the second. Squeeze ketchup over the top.

@@ -73,7 +73,7 @@ Fresh cilantro, chopped | 2 tbsp | V
 Fresh chives, chopped | 1 tbsp | V
 - Prep the mushrooms | 5 | Heat the oven to 180°C (350°F) and line a baking sheet with parchment. Wipe the caps clean, pull out the stems and scrape out the dark gills with a spoon to make a hollow for the egg.
 - Pre-roast | 10 | Set the caps hollow side up, brush with the oil and season with half the salt and the pepper. Roast 10 minutes until they start to soften, then tip out any juice that has pooled inside.
-- Bake the eggs | 20 | Crack each egg into a small bowl and slide it into a cap. Scatter the mozzarella around the whites, sprinkle the parmesan and the rest of the salt over the top and bake 18-22 minutes until the whites are completely set and the yolks are firm, not runny, when pressed.
+- Bake the eggs | 15 | Crack each egg into a small bowl and slide it into a cap. Scatter the mozzarella around the whites, sprinkle the parmesan and the rest of the salt over the top and bake 15 minutes until the whites are set and the yolks are still soft. For young kids, pregnancy or older adults, cook until the yolk is firm.
 - Make the salsa | 5 | While the eggs bake, dice the avocado and mix it with the tomatoes, sweet chili sauce, cilantro and a little pepper.
 - Serve | 2 | Rest the mushrooms 2 minutes, then spoon the salsa over and scatter with chives. Serve 2 each.
 
@@ -510,7 +510,7 @@ Black pepper | 1/4 tsp | S
 - Line the tin | 15 | Put a flat baking tray in the oven and heat it to 200°C (400°F). Cut the pastry into two pieces, one a little bigger. Roll out the bigger piece and line a 24 cm (9 1/2 in) pie tin, ideally one with a removable base. Scatter the cheese over the base, then the bacon.
 - Eggs | 5 | Crack 9 of the eggs one at a time over the bacon, keeping the yolks whole. Scatter the herbs, season with the salt and pepper and lay the tomato slices on top.
 - Lid | 5 | Roll out the rest of the pastry for a lid. Beat the last egg, brush the pastry rim, press the lid on and trim and seal the edge. Cut a small steam hole and brush the top with egg.
-- Bake | 50 | Set the pie on the hot tray and bake 45 to 50 minutes, until the pastry is deep golden and crisp and a knife in the centre shows no runny egg (74°C / 165°F). Lay foil loosely over the top if it browns too fast.
+- Bake | 50 | Set the pie on the hot tray and bake 45 to 50 minutes, until the pastry is deep golden and crisp. Lay foil loosely over the top if it browns too fast.
 - Rest | 20 | Let it stand at least 20 minutes before slicing. Serve warm or cold.
 
 # impossible-ham-and-cheese-pie | 6 | Easy
@@ -955,7 +955,7 @@ Butter | 2 tbsp | D
 Olive oil, to drizzle | 1 tsp | S
 - Simmer | 8 | Put the broth, pastina, salt and pepper in a large saucepan over medium-high heat. Once it simmers, turn it down to medium-low and cook, stirring often so it doesn't stick, about 6 minutes, until the pastina is tender and the broth is nearly all absorbed.
 - Egg | 2 | While it cooks, whisk the egg and cheese together in a bowl. When the pastina is ready, whisk two spoonfuls of it into the egg, one at a time, to warm the egg gently.
-- Thicken | 3 | Turn the heat to low. Pour the egg mixture into the pot slowly while stirring constantly, then keep stirring over low heat for 1 to 2 minutes, until it thickens into a creamy sauce, is steaming and shows no raw streaks of egg (74°C). Stir in the butter until melted.
+- Thicken | 2 | Take the pot off the heat. Pour the egg mixture into the pot slowly while stirring constantly, until the pasta's own heat thickens it into a creamy sauce. Stir in the butter until melted. For young kids, pregnancy or older adults, cook until the eggs are fully set.
 - Serve | 1 | Spoon into bowls, drizzle with the olive oil and add more cheese and pepper if you like. It thickens as it sits.
 
 # wafu-pasta-japanese-butter-soy-mushroom-spaghetti | 2 | Easy
@@ -1029,13 +1029,14 @@ Mirin | 2 tbsp | P
 Sugar | 2 tsp | P
 Yellow onion, sliced 6 mm thick | 1/2 | V
 Boneless skinless chicken thighs | 280 g | M
+Sake (or dashi) | 1 tbsp | P
 Eggs | 3 | D
 Green onions, chopped | 2 | V
 Cooked Japanese short-grain rice (leftover or ready-made) | 3 1/3 cup | P
 Shichimi togarashi (Japanese chili blend), optional | pinch | P
-- Prep | 5 | Stir the dashi, soy sauce, mirin and sugar until the sugar dissolves. Slice the onion and cut the chicken on an angle into 2 to 2.5 cm pieces. Crack the eggs into a bowl and cut through them with chopsticks 5 or 6 times so the whites and yolks are only loosely mixed.
+- Prep | 5 | Stir the dashi, soy sauce, mirin and sugar until the sugar dissolves. Slice the onion and cut the chicken on an angle into 2 to 2.5 cm pieces, sprinkle with the sake and let sit 5 minutes. Crack the eggs into a bowl and cut through them with chopsticks 5 or 6 times so the whites and yolks are only loosely mixed.
 - Chicken | 6 | Spread the onion in one layer in a medium frying pan and pour in enough sauce to just cover it (use it all if the pan is wide). Bring to a simmer over medium heat, lay the chicken on top, then turn down to medium-low and cook uncovered about 5 minutes, turning the chicken halfway, until the onion is tender and the chicken is cooked through (74°C).
-- Egg | 4 | Turn the heat up to medium. When it simmers, drizzle in about two-thirds of the egg over the chicken, avoiding the edges. When it begins to set, pour in the rest and scatter the green onions. Cover and cook 1 to 2 minutes more, until the egg is fully set.
+- Egg | 3 | Turn the heat up to medium. When it simmers, drizzle in about two-thirds of the egg over the chicken, avoiding the edges. When it begins to set, pour in the rest and scatter the green onions. Cover and cook about 1 minute more, until the whites are just firm and the yolks are soft and runny. For young kids, pregnancy or older adults, cook until the eggs are fully set.
 - Serve | 3 | Meanwhile reheat the rice until steaming hot all the way through (74°C) and divide it between 2 bowls. Slide the chicken and egg on top, spoon over the sauce and sprinkle with shichimi if you like.
 
 # smash-burger-tacos | 3 | Easy

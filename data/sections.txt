@@ -230,7 +230,7 @@ bouillabaisse | Soup: 1-13,17,18 | Rouille toasts: 14-16
 chicken-supreme-with-mushroom-cream | Chicken: 1,11,12 | Mushroom cream: 2-9 | To finish: 10
 short-rib-ragu-pappardelle | Ragù: 1-11,14,15 | To serve: 12,13
 porchetta-style-pork-roast | Pork: 1,8,9,10 | Herb paste: 2-7
-pork-belly-bao-buns | Braised pork: 1-8,15 | To fill: 9-14
+pork-belly-bao-buns | Braised pork: 1-7,14 | To fill: 8-13
 lobster-ravioli-in-tomato-cream | Ravioli: 1 | Tomato cream sauce: 2-7,10 | To finish: 8,9
 venison-medallions-with-blueberry-sauce | Venison: 1,10,11 | Blueberry sauce: 2-9
 beef-burrito-freezer-pack | Filling: 1-8 | To roll: 9
@@ -637,7 +637,7 @@ hummingbird-cake | Cake: 1-10,14 | Frosting: 11-13
 coconut-layer-cake | Cake: 1-8,13 | Frosting: 9-12
 funfetti-birthday-cake | Cake: 1-8,12 | Frosting: 9-11
 german-chocolate-cake | Cake: 1-9,16 | Frosting: 10-15
-opera-cake | Sponge: 1-7 | Coffee syrup: 8,9 | Buttercream: 10,11,12 | Ganache: 13,14
+opera-cake | Sponge: 1-7 | Coffee syrup: 8-10 | Buttercream: 11-13 | Ganache: 14,15
 matcha-swiss-roll | Sponge: 1-6 | Filling: 7-9
 spice-cake-with-maple-frosting | Cake: 1-11,16 | Frosting: 12-15
 victoria-sponge | Sponge: 1-7 | Filling: 8-10

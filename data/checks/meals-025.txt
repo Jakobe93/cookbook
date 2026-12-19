@@ -30,7 +30,7 @@ src Healthy Food Guide | https://www.healthyfood.com/healthy-recipes/eggs-baked-
 src Inspired Taste | https://inspiredtaste.net/6216/roasted-portobello-with-eggs
 ok  Healthy Food Guide: 4 portobellos with gills scooped out, 2 tbsp oil, 4 eggs, 4 tbsp mozzarella and 3 tbsp parmesan, baked at 180°C 15 min until set, with a salsa of 2 avocados, 3-4 tomatoes, sweet chilli sauce and coriander for 4; we keep the mushrooms, eggs and cheese, halve the salsa and use 1 tbsp oil, for 2 hungry people
 ok  Inspired Taste roasts the oiled caps alone at 190°C (375°F) about 25 min until tender and juicy before adding eggs; we take its idea and pre-roast 10 minutes, pouring off the juice so the eggs don't sit in liquid
-fix Neither source gives a firm yolk (Inspired Taste serves them runny); we bake 18-22 minutes until the yolks are firm, as Health Canada advises for egg dishes
+fix Healthy Food Guide bakes 15 min until set and Inspired Taste serves the eggs runny; ours bakes 15 minutes until the whites are set and the yolks are still soft, with the young kids/pregnancy/older adults sentence added.
 
 # breakfast-stuffed-sweet-potatoes
 src Feel Good Foodie | https://feelgoodfoodie.net/recipe/loaded-breakfast-sweet-potatoes/
@@ -193,7 +193,7 @@ src RNZ | https://www.rnz.co.nz/collections/recipes/best-bacon-and-egg-pie
 src Egg Producers Federation of NZ | https://eggs.org.nz/recipes/bacon-and-egg-pie/
 ok  RNZ: 400 g puff pastry, 50 g grated tasty (aged) cheese, 6 slices bacon, 9 whole eggs plus 1 to glaze, 4-5 tbsp parsley and basil and 2 tomatoes in a 24 cm tin, baked on a preheated tray 45-50 min at 210°C and rested 20 min; serves 8, we cut 6
 ok  The Egg Producers Federation uses 350 g puff pastry, 300 g bacon and 12 eggs in a larger 40 x 30 cm dish, 12-15 min at 200°C then 30-40 min at 180°C until the egg is set; we bake at 200°C (400°F), between the two
-fix RNZ judges doneness by the pastry only; we also check that no runny egg is left in the centre (74°C)
+ok  RNZ judges doneness by the pastry only (deep golden and crisp); ours now matches, with no extra egg temperature.
 
 # impossible-ham-and-cheese-pie
 src America's Test Kitchen | https://www.americastestkitchen.com/recipes/7287-impossible-ham-and-cheese-pie
@@ -329,7 +329,7 @@ ok  Sip and Feast uses rigatoni and soaks oil-cured olives to tame their salt; w
 src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/perfect-pastina-18930516.amp
 src Seasons and Suppers | https://www.seasonsandsuppers.ca/pastina-egg-recipe/
 ok  Follows Food Network Kitchen (4 cups broth, 1 cup pastina, 1 tsp salt, about 6 minutes until the broth is nearly absorbed; 1 egg whisked with 1/2 cup Pecorino or Parmesan, 2 tbsp butter, olive oil drizzle). It calls this 4 servings; we call it 2 lunch bowls. Seasons and Suppers uses the same broth-to-pasta ratio at half scale (2 cups broth, 1/2 cup pastina, 1 egg, 1 tbsp butter) and tempers the egg first, which we borrow
-fix Both sources cook the egg only with the pasta's own heat; we keep the pot on low, stirring, until it thickens and reaches 74°C, Health Canada's temperature for egg dishes
+fix Both sources cook the egg only with the pasta's own heat; ours matches (off the heat, stirring until it thickens), with the young kids/pregnancy/older adults sentence added.
 
 # wafu-pasta-japanese-butter-soy-mushroom-spaghetti
 src No Recipes | https://norecipes.com/butter-soy-sauce-pasta/
@@ -357,8 +357,8 @@ ok  The Woks of Life beats 1 tsp Shaoxing wine into the eggs and removes the scr
 src Just One Cookbook | https://justonecookbook.com/oyakodon
 src No Recipes | https://norecipes.com/oyakodon-recipe
 ok  Follows Just One Cookbook (1/2 cup dashi, 2 tbsp each soy sauce and mirin, 2 tsp sugar, half an onion, 10 oz chicken thigh simmered uncovered about 5 minutes on medium-low, 3 to 4 eggs added in two pours, over 2 bowls of short-grain rice). No Recipes uses the same 1/2 cup dashi with 200 g chicken and 3 eggs for 2, and browns the chicken first
-ok  Both sources coat the chicken in a little sake; we leave it out, since the simmering sauce carries the flavour. The mirin stays, as it simmers with the chicken and egg
-fix Both sources leave the egg soft to taste; we cover the pan until it is fully set, as Health Canada advises for egg dishes (No Recipes notes fully cooked egg works too)
+ok  Just One Cookbook sprinkles 1 tbsp sake on the chicken and lets it sit 5 minutes; ours matches, with a dashi swap listed. No Recipes also uses sake. The mirin stays, as it simmers with the chicken and egg
+ok  Just One Cookbook leaves the egg runny but just set (whites somewhat firm, yolks soft); ours matches, with the young kids/pregnancy/older adults sentence added (No Recipes notes fully cooked egg works too).
 
 # smash-burger-tacos
 src Budget Bytes | https://www.budgetbytes.com/smash-burger-tacos/

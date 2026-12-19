@@ -50,14 +50,15 @@ Cornstarch | 3 tbsp | P
 Egg yolks | 3 | D
 Vanilla extract | 2 tsp | P
 Marie or other plain tea biscuits | 250 g | P
+Cognac (or apple juice) | 2 tbsp | P
 Unsweetened cocoa powder | 1/3 cup | P
 Sugar | 2 tbsp | P
 Whipping cream (35%) | 1 cup | D
 Icing sugar | 1/3 cup | P
 Dark chocolate, grated | 30 g | P
-- Custard | 15 | Whisk 1 cup of the milk with the cornstarch until smooth. Heat the condensed milk and 2 cups of milk in a saucepan over medium heat, add the cornstarch mixture and cook, stirring constantly, until it begins to thicken. Whisk the yolks with a cup of the hot mixture, return to the pot, stir in the vanilla and cook until thick and a thermometer reads 74°C. Cool 10 minutes.
+- Custard | 15 | Whisk 1 cup of the milk with the cornstarch until smooth. Heat the condensed milk and 2 cups of milk in a saucepan over medium heat, add the cornstarch mixture and cook, stirring constantly, until it begins to thicken. Whisk the yolks with a cup of the hot mixture, return to the pot, stir in the vanilla and cook until thick. Cool 10 minutes. For young kids, pregnancy or older adults, cook until the eggs are fully set.
 - Chocolate milk | 5 | Heat the last 1 cup of milk with the cocoa and sugar in a small pot until smooth and hot, then pour into a shallow dish and let it cool a little.
-- Layer | 10 | Spread a thin layer of custard in a 23 x 33 cm (9 x 13 inch) dish. Dip half of the biscuits briefly in the chocolate milk and arrange over the custard, cover with half the remaining custard, then dip and layer the rest of the biscuits and finish with the last custard. Smooth the top.
+- Layer | 10 | Spread a thin layer of custard in a 23 x 33 cm (9 x 13 inch) dish. Sprinkle the Cognac over the biscuits, then dip half of them briefly in the chocolate milk and arrange over the custard, cover with half the remaining custard, then dip and layer the rest of the biscuits and finish with the last custard. Smooth the top.
 - Chill | 240 | Cover and refrigerate at least 4 hours or overnight, until set.
 - Topping | 10 | Whip the cream with the icing sugar to soft peaks and spread over the top. Grate the chocolate over it and refrigerate 30 minutes more before serving.
 
@@ -162,7 +163,7 @@ Vanilla extract | 2 tsp | P
 Eggs | 4 | D
 - Toast nuts | 10 | Heat the oven to 175°C (350°F). Toast the nuts on a baking sheet for 6 to 8 minutes, then cool. Press the crust into a 23 cm (9-inch) deep-dish pie plate and crimp the edge.
 - Mix | 8 | Stir the oats, coconut, brown sugar, cooled nuts, flour, cinnamon, salt and nutmeg in a bowl. In another bowl whisk the corn syrup, melted butter, eggs and vanilla, then stir it into the oat mixture until everything is wet. Pour into the crust.
-- Bake | 55 | Bake 50 to 60 minutes, until the center is set when the pan is gently shaken and a thermometer in the middle reads 74°C. Cover the crust edge loosely with foil after about 30 minutes so it does not over-brown.
+- Bake | 55 | Bake 50 to 60 minutes, until the center is set when the pan is gently shaken. Cover the crust edge loosely with foil after about 30 minutes so it does not over-brown.
 - Cool | 70 | Cool completely on a rack, about 1 hour, before slicing. Serve with whipped cream or vanilla ice cream.
 
 # chocolate-dipped-marshmallow-sandwich-cookies | 10 | Medium

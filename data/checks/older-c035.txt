@@ -3,7 +3,8 @@
 src Taste of Home | https://www.tasteofhome.com/recipes/calgary-nanaimo-bars
 src Spend With Pennies | https://www.spendwithpennies.com/nanaimo-bars/
 ok  Taste of Home (8-inch pan): 1/4 cup sugar, 1/4 cup cocoa, 3/4 cup butter, 2 cups crumbs, 1 cup coconut; filling 2 cups icing sugar, 2 tbsp custard/pudding mix, 3 tbsp milk; glaze 3 oz chocolate. Spend With Pennies (9x9): 2 cups crumbs, 1 cup coconut, 3 tbsp custard powder, 3 cups icing sugar, 5 oz chocolate. Ours (20 cm pan) is in the same range.
-fix Base egg step: now cook, stirring constantly, until thickened and 74°C (165°F) on a thermometer: Taste of Home cooks the egg mixture to 160°F; our step had no temperature for the egg
+fix Base egg step: cook, stirring constantly, until thickened and 71°C (160°F) on a thermometer: Taste of Home cooks the egg mixture to 160°F, and ours now matches that (it had been raised to 74°C).
+
 # neapolitan-ice-cream-bars
 src Straus Family Creamery | https://www.strausfamilycreamery.com/recipe/neapolitan-ice-cream-bars/
 src Very Best Baking | https://www.verybestbaking.com/node/30666
@@ -15,7 +16,8 @@ src Brown Eyed Baker | https://www.browneyedbaker.com/new-york-style-cheesecake-
 ok  Once Upon a Chef uses 32 oz cream cheese, 2 cups sugar, 3 tbsp flour, 6 eggs, 1/2 cup sour cream; Brown Eyed Baker 40 oz cream cheese, 1 1/2 cups sugar, 6 eggs plus 2 yolks, 1/3 cup sour cream. Ours (900 g cream cheese, 1 1/4 cups sugar, 2 tbsp flour) agrees on cheese, sugar and flour.
 fix Eggs 4 -> 6: both sources use 6 whole eggs for 900 g to 1.1 kg cream cheese; 4 would set too soft
 fix Sour cream 1 cup -> 1/2 cup: Once Upon a Chef uses 1/2 cup and Brown Eyed Baker about 1/3 cup; 1 cup made the batter too loose
-fix Bake step 70 -> 90 min and added centre temperature 74°C (165°F): Once Upon a Chef bakes 90 to 105 min at 165°C in a water bath; egg dishes must reach 74°C or be set
+fix Bake step 70 -> 90 min: Once Upon a Chef bakes 90 to 105 min at 165°C in a water bath until the cake is just set, not liquidy, with a slight wobble and no internal temperature; ours now matches (the 74°C check was removed) and adds the young kids/pregnancy/older adults sentence.
+
 # no-bake-chocolate-oat-cookies
 src Taste of Home | https://www.tasteofhome.com/recipes/no-bake-chocolate-oat-cookies/
 src Love and Lemons | https://www.loveandlemons.com/NO-BAKE-COOKIES/
@@ -43,8 +45,10 @@ ok  Ours (3/4 cup butter, 1 1/4 cups flour, same sugars, eggs, soda, cinnamon, o
 # opera-cake
 src The Big Man's World | https://thebigmansworld.com/opera-cake/
 src Preppy Kitchen | https://preppykitchen.com/opera-cake/
-ok  Big Man's World: 1 1/4 cups almond flour, 1/4 cup flour, 1 cup powdered sugar, 2 tbsp melted butter, 5 eggs + 5 whites, joconde at 200°C for 9-10 min; ganache 3/4 cup cream + 170 g chocolate; 1 cup butter in the buttercream; serves 12. Preppy Kitchen: 1 1/4 cups almond flour, 1/4 cup flour, 3/4 cup powdered sugar, 3 tbsp butter, 4 eggs + 3 whites, 425°F for 8-10 min, serves 10. Ours (1 cup almond flour, 1 cup icing sugar, 3 eggs + 3 whites, 220°C, 8 min, 140 g chocolate + 3/4 cup cream) is in range. Both sources spike the syrup with Cointreau or brandy; ours has none, which stays.
+ok  Big Man's World: 1 1/4 cups almond flour, 1/4 cup flour, 1 cup powdered sugar, 2 tbsp melted butter, 5 eggs + 5 whites, joconde at 200°C for 9-10 min; ganache 3/4 cup cream + 170 g chocolate; 1 cup butter in the buttercream; serves 12. Preppy Kitchen: 1 1/4 cups almond flour, 1/4 cup flour, 3/4 cup powdered sugar, 3 tbsp butter, 4 eggs + 3 whites, 425°F for 8-10 min, serves 10. Ours (1 cup almond flour, 1 cup icing sugar, 3 eggs + 3 whites, 220°C, 8 min, 140 g chocolate + 3/4 cup cream) is in range.
+ok  Big Man's World makes a syrup of 2/3 cup water, 1/2 cup sugar, 3 tsp instant coffee and 1/4 cup Cointreau (optional; rum or brandy also work); ours keeps the syrup scaled down with 3 tbsp Cointreau listed as optional, stirred in after the sugar dissolves.
 fix Sponge pan: "two 25 x 38 cm pans" -> "one 25 x 38 cm pan": Preppy Kitchen bakes this much batter (1 1/4 cups almond flour, 7 eggs and whites) in one jelly-roll pan and cuts it in three; ours has the same amount in about 3/4 of that area, so two pans would give sponge too thin to cut into three layers
+
 # paczki-polish-doughnuts
 src Brown Eyed Baker | https://www.browneyedbaker.com/paczki-recipe/
 src King Arthur Baking | https://www.kingarthurbaking.com/recipes/paczki-polish-doughnuts-recipe
@@ -113,8 +117,9 @@ src Once Upon a Chef | https://www.onceuponachef.com/recipes/pecan-pie.html
 ok  Sally's: 3 eggs, 1 cup corn syrup, 1/2 cup brown sugar, 1/4 cup butter, 2 1/2 cups pecans, 350°F for 50-55 min. Once Upon a Chef: 3 eggs, 1 cup corn syrup, 1/2 cup brown sugar, 5 tbsp butter, 2 1/2 cups pecans, 350°F for 50-55 min, cool about 4 hours. Ours has the same eggs, butter, oven and 55 min bake.
 fix Brown sugar 1 cup -> 1/2 cup and syrup 3/4 cup -> 1 cup: both sources use 1/2 cup brown sugar with 1 cup syrup; ours was far sweeter and runnier
 fix Pecans 2 cups -> 2 1/2 cups: both sources use 2 1/2 cups for one 9-inch pie
-fix Bake step now says to bake until the centre reaches 74°C (165°F) with only a slight wobble: a custard filling with eggs must reach 74°C; neither source gives a temperature, ours had none
+fix Bake step: Sally's bakes 50-55 min until the top is lightly browned and gives no internal temperature; ours matches (the 74°C check was removed).
 fix Cool 120 min -> 240 min: Once Upon a Chef cools about 4 hours so the filling sets for clean slices
+
 # pecan-sandies
 src Taste Better From Scratch | https://tastesbetterfromscratch.com/pecan-sandies/
 src Brown Eyed Baker | https://www.browneyedbaker.com/pecan-sandies/
@@ -144,15 +149,17 @@ ok  Ours (1 1/4 cups flour, 1/2 cup butter, 4 tbsp ice water, 6 plums, 1/3 cup b
 # poached-pears-in-spiced-syrup
 src Once Upon a Chef | https://www.onceuponachef.com/recipes/poached-pears.html
 src Pint Sized Baker | https://pintsizedbaker.com/easy-poached-pears-alcohol-free/
-ok  Once Upon a Chef (serves 4): 4 pears, 3 cups water, 3/4 cup sugar, cinnamon, citrus peel, 1 star anise, simmer 20-25 min until a knife slides in, then boil the liquid down by half (10-15 min). Pint Sized Baker: 3 pears, 1 quart water, 1 1/2 cups sugar, cinnamon, simmer 20 min. Ours (4 pears, 4 cups water or grape juice, 3/4 cup sugar, 25 min poach, reduce by half) agrees.
-ok  Once Upon a Chef uses 1 cup white wine; ours has none (water or red grape juice), and that stays. No safety temperature needed.
+ok  Once Upon a Chef (serves 4): 4 pears, 3 cups water, 3/4 cup sugar, cinnamon, citrus peel, 1 star anise, simmer 20-25 min until a knife slides in, then boil the liquid down by half (10-15 min). Pint Sized Baker: 3 pears, 1 quart water, 1 1/2 cups sugar, cinnamon, simmer 20 min. Ours (4 pears, 3 cups water, 3/4 cup sugar, 25 min poach, reduce by half) agrees.
+ok  Once Upon a Chef poaches in 3 cups water plus 1 cup dry white wine; ours matches, with a red grape juice swap listed. No safety temperature needed.
+
 # portuguese-custard-tarts-pasteis-de-nata
 src Delicious Magazine | https://www.deliciousmagazine.co.uk/recipes/portuguese-custard-tarts-pasteis-de-nata/
 src Leite's Culinaria | https://leitesculinaria.com/7759/recipes-pasteis-de-nata.html/comment-page-3
 ok  Leite's: 1 1/4 cups milk, 3 tbsp flour, 1 1/3 cups sugar, 2/3 cup water, 6 egg yolks, syrup to 104°C (220°F), oven 290°C, 15-17 min in classic tins. Delicious: 500 ml milk, 70 g flour, 485 g sugar, 200 ml water, 6 yolks, syrup to 108°C, 250°C for 15 min.
 fix Sugar 3/4 cup -> 1 cup and water 1/3 cup -> 1/2 cup: both sources use about 1 part sugar to 1 part milk; ours was far less sweet and the syrup too thick to stir into the custard
 fix Flour 2 tbsp -> 3 tbsp: Leite's uses 3 tbsp for 1 1/4 cups milk
-fix Bake step now says custard should be set and reach 74°C (165°F): yolk custard must be fully set; neither source gives a temperature
+fix Bake step: custard is set, with no temperature (neither source gives one; the 74°C check was removed), with the young kids/pregnancy/older adults sentence added.
+
 # pouding-chomeur
 src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/pouding-chmeur-9390226.amp
 src Seasons and Suppers | https://www.seasonsandsuppers.ca/pudding-chomeur/
@@ -172,7 +179,8 @@ fix Boil 1 minute -> 2 minutes: both sources boil the syrup 2 minutes (Chatelain
 src Jessica Gavin | https://www.jessicagavin.com/pumpkin-cheesecake/
 src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/classic-pumpkin-cheesecake-11770793
 ok  Food Network: 24 oz cream cheese, 1 can (15 oz) pumpkin, 1 1/2 cups sugar, 1/4 cup sour cream, 4 eggs, 325°F water bath for about 90 min. Jessica Gavin: 2 lb cream cheese, 1 1/2 cups pumpkin, 4 eggs, 1/3 cup sour cream, 325°F for 90-105 min, centre 150°F and edges 165-170°F. Ours (680 g cream cheese, 398 ml pumpkin, 3 eggs plus 2 tbsp cornstarch, 1/2 cup sour cream) agrees on the base.
-fix Bake step 70 -> 90 min and added centre temperature 74°C (165°F): both sources bake 90-105 min at 163°C in a water bath; egg dishes must be set or reach 74°C
+fix Bake step 70 -> 90 min: both sources bake 90-105 min at 163°C in a water bath; Jessica Gavin's doneness is edges set and pulling away, centre slightly jiggling and about 66°C (150°F), and ours matches (the 74°C centre check was removed), with the young kids/pregnancy/older adults sentence added.
+
 # pumpkin-cheesecake-bars
 src Dinner at the Zoo | https://www.dinneratthezoo.com/pumpkin-cheesecake-bars/
 src Live Well Bake Often | https://www.livewellbakeoften.com/pumpkin-cheesecake-bars/

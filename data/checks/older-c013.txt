@@ -42,8 +42,9 @@ ok  America's Test Kitchen (serves 4) roasts 2 lb mushrooms and 1 red onion at 2
 # mushroom-toast-with-poached-egg
 src Food Network | https://www.foodnetwork.com/fnk/recipes/poached-eggs-and-wild-mushrooms-on-toast-7983284.amp
 src James Martin | https://www.jamesmartinchef.co.uk/recipes/wild-mushrooms-on-toast-with-poached-eggs/
-ok  Food Network (serves 4) uses 1 lb mushrooms, 2 tbsp butter and 2 tbsp oil, mushrooms cooked about 8 min; James Martin (serves 2) uses 300 g mushrooms and 15 g butter, eggs poached 2-3 min. Ours (250 g for 2, 1 tbsp butter, 1 tbsp oil, 6 min) agrees. James Martin also uses brandy; ours has none.
-fix Poach step: now poach about 5 minutes until whites and yolks are fully set (74°C (165°F)), timer 3 -> 5: both sources poach 2-5 minutes for runny yolks, but eggs must be cooked until set
+ok  Food Network (serves 4) uses 1 lb mushrooms, 2 tbsp butter and 2 tbsp oil, mushrooms cooked about 8 min; James Martin (serves 2) uses 300 g mushrooms and 15 g butter, eggs poached 2-3 min. Ours (250 g for 2, 1 tbsp butter, 1 tbsp oil, 6 min) agrees. Food Network has no alcohol; James Martin's brandy is not in ours.
+ok  Food Network poaches the eggs 3 to 5 minutes until the whites are just firm and the yolks are runny; ours matches (3 to 5 minutes, runny yolks), with the young kids/pregnancy/older adults sentence added.
+
 # mushroom-wellington
 src MasterClass | https://www.masterclass.com/articles/mushroom-wellington-recipe
 src Taming Twins | https://www.tamingtwins.com/mushroom-wellington/
@@ -53,8 +54,9 @@ ok  Both cook the mushroom filling dry before wrapping and use an egg wash; ours
 src Tasting Table | https://www.tastingtable.com/674896/creamy-garlic-mussels-recipe/
 src Food Network | https://www.foodnetwork.com/recipes/tyler-florence/creamy-garlicky-mussels-recipe-1944018.amp
 ok  Tasting Table (serves 4) uses 2 lb mussels, 1 cup white wine, 1 cup heavy cream, 6 garlic cloves, 8 min covered; Food Network uses 4 lb mussels, 3/4 cup wine plus 1/2 cup chicken broth, steamed 10-12 min. Ours (1.5 kg, 180 ml cream, 5 garlic cloves) is in range.
-fix Dry white wine 180 ml -> vegetable broth 180 ml plus 1 1/2 tsp lemon juice in the steam step: no alcohol allowed (both sources use white wine)
-fix Steam 6 -> 8 min, and added the meat is cooked at 74°C (165°F): sources steam 8-12 min until opened; shellfish need 74°C
+fix Both sources steam the mussels in white wine; ours uses 180 ml dry white wine, with a vegetable broth plus 1 1/2 tsp lemon juice swap listed, and matches the source step (add the wine and mussels, cover and steam).
+fix Steam 8 min: sources steam 8-12 min until opened; the meat reaches 74°C (165°F), the shellfish temperature, which stays.
+
 # nalesniki-polish-cheese-crepes
 src Polonist | https://www.polonist.com/nalesniki-polish-pancakes-crepes/
 src Everyday Healthy Recipes | https://www.everydayhealthyrecipes.com/wprm_print/traditional-polish-crepes-with-cheese-filling-nalesniki-z-serem
@@ -87,7 +89,8 @@ ok  Saveur (serves 4) uses 3 eggs boiled 6-8 min, 20-25 tiny cooked shrimp, 1/4 
 src Just One Cookbook | https://www.justonecookbook.com/omurice/
 src No Recipes | https://norecipes.com/omurice-recipe/
 ok  Just One Cookbook (serves 2) uses 1 3/4 cups rice, 5 tbsp ketchup, 4 eggs, 2 tbsp butter for the omelettes; No Recipes (serves 2) uses 2 cups rice, 2 tbsp ketchup, 3 eggs with 1 tbsp cream. Ours (2 cups rice, 1/4 cup ketchup, 4 eggs, 2 tbsp milk) agrees.
-fix Omelette step: "soft top" -> cook until the top is fully set with no runny egg (74°C (165°F)), timer 2 -> 3 min: both sources leave the egg half-cooked, but eggs must be cooked until set
+fix Omelette step: both sources leave the egg half-cooked with a soft top; ours matches (soft, just-set top, timer 2 min), with the young kids/pregnancy/older adults sentence added.
+
 # one-pot-chicken-taco-pasta
 src The Clean Eating Couple | https://thecleaneatingcouple.com/chicken-taco-pasta/
 src Real Food Real Deals | https://realfoodrealdeals.com/one-pot-chicken-taco-pasta/
@@ -175,12 +178,14 @@ src Foodland Ontario | https://ontario.ca/foodland/recipes/peameal-bacon-sandwic
 src Foreign Fork | https://foreignfork.com/peameal-bacon-sandwich/
 ok  Foodland Ontario (serves 4) uses 8 slices peameal bacon (375 g), grilled about 2 min a side until cooked through; Foreign Fork cooks the bacon to 63°C (145°F). Ours (8 slices, 4 buns, 4 eggs, 4 cheddar slices) matches the count.
 fix Bacon step: browned and 71°C (160°F) inside: peameal is raw pork loin, so it needs the pork temperature
-fix Eggs step: fry until whites and yolks are fully set (74°C (165°F)) instead of leaving a runny yolk
+fix Eggs step: Foodland Ontario only says to top with scrambled or fried eggs, with no doneness; fried with runny yolks, with the young kids/pregnancy/older adults sentence added.
+
 # peanut-butter-banana-baked-oats
 src Feel Good Foodie | https://feelgoodfoodie.net/recipe/banana-baked-oatmeal
 src Sally's Baking Addiction | https://sallysbakingaddiction.com/banana-baked-oatmeal/print/148247/
 ok  Feel Good Foodie (serves 6) uses 2 cups oats, 1 tsp baking powder, 1 tsp cinnamon, 2 bananas, 1 1/2 cups milk, 1/4 cup peanut butter, 2 tbsp maple syrup, 190°C (375°F); Sally's (serves 8-9) uses 3 cups oats, 1 1/3 cups milk, 2 eggs, 1/3 cup maple. Ours matches the ratios and the oven temperature.
-fix Bake timer 25 -> 30 min and bake until set in the centre (74°C (165°F)): both sources bake 30-35 min, and ours has an egg that must be fully set
+fix Bake timer 25 -> 30 min and bake until set in the centre: both sources bake 30-35 min and give no temperature (the 74°C check was removed).
+
 # peanut-butter-banana-toast
 src Beaming Baker | https://beamingbaker.com/peanut-butter-banana-toast/
 src 40 Aprons | https://40aprons.com/wprm_print/peanut-butter-banana-toast

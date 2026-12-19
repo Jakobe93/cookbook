@@ -238,12 +238,14 @@ Snow peas, strings removed | 8 | V
 Shirataki noodles (optional), drained | 200 g | V
 Thinly sliced beef (like ribeye for hot pot) | 225 g | M
 Neutral oil | 1 tbsp | S
-Dashi stock (from instant granules, like Hondashi) | 2 1/4 cup | P
+Dashi stock (from instant granules, like Hondashi) | 2 cup | P
+Mirin (or 1/4 cup dashi + 1 tbsp sugar) | 4 tbsp | P
+Sake (or dashi) | 2 tbsp | P
 Soy sauce | 4 tbsp | P
-Sugar | 2 tbsp | P
+Sugar | 1 tbsp | P
 - Prep | 15 | Rinse the rice and leave it to drain. Trim the sharp edges off the potato quarters so they don't break up, and soak them in cold water. Blanch the snow peas 1 minute in boiling salted water, lift them out, then blanch the shirataki 1 minute and drain well. Cut the beef into 7 cm pieces.
 - Beef and onion | 5 | Heat the oil in a large pot over medium heat, stir the onion to coat it, then add the beef and cook until no pink is left. Add the drained potatoes, carrot and shirataki and toss in the juices.
-- Simmer | 18 | Pour in the dashi (add water if needed so it nearly covers everything), bring to a boil and skim off the foam. Stir in the sugar and soy sauce, lay a drop lid (or a round of foil with a few holes) right on the food and simmer on low 12 to 14 minutes without stirring, until a skewer slides easily into a potato.
+- Simmer | 18 | Pour in the dashi (add water if needed so it nearly covers everything), bring to a boil and skim off the foam. Stir in the sugar, sake, mirin and soy sauce, lay a drop lid (or a round of foil with a few holes) right on the food and simmer on low 12 to 14 minutes without stirring, until a skewer slides easily into a potato.
 - Rice and rest | 30 | Turn off the heat, take off the lid and let the stew sit 30 minutes so the potatoes soak up the flavour. Meanwhile cook the rice with its water, covered, on low 15 minutes, then let it stand.
 - Serve | 5 | Add the snow peas, cover and bring back to a gentle simmer for a few minutes until hot. Serve in bowls with some of the broth, with the rice alongside.
 
@@ -716,7 +718,7 @@ Olive oil | 1 tbsp | S
 Garlic cloves, minced | 2 | V
 Red onion, chopped | 1 | V
 Lean ground beef | 500 g | M
-Water | 1/3 cup | S
+Dry red wine (or water) | 1/3 cup | P
 Crushed tomatoes | 398 ml | P
 Beef bouillon cube | 1 | P
 Tomato paste | 1 tbsp | P
@@ -735,7 +737,7 @@ Kefalotyri or Parmesan cheese, finely grated | 90 g | D
 Egg, separated | 1 | D
 Pastitsio pasta, bucatini or penne | 200 g | P
 Feta cheese, crumbled | 60 g | D
-- Meat sauce | 60 | Heat the oil in a large pot over high heat. Cook the garlic and onion 2-3 minutes, then add the beef and cook, breaking it up, until no pink is left (71°C / 160°F). Add the water, tomatoes, crumbled bouillon cube, tomato paste, sugar, bay leaf, both cinnamons, cloves, 1/2 tsp of the salt and the pepper. Bring to a simmer, then cook on low 45-60 minutes until thick with very little liquid. Remove the bay leaf and cinnamon stick and let the sauce cool at least 30 minutes.
+- Meat sauce | 60 | Heat the oil in a large pot over high heat. Cook the garlic and onion 2-3 minutes, then add the beef and cook, breaking it up, until no pink is left (71°C / 160°F). Add the wine and cook about 3 minutes until mostly evaporated, then add the tomatoes, crumbled bouillon cube, tomato paste, sugar, bay leaf, both cinnamons, cloves, 1/2 tsp of the salt and the pepper. Bring to a simmer, then cook on low 45-60 minutes until thick with very little liquid. Remove the bay leaf and cinnamon stick and let the sauce cool at least 30 minutes.
 - Béchamel | 10 | Melt the butter in a saucepan over medium heat, stir in the flour for 1 minute, then whisk in the milk a little at a time until smooth. Simmer about 5 minutes until thick. Off the heat, stir in the nutmeg, 50 g of the cheese and the rest of the salt. Cool 5 minutes, then whisk in the egg yolk.
 - Pasta | 12 | Heat the oven to 180°C (350°F) and grease a 20 cm (8 in) square baking dish. Cook the pasta 1 minute less than the package says, drain and cool 3 minutes, then stir in the egg white and feta.
 - Assemble and bake | 30 | Lay the pasta in the dish, lining the pieces up in one direction. Spread the meat sauce over it, pour the béchamel on top and sprinkle with the rest of the cheese. Bake about 30 minutes until golden and the béchamel is set.

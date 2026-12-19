@@ -8,8 +8,9 @@ fix Roast step: added "and reaches at least 74°C (165°F)": poultry needs 74°C
 src RecipeTin Eats | https://www.recipetineats.com/vodka-pasta/
 src Love and Lemons | https://www.loveandlemons.com/PENNE-ALLA-VODKA
 ok  RecipeTin uses 500 g penne, 1/2 cup (140 g) tomato paste, 1 1/4 cups cream, 1/4 tsp to 1/2 tsp chili flakes, 50 g parmesan; Love and Lemons 450 g pasta, 170 g paste, 1/2 cup cream. Ours (400 g, 1/3 cup paste, 180 ml cream, 60 g parmesan) is within that range.
-fix Vodka 1/4 cup -> Chicken or vegetable broth 1/4 cup: no alcohol allowed; RecipeTin suggests 1/3 cup broth and Love and Lemons suggests broth or a little vinegar in place of vodka
-fix Vodka step renamed Broth: stir until mostly cooked off, then add the cream (same timing)
+fix Vodka is back at 1/4 cup in the sauce, with a vegetable broth swap listed (RecipeTin suggests 1/3 cup broth and Love and Lemons broth or a little vinegar in place of vodka).
+fix Vodka step: stir until mostly cooked off, then add the cream.
+
 # pepperoni-calzones
 src Once Upon a Chef | https://www.onceuponachef.com/recipes/calzones.html
 src Natasha's Kitchen | https://natashaskitchen.com/easy-calzone-recipe/
@@ -103,18 +104,21 @@ ok  Cook With Manali (serves 2) uses 1 1/2 cups thick poha, 1/4 tsp turmeric, 1/
 src Food Network (Bobby Flay) | https://www.foodnetwork.com/recipes/bobby-flay/creamy-polenta-with-braised-greens-and-poached-eggs-3363887.amp
 src Our Salty Kitchen | https://oursaltykitchen.com/breakfast-polenta-salsa-verde/
 ok  Both cook polenta at 1 part polenta to 4 parts liquid and finish with parmesan (Food Network 1 cup polenta, 1/2 cup parmesan, 4 tbsp butter; Our Salty Kitchen 1 cup polenta, 1 cup parmesan, 4 cups water) and top with spinach or greens. Ours (1/2 cup quick polenta, 2 cups milk and water, 30 g parmesan, 1 tbsp butter) matches the 1:4 ratio.
-fix Eggs "Fry the eggs" -> "until the whites are firm and the yolks are set": both sources poach to a soft yolk, which we do not allow; eggs must be cooked until set
+fix Both sources poach the eggs to a soft yolk; ours fries them until the whites are set and the yolks are still runny, with the young kids/pregnancy/older adults sentence added.
+
 # polenta-with-mushroom-ragu
 src The Kitchn | https://www.thekitchn.com/polenta-mushroom-ragu-22982166
 src Completely Delicious | https://www.completelydelicious.com/mushroom-ragu-cheesy-polenta/comment-page-1/
 ok  The Kitchn (serves 4) uses 900 g mushrooms, 1 can (28 oz) tomatoes, 2 tbsp tomato paste, 1 cup polenta to 4 cups water, a splash of balsamic at the end; Completely Delicious 455 g mushrooms, 3/4 cup polenta to 4 cups liquid. Ours (500 g mushrooms, 398 ml tomatoes, 1 tbsp paste, 1 cup cornmeal to 1 l water) is in range.
-fix Dry red wine 1/2 cup -> Vegetable broth 1/2 cup plus Red wine vinegar 1 1/2 tsp: no alcohol allowed; broth with 1 tbsp red wine vinegar per cup is our standard swap for red wine, and The Kitchn finishes its ragù with vinegar too
+fix The Kitchn deglazes with 1/4 cup dry white wine and cooks it about 1 minute; ours matches, with a vegetable broth plus red wine vinegar swap listed.
 fix Ragù timer 20 -> 30 min and Polenta timer 20 -> 30 min: The Kitchn simmers the ragù 30 min after the tomatoes go in and cooks regular cornmeal polenta 25 to 30 min; 20 min leaves it grainy
+
 # pollo-al-ajillo-spanish-garlic-chicken
 src The Mediterranean Dish | https://www.themediterraneandish.com/spanish-garlic-chicken-pollo-al-ajillo
 src Laylita | https://www.laylita.com/recipes/pollo-al-ajillo-spanish-garlic-chicken/
 ok  The Mediterranean Dish (serves 6) uses 900 g thighs, 10 garlic cloves, 1/4 cup oil, 1 cup liquid, simmered covered 10 min then reduced 5 min; Laylita (serves 4) 6 thighs, a whole head (12 to 15 cloves) of garlic, 1/4 to 1/2 cup oil, 1/2 cup liquid. Ours (8 thighs, 20 cloves, 1/3 cup oil, 1 cup liquid, 74°C) is on the garlicky side but matches the method.
-fix Dry white wine or sherry 1/2 cup removed and Chicken broth 1/2 cup -> 1 cup, with 1 tsp lemon juice added in the Braise step: no alcohol allowed; The Mediterranean Dish suggests chicken stock plus lemon juice or sherry vinegar in place of wine; Laylita also lists broth as the liquid
+fix The Mediterranean Dish uses a wine or sherry plus stock braise; ours has 1/2 cup dry white wine or sherry plus 1/2 cup chicken broth, with a broth and lemon juice swap listed (Laylita also lists broth as the liquid).
+
 # pollo-asado
 src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/pollo-asado/
 src Downshiftology | https://downshiftology.com/recipes/pollo-asado/
@@ -145,8 +149,9 @@ fix Pork step: "until browned" -> "until browned and no pink is left (71°C (160
 src Food Network Kitchen (Pork Belly Bao) | https://www.foodnetwork.com/recipes/food-network-kitchen/pork-belly-bao-5462917
 src Olive Magazine | https://www.olivemagazine.com/recipes/meat-and-poultry/steamed-pork-buns-hirata-buns/
 ok  Food Network Kitchen uses 680 g skin-off belly for 15 buns, 1/4 cup soy, 1/2 cup brown sugar, 2 tbsp rice vinegar, 2 tbsp hoisin, garlic and ginger, covered at 150°C (300°F) for 2 hours, then the liquid reduced by half; Olive uses 1 kg belly for 12 buns with 4 tbsp soy, 5 tbsp hoisin and 1 hour roasting. Ours (900 g belly, 12 buns, 1/3 cup soy, 1/4 cup sugar, 2 hours covered, reduce to a glaze) matches.
-fix Shaoxing wine or dry sherry 1/4 cup -> Chicken broth 1/4 cup plus Rice vinegar 1 tsp: no alcohol allowed; Food Network Kitchen's version has no wine and uses rice vinegar instead
-fix Braise step: "until very tender" now also says "well past 71°C (160°F)" and the wine is replaced by broth and rice vinegar
+fix Shaoxing wine or dry sherry 1/4 cup is back in the braise, with a chicken broth plus rice vinegar swap listed (the Food Network Kitchen version has no wine and uses 2 tbsp rice vinegar).
+fix Braise step: "until very tender" also says "well past 71°C (160°F)" for the pork.
+
 # pork-chile-verde
 src No Recipes | https://norecipes.com/chile-verde/
 src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/chili-verde/
@@ -194,7 +199,8 @@ ok  Food Network (serves 4) uses 340 g chorizo, 3 potatoes, 1/2 onion, 12 tortil
 src Food Network Kitchen (Egg and Potato Breakfast Tacos) | https://www.foodnetwork.com/recipes/food-network-kitchen/egg-and-potato-breakfast-tacos-3363842
 src Damn Delicious | https://damndelicious.net/2023/06/02/breakfast-tacos/
 ok  Food Network Kitchen (serves 4) uses 450 g potatoes, 8 eggs, 1 onion, 12 tortillas and roasts the potatoes 25 to 30 min; Damn Delicious (serves 6) 1 russet potato, 6 eggs, 1/2 cup cheese, potatoes 12 to 14 min until golden and crisp. Ours (2 potatoes, 6 eggs, 8 tortillas, 75 g cheddar, potatoes 15 min) agrees.
-fix Eggs step: "stir until softly set" -> "stir until set with no liquid egg left": Damn Delicious cooks until there is no visible liquid egg; eggs must be cooked until set
+fix Eggs step: stir until softly set, with the young kids/pregnancy/older adults sentence added (Damn Delicious cooks until there is no visible liquid egg).
+
 # potato-leek-soup
 src Once Upon a Chef | https://www.onceuponachef.com/recipes/potato-leek-soup.html
 src Preppy Kitchen | https://preppykitchen.com/potato-leek-soup/

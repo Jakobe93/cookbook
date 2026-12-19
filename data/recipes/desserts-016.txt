@@ -970,7 +970,7 @@ Eggs | 3 | D
 Vanilla extract | 2 tsp | P
 - Caramel | 10 | Heat the oven to 175°C (350°F). Stir the sugar and water in a light-coloured saucepan over medium heat until the sugar dissolves, then let it bubble without stirring, swirling now and then, until deep golden, 5 to 10 minutes. Keep children back, the caramel is extremely hot. Pour it into a 20 cm (8-inch) tube pan and tilt to coat the bottom and about 2.5 cm up the sides. Do not use a pan with a removable bottom.
 - Custard | 5 | Blend the condensed milk, milk, eggs and vanilla for about 1 minute until smooth and skim off any foam. Pour it slowly over the caramel and cover the pan tightly with foil.
-- Bake | 70 | Set the pan in a roasting pan and pour in boiling water to come halfway up its sides. Bake 60 to 70 minutes, until the edge is set, the centre jiggles like gelatin and a thermometer in the centre reads 74°C.
+- Bake | 70 | Set the pan in a roasting pan and pour in boiling water to come halfway up its sides. Bake 60 to 70 minutes, until the edge is set and the centre jiggles like gelatin. For young kids, pregnancy or older adults, cook until the eggs are fully set.
 - Chill and unmould | 245 | Lift the pan out of the water and cool completely, then refrigerate at least 4 hours, ideally overnight. Run a knife around the edge, set a rimmed plate on top, flip and let the caramel run over. Cut into wedges.
 
 # flan-de-coco-coconut-flan | 10 | Medium

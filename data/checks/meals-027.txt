@@ -9,7 +9,7 @@ ok  Both sources take the eggs off while soft and creamy (Food52: over very low 
 # one-pan-cod-with-chorizo-and-chickpeas
 src Supergolden Bakes | https://www.supergoldenbakes.com/one-pan-cod-with-chorizo-and-chickpeas/
 src Tesco Real Food | https://realfood.tesco.com/recipes/one-pan-cod-chorizo-and-chickpea-bake.html
-ok  Supergolden Bakes is the base, for 4: 4 large cod loins, 400 g cherry tomatoes, a 400 g can of chickpeas, 85 g chorizo ground with 4 garlic cloves, 2 red onions, 2 jarred roasted peppers, 5 tbsp oil, 1/2 tsp paprika, 200°C, vegetables 10 minutes then about 20 with the cod; its "generous splash" of white wine or Marsala is replaced with 3 tbsp broth, since the tomatoes give plenty of juice; the Canadian 540 ml can of chickpeas is a little larger
+ok  Supergolden Bakes is the base, for 4: 4 large cod loins, 400 g cherry tomatoes, a 400 g can of chickpeas, 85 g chorizo ground with 4 garlic cloves, 2 red onions, 2 jarred roasted peppers, 5 tbsp oil, 1/2 tsp paprika, 200°C, vegetables 10 minutes then about 20 with the cod; its "generous splash" of white wine or Marsala is kept as 3 tbsp, with a broth swap listed; the Canadian 540 ml can of chickpeas is a little larger
 ok  Tesco (540 g cod in chunks over 130 g chorizo, onions, a tin of tomatoes and a tin of chickpeas, 200°C) agrees on oven temperature; its chunks need 10 minutes, our whole loins the base's 20
 fix Fish cooked to 70°C, Health Canada's temperature for fish; the sources say only "cooked through"
 
@@ -173,7 +173,7 @@ ok  Cooking Gorgeous uses only 1/2 tsp yeast for 400 g flour; RecipeTin Eats use
 src Andy Cooks | https://www.andy-cooks.com/blogs/recipes/prego-roll
 src The Cinnamon Jar | https://thecinnamonjar.com/prego-rolls/
 ok  Follows Andy Cooks for 4 (four 200 g sirloins with half of 6 garlic cloves and 2 torn bay leaves, pounded; 2 bird's eye chilies, 2 tbsp parsley, 1 tsp oregano, 1 tbsp tomato paste, 2-3 tbsp peri peri, juice of 1 lemon; at least 30 minutes; seared 3-4 minutes on medium-high; marinade simmered 3-4 minutes; garlic butter with 60 g butter)
-ok  Andy Cooks uses 80 ml red wine and The Cinnamon Jar 60 ml; we leave the wine out and use The Cinnamon Jar's alcohol-free swap of beef stock with a dash of Worcestershire sauce, since the dish works without it
+ok  Andy Cooks uses 80 ml red wine and The Cinnamon Jar 60 ml; ours has 80 ml dry red wine in the marinade, with The Cinnamon Jar's beef stock and Worcestershire sauce swap listed
 fix Steak cooked to at least 63°C (145°F), Health Canada's minimum for whole cuts of beef, and the used marinade brought to a full boil before simmering because raw meat sat in it
 
 # bifanas-portuguese-garlic-pork-sandwiches
@@ -260,7 +260,7 @@ src The Mediterranean Dish | https://www.themediterraneandish.com/pisto-spanish-
 src Spanish Fiestas | https://www.spanish-fiestas.com/recipes/pisto-manchego-recipe/
 ok  Follows The Mediterranean Dish (serves 4: 1/4 cup olive oil, red onion 5 minutes, red and green peppers 4 minutes, 4 garlic cloves, 1 eggplant 3 minutes, 1 zucchini 3 minutes, 14-oz can diced tomatoes with 1 tsp salt, 1/2 tsp each paprika and cumin for about 10 minutes, then 1 tbsp sherry vinegar and 2 tbsp parsley; topped with fried eggs for a main course)
 ok  Spanish Fiestas uses 1 kg fresh peeled tomatoes and no eggplant, simmered 20-30 minutes, with cumin and a fried egg on each serving and crusty bread; we keep the quicker canned-tomato method
-fix Neither source says how firm to fry the eggs; we cover them until the yolks are firm, as Health Canada advises
+fix Both sources top the pisto with fried eggs and neither gives a doneness; fried until the whites set and the yolks are still runny, with the young kids/pregnancy/older adults sentence added.
 
 # baghrir-moroccan-thousand-hole-pancakes-with-honey-butter
 src The Mediterranean Dish | https://www.themediterraneandish.com/baghrir-moroccan-semolina-pancakes/
@@ -394,7 +394,7 @@ src The Mediterranean Dish | https://www.themediterraneandish.com/?p=40465
 src Hungry Huy | https://www.hungryhuy.com/pesto-eggs/
 ok  Follows The Mediterranean Dish (pesto heated on low until it bubbles, eggs covered about 2 minutes, with tomato, fresh mozzarella and red pepper flakes on toast); it uses 1/3-1/2 cup pesto, 2 eggs and 2 slices for 2 people, and we use 2 eggs and 2 slices each with 1/2 cup pesto
 ok  Hungry Huy uses 2 tbsp pesto per egg (our 1/2 cup for 4 eggs) spread in the pan on low heat, covered about 1 1/2 minutes until the whites are opaque, on toast
-fix Both sources stop when the whites set and leave the yolks runny; we keep the pan covered 3-5 minutes longer until the yolks are firm, since this app serves egg dishes cooked through
+fix Both sources stop when the whites set and leave the yolks runny; ours matches (covered about 2 minutes), with the young kids/pregnancy/older adults sentence added.
 
 # matzo-brei-with-onions
 src The Mom 100 | https://themom100.com/recipe/matzoh-brei

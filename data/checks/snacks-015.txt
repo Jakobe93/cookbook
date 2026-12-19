@@ -152,7 +152,7 @@ fix The base lists 500 to 750 g feta and 3 cups each of flour and crumbs for 6 t
 src All That's Jas | https://www.all-thats-jas.com/russian-mushroom-julienne
 src Food52 | https://food52.com/recipes/70955-russian-mushroom-julienne
 ok  All That's Jas: 16 oz (450 g) mushrooms, 1/2 cup sliced onion, 2 garlic, 3 tbsp butter, 1 cup sour cream, 1 cup shredded mozzarella, 190°C (375°F) for 10 minutes. Food52 prints the identical quantities and method, so the two sites agree but are not independent (they look like the same recipe).
-fix Both sources use 1/4 cup white wine; I left it out (no alcohol) and used 1/4 cup vegetable broth instead, simmered the same 2 minutes. Salt and pepper are only "to taste" in both; I chose 1/2 tsp and 1/4 tsp. Baguette toasts are my serving suggestion (both say crusty bread).
+fix Both sources use 1/4 cup white wine, simmered 2 minutes with the butter; ours matches, with a vegetable broth swap listed. Salt and pepper are only "to taste" in both; I chose 1/2 tsp and 1/4 tsp. Baguette toasts are my serving suggestion (both say crusty bread).
 
 # peynirli-pogaca-turkish-feta-buns
 src My Cooking Journey | https://mycookingjourney.com/peynirli-pogaca-turkish-pogaca/

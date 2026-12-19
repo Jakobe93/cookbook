@@ -78,7 +78,7 @@ src Stellan Spice | https://stellanspice.com/korean-fish-cake-soup/
 src Tiffy Cooks | https://tiffycooks.com/korean-fish-cake-skewer-soup-eomuk-guk/
 ok  Base is Stellan Spice: anchovy, kelp, radish and onion broth simmered 20 minutes, seasoned with soy sauce and salt, skewers simmered about 10 minutes, soy-gochugaru dipping sauce; scaled down to 4 cups of water (source uses 6) with about 300 g fish cake.
 ok  Tiffy Cooks uses daikon and onion in broth, 20-30 minutes then 10 minutes for the skewers, matching this.
-fix Left out the 2 tsp rice wine (mirin) the base source adds to the broth; the soup works without it. I also dropped its jalapeno from the dipping sauce and added a 74°C hot-through temperature for the fish cake, which neither source gives.
+fix Stellan Spice adds 2 tsp rice wine (mirin) to the broth; ours matches, with a water and sugar swap listed. I dropped its jalapeno from the dipping sauce and added a 74°C hot-through temperature for the fish cake, which neither source gives.
 
 # pajeon-korean-scallion-pancakes
 src King Arthur Baking | https://www.kingarthurbaking.com/recipes/pajeon-korean-scallion-pancakes-recipe

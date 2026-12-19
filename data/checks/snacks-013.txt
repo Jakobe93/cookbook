@@ -129,7 +129,7 @@ ok  No cooking involved. Guindillas can be hard to find in Thunder Bay; I named 
 # obatzda-bavarian-cheese-spread
 src The Daring Gourmet | https://daringgourmet.com/obatzda-bavarian-cheese-spread
 src Quick German Recipes | https://www.quick-german-recipes.com/obatzda-recipe.html
-fix Left out the beer both sources use; milk replaces it (the Quick German Recipes notes allow milk). Onion is stirred in just before serving, as one source advises, so it stays crisp.
+fix The Daring Gourmet adds 2 tbsp wheat beer with the other ingredients when mashing; ours matches, with a milk swap listed (the Quick German Recipes notes allow milk). Onion is stirred in just before serving, as one source advises, so it stays crisp.
 ok  The Daring Gourmet: 255 g Camembert, 115 g cream cheese, 2 tbsp butter, 1 tsp paprika, 1 hour chill (the other source says 4 hours; I used 1 hour minimum, longer is fine). The other source uses 5 tbsp butter, 1/2 cup onion, 2 tsp paprika and 1 tsp caraway; I took the middle (3 tbsp butter, 1/4 cup onion, 1 1/2 tsp paprika, 1/2 tsp caraway).
 
 # toast-skagen-swedish-shrimp-toasts
@@ -265,7 +265,7 @@ fix  Added "cooked through (74°C)", Health Canada's temperature for shellfish; 
 src The Kitchn | https://www.thekitchn.com/oysters-rockefeller-recipe-23279078
 src Taste of Home | https://www.tasteofhome.com/recipes/deb-s-oysters-rockefeller/
 ok  The Kitchn is the base: 12 oysters on rock salt, shallot, garlic, watercress, parsley, 1/4 cup panko, 2 tbsp parmesan, 6 tbsp butter, baked at 450°F for about 5 minutes. Taste of Home bakes at 400°F for 14 to 16 minutes until the oysters are plump, with spinach, bacon and cheddar. I used 425°F and 8 to 10 minutes as the middle so the oysters cook through.
-fix  Left out the 1 tbsp Pernod (The Kitchn) to keep it alcohol-free and added 1 tsp lemon juice in its place. Added "hot all through (74°C)", Health Canada's shellfish temperature; neither source gives one.
+fix The Kitchn adds 1 tbsp Pernod with the watercress and parsley and sautés until wilted, about 2 minutes; ours matches, with a lemon juice and water swap listed. Added "hot all through (74°C)", Health Canada's shellfish temperature; neither source gives one.
 
 # haydari-turkish-thick-yogurt-dip
 src The Mediterranean Dish | https://www.themediterraneandish.com/haydari-turkish-yogurt-dip/

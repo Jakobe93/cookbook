@@ -70,13 +70,14 @@ Greek yogurt or vanilla ice cream | 1 cup | D
 
 # poached-pears-in-spiced-syrup | 4 | Easy
 Firm pears (Bosc) | 4 | V
-Water or red grape juice | 4 cup | S
+Water | 3 cup | S
+Dry white wine, vegan (or red grape juice) | 1 cup | P
 Sugar | 3/4 cup | P
 Cinnamon stick | 1 | P
 Star anise | 2 | P
 Orange peel strips | 3 | V
 Vanilla extract | 1 tsp | P
-- Simmer | 5 | Simmer the liquid, sugar, cinnamon, star anise and orange peel until the sugar dissolves.
+- Simmer | 5 | Simmer the water, wine, sugar, cinnamon, star anise and orange peel until the sugar dissolves.
 - Poach | 25 | Peel the pears, keeping the stems, and slice a sliver off the bottoms so they stand. Poach gently, turning, until a knife slides in easily.
 - Reduce | 15 | Lift out the pears and boil the syrup until reduced by half. Add the vanilla and spoon over the pears.
 

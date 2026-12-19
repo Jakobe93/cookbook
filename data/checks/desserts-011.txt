@@ -256,7 +256,7 @@ src Like Mother, Like Daughter | https://lmld.org/peppermint-meringue-cookies/
 src Skinnytaste | https://www.skinnytaste.com/peppermint-meringues
 ok  Follows Like Mother, Like Daughter: 4 egg whites, 1 cup sugar, 1/4 tsp cream of tartar, 1/4 tsp peppermint and 1/2 tsp vanilla, piped 1 to 1 1/2 inch, baked 1 hour at 95°C (200°F) then left in the oven to dry 1-2 hours
 ok  Skinnytaste uses 3 egg whites and 3/4 cup sugar (the same 1/4 cup per white), warmed over simmering water, baked at 80°C (175°F) for 1 hour 40 minutes then 30 minutes off, and 1/2 tsp peppermint for 3 whites; I kept the weaker 1/4 tsp since extract strength varies
-fix Egg whites are warmed with the sugar to 74°C (165°F) over simmering water (Skinnytaste only warms them until the sugar dissolves; Like Mother, Like Daughter uses raw whites) so the whites are safe before the long dry bake
+fix Like Mother, Like Daughter beats raw egg whites with the sugar and bakes 1 hour at 95°C, then dries them in the oven; ours matches (the warming to 74°C over simmering water was removed), with the raw egg sentence added.
 
 # blueberry-cheesecake
 src RecipeTin Eats | https://www.recipetineats.com/blueberry-cheesecake/

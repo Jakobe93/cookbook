@@ -70,7 +70,8 @@ ok  Recipe Girl uses 1/2 melon cut into 12 pieces with 6 slices prosciutto halve
 src A Spicy Perspective | https://www.aspicyperspective.com/irish-pub-cheese/
 src The Country Cook | https://www.thecountrycook.net/beer-cheese-dip-pub-style/
 ok  A Spicy Perspective uses 14 oz cheddar, 4 oz cream cheese, 1/2 cup beer, 1 clove garlic, 1 1/2 tsp mustard; The Country Cook 16 oz cheddar, 8 oz cream cheese, 1/2 cup beer, 2 tsp Dijon, 2 tsp Worcestershire, serves 8 and chill 1 hour. Ours (250 g cheddar, 125 g cream cheese, 1/3 cup liquid) is in proportion.
-fix Beer or chicken broth 1/3 cup -> Vegetable broth 1/3 cup: both sources use raw beer, which is not allowed; The Country Cook offers broth instead, and chicken broth would break the Vegetarian tag, so vegetable broth. Step text changed from beer to broth
+fix Both sources use 1/2 cup beer; ours uses 1/3 cup beer with a vegetable broth swap listed (The Country Cook offers broth instead; chicken broth would break the Vegetarian tag, so vegetable broth). Step text uses the beer.
+
 # puff-pastry-cheese-twists
 src Bake Play Smile | https://bakeplaysmile.com/puff-pastry-cheese-twists/
 src Food Network | https://www.foodnetwork.com/recipes/cheese-twists-recipe2-1957890.amp

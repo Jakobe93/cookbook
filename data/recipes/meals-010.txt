@@ -516,7 +516,7 @@ Mussels | 1.5 kg | M
 Butter | 2 tbsp | D
 Shallots | 2 | V
 Garlic | 5 cloves | V
-Vegetable broth | 180 ml | P
+Dry white wine (or vegetable broth + 1 1/2 tsp lemon juice) | 180 ml | P
 Heavy cream | 180 ml | D
 Fresh parsley | 1/4 cup | V
 Fresh thyme | 2 | V
@@ -524,7 +524,7 @@ Lemon | 1/2 | V
 Salt and pepper | taste | S
 - Clean | | Scrub the mussels, pull off any beards and throw away any that stay open when tapped.
 - Base | 3 | Melt the butter in a large pot and soften the shallots and garlic with the thyme.
-- Steam | 8 | Add the broth, 1 1/2 tsp lemon juice and the mussels, cover tightly and steam, shaking the pot, until they open wide. The meat is cooked at 74°C (165°F). Throw away any that stay closed.
+- Steam | 8 | Add the wine and the mussels, cover tightly and steam, shaking the pot, until they open wide. The meat is cooked at 74°C (165°F). Throw away any that stay closed.
 - Finish | 2 | Lift out the mussels, stir the cream into the broth and simmer for a minute. Season, add lemon juice and parsley and pour over the mussels.
 
 # chicken-tikka-cauliflower-bowls | 4 | Easy

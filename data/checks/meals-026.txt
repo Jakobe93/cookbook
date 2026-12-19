@@ -59,7 +59,7 @@ src Food.com | https://www.food.com/recipe/pepperoni-pizza-omelet-255682
 src NoobCook | https://noobcook.com/pepperoni-pizza-omelette/print/
 ok  Food.com (one omelette): 2 eggs, 2 tbsp milk, 1/4 tsp Italian seasoning, 1 1/2 tbsp butter over medium heat, edges lifted as they set, 3 tbsp pizza sauce, 1/4 cup mozzarella and 8 pepperoni on one half, folded and rested until the cheese melts; we make two
 ok  NoobCook (two omelettes): 2 eggs each in a 20 cm nonstick pan with butter, edges pulled in as they set, cheese and pepperoni added, then covered on medium-low about 1 min to melt the cheese; we borrow its lid step
-fix Food.com folds while the egg is only partly set; we cook until no runny egg is left on top, then cover on low until the inside is set (74°C), Health Canada's temperature for egg dishes
+fix Food.com folds while the egg is only partially set and lets it sit until the cheese is slightly melted; ours matches, with NoobCook's short lid step to melt the cheese, and adds the young kids/pregnancy/older adults sentence.
 
 # chocolate-chip-muffins
 src Natasha's Kitchen | https://natashaskitchen.com/chocolate-chip-muffins/

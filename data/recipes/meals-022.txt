@@ -221,7 +221,8 @@ Salt and pepper | taste | S
 # pollo-al-ajillo-spanish-garlic-chicken | 4 | Easy
 Chicken thighs, bone-in | 8 | M
 Garlic | 20 cloves | V
-Chicken broth | 1 cup | P
+Dry white wine or sherry (or chicken broth + 1 tsp lemon juice) | 1/2 cup | P
+Chicken broth | 1/2 cup | P
 Bay leaves | 2 | P
 Smoked paprika | 1 tsp | P
 Fresh parsley | 1/4 cup | V
@@ -230,7 +231,7 @@ Olive oil | 1/3 cup | S
 Salt and pepper | taste | S
 - Brown | 12 | Season the chicken and brown well in the oil. Set aside.
 - Garlic | 3 | Lower the heat and add the whole peeled garlic cloves, bay leaves and paprika. Cook until the garlic is golden.
-- Braise | 20 | Add the broth and 1 tsp lemon juice, return the chicken, cover and simmer until tender. Uncover to reduce the sauce. The chicken is done at 74°C, with no pink left.
+- Braise | 20 | Add the wine and broth, return the chicken, cover and simmer until tender. Uncover to reduce the sauce. The chicken is done at 74°C, with no pink left.
 - Serve | | Add lemon juice and parsley. Serve with crusty bread or potatoes.
 
 # blackened-catfish-with-dirty-rice | 4 | Medium
