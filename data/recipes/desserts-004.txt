@@ -86,7 +86,7 @@ Baking soda | 1/2 tsp | P
 White chocolate chips | 1 cup | P
 Salt | 1/4 tsp | S
 - Dough | 3 | Beat the butter and sugars, then the egg, milk, colouring and vanilla. Stir in the flour, cocoa, baking soda and salt, then the white chocolate.
-- Chill | 30 | Chill. Heat the oven to 175°C (350°F).
+- Chill | 60 | Chill. Heat the oven to 175°C (350°F).
 - Bake | 10 | Scoop onto lined pans and bake until just set. Cool on the pan.
 
 # s-mores-cookies | 20 | Easy
@@ -101,7 +101,8 @@ Baking soda | 1 tsp | P
 Milk chocolate, chopped | 1 cup | P
 Large marshmallows, halved | 10 | P
 Salt | 1/2 tsp | S
-- Dough | 3 | Heat the oven to 175°C (350°F). Beat the butter and sugars, then the egg and vanilla. Stir in the flour, graham crumbs, baking soda and salt, then most of the chocolate.
+- Dough | 3 | Beat the butter and sugars, then the egg and vanilla. Stir in the flour, graham crumbs, baking soda and salt, then most of the chocolate.
+- Chill | 60 | Chill the dough at least 1 hour so the cookies don't spread. Heat the oven to 175°C (350°F).
 - Bake | 9 | Scoop onto lined pans and bake until the edges are golden.
 - Marshmallow | 3 | Press a marshmallow half and a piece of chocolate on each and bake until the marshmallow puffs. Brown under the broiler for 30 seconds if you like.
 
@@ -459,7 +460,7 @@ Salt | 1/2 tsp | S
 - Potatoes | 50 | Roast the sweet potatoes at 200°C (400°F) until very soft. Peel and mash until smooth.
 - Pastry | 30 | Make the pastry, fit into a 23 cm pie plate and chill.
 - Filling | | Beat the sweet potato with the butter, sugar, eggs, milk, vanilla, spices and salt until silky.
-- Bake | 55 | Pour into the crust and bake at 175°C (350°F) until set at the edges with a slight jiggle in the centre. Cool completely.
+- Bake | 55 | Pour into the crust and bake at 175°C (350°F) until set at the edges with a slight jiggle in the centre and the centre reads 74°C (165°F). Cool completely.
 
 # tarte-tatin | 8 | Medium
 Apples (Golden Delicious or Braeburn) | 6 | V
@@ -524,7 +525,7 @@ Ground nutmeg | 1/4 tsp | P
 Salt | 1/2 tsp | S
 - Pastry | 30 | Make the pastry, fit into a 23 cm pie plate and chill.
 - Filling | | Heat the oven to 200°C (400°F). Whisk the sugar, flour, eggs, cream, nutmeg and salt. Spread the rhubarb in the crust and pour the custard over.
-- Bake | 55 | Bake 15 minutes, then lower to 175°C (350°F) and bake until the custard is set and golden.
+- Bake | 55 | Bake 15 minutes, then lower to 175°C (350°F) and bake until the custard is set and golden and the centre reads 74°C (165°F).
 - Cool | 120 | Cool completely before slicing.
 
 # salted-caramel-brownies | 16 | Medium

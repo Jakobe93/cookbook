@@ -1,0 +1,242 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# raspberry-pie
+src The Recipe Critic | https://therecipecritic.com/raspberry-pie/
+src Taste of Home | https://www.tasteofhome.com/recipes/red-raspberry-pie
+ok  The Recipe Critic: 5 cups raspberries, 1/2 cup sugar, 3 1/2 tbsp cornstarch, double crust, 200°C (400°F) for 40-50 min. Taste of Home: 5 cups, 1 1/3 cups sugar, 2 tbsp cornstarch + 2 tbsp tapioca, 175°C (350°F) for 50-55 min, 9-inch plate, serves 8. Ours (5 cups, 1 cup sugar, 1/4 cup cornstarch, 23 cm plate, 220°C then 190°C for 55 min total, serves 8) sits within that range.
+ok  Both sources cool the pie completely so the filling sets; ours does too (4 h). Crust of 2 1/2 cups flour + 1 cup butter is a normal double crust.
+
+# raspberry-white-chocolate-blondies
+src RachelCooks | https://www.rachelcooks.com/raspberry-white-chocolate-blondies/
+src I Am Baker | https://iambaker.net/raspberry-white-chocolate-blondies
+ok  RachelCooks: 1/2 cup melted butter, 1 cup brown sugar, 1 egg, 1 cup flour, 1/2 cup white chips, 6 oz raspberries, 8-inch pan, 175°C (350°F) for 30-35 min. Ours uses the same butter, egg and flour with 1 cup mixed sugars and 20 cm pan, 30 min at 175°C.
+ok  I Am Baker: 2 sticks butter, 1 3/4 cups brown sugar, 2 1/2 cups flour, 1 tsp baking powder, 1 cup chips, 1 cup raspberries, 175°C (350°F). Ratio of flour to butter and 1/2 tsp baking powder per cup of flour in ours is in line. Serves 16 small squares is fine for an 8-inch pan.
+
+# red-velvet-cookies
+src Cooking Classy | https://www.cookingclassy.com/red-velvet-white-chocolate-chip-cookies/
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/white-chocolate-dipped-red-velvet-cookies
+ok  Cooking Classy: 1/2 cup butter, 3/4 cup sugars, 1 egg, 1 1/3 cups flour, 1/2 tsp baking soda, 1 cup white chips, 175°C (350°F), 10-11 min, makes 23. Sally's: 1/2 cup butter, 1 cup sugars, 1 egg, 1 2/3 cups flour, 1 tsp baking soda, 175°C (350°F), 11-13 min, makes 20. Ours (1 cup sugars, 1 1/2 cups flour, 1/2 tsp soda, 24 cookies, 10 min) agrees.
+fix Chill 30 min -> 60 min: Cooking Classy chills 1-2 hours and Sally's at least 2 hours so the butter-rich dough does not spread
+
+# red-velvet-cupcakes
+src RecipeTin Eats | https://www.recipetineats.com/red-velvet-cupcakes/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/red-velvet-cupcakes.html
+ok  RecipeTin Eats: 1 1/3 cups flour, 1 tbsp cocoa, 2/3 cup sugar, 1/3 cup oil + 60 g butter, 2 eggs, 1/2 cup buttermilk, 1/2 tsp vinegar, 12 cupcakes, 180°C (350°F), 20 min; frosting 170 g cream cheese, 1/3 cup butter, 2 1/2 cups icing sugar. Ours (1 1/4 cups flour, 3/4 cup sugar, 1/2 cup oil, 1 egg, 1/2 cup buttermilk, 175°C, 20 min) matches closely.
+ok  Once Upon a Chef (makes 24): 3 cups flour, 1 tsp baking soda + 1 1/2 tsp baking powder, 3 eggs, 1 3/4 cups buttermilk, 175°C (350°F), 22-24 min. Halved, the leavening and buttermilk per cup of flour are close to ours (1/2 tsp soda + buttermilk + vinegar). Frosting of 225 g cream cheese, 1/4 cup butter, 2 cups icing sugar agrees with RecipeTin.
+
+# rhubarb-custard-pie
+src Taste of Home | https://www.tasteofhome.com/recipes/rhubarb-custard-pie/
+src Spend With Pennies | https://www.spendwithpennies.com/rhubarb-custard-pie/
+ok  Taste of Home: 4 cups rhubarb, 3 eggs, 2 cups sugar, 3 tbsp tapioca, double crust, 220°C (425°F) 15 min then 175°C (350°F) 35-40 min, serves 8. Spend With Pennies deep-dish: 3 1/2 cups rhubarb, 3 yolks, 1/3 cup cream, 1 1/4 cups sugar, 3 tbsp flour, 230°C (450°F) 15 min then 175°C 30-35 min. Ours (4 cups rhubarb, 3 eggs, 1/2 cup cream, 1 1/4 cups sugar, 1/4 cup flour, single crust, 200°C then 175°C, 55 min) fits.
+fix Added doneness temperature to the Bake step (custard centre 74°C (165°F)): ours only said "set", and a custard with eggs must reach 74°C
+
+# rhubarb-fool
+src The View from Great Island | https://theviewfromgreatisland.com/rhubarb-fool/
+src Taste of Home | https://www.tasteofhome.com/recipes/berry-rhubarb-fool/
+ok  The View from Great Island: 1 lb rhubarb, 1/3 cup sugar, 1 cup cream + 1/4 cup sour cream, simmered about 5 min, chilled 4 h, serves 4. Taste of Home: 3 cups rhubarb, 1/3 cup sugar, 1 cup cream, 6-8 min simmer, serves 6. Ours (4 cups rhubarb, 1/2 cup sugar, 1 1/2 cups cream + 1/2 cup yogurt, 10 min, serves 6) has the same rhubarb:cream ratio as Taste of Home and is a little sweeter, which is fine.
+ok  Method order matches both: cook and chill the compote, whip the cream to soft peaks, fold together. No eggs or alcohol; stays gluten-free and vegetarian.
+
+# rice-krispie-squares
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/rice-krispie-treats/
+src Cooking Classy | https://www.cookingclassy.com/rice-krispie-treats/comment-page-1/
+ok  Sally's: 566 g mini marshmallows, 9 cups cereal, 3/4 cup butter, 9x13 pan, makes 20, set 1 h. Cooking Classy: 454 g marshmallows, 7 cups cereal, 1/2 cup butter, makes 16, rest 30 min. Marshmallow to cereal is 63-65 g per cup in both and 67 g per cup in ours (400 g, 6 cups), 23 x 33 cm (9x13) pan, 16 squares.
+ok  Ours uses less butter (1/4 cup) than both sources, which gives a firmer square but is still a normal recipe; method (melt butter, melt marshmallows, off heat add cereal, press lightly) agrees with both. Left unchanged.
+
+# rice-pudding
+src Once Upon a Chef | https://www.onceuponachef.com/?p=36682
+src Seasons and Suppers | https://www.seasonsandsuppers.ca/wprm_print/creamy-old-fashioned-stovetop-rice-pudding
+ok  Seasons and Suppers: 4 cups milk, 1/2 cup rice, 1/3 cup sugar (plus cream and 2 yolks), serves 6, simmer 40-45 min. Once Upon a Chef: 5 cups milk, 3/4 cup rice, 1/2 cup + 2 tbsp sugar, serves 4-6, simmer 40-50 min, stir often. Ours (1/2 cup rice, 4 cups milk, 1/3 cup sugar, 40 min, serves 6) matches the first exactly and the second within the same rice:milk ratio.
+
+# rocky-road
+src Spend With Pennies | https://www.spendwithpennies.com/easy-rocky-road/
+src The Recipe Critic | https://therecipecritic.com/rocky-road-bars/
+ok  The Recipe Critic: 340 g (12 oz) chocolate, 2 tbsp butter, 2 cups mini marshmallows, 1 1/2 cups pecans, condensed milk, 9x9 pan, 16 bars, chill 2 h. Spend With Pennies: 2 cups chocolate chips (about 340 g), 3 cups marshmallows, 1 1/2 cups nuts, 16 squares, cool 3-4 min before adding marshmallows, chill 2 h.
+ok  Ours has the same 340 g chocolate, 2 tbsp butter and 2 cups marshmallows as The Recipe Critic, a bit less nuts (1 cup), 20 cm pan, 16 pieces, cool before the marshmallows, 2 h chill. Agrees.
+
+# root-beer-float-popsicles
+src Belly Full | https://bellyfull.net/wprm_print/root-beer-float-popsicles
+src Eating on a Dime | https://www.eatingonadime.com/root-beer-float-popsicles/
+ok  Belly Full: 1 1/2 cups flat root beer + 2 cups vanilla ice cream, 8 pops, freeze 1 h then add sticks and freeze 5 h more. Eating on a Dime: 1 1/2 cups root beer + 1 1/2 cups ice cream, serves 6, freeze overnight.
+ok  Ours (2 cups root beer, 2 cups ice cream, 1/4 cup cream for creaminess, 8 pops, 6 h) is in range; letting the root beer go flat matches Belly Full's tip. The small amount of cream is an extra that does not harm it.
+
+# rum-free-rum-balls
+src Taste of Home | https://www.tasteofhome.com/recipes/holiday-rum-balls/print/
+src My Baking Addiction | https://www.mybakingaddiction.com/wprm_print/rum-balls
+ok  Taste of Home: 12 oz wafers (about 3 cups crushed), 2 cups icing sugar, 1/4 cup cocoa, 1 cup walnuts, 1/2 cup corn syrup, 1/4 cup rum, about 30 balls of 2.5 cm. My Baking Addiction: 3 cups wafers, 3/4 cup icing sugar, 1/4 cup cocoa, 1 1/2 cups pecans, 3 tbsp corn syrup, 1/2 cup rum, kept airtight for days. Ours (2 1/2 cups crumbs, 1 cup icing sugar, 1 cup pecans, 3 tbsp corn syrup, orange juice instead of rum, 30 balls, rest 12 h) follows the same method.
+fix Cocoa 2 tbsp -> 3 tbsp: both sources use 1/4 cup cocoa for about 3 cups of wafers, so 2 1/2 cups of crumbs needs about 3 tbsp
+fix Rum extract 1 tsp -> Vanilla extract 1 tsp (ingredient and Mix step): rum extract is made with alcohol and these balls are not cooked; vanilla keeps a rounded flavour, the orange juice stands in for the rum
+
+# s-mores-bars
+src Chew Out Loud | https://www.chewoutloud.com/smores-dessert-bars-recipe/
+src Spend With Pennies | https://www.spendwithpennies.com/smores-bars/
+ok  Chew Out Loud: 9x9 pan, 1 cup graham crumbs, 1 1/3 cups flour, 1/2 cup butter, 2/3 cup brown sugar, about 215 g milk chocolate, marshmallow creme, 175°C (350°F) for 25-30 min, makes 24. Spend With Pennies: 9x9 pan, 12 tbsp butter, 1 cup sugars, 1 cup graham crumbs, 1 1/4 cups flour, 1 cup marshmallow fluff, milk chocolate bars and chips, 175°C (350°F) for 27-30 min, makes 16.
+ok  Both sources use a cookie-dough base with marshmallow creme; ours is the crumb-crust version (1 1/2 cups crumbs, 1/2 cup flour, 1/2 cup butter, 1/4 cup sugar) with 300 g chocolate and mini marshmallows broiled on top. The butter amount (1/2 cup) matches both, the base is pre-baked and the marshmallows toasted, so it agrees with the method of the dish. No eggs, so no safety issue. Left unchanged.
+
+# s-mores-cookies
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/smores-chocolate-chip-cookies/comment-page-5/
+src Brown Eyed Baker | https://www.browneyedbaker.com/smores-cookies-recipe/
+ok  Sally's: 3/4 cup butter, 1 cup sugars, 1 egg, 2 cups flour, 1 tsp baking soda, 1 1/4 cups chips, makes 24, bake 175°C (350°F) 10-11 min, marshmallow broiled on after. Brown Eyed Baker: 1/2 cup butter, 1 cup sugars, 1 egg, 1 3/4 cups flour + 3/4 cup graham crumbs, 1/2 tsp baking soda, 1 cup chips, 1 cup mini marshmallows, makes 36, 165°C (325°F). Ours (3/4 cup butter, 1 cup sugars, 1 egg, 1 1/2 cups flour + 1 cup graham crumbs, 1 tsp soda, 20 cookies, 9 min) agrees.
+fix Added a Chill step (60 min) before baking and moved "heat the oven" to it: Sally's says chilling at least 1 hour is a must and Brown Eyed Baker chills 4 hours, otherwise this butter-rich dough spreads thin
+
+# salted-brown-butter-toffee-cookies
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/brown-butter-toffee-chocolate-chip-cookies/
+src Stress Baking | https://stressbaking.com/toffee-chocolate-chunk-cookies
+ok  Sally's: 1 cup butter browned 5-7 min, 1 cup brown + 1/2 cup white sugar, 2 eggs, 2 tsp vanilla, 2 1/2 cups flour, 1 tsp soda, 1/2 tsp salt, 1 cup toffee + 1 1/4 cups chips, chill 2 h, 175°C (350°F) 12-13 min, makes 32-36. Stress Baking: 1/2 cup butter, 1 cup flour, 1/2 tsp soda, 3/4 cup toffee, 3/4 cup chocolate, rest 20 min, 190°C (375°F) 8 min, flaky salt on top.
+ok  Ours has the same butter, sugars, eggs, vanilla, soda and toffee as Sally's with 2 1/4 cups flour (between Sally's 2 1/2 and Stress Baking's 2 per cup of butter), brown 6 min, chill 30 min, 175°C, 11 min, flaky salt after baking. Fine; 24 larger cookies is a normal yield.
+
+# salted-caramel-brownies
+src Brown Eyed Baker | https://www.browneyedbaker.com/salted-caramel-brownies/
+src Smitten Kitchen | https://smittenkitchen.com/2013/02/salted-caramel-brownies/
+ok  Brown Eyed Baker: 1/2 cup butter, 200 g chocolate, 3 tbsp cocoa, 3 eggs, 1 1/4 cups sugar, 1 cup flour, 8-inch pan, 175°C (350°F) for 35-40 min, makes 16. Smitten Kitchen: 1 stick butter, 85 g chocolate, 1 cup sugar, 2 eggs, 2/3 cup flour, 8x8 pan, 175°C (350°F) for 30 min, makes 16.
+ok  Ours (3/4 cup butter, 170 g chocolate, 1 1/4 cups sugar, 3 eggs, 3/4 cup flour + 1/4 cup cocoa, 20 cm pan, 30 min until moist crumbs, 16 pieces) is a fudgy brownie in the same range; doneness test matches Brown Eyed Baker.
+
+# saltine-cracker-toffee
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/how-to-make-easy-saltine-toffee
+src Spend With Pennies | https://www.spendwithpennies.com/saltine-toffee/
+ok  Spend With Pennies: 48 crackers, 1 cup butter, 1 cup brown sugar, 2 cups chocolate chips, boil 3 min without stirring, oven 200°C (400°F), bake 4-5 min, serves 24. Sally's: 35-40 crackers, 1 cup butter, 1 cup brown sugar, 2 1/2 cups chips, boil 3 min, 200°C (400°F) 5 min, chill 2 h. Ours (40 crackers, 1 cup each, 2 cups chips, 3 min boil, 5 min bake, 24 pieces) agrees with both.
+
+# saskatoon-berry-crumble
+src Food Meanderings | https://foodmeanderings.com/old-fashioned-saskatoon-berry-crumble/
+src The DIY Mommy | https://thediymommy.com/?p=5107
+ok  Food Meanderings: 3 cups berries, about 4 1/2 tbsp sugar, 1 1/2 tbsp cornstarch, 1 tbsp lemon juice, 8x8 pan, 35-40 min, serves 6; topping 1/2 cup flour, 1/4 cup brown sugar, 1/4 cup butter. Scaled to 5 cups that is about 7 1/2 tbsp sugar and 2 1/2 tbsp cornstarch, close to our 1/2 cup sugar and 2 tbsp cornstarch.
+ok  The DIY Mommy: 5 cups berries, 1 cup flour, 1 cup oats, 3/4 cup brown sugar, 1/3 cup butter, 190°C (375°F), 30 min after a pre-simmered filling. Ours (3/4 cup flour, 1 cup oats, 3/4 cup brown sugar, 1/2 cup butter, 190°C, 45 min raw filling, 23 cm dish, serves 8) is in line.
+
+# saskatoon-berry-pie
+src The Kitchen Magpie | https://thekitchenmagpie.com/old-fashioned-traditional-saskatoon-pie/
+src Kitchen Frau | https://www.kitchenfrau.com/saskatoon-pie/
+ok  The Kitchen Magpie: 4 cups berries, 1/2 cup sugar, 2 1/2 tbsp cornstarch, double crust, egg wash, 220°C (425°F) for 15 min then 175°C (350°F) for 50-55 min, serves 6. Kitchen Frau: 5 cups berries, 1/2 cup sugar, 2 tbsp lemon juice, 2-3 tbsp thickener, berries cooked about 5 min first, 220°C (425°F) 15 min then 175-180°C (350°F) 40-45 min, serves 6-8, cool before cutting. Ours (5 cups, 3/4 cup sugar, 2 tbsp lemon, partly pre-simmered, 220°C then 190°C, 60 min, 4 h cool) matches the method.
+fix Cornstarch 1/4 cup -> 3 tbsp: Kitchen Frau uses 2-3 tbsp for 5 cups of berries and The Kitchen Magpie 2 1/2 tbsp for 4 cups, so 4 tbsp is too much and could make the filling pasty
+
+# saskatoon-berry-squares
+src Food Meanderings | https://foodmeanderings.com/saskatoon-berry-squares/
+src Chatelaine | https://chatelaine.com/recipe/world-cuisine-2/saskatoon-squares/
+ok  Food Meanderings: 6 cups berries, 2/3 cup sugar, 4 tbsp cornstarch, 1 1/2 cups flour, 1 1/2 cups oats, 1 1/3 cups brown sugar, 1/2 tsp baking soda, 1 cup butter, 9x13 pan, 175°C (350°F) for 35-45 min, 24 bars. Chatelaine: 4 cups berries, 1 cup sugars, 4 tsp cornstarch, 2 1/2 cups flour crumb, 9x13, 180°C (350°F) 35-40 min, 24 servings.
+ok  Ours has the same flour, oats and baking soda in a smaller 23 cm pan (so a thicker crumb), 3 cups berries with 1/2 cup sugar and 2 tbsp cornstarch (same ratio as Food Meanderings), 175°C for 35 min, 16 squares, cool before cutting. Agrees; left unchanged.
+
+# shortbread-cookies
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/shortbread-wedge-cookies/comment-page-14/
+src Not Quite Nigella | https://www.notquitenigella.com/shortbread/print/
+ok  Sally's: 1 cup butter, 2/3 cup sugar, 2 cups flour, 1/4 cup cornstarch, 1/2 tsp salt, 165°C (325°F) for 28-30 min as wedges, makes 24 medium. Not Quite Nigella: 250 g butter, 100 g icing sugar, 300 g flour, 75 g cornflour, 170°C (340°F) for 17-18 min, 6 mm thick, chill 1-24 h, makes 24. Flour and cornstarch per cup of butter in ours match Sally's exactly; 160°C and 18 min for 1 cm rounds is in range.
+fix Icing sugar 1/2 cup -> 2/3 cup: Sally's uses 135 g sugar and Not Quite Nigella 100 g icing sugar per 250 g butter, about 3/4 to 1 cup of icing sugar per cup of butter, so 1/2 cup (60 g) was clearly low
+
+# snickerdoodles
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/2013/05/19/soft-thick-snickerdoodles-in-20-minutes/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/snickerdoodles.html
+ok  Sally's: 1 cup butter, 1 1/3 cups sugar, 1 egg, 3 cups flour, 2 tsp cream of tartar, 1 tsp baking soda, 190°C (375°F) for 11-12 min, makes 24. Once Upon a Chef: 1 cup butter, 1 1/2 cups sugar, 2 eggs, 3 cups flour, 2 tsp cream of tartar, 1 tsp baking soda, 205°C (400°F) for 8-9 min, rolled in 1 tbsp cinnamon + 2 tbsp sugar, chill 30 min.
+ok  Ours (2 3/4 cups flour, 1 cup butter, 1 1/2 cups sugar, 2 eggs, same cream of tartar and soda, 190°C, 9 min, 3 cm balls, cinnamon-sugar coating) is within a normal range of both; flour is a little under 3 cups but fine. Left unchanged.
+
+# sopapillas-with-honey
+src A Cozy Kitchen | https://www.acozykitchen.com/new-mexico-sopapillas
+src Preppy Kitchen | https://preppykitchen.com/sopapillas/
+ok  Preppy Kitchen: 4 cups flour, 1/4 cup shortening, 2 tsp baking powder, 1 1/2 cups warm water, rest 20 min, 1/4 inch thick, oil at 190°C (375°F), 1-2 min, makes 18. Halved it matches ours exactly (2 cups flour, 2 tbsp shortening, 3/4 cup water, rest 20 min).
+ok  A Cozy Kitchen: 2 cups flour, 1 tbsp baking powder, 3/4 cup milk, rolled 3 mm (1/8 inch), fried at 190°C (375°F) about 1 minute, makes 18. Ours uses 2 tsp baking powder (between the two), 3 mm and 190°C, 16 pieces. Agrees.
+
+# speculoos-cookies
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/speculoos-cookies/
+src Food.com | https://www.food.com/recipe/speculoos-belgian-spice-cookies-464550
+ok  Sally's: 140 g butter, 1 cup dark brown sugar, 1 egg yolk, 2 cups flour, 1/2 tsp baking soda, cinnamon 2 tsp, ginger 3/4 tsp, cardamom 1/4 tsp, nutmeg 1/4 tsp, rolled 3-6 mm, chill 2 h, 175°C (350°F) for 14-15 min, about 40 cookies. Food.com: 1 cup butter, 3/4 cup sugars, 2 cups flour, 3 tsp cinnamon, 175°C (350°F), chill 1 h.
+ok  Ours (3/4 cup butter, 1 cup dark brown sugar, 1 egg, 2 cups flour, 1/2 tsp soda, 1 tbsp cinnamon plus ginger, nutmeg, cloves, cardamom, 3 mm, chill 2 h, 175°C, 12 min, 36 cookies) is in the same range.
+
+# spice-cake-with-maple-frosting
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/2016/09/23/super-moist-spice-cake/comment-page-1/
+src Oh Sweet Basil | https://ohsweetbasil.com/spice-cake-with-maple-frosting-recipe
+ok  Sally's: 2 1/2 cups flour, 2 tsp baking powder, 1 tsp baking soda, 1 1/2 tsp cinnamon, 1 tsp ginger, 1 3/4 cups brown sugar, 4 eggs, 9x13 pan, 175°C (350°F) for 38-40 min, serves 12; frosting 226 g cream cheese, 1/4 cup butter, 2 1/2 cups icing sugar. Oh Sweet Basil: 2 cups flour, 1 cup sugar, 9x13, 175°C (350°F) 20-25 min, frosting 1/4 cup butter, 2 1/2-3 cups powdered sugar, maple flavour.
+ok  Ours (2 1/2 cups flour, 2 tsp baking powder + 1/2 tsp soda with 1 cup buttermilk, 1 1/2 cups brown sugar, 3 eggs, 23 x 33 cm pan, 35 min at 175°C, 3 cups icing sugar, 1/4 cup maple syrup) matches Sally's closely. Left unchanged.
+
+# spiced-apple-galette
+src Natasha's Kitchen | https://natashaskitchen.com/apple-galette/
+src Preppy Kitchen | https://preppykitchen.com/apple-galette/
+ok  Natasha's Kitchen: 1 1/3 cups flour, 1/2 cup butter, 5 tbsp ice water, 1 1/4 lb apples, 1/4 cup sugar, 1 tsp cinnamon, 200°C (400°F) for 35-40 min, 6 servings. Preppy Kitchen: 1 1/2 cups flour, 1/2 cup butter, 4 tbsp water, 2-3 large apples, 1/4 cup sugar, 1/2 tsp cinnamon, 200°C (400°F) for 45 min, 6 servings.
+ok  Ours (1 1/4 cups flour, 1/2 cup butter, 4 tbsp water, 3 apples, 1/3 cup brown sugar, 1 tbsp cornstarch, 30 cm circle, 200°C, 40 min, egg wash) agrees; 8 servings from 3 apples is a little generous but fine as small slices.
+
+# sponge-toffee-honeycomb
+src Sugar Spun Run | https://sugarspunrun.com/honeycomb-recipe/
+src Flavour Network | https://flavournetwork.ca/recipe/sponge-toffee-honeycomb-toffee
+ok  Sugar Spun Run: 1 cup sugar, 1/3 cup corn syrup, 1/3 cup water, 2 1/2 tsp baking soda, cook to 149°C (300°F), stir in soda, pour, do not spread, cool 1 h. Flavour Network: 3 1/2 cups sugar, 1 1/2 cups corn syrup, 1 cup water, 5 tsp baking soda, boil to 150°C (300°F), do not spread. Our 150°C (300°F), whisk soda in a few seconds, pour and leave still, and 1 tbsp (3 tsp) soda for 1 1/2 cups sugar all agree.
+fix Corn syrup 1/3 cup -> 1/2 cup and Water 3 tbsp -> 1/2 cup (Boil timer 10 -> 15 min): both sources use 1/3 cup corn syrup + 1/3 cup water per cup of sugar (Sugar Spun Run) or about 0.4 cup of each (Flavour Network); 3 tbsp of water for 1 1/2 cups sugar will not dissolve without stirring and can crystallize or scorch
+
+# steamed-christmas-pudding
+src Delicious magazine | https://www.deliciousmagazine.co.uk/recipes/old-fashioned-christmas-pudding/
+src Tesco Real Food | https://www.tesco.com/recipes/en-GB/recipe/christmas-pudding
+ok  Delicious: for an 800 ml bowl about 2 eggs, 50 g flour, 25 g breadcrumbs, 100 g sugar, 300 g dried fruit and nuts, 1 grated apple, steamed 5-5 1/2 h until a skewer comes out clean, then 1-2 h more to reheat. Tesco: 1.2 L basin, 2 eggs, 50 g flour, 110 g breadcrumbs, 225 g sugar, about 500 g fruit, 1 apple, steamed 8 h on low, 2 h to reheat. Ours (2 eggs, 3/4 cup flour, 1 cup breadcrumbs, 3/4 cup dark sugar, about 375 g fruit and peel, 1 apple, 1.5 L basin) has the same egg count and fruit-to-batter feel.
+fix Steam 240 min -> 360 min, add "until a skewer in the centre comes out clean", re-steam 1 hour -> 2 hours: both sources steam 5 to 8 hours even for smaller 800 ml to 1.2 L basins, so 4 hours is short for our 1.5 L basin with eggs
+fix Orange juice or brandy -> Orange juice (ingredient and Soak step); Brandy or custard sauce -> Custard sauce (ingredient and Serve step): no alcohol allowed; Delicious and Tesco use brandy and Guinness, which we leave out
+
+# sticky-rice-pudding-with-coconut
+src Woman & Home | https://womanandhome.com/recipes/coconut-and-sticky-rice-pudding
+src Hot Thai Kitchen | https://hot-thai-kitchen.com/coconut-longan-rice-pudding/print/7667
+ok  Woman & Home: 200 g sticky rice, 400 ml coconut milk, 50 g palm sugar, steamed 20 min, serves 6. Hot Thai Kitchen: 3/4 cup sticky rice, about 2 3/4 cups water, 1 cup coconut milk, 6 tbsp sugar, pandan, simmer 15-20 min then 5 min more. Scaled to 1 cup rice that is about 3 3/4 cups liquid, 1 1/3 cups coconut milk and 1/2 cup sugar.
+ok  Ours (1 cup rice, 3 cups water, 400 ml coconut milk, 1/2 cup sugar, pandan or vanilla, 30 + 5 min, serves 6) agrees; vegan and gluten-free tags still true.
+
+# sticky-toffee-pudding
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/sticky-toffee-pudding.html
+src Delicious magazine | https://www.deliciousmagazine.co.uk/recipes/the-best-sticky-toffee-pudding/
+ok  Once Upon a Chef: 1 1/2 cups dates, 1 cup water, 1 2/3 cups flour, 1 1/2 tsp baking powder + 1 tsp baking soda, 1/2 cup butter, 3/4 cup sugar, 2 eggs, 9-inch pan, 175°C (350°F) for 30-35 min; sauce 1/2 cup butter, 1 1/3 cups sugar, 3/4 cup cream, simmer 2 min. Delicious: 160 g dates, 90 g butter, 150 g sugar, 2 eggs, 175 g flour, 170°C for 50 min, sauce 225 g sugar, 100 g butter, 275 ml cream, serves 8.
+ok  Ours (1 1/2 cups dates, 1 cup boiling water, 1 tsp soda, 1 1/4 cups flour, 1/4 cup butter, 3/4 cup sugar, 2 eggs, 175°C, 35 min, sauce 1/2 cup butter + 1 cup sugar + 1 cup cream) agrees; butter in the cake is lower than both but the date purée keeps it moist. No alcohol (sources' whisky and brandy are left out).
+
+# strawberries-romanoff
+src Natasha's Kitchen | https://natashaskitchen.com/strawberries-romanoff-recipe/
+src Not Quite Nigella | https://www.notquitenigella.com/2018/09/22/strawberries-romanoff-recipe/print/
+ok  Natasha's Kitchen: 680 g strawberries, 4 tbsp sugar, 2 tbsp Grand Marnier, 1 cup cream, 1/4 cup powdered sugar, 1/4 cup sour cream, macerate 1-2 h, serves 6. Not Quite Nigella: 250 g strawberries, 4 tbsp sugar, 4 tbsp Grand Marnier, 1 cup cream, 1/3 cup sour cream, 1/4 cup icing sugar, soak 1 h. Both use liqueur; ours keeps orange juice and zest as the alcohol-free stand-in.
+fix Icing sugar 2 tbsp -> 1/4 cup and Sugar 2 tbsp -> 3 tbsp: both sources use 1/4 cup powdered sugar for 1 cup of cream and 4 tbsp sugar for the berries, so ours was about half as sweet
+
+# strawberry-frozen-yogurt
+src Mel's Kitchen Cafe | https://www.melskitchencafe.com/3-ingredient-strawberry-frozen-yogurt/
+src From Scratch Fast | https://fromscratchfast.com/strawberry-frozen-yogurt/
+ok  Mel's Kitchen Cafe: 4 cups (16 oz) frozen strawberries, 1/2 cup yogurt, 1/4 cup honey, 2 tsp lemon juice, processed 3-4 min, serves 4. From Scratch Fast: 10 oz frozen strawberries, 1 2/3 cups Greek yogurt, 1/4 cup honey, serves 4. Ours (4 cups berries, 1 cup yogurt, 1/4 cup honey, 1 tbsp lemon) sits between the two yogurt amounts.
+ok  Method matches both: process frozen fruit with yogurt and honey until smooth, serve as soft-serve or freeze until scoopable. Serves 6 is fine for 4 cups of berries plus 1 cup yogurt.
+
+# strawberry-granita
+src David Lebovitz | https://www.davidlebovitz.com/wprm_print/strawberry-granita
+src Bigger Bolder Baking | https://www.biggerbolderbaking.com/strawberry-granita/
+ok  David Lebovitz: 450 g strawberries, 3 tbsp sugar, 1/2 cup water, 1 tsp lemon, shallow pan, scrape with a fork every 30 min, about 2 h. Bigger Bolder Baking: 923 g strawberries, 1/2 cup sugar, 1 cup water, 2 tsp lemon, strained into a metal pan, scrape every hour, 4-5 h, serves 8.
+ok  Ours (4 cups strawberries, 1/2 cup sugar and 1/2 cup water cooked into a syrup, 2 tbsp lemon, scrape every 30 min, 3 h, serves 6) is in range; scrape timing follows Lebovitz.
+
+# strawberry-rhubarb-crumble
+src Once Upon a Chef | https://onceuponachef.com/recipes/strawberry-rhubarb-crisp.html/comment-page-1
+src Taste Better From Scratch | https://tastesbetterfromscratch.com/wprm_print/28082
+ok  Once Upon a Chef: 1 lb rhubarb, 1/2 lb strawberries, 1/2 cup sugar, 1 1/2 tbsp cornstarch, topping 3/4 cup flour, 3/4 cup oats, 1/2 cup + 2 tbsp sugars, 6 tbsp butter, 175°C (350°F) for 45-55 min, serves 6-8. Taste Better From Scratch: 1 lb rhubarb, 1 lb strawberries, 1/3 cup sugar, 2 tbsp cornstarch, 190°C (375°F) for 35 min, serves 8.
+ok  Ours (4 cups rhubarb, 2 cups strawberries, 2/3 cup sugar, 2 tbsp cornstarch, 1 cup flour, 3/4 cup oats, 1/2 cup brown sugar, 1/2 cup butter, 190°C, 45 min) agrees.
+
+# strawberry-rhubarb-pie
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/strawberry-rhubarb-pie/
+src Food Network (Nancy Fuller) | https://www.foodnetwork.com/recipes/nancy-fuller/strawberry-rhubarb-pie-3362911.amp
+ok  Sally's: 3 cups rhubarb, 2 1/2 cups strawberries, 2/3 cup sugars, 1/4 cup cornstarch, double crust lattice, 205°C (400°F) 20 min then 175°C (350°F) about 50 min, pie done when juices bubble and 100°C inside, cool 5-6 h. Food Network: 1 1/4 lb rhubarb, 2 pints strawberries, 1 cup sugar, 2 tbsp flour, 220°C (425°F) 20 min then 190°C (375°F) 50 min, serves 8.
+ok  Ours (3 cups rhubarb, 3 cups strawberries, 1 cup sugar, 1/4 cup cornstarch, 220°C then 190°C, 60 min, 4 h cool) matches Food Network's temperatures and fruit/sugar and Sally's cornstarch.
+
+# strawberry-shortcake
+src Natasha's Kitchen | https://natashaskitchen.com/strawberry-shortcake/
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/easy-homemade-strawberry-shortcake/
+ok  Natasha's: 2 cups flour, 1 1/2 tbsp baking powder, 1 tbsp sugar, 5 tbsp butter, 1 cup cream + milk, 3/4 inch thick, 220°C (425°F) 13-15 min, 1 1/2 lb berries with 1/4 cup sugar, 1 cup whipped cream, serves 8. Sally's: 2 3/4 cups flour, 4 tsp baking powder, 3/4 cup butter, 1 cup buttermilk, 205°C (400°F) 18-22 min, serves 10-12.
+ok  Ours (2 cups flour, 1 tbsp baking powder, 1/2 cup butter, 3/4 cup cream, 2.5 cm thick, 200°C, 15 min, 4 cups berries with 1/4 cup sugar, 1 1/2 cups whipped cream, 8 biscuits) is in range of both.
+
+# sucre-a-la-creme
+src Celebration Generation | https://celebrationgeneration.com/sucre_a_la_creme/
+src Food.com | https://www.food.com/recipe/sucre-la-cr-me-aka-butter-cream-fudge-537761
+ok  Celebration Generation: 2 cups brown sugar, 1 cup cream, 1 tbsp butter, boil stirring to 115°C (240°F) soft ball, beat until it loses its shine, 8x8 pan, 36 pieces. Food.com: 2 cups brown sugar, 1 cup icing sugar, 1/2 cup cream, 2 tbsp butter, soft-ball stage tested in cold water, sets 2 h.
+ok  Ours (2 cups brown sugar, 1 cup cream, 2 tbsp butter, 1/2 cup icing sugar, 113°C (235°F) soft ball, beat until it loses its shine, 20 cm pan, 36 pieces) is in the soft-ball range of 112-116°C of both. Left unchanged.
+
+# sufganiyot-jelly-doughnuts
+src Smitten Kitchen | https://smittenkitchen.com/2014/12/jelly-doughnuts/
+src The Kitchn | https://www.thekitchn.com/how-to-make-jelly-doughnuts-sufganiyot-238400
+ok  Smitten Kitchen: 2 1/3 cups flour, 2 1/2 tsp yeast, 3/4 cup milk, 1/4 cup sugar, 2 yolks, 2 tbsp butter, rise 1 h, 1.25 cm thick, oil 175°C (350°F), 1-2 min then 1 min, 16 doughnuts. The Kitchn: 6 1/2 cups flour, 4 1/2 tsp yeast, 1 1/2 cups milk, 3 eggs, 4 tbsp butter, 2 cm thick, oil 180°C (355°F), 1 1/2-2 min per side, 1 cup jelly, 22 doughnuts.
+ok  Ours (3 1/2 cups flour, 3/4 cup milk, 2 eggs, 1/4 cup butter, 1/4 cup sugar, 175°C (350°F), 1 1/2 min per side, 1 cup jam, 16) has the same liquid-to-flour ratio (about 0.36) as both sources.
+
+# sugar-cookies-with-icing
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/best-sugar-cookies/
+src Storey Publishing | https://www.hachettebookgroup.com/storey/rolled-sugar-cookie-recipe-with-royal-icing
+ok  Storey: 3 cups flour, 1 cup butter, 1 cup sugar, 1 egg, 2 tsp vanilla, 175°C (350°F), 12-16 min, about 24 cookies of 7.5 cm. Sally's: 2 1/4 cups flour, 3/4 cup butter, 3/4 cup sugar, 1 egg, 1/2 tsp baking powder, rolled 6 mm, chilled 2 h, 175°C (350°F), 11-12 min, 24 cookies. Ours matches Storey's amounts exactly.
+fix Cut and bake 9 min -> 11 min: Sally's bakes 6 mm cookies 11-12 min and Storey 12-16 min, so 9 min is short of "barely golden"
+
+# sugar-pie-tarte-au-sucre
+src Redpath Sugar | https://redpathsugar.com/recipe/tarte-au-sucre-0
+src New England Today | https://newengland.com/today/food/desserts/pies-pastries/tarte-au-sucre-brown-sugar-pie-recipe/
+ok  Redpath: 1 2/3 cups brown sugar, 1/2 cup evaporated milk, 1/4 cup butter, 1 egg, 175°C (350°F) 35-40 min until the centre just jiggles, serves 8-10. New England Today: 2 cups brown sugar, 1/2 cup light cream, 4 tbsp butter, 6 tbsp flour, 1 egg, 190°C (375°F) about 40 min, serves 8. Ours has the same 2 cups sugar, 1 egg, one 23 cm crust and 190°C for 40 min.
+fix Cream 1 cup -> 1/2 cup: both sources use 1/2 cup of milk or cream for 1 2/3-2 cups of sugar, so 1 cup with one egg would not set
+fix Butter, melted 2 tbsp -> 1/4 cup and flour (filling) 3 tbsp -> 1/4 cup: both sources use 4 tbsp butter and New England Today 6 tbsp flour
+fix Added 74°C (165°F) centre temperature to the Bake step: filling contains egg and must reach 74°C
+
+# sweet-potato-pie
+src Once Upon a Chef | https://onceuponachef.com/?p=27566
+src Spend With Pennies | https://www.spendwithpennies.com/sweet-potato-pie/
+ok  Once Upon a Chef: about 1 3/4 cups mashed sweet potato, 4 tbsp butter, 1 1/8 cups brown sugar, 1 egg + 3 yolks, 1 cup evaporated milk, 175°C (350°F) for 55-60 min until set, serves 8-10. Spend With Pennies: 2 cups mash, 2/3 cup sugar, 1/3 cup evaporated milk, 1/4 cup butter, 2 eggs, 175°C (350°F) for 55-60 min, serves 8. Ours (2 sweet potatoes, 1/4 cup butter, 3/4 cup sugar, 2 eggs, 3/4 cup evaporated milk, 175°C, 55 min, 23 cm pie plate) agrees.
+fix Added 74°C (165°F) centre temperature to the Bake step: egg custard filling is only described as "set" in ours and in both sources

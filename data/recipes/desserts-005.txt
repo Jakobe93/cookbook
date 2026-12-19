@@ -88,7 +88,7 @@ Blueberries | 1/2 cup | V
 Raisins | 1 cup | P
 Currants | 1 cup | P
 Candied peel | 1/2 cup | P
-Orange juice or brandy | 1/2 cup | P
+Orange juice | 1/2 cup | P
 Butter, softened | 1/2 cup | D
 Dark brown sugar | 3/4 cup | P
 Eggs | 2 | D
@@ -99,11 +99,11 @@ Mixed spice or pumpkin pie spice | 2 tsp | P
 Apple, grated | 1 | V
 Orange zest | 1 tbsp | V
 Baking soda | 1/2 tsp | P
-Brandy or custard sauce | 1 cup | D
-- Soak | 720 | Soak the dried fruit and peel in the orange juice or brandy overnight.
+Custard sauce | 1 cup | D
+- Soak | 720 | Soak the dried fruit and peel in the orange juice overnight.
 - Batter | | Beat the butter and sugar, then the eggs and molasses. Stir in the flour, breadcrumbs, spice, baking soda, apple, zest and the soaked fruit.
-- Steam | 240 | Pack into a buttered 1.5 litre pudding basin, cover tightly with pleated parchment and foil, tie with string, and steam in a pot with simmering water halfway up the sides. Top up the water as needed.
-- Serve | | Turn out onto a plate and serve warm with custard or brandy sauce. It keeps for weeks; re-steam 1 hour to reheat.
+- Steam | 360 | Pack into a buttered 1.5 litre pudding basin, cover tightly with pleated parchment and foil, tie with string, and steam in a pot with simmering water halfway up the sides. Top up the water as needed and steam until a skewer pushed into the centre comes out clean.
+- Serve | | Turn out onto a plate and serve warm with custard sauce. It keeps for weeks; re-steam 2 hours to reheat until steaming hot in the centre.
 
 # mint-chocolate-chip-ice-cream | 8 | Medium
 Whipping cream (35%) | 2 cup | D
@@ -269,11 +269,11 @@ Greek yogurt or vanilla ice cream | 1 cup | D
 # strawberries-romanoff | 4 | Easy
 Strawberries, halved | 4 cup | V
 Orange juice | 3 tbsp | P
-Sugar | 2 tbsp | P
+Sugar | 3 tbsp | P
 Orange zest | 1 tsp | V
 Whipping cream (35%) | 1 cup | D
 Sour cream | 1/2 cup | D
-Icing sugar | 2 tbsp | P
+Icing sugar | 1/4 cup | P
 Vanilla extract | 1 tsp | P
 - Macerate | 30 | Toss the strawberries with the orange juice, sugar and zest and chill.
 - Cream | 3 | Whip the cream with the icing sugar and vanilla, then fold in the sour cream.
@@ -384,12 +384,12 @@ Cocoa powder | 1/3 cup | P
 
 # sponge-toffee-honeycomb | 16 | Medium
 Sugar | 1 1/2 cup | P
-Light corn syrup | 1/3 cup | P
-Water | 3 tbsp | S
+Light corn syrup | 1/2 cup | P
+Water | 1/2 cup | S
 Baking soda, sifted | 1 tbsp | P
 Dairy-free dark chocolate (optional) | 150 g | P
 - Prep | | Line a 20 cm square pan with oiled parchment. Sift the baking soda so there are no lumps.
-- Boil | 10 | Cook the sugar, corn syrup and water without stirring until it reaches 150°C (300°F) and is deep golden.
+- Boil | 15 | Cook the sugar, corn syrup and water without stirring until it reaches 150°C (300°F) and is deep golden.
 - Foam | | Off the heat, whisk in the baking soda quickly for a few seconds. It foams up massively. Pour straight into the pan; don't spread it.
 - Set | 60 | Leave undisturbed until hard, then break into chunks. Dip in melted chocolate if you like.
 

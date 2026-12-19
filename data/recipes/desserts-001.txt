@@ -43,7 +43,7 @@ Gel food colouring | 1 tsp | P
 Salt | 1/2 tsp | S
 - Dough | 3 | Beat the butter and sugar until fluffy, then the egg and 1 tsp vanilla. Stir in the flour, baking powder and salt.
 - Chill | 60 | Divide into two discs, wrap and chill until firm.
-- Cut and bake | 9 | Heat the oven to 175°C (350°F). Roll to 6 mm, cut shapes and bake until the edges are barely golden. Cool completely.
+- Cut and bake | 11 | Heat the oven to 175°C (350°F). Roll to 6 mm, cut shapes and bake until the edges are barely golden. Cool completely.
 - Icing | | Whisk the icing sugar, milk, corn syrup and remaining vanilla until thick but flowing. Tint as you like.
 - Decorate | 120 | Pipe an outline, flood the middle and let the icing dry hard.
 
@@ -68,7 +68,7 @@ Salt | 1/2 tsp | S
 
 # shortbread-cookies | 24 | Easy
 Butter, softened | 1 cup | D
-Icing sugar | 1/2 cup | P
+Icing sugar | 2/3 cup | P
 All-purpose flour | 2 cup | P
 Cornstarch | 1/4 cup | P
 Vanilla extract | 1 tsp | P
@@ -311,15 +311,15 @@ All-purpose flour | 1 1/4 cup | P
 Butter, cold, cubed | 1/2 cup | D
 Ice water | 4 tbsp | S
 Brown sugar | 2 cup | P
-All-purpose flour (filling) | 3 tbsp | P
-Whipping cream (35%) | 1 cup | D
+All-purpose flour (filling) | 1/4 cup | P
+Whipping cream (35%) | 1/2 cup | D
 Egg | 1 | D
-Butter, melted | 2 tbsp | D
+Butter, melted | 1/4 cup | D
 Vanilla extract | 1 tsp | P
 Salt | 1/2 tsp | S
 - Pastry | 30 | Make the pastry, chill, roll and fit into a 23 cm pie plate.
 - Filling | | Heat the oven to 190°C (375°F). Whisk the brown sugar, flour and salt, then whisk in the cream, egg, melted butter and vanilla until smooth.
-- Bake | 40 | Pour into the crust and bake until bubbling at the edges and just set with a slight jiggle.
+- Bake | 40 | Pour into the crust and bake until bubbling at the edges and just set with a slight jiggle and the centre reads 74°C (165°F).
 - Cool | 120 | Cool completely before slicing.
 
 # pecan-pie | 8 | Medium
@@ -448,7 +448,7 @@ Butter, cold, cubed | 1 cup | D
 Ice water | 8 tbsp | S
 Saskatoon berries, fresh or frozen | 5 cup | F
 Sugar | 3/4 cup | P
-Cornstarch | 1/4 cup | P
+Cornstarch | 3 tbsp | P
 Lemon juice | 2 tbsp | V
 Egg | 1 | D
 Salt | 1 tsp | S
