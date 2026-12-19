@@ -1,0 +1,250 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# italian-pasta-salad
+src RecipeTin Eats | https://www.recipetineats.com/italian-pasta-salad-with-homemade-italian-dressing/
+src Jessica Gavin | https://www.jessicagavin.com/italian-pasta-salad/
+ok  RecipeTin (serves 8) uses 300 g pasta, 200 g bocconcini, 2 cups cherry tomatoes, 1/2 cup oil to 1/4 cup vinegar (2:1), 1 cup basil; Jessica Gavin (serves 12) uses 450 g rotini, 6 oz mozzarella, 1 cup tomatoes, vinegar:oil about 1:3. Ours (450 g, 8 servings, 2:1 oil:vinegar, 1/2 cup oil) sits between the two.
+ok  Both rinse the pasta under cold water, cook about 9-10 minutes, and toss with dressing; ours does the same. No meat or eggs, so no safety temperature needed.
+
+# japanese-ginger-dressing-salad
+src Just One Cookbook | https://www.justonecookbook.com/carrot-ginger-dressing/comment-page-5/
+src Chowhound | https://www.chowhound.com/2156215/japanese-restaurant-style-ginger-salad-recipe/
+ok  Just One Cookbook (6 servings) blends 1 carrot, 1/4 onion, about 17 g ginger, 1/2 cup rice vinegar, 1/4 cup oil, 1 tsp sesame oil, 1.5 tbsp sugar; Chowhound (4 servings) uses 2 carrots, 1/4 cup onion, 2 tbsp ginger, 1/4 cup vinegar, 1 tbsp maple syrup, 1 tbsp soy, 1/2 cup oil + 1 tbsp sesame oil over 6 cups lettuce.
+ok  Ours (1 carrot, 2 tbsp ginger, 1/4 cup vinegar, 2 tbsp tamari, 1 tbsp maple, 1/4 cup oil, 1 tsp sesame oil, 4 servings) falls inside that range and stays vegan and gluten-free (tamari, no miso).
+
+# jeera-rice
+src Veg Recipes of India | https://www.vegrecipesofindia.com/jeera-rice-recipe-cumin-rice/
+src Whisk Affair | https://www.whiskaffair.com/jeera-rice/
+ok  Veg Recipes of India: 1 cup soaked basmati to 1 1/2-2 cups water, 2 tsp cumin, 2 tbsp oil, 12-20 min covered on low; Whisk Affair: 1 cup rice to 2 cups water, 2 tsp cumin, 2 tbsp ghee/oil, 20-25 min plus 5 min rest, soak 30 min.
+ok  Ours: 1 1/2 cups soaked rice to 2 1/4 cups water (1:1.5, the soaked-rice ratio of the first source), 2 tsp cumin, 2 tbsp oil, 20 min soak, 12 min cook and 10 min rest. Ours agrees; no change.
+
+# kachumber-salad
+src Veg Recipes of India | https://www.vegrecipesofindia.com/kachumber-salad-kuchumber-salad/
+src Swasthi's Recipes | https://www.indianhealthyrecipes.com/kachumber/
+ok  Veg Recipes of India (2 servings) uses 1 tomato, 1 small cucumber, 1/3 cup onion, 1/4 cup cilantro, 1-2 tsp lemon juice, 1/2 tsp cumin; Swasthi's (4 servings) uses 250 g cucumber, 2 tomatoes, 1 onion, 1 chili, 1/4 cup cilantro, 1 small lemon, 1/2 tsp cumin, 1/4 tsp salt.
+ok  Ours (2 tomatoes, 1 cucumber, 1/2 red onion, 1 chili, 1/4 cup cilantro, 2 tbsp lime juice, 1/2 tsp chaat masala, 1/2 tsp salt for 4) matches; dressed just before serving, as both advise.
+
+# kimchi-cucumber-salad
+src The Woks of Life | https://thewoksoflife.com/oi-muchim-korean-cucumber-salad/
+src Beyond Kimchee | https://www.beyondkimchee.com/spicy-korean-cucumber-salad/
+ok  Woks of Life (4 servings, 14 oz cucumber): salt 20 min, 2 tsp gochugaru, 1 tbsp soy, 2 tsp sesame oil, 1 tsp sugar, 1/2 tsp vinegar; Beyond Kimchee (4 servings, 200-250 g cucumber): salt 10 min, 1 tbsp gochugaru, 1 tbsp vinegar, 2 tsp soy, 2-3 tsp sugar, 2 tsp sesame oil. Ours matches on gochugaru (1 tbsp), vinegar, sugar and 20 min salting.
+fix Tamari 1 tsp -> 2 tsp: both sources use 2 tsp to 1 tbsp soy sauce for 4 servings
+fix Toasted sesame oil 1 tsp -> 2 tsp: both sources use 2 tsp sesame oil for 4 servings
+
+# lemon-garlic-green-beans
+src Taste of Home | https://www.tasteofhome.com/recipes/lemon-garlic-green-beans/print/
+src She Wears Many Hats | https://shewearsmanyhats.com/garlic-lemon-green-beans/
+ok  Taste of Home (4 servings): 1 lb beans, 2 tsp oil, 2 garlic cloves, 1 tbsp lemon juice, cooked 10-13 min until crisp-tender; She Wears Many Hats (4 servings): 1.5 lb beans, boiled 3 min then iced, sauteed 3-4 min with lemon juice.
+ok  Ours (450 g beans, 4 min blanch, 3 min saute with 3 cloves garlic, 2 tbsp oil, lemon zest and juice) agrees on amounts and method; vegan, gluten-free and low-carb are kept.
+
+# lemon-herb-orzo
+src Love and Lemons | https://www.loveandlemons.com/lemon-orzo/
+src Food Network | https://www.foodnetwork.com/recipes/lemon-herb-orzo-2268740
+ok  Love and Lemons (4 servings) uses 1 1/2 cups orzo, 1 tbsp butter, 1/2 cup parmesan, zest of 1 lemon plus 2 tbsp juice, 1/4 cup herbs, about 12 min cooking; Food Network uses 1 1/2 cups orzo, 3 tbsp butter, lemon zest, 3 cups herbs, salted boiling water, reserved 1/4 cup cooking water.
+ok  Ours (1 1/2 cups orzo, 2 tbsp butter, 1 lemon zest and juice, 30 g parmesan, 1/4 cup herbs, 9 min boil, pasta water to loosen) sits between the two. No change.
+
+# lemon-rice
+src Veg Recipes of India | https://www.vegrecipesofindia.com/lemon-rice
+src Swasthi's Recipes | https://www.indianhealthyrecipes.com/lemon-rice-recipe
+ok  Swasthi's (serves 3-4): 4 cups cooked cooled rice, 2 tbsp oil, 3/4 tsp mustard seeds, 1 1/2 tsp chana dal, 1/4 cup peanuts, 1/2 tsp turmeric, 1/2 tsp salt, 2-3 tbsp lemon juice, turmeric stirred in off the heat; Veg Recipes of India (serves 3): about 3-4 cups cooked rice, 3 tbsp oil, 1 tsp mustard, 1/4 cup peanuts, 12-15 curry leaves, 1/2 tsp turmeric, 1 1/2-2 tbsp lemon juice.
+ok  Ours (4 cups cooled rice, 2 tbsp oil, 1 tsp mustard, 1 tbsp chana dal, 10 curry leaves, 1/2 tsp turmeric, 1/4 cup peanuts, 3 tbsp lemon juice, 1 tsp salt) agrees; salt is a little higher than 1/2 tsp but within normal variation. No change.
+
+# lemon-roasted-greek-potatoes
+src RecipeTin Eats | https://www.recipetineats.com/greek-lemon-potatoes/
+src Natasha's Kitchen | https://natashaskitchen.com/wprm_print/greek-lemon-potatoes
+ok  RecipeTin (1.2 kg potatoes): 1 1/2 cups stock, 1/2 cup oil, 1/3 cup lemon juice, 5 garlic cloves, 1 tbsp oregano, 200°C (390°F) for about 70-75 min; Natasha's (1.36 kg): 1 cup stock, 1/2 cup oil, 1/4 cup lemon juice, 4 cloves, 2 tsp oregano, 400°F (200°C) for 70-80 min. Our oil (1/3 cup), lemon (1/4 cup), garlic and oregano match when scaled to 900 g.
+fix Oven 220°C (425°F) -> 200°C (400°F): both sources roast at 200°C (400°F); hotter risks burnt garlic before the liquid cooks off
+fix Roast time 60 -> 75 minutes: both sources roast 70-80 minutes at 200°C (400°F)
+fix Vegetable broth 1/2 cup -> 3/4 cup: scaled to 900 g, the sources use about 160-270 ml of stock; 1/2 cup was too little for the longer roast
+
+# lyonnaise-potatoes
+src Jo Cooks | https://www.jocooks.com/recipes/lyonnaise-potatoes/
+src Food Network | https://www.foodnetwork.com/recipes/classic-lyonnaise-potatoes-3645607.amp
+ok  Jo Cooks (serves 4): 1.36 kg potatoes, 1 onion, 4 tbsp butter + 2 tbsp oil, onions 15-20 min, potatoes fried about 5 min per side; Food Network (serves 4-6): 900 g potatoes, 4 onions, butter and oil; both slice the potatoes first. Ours (680 g, 2 onions, 3 tbsp butter + 1 tbsp oil, 15 min onions, 12 min frying) matches on amounts and timings.
+fix Par-cook step: slice first, boil 5 min (was: boil whole potatoes 10 min, peel, slice): both sources slice the potatoes first and boil them only 2-5 minutes; whole potatoes would not be just tender after 10 minutes
+
+# macaroni-salad
+src Spend With Pennies | https://www.spendwithpennies.com/classic-macaroni-salad/
+src Cooking Classy | https://www.cookingclassy.com/?p=28758
+ok  Spend With Pennies (serves 6) uses 225 g macaroni with 1 cup mayo, 3 tbsp vinegar, 2 tbsp sugar, 2 tbsp relish, 1 tsp mustard, 1 cup celery, 1/2 cup carrot, 1/2 cup pepper, chilled 1+ hour; Cooking Classy (serves 8) uses 225 g macaroni with 1 cup creamy dressing (1/2 cup mayo + 1/2 cup yogurt), 1 1/2 tbsp vinegar, 2 tsp Dijon, 3/4 cup celery, 1 cup pepper, 1 cup carrots.
+fix Mayonnaise 1 cup -> 2 cups: ours had 1 cup for 450 g pasta; both sources use about 1 cup of dressing per 225 g pasta
+fix Apple cider vinegar 2 tbsp -> 1/4 cup, Sugar 1 tbsp -> 2 tbsp, Sweet relish 2 tbsp -> 1/4 cup, Dijon 1 tsp -> 2 tsp: scaled with the mayo to match both sources per 450 g pasta
+fix Added Carrot, shredded | 1 | V: both sources include carrot; added to the Toss step vegetables
+
+# mango-avocado-salad
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/avocado-mango-salad/
+src Spice Cravings | https://spicecravings.com/mango-avocado-salad
+ok  Feel Good Foodie (4 servings): 2 mangoes, 2 avocados, 2 tbsp red onion, 2 tbsp cilantro, 2 tbsp lime juice, 2 tbsp olive oil, 1/4 tsp salt, chili powder; Spice Cravings (4 servings): 2 mangoes, 2 avocados, 2-3 tbsp onion, 1/4 cup cilantro, 2 tsp lime juice, 3/4-1 tsp chili-lime seasoning, serve right away or chilled.
+ok  Ours (2 mangoes, 2 avocados, 1/4 red onion, 1/4 cup cilantro, 3 tbsp lime juice, 1 tbsp oil, 1/2 tsp salt, 1/2 tsp chili, red pepper added) agrees on the fruit and seasoning; lime is a little higher but within variation. No change.
+
+# maple-baked-beans
+src Seasons and Suppers | https://www.seasonsandsuppers.ca/maple-baked-beans
+src Yankee Magazine (New England) | https://newengland.com/food/maple-baked-beans-2-2/
+ok  Seasons and Suppers (10 servings): 2 cups dried navy beans, 4 slices bacon, 1/2 cup maple syrup, 1/4 cup molasses, beans pre-simmered 40-55 min, baked covered 4 hours at 325°F (163°C) plus 30 min uncovered; Yankee (12 servings): 1 lb beans, 6 bacon strips, 1/2-3/4 cup maple, simmer 1-1 1/2 hours, bake 6 hours at 325°F. Ours (450 g beans, 6 bacon, 1/2 cup maple, 1 hour simmer, 8 servings) matches on amounts.
+fix Oven 150°C (300°F) -> 165°C (325°F): both sources bake at 325°F
+fix Bake time 180 -> 240 minutes: sources bake 4-6 hours; 3 hours at a lower heat risks firm beans with the ketchup and vinegar
+fix Bacon: added "cook the bacon until cooked through (pork 71°C (160°F))": cooked pork needs the safe temperature stated
+
+# maple-roasted-acorn-squash
+src Natasha's Kitchen | https://natashaskitchen.com/wprm_print/maple-roasted-acorn-squash-recipe
+src Love and Lemons | https://www.loveandlemons.com/wprm_print/42479
+ok  Natasha's Kitchen (4 halves): 400°F (200°C), 2 tbsp maple, 1/2 tsp salt, 1/2 tsp cinnamon, 45-60 min for halves; Love and Lemons (3 squash, 6 servings): 425°F (220°C), 2 tbsp oil, 2 tbsp maple, roast 30-45 min, glaze for the last 10-15 min.
+ok  Ours (2 squash, 2 cm half-moons at 200°C (400°F), 2 tbsp oil, 1/2 tsp salt, 1/2 tsp cinnamon, 3 tbsp maple, 25 min plus 5 min glaze) agrees; smaller pieces explain the shorter time. No change.
+
+# maple-roasted-carrots
+src Picky Eater | https://pickyeaterblog.com/wprm_print/maple-roasted-carrots
+src Life Currents | https://lifecurrentsblog.com/wprm_print/maple-thyme-roasted-carrots
+ok  Picky Eater (serves 3): about 6 carrots, 2 tbsp maple, 1 tbsp fresh thyme, 1/2 tsp salt, roast 35 min at 205°C (400°F); Life Currents (serves 2): 1 bunch carrots, 1 tbsp maple, 1/2 tbsp thyme, 1 tbsp oil, brown on the stove then 8-9 min at 400°F.
+ok  Ours (680 g carrots halved lengthwise, 2 tbsp maple, 1 tsp thyme, 2 tbsp oil, 20 min at 220°C (425°F), then 8 min with the glaze) agrees; syrup added late to avoid burning, as in the second source. No change.
+
+# mashed-sweet-potatoes
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/mashed-sweet-potatoes.html
+src Cooking Classy | https://www.cookingclassy.com/?p=48531
+ok  Once Upon a Chef (3 lb, serves 4-6): 6 tbsp butter, 6 tbsp maple, 1/2 cup milk, 1 1/2 tsp salt; Cooking Classy (4 lb, serves 8): 8 tbsp butter, 1 tbsp maple, salt to taste. Scaled to 900 g, butter is 4 tbsp and milk about 1/3 cup; ours is 3 tbsp butter, 1/4 cup milk, 1 tbsp maple, 1/2 tsp salt.
+ok  Both sources bake the potatoes; ours boils them, which also works and gives a smooth mash. Amounts are on the light side but within normal variation. No change.
+
+# mexican-red-rice
+src RecipeTin Eats | https://www.recipetineats.com/mexican-red-rice/
+src Rick Bayless | https://www.rickbayless.com/recipe/red-tomato-rice/
+ok  RecipeTin (serves 4): 1 cup rice, 1 3/4 cups broth, 2 1/2 tbsp tomato paste, 15 min on low, 10 min rest; Rick Bayless (serves 6-8): 1 1/2 cups rice, 1 3/4 cups broth plus 12 oz blended tomato, rice fried 5-6 min, 20 min covered on lowest heat.
+ok  Ours (1 1/2 cups rice, 2 cups broth plus blended 2 tomatoes, onion and garlic, 5 min toast, 20 min cook, 5 min rest, 1 tsp salt) agrees; liquid is slightly generous but includes no fried-down tomato step, so it is fine. No change.
+
+# mexican-street-corn-elote
+src Once Upon a Chef | https://www.onceuponachef.com/web-stories/grilled-mexican-street-corn-elote
+src Love and Lemons | https://www.loveandlemons.com/elote-recipe/comment-page-2/
+ok  Once Upon a Chef (8 ears): 1/4 cup mayo, 1/4 cup sour cream, 1 cup cotija, 1/3 cup cilantro, about 10 min on a 205°C (400°F) grill; Love and Lemons (4 ears): 1/3 cup mayo, 1/3 cup cotija, 1/2 tsp chili powder, 2 tbsp cilantro, about 15 min on the grill.
+ok  Ours (4 ears, 3 tbsp mayo, 2 tbsp sour cream, 1/2 cup cotija, 1 tsp chili, 2 tbsp cilantro, 12 min grill) matches the first source scaled to 4 ears. No change.
+
+# mint-chutney
+src Veg Recipes of India | https://www.vegrecipesofindia.com/mint-coriander-chutney-recipe/
+src Whisk Affair | https://www.whiskaffair.com/mint-chutney-recipe/
+ok  Veg Recipes of India: 1 cup cilantro, 1 cup mint, 1 tsp green chili, 1/2 inch ginger, 1 tsp cumin, 1 tsp lemon juice, 3-4 tbsp water, keeps 3-4 days chilled; Whisk Affair: 1 cup mint, 1/2 cup cilantro, 2 tsp chili, 2 tsp ginger, 1/2 tsp cumin, 1/2 tsp salt, 2 tbsp lime juice, 2 tbsp water, keeps 2-3 days.
+ok  Ours (1 cup mint, 2 cups cilantro, 2 chilies, 1 tsp ginger, 2 tbsp lime, 1/2 tsp cumin, 1/2 tsp salt, 3 tbsp water, 3 days chilled) matches for a larger batch. No change.
+
+# miso-soup
+src Just One Cookbook | https://www.justonecookbook.com/homemade-miso-soup/comment-page-2/
+src Love and Lemons | https://loveandlemons.com/miso-soup/
+ok  Just One Cookbook (4 servings): 4 cups water, 10 cm kombu soaked 30 min then heated to just before boiling, 7 oz silken tofu, 1 tbsp dried wakame, 4 tbsp miso (1 tbsp per cup), miso dissolved in a ladle of dashi and never boiled; Love and Lemons (4 servings): 4 cups water, 3 tbsp wakame, 1/4 cup (4 tbsp) miso, 6 oz tofu, 1-2 min simmer.
+ok  Ours matches on water, kombu, 30 min soak, 200 g tofu, 1 tbsp wakame, and the no-boil miso step; vegan kept (no bonito).
+fix White miso paste 3 tbsp -> 4 tbsp: both sources use 4 tbsp (1 tbsp per cup of dashi) for 4 cups
+
+# mushroom-barley-pilaf
+src Go Dairy Free | https://www.godairyfree.org/easyrecipe-print/161352-0/
+src Food.com | https://www.food.com/recipe/barley-and-mushroom-pilaf-341563
+ok  Go Dairy Free (4 servings): 1 cup barley, about 2 3/4 cups stock, 1/2 lb mushrooms, about 50 min covered simmer; Food.com: 1 cup pearl barley, 1 lb mushrooms, barley toasted with scallions, mushrooms sauteed in olive oil with thyme.
+ok  Ours (1 cup pearl barley, 3 cups broth, 225 g mushrooms, onion, garlic, thyme, 40 min covered simmer) agrees; pearl barley cooks faster than the pot barley in the first source. No change.
+
+# mushroom-gravy
+src Love and Lemons | https://www.loveandlemons.com/mushroom-gravy
+src Kitchen Treaty | https://www.kitchentreaty.com/vegan-mushroom-gravy/print/
+ok  Love and Lemons (8 servings): 1/4 cup flour to 3 cups vegetable broth (1:12), 1 lb cremini, 2 tbsp oil, 1/2 tbsp tamari, simmer 15-20 min; Kitchen Treaty (6 servings): 1/4 cup flour to 2 cups broth (1:8), 1/2 lb cremini, 4 tbsp oil and vegan butter, 2 tsp soy, cook 3-4 min after the broth.
+ok  Ours (3 tbsp flour to 2 cups broth, about 1:10.7, 225 g mushrooms, 3 tbsp oil, 1 tbsp soy, 8 min simmer) falls between the two. No alcohol used (the second source's sherry is not in ours). No change.
+
+# mushy-peas
+src Food Network (Jamie Oliver) | https://www.foodnetwork.com/recipes/jamie-oliver/minty-mushy-peas-recipe-1939693
+src Savor the Best | https://savorthebest.com/mushy-peas-a-proper-british-recipe/
+ok  Jamie Oliver (serves 4): 500 g frozen peas, mint, 2 tbsp oil and 2 knobs of butter, steamed about 5 min, then mashed; Savor the Best (serves 6, dried marrowfat peas): 2 tbsp butter, 2 tbsp mint, salt and pepper, mashed.
+ok  Ours (3 cups frozen peas, 2 tbsp butter, 1 tbsp mint, 1 tsp lemon, 4 min simmer, rough mash) agrees with the frozen-pea version. No change.
+
+# orzo-feta-salad
+src Cooking Classy | https://www.cookingclassy.com/greek-orzo-salad/
+src Striped Spatula | https://stripedspatula.com/greek-orzo-salad/
+ok  Cooking Classy (6 servings): 1 1/4 cups orzo, 1 cup feta, 1 cucumber, 1/2 cup olives, 1/3 cup oil, 3 tbsp lemon juice, 1 garlic clove; Striped Spatula (6 servings): 1 1/2 cups orzo, 1 cup feta, 1 1/2 cups cherry tomatoes, 1 cup olives, 1/2 cup oil, 1/4 cup lemon plus 2 tbsp vinegar, 1 garlic clove, 1 tsp oregano. Ours matches on orzo (1 1/2 cups), tomatoes, feta and lemon.
+fix Olive oil 1/4 cup -> 1/3 cup: sources use 1/3 to 1/2 cup oil for 1 1/4 to 1 1/2 cups orzo
+fix Added Garlic, minced | 1 clove | V to the dressing: both sources include a garlic clove in the dressing
+
+# orzo-with-parmesan-and-peas
+src Mel's Kitchen Cafe | https://www.melskitchencafe.com/toasted-orzo-with-peas-and-parmesan
+src The Toasty Kitchen | https://thetoastykitchen.com/parmesan-orzo-peas/
+ok  Mel's Kitchen Cafe (6 servings): 1 1/4 cups orzo toasted in butter to 2 1/2 cups broth (1:2), 10-12 min simmer, 1 cup peas, 1 oz parmesan; Toasty Kitchen (5 servings): 1 1/2 cups orzo to 3 cups broth (1:2), about 10 min, 1 1/2 cups peas, 3/4 cup parmesan. Ours (1 1/2 cups orzo, 3 1/2 cups broth for a creamy risotto style, 10 min, 1 cup peas, 50 g parmesan, 3 min toast) agrees.
+fix Chicken or vegetable broth -> Vegetable broth: the recipe is tagged Vegetarian, so chicken broth can't be an option
+
+# oven-fries
+src Cooking Classy | https://www.cookingclassy.com/french-fries/
+src Cookie and Kate | https://cookieandkate.com/crispy-baked-french-fries/
+ok  Cooking Classy (4 servings, 1 1/2 lb russets): 1/4 cup oil, 3/4 tsp salt, soak 10 min, 475°F (245°C), about 27-30 min with one flip; Cookie and Kate (4 servings): 1/4 cup oil, 1/2 tsp salt on the pan, soak 10 min, 475°F, 25-40 min with a flip.
+ok  Ours (4 russets, 3 tbsp oil, 1 tsp salt, 30 min soak, 230°C (450°F), 35 min, flip once, single layer) agrees; slightly lower heat balanced by the longer time. No change.
+
+# parker-house-rolls
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/parker-house-rolls-recipe?page=16
+src Spend With Pennies | https://www.spendwithpennies.com/parker-house-rolls/
+ok  King Arthur (16 rolls): 360 g flour, 1 cup milk, 1 egg, 2 1/2 tsp instant yeast, 3 tbsp sugar, 3 tbsp butter in the dough, 90 min first rise, 45-60 min second rise, 350°F (175°C) 20-25 min; Spend With Pennies (18 rolls): 3 3/4-4 cups flour, 1 cup milk plus 1/4 cup water, 1 egg, 2 1/4 tsp yeast, 1/4 cup sugar, 6 tbsp butter, 1 1/2 tsp salt, 375°F 16-18 min.
+ok  Ours (4 cups flour, 1 1/4 cups milk, 1 egg, 2 1/4 tsp instant yeast, 3 tbsp sugar, 1/4 cup butter, 1 1/2 tsp salt, 190°C (375°F) 20 min, 16 rolls) is in range on every ratio, including the egg baked through. No change.
+
+# parmesan-roasted-potatoes
+src RecipeTin Eats | https://recipetineats.com/crispy-roasted-parmesan-potatoes
+src Well Plated | https://www.wellplated.com/parmesan-crusted-potatoes/
+ok  RecipeTin (750 g baby potatoes, serves 4-5): 50 g parmesan, 2 tbsp oil, 1/2 tsp garlic powder, 200°C (400°F) for 35-40 min; Well Plated (340 g, serves 4): 70 g parmesan, 1 1/2 tbsp oil, 1/4 tsp garlic powder, 400°F (200°C) for 50-65 min. Our parmesan (50 g), oil (3 tbsp) and garlic powder (1 tsp) fit 900 g.
+fix Oven 220°C (425°F) -> 200°C (400°F): both sources roast at 200°C (400°F); hotter risks burning the cheese before the potatoes soften
+fix Roast time 30 -> 40 minutes: sources need 35-40 min (and up to 65) at 200°C (400°F) for halved baby potatoes
+
+# patatas-bravas
+src Veg Recipes of India | https://www.vegrecipesofindia.com/patatas-bravas/
+src Chili Pepper Madness | https://www.chilipeppermadness.com/chili-pepper-recipes/patatas-bravas/
+ok  Veg Recipes of India (500 g potatoes): 3 tbsp tomato paste, 1 tsp smoked paprika, 1 tsp garlic, 2 tsp sherry vinegar, sauce simmered 4-5 min; Chili Pepper Madness (900 g russets, serves 8): boil wedges 6-8 min then bake at 400°F (200°C) or fry, 1 tbsp smoked paprika, 14 oz tomatoes, 3 cloves garlic, sauce simmered 10 min and blended. Our par-boil (6 min), tomato, paprika and garlic amounts agree; our hotter 230°C (450°F) roast after par-boiling is fine for crisp edges.
+fix Sherry vinegar 1 tsp -> 1 tbsp: scaled to 900 g, the sources use about 1 tbsp (first source, 2 tsp per 500 g) to 3 tbsp (second); 1 tsp was too little to cut the sauce (vinegar, not alcohol, so it stays)
+
+# pico-de-gallo-and-guacamole
+src Garnish with Lemon | https://www.garnishwithlemon.com/pico-guacamole/
+src Taste of Home | https://www.tasteofhome.com/article/best-pico-de-gallo/
+ok  Garnish with Lemon: 2 avocados, about 6 tbsp tomato, 3 tbsp onion, 4 tbsp cilantro, 2 tbsp jalapeño, juice of 1 lime, half the pico stirred into the guacamole; Taste of Home pico (2 cups): 6 plum tomatoes, 1 small onion, 1/2 cup cilantro, 1-2 jalapeños, 3 tbsp lime juice, 1 garlic clove, 1/4 tsp salt.
+ok  Ours (3 tomatoes, 1/2 onion, 1 jalapeño, 1/2 cup cilantro, 2 limes, 3 avocados, 1 clove garlic, 1 tsp salt for 6) matches both, including folding some pico into the guacamole. No change.
+
+# potato-latkes-with-applesauce
+src Chowhound | https://www.chowhound.com/2050365/crispy-latkes-homemade-applesauce-recipe
+src Vegetarian Times | https://www.vegetariantimes.com/recipes/classic-potato-latkes-with-chunky-applesauce/?scope=anon
+ok  Chowhound (serves 7): 2 1/2 lb russets, 1 onion, 2 eggs, 3 tbsp flour, 1/2 tsp baking powder, 1/4 inch oil, 3-4 min per side; Vegetarian Times: 4 russets, 1 onion, 1 egg, 2 tbsp flour, 1/2 tsp baking powder, 4 min per side until golden and cooked through.
+ok  Ours (4 russets, 1 onion, 2 eggs, 1/4 cup matzo meal or flour, 1/2 tsp baking powder, 6 mm oil, about 3 min per side until deep golden and crisp) agrees; eggs are set through the fry. No change.
+
+# potato-salad
+src Once Upon a Chef | https://onceuponachef.com/?p=53350
+src The Kitchn | https://www.thekitchn.com/how-to-make-potato-salad-cooking-lessons-from-the-kitchn-203664
+ok  Once Upon a Chef (2 lb potatoes, serves 6): 2/3 cup mayo, 2 tbsp vinegar tossed on the hot potatoes, 1 celery rib, 2 eggs, about 8 min simmer, chill 1 hour; The Kitchn (2 lb potatoes, serves 6-8): 1/2 cup mayo, 1 tbsp Dijon, 3 hard-boiled eggs, 3/4 cup celery, 8-12 min simmer.
+ok  Ours (900 g potatoes, 3/4 cup mayo, 1 tbsp Dijon, 1 tbsp vinegar on warm potatoes, 3 eggs hard-boiled 10 min, chilled) agrees. No change.
+
+# potatoes-dauphinoise
+src Kitchen Sanctuary | https://www.kitchensanctuary.com/dauphinoise-potatoes/
+src RecipeTin Eats | https://www.recipetineats.com/potatoes-au-gratin/comment-page-10/
+ok  Kitchen Sanctuary (1.25 kg potatoes, serves 8): 2 cups cream + 2 cups milk, 3 garlic cloves, 150 g gruyère, potatoes simmered 6-7 min in the cream, then 190°C (375°F) 40-45 min; RecipeTin Eats (1.25 kg, serves 8-10): 1 1/2 cups cream, 2 garlic cloves, 2 1/2 cups gruyère, raw slices baked covered at 180°C (350°F) 75-90 min plus 10-15 min uncovered.
+ok  Ours (1.2 kg, 1 1/2 cups cream + 1 cup milk, 2 garlic cloves, 75 g gruyère, potatoes pre-simmered like the first source, baked at 160°C (325°F) for 70 min until tender and golden) is a slower, gentler bake but reaches the same result. Within normal variation for a pre-simmered gratin; no change.
+
+# quick-pickled-vegetables
+src A Couple Cooks | https://www.acouplecooks.com/mixed-vegetable-refrigerator-quick-pickles
+src Minimalist Baker | https://minimalistbaker.com/how-to-make-quick-pickled-vegetables-guide-recipes/
+ok  A Couple Cooks (2 quarts of vegetables): 1 1/3 cups vinegar, 2 cups water, 2 tbsp sugar, 3 tbsp salt, hot brine over packed jars, refrigerated up to 1 month; Minimalist Baker (2 cups vegetables): 1 cup vinegar, 1 cup water, 1 tbsp sugar, 3/4 tsp salt, ready after 1 hour and best after 24 hours, keeps 2-3 weeks refrigerated.
+ok  Ours (4 cups vegetables, 1 cup vinegar to 1 cup water, 2 tbsp sugar, 1 tbsp salt, hot brine, chill 1 hour, keeps 2 weeks in the fridge) sits between the two on brine, salt and storage. No change.
+
+# quinoa-pilaf-with-herbs
+src America's Test Kitchen | https://www.americastestkitchen.com/recipes/7676-quinoa-pilaf-with-herbs-and-lemon?incode=MCSCZ00L0
+src Food Network | https://www.foodnetwork.com/recipes/quinoa-pilaf-1960811
+ok  America's Test Kitchen (1 1/2 cups quinoa, 1 3/4 cups water after toasting dry, 3 tbsp herbs, 1 tbsp lemon juice, 18-20 min simmer then 10 min rest); Food Network (serves 4): 1 cup quinoa to 2 cups liquid, onion sauteed in 2 tbsp fat, about 20 min simmer.
+ok  Ours (1 cup quinoa to 2 cups broth, onion, 1 clove garlic, 1 tbsp lemon, 1/3 cup herbs, toasted 2 min, 15 min cook, 5 min rest) matches the 1:2 ratio of the second source; the quick rinse means 15 min is enough, and it cooks until absorbed. No change.
+
+# ratatouille-skillet-vegetables
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/ratatouille.html
+src Sur La Table | https://www.surlatable.com/recipe/skillet-summer-ratatouille/REC-514223
+ok  Once Upon a Chef (serves 8): 1 1/4 lb eggplant, 1 lb zucchini, 1 onion, 1 pepper, 5 garlic cloves, 1 3/4 lb tomatoes, 6 tbsp oil, eggplant browned first, tomatoes cooked 8-10 min then eggplant simmered 10 min; Sur La Table (serves 4): 1 eggplant, 2 zucchini, 2 summer squash, 14 oz crushed tomatoes, 1/2 cup onion, 1/2 cup pepper, 6 tbsp oil, 1 tsp herbes de Provence.
+ok  Ours (1 eggplant, 2 zucchini, 1 pepper, 1 onion, 3 garlic cloves, 2 cups cherry tomatoes, 3 tbsp oil, 1 tsp herbes de Provence, browned eggplant first, 10 min simmer) matches the vegetable amounts of the second source and the method order of the first. No change.
+
+# refried-black-beans
+src Cookie and Kate | https://cookieandkate.com/refried-black-beans-recipe/
+src A Couple Cooks | https://www.acouplecooks.com/supremely-simple-refried-black-beans/
+ok  Cookie and Kate (about 5 servings): 2 cans (15 oz) beans, 1/2 cup water, 1 tbsp oil, 1/2 cup onion, 2 garlic cloves, 1/2 tsp cumin, 1 tbsp lime juice, 10 min simmer with mashing; A Couple Cooks (4 servings): 2 cans, 1/2 cup bean liquid, 2 tbsp oil, 2 garlic cloves, 10-15 min with mashing at the end.
+ok  Ours (2 cans with liquid, 1/2 onion, 2 garlic cloves, 1 tsp cumin, 1/2 tsp chili, 1 tbsp lime, 2 tbsp oil, 5 min soften, 8 min mash) agrees; the step already says to add only some of the liquid. No change.
+
+# roasted-beets-with-orange
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/roasted-beets-with-oranges-17886563
+src Cleveland Clinic | https://health.clevelandclinic.org/recipe-roasted-beets-with-oranges
+ok  Food Network (serves 6-8): 8-10 baby beets in a foil packet at 400°F (200°C) for 40-45 min, 3 tbsp white wine vinegar, 4 oranges, 1/4 cup oil; Cleveland Clinic (serves 4): 8 small beets (1 lb) wrapped in foil at 400°F for 30-40 min, 2 tbsp vinegar, 1 navel orange plus 1/2 cup juice.
+ok  Ours (4 beets, foil at 200°C (400°F), 50 min for larger beets, 1 orange, 1 tbsp red wine vinegar, 2 tbsp oil) agrees on temperature and method; vinegar is a little light but within variation. No change.
+
+# roasted-broccoli-with-parmesan
+src Rachel Cooks | https://www.rachelcooks.com/roasted-parmesan-broccoli
+src Spend With Pennies | https://www.spendwithpennies.com/parmesan-roasted-broccoli/
+ok  Rachel Cooks (serves 4): 425°F (220°C), 2 tbsp oil, 20 min with one flip, then 1/4 cup parmesan for about 2 min; Spend With Pennies (serves 4): 425°F, 3 tbsp oil, 4 cups florets, 10-15 min.
+ok  Ours (2 heads, 3 tbsp oil, 2 garlic cloves, 40 g parmesan, 220°C (425°F), 18 min plus 2 min with the cheese) matches. Low-carb and vegetarian kept. No change.
+
+# roasted-brussels-sprouts-with-bacon
+src Taste of Home | https://www.tasteofhome.com/recipes/roasted-brussels-sprouts-with-bacon/
+src Well Plated | https://www.wellplated.com/bacon-brussels-sprouts/
+ok  Taste of Home (6 servings): 2 lb sprouts, 6 bacon strips, 2 tbsp oil, 450°F (230°C), 20-25 min stirring once; Well Plated (4 servings): 1 1/2 lb sprouts, 6 bacon strips, 1 tbsp oil, 1 tbsp maple syrup, 400°F (205°C), 20-30 min, cut side down. Ours (680 g sprouts, 4 bacon slices, 1 tbsp oil, 1 tbsp maple, 220°C (425°F), 25 min cut-side down) matches.
+fix Roast step: added "cooked through (at least 71°C (160°F))" for the bacon: the step cooked pork without stating the safe temperature

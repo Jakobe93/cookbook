@@ -681,7 +681,7 @@ caesar-salad | Salad: 1 | Dressing: 2-8,10,11 | Croutons: 9
 simple-green-salad | Salad: 1-3 | Vinaigrette: 4-9
 creamy-coleslaw | Slaw: 1,2 | Dressing: 3-8
 italian-pasta-salad | Salad: 1-8 | Dressing: 9-13
-macaroni-salad | Salad: 1,6-9 | Dressing: 2-5,10,11
+macaroni-salad | Salad: 1,6-10 | Dressing: 2-5,11,12
 three-bean-salad | Salad: 1-5 | Dressing: 6-9
 asian-sesame-slaw | Slaw: 1-5,11 | Dressing: 6-10,12
 broccoli-bacon-salad | Salad: 1-6 | Dressing: 7-10
@@ -694,7 +694,7 @@ fried-okra | Okra: 1-3 | Coating: 4-6,8 | Frying: 7
 patatas-bravas | Potatoes: 1,2,10 | Bravas sauce: 3-8 | Garnish: 9
 apple-walnut-slaw | Slaw: 1-4 | Dressing: 5-9
 beet-and-arugula-salad | Salad: 1-4 | Dressing: 5-9
-orzo-feta-salad | Salad: 1-7 | Dressing: 8-11
+orzo-feta-salad | Salad: 1-7 | Dressing: 8-12
 spinach-salad-with-warm-bacon-dressing | Salad: 1,7,8,9 | Warm bacon dressing: 2-6,10
 japanese-ginger-dressing-salad | Salad: 1-4 | Dressing: 5-12
 classic-tabbouleh | Salad: 1-5 | Dressing: 6-8

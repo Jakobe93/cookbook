@@ -88,14 +88,15 @@ Salt and pepper | taste | S
 
 # macaroni-salad | 8 | Easy
 Elbow macaroni | 450 g | P
-Mayonnaise | 1 cup | P
-Apple cider vinegar | 2 tbsp | P
-Sugar | 1 tbsp | P
-Dijon mustard | 1 tsp | P
+Mayonnaise | 2 cup | P
+Apple cider vinegar | 1/4 cup | P
+Sugar | 2 tbsp | P
+Dijon mustard | 2 tsp | P
 Celery, diced | 2 | V
 Red bell pepper, diced | 1 | V
+Carrot, shredded | 1 | V
 Red onion, minced | 1/4 cup | V
-Sweet relish | 2 tbsp | P
+Sweet relish | 1/4 cup | P
 Paprika | 1/2 tsp | P
 Salt and pepper | taste | S
 - Cook | 8 | Boil the macaroni until just tender, rinse cold and drain well.
@@ -213,9 +214,9 @@ Green onions | 2 | V
 Garlic, minced | 1 clove | V
 Gochugaru (Korean chili flakes) | 1 tbsp | P
 Rice vinegar | 1 tbsp | P
-Tamari | 1 tsp | P
+Tamari | 2 tsp | P
 Sugar | 1 tsp | P
-Toasted sesame oil | 1 tsp | P
+Toasted sesame oil | 2 tsp | P
 Sesame seeds | 1 tsp | P
 Salt | 1 tsp | S
 - Salt | 20 | Slice the cucumbers, toss with salt and let them weep. Rinse and squeeze dry.
@@ -381,8 +382,8 @@ Dry mustard | 1 tsp | P
 Apple cider vinegar | 1 tbsp | P
 Salt and pepper | taste | S
 - Soak | 720 | Soak the beans overnight. Drain and simmer in fresh water until just tender, about 1 hour. Keep 2 cups of the liquid.
-- Mix | | Heat the oven to 150°C (300°F). Brown the bacon and onion in a Dutch oven. Stir in the beans, maple syrup, molasses, ketchup, mustard, vinegar and the bean liquid.
-- Bake | 180 | Cover and bake, stirring every hour and adding water if needed, until thick and dark. Season.
+- Mix | | Heat the oven to 165°C (325°F). Brown the bacon and onion in a Dutch oven until the bacon is cooked through (pork must reach 71°C (160°F)). Stir in the beans, maple syrup, molasses, ketchup, mustard, vinegar and the bean liquid.
+- Bake | 240 | Cover and bake, stirring every hour and adding water if needed, until thick and dark. Season.
 
 # charro-beans | 6 | Easy
 Pinto beans (540 ml cans), with liquid | 2 | P
@@ -475,7 +476,7 @@ Salt and pepper | taste | S
 Water | 4 cup | S
 Kombu (dried kelp), 10 cm piece | 1 | P
 Dried shiitake mushrooms | 2 | P
-White miso paste | 3 tbsp | P
+White miso paste | 4 tbsp | P
 Silken tofu, cubed | 200 g | P
 Wakame seaweed, dried | 1 tbsp | P
 Green onions | 2 | V
