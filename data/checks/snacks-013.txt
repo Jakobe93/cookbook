@@ -116,8 +116,9 @@ ok  I used store-bought dabeli masala and tamarind chutney (both sources allow t
 # welsh-rarebit-toasts
 src Sainsbury's Magazine | https://www.sainsburysmagazine.co.uk/recipes/british/welsh-rarebit
 src Food Network (Ree Drummond) | https://www.foodnetwork.com/recipes/ree-drummond/welsh-rarebit-3632671.amp
-fix Left out the beer or ale that both sources use (milk instead, as in Food Network's milk portion) and the raw egg yolk Food Network whisks in at the end; the sauce is cooked and then broiled until bubbling.
-ok  Sainsbury's: 40 g butter, 40 g flour, 200 g cheese total per 4 big slices, broil until bubbling; Food Network: 4 tbsp butter, 2 tbsp flour, about 170 g cheddar for 2 servings. I used the middle (2 tbsp butter, 1/4 cup flour, 200 ml milk, 250 g cheddar) for 16 small toasts.
+ok  Sainsbury's adds 200 ml brown ale or Guinness a little at a time after the roux, without boiling; ours matches, with milk listed as the alcohol-free swap
+fix Food Network also whisks in a raw egg yolk at the end; not restored here (the egg amount was not checked against that page); the sauce is cooked and then broiled until bubbling.
+ok  Sainsbury's: 40 g butter, 40 g flour, 200 g cheese total per 4 big slices, broil until bubbling; Food Network: 4 tbsp butter, 2 tbsp flour, about 170 g cheddar for 2 servings. I used the middle (2 tbsp butter, 1/4 cup flour, 200 ml ale, 250 g cheddar) for 16 small toasts.
 
 # gilda-pintxos-olive-anchovy-and-pepper-skewers
 src Saveur | https://www.saveur.com/recipes/classic-gilda-pintxo-recipe

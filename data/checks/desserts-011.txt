@@ -129,7 +129,7 @@ ok  The oven finish is optional in Rock Recipes; I made it a step as a safe way 
 src Southern Bite | https://southernbite.com/old-fashioned-vinegar-pie/
 src Life, Love and Sugar | https://www.lifeloveandsugar.com/vinegar-pie/
 ok  Follows Southern Bite (4 eggs, 1 1/2 cups sugar, 1 1/2 tbsp white vinegar, 1 tsp vanilla, 4 tbsp melted butter, 350°F for 40 to 50 minutes). Life, Love and Sugar matches exactly on amounts (1/4 cup butter, 1 1/2 tbsp white vinegar) and bakes 30 to 40 minutes in a pre-baked shell
-fix Southern Bite gives 160°F (71°C) for the centre; I used 74°C, Health Canada's temperature for egg dishes. Used a plain unbaked crust as in Southern Bite. Two other pages I saw (Southern Lady Cooks, The Novice Chef) use 1/2 cup butter, cider vinegar and spices and I did not use them
+ok  Southern Bite gives 160°F (71°C) for the centre; ours now matches that (the 74°C we had added is gone). Used a plain unbaked crust as in Southern Bite. Two other pages I saw (Southern Lady Cooks, The Novice Chef) use 1/2 cup butter, cider vinegar and spices and I did not use them
 
 # apple-stack-cake
 src House of Nash Eats | https://houseofnasheats.com/apple-stack-cake/

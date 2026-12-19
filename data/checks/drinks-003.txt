@@ -150,7 +150,8 @@ ok  I Heart Naptime mixes 64 oz pineapple-orange juice and 60 oz fruit punch wit
 # wassail
 src Preppy Kitchen | https://preppykitchen.com/wassail/
 src Taste of Home | https://www.tasteofhome.com/recipes/cider-wassail/
-ok  Amounts follow Preppy Kitchen (2 quarts apple cider, 2 cups orange juice, 1/2 cup lemon juice, 4 cinnamon sticks, 15 cloves, 1 tsp ground ginger, pinch of nutmeg for 8; brought to a boil and simmered about 1 hour; keeps 5 days); its optional brandy or rum is left out, as the brief allows no alcohol
+ok  Amounts follow Preppy Kitchen (2 quarts apple cider, 2 cups orange juice, 1/2 cup lemon juice, 4 cinnamon sticks, 15 cloves, 1 tsp ground ginger, pinch of nutmeg for 8; brought to a boil and simmered about 1 hour; keeps 5 days)
+ok  Preppy Kitchen's optional 1 to 2 oz brandy, cognac or rum goes into each mug, not the pot; ours matches, listed as optional (about 1 cup for 8 mugs) and added at serving
 ok  Taste of Home simmers 2 quarts cider, 1 1/2 cups orange juice and 3/4 cup pineapple juice with cinnamon and cloves for 20-30 minutes covered and says it freezes; we simmer about 45 minutes, between the two
 
 # hot-russian-tea

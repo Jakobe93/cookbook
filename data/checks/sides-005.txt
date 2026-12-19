@@ -247,7 +247,7 @@ src Well Plated | https://www.wellplated.com/squash-casserole/
 src Southern Bite | https://southernbite.com/squash-casserole/
 ok  Well Plated uses 3 lb yellow squash cooked with 1 onion in 2 tbsp butter about 10 minutes and drained, 2 eggs, 1/2 cup Greek yogurt, 2/3 cup milk, 2/3 cup cheddar and 1/3 cup Swiss, and a sleeve of Ritz with 2 tbsp butter, 350°F for 30-35 minutes; fridge 3 days, freezer 3 months
 ok  Southern Bite uses 2 lb squash cooked in bacon fat, 2 eggs, 8 oz sour cream, 1 1/2 cups cheddar and a sleeve of Ritz with 3 tbsp butter in a 9 x 13, 350°F for 35-40 minutes until browned and bubbly; holding the cracker topping until baking when made ahead is its tip
-fix Well Plated takes it out while the centre is still slightly loose; we bake until set at 74°C, Health Canada's temperature for egg dishes
+ok  Well Plated takes it out while the centre is still slightly loose; ours matches (the 74°C we had added is gone), with the fully-set safety sentence added for young kids, pregnancy or older adults
 
 # parsnip-puree
 src Seasons and Suppers | https://www.seasonsandsuppers.ca/parsnip-puree

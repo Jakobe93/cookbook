@@ -102,7 +102,8 @@ ok  RecipeTin Eats (2 to 4) uses 500 ml stock, 420 g creamed corn, 1 tsp cornsta
 src Hunter Angler Gardener Cook | https://honest-food.net/venison-recipe-blueberry-sauce/comment-page-1/
 src Deliciously Yorkshire | https://deliciouslyorkshire.co.uk/recipes/venison-medallions-with-blueberries/
 ok  Hunter Angler Gardener Cook (serves 2) uses 1/2 lb venison, 1/2 cup stock, 1/2 cup blueberries, sear on very hot pan then rest; Deliciously Yorkshire (serves 2) uses 125 g blueberries, simmer 10 min, medallions 3 to 5 min a side then rest 5 min. Ours (700 g venison, 1 cup berries, 1/2 cup broth, 2 to 3 min a side with the venison temperature already given by its placeholder, rest) agrees.
-fix Red wine 1/2 cup -> extra beef broth 1/2 cup plus red wine vinegar 1 1/2 tsp: no alcohol rule; both sources use wine (or sherry), our replacement is broth with 1 tbsp red wine vinegar per cup
+ok  Hunter Angler Gardener Cook adds 1/2 cup red wine and boils it down until almost gone before the stock; ours matches, with a beef broth + red wine vinegar swap listed in the ingredient name
+
 # vietnamese-caramel-pork
 src RecipeTin Eats | https://www.recipetineats.com/vietnamese-caramel-pork/comment-page-6/
 src Saveur | https://www.saveur.com/braised-caramelized-vietnamese-coco-pork-belly-thit-kho-recipe
@@ -122,7 +123,8 @@ ok  Simple Veganista (serves 4 to 6) uses 2 to 3 lb sweet potatoes, 3/4 cup pean
 src Well Plated | https://www.wellplated.com/western-omelette/
 src Lil' Luna | https://lilluna.com/western-omelette/
 ok  Well Plated (1 omelette) uses 3 eggs, 1/2 cup mixed peppers, 1/4 cup ham, 1/4 cup cheese, 2 tbsp butter, peppers sauteed 4 min then ham 1 min; Lil' Luna (3 omelettes) uses 6 eggs, 1/2 cup peppers, 3 oz ham, 1/4 cup cheese, peppers 3 to 4 min plus ham 2 min. Ours (5 eggs for 2, 100 g ham, 60 g cheddar, 1/2 pepper, 1/4 onion, 1 tbsp butter) agrees.
-fix Egg step: "soft round" -> cook until fully set with no runny egg (74°C (165°F)): both sources stop at nearly set, our rule is no undercooked eggs
+ok  Both sources stop at a soft, nearly set round; ours matches again (soft round, no 74°C), with the fully-set safety sentence added for young kids, pregnancy or older adults
+
 # white-bean-and-kale-stew
 src Love and Lemons | https://www.loveandlemons.com/kale-mushroom-white-bean-stew/
 src Kitchen Treaty | https://www.kitchentreaty.com/hearty-tuscan-bean-stew/print/
@@ -140,7 +142,8 @@ fix Cook step: added "cook until golden and set in the centre" so the egg is ful
 src Olive Magazine | https://www.olivemagazine.com/recipes/vegetarian/wild-mushroom-pappardelle
 src Rachel Phipps | https://www.rachelphipps.com/?p=18079
 ok  Olive Magazine (serves 2) uses 300 g mushrooms, 125 g pappardelle, 150 ml double cream, 50 g parmesan, thyme, garlic, wine plus 200 ml stock; Rachel Phipps (serves 2) uses 200 g pappardelle, mushrooms, thyme, 4 tbsp stock, 1 tbsp cream. Ours (400 g pappardelle, 450 g mushrooms, 1/2 cup cream, 60 g parmesan for 4) agrees.
-fix Dry white wine 1/2 cup -> vegetable broth 1/2 cup plus white wine vinegar 1 tsp: no alcohol rule; both sources use white wine, replacement is broth with 1 tsp vinegar per 1/2 cup, reduced like the wine
+ok  Both sources use white wine; ours matches with 1/2 cup dry white wine reduced by half, and a vegetable broth + 1 tsp white wine vinegar swap listed in the ingredient name
+
 # wonton-soup
 src RecipeTin Eats | https://www.recipetineats.com/wonton-soup/
 src Jessica Gavin | https://www.jessicagavin.com/wonton-soup-recipe-thats-easy-to-make/

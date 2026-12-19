@@ -80,7 +80,7 @@ ok  Yogurt-cream layer and orange juice follow Bigger Bolder Baking (1 1/2 cups 
 src Food Network (Gale Gand) | https://www.foodnetwork.com/recipes/zabaglione-with-fresh-berries-recipe-1911436.amp
 src Williams Sonoma | https://www.williams-sonoma.com/m/recipe/mixed-berries-with-zabaglione.amp.html
 ok  Yolks, sugar and Marsala whisked over simmering water until thick and pale and poured over berries follows Gale Gand (8 yolks, 1/2 cup sugar, 1 cup Marsala for 4); Williams Sonoma uses 4 yolks, 1/3 cup sugar and 1/2 cup white wine, whisked 10-15 minutes until tripled
-fix Cooked to 74°C, Health Canada's temperature for egg dishes, since neither source gives one
+ok  Neither source gives a temperature; ours whisks until tripled, thick and creamy as the sources do (the 74°C we had added is gone), and uses 3/4 cup Marsala with a white grape juice swap listed, with the fully-set safety sentence added for young kids, pregnancy or older adults
 
 # kitchen-sink-cookies
 src Two Peas and Their Pod | https://www.twopeasandtheirpod.com/kitchen-sink-cookies/

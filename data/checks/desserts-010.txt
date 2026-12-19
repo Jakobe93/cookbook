@@ -313,7 +313,8 @@ fix  Christie at Home cooks 2 to 4 minutes a side, Maddy's Avenue about 1 minute
 src Olive Magazine | https://www.olivemagazine.com/recipes/baking-and-desserts/sri-lankan-watalappan-coconut-custard-with-kithul
 src Saveur | https://www.saveur.com/sri-lankan-coconut-custard-recipe
 ok  Follows Olive Magazine (4 eggs plus 2 yolks, 400 ml coconut milk, 6 cardamom pods, 1/4 tsp nutmeg, 170°C water bath for 25 to 30 minutes, 15 minute rest)
-fix  Olive uses 125 ml kithul syrup, which is hard to find; I used 3/4 cup jaggery as in Saveur (3/4 cup plus 1 tbsp). Saveur's 6 eggs with only 1/2 cup coconut milk is a much denser custard, so I kept Olive's ratio. Saveur prints "225°" (presumably F) for 50 to 60 minutes, which does not match Olive's 170°C, so I followed Olive and added "bake until set" with 74°C as the Health Canada egg temperature. Unsure whether Saveur's 225° is a misprint
+fix  Olive uses 125 ml kithul syrup, which is hard to find; I used 3/4 cup jaggery as in Saveur (3/4 cup plus 1 tbsp). Saveur's 6 eggs with only 1/2 cup coconut milk is a much denser custard, so I kept Olive's ratio. Saveur prints "225°" (presumably F) for 50 to 60 minutes, which does not match Olive's 170°C, so I followed Olive. Unsure whether Saveur's 225° is a misprint
+ok  Olive's doneness is "a gentle wobble in the middle but set around the edges"; ours matches (the 74°C we had added is gone), with the fully-set safety sentence added for young kids, pregnancy or older adults
 
 # sooji-halwa
 src Veg Recipes of India | https://www.vegrecipesofindia.com/sooji-halwa-recipe-rava-sheera/

@@ -9,7 +9,8 @@ ok  I used the lighter Kitchn honey glaze rather than The Slow Roasted Italian's
 src The Simple Sweet Life | https://thesimple-sweetlife.com/verdens-beste-kake/
 src Scandi Kitchen | https://www.scandikitchen.co.uk/verdens-beste-kake-worlds-best-cake/
 ok  Base is The Simple Sweet Life (7 tbsp butter, 2/3 cup sugar, 4 yolks, 1/4 cup milk, 1 1/4 cups flour, 4 whites with 1 cup sugar and 1/2 cup almonds, a 2 cup milk custard with 4 yolks, 1/2 cup sugar and 1/4 cup cornstarch, 325°F); Scandi Kitchen has a similar cake with 150 g butter, 130 g sugar, 5 yolks, 150 g flour, 100 ml milk, 5 whites with 250 g sugar, 160°C for 35 to 40 minutes
-fix Butter set at 1/2 cup (8 tbsp), between the two sources' 7 tbsp and about 10 1/2 tbsp. Cream set at 3/4 cup, between Scandi Kitchen's 150 ml with a half portion of custard and The Simple Sweet Life's 1 cup. Custard is cooked to 74°C, Health Canada's temperature for egg dishes; neither source gives one
+fix Butter set at 1/2 cup (8 tbsp), between the two sources' 7 tbsp and about 10 1/2 tbsp. Cream set at 3/4 cup, between Scandi Kitchen's 150 ml with a half portion of custard and The Simple Sweet Life's 1 cup. 
+ok  Custard is cooked until thick, as the sources do (neither gives a temperature); ours matches, with the fully-set safety sentence added for young kids, pregnancy or older adults
 fix Bake time of 35 minutes at 160°C (325°F) is Scandi Kitchen's range (The Simple Sweet Life says 30 to 35 in a larger pan). Pan size (35 x 25 cm) is Scandi Kitchen's. The 2 hour chill is my estimate; neither source states it, and 4 extra egg whites are left over
 
 # sugar-plums

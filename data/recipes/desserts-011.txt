@@ -307,7 +307,7 @@ Vanilla extract | 1 tsp | P
 Butter, melted and slightly cooled | 4 tbsp | D
 - Crust | 5 | Heat the oven to 175°C (350°F). Fit the crust into a 23 cm (9 inch) pie plate and crimp the edge.
 - Filling | 5 | Whisk the eggs, sugar, vinegar, vanilla and melted butter in a large bowl until smooth, and pour into the crust.
-- Bake | 45 | Bake 40 to 50 minutes, until the top is golden, the centre has only a slight jiggle and the middle reaches 74°C. Shield the crust edge with foil if it darkens too fast.
+- Bake | 45 | Bake 40 to 50 minutes, until the top is golden, the centre has only a slight jiggle and the middle reaches 71°C (160°F). Shield the crust edge with foil if it darkens too fast.
 - Cool | 120 | Cool completely on a rack. It sets as it cools and is best served at room temperature or chilled.
 
 # apple-stack-cake | 16 | Medium

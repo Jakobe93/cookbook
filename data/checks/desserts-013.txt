@@ -121,7 +121,7 @@ ok  Hola Jalapeno binds sweetened coconut with condensed milk instead of egg whi
 # yema-filipino-custard-candies
 src The Unlikely Baker | https://theunlikelybaker.com/easy-filipino-yema-balls-recipe/
 src SBS Food | https://www.sbs.com.au/food/article/filipino-custard-truffles-yema/ri14gy1hu
-fix Neither source gives a temperature; I added cooking the yolk mixture to at least 74°C, Health Canada's temperature for egg dishes, in addition to the source's cue of thickening until it forms a ball
+ok  Neither source gives a temperature; ours cooks until the mixture is thick enough to gather into a ball, as the sources do (the 74°C we had added is gone), with the fully-set safety sentence added for young kids, pregnancy or older adults
 ok  The Unlikely Baker is the base: 2 tbsp butter, a 10 oz can of condensed milk, 3 yolks, about 20 minutes stirring over low heat, cooled and rolled in sugar; a 300 ml can is about the same size
 ok  SBS uses 6 yolks per 395 g can plus peanuts and cooks about 15 minutes until it pulls from the pan, so the ratio of yolks is higher; I used the base. I set keeps to 7 days in the fridge, the SBS room-temperature limit, rather than the base's 4 weeks, because of the yolks
 

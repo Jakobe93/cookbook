@@ -198,8 +198,7 @@ Salt and pepper | taste | S
 Venison loin, in medallions | 700 g | M
 Wild blueberries | 1 cup | V
 Shallot | 1 | V
-Beef broth, for reducing | 1/2 cup | P
-Red wine vinegar | 1 1/2 tsp | P
+Red wine (or beef broth + 1 1/2 tsp red wine vinegar) | 1/2 cup | P
 Beef broth | 1/2 cup | P
 Maple syrup | 1 tbsp | P
 Balsamic vinegar | 1 tsp | P
@@ -208,7 +207,7 @@ Butter | 2 tbsp | D
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Sear | 6 | Season the venison and sear in the oil over high heat, 2 to 3 minutes a side, to {venison}. It's very lean, so take it off the heat the moment it gets there, and rest.
-- Sauce | 10 | Soften the shallot with the thyme, add the broth for reducing and the red wine vinegar and reduce by half, then the rest of the broth, blueberries, maple syrup and balsamic. Simmer until the berries burst and it's syrupy.
+- Sauce | 10 | Soften the shallot with the thyme, add the red wine and boil it down until it's almost gone, scraping up the browned bits, then add the broth, blueberries, maple syrup and balsamic. Simmer until the berries burst and it's syrupy.
 - Finish | | Swirl in the butter, season and spoon over the sliced venison.
 
 # mushroom-wellington | 6 | Medium
