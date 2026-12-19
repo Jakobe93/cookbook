@@ -44,7 +44,7 @@ Vanilla extract | 1 tsp | P
 Salt | pinch | S
 - Chocolate | | Heat the oven to 150°C (300°F). Heat the cream and milk until steaming and pour over the chocolate. Stir smooth.
 - Custard | | Whisk the yolks, sugar, vanilla and salt, then slowly whisk in the chocolate cream. Strain into six ramekins.
-- Bake | 35 | Set in a water bath, cover with foil and bake until set at the edges with a slight wobble.
+- Bake | 35 | Set in a water bath, cover with foil and bake until set at the edges with a slight wobble and the centre reads 74°C (165°F).
 - Chill | 240 | Cool, then chill until firm.
 
 # tapioca-pudding | 6 | Easy
@@ -374,7 +374,7 @@ Salt | 1/4 tsp | S
 
 # chocolate-truffles | 24 | Easy
 Dark chocolate (70%), chopped | 225 g | P
-Whipping cream (35%) | 1/2 cup | D
+Whipping cream (35%) | 2/3 cup | D
 Butter | 1 tbsp | D
 Vanilla extract | 1/2 tsp | P
 Cocoa powder | 1/3 cup | P
@@ -419,12 +419,12 @@ Butter, softened | 2 tbsp | D
 Icing sugar | 1 cup | P
 Corn syrup | 1 tbsp | P
 Cherry juice (from the jar) | 1 tbsp | P
-Semi-sweet chocolate | 225 g | P
-Coconut oil | 1 tsp | P
+Semi-sweet chocolate | 340 g | P
+Coconut oil | 1 1/2 tsp | P
 - Dry | 60 | Drain the cherries and dry them on paper towels for an hour.
 - Fondant | 30 | Mix the butter, icing sugar, corn syrup and cherry juice into a dough. Wrap a thin layer around each cherry and chill on parchment.
 - Dip | 20 | Melt the chocolate with the coconut oil, dip each cherry by the stem to seal completely and chill.
-- Ripen | 720 | Store airtight in a cool place for 1–2 days so the centres turn liquid.
+- Ripen | 720 | Store airtight in a cool place for 3 to 6 days so the centres turn liquid.
 
 # candied-pecans | 8 | Easy
 Pecan halves | 3 cup | P
@@ -605,12 +605,12 @@ Icing sugar | 1/2 cup | P
 Cocoa powder | 1/3 cup | P
 Sugar (syrup) | 1/3 cup | P
 Water (syrup) | 1/3 cup | S
-Salt | 1/2 tsp | S
+Salt | 1 tsp | S
 - Dough | 10 | Mix the flour, yeast, sugar, eggs and milk, then knead in the soft butter and salt until smooth and elastic.
 - Rise | 720 | Cover and chill overnight (or rise 2 hours at room temperature).
-- Fill and twist | | Melt the chocolate and butter, stir in the icing sugar and cocoa. Roll the dough to 30 x 40 cm, spread with filling and roll up tightly from the long side. Cut lengthwise in half, twist the halves together cut-side up and fit into a lined loaf pan.
+- Fill and twist | | Melt the chocolate and butter, stir in the icing sugar and cocoa. Roll the dough to 30 x 40 cm, spread with filling and roll up tightly from the long side. Cut lengthwise in half, twist the halves together cut-side up and fit into a lined 23 x 13 cm loaf pan.
 - Proof | 90 | Let rise until puffy.
-- Bake | 40 | Bake at 175°C (350°F) until deep brown and a skewer comes out free of raw dough.
+- Bake | 45 | Bake at 175°C (350°F) until deep brown, a skewer comes out free of raw dough and the centre reads 88°C (190°F).
 - Syrup | | Boil the sugar and water and brush over the hot babka. Cool in the pan.
 
 # malasadas | 16 | Medium

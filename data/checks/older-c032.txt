@@ -1,0 +1,249 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# caramelized-banana-splits
+src Foxes Love Lemons | https://foxeslovelemons.com/caramelized-banana-split/
+src Ricardo | https://ricardocuisine.com/en/recipes/5898-caramelized-banana-split-
+ok  Foxes Love Lemons (serves 2) uses 1 1/2 tbsp brown sugar on 2 bananas, caramelized 3 to 4 minutes, with 1 cup ice cream and cherries; Ricardo (serves 4) uses 2 tbsp brown sugar on 2 bananas, 12 small scoops of ice cream and 4 cherries. Ours (3 tbsp sugar on 4 bananas, 3 cups ice cream, 4 cherries) agrees.
+ok  Both caramelize sugared cut sides of the banana and build the sundae at the last minute; ours fries cut-side down in 1 tbsp butter for 3 minutes, which is the same idea.
+
+# carrot-cake-with-cream-cheese-frosting
+src Once Upon a Chef | https://onceuponachef.com/recipes/carrot-cake.html/comment-page-8
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/my-favorite-carrot-cake-recipe/print/69458
+ok  Once Upon a Chef uses 2 1/4 cups flour, 2 tsp baking soda, 4 eggs, 1 1/4 cups oil, 2 cups sugar, two 23 cm pans at 175°C for 40 minutes; Sally uses 2 1/2 cups flour, 4 eggs, 1 cup oil, 2 cups sugar, 30 to 35 minutes in two pans. Ours (2 cups flour, 2 tsp soda, 4 eggs, 1 cup oil, 1 1/2 cups sugar, 175°C, 35 minutes) agrees.
+ok  Frosting: they use 225 to 450 g cream cheese, 1/2 cup butter and 4 cups icing sugar; ours uses 340 g, 1/2 cup butter and 3 cups, which is slightly less sweet.
+fix Carrots 3 cup -> 2 cup: Once Upon a Chef uses 2 1/2 cups and Sally 2 cups for 2 1/4 to 2 1/2 cups flour; 3 cups plus pineapple on only 2 cups flour is too wet
+
+# cheesecake-brownies
+src Brown Eyed Baker | https://www.browneyedbaker.com/cream-cheese-cheesecakebrownies
+src Preppy Kitchen | https://preppykitchen.com/chocolate-cheesecake-brownies/
+ok  Brown Eyed Baker (16 brownies, 20 cm pan) uses 1/2 cup butter, 170 g chocolate, 1 cup sugar, 3 eggs, 2/3 cup flour, with 225 g cream cheese, 1/4 cup sugar and 1 yolk; Preppy Kitchen uses a 23 cm pan, 1 cup flour and 450 g cream cheese. Ours (1/2 cup butter, 115 g chocolate, 1 cup sugar, 2 eggs, 2/3 cup flour, 225 g cream cheese) agrees.
+fix Bake 35 -> 45 minutes: Brown Eyed Baker bakes 50 to 60 minutes at 163°C and Preppy Kitchen about 50 minutes total, so 35 minutes leaves the cheesecake layer raw
+fix Chill: now at least 3 hours before cutting, as Brown Eyed Baker says, so the squares cut cleanly
+
+# cherry-clafoutis
+src Once Upon a Chef | https://onceuponachef.com/?p=33774
+src Love and Lemons | https://loveandlemons.com/cherry-clafoutis/
+ok  Once Upon a Chef (serves 8) uses 2 1/2 cups cherries, 3 eggs, 1 cup milk plus 1/4 cup cream, 1/2 cup flour, 190°C for 45 to 50 minutes in a 25 cm skillet; Love and Lemons uses 3 eggs, 1 cup milk plus 1/2 cup yogurt, 1/2 cup flour, 1/3 cup sugar, 175°C for 30 to 35 minutes in ramekins. Ours (3 cups cherries, 3 eggs, 1 1/4 cups milk, 1/2 cup flour, 1/3 cup sugar, 190°C, 40 minutes) agrees.
+ok  Both bake until golden and just set; ours says puffed, golden with a just-set centre, which meets the egg rule.
+
+# cherry-pie
+src Brown Eyed Baker | https://www.browneyedbaker.com/cherry-pie-recipe/
+src King Arthur | https://www.kingarthurbaking.com/recipes/sour-cherry-pie-recipe?page=2
+ok  Brown Eyed Baker uses 6 cups sour cherries, 1 1/4 cups sugar, 1/4 cup cornstarch, 1/4 tsp almond extract, 220°C for 25 to 30 minutes then 190°C for 25 to 30; King Arthur uses 5 to 6 cups, 3/4 cup sugar, 1 tsp almond extract, 220°C for 40 to 45 minutes. Ours (5 cups, 1 cup sugar, 1/4 cup cornstarch, 220°C 20 minutes then 190°C, 65 minutes total) agrees.
+ok  Crust: Brown Eyed Baker 3 cups flour to 17 tbsp fat and 8 to 10 tbsp ice water; ours 2 1/2 cups flour, 1 cup butter and 8 tbsp ice water is in line. Both cool the pie at least 2 hours, ours 4.
+
+# chia-seed-pudding-parfaits
+src Downshiftology | https://downshiftology.com/recipes/chia-parfait-pomegranate-almonds/
+src Food Network | https://www.foodnetwork.com/recipes/sunny-anderson/sunnys-chia-seed-pudding-parfaits-12929740
+ok  Downshiftology uses 1/4 cup chia to 1 cup milk, 2 tsp maple syrup, rests 10 minutes then stirs, chills at least 1 hour; Sunny Anderson uses 3 tbsp chia to 1 cup oat milk, 2 tbsp sweetener, chills 3 hours stirring halfway. Ours (1/2 cup chia to 2 cups milk, 3 tbsp maple, rest 10 minutes and whisk, chill overnight) is the same 1:4 ratio.
+ok  Layering with yogurt, fruit and a crunchy topping matches Downshiftology; ours is vegan and gluten-free with coconut yogurt and gluten-free granola.
+
+# chocolate-avocado-mousse
+src Well Plated | https://www.wellplated.com/avocado-chocolate-mousse/
+src Alphafoodie | https://www.alphafoodie.com/avocado-chocolate-mousse/
+ok  Well Plated (serves 4) uses 2 avocados, 3 tbsp cocoa plus 4 oz melted chocolate, 1/4 cup almond milk, 1 tsp vanilla, optional 1 to 3 tsp maple; Alphafoodie (serves 4) uses 12 oz avocado, 1/4 cup cocoa, 1/4 cup melted chips, 1/4 cup milk, 1/4 cup maple, 1/2 tsp vanilla. Both chill 2 hours or more.
+ok  Ours has no melted chocolate (to stay vegan and dairy-free), so it uses 1/3 cup cocoa and 1/3 cup maple with 2 avocados and 1/4 cup almond milk; that is a fair swap and it says to taste for sweetness. Chill 30 minutes is short but both sources say it is also good right away.
+
+# chocolate-babka
+src King Arthur | https://www.kingarthurbaking.com/recipes/chocolate-babka-recipe
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/chocolate-babka.html
+ok  Once Upon a Chef (one 23 x 13 cm loaf) uses 2 3/4 cups flour, 1/2 cup butter, 1/4 cup sugar, 2 eggs plus a yolk, 1/2 cup liquid, 175°C, syrup of 1/4 cup water and 6 tbsp sugar; King Arthur uses 6 1/4 cups for two loaves. Ours (3 cups flour, 1/2 cup butter, 1/3 cup sugar, 2 eggs, 1/2 cup milk, 175°C, syrup) agrees.
+fix Salt 1/2 tsp -> 1 tsp: Once Upon a Chef uses 1 1/8 tsp for 2 3/4 cups flour and King Arthur 2 1/2 tsp for 6 1/4 cups; 1/2 tsp is about half that
+fix Bake 40 -> 45 minutes and add centre 88°C (190°F): Once Upon a Chef bakes 45 to 50 minutes to 88 to 93°C and King Arthur checks for 190°F
+fix Pan size: now a 23 x 13 cm loaf pan, as in Once Upon a Chef (it was only "a loaf pan")
+
+# chocolate-bark-with-nuts-and-fruit
+src Cookie and Kate | https://cookieandkate.com/easy-chocolate-bark-recipe/
+src Just a Taste | https://www.justataste.com/chocolate-bark-with-dried-fruit/
+ok  Cookie and Kate uses 340 g chocolate, 3/4 cup nuts or seeds, 1/4 cup dried fruit, 1/2 tsp flaky salt, about 6 mm thick, makes about 25 pieces; Just a Taste uses 2 cups chips (about 340 g), 1/2 cup almonds and 1 cup dried fruit, 6 mm thick. Ours (300 g, 1/2 cup nuts, 1/3 cup fruit, 2 tbsp seeds, 1/2 tsp salt, 5 mm thick) agrees.
+ok  Both melt gently, spread, top at once and let it set; ours chills 60 minutes where Cookie and Kate says 15 minutes in the fridge or hours at room temperature, so it is safe.
+
+# chocolate-chip-cookie-bars
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/soft-chewy-chocolate-chip-cookie-bars/print/70422
+src Brown Eyed Baker | https://www.browneyedbaker.com/chocolate-chip-cookie-bars/
+ok  Sally (16 bars, 23 cm square) uses 2 1/4 cups flour, 3/4 cup melted butter, 1 1/3 cups sugar, 1 tsp baking soda, 1 cup chips, 175°C for 30 to 34 minutes; Brown Eyed Baker (24 bars, 23 x 33 cm) uses about 3 3/4 cups flour, 1 1/4 cups butter, about 2 1/3 cups sugar, 175°C for 15 to 20 minutes (commenters say longer). Ours (2 1/2 cups flour, 1 cup melted butter, 1 1/2 cups sugar, 1 tsp soda, 175°C) matches the ratios.
+ok  Ours spreads a thinner layer in the large pan, so 25 minutes until golden at the edges and just set in the middle is right; the flour-to-butter-to-sugar ratios and 1 tsp soda per 2 1/2 cups flour agree with both.
+
+# chocolate-chip-cookies
+src King Arthur | https://www.kingarthurbaking.com/recipes/chocolate-chip-cookies-recipe
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/the-best-chocolate-chip-cookies.html
+ok  King Arthur uses 2 cups flour, 1 tsp baking soda, 1 egg, 1 1/3 cups sugar, 190°C for 11 to 12 minutes, 36 cookies; Once Upon a Chef uses 2 1/2 cups flour, 1 tsp soda, 1 tsp salt, 1 cup butter, 2 eggs, 2/3 cup white plus 3/4 cup brown sugar, 2 cups chips, 175°C for 11 to 13 minutes, 40 cookies. Ours (2 1/4 cups flour, 1 tsp soda, 1 tsp salt, 1 cup butter, 2 eggs, 1 1/4 cups sugar, 2 cups chips, 190°C for 10 minutes) agrees.
+ok  Ours makes 24 cookies from 2-tablespoon balls, about the same dough volume per cookie as Once Upon a Chef's 40 at 1 1/2 tablespoons.
+
+# chocolate-covered-cherries
+src Dinner at the Zoo | https://www.dinneratthezoo.com/chocolate-covered-cherries/
+src I Heart Naptime | https://www.iheartnaptime.net/chocolate-covered-cherries/
+ok  I Heart Naptime (24 cherries) uses 3 tbsp butter, 2 to 3 cups powdered sugar, 1 to 2 tbsp cherry juice, about 1 tsp of filling per cherry; Dinner at the Zoo uses 4 tbsp butter, 3 1/2 cups sugar and 3 tbsp juice for about 20 to 30 cherries. Ours (2 tbsp butter, 1 cup icing sugar, 1 tbsp corn syrup, 1 tbsp juice) makes a similar thin wrap for 24 cherries.
+fix Chocolate 225 g -> 340 g and coconut oil 1 tsp -> 1 1/2 tsp: both sources dip 24 cherries in 450 g (16 oz) of chocolate; 225 g is too shallow to dip and coat all 24 completely
+fix Ripen 1-2 days -> 3 to 6 days: I Heart Naptime stores them 3 to 6 days (up to 2 weeks) so the centres turn liquid
+
+# chocolate-covered-pretzels
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/2015/07/30/chocolate-covered-pretzels/
+src The Cookie Rookie | https://www.thecookierookie.com/chocolate-covered-pretzels/
+ok  Sally uses 226 g chocolate and 1/2 tsp oil for 4 cups of mini pretzels, chills 20 to 30 minutes; The Cookie Rookie uses 227 g chocolate with no oil for about 75 mini pretzels, chills 15 minutes. Ours uses 225 g chocolate and 1 tsp coconut oil, with the same dip, tap and chill steps.
+fix Mini pretzel twists 30 -> 60: both sources coat 75 or more minis with 225 g chocolate, so 30 pretzels would drown; serves stay 30 at 2 each
+
+# chocolate-cream-pie
+src Cooking Classy | https://www.cookingclassy.com/chocolate-cream-pie-recipe/
+src Sugar Spun Run | https://sugarspunrun.com/chocolate-pie/
+ok  Cooking Classy (serves 8) uses 2/3 cup sugar, 1/4 cup cocoa, 1/4 cup cornstarch, 3 cups milk, 3 yolks, 115 g chocolate, 3 tbsp butter, boils then whisks 1 minute; Sugar Spun Run (10 slices) uses 1 1/2 cups sugar, 5 tbsp cornstarch, 5 yolks, 2 cups milk plus 1 cup cream, 170 g chocolate. Ours (2/3 cup sugar, 1/4 cup cornstarch, 3 cups milk, 4 yolks, 170 g chocolate, 2 tbsp butter) agrees.
+ok  Ours boils the custard and cooks 1 minute more, which meets the egg rule; chill 4 hours matches Cooking Classy, topping 1 1/2 cups cream (Cooking Classy 1 1/4 cups).
+
+# chocolate-crinkle-cookies
+src King Arthur | https://www.kingarthurbaking.com/recipes/chocolate-crinkle-cookies-recipe
+src Once Upon a Chef | https://onceuponachef.com/?p=13307
+ok  King Arthur uses 1 2/3 cups flour, 3 eggs, 2/3 cup sugar, 1/2 tsp baking powder, 227 g chocolate and 113 g butter, 163°C for 10 to 12 minutes, chill 2 to 3 hours; Once Upon a Chef uses 2 1/2 cups flour, 4 eggs, 2 cups sugar, 2 tsp baking powder, 5 oz chocolate, 175°C for 9 to 12 minutes, chill at least 2 hours. Ours (1 1/2 cups flour, 3 eggs, 1 1/2 cups sugar, cocoa and oil, 1 tsp baking powder, 175°C 11 minutes, chill 2 hours) agrees.
+ok  Cocoa and oil stand in for melted chocolate and butter, which is a common version; the very wet dough, thick icing-sugar coat and "puffed and crackled" doneness match both.
+
+# chocolate-dipped-strawberries
+src Preppy Kitchen | https://preppykitchen.com/chocolate-covered-strawberries/
+src A Couple Cooks | https://www.acouplecooks.com/chocolate-covered-strawberries
+ok  Preppy Kitchen uses 900 g berries (about 36), 340 g dark chocolate and 284 g white, with 2 tsp coconut oil or shortening if using chips; A Couple Cooks uses 450 g berries (15 to 20), 140 g chips and 55 g white chocolate. Ours (20 berries, 200 g dark, 50 g white, 1 tsp coconut oil) agrees.
+ok  Both stress drying the berries well, dipping by the stem and setting on parchment, and chilling 15 to 30 minutes; ours matches.
+
+# chocolate-eclairs
+src Sugar Spun Run | https://sugarspunrun.com/eclairs-recipe/
+src King Arthur | https://www.kingarthurbaking.com/recipes/cream-puffs-and-eclairs-recipe
+ok  Sugar Spun Run (14 eclairs) uses 1 cup water, 1/2 cup butter, 1 cup flour, 4 eggs, 200°C for 30 minutes; King Arthur (20 to 24) uses 1 cup water, 1/2 cup butter, 1 1/4 cups flour, 4 eggs, 220°C then 175°C for 40 minutes. Ours (1 cup water, 1/2 cup butter, 1 cup flour, 4 eggs, 200°C 30 minutes, 12 eclairs) agrees.
+ok  Pastry cream: Sugar Spun Run uses 2 cups cream and milk, 5 yolks, 1/3 cup plus 3 tbsp sugar, 3 tbsp cornstarch; ours 2 cups milk, 4 yolks, 1/2 cup sugar, 3 tbsp cornstarch. Glaze: King Arthur 170 g chocolate to 1/2 cup cream; ours 115 g to 1/2 cup.
+fix Pastry cream: cook until thick, bubbling and at least 74°C (165°F), so the yolks are cooked and the cornstarch is done (ours only said "until thick")
+
+# chocolate-fudge
+src Brown Eyed Baker | https://www.browneyedbaker.com/classic-fudge/
+src Budget Bytes | https://www.budgetbytes.com/easy-chocolate-fudge/
+ok  Both use 3 cups semi-sweet chips and one 14 oz (300 ml) can of sweetened condensed milk in a 20 cm pan, melted over low heat and chilled about 2 hours; Budget Bytes adds 2 tbsp butter, 1 tsp vanilla and 1/2 cup walnuts and cuts 16 pieces, Brown Eyed Baker uses 1 1/2 tsp vanilla and cuts 64. Ours (3 cups chips, 1 can, 2 tbsp butter, 1 tsp vanilla, 36 squares) agrees.
+
+# chocolate-ganache-tart
+src Foodal | https://foodal.com/recipes/pies/dark-chocolate-ganache-tart/
+src The View from Great Island | https://theviewfromgreatisland.com/dark-chocolate-truffle-tart-recipe/
+ok  Foodal (10 to 12 servings, 23 cm tart) uses 340 g bittersweet chocolate, 1 1/2 cups cream, 1 tbsp butter, chills about 2 hours; The View from Great Island (serves 12, 25 cm) uses 340 g chocolate, 1 1/2 cups cream, 4 tbsp butter, a crust of 1 1/2 cups wafer crumbs and 4 tbsp butter baked 175°C for 10 to 12 minutes, chills at least 2 hours. Ours (300 g chocolate, 1 1/2 cups cream, 2 tbsp butter, 1 1/2 cups crumbs, 175°C, chill 3 hours) agrees.
+ok  Heat cream until steaming, pour over, rest, stir smooth is the same method in both; no eggs, nothing to cook.
+
+# chocolate-gelato
+src Recipes from Italy | https://www.recipesfromitaly.com/chocolate-gelato-recipe/
+src Rock Recipes | https://www.rockrecipes.com/chocolate-gelato/
+ok  Recipes from Italy (6 to 8) uses 1 cup milk plus 1 cup cream, 3/4 cup sugar, 1/2 cup cocoa, 100 g dark chocolate and 3 yolks, churns 30 to 40 minutes; Rock Recipes (8 servings) uses 2 1/4 cups milk plus 1/2 cup cream, 3/4 cup sugar, 1/2 cup cocoa, 55 g chocolate and 4 yolks, churns 25 to 30 minutes. Ours (3 cups milk, 1/2 cup cream, 3/4 cup sugar, 1/2 cup cocoa, 115 g chocolate, churn 25 minutes) agrees.
+ok  Ours is egg-free and thickens with 2 tbsp cornstarch, so there is no raw egg and it stays gluten-free; it uses 3 1/2 cups liquid for 8 servings against 2 to 2 3/4 cups in the sources, but the same 3/4 cup sugar and 1/2 cup cocoa plus 115 g chocolate, which works out to a similar share of sugar and chocolate by weight.
+
+# chocolate-hazelnut-rugelach
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/chocolate-rugelach.html
+src The Little Epicurean | https://www.thelittleepicurean.com/wprm_print/chocolate-hazelnut-rugleach
+ok  The Little Epicurean (makes 48) uses 2 cups flour, 1 cup butter, 225 g cream cheese, four discs chilled at least 1 hour, 12 wedges per disc, 175°C for 18 to 20 minutes, hazelnuts and chocolate chips; Once Upon a Chef (36) uses 2 1/2 cups flour, 1 cup butter, 170 g cream cheese, 190°C for 18 to 20 minutes. Ours (2 cups flour, 1 cup butter, 225 g cream cheese, four discs, 8 wedges each, 175°C, 22 minutes) agrees.
+ok  Ours fills with chocolate-hazelnut spread and chopped hazelnuts; the egg wash is baked until golden, so it is fine.
+
+# chocolate-mousse
+src RecipeTin Eats | https://www.recipetineats.com/chocolate-mousse/
+src Cooking Classy | https://www.cookingclassy.com/chocolate-mousse/comment-page-4/
+src Blue Bowl Recipes | https://bluebowlrecipes.com/chocolate-mousse-no-raw-eggs/
+ok  RecipeTin Eats (serves 4) uses 125 g dark chocolate, 10 g butter, 3 eggs, 3 tbsp sugar, 1/2 cup cream; Cooking Classy (6) uses 200 g chocolate, 4 yolks, 1/4 cup sugar, 2 cups cream; Blue Bowl (8) uses 120 g chocolate, 3 yolks, 2 tbsp butter, 1/2 cup cream. Ours (200 g chocolate, 2 tbsp butter, 4 eggs, 3 tbsp sugar, 1 cup cream for 6) is in the same range.
+fix Raw yolks and raw whites: RecipeTin Eats folds in raw eggs, which breaks the egg rule. Cooking Classy cooks the yolks to 71°C and Blue Bowl to 74°C (165°F), so ours now cooks the yolks with half the sugar and 1/4 cup cream to 74°C (165°F)
+fix Whites: whisked with the sugar and salt over simmering water to 74°C (165°F), then whipped to glossy stiff peaks (a Swiss meringue), instead of whipping them raw
+fix Whipped cream: now 3/4 cup (the other 1/4 cup goes into the yolk base); total cream stays 1 cup
+
+# chocolate-peanut-butter-cupcakes
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/peanut-butter-cupcakes/print/66519/
+src Joy of Baking | https://www.joyofbaking.com/cupcakes/ChocolatePeanutButterCupcakes.html
+ok  Joy of Baking (12) uses 1 cup flour, 1 cup sugar, 1/2 cup cocoa, 1/2 tsp soda plus 3/4 tsp baking powder, 2 eggs, 1 cup buttermilk, 1/3 cup oil, 180°C for 18 to 20 minutes; Sally (14) uses 1 1/4 cups flour, 1 egg, 1/2 cup oil, 3/4 cup milk, 175°C for 21 to 23 minutes. Ours (1 cup flour, 1 cup sugar, 1/3 cup cocoa, 1 tsp soda, 1 egg, 1/2 cup buttermilk, 1/4 cup oil, 1/2 cup hot coffee, 175°C 20 minutes) agrees.
+ok  Frosting: Joy of Baking 1 cup butter and 3/4 cup peanut butter; Sally 1 cup butter, 3 1/2 cups sugar and 1/3 cup peanut butter. Ours (1/2 cup butter, 3/4 cup peanut butter, 2 cups icing sugar, 3 tbsp milk) is in range for 12 cupcakes.
+
+# chocolate-peanut-butter-truffles
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/peanut-butter-balls/print/78696/
+src Broma Bakery | https://bromabakery.com/chocolate-peanut-butter-truffles/
+ok  Sally (32 to 35 balls) uses 1 cup peanut butter, 6 tbsp butter, 2 1/2 cups icing sugar, 340 g chocolate dipped after chilling at least 1 hour; Broma Bakery uses 1 cup peanut butter with 3 cups icing sugar and cream cheese, chills 2 hours. Ours uses 1 cup peanut butter, 2 tbsp butter and 225 g chocolate for 24 balls.
+fix Icing sugar 1 1/4 cup -> 2 cup: both sources use 2 1/2 to 3 cups sugar for 1 cup peanut butter; 1 1/4 cups gives a dough too soft to roll into balls and dip
+
+# chocolate-pots-de-creme
+src PBS Food | https://www.pbs.org/food/recipes/chocolate-pots-de-creme
+src Downshiftology | https://downshiftology.com/recipes/chocolate-pots-de-creme/
+ok  PBS (6 servings) uses 2 1/2 cups cream, 170 g chocolate, 4 yolks, 4 tsp sugar, 163°C water bath for 30 to 40 minutes, chill at least 4 hours; Downshiftology (6) uses 2 cups cream and milk, 170 g chocolate, 5 yolks, no sugar. Ours (1 1/2 cups cream, 1/2 cup milk, 170 g chocolate, 5 yolks, 1/4 cup sugar, 150°C, 35 minutes) agrees.
+fix Bake: added "centre reads 74°C (165°F)" because ours only said "set at the edges with a slight wobble", and baked custard must reach 74°C; Downshiftology also thickens the yolks on the stove
+
+# chocolate-pudding-from-scratch
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/chocolate-pudding.html
+src Brown Eyed Baker | https://www.browneyedbaker.com/homemade-chocolate-pudding-recipe/
+ok  Once Upon a Chef (serves 4) uses 2/3 cup sugar, 1/4 cup cocoa, 3 1/2 tbsp cornstarch, 2 1/3 cups milk, 55 g chocolate, 2 tbsp butter, boiled 1 minute; Brown Eyed Baker (4 to 6) uses 1/2 cup sugar, 3 tbsp cornstarch, 2 cups milk, 55 g chocolate. Ours (1/2 cup sugar, 1/4 cup cocoa, 3 tbsp cornstarch, 2 1/2 cups milk, 60 g chocolate, 1 tbsp butter) agrees.
+ok  All boil and keep whisking 1 minute, stir in chocolate and vanilla off the heat and press plastic on the surface; ours chills 2 hours (sources 4 to 6 hours, mostly for a bowl rather than cups).
+
+# chocolate-truffles
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/homemade-chocolate-truffles/
+src King Arthur | https://www.kingarthurbaking.com/recipes/chocolate-truffles-recipe
+ok  Sally uses 226 g bittersweet chocolate, 2/3 cup cream, 1 tbsp butter and gets 20 to 24 truffles; King Arthur uses 340 g chocolate and 1 1/2 cups (340 g) cream for 24 to 36. Ours uses 225 g chocolate, 1 tbsp butter and a 1 to 2 hour chill, with the same steps.
+fix Cream 1/2 cup -> 2/3 cup: Sally uses 2/3 cup for the same 225 g chocolate (1.4 to 1) and King Arthur equal weights (1 to 1); 1/2 cup is about 2 to 1, much firmer than either and hard to roll smoothly
+
+# chocolate-zucchini-brownies
+src King Arthur | https://kingarthurbaking.com/recipes/zucchini-brownies-recipe
+src Natasha's Kitchen | https://natashaskitchen.com/zucchini-brownies-recipe/
+ok  King Arthur (16, 23 cm pan) uses 1 1/2 cups zucchini, 3/4 cup sugar, 2/3 cup cocoa, 1/2 cup flour, 175°C for 25 to 30 minutes; Natasha's Kitchen (24, 23 x 33 cm) uses 2 cups zucchini, 1 1/2 cups sugar, 1 1/2 cups flour, 1/3 cup cocoa, 175°C for 35 to 40 minutes. Ours (1 1/2 cups zucchini, 1 cup sugar, 1 cup flour, 1/2 cup cocoa, 175°C, 30 minutes) agrees.
+fix Egg 1 -> 2: both sources use 3 eggs for the same amount of zucchini and dry ingredients; one egg is too little to bind 1 1/2 cups of undrained zucchini with 1 1/2 cups dry ingredients
+
+# chocolate-zucchini-cake
+src Mel's Kitchen Cafe | https://www.melskitchencafe.com/best-chocolate-zucchini-cake/
+src Food.com | https://www.food.com/recipe/chocolate-zucchini-cake-388019
+ok  Food.com uses 2 1/4 cups flour, 1/2 cup cocoa, 1 tsp baking soda, 1/2 cup butter plus 1/2 cup oil, 1 3/4 cups sugar, 2 eggs, 1/2 cup buttermilk, 2 cups zucchini, 170 g chips, 23 x 33 cm at 163°C for 50 minutes; Mel's uses 1 1/2 cups flour, 1/2 cup cocoa, 1 tsp soda, 1/2 cup oil, 1 1/2 cups sugar, 3 eggs, 3/4 cup buttermilk, 2 cups zucchini, 175°C for 25 to 35 minutes. Ours (2 1/2 cups flour, butter and oil, 1 3/4 cups sugar, 2 eggs, 2 cups zucchini, 175°C 40 minutes) agrees.
+ok  Leavening 1 tsp soda plus 1 tsp baking powder for 2 1/2 cups flour is the same as Food.com's soda and Mel's soda plus a little powder; the toothpick test is in all.
+
+# churros-with-chocolate-sauce
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/churros.html
+src RecipeTin Eats | https://www.recipetineats.com/spanish-churros-recipe/
+ok  Once Upon a Chef (8) uses 1 cup water, 5 tbsp butter, 2 tbsp sugar, 1 cup flour, 3 eggs, 175°C oil, 4 to 5 minutes; RecipeTin Eats uses 1 cup water, 1 cup flour, 1 tsp baking powder, no eggs, 170°C, 2 to 3 minutes. Ours (1 cup water, 2 tbsp butter, 2 tbsp sugar, 1 cup flour, 1 egg) is a stiff dough that pipes well, the same 1:1 water to flour as both.
+ok  Sauce: Once Upon a Chef 140 g chocolate to 3/4 cup cream; RecipeTin Eats 1/2 cup chips to 1/2 cup cream. Ours 115 g chocolate to 1/2 cup cream agrees.
+fix Oil 185°C (365°F) -> 175°C (350°F): both sources fry at 170 to 175°C; hotter oil browns the outside before the inside is cooked
+
+# cinnamon-rolls
+src Brown Eyed Baker | https://www.browneyedbaker.com/cinnamon-rolls-cream-cheese-glaze/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/homemade-cinnamon-rolls.html
+ok  Brown Eyed Baker (12 rolls) uses 1 cup milk, 1 tbsp yeast, 1/3 cup sugar, 6 tbsp butter, 1 egg plus a yolk, 4 cups flour, 1 tsp salt, filling of 6 tbsp butter, 1 cup brown sugar and 2 tbsp cinnamon, 175°C for 22 to 27 minutes; Once Upon a Chef uses 4 2/3 cups flour, 1/2 cup sugar, 1 tbsp yeast, 175°C for 30 to 35 minutes. Ours (1 cup milk, 2 1/4 tsp yeast, 1/4 cup sugar, 1/3 cup butter, 2 eggs, 4 cups flour, 175°C 25 minutes) agrees.
+ok  Cream cheese icing: 115 g cream cheese with 1 cup icing sugar (Brown Eyed Baker) or 1 cup and 2 tbsp milk (Once Upon a Chef); ours 115 g with 1 1/2 cups and a splash of milk is a little sweeter and fine.
+
+# cinnamon-sugar-doughnut-holes
+src The Novice Chef | https://thenovicechefblog.com/cinnamon-sugar-donut-holes/
+src Crazy for Crust | https://www.crazyforcrust.com/easy-donut-holes/comment-page-3/
+ok  The Novice Chef (24 holes) uses 1 1/2 cups flour, 1 tbsp baking powder, 1/3 cup sugar, 1/2 cup milk, 1 egg, 2 tbsp butter, 180°C to 190°C oil, 1 to 2 minutes a side; Crazy for Crust (36) uses 2 cups plus 2 tbsp flour, 2 1/2 tsp baking powder, 1/4 cup sugar, 175°C, 3 to 5 minutes. Ours (2 cups flour, 1 tbsp baking powder, 1/4 cup sugar, 3/4 cup milk, 1 egg, 2 tbsp butter, 175°C, about 3 minutes) agrees.
+ok  Ours says fry until golden and cooked through, so the egg is cooked; tossing in cinnamon sugar while hot matches both.
+
+# citrus-olive-oil-cake
+src The Mediterranean Dish | https://www.themediterraneandish.com/orange-cake-recipe/
+src Alexandra's Kitchen | https://alexandracooks.com/2008/10/29/orange-olive-oil-cake-perhaps-for-election-day/
+ok  The Mediterranean Dish (10 servings) uses 1 3/4 cups flour, 1 1/2 tsp baking powder plus 1/2 tsp soda, 1 cup sugar, 3 eggs, 1/2 cup oil, 1/2 cup juice plus 3/4 cup yogurt, 175°C for 50 to 55 minutes in a loaf; Alexandra's Kitchen (8 to 10) uses 1 1/2 cups flour, 3 eggs, 1 3/4 cups sugar, 2/3 cup oil, 2/3 cup juice, 175°C for 45 to 60 minutes in a 23 cm pan. Ours (1 3/4 cups flour, 2 tsp baking powder, 1 cup sugar, 3 eggs, 3/4 cup oil, 3/4 cup juice) agrees.
+fix Bake 40 -> 45 minutes: both sources with regular flour need 45 to 60 minutes (23 cm) or 50 to 55 (loaf); still bake until golden and a skewer comes out clean
+
+# classic-apple-pie
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/apple-pie-recipe/comment-page-12/
+src Recipe Girl | https://www.recipegirl.com/classic-double-crust-apple-pie/
+ok  Sally (8 to 10) uses 8 large apples (10 cups sliced), 1/2 cup sugar, 1/4 cup flour, 1 1/2 tsp cinnamon, 1/4 tsp nutmeg, 200°C for 25 minutes then 190°C for 35 to 45; Recipe Girl (8) uses 8 cups apples, 1 cup plus 2 tbsp sugar, 3 tbsp flour, 190°C for 60 to 75 minutes. Ours (7 apples, 2/3 cup sugar, 2 tbsp cornstarch, 220°C 20 minutes then 190°C, about 60 minutes of baking) agrees.
+ok  Crust: Recipe Girl uses 2 1/2 cups flour, 1/2 cup butter plus 1/3 cup shortening, 6 to 7 tbsp ice water; ours 2 1/2 cups flour, 1 cup butter, 8 tbsp water. Both cool the pie 3 hours or more; ours 3.
+
+# coconut-cream-pie
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/coconut-cream-pie
+src Little Sunny Kitchen | https://littlesunnykitchen.com/coconut-cream-pie/
+ok  Sally uses 400 ml coconut milk plus 1 cup half-and-half, 2/3 cup sugar, 1/4 cup cornstarch, 4 yolks, 1 cup coconut, boiled 2 minutes then cooked 1 1/2 minutes more; Little Sunny Kitchen (8 slices) uses 400 ml coconut milk, 1 cup cream, 1/2 cup flour, 3/4 cup sugar, 4 yolks, 1 cup coconut, cooked until thick and bubbling. Ours (400 ml coconut milk, 1 cup milk, 2/3 cup sugar, 1/4 cup cornstarch, 4 yolks, 1 1/4 cups coconut, cooked until thick and bubbling) agrees.
+ok  Topping: both use 1 1/2 cups whipped cream with 3 to 4 tbsp sugar; ours 1 1/2 cups cream with 2 tbsp icing sugar. Chill at least 3 to 4 hours; ours 4.
+
+# coconut-haystacks
+src I Heart Naptime | https://www.iheartnaptime.net/haystacks
+src Spend with Pennies | https://www.spendwithpennies.com/butterscotch-haystacks/
+ok  I Heart Naptime (12) uses 1 cup butterscotch chips, 1/2 cup peanut butter and 2 cups chow mein noodles, set about 15 minutes; Spend with Pennies (15) uses 2 cups chocolate chips, 1 1/2 cups butterscotch chips, 5 cups noodles, optional coconut, set in the fridge 10 minutes or more. Ours (225 g chocolate, 1/2 cup butterscotch, 2 cups coconut, 1 cup noodles, 30 minute chill) is the same melt, fold, drop and chill method.
+ok  Binder to dry mix is about 0.7 to 0.75 by volume in the sources (1 1/2 cups melted chips to 2 cups noodles, 3 1/2 to 5); ours is about 0.6 (1 3/4 cups melted to 3 cups coconut and noodles), a little lean but coconut is lighter, so it still binds. Gluten-free tag holds with rice noodles.
+
+# coconut-ice-cream-dairy-free
+src The Endless Meal | https://www.theendlessmeal.com/vanilla-coconut-ice-cream/
+src The Little Epicurean | https://www.thelittleepicurean.com/coconut-ice-cream/
+ok  The Little Epicurean (6 servings) uses two 400 ml cans full-fat coconut milk, about 2/3 cup total sweetener, 2 tsp vanilla, churn then freeze at least 2 hours; The Endless Meal uses three cans, 1 cup sugar, 2 tbsp vanilla, chills at least 4 hours then churns. Ours (two cans, 2 tsp vanilla, toasted coconut) agrees.
+fix Maple syrup or sugar 1/2 cup -> 2/3 cup: both sources sweeten two cans with about 2/3 cup (Endless Meal 1 cup for three cans); less sugar also freezes harder and icier
+
+# coconut-layer-cake
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/coconut-cake.html/comment-page-2
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/coconut-cake/comment-page-32/
+ok  Once Upon a Chef (two 23 cm layers) uses 2 cups flour, 2 tsp baking powder, 3/4 cup butter, 1 1/2 cups sugar, 3/4 cup coconut milk, 175°C for 25 to 30 minutes; Sally (12 servings, three 20 cm pans) uses 2 1/2 cups flour, 2 tsp baking powder plus soda, 3/4 cup butter, 1 2/3 cups sugar, 1 cup coconut milk, 175°C for 21 to 24 minutes. Ours (2 1/2 cups flour, 2 1/2 tsp baking powder, 1 cup butter, 1 3/4 cups sugar, 4 eggs, 1 cup coconut milk, two pans, 30 minutes) agrees.
+ok  Frosting: 340 g to 225 g cream cheese, 1/2 to 1 cup butter and 4 to 5 cups icing sugar in the sources; ours 225 g, 1/2 cup and 4 cups agrees, with 2 cups coconut pressed on.
+
+# coconut-macaroons
+src Food Network (Ina Garten) | https://www.foodnetwork.com/recipes/ina-garten/coconut-macaroons-recipe4-1916076
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/coconut-macaroons.html
+ok  Ina Garten (20 to 22) uses 400 g sweetened coconut, one 14 oz can condensed milk, 2 egg whites, 1 tsp vanilla, 165°C for 25 to 30 minutes; Once Upon a Chef (26) uses 400 g coconut, 3/4 cup plus 2 tbsp condensed milk, 2 whites, 165°C for 23 to 25 minutes, with 115 g chocolate for dipping. Ours (4 cups coconut, one can, 2 whites, 1 tsp vanilla, 160°C 22 minutes, 100 g chocolate) agrees.
+ok  The whites are baked until golden on the edges, so no raw egg is left; dipping the cooled bottoms in melted chocolate matches Once Upon a Chef.
+
+# coconut-panna-cotta
+src George Eats | https://georgeats.com/wprm_print/coconut-panna-cotta-with-agar-agar
+src Veganuary | https://veganuary.com/recipes/coconut-panna-cotta/
+ok  George Eats (8 servings) uses 750 ml coconut cream and milk, 50 to 65 g sugar, 1.5 to 2.5 g agar powder, boiled 1 to 2 minutes, sets 2 to 4 hours; Veganuary (5 servings) uses 800 ml coconut milk and cream, 100 g sugar, 2 tsp agar powder, boiled about 1 minute, sets 4 hours or more. Ours (two 400 ml cans, 1/3 cup maple, 1 1/2 tsp agar powder, simmer 2 minutes, 3 hours) agrees.
+ok  Agar needs a full boil to set, which ours does; topping with mango or passion fruit and toasted coconut matches the Veganuary fruit topping idea.

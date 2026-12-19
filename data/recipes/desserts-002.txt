@@ -504,8 +504,9 @@ Sugar | 3 tbsp | P
 Whipping cream (35%) | 1 cup | D
 Vanilla extract | 1 tsp | P
 Salt | pinch | S
-- Melt | 3 | Melt the chocolate and butter, cool slightly and whisk in the yolks and vanilla.
-- Whip | 5 | Whip the cream to soft peaks. In another bowl, whip the whites with the salt to soft peaks, then add the sugar and whip to glossy stiff peaks.
+- Melt | 3 | Melt the chocolate and butter and let cool slightly.
+- Cook the yolks | 5 | In a heatproof bowl over barely simmering water, whisk the yolks, half the sugar and 1/4 cup of the cream until thick and 74°C (165°F). Whisk into the chocolate with the vanilla and cool to room temperature.
+- Whip | 5 | Whip the remaining 3/4 cup cream to soft peaks. In a clean heatproof bowl over barely simmering water, whisk the whites, salt and remaining sugar until the sugar dissolves and they reach 74°C (165°F), then whip off the heat to glossy stiff peaks.
 - Fold | | Fold the cream into the chocolate, then the whites in two additions, until no streaks remain.
 - Chill | 240 | Spoon into glasses and chill until set.
 
@@ -687,7 +688,7 @@ Hot fudge sauce | 1/2 cup | P
 
 # coconut-ice-cream-dairy-free | 6 | Easy
 Full-fat coconut milk (400 ml cans) | 2 | P
-Maple syrup or sugar | 1/2 cup | P
+Maple syrup or sugar | 2/3 cup | P
 Vanilla extract | 2 tsp | P
 Toasted coconut flakes | 1/2 cup | P
 Salt | pinch | S

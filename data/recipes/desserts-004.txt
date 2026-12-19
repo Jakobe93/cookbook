@@ -669,14 +669,14 @@ Salt | 1/4 tsp | S
 Zucchini, finely grated | 1 1/2 cup | V
 Vegetable oil | 1/2 cup | S
 Sugar | 1 cup | P
-Egg | 1 | D
+Eggs | 2 | D
 Vanilla extract | 2 tsp | P
 All-purpose flour | 1 cup | P
 Cocoa powder | 1/2 cup | P
 Baking soda | 1/2 tsp | P
 Chocolate chips | 1 cup | P
 Salt | 1/2 tsp | S
-- Mix | | Heat the oven to 175°C (350°F) and line a 20 cm square pan. Whisk the oil, sugar, egg and vanilla, then stir in the zucchini (don't squeeze it). Fold in the flour, cocoa, baking soda and salt, then half the chips.
+- Mix | | Heat the oven to 175°C (350°F) and line a 20 cm square pan. Whisk the oil, sugar, eggs and vanilla, then stir in the zucchini (don't squeeze it). Fold in the flour, cocoa, baking soda and salt, then half the chips.
 - Bake | 30 | Spread in the pan, top with the rest of the chips and bake until a toothpick comes out with moist crumbs.
 - Cool | 60 | Cool completely before cutting.
 
@@ -827,7 +827,7 @@ Fresh orange juice | 3/4 cup | V
 Icing sugar | 2 tbsp | P
 Salt | 1/2 tsp | S
 - Batter | | Heat the oven to 175°C (350°F) and line a 23 cm round pan. Rub the zests into the sugar until fragrant, whisk in the eggs until pale, then the olive oil and orange juice. Fold in the flour, baking powder and salt.
-- Bake | 40 | Bake until golden and a skewer comes out clean.
+- Bake | 45 | Bake until golden and a skewer comes out clean.
 - Serve | | Cool and dust with icing sugar. Lovely with berries.
 
 # basque-burnt-cheesecake | 10 | Easy

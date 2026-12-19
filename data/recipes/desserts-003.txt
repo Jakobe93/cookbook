@@ -214,7 +214,7 @@ Salt | pinch | S
 # chocolate-peanut-butter-truffles | 24 | Easy
 Smooth peanut butter | 1 cup | P
 Butter, softened | 2 tbsp | D
-Icing sugar | 1 1/4 cup | P
+Icing sugar | 2 cup | P
 Vanilla extract | 1 tsp | P
 Semi-sweet chocolate | 225 g | P
 Coconut oil | 1 tsp | P
@@ -308,7 +308,7 @@ Chow mein noodles (crispy, gluten-free rice noodles) | 1 cup | P
 - Set | 30 | Drop little haystacks onto parchment and chill until set.
 
 # chocolate-covered-pretzels | 30 | Easy
-Mini pretzel twists | 30 | P
+Mini pretzel twists | 60 | P
 Semi-sweet or white chocolate | 225 g | P
 Coconut oil | 1 tsp | P
 Sprinkles or flaky salt | 2 tbsp | P
@@ -427,7 +427,7 @@ Dark chocolate | 115 g | P
 Whipping cream (35%) | 1/2 cup | D
 Salt | 1/2 tsp | S
 - Dough | 3 | Boil the water, butter, sugar and salt. Stir in the flour all at once and cook, stirring, until it forms a ball. Cool 5 minutes, then beat in the egg and vanilla.
-- Pipe | | Spoon into a piping bag with a large star tip. Heat the oil to 185°C (365°F).
+- Pipe | | Spoon into a piping bag with a large star tip. Heat the oil to 175°C (350°F).
 - Fry | 10 | Pipe 12 cm lengths into the oil, snipping with scissors, and fry until deep golden. Drain and roll in cinnamon sugar.
 - Sauce | 2 | Heat the cream, pour over the chopped chocolate and stir smooth. Serve for dipping.
 
@@ -512,7 +512,7 @@ Vanilla extract | 2 tsp | P
 Semi-sweet chocolate | 115 g | P
 Whipping cream (35%) | 1/2 cup | D
 Salt | 1/4 tsp | S
-- Pastry cream | 8 | Whisk the yolks, sugar and cornstarch, whisk in the hot milk and cook until thick. Stir in the vanilla, press plastic onto it and chill.
+- Pastry cream | 8 | Whisk the yolks, sugar and cornstarch, whisk in the hot milk and cook, whisking, until thick, bubbling and at least 74°C (165°F). Stir in the vanilla, press plastic onto it and chill.
 - Choux | 3 | Boil the water, butter and salt, add the flour and stir to a ball. Cool slightly and beat in the eggs one at a time.
 - Bake | 30 | Pipe 12 cm logs onto lined pans and bake at 200°C (400°F) until deep golden and dry. Cool.
 - Fill | | Poke holes in the ends and pipe in the pastry cream.

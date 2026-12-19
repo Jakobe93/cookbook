@@ -688,7 +688,7 @@ Salt | 1/4 tsp | S
 - Brownie | 3 | Heat the oven to 175°C (350°F) and line a 20 cm square pan. Melt the butter and chocolate, whisk in the sugar, eggs and vanilla, then fold in the flour and salt.
 - Cheesecake | | Beat the cream cheese, sugar and egg until smooth.
 - Swirl | | Spread most of the brownie batter in the pan, dollop the cheesecake over, top with spoonfuls of the remaining batter and swirl with a knife.
-- Bake | 35 | Bake until the cheesecake is set and a toothpick shows moist crumbs. Cool, then chill before cutting.
+- Bake | 45 | Bake until the edges are puffed, the cheesecake is set and a toothpick shows moist crumbs. Cool, then chill at least 3 hours before cutting.
 
 # puffed-wheat-squares | 16 | Easy
 Puffed wheat cereal | 8 cup | P
@@ -754,7 +754,7 @@ Eggs | 4 | D
 Vegetable oil | 1 cup | S
 Brown sugar | 1 cup | P
 White sugar | 1/2 cup | P
-Carrots, finely grated | 3 cup | V
+Carrots, finely grated | 2 cup | V
 Crushed pineapple, drained | 1/2 cup | P
 Walnuts, chopped | 1 cup | P
 Cream cheese, softened | 340 g | D
