@@ -156,7 +156,7 @@ src Get Cracking | https://www.getcracking.ca/breakfast-poutine
 src The Redhead Baker | https://www.theredheadbaker.com/breakfast-poutine/
 ok  Get Cracking: 2 1/2 cups julienned skin-on russets fried at 190°C (375°F) and tossed with garlic, chili, mustard and onion powder, 1 cup each bacon and grated cheddar, 4 poached eggs and a maple hollandaise of 1/4 cup butter, 2 eggs and 1 tbsp each maple syrup and lemon juice whisked about 6 minutes over low heat; it says 4 servings but plates it on two plates with two eggs each, so we call it 2 hearty servings
 ok  The Redhead Baker builds the same stack on hash browns with sausage, 1 cup cheddar, fried eggs and a classic hollandaise poured over the eggs, which backs up the cheese amount and the finish
-fix Neither source says how long to poach the eggs or how hot the hollandaise gets; we poach until the yolks are set and cook the sauce to 74°C (165°F), Health Canada's temperature for egg dishes
+ok  Get Cracking whisks the hollandaise gently about 6 minutes until thickened and it coats the back of a spoon, and tops the plates with poached eggs (it gives no poaching time); ours matches, poaching about 3 minutes for set whites and runny yolks
 
 # toad-in-the-hole
 src RecipeTin Eats | https://www.recipetineats.com/toad-in-the-hole/

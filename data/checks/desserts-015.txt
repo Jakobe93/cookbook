@@ -327,7 +327,7 @@ ok  Full of Plants uses 340 g tofu with only 127 g dark chocolate, 3 tbsp powder
 # avocado-lime-ice-pops
 src Crazy for Crust | https://www.crazyforcrust.com/wprm_print/avocado-popsicles-recipe
 src Apricot Lane Farms | https://www.apricotlanefarms.com/recipe/avocado-and-bearss-lime-popsicles/
-ok  Base is Crazy for Crust: 1 cup water, 1/2 cup sugar, 1 medium avocado, 1/4 cup lime juice, 1 tsp vanilla, blended and frozen at least 4 hours; makes 6 pops. Its tip of serving in tequila is left out (no alcohol)
+ok  Base is Crazy for Crust: 1 cup water, 1/2 cup sugar, 1 medium avocado, 1/4 cup lime juice, 1 tsp vanilla, blended and frozen at least 4 hours; makes 6 pops. Its serving tip (serve in a glass of tequila for a boozy treat) is kept, with a sparkling lime water swap listed
 ok  Apricot Lane Farms is a different, richer version (2 avocados, 1 cup coconut milk, dates and honey for 7 pops, frozen 12 hours), so it was only used to confirm the avocado-to-lime balance and that avocado pops are frozen until fully solid; amounts follow Crazy for Crust. Unsure whether 1 avocado is enough for 6 pops; use a large one
 
 # coconut-flour-chocolate-chip-cookies

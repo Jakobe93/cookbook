@@ -128,7 +128,7 @@ src Little Sugar Snaps | https://www.littlesugarsnaps.com/banbury-cakes/
 src Downton Abbey Cooks | https://downtonabbeycooks.com/banbury-cakes/
 ok  Base is Little Sugar Snaps: 180 g currants, 60 g peel, 30 g brown sugar, 1 tsp nutmeg, 1/2 tsp mixed spice, 30 g melted butter, egg-white and caster-sugar glaze, 200°C (400°F), about 20 minutes, makes 8. It uses homemade quick puff pastry; I used store-bought puff pastry, as Downton Abbey Cooks does
 ok  Downton Abbey Cooks uses 1 cup currants, 1/2 cup peel, 1/2 cup brown sugar, 1/4 cup butter, 232°C (450°F) for 10-15 minutes. I took a middle of the sugar and butter amounts and kept 200°C so the pastry cooks through
-fix Both sources put 15 ml rum or 1 tbsp port/sherry/rum in the filling; I used orange juice instead (alcohol-free). Eight 12 cm circles from a 400 g package is my estimate; I was unsure whether one package gives exactly eight
+ok  Both sources put 15 ml rum or 1 tbsp port/sherry/rum in the filling; ours uses 1 tbsp rum, with an orange juice swap listed. Eight 12 cm circles from a 400 g package is my estimate; I was unsure whether one package gives exactly eight
 
 # jam-roly-poly
 src National Trust | https://nationaltrust.org.uk/discover/food/recipes/cakes-bakes-desserts/jam-roly-poly

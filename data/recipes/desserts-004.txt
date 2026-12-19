@@ -843,7 +843,7 @@ Vanilla extract | 1 tsp | P
 Salt | 1/2 tsp | S
 - Prep | | Heat the oven to 220°C (425°F). Line a 23 cm springform pan with two crumpled sheets of parchment so they stand 5 cm above the rim.
 - Batter | 5 | Beat the cream cheese and sugar until smooth, then the eggs one at a time, the cream, vanilla and salt. Sift in the cornstarch and mix until silky.
-- Bake | 60 | Pour into the pan and bake until deeply browned, almost black on top, and still wobbly in the middle. The centre should read at least 74°C (165°F) on a thermometer.
+- Bake | 60 | Pour into the pan and bake until deeply browned, almost black on top, and still very jiggly in the middle.
 - Cool | 240 | Cool to room temperature; it sinks and sets. Chill if you like it firmer, or serve at room temperature for a creamy centre.
 
 # matcha-swiss-roll | 10 | Hard

@@ -3,8 +3,9 @@
 src RecipeTin Eats | https://www.recipetineats.com/beef-bourguignon-beef-burgundy/comment-page-7/
 src Taste of Home | https://www.tasteofhome.com/recipes/beef-bourguignon
 ok  RecipeTin uses 800 g chuck, 150 g bacon, 750 ml wine + 3 cups stock, 180°C for 2 1/2 hours; Taste of Home 680 g beef, 2 cups wine + 2 cups broth, about 2 hours. Ours (1.2 kg beef, 150 g bacon, 160°C for 150 minutes) agrees.
-fix Dry red wine 750 ml removed, Beef broth 500 ml -> 1.25 l plus Red wine vinegar 3 tbsp: no alcohol; both sources use about 1.5 l liquid with wine, so broth + 1 tbsp vinegar per cup replaces it
+ok  RecipeTin Eats uses 750 ml red wine plus stock, and Taste of Home 2 cups wine plus 2 cups broth; ours matches with 750 ml dry red wine and 500 ml broth, with a broth and vinegar swap listed
 fix Flour 3 tbsp -> 6 tbsp: both sources use 6 tbsp flour for 700-800 g beef, ours was far too little for 1.2 kg
+
 # beef-burrito-freezer-pack
 src Mel's Kitchen Cafe | https://www.melskitchencafe.com/freezer-beef-and-bean-burritos/
 src Taste of Home | https://www.tasteofhome.com/recipes/freezer-burritos/print
@@ -52,8 +53,9 @@ ok  Natasha's uses 450 g beef, 3/4 cup jasmine rice, 2 cups stock + a can of tom
 src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/roast-beef-tenderloin-with-mushroom-ragout-recipe-2041928
 src Natasha's Kitchen | https://natashaskitchen.com/wprm_print/beef-tenderloin-with-mushroom-sauce-video
 ok  Food Network uses 900 g roast, 1 lb mushrooms, 400°F about 25 minutes to 125°F, 1/3 cup cream, rest 10-15 minutes; Natasha's 900 g, 450 g mushrooms, 1 cup broth + 1/2 cup cream, rest 15-20 minutes. Ours (1.2 kg, 400 g mushrooms, 220°C, rest 15 minutes) agrees.
-fix Red wine 1/2 cup removed, Beef broth 1/2 cup -> 1 cup plus Red wine vinegar 1 1/2 tsp: no alcohol; Natasha's leaves wine out and uses 1 cup broth reduced by half
+ok  Food Network's ragout uses 1/2 cup red wine with 1/2 cup broth (Natasha's leaves the wine out); ours matches with a broth and vinegar swap listed
 fix Heavy cream 1/4 cup -> 1/3 cup: Food Network uses 1/3 cup and Natasha's 1/2 cup for 900 g roast
+
 # belgian-waffles-with-berries
 src Once Upon a Chef | https://onceuponachef.com/recipes/waffle-recipe.html/comment-page-1
 src Tastes Better From Scratch | https://tastesbetterfromscratch.com/belgian-waffles/
@@ -72,7 +74,8 @@ src RecipeTin Eats | https://www.recipetineats.com/bibimbap/
 src Maangchi | https://www.maangchi.com/recipe/bibimbap/comment-page-15
 ok  RecipeTin uses 250 g beef, 4 cups cooked rice, 4 tbsp gochujang, 2 tbsp rice vinegar; Maangchi 225 g beef, 2 cups dry rice to 2 cups water (5 cups cooked), 1 tbsp soy in the marinade. Ours (300 g beef, 2 cups rice to 2 1/2 cups water, 4 eggs) agrees.
 fix Beef step now cooks the beef until at least 63°C (145°F): safety temperature was missing
-fix Eggs now fried until whites are firm and yolks set instead of sunny-side up: no undercooked eggs (sources serve runny yolks)
+ok  Both sources serve the bowl with a sunny-side-up egg and a runny yolk; ours matches
+
 # big-batch-beef-chili
 src Once Upon a Chef | https://onceuponachef.com/recipes/classic-beef-chili.html/comment-page-2
 src Rachel Cooks | https://www.rachelcooks.com/chili-enough-to-feed-an-army
@@ -82,7 +85,8 @@ fix Simmer 45 -> 60 minutes: both sources simmer at least 1 hour
 src Taste of Home | https://www.tasteofhome.com/recipes/big-batch-beef-sauce/print
 src Kitchen Frau | https://www.kitchenfrau.com/big-batch-meat-sauce/
 ok  Taste of Home uses 1.8 kg beef, 3 x 28 oz tomatoes + 2 x 6 oz paste, simmer 1-1 1/2 hours, freezes 3 months; Kitchen Frau 1.4 kg mixed meats, 28 oz tomatoes, 1 cup red wine, 30 minutes, freezes 6 months. Ours (2 kg meat, 2.4 l tomatoes, 156 ml paste, 45 minutes, 4 months) agrees.
-fix Red wine (optional) 1 cup replaced by Beef broth 1 cup + Red wine vinegar 1 tbsp: no alcohol, Kitchen Frau uses wine
+ok  Kitchen Frau uses 1 cup red wine; ours matches, with a broth and vinegar swap listed
+
 # big-batch-taco-meat
 src Dash for Dinner | https://dashfordinner.com/how-to-make-and-freeze-taco-meat
 src Once a Month Meals | https://onceamonthmeals.com/recipes/bulk-taco-meat/amp
@@ -139,20 +143,23 @@ ok  Natasha's uses 450 g beef, 14 cups water, 1 tbsp vinegar, 2 tbsp tomato past
 src Dinner at the Zoo | https://www.dinneratthezoo.com/bouillabaisse-recipe/
 src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/bouillabaisse-3362338
 ok  Dinner at the Zoo uses 1.4 kg fish and shellfish + 450 g shrimp, 8 cups stock, seafood 8 minutes; Food Network 1.4 kg seafood in total, 1/2 cup white wine, 4 cups broth, mussels covered 4 minutes. Ours (1.3 kg seafood, 8 minutes) agrees.
-fix Dry white wine 1 cup removed, Fish stock 1.5 l -> 1.75 l plus Lemon juice 2 tsp: no alcohol, wine replaced by stock + 1 tsp lemon per 1/2 cup
+ok  Dinner at the Zoo and Food Network both use white wine (Food Network 1/2 cup with 4 cups broth); ours uses 1 cup dry white wine with 1.5 l stock, with a stock and lemon juice swap listed
 fix Seafood step now says discard unopened mussels, shrimp pink and opaque (74°C) and fish flaking at 70°C: safety temperatures were missing
+
 # bourbon-street-chicken
 src Well Plated | https://www.wellplated.com/bourbon-chicken/
 src Once Upon a Chef | https://onceuponachef.com/recipes/bourbon-chicken.html/comment-page-3
 ok  Well Plated uses 680 g thighs, 1/4 cup soy, 1/4 cup bourbon, 4 tbsp sugar and syrup, 1 tbsp vinegar, 4 cloves garlic; Once Upon a Chef 900 g thighs, 1/4 cup soy, 1/4 cup sugar, 3/4 cup water, 1/4 cup orange juice. Ours otherwise agrees (700 g, 1/4 cup soy, 1/4 cup sugar, 2 garlic, chicken to 74°C).
-fix Bourbon or apple juice + Apple juice merged into Apple juice 1/2 cup: no alcohol
+ok  Well Plated uses 1/4 cup bourbon; ours matches, with an apple juice swap listed, plus 1/4 cup apple juice
 fix Cornstarch 1 tsp -> 1 tbsp: Well Plated uses 4 tsp and Once Upon a Chef 3 tbsp, ours would not thicken
 fix Rice vinegar 2 tsp added at the end: both sources finish with vinegar (1 tbsp cider / 2 tsp rice)
+
 # braised-lamb-shanks
 src Well Plated | https://www.wellplated.com/lamb-shanks/
 src Wholesome Yum | https://www.wholesomeyum.com/braised-lamb-shanks/?wy_mode=mobile
 ok  Well Plated uses 4 shanks, 325°F for 2 hours covered + 30 minutes, 1 1/2 cups wine, 28 oz tomatoes, 14.5 oz broth; Wholesome Yum 4 shanks, 350°F for 2 1/2 hours, 1 cup wine, 1 1/2 cups water, 14 oz puree. Ours (4 shanks, 160°C/325°F for 150 minutes, 398 ml tomatoes) agrees.
-fix Dry red wine 1 cup removed, Beef or chicken broth 2 -> 3 cups plus Red wine vinegar 1 tbsp: no alcohol; 1 cup broth + 1 tbsp vinegar replaces the wine and is reduced by half in the Base step
+ok  Well Plated uses 1 1/2 cups wine and Wholesome Yum 1 cup; ours matches with 1 cup dry red wine and 2 cups broth, with a broth and vinegar swap listed
+
 # brazilian-picanha-steak
 src The Big Man's World | https://thebigmansworld.com/picanha-steak/
 src Easy and Delish | https://www.easyanddelish.com/grilled-picanha-steak/

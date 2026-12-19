@@ -656,7 +656,7 @@ Salt | taste | S
 - Rice | 20 | Cook the rice with 2 1/2 cups water, covered, on low until tender.
 - Beef | 4 | Marinate the beef in 2 tbsp tamari, sugar, 1 tsp sesame oil and 1 garlic clove, then sear in a hot pan until cooked through (at least 63°C (145°F)). 4 minutes works; 1 hour or more in the fridge (up to a day) gives the best flavour.
 - Vegetables | 12 | Blanch the spinach and sprouts and season each with sesame oil, salt and garlic. Quickly sauté the carrot and zucchini matchsticks and sliced mushrooms separately with a little oil and salt.
-- Eggs and sauce | 3 | Fry the eggs until the whites are firm and the yolks are set. Mix the gochujang with the vinegar, 1 tsp sesame oil and a little water.
+- Eggs and sauce | 3 | Mix the gochujang with the vinegar, 1 tsp sesame oil and a little water. Fry the eggs sunny-side up until the whites are set and the yolks are still runny. For young kids, pregnancy or older adults, cook until the yolk is firm.
 - Bowls | | Top rice with each vegetable in its own section, the beef and an egg. Add sauce and sesame seeds and mix everything together to eat.
 
 # ceviche-tostadas | 4 | Easy
@@ -703,8 +703,8 @@ Carrots | 3 | V
 Garlic | 4 cloves | V
 Tomato paste | 2 tbsp | P
 All-purpose flour | 6 tbsp | P
-Beef broth | 1.25 l | P
-Red wine vinegar | 3 tbsp | P
+Dry red wine (or beef broth + 3 tbsp red wine vinegar) | 750 ml | P
+Beef broth | 500 ml | P
 Fresh thyme | 4 | V
 Bay leaves | 2 | P
 Pearl onions, peeled | 250 g | V
@@ -715,7 +715,7 @@ Salt and pepper | taste | S
 - Bacon | 8 | Cook the chopped bacon in a Dutch oven until crisp. Set aside.
 - Brown | 15 | Pat the beef dry, season and brown well in batches in the bacon fat and 1 tbsp oil.
 - Base | 8 | Cook the sliced onion and carrots, then the garlic and tomato paste. Sprinkle in the flour.
-- Braise | 150 | Add the broth, vinegar, herbs, beef and bacon. Cover and braise at 160°C (325°F) until the beef is very tender.
+- Braise | 150 | Add the wine, broth, herbs, beef and bacon. Cover and braise at 160°C (325°F) until the beef is very tender.
 - Garnish | 12 | Brown the pearl onions and mushrooms in the rest of the oil and stir in. Season and top with parsley. Serve with mashed potatoes or crusty bread.
 
 # chicken-kyiv | 4 | Hard
@@ -793,15 +793,15 @@ Diced tomatoes (796 ml can) | 1 | P
 Saffron threads | 1/2 tsp | P
 Orange | 1 | V
 Fresh thyme | 3 | V
-Fish or seafood stock | 1.75 l | P
-Lemon juice | 2 tsp | V
+Dry white wine (or fish stock + 2 tsp lemon juice) | 1 cup | P
+Fish or seafood stock | 1.5 l | P
 Gluten-free baguette slices | 12 | B
 Mayonnaise | 1/2 cup | P
 Smoked paprika | 1/2 tsp | P
 Olive oil | 1/4 cup | S
 Salt | taste | S
 - Base | 12 | Cook the onion, fennel, leek and 3 garlic cloves in the oil until soft. Add the tomatoes, saffron, a strip of orange zest and thyme.
-- Broth | 20 | Add the stock and lemon juice and simmer.
+- Broth | 20 | Add the wine and stock and simmer.
 - Seafood | 8 | Add the fish in chunks, then the shrimp and mussels. Cover and simmer gently until the mussels open (throw away any that stay closed), the shrimp are pink and opaque (74°C (165°F)) and the fish flakes easily (70°C (145°F)).
 - Rouille | | Mix the mayonnaise with the last 2 garlic cloves, grated, the paprika and a few saffron threads soaked in a spoonful of broth.
 - Serve | | Toast the baguette slices, spread with rouille and float in the bowls of soup.

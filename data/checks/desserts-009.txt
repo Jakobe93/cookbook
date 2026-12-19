@@ -207,7 +207,7 @@ src The Kitchen Magpie | https://www.thekitchenmagpie.com/wprm_print/black-fores
 src Spend With Pennies | https://www.spendwithpennies.com/black-forest-chocolate-trifle/
 ok  Layers and mousse follow The Kitchen Magpie (a boxed chocolate cake mix, one can of cherry pie filling in thirds; mousse of 8 oz chocolate, about 1/3 cup cream, 2 yolks and 1 1/2 cups whipped cream; 1 1/2 cups cream whipped with 1 tbsp sugar and 1/2 tsp vanilla; chilled overnight); Spend With Pennies layers a cake mix, 30 oz cherry filling, instant chocolate pudding and whipped topping and chills at least 4 hours
 ok  Spend With Pennies offers kirsch as an optional drizzle; left out, the trifle works without it
-fix The Kitchen Magpie cooks the yolk mousse base "until thickened"; we added cooking it to 74°C, Health Canada's temperature for egg dishes
+ok  The Kitchen Magpie cooks the yolk mousse base until thickened; ours matches
 
 # pumpkin-bread-pudding
 src King Arthur Baking | https://www.kingarthurbaking.com/recipes/pumpkin-bread-pudding-recipe

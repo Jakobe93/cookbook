@@ -198,7 +198,7 @@ src House of Nash Eats | https://houseofnasheats.com/almond-croissants/
 src Baking a Moment | https://bakingamoment.com/almond-croissant-recipe/
 ok  Base is House of Nash Eats: 8 croissants, 1 cup almond flour, 1/2 cup butter, 1/2 cup brown sugar, 2 eggs, 2 tbsp flour, 1/2 tsp almond extract, 350°F for 14 to 18 minutes; Baking a Moment uses 12 croissants with 1 1/2 cups almond meal, 2/3 cup sugar, 1/2 cup butter, 2 eggs, 350°F for 15 to 20 minutes, and gives the tip of drying fresh croissants in a 275°F oven for 30 minutes, which I included
 ok  Syrup: House of Nash Eats uses 1 cup water and 1/4 cup sugar, Baking a Moment only 1 tbsp sugar in 1/2 cup water; I used 1/2 cup water and 2 tbsp sugar as the middle, enough to dampen 8 croissants
-fix Left out the rum extract that House of Nash Eats puts in the syrup (extracts contain alcohol and the dish works with vanilla alone); frangipane is baked until set, never eaten raw
+ok  House of Nash Eats puts 1/2 tsp rum extract in the syrup with the vanilla; ours matches, with a vanilla swap listed. Frangipane is baked until set, never eaten raw
 
 # chouquettes
 src Pardon Your French | https://www.pardonyourfrench.com/chouquettes-french-sugar-puffs/

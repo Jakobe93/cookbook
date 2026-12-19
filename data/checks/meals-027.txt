@@ -4,7 +4,7 @@ src Food52 | https://food52.com/recipes/75424-bacalhau-a-bras-salt-cod-with-pota
 src Leite's Culinaria | https://leitesculinaria.com/print/bacalhau-a-bras-salt-cod-potatoes-eggs
 ok  Food52 is the base, for 4: 1 lb salt cod soaked overnight with the water changed at least twice; 1 large potato in matchsticks fried in 1 cup olive oil 7-10 minutes; 1/4 cup oil with 1 cup onion, 4 garlic and a bay leaf 5-7 minutes; cod 3-5 minutes; 8 eggs; parsley and 2 tbsp olives. I fry the potatoes in vegetable oil (cheaper, same result) and keep olive oil for the onions
 ok  Leite's Culinaria (serves 6: 1 lb cod, 1 1/2 lb potatoes fried in batches about 7 minutes, 8 eggs, parsley, olives) matches the cod-to-egg ratio and fry time; neither gives an oil temperature, so 175°C is my addition
-fix Both sources take the eggs off while soft and creamy; here they are cooked until fully set (74°C), as Health Canada advises for egg dishes
+ok  Both sources take the eggs off while soft and creamy (Food52: over very low heat about 3 minutes until soft and creamy); ours matches
 
 # one-pan-cod-with-chorizo-and-chickpeas
 src Supergolden Bakes | https://www.supergoldenbakes.com/one-pan-cod-with-chorizo-and-chickpeas/
@@ -180,7 +180,7 @@ fix Steak cooked to at least 63°C (145°F), Health Canada's minimum for whole c
 src Leite's Culinaria | https://leitesculinaria.com/282255/recipes-bifanas-portuguese-pork-sandwiches.html
 src Honest Cooking | https://honestcooking.com/bifanas-portuguese-pork-sandwiches-recipe/
 ok  Follows Leite's Culinaria for 4 (1 1/2 lb pork pounded under 3 mm; 6 garlic, 2 bay, 1 tbsp white wine vinegar, 1 tbsp sweet paprika, 2 tsp Diamond kosher salt (1 tsp table salt here); 1-1 1/2 hours in the fridge; 3 tbsp lard, about 1 minute per side; marinade reduced by a third in 4-6 minutes, pork simmered back in it; mustard and piri-piri)
-ok  Leite's uses 1 1/2 cups white wine and Honest Cooking 1/2 cup; we leave the wine out and use chicken broth with an extra tablespoon of vinegar, the swap a Leite's reader reports works well; Honest Cooking (1 1/2 lb pork for 4, 2 tbsp vinegar, 2 tbsp paprika, seared 1-2 minutes per side, marinade boiled 2-3 minutes) agrees on the method
+ok  Leite's uses 1 1/2 cups white wine and Honest Cooking 1/2 cup; ours uses 1 1/2 cups dry white wine with 1 tbsp vinegar, with a chicken broth and extra vinegar swap listed (the swap a Leite's reader reports works well); Honest Cooking (1 1/2 lb pork for 4, 2 tbsp vinegar, 2 tbsp paprika, seared 1-2 minutes per side, marinade boiled 2-3 minutes) agrees on the method
 fix Pork cooked to 71°C (160°F), Health Canada's temperature for pork, since neither source gives one
 
 # aji-de-gallina-peruvian-creamy-chili-chicken
@@ -229,7 +229,7 @@ src Broadsheet (José Pizarro) | https://broadsheet.com.au/national/food-and-dri
 src Spanish Sabores | https://spanishsabores.com/fried-calamari-sandwich-recipe/
 ok  Doubles José Pizarro's recipe for 2 (500 g squid rings in 120 g flour with 1 tsp pimentón, salt and pepper; oil at 190°C, fried about 3 minutes until golden; 1 baguette, aioli with garlic and lemon zest); its 240 g flour for the double batch is about 1 3/4 cups
 ok  Spanish Sabores (2 sandwiches) uses 1 lb squid rings, 1/4 cup flour with 1/2 tsp each paprika and pepper, about an inch of oil on medium-high, 1-2 minutes per side, with garlic alioli and lemon wedges, which matches; it soaks the squid in milk first, which we skip as Pizarro does
-fix Both sources make aioli with a raw egg; we use store-bought mayonnaise with the same garlic, lemon zest and juice so there is no raw egg, and fry the squid until opaque (74°C (165°F)), Health Canada's temperature for shellfish
+ok  Both sources make aioli with a raw egg yolk (Pizarro: 1 yolk, 1 garlic clove, lemon zest, 150 ml olive oil and 1 tsp vinegar for 2 sandwiches); ours doubles it and matches, with a pasteurized-egg note. The squid is fried until opaque (74°C (165°F)), Health Canada's temperature for shellfish
 
 # strapatsada-greek-scrambled-eggs-with-tomato-and-feta
 src The Mediterranean Dish | https://www.themediterraneandish.com/strapatsada-greek-tomato-feta-scrambled-eggs/
@@ -343,7 +343,7 @@ src Culinary Ginger | https://culinaryginger.com/bacon-egg-and-tomato-breakfast-
 src House & Home | https://houseandhome.com/recipe/bacon-egg-breakfast-tarts-recipe/
 ok  Culinary Ginger: 1 sheet puff pastry rolled to a 10-inch square and cut in 4, border scored and brushed with beaten egg, 5 minutes at 425°F, then 1 cup (100 g) Gruyère, 12 cherry tomatoes, 8 slices cooked bacon, 4 tsp chives and an egg in each
 ok  House & Home: 6 tarts from one sheet, 3/4 cup Cheddar or Gruyère with crème fraîche and 12 slices bacon, baked at 400°F about 15 minutes and topped with a separately fried egg; similar amounts per tart
-fix Culinary Ginger bakes about 10 minutes, until the whites are set and the yolks still jiggle; we bake 14 to 18 minutes, until the yolks are firm (74°C), as Health Canada advises, with foil if the pastry darkens
+ok  Culinary Ginger bakes about 10 minutes, until the whites are set and the yolks still jiggle; ours matches
 
 # hummus-and-egg-toast-with-za-atar
 src Two Peas & Their Pod | https://www.twopeasandtheirpod.com/wprm_print/hummus-avocado-and-egg-toasts

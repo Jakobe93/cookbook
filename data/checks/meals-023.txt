@@ -32,7 +32,7 @@ src My Korean Kitchen | https://mykoreankitchen.com/spicy-sweet-and-vinegary-noo
 src Takes Two Eggs | https://takestwoeggs.com/bibim-guksu-korean-spicy-cold-noodles/
 ok  My Korean Kitchen (per 2, doubled here): 180 g buckwheat or soba noodles boiled about 3 minutes and rinsed cold; 2 tbsp each gochujang and rice vinegar, 1 tbsp each soy, honey, brown sugar, sesame oil and sesame seeds; lettuce, 140 g red cabbage, cucumber, carrot and kimchi
 ok  Takes Two Eggs (per 2): 8 oz somyeon, 3 tbsp gochujang, 2 tsp gochugaru, 2 tbsp each soy, sesame oil and vinegar, 3 garlic cloves, 2 1/2 tbsp honey, with cucumber, kimchi and an egg; leftovers 3 days. We add its garlic and keep 2 days since the noodles soften
-fix Eggs are hard-boiled (12 minutes) instead of Takes Two Eggs' soft-boiled egg, since they are packed for lunch
+ok  Takes Two Eggs garnishes with a soft-boiled egg; ours is soft-boiled too (6 1/2 minutes)
 
 # tortellini-pasta-salad
 src Foodiecrush | https://www.foodiecrush.com/tortellini-pasta-salad/

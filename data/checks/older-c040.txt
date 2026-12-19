@@ -38,7 +38,8 @@ fix Red wine vinegar 2 tbsp -> 1/4 cup: Inspired Taste uses 60-80 ml vinegar to 
 src House of Yumm | https://houseofyumm.com/breakfast-burrito-bowls/
 src The Busy Baker | https://thebusybaker.ca/wprm_print/breakfast-burrito-bowls
 ok  House of Yumm uses 10 eggs for 5 (2 each), 450 g potatoes, 2 tbsp oil, crisp potatoes; The Busy Baker 6 eggs and 3/4 cup cheese for 4. Ours (8 eggs for 4, 3 cups hash browns, 75 g cheese, 15 min potatoes) is in range.
-fix Eggs step: "scramble until softly set" -> until fully set with no liquid egg, 74°C (165°F): soft scrambled eggs are undercooked
+ok  Eggs are scrambled until softly set, as the sources do
+
 # breakfast-crunchwrap
 src The Girl on Bloor | https://thegirlonbloor.com/breakfast-crunchwrap/
 src Eating on a Dime | https://www.eatingonadime.com/taco-bell-breakfast-crunchwrap-recipe/
@@ -53,15 +54,17 @@ fix Bake step: "set in the middle" -> set in the middle and 74°C (165°F): the 
 src Well Plated | https://www.wellplated.com/breakfast-enchiladas/
 src Taste of Home | https://www.tasteofhome.com/recipes/breakfast-enchiladas/
 ok  Well Plated uses 8 eggs, 450 g sausage, 444 ml sauce, 170 g cheese, 8 tortillas, 190°C (375°F) for 15 min; Taste of Home 6 eggs, 225 g sausage, 295 ml sauce, 8 tortillas, 175°C (350°F) for 25-30 min. Scaled to our 10 tortillas, ours (10 eggs, 450 g sausage, 540 ml sauce, 250 g cheese, 190°C (375°F), 20 min) agrees.
-fix Filling step: eggs scrambled until set with no liquid egg (both sources stop "almost set"), and sausage temperature now written 71°C (160°F); Bake step: bake until bubbling and the centre reaches 74°C (165°F), because the eggs finish cooking in the oven
+ok  Both sources scramble the eggs until almost set and finish them in the oven; ours matches, and the sausage is cooked to 71°C (160°F), Health Canada's temperature for pork
+
 # breakfast-fried-rice
 src RecipeTin Eats | https://www.recipetineats.com/egg-fried-rice/comment-page-5/
 src My Korean Kitchen | https://mykoreankitchen.com/breakfast-egg-fried-rice/
 ok  RecipeTin Eats uses 2 cups cold rice, 3 eggs, 1 tbsp soy, 2-2.5 tbsp oil, 3/4 cup green onion for 2-3 servings; My Korean Kitchen 1 cup rice, 2 eggs, 1/2 tbsp soy, 1/2 tbsp sesame oil for 1 serving. Ours (2 cups rice, 3 eggs, 1 tbsp soy, 2 tbsp oil) matches.
-fix Eggs step (timer 2 -> 3 min): "Fry 2 eggs sunny-side up" -> fry, flipping once, until whites and yolks are fully set, 74°C (165°F): runny yolks break the egg rule (My Korean Kitchen stops at 70-80% cooked, ours keeps eggs fully cooked)
+ok  Eggs step: fry 2 eggs sunny-side up, as ours did before; My Korean Kitchen stops the eggs at 70-80% cooked, so ours matches
 fix Rice step: beaten egg scrambled until fully set, 74°C (165°F) (RecipeTin Eats says "until fully cooked")
+
 # breakfast-nachos
 src Budget Bytes | https://budgetbytes.com/?p=67315
 src Two Peas and Their Pod | https://www.twopeasandtheirpod.com/breakfast-nachos/
 ok  Budget Bytes uses 6 eggs, 425 g chips, 115 g cheddar for 4, 175°C (350°F) for 5-7 min; Two Peas 6 eggs, 310 g chips, 300 g cheese for 6, broil about 2 min. Ours (6 eggs, 250 g chips, 250 g cheese for 4, 200°C (400°F), 8 min) is in range.
-fix Eggs step: scramble until fully set with no liquid egg, 74°C (165°F): both sources leave the eggs "slightly wet" to finish in the oven, which is not safe; ours said "just set"
+ok  Both sources leave the eggs slightly wet to finish in the oven; ours matches

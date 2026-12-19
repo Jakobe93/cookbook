@@ -89,14 +89,16 @@ fix Custard: thick and bubbling now also says at least 74°C (165°F): ours has 
 src Preppy Kitchen | https://preppykitchen.com/bananas-foster/
 src Taste Better From Scratch | https://tastesbetterfromscratch.com/bananas-foster/
 ok  Preppy Kitchen (serves 4) uses 1/2 cup butter, 3/4 cup brown sugar, 1/2 tsp cinnamon, 3 bananas, 4 minutes sauce then 4 minutes bananas; Taste Better 1 cup butter, 1 cup sugar, 3 bananas for 6 with 1-2 minutes for the bananas. Both finish with rum over vanilla ice cream.
-fix Rum (or rum extract) 1/4 cup removed and replaced with 1/4 cup apple juice plus 1 tsp vanilla extract: no alcohol allowed; Taste Better also gives an alcohol-free version with vanilla
-fix Flambé step -> "Finish": no flames; the juice and vanilla simmer 1 minute to a syrup
+ok  Preppy Kitchen uses 1/3 cup rum, added off the heat and flambéed about 30 seconds until the flames die out; ours matches, with an apple juice and vanilla swap listed
+ok  The flambé step is back (Preppy Kitchen and Taste Better From Scratch both flambé the rum), with an alcohol-free simmer listed
 fix Butter 1/4 -> 1/2 cup and brown sugar 1/2 -> 3/4 cup: Preppy Kitchen uses 1/2 cup butter and 3/4 cup sugar for 4 servings; ours made too little sauce for 4 bananas
+
 # basque-burnt-cheesecake
 src RecipeTin Eats | https://www.recipetineats.com/basque-cheesecake
 src Just One Cookbook | https://www.justonecookbook.com/basque-burnt-cheesecake/
 ok  RecipeTin Eats (20 cm pan, serves 12) uses 750 g cream cheese, 1 cup sugar, 1 1/4 cups cream, 4-5 eggs, 1/4 cup flour, 220°C for 45-65 min; Just One Cookbook (15 cm) 450 g cheese, 1/2 cup sugar, 1 cup cream, 3 eggs, 2 tbsp flour + 2 tsp cornstarch. Ours (900 g cheese for a 23 cm pan, 1 1/4 cups sugar, 1 1/2 cups cream, 5 eggs, 2 tbsp cornstarch, 220°C, 60 min) scales the same.
-fix Bake: centre should reach at least 74°C (165°F) and wobble rather than "very jiggly": the cake has 5 eggs and the egg rule says custard-type dishes reach 74°C; both sources only go by the jiggle
+ok  Both sources bake until deeply browned and very jiggly in the middle; ours matches
+
 # beavertail-style-fried-dough
 src Not Quite Nigella | https://www.notquitenigella.com/2016/03/04/beaver-tail-recipe/
 src Seasons and Suppers | https://www.seasonsandsuppers.ca/canadian-beavertails
@@ -148,8 +150,9 @@ ok  Slow Roasted Italian (18 donuts) uses 3 cups flour, 1/3 cup sugar, 4 tbsp bu
 # boston-cream-pie
 src Sally's Baking Addiction | https://sallysbakingaddiction.com/boston-cream-pie
 src Once Upon a Chef | https://www.onceuponachef.com/recipes/boston-cream-pie.html
-ok  Once Upon a Chef (serves 8) uses 1 3/4 cups milk, 4 yolks, 2/3 cup sugar, 1/4 cup cornstarch for the pastry cream, a 1 cup cake flour sponge at 350°F and a ganache of 1/2 cup cream to 4 oz chocolate; Sally's (10-12) 2 cups half-and-half, 6 yolks, 1/2 cup sugar, 1 1/2 cups flour sponge, same 1/2 cup cream to 4 oz chocolate glaze. Ours (1 1/2 cups milk, 4 yolks, 3 tbsp cornstarch, 1 1/2 cups flour sponge, 115 g chocolate to 1/2 cup cream) agrees. Their rum is not in ours.
+ok  Once Upon a Chef (serves 8) uses 1 3/4 cups milk, 4 yolks, 2/3 cup sugar, 1/4 cup cornstarch for the pastry cream, a 1 cup cake flour sponge at 350°F and a ganache of 1/2 cup cream to 4 oz chocolate; Sally's (10-12) 2 cups half-and-half, 6 yolks, 1/2 cup sugar, 1 1/2 cups flour sponge, same 1/2 cup cream to 4 oz chocolate glaze. Ours (1 1/2 cups milk, 4 yolks, 3 tbsp cornstarch, 1 1/2 cups flour sponge, 115 g chocolate to 1/2 cup cream) agrees. Once Upon a Chef stirs 1 tbsp rum into the pastry cream, and ours does too, with a vanilla swap listed; its rum soaking syrup is not in ours
 fix Pastry cream: after it bubbles, cook 1 more minute so the yolks reach at least 74°C (165°F): both sources cook a minute past bubbling, ours gave no safety temperature
+
 # bread-pudding
 src Once Upon a Chef | https://www.onceuponachef.com/recipes/bread-pudding.html
 src Sugar Spun Run | https://sugarspunrun.com/bread-pudding

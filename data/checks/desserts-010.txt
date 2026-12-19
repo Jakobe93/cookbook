@@ -252,7 +252,7 @@ fix  Syrup cut to 1 1/2 cups sugar to 2 cups water with a 10-minute simmer: Unic
 src Leite's Culinaria | https://leitesculinaria.com/7764/recipes-portuguese-rice-pudding-arroz-doce.html
 src Baked by Bree | https://bakedbree.com/portuguese-rice-pudding-arroz-doce
 ok  Follows Leite's Culinaria (3/4 cup rice simmered in 1 1/4 cups water, 3 1/2 cups milk added a ladle at a time with zest and cinnamon stick, 3 yolks tempered in, 4 to 6 tbsp sugar)
-fix  Cooked the yolks to 74°C, Health Canada's temperature for egg dishes, since neither source gives one. Sugar set at 1/2 cup: Leite's uses 4 to 6 tbsp and Baked by Bree 1 cup for 1 cup of rice (so about 3/4 cup for ours), so this is a middle. Baked by Bree uses 4 yolks and 1 cup rice with 4 cups milk and 1 1/2 cups water, similar proportions to ours. Left out Leite's optional cream and pistachios
+ok  Leite's Culinaria tempers the yolks into the hot rice and keeps cooking over low heat just a couple of minutes until thickened, with no temperature; ours matches. Sugar set at 1/2 cup: Leite's uses 4 to 6 tbsp and Baked by Bree 1 cup for 1 cup of rice (so about 3/4 cup for ours), so this is a middle. Baked by Bree uses 4 yolks and 1 cup rice with 4 cups milk and 1 1/2 cups water, similar proportions to ours. Left out Leite's optional cream and pistachios
 
 # pisang-goreng-indonesian-fried-bananas
 src Cinnamon Snail | https://cinnamonsnail.com/pisang-goreng/

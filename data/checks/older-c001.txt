@@ -43,12 +43,14 @@ ok  Canadian Turkey uses 1 lb turkey, 1/4 cup panko, 6 cups broth, 150 g noodles
 src White On Rice Couple | https://whiteonricecouple.com/baked-eggs-avocado/comment-page-1/
 src Tasty | https://tasty.co/recipe/baked-avocado-eggs
 ok  Both use one egg per avocado half; White On Rice bakes at 425°F (220°C) 15 to 30 minutes, Tasty at 400°F (200°C) 15 minutes. Ours 220°C matches.
-fix Bake: bake until whites AND yolks are fully set (15 to 20 min), timer 15 -> 20: sources allow runny yolks, which our egg rule does not
+ok  White On Rice Couple bakes 15 to 30 minutes until the eggs are cooked to your preference (they like runny yolks) and Tasty 15 minutes; ours matches
+
 # avocado-toast-with-jammy-eggs
 src Pete & Gerry's | https://peteandgerrys.com/egg-recipes/avocado-toast-jammy-eggs
 src Unpeeled Journal | https://unpeeledjournal.com/wprm_print/better-avocado-and-egg-toast
 ok  Both use 1/2 avocado per slice of toast (ours 1 avocado for 2 slices) with salt and pepper flakes; ours agrees.
-fix Eggs 6 1/2 min -> 10 min until yolks fully set: Pete & Gerry's boils 6 min and Unpeeled 7 min for jammy, but Unpeeled gives 9 to 11 min for hard-boiled; our rule allows no runny yolk
+ok  Eggs boil 6 1/2 minutes for jammy yolks: Pete & Gerry's boils 6 minutes and Unpeeled 7 minutes for jammy; ours matches
+
 # bacon-and-egg-breakfast-grilled-cheese
 src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/bacon-egg-and-maple-grilled-cheese-recipe-2111899
 src It Is a Keeper | https://www.itisakeeper.com/182459/bacon-egg-and-cheese-grilled-cheese/
@@ -84,7 +86,8 @@ ok  Sip and Feast: 1 1/2 lb tenderloin, 12 bacon, Dijon, garlic powder, 400°F; 
 src The Kitchn | https://www.thekitchn.com/bagel-breakfast-sandwich-recipe-23159059
 src The Recipe Critic | https://therecipecritic.com/wprm_print/202569
 ok  Both build bagel, bacon, egg and cheese (The Kitchn 2 bacon, 2 eggs, cream cheese per sandwich; Recipe Critic 2 eggs, 2 bacon, 1 cheese slice). Ours uses 1 egg and 2 bacon per bagel, in range.
-fix Eggs fried until whites and yolks fully set: The Kitchn leaves eggs "slightly wet", which our egg rule does not allow
+ok  The Kitchn cooks the eggs in butter until most are just set and the very center still looks slightly wet, about 30 seconds; ours matches
+
 # baingan-masala-eggplant-curry
 src Veg Recipes of India | https://www.vegrecipesofindia.com/baingan-masala-recipe
 src J Cooking Odyssey | https://www.jcookingodyssey.com/baingan-masala-curry-recipe/
@@ -93,8 +96,9 @@ ok  Veg Recipes of India (serves 4): 3 tbsp oil, 1/4 tsp turmeric, 1/2 tsp garam
 src Once Upon a Chef | https://onceuponachef.com/recipes/baja-fish-tacos.html/comment-page-1
 src Muy Bueno | https://muybuenoblog.com/beer-battered-fish-tacos/
 ok  Once Upon a Chef: 1 1/2 lb cod, 1 cup flour to 1 cup beer, oil at 350°F (175°C), 2 min a side; Muy Bueno: 2 lb cod, 1 cup flour, 1 cup beer plus egg, 350°F, 4 to 5 min. Ours fries at 180°C, fish to 70°C.
-fix Ingredient: "Cold beer or sparkling water" -> "Cold sparkling water" (both sources use beer; no alcohol rule), step text matches
+ok  Both sources use beer in the batter; ours uses 1 cup cold beer, with a sparkling water swap listed
 fix Batter flour 3/4 cup -> 1 cup (total flour 1 cup -> 1 1/4 cup, rest for dusting): both sources use 1 cup flour to 1 cup liquid; ours was thin
+
 # baked-bbq-drumsticks
 src Dinner, Then Dessert | https://dinnerthendessert.com/oven-bbq-baked-drumsticks/
 src The Cozy Cook | https://thecozycook.com/wprm_print/baked-bbq-chicken
@@ -149,7 +153,8 @@ fix Oats 3/4 cup -> 1 cup: both sources use 1 to 1 1/2 cups oats per 2 eggs and 
 src Spend With Pennies | https://www.spendwithpennies.com/bananas-foster-french-toast/
 src Jessica Gavin | https://www.jessicagavin.com/bananas-foster-french-toast/
 ok  Spend With Pennies: 2 eggs plus yolk, 2/3 cup milk, 2 bananas, 1/3 cup sugar; Jessica Gavin: 2 eggs plus 2 yolks, 1 cup milk, 3 bananas, 1/4 cup butter. Ours (4 eggs, 3/4 cup milk, 3 bananas, 1/4 cup butter, 1/3 cup sugar) agrees.
-fix Dark rum -> 2 tbsp orange juice, flambé/bubble-off step replaced: both sources use dark rum, our rules allow no alcohol
+ok  Both sources use dark rum (Spend With Pennies: 3 tbsp, flambéed until the alcohol cooks off); ours matches, with an orange juice swap listed
+
 # banh-mi-sandwiches
 src Hot Thai Kitchen | https://hot-thai-kitchen.com/banh-mi-sandwich-lemongrass-pork/print/7849/
 src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/lemongrass-pork-picnic-sandwich-12655310

@@ -10,7 +10,7 @@ ok  Keeps 3 days in the fridge (Downshiftology says 3 to 4), within Health Canad
 src The Mediterranean Dish | https://www.themediterraneandish.com/braised-leeks
 src Feasting at Home | https://www.feastingathome.com/braised-leeks/
 ok  Follows The Mediterranean Dish (3 medium leeks, 1/4 cup oil divided 3 tbsp and 1 tbsp, 1/2 tsp sugar, sear cut side down 5 to 6 minutes over medium with lemon slices, then covered on low about 15 minutes, sauce finished with lemon juice and chives); Feasting at Home also sears the leeks in oil and braises them in broth with fresh thyme until very tender
-ok  The Mediterranean Dish braises in 1/4 cup white wine plus 1/4 cup broth and says the wine can be replaced with more broth; we use 1/2 cup broth and no wine, which the dish does not need (Feasting at Home uses broth only)
+ok  The Mediterranean Dish braises in 1/4 cup white wine plus 1/4 cup broth and says the wine can be replaced with more broth; ours uses the same 1/4 cup white wine and 1/4 cup broth, with a broth swap listed (Feasting at Home uses broth only)
 ok  Keeps 4 days in the fridge (The Mediterranean Dish says 5, Feasting at Home 4), within Health Canada's 4-day limit for vegetables in oil. Leave out the feta to make it vegan
 
 # butter-glazed-turnips

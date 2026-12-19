@@ -51,7 +51,7 @@ Soy sauce | 1 tbsp | P
 Chili crisp | 1 tsp | P
 Sesame oil | 1/2 tsp | P
 Vegetable oil | 2 tbsp | S
-- Eggs | 3 | Fry 2 eggs in half the oil, flipping once, until the whites and yolks are fully set, 74°C (165°F), and set aside. Beat the third.
+- Eggs | 2 | Fry 2 eggs sunny-side up in half the oil and set aside. Beat the third. For young kids, pregnancy or older adults, cook until the yolk is firm.
 - Rice | 5 | Fry the garlic, peas and green onion whites in the rest of the oil, then the rice until hot. Push aside, scramble the beaten egg until fully set, 74°C (165°F), then toss together with the soy sauce and sesame oil.
 - Serve | | Top with the fried eggs, green onion tops and chili crisp.
 
@@ -276,10 +276,10 @@ Ground cinnamon | 1 tsp | P
 Bananas | 3 | V
 Butter | 1/4 cup | D
 Brown sugar | 1/3 cup | P
-Orange juice | 2 tbsp | P
+Dark rum (or 2 tbsp orange juice) | 3 tbsp | P
 Pecans, toasted | 1/4 cup | P
 - French toast | 10 | Whisk the eggs, milk, vanilla and half the cinnamon. Dip the bread and cook in half the butter until golden. Keep warm.
-- Sauce | 4 | Melt the rest of the butter with the sugar and remaining cinnamon until bubbling. Add the sliced bananas and cook until glossy. Add the orange juice and let it bubble for a minute until syrupy.
+- Sauce | 4 | Melt the rest of the butter with the sugar and remaining cinnamon until bubbling. Add the sliced bananas and cook until glossy. Take the pan off the heat, add the rum and carefully ignite it with a long match or grill lighter, swirling until the flames die out and the alcohol cooks off, keeping hair, sleeves and anything flammable well clear. For an alcohol-free version, add the orange juice instead and let it bubble for a minute until syrupy.
 - Serve | | Spoon the bananas and sauce over the French toast and top with pecans.
 
 # sausage-and-spinach-breakfast-strata | 8 | Easy
@@ -498,7 +498,7 @@ Pickled jalapeños | 2 tbsp | P
 Sour cream | 1/2 cup | D
 Salsa | 1/2 cup | P
 Butter | 1 tbsp | D
-- Eggs | 3 | Heat the oven to 200°C (400°F). Scramble the eggs in the butter until fully set with no liquid egg left, 74°C (165°F).
+- Eggs | 3 | Heat the oven to 200°C (400°F). Scramble the eggs in the butter until just set but still slightly wet; they finish in the oven. For young kids, pregnancy or older adults, cook until the eggs are fully set.
 - Layer | | Spread the chips on a sheet pan and top with beans, eggs and both cheeses.
 - Bake | 8 | Bake until the cheese melts.
 - Top | | Add the tomatoes, green onions, avocado, jalapeños, sour cream and salsa.

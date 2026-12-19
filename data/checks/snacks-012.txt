@@ -359,7 +359,7 @@ fix  Both sources just say the sausage is browned; I say to cook it until no pin
 src The Well Plated | https://www.wellplated.com/avocado-deviled-eggs/
 src The Recipe Critic | https://therecipecritic.com/avocado-deviled-eggs/
 ok  Amounts follow The Well Plated (6 eggs, 1 avocado, 1 tbsp lemon juice, 1/4 tsp salt, 1/8 tsp garlic powder, 1 tbsp Greek yogurt); The Recipe Critic uses 12 eggs, 2 avocados, 1 tbsp lime, 1/2 tsp salt and 1/4 tsp garlic powder, which is the same ratio per egg
-fix  Well Plated simmers the eggs 8 to 9 minutes; I use 10 minutes (the cover-off-the-heat 10 minutes a Recipe Critic reader suggests is similar) so the yolks are fully set. I left out the optional bacon
+ok  Well Plated simmers the eggs 8 to 9 minutes; ours matches. The optional bacon is left out
 
 # reuben-sliders
 src Spend With Pennies | https://www.spendwithpennies.com/reuben-sandwich-sliders/

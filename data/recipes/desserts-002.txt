@@ -174,6 +174,7 @@ Sugar | 1 cup | P
 Eggs | 2 | D
 Milk | 2/3 cup | D
 Vanilla extract | 3 tsp | P
+Rum (or 1 tsp more vanilla extract) | 1 tbsp | P
 Milk (cream) | 1 1/2 cup | D
 Egg yolks | 4 | D
 Sugar (cream) | 1/3 cup | P
@@ -181,7 +182,7 @@ Cornstarch | 3 tbsp | P
 Semi-sweet chocolate | 115 g | P
 Whipping cream (35%) | 1/2 cup | D
 Salt | 1/4 tsp | S
-- Pastry cream | 8 | Whisk the yolks, sugar and cornstarch. Heat the milk and whisk it in, then cook, whisking, until thick and bubbling, then cook 1 more minute so the yolks reach at least 74°C (165°F). Stir in 1 tsp vanilla. Press plastic on top and chill 2 hours.
+- Pastry cream | 8 | Whisk the yolks, sugar and cornstarch. Heat the milk and whisk it in, then cook, whisking, until thick and bubbling, then cook 1 more minute so the yolks reach at least 74°C (165°F). Stir in 1 tsp vanilla and the rum. Press plastic on top and chill 2 hours.
 - Cake | 30 | Heat the oven to 175°C (350°F). Beat the butter and sugar, then the eggs and remaining vanilla. Add the flour, baking powder and salt alternately with the milk. Bake in a lined 23 cm round pan until springy. Cool.
 - Assemble | | Split the cake into two layers and spread the pastry cream between them.
 - Glaze | 30 | Heat the cream, pour over the chopped chocolate and stir until glossy. Pour over the top, letting it drip down the sides, and chill until set.

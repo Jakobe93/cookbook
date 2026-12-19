@@ -449,7 +449,7 @@ lemon-herb-chicken-and-couscous-prep | Chicken and marinade: 1-4,11,12 | Couscou
 takeout-style-crispy-beef | Beef: 1,2,3,13 | Sauce: 4-10 | To serve: 11,12
 sesame-chicken | Chicken: 1,2,3,13 | Sesame sauce: 4-9 | To serve: 10,11,12
 cashew-chicken | Stir-fry: 1-8,14 | Sauce: 9-12 | To serve: 13
-bourbon-street-chicken | Chicken: 1,13 | Bourbon glaze: 2-10 | To serve: 11,12
+bourbon-street-chicken | Chicken: 1,14 | Bourbon glaze: 2-11 | To serve: 12,13
 chicago-deep-dish-pizza | Dough: 1-6,13,14 | Sauce: 9,10,11 | Fillings: 7,8,12
 detroit-style-pizza | Dough: 1,2,3,9,10 | Toppings: 4,5 | Sauce: 6,7,8
 mandarin-chicken | Chicken: 1,2,3,13 | Mandarin sauce: 4-10 | To serve: 11,12
@@ -550,7 +550,7 @@ pineapple-upside-down-cake | Topping: 1-4 | Cake: 5-12
 black-forest-cake | Cake: 1-8,15 | Cherry filling: 9,10 | Whipped cream: 11,12 | To decorate: 13,14
 tres-leches-cake | Sponge: 1-6,12 | Three-milk soak: 7,8 | Topping: 9,10,11
 angel-food-cake-with-berries | Cake: 1-6,9 | To serve: 7,8
-boston-cream-pie | Cake: 1-7,14 | Pastry cream: 8-11 | Chocolate glaze: 12,13
+boston-cream-pie | Cake: 1-8,15 | Pastry cream: 9-12 | Chocolate glaze: 13,14
 coffee-cake-with-streusel | Streusel: 1-4 | Cake: 5-13
 gingerbread-cake | Cake: 1-10,12 | To serve: 11
 buche-de-noel-yule-log | Sponge: 1-6,11 | Cream filling: 7,8 | Ganache: 9,10

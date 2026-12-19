@@ -121,12 +121,11 @@ Tomato paste | 156 ml | P
 Crushed tomatoes (796 ml cans) | 3 | P
 Dried Italian seasoning | 1 tbsp | P
 Bay leaves | 2 | P
-Beef broth | 1 cup | P
-Red wine vinegar | 1 tbsp | P
+Dry red wine (or beef broth + 1 tbsp red wine vinegar) | 1 cup | P
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Base | 10 | Cook the finely chopped onions, carrots and celery in the oil in a large pot until soft.
-- Meat | 15 | Add the meats and brown, breaking them up. Add the garlic and tomato paste, then the broth and vinegar. Make sure no pink is left in the meat (71°C).
+- Meat | 15 | Add the meats and brown, breaking them up. Add the garlic and tomato paste, then the wine. Make sure no pink is left in the meat (71°C).
 - Simmer | 45 | Add the tomatoes, seasoning and bay leaves and simmer, stirring now and then, until thick. Season.
 - Freeze | | Cool and portion into containers or freezer bags. Keeps 4 months. Makes enough for about 3 family pasta dinners.
 
@@ -402,7 +401,8 @@ Salt | taste | S
 Chicken thighs, boneless | 700 g | M
 Soy sauce | 1/4 cup | P
 Brown sugar | 1/4 cup | P
-Apple juice | 1/2 cup | P
+Bourbon (or apple juice) | 1/4 cup | P
+Apple juice | 1/4 cup | P
 Ketchup | 1 tbsp | P
 Garlic | 2 cloves | V
 Fresh ginger, grated | 1 tsp | V
@@ -414,7 +414,7 @@ Green onions | 2 | V
 Vegetable oil | 1 tbsp | S
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
 - Chicken | 10 | Cube the chicken and sear in the oil until browned and cooked.
-- Glaze | 5 | Add the soy sauce, sugar, apple juice, ketchup, garlic, ginger and pepper flakes and simmer until it coats the chicken. Thicken with the cornstarch mixed in a little water, then stir in the rice vinegar. The chicken is done at 74°C, with no pink left.
+- Glaze | 5 | Add the soy sauce, sugar, bourbon, apple juice, ketchup, garlic, ginger and pepper flakes and simmer until it coats the chicken. Thicken with the cornstarch mixed in a little water, then stir in the rice vinegar. The chicken is done at 74°C, with no pink left.
 - Serve | | Serve over rice with green onions.
 
 # chicago-deep-dish-pizza | 6 | Hard
@@ -476,7 +476,7 @@ Vegetable oil | 1/3 cup | S
 White fish fillets (cod or halibut) | 600 g | M
 All-purpose flour | 1 1/4 cup | P
 Baking powder | 1 tsp | P
-Cold sparkling water | 1 cup | P
+Cold beer (or sparkling water) | 1 cup | P
 Corn tortillas | 12 | B
 Green cabbage, finely shredded | 2 cup | V
 Vegan mayonnaise or mayonnaise | 1/2 cup | P
@@ -487,7 +487,7 @@ Fresh cilantro | 1/4 cup | V
 Vegetable oil for frying | 1 l | S
 Salt | taste | S
 - Sauce | | Blend the mayo with the chipotle and lime juice. Thin with water.
-- Batter | | Whisk 1 cup flour, baking powder and salt with the cold sparkling water until just smooth.
+- Batter | | Whisk 1 cup flour, baking powder and salt with the cold beer until just smooth.
 - Fry | 6 | Cut the fish into strips, dust with the remaining flour, dip in batter and fry at 180°C (350°F) until golden and crisp. The fish is done when it flakes easily (70°C).
 - Build | | Warm the tortillas and fill with fish, cabbage, pico, sauce, cilantro and lime.
 
@@ -801,7 +801,7 @@ Red cabbage | 280 g | V
 English cucumber | 1/2 | V
 Carrot (small) | 1 | V
 Kimchi, chopped | 1/2 cup | V
-- Eggs | 15 | Put the eggs in a saucepan, cover with cold water and bring to a boil. Take off the heat, cover and leave 12 minutes, then cool in ice water, peel and halve.
+- Eggs | 10 | Bring a pot of water to a boil, lower in the eggs and boil 6 1/2 minutes for soft yolks, then cool in ice water, peel and halve. For young kids, pregnancy or older adults, cook until the yolk is firm.
 - Sauce | 5 | Stir together the gochujang, vinegar, soy sauce, honey, brown sugar, 2 tbsp of the sesame oil, the sesame seeds and garlic. It should taste sweet, sour and spicy all at once.
 - Vegetables | 8 | Thinly slice the lettuce and cabbage, cut the cucumber and carrot into matchsticks and chop the kimchi.
 - Noodles | 7 | Boil the noodles as the package says (about 3 minutes for somen). Drain and rinse under cold water, rubbing them with your hands, until cold and no longer starchy. Drain well and toss with the rest of the sesame oil (1/2 tbsp).

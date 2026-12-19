@@ -485,6 +485,7 @@ Day-old croissants | 8 | B
 Water | 1/2 cup | S
 Sugar | 2 tbsp | P
 Vanilla extract | 1/2 tsp | P
+Rum extract (or more vanilla extract) | 1/2 tsp | P
 Almond flour | 1 cup | P
 Butter, softened | 1/2 cup | D
 Brown sugar | 1/2 cup | P
@@ -494,7 +495,7 @@ All-purpose flour | 2 tbsp | P
 Salt | pinch | S
 Sliced almonds | 1/4 cup | P
 Icing sugar, for dusting | 1 tbsp | P
-- Syrup | 5 | Heat the oven to 175°C (350°F) and line a baking sheet with parchment. If the croissants are fresh, split them and dry them on a tray in a 135°C (275°F) oven for about 30 minutes first, then raise the heat. Boil the water and sugar until the sugar dissolves, take off the heat, stir in the vanilla and let cool.
+- Syrup | 5 | Heat the oven to 175°C (350°F) and line a baking sheet with parchment. If the croissants are fresh, split them and dry them on a tray in a 135°C (275°F) oven for about 30 minutes first, then raise the heat. Boil the water and sugar until the sugar dissolves, take off the heat, stir in the vanilla and rum extract and let cool.
 - Frangipane | 10 | Beat the softened butter, brown sugar and salt until creamy. Beat in the eggs and almond extract, then stir in the almond flour and all-purpose flour until a thick, spreadable paste forms.
 - Fill | 10 | Split each croissant in half. Brush or dip the cut sides lightly in the syrup (they should be damp, not soggy). Spread about 2 tbsp of frangipane on each bottom half, set the top on, then spread about 1 tbsp more over each top and press on the sliced almonds.
 - Bake | 16 | Bake on the lined sheet until deep golden and the almonds are toasted, 14 to 18 minutes. The filling should be set and puffed.

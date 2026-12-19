@@ -116,7 +116,7 @@ src House of Nash Eats | https://houseofnasheats.com/biscochitos/
 src Bigger Bolder Baking | https://www.biggerbolderbaking.com/biscochitos-new-mexican-cookies/
 ok  Amounts follow House of Nash Eats (1 cup each sugar and shortening, lard traditional; 3 tsp crushed anise, 1 egg, 2 tbsp juice or brandy, 3 cups flour, 1 1/2 tsp baking powder; rolled 6 mm thick under 1/2 cup sugar and 1 tsp cinnamon; 175°C for 13-15 minutes; 36 cookies; keeps 5-7 days, freezes 2-3 months)
 ok  Bigger Bolder Baking uses 1 1/4 cups lard, 3/4 cup sugar, 1 tbsp ground anise with orange zest and the same flour and baking powder, chilled 30 minutes and baked 10-12 minutes until pale golden, then dipped warm in cinnamon sugar
-ok  The 1-hour chill and 12-14 minute bake are the middle of the two (House of Nash Eats chills 2 hours); apple juice used instead of brandy
+ok  The 1-hour chill and 12-14 minute bake are the middle of the two (House of Nash Eats chills 2 hours); House of Nash Eats uses 2 tbsp juice or brandy (brandy is traditional) and ours uses brandy, with an apple juice swap listed
 
 # carmelitas
 src Preppy Kitchen | https://preppykitchen.com/carmelitas/
