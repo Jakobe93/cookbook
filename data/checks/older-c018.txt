@@ -1,0 +1,189 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# steak-and-eggs
+src The Cookie Rookie | https://thecookierookie.com/steak-and-eggs
+src Wholesome Yum | https://www.wholesomeyum.com/steak-and-eggs/
+ok  Cookie Rookie uses 1 1/2 lb steak, 3 tbsp butter and 1 tbsp oil for 3 (1/2 lb steak and 2 eggs each), sear 3-5 min a side; Wholesome Yum 8 oz sirloin and 4 eggs for 2, sear 60-90 sec a side. Ours (300 g steak, 4 eggs, 1 tbsp butter, 3-4 min a side) agrees.
+fix Eggs: cook until whites and yolks are firm (covered, 3 -> 4 min); both sources leave the yolks runny, which our no-undercooked-egg rule does not allow
+# steak-and-sweet-potato-prep-boxes
+src Iowa Girl Eats | https://iowagirleats.com/steak-and-sweet-potato-bowls-with-avocado-cilantro-drizzle/
+src Jar of Lemons | https://www.jaroflemons.com/steak-potatoes-meal-prep-bowls/
+ok  Iowa Girl Eats (serves 4) roasts 1 lb cubed sweet potato with 1 1/2 tbsp oil at 220°C (425°F) for 25-30 min and uses 1 1/4 lb steak; Jar of Lemons (serves 4) uses 1 lb steak, 4 potatoes, 3 broccoli stalks (slow cooker, no oven time given). Ours (700 g steak, 3 sweet potatoes, 2 broccoli, 425°F 25 min) agrees.
+fix Steak: "to medium" -> "to 63°C (145°F)": Iowa Girl Eats gives 145°F for medium; our step had no temperature
+# steak-diane
+src Dinner at the Zoo | https://www.dinneratthezoo.com/steak-diane/
+src The Recipe Critic | https://therecipecritic.com/steak-diane/
+ok  Dinner at the Zoo (serves 4) uses 1 1/2 lb tenderloin, 1/2 cup broth, 1/4 cup cream, 2 tsp each Dijon and Worcestershire, 8 oz mushrooms; Recipe Critic 4 x 4 oz steaks, 1 cup broth, 3/4 cup cream. Ours (700 g, 1/2 cup broth, 1/3 cup cream, 150 g mushrooms) is within range.
+fix Brandy or cognac 3 tbsp -> extra beef broth 3 tbsp, no flaming: both sources use cognac but say broth can replace it; our rules allow no alcohol
+# steak-fajita-bowls-no-rice
+src The Almond Eater | https://thealmondeater.com/steak-fajita-bowls/
+src Real Simple Good | https://realsimplegood.com/steak-fajita-bowls/
+ok  Almond Eater (serves 4) uses 1.5 lb flank, 3 peppers, 1/2 onion, 1 1/2 tsp chili powder, 1 tsp cumin, 1 tsp salt, steak 4 min a side; Real Simple Good 1.5 lb steak, 2 peppers, 1/2 onion. Ours (600 g, 3 peppers, 1 onion, 2 tsp chili, 1 tsp cumin, 3-4 min a side) agrees, with a romaine base keeping it low-carb.
+# steak-sandwiches-with-caramelized-onions
+src RecipeTin Eats | https://recipetineats.com/steak-sandwich/
+src Well Plated | https://www.wellplated.com/steak-sandwich-recipe/
+ok  RecipeTin (serves 4) uses 600-700 g steak, 3 onions, 50 g butter, 2 tbsp brown sugar, 1 tbsp balsamic, 50 min onions; Well Plated 16 oz steak, 2 onions, about 25 min onions, arugula. Ours (600 g steak, 2 onions, 2 tbsp butter, 1 tbsp balsamic, 25 min) is within range.
+# steel-cut-oats-with-maple-and-apples
+src Cookie and Kate | https://cookieandkate.com/apple-steel-cut-oatmeal/
+src Sweet Peas and Saffron | https://sweetpeasandsaffron.com/wprm_print/maple-apple-steel-cut-oats
+ok  Cookie and Kate (serves 4) uses 1 cup oats to 4 cups water, 35 min simmer, 3 apples, 1 tbsp butter to toast; Sweet Peas and Saffron 1 cup oats to 3 cups water, 20-35 min, 2 apples, 1 tsp cinnamon, 2 tbsp maple. Ours (1 cup oats, 3 cups water plus 1 cup almond milk, 25 min, 2 apples) agrees; maple is sweeter but optional.
+# sticky-honey-garlic-meatballs
+src The Endless Meal | https://www.theendlessmeal.com/honey-garlic-meatballs/
+src Taste of Home | https://www.tasteofhome.com/recipes/honey-garlic-glazed-meatballs/
+ok  Endless Meal bakes at 204°C (400°F) about 15 min with 1/2 cup honey, 2 tbsp soy, 2 tbsp vinegar; Taste of Home bakes at 400°F 12-15 min with 1/2 cup honey, 3 tbsp soy. Ours (200°C, 1/3 cup honey, 1/4 cup soy, 24 meatballs from 600 g pork) agrees.
+fix Cornstarch 1 tsp -> 1 tbsp: Endless Meal uses 1 1/2 tbsp for about 3/4 cup of sauce liquid (a reader found that a bit gluey); ours is about 2/3 cup, so 1 tsp would stay runny
+fix Meatballs: "bake until cooked through" -> "bake to 71°C (160°F) inside": ground pork needs 71°C, Endless Meal checks with a thermometer
+# strawberry-spinach-salad-with-chicken
+src Skinnytaste | https://www.skinnytaste.com/grilled-chicken-salad-with-strawberries-and-spinach/
+src Little Broken | https://www.littlebroken.com/strawberry-spinach-salad-with-chicken/
+ok  Skinnytaste (serves 4) uses 16 oz chicken, 6 cups spinach, 3 cups strawberries, 2 oz goat cheese, dressing 3 tbsp balsamic, 3 tbsp oil, 1 tsp honey; Little Broken 12 oz chicken, 5 oz spinach, 1 cup strawberries, 1/2 cup feta, 1/2 cup almonds. Ours (2 breasts, 200 g spinach, 2 cups berries, 75 g cheese, 2 tbsp balsamic to 3 tbsp oil) agrees, and the chicken step already states 74°C.
+# stromboli
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/homemade-stromboli/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/stromboli.html
+ok  Sally's uses 1 lb dough per stromboli with about 1/2 lb meat and 6-8 oz cheese, 400°F, 25 min; Once Upon a Chef (serves 4-6) 1 lb dough, 12 oz total meats and cheese, 375°F 35 min, 10 x 12 in. Ours (450 g dough, 275 g meat, about 250 g cheese, 200°C, 25 min, 10 min rest, egg wash) agrees.
+# stuffed-portobello-mushrooms
+src Minimalist Baker | https://minimalistbaker.com/?p=27056
+src The Delicious Spoon | https://thedeliciousspoon.com/stuffed-vegan-mushrooms/
+ok  Minimalist Baker (serves 4) uses 4 portobello caps, 1/2 cup quinoa to 1 cup water, 2 tbsp balsamic, 400°F; Delicious Spoon 8 caps, 1/2 cup cooked quinoa, 375°F, about 10 min total bake. Ours (4 caps, 1/2 cup quinoa to 1 cup water, 200°C, 10 min roast then 12 min bake) agrees and stays vegan and gluten-free.
+# stuffed-shells-freezer-pan
+src Well Plated | https://www.wellplated.com/stuffed-shells/
+src Kristine's Kitchen | https://kristineskitchenblog.com/cheesy-spinach-stuffed-shells/
+ok  Well Plated (serves 6) fills 20-25 shells with 15 oz ricotta, 10 oz spinach, 1 cup mozzarella, 1 egg, 375°F covered 25 min then uncovered 10 min, freezes unbaked up to 3 months; Kristine's 24 shells, 15 oz ricotta, 350°F, same 25 + 10, freezes up to 2 months and adds 15-20 min from frozen. Ours (30 shells, 900 g ricotta, 190°C/375°F, 25 + 10, 3 months) agrees; the frozen bake of about 75 minutes suits a dense 20 cm pan.
+fix Bake step: filling must reach 74°C (165°F), fresh or from frozen; the filling holds 2 raw eggs and neither source states a temperature
+# stuffed-shells-with-meat-sauce
+src Budget Bytes | https://www.budgetbytes.com/stuffed-shells-with-ground-beef/
+src Flavor the Moments | https://flavorthemoments.com/stuffed-shells-with-ground-beef/
+ok  Budget Bytes (serves 6) uses 24 jumbo shells, 1/2 lb beef, 24 oz marinara, 15 oz ricotta, 2 1/2 cups mozzarella, 1/2 cup Parmesan, 1 egg, 350°F covered 25 min then uncovered 5-10; Flavor the Moments 1 1/2 lb beef, 3 cups marinara, 15 oz ricotta, 1 egg, covered 15 then uncovered 10-15. Ours (24 shells, 450 g beef, 700 ml marinara, 475 g ricotta, 190°C) agrees; beef 71°C already stated.
+fix Bake step: filling must reach 74°C (165°F) in the middle; the filling holds a raw egg and neither source states a temperature
+# stuffed-zucchini-boats
+src Eating Bird Food | https://www.eatingbirdfood.com/wprm_print/turkey-zucchini-boats
+src Recipe Runner | https://reciperunner.com/italian-stuffed-zucchini-boats/
+ok  Eating Bird Food (serves 4) uses 4 zucchini, 1 lb turkey, 1 1/2 cups marinara, 400°F, 20-30 min; Recipe Runner 1 lb turkey, 1 1/4 cups marinara, 1/2 cup mozzarella, 400°F 20 min plus 5 with cheese. Ours (4 zucchini, 450 g turkey, 1 1/2 cups marinara, 200°C, 20 min) agrees, and the turkey step already states 74°C.
+# sushi-burritos
+src The Wooden Skillet | https://thewoodenskillet.com/sushi-burrito/
+src Sunset | https://www.sunset.com/recipe/sushi-burrito?print=1
+ok  Both use about 1/2 cup cooked rice and 2 nori sheets per burrito (overlapped and sealed with water), with a thin rice layer and 3-4 oz of fish or 1-2 pieces of crab; neither gives rice seasoning. Ours otherwise agrees on fillings and rolling in plastic.
+fix Nori sheets 4 -> 8 and Roll step now overlaps two sheets per burrito: both sources use 2 sheets, one sheet will not hold the filling
+fix Sushi rice 2 cup -> 1 cup (vinegar 3 tbsp -> 1 1/2 tbsp, sugar 1 tbsp -> 1 1/2 tsp, same ratio): 2 cups dry made about 1 cup cooked per burrito, both sources use 1/2 cup
+fix Salmon: raw "sushi-grade" option removed, salmon is now baked or pan-seared to 70°C (145°F) then cooled and flaked, per the fish rule
+# swedish-pancakes-with-lingonberry
+src True North Kitchen | https://true-north-kitchen.com/swedish-pancakes-with-lingonberries/
+src New England Today (Morse's) | https://newengland.com/food/breakfast-brunch/morses-swedish-pancakes/
+ok  True North (serves 4) uses 1 cup flour, 2 eggs, about 1 3/8 cups liquid, 3 tbsp butter, 1 tbsp sugar, pancakes 30 sec a side; Morse's 1 1/4 cups flour, 4 eggs, 3 cups milk and cream, 4 tbsp butter, 3 tbsp sugar. Ours (1 cup flour, 2 cups milk, 3 eggs, 3 tbsp butter) sits between the two.
+fix Batter rest 10 -> 30 minutes: Morse's rests at least 30 minutes and True North 2 hours, so the flour is fully hydrated and the thin pancakes do not tear
+# sweet-and-sour-chicken
+src Tastes Better From Scratch | https://tastesbetterfromscratch.com/sweet-sour-chicken/
+src Spend With Pennies | https://www.spendwithpennies.com/sweet-and-sour-chicken-2/
+ok  Spend With Pennies (serves 6) uses 1 lb chicken, 1/3 cup brown sugar, 1/3 cup vinegar, 2 tbsp each soy and ketchup, 1 1/2 tbsp cornstarch, pineapple juice; Tastes Better 4 breasts with 1 cup cornstarch coating and 3 eggs. Ours (600 g chicken, 1/3 cup sugar, 1/4 cup each ketchup and vinegar, 1/2 cup cornstarch, 2 eggs) agrees; chicken 74°C already stated.
+# sweet-and-sour-meatballs
+src Just a Taste | https://www.justataste.com/baked-sweet-sour-meatballs-recipe/
+src Dinner Then Dessert | https://dinnerthendessert.com/sweet-and-sour-meatballs/
+ok  Just a Taste (24 meatballs from 1 1/2 lb) uses 1 cup pineapple juice, 1/2 cup ketchup, 1/4 cup brown sugar, 1 tbsp soy, 2 tsp cornstarch; Dinner Then Dessert (2 lb beef, 400°F 20-22 min) 2 cups juice, 1 cup sugar, 1/4 cup each vinegar and ketchup, 2 tbsp soy. Ours (600 g beef, 24 balls, 200°C, ketchup 1/3 cup, sugar 1/4 cup, vinegar 1/4 cup, 1 tbsp cornstarch) agrees; beef 71°C already stated.
+# sweet-and-sour-pork
+src The Recipe Critic | https://therecipecritic.com/sweet-and-sour-pork/
+src Well Plated | https://www.wellplated.com/sweet-and-sour-pork/
+ok  Recipe Critic (serves 4) uses 1 lb pork, 1/2 cup cornstarch, oil at 350°F, 3-4 min fry, 1 tbsp soy, 4 tbsp ketchup, 1/2 cup vinegar total, 1 tbsp cornstarch; Well Plated 1 1/2 lb pork, 1/4 cup each vinegar and pineapple juice, 2 tbsp ketchup. Ours (600 g pork, 3/4 cup cornstarch with egg, 1/4 cup ketchup and vinegar) agrees.
+fix Fry step now says oil at 175°C (350°F) and pork 71°C (160°F) inside: Recipe Critic heats the oil to 350°F, and neither ours nor Well Plated gave a pork temperature (rule is 71°C)
+# sweet-potato-and-black-bean-quesadillas
+src Taste of Home | https://www.tasteofhome.com/recipes/sweet-potato-bean-quesadillas
+src Well Plated | https://www.wellplated.com/sweet-potato-black-bean-quesadillas/
+ok  Taste of Home (serves 4) uses 2 medium sweet potatoes microwaved 7-9 min, 3/4 cup beans, 1/2 cup cheese, 2-3 min a side; Well Plated (serves 6) 3 small sweet potatoes, 1 can beans, 1 1/4 cups cheddar, 1-2 min a side. Ours (beans 540 ml, 150 g cheese, 8 min cook) agrees.
+fix Sweet potato 1 -> 2: both sources use about 1/2 sweet potato per quesadilla, 1 potato left the filling mostly beans
+# sweet-potato-black-bean-wraps
+src Oh My Veggies | https://ohmyveggies.com/wprm_print/33134
+src Conscious Animal Sanctuary | https://casanctuary.org/recipes/sweet-potato-black-bean-wraps
+ok  Oh My Veggies (4 wraps) uses 1 large sweet potato, 15 oz beans, 425°F roast 20-25 min; the Sanctuary (8 wraps) 3 large sweet potatoes, 2 cups beans, 2 tsp chili powder, 400°F 20 min. Ours (2 sweet potatoes, 540 ml beans, 2 tsp chili powder, 220°C/425°F 25 min) agrees and stays vegan.
+# sweet-potato-breakfast-hash-with-sausage
+src Well Plated | https://www.wellplated.com/sweet-potato-hash/
+src Paleo Running Momma | https://www.paleorunningmomma.com/paleo-sweet-potato-sausage-breakfast-hash/
+ok  Well Plated (serves 4) uses 1 lb sweet potatoes (2 medium), 8 oz sausage, 2 peppers, 4 eggs, sausage cooked through 6-8 min; Paleo Running Momma browns sweet potato about 5 min covered, adds sausage and kale, then eggs in wells. Ours (2 sweet potatoes, 4 sausages, 2 cups kale, 4 eggs) agrees; sausage 71°C already stated.
+fix Eggs: cook until whites and yolks are firm (6 -> 9 minutes covered): both sources leave runny yolks, which the no-undercooked-egg rule does not allow
+# sweet-potato-toast-with-almond-butter
+src Food Network | https://www.foodnetwork.com/recipes/food-network-kitchen/sweet-potato-toast-with-almond-butter-banana-and-toasted-coconut-chips-3631070
+src Food.com | https://www.food.com/recipe/sweet-potato-toast-with-almond-butter-chia-banana-534019
+ok  Food Network roasts 1/2-inch planks at 450°F for about 15 min (6 toasts from 1 lb sweet potato, 4 tbsp almond butter, 1 banana); Food.com toasts a slice in a toaster or under the grill until cooked through. Ours (6 mm slices, toaster or 200°C/400°F 15 min, 2 tbsp almond butter, 1 banana for 2) agrees; thinner slices need less time.
+# syrniki-cottage-cheese-pancakes
+src Alyona's Cooking | https://www.alyonascooking.com/syrniki-recipe-cheese-pancakes/
+src NPR | https://www.npr.org/2011/07/20/138515555/syrniki-curd-cheese-pancakes
+ok  Alyona's Cooking uses 400 g farmer's cheese, 2 eggs, 1/2 cup flour, 2 tbsp sugar, 1/2 tsp salt, 16 pancakes, 2-3 min a side; NPR 1 1/2 cups cheese, 3 eggs, 3 tbsp sugar, 1/2 tsp vanilla, 3-6 tbsp flour. Ours (450 g cheese, 2 eggs, 2 tbsp sugar, 1/2 cup flour, 12 patties) agrees.
+# szechuan-beef
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/szechuan-beef/
+src Dinner at the Zoo | https://www.dinneratthezoo.com/szechuan-beef
+ok  Chili Pepper Madness (serves 4) uses 1 lb flank, 1/4 cup soy, 2 tbsp rice vinegar, 1 tbsp honey, 1 tbsp Szechuan peppercorns, 10 chiles; Dinner at the Zoo 1 lb flank, 1/4 cup cornstarch, 3 tbsp soy, 1 1/2 tbsp sugar, 25 dried chilies, 2-3 min a side. Ours (600 g flank, 3 tbsp soy, 2 tsp sugar, 6 chilies, dry-fried style) agrees; both sources add stock but ours is a drier, crisper stir-fry.
+fix Beef step now stir-fries until crisp and cooked through (at least 63°C (145°F)): steak safety temperature was missing
+# taco-pasta-salad
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/taco-pasta-salad/
+src Chelsea's Messy Apron | https://www.chelseasmessyapron.com/taco-pasta-salad/
+ok  Feel Good Foodie (serves 12) uses 1 lb rotini, 1 lb beef, 2 tbsp taco seasoning, 1 1/2 cups salsa, 3/4 cup sour cream, 2 tbsp lime juice, keeps 3-5 days; Chelsea's 3 cups rotini, 1 lb beef, 2 cups tomatoes, dressed salad best fresh. Ours (350 g rotini, 450 g beef, 3/4 cup salsa, 1/2 cup sour cream, 4 days) agrees; beef 71°C already stated.
+# taco-pizza
+src The Recipe Rebel | https://www.thereciperebel.com/taco-pizza/
+src Amanda's Cookin' | https://amandascookin.com/taco-pizza/
+ok  Recipe Rebel (serves 8) uses 1 lb beef, 3/4 cup refried beans, 1/2 cup salsa, 2 cups cheese, 425°F 12-15 min; Amanda's 1 lb beef, 3/4 cup beans, 1/4 cup salsa, 1 cup cheese, 400°F 8-10 min on a 12-inch crust. Ours (350 g beef, 1 cup beans, 1/4 cup salsa, 200 g cheese, 230°C par-bake 8 plus 8 min) agrees; beef 71°C already stated.
+# taco-salad
+src I Heart Naptime | https://www.iheartnaptime.net/easy-taco-salad-recipe/
+src Two Peas & Their Pod | https://www.twopeasandtheirpod.com/taco-salad/
+ok  I Heart Naptime (serves 4) uses 1 lb beef, 1-2 tbsp taco seasoning, 1/4 cup water, 1 cup each corn and black beans, 8 cups romaine; Two Peas (serves 6) 1 lb beef, 1/2 cup water, 15 oz beans, 6 oz chips, browns 5 min then simmers 5. Ours (450 g beef, 2 tbsp seasoning, 1/4 cup water, 2 romaine, 2 cups chips) agrees; beef 71°C already stated.
+# takeout-style-crispy-beef
+src Beyond Kimchee | https://www.beyondkimchee.com/crispy-beef
+src Lord Byron's Kitchen | https://www.lordbyronskitchen.com/crispy-honey-garlic-beef/
+ok  Beyond Kimchee (serves 4, 340 g beef) uses 5 tbsp cornstarch, 3 tbsp soy, 2 tbsp honey, 2 tbsp sweet chili sauce, 1 tbsp rice vinegar, 3 garlic, fry at 350°F twice; Lord Byron's (serves 6, 1 lb) 1 cup cornstarch, 2 tbsp soy, 1/4 cup honey, 4 garlic, 350°F 3-4 min. Ours scaled to 600 g (3/4 cup cornstarch, 1/4 cup soy, 1/4 cup honey, 2 tbsp each vinegar and sweet chili) agrees; our 190°C (375°F) is a little hotter but fine for thin strips.
+fix Fry step now says fry until very crisp and cooked through (at least 63°C (145°F)): steak safety temperature was missing
+# tamagoyaki-on-rice
+src No Recipes | https://norecipes.com/tamagoyaki-recipe/
+src Just One Cookbook | https://justonecookbook.com/recipes/tamagoyaki-japanese-rolled-omelette/
+ok  No Recipes uses 4 eggs, 2 tsp sugar, 1/2 tsp light soy, medium-low heat, about 4 min; Just One Cookbook 3 eggs, 3 tbsp dashi (1 tbsp per egg), 2 tsp sugar, 1 tsp soy, 1 tsp mirin, medium heat. Ours (4 eggs, soy 1 tsp, medium-low) agrees on method.
+fix Sugar 1 tsp -> 2 tsp: both sources use 2 tsp for 3-4 eggs
+fix Mirin 1 tbsp removed and Dashi or water 3 tbsp -> 4 tbsp: mirin is not simmered in a sauce here, so no alcohol; 1 tbsp liquid per egg matches Just One Cookbook
+fix Roll step: finish the last roll until no runny egg is left (74°C (165°F)): both sources roll while the top is still wet, but our egg rule needs it set
+# tandoori-chicken-naan-wraps
+src Moribyan | https://moribyan.com/tandoori-chicken-naan-wraps
+src Leite's Culinaria | https://leitesculinaria.com/print/tandoori-chicken-wraps
+ok  Moribyan (8 wraps) uses 1 1/2 lb chicken, 1/4 cup yogurt, about 2 tsp garam masala plus 5 more spices, marinate at least 30 min, cook 10-12 min; Leite's (serves 6) 1 1/2 lb chicken, 1 3/4 cups yogurt, 6-7 min a side, mint-yogurt sauce with 1 1/2 cups yogurt and 3 tbsp mint. Ours (600 g thighs, 1/3 cup yogurt in the marinade, 2 tbsp tandoori masala, 1 cup yogurt total) agrees.
+fix Marinate step: 20 -> 30 minutes and now says in the fridge: both sources marinate at least 30 minutes; marinating must be chilled
+fix Cook step now says cooked through, 74°C (165°F): neither source nor ours gave a chicken temperature
+# tandoori-chicken-with-kachumber-salad
+src RecipeTin Eats | https://www.recipetineats.com/oven-baked-tandoori-chicken/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/crispy-tandoori-chicken-drumsticks-mango-chutney.html/comment-page-1
+ok  RecipeTin (serves 5, 1.2 kg bone-in pieces) uses 1 1/2 cups yogurt, 1 1/2 tbsp Kashmiri chilli, 3 tsp garam masala, 2 tsp cumin, 80°C for bone-in; Once Upon a Chef (12 drumsticks, 1.8 kg, serves 4) 1/4 cup yogurt, 1 tbsp each paprika, garam masala, cumin, 450°F. Ours (1.2 kg, 3/4 cup yogurt, 2 tsp each chili and garam masala, 230°C, 80°C at the bone) is within range.
+fix Roast 30 -> 40 minutes, turning once, 80°C (175°F) at the bone: Once Upon a Chef roasts 45 min at 450°F and RecipeTin 50-55 min, 30 min is too short for 1.2 kg bone-in pieces even skinless
+fix Marinate step now says refrigerate: marinating must be chilled
+# tantanmen-ramen
+src Eat Little Bird | https://eatlittlebird.com/tantanmen-ramen/
+src No Recipes | https://norecipes.com/wprm_print/tantanmen-ramen
+ok  Eat Little Bird (serves 4) uses 300 g pork, 2 tbsp doubanjiang, 1/4 cup sesame paste, 1.5 l stock plus 500 ml soy milk, 1-2 tbsp chili oil; No Recipes (serves 1) 75 g pork, 1 1/2 tbsp tahini, 2 tsp doubanjiang, 1 1/2 cups stock. Ours (300 g pork, 1 tbsp doubanjiang, 1/4 cup tahini, 1.25 l broth plus 500 ml soy milk) agrees; no wine used, pork 71°C already stated.
+# tater-tot-casserole
+src Spend With Pennies | https://www.spendwithpennies.com/classic-tater-tot-casserole/
+src I Heart Naptime | https://iheartnaptime.net/tater-tot-casserole
+ok  Spend With Pennies (serves 6) uses 1 lb beef, 2 cups mixed vegetables, 10.5 oz soup plus 1/3 cup milk, 2 cups cheddar, 28-30 oz tots, 375°F 40-50 min; I Heart Naptime 1 lb beef, soup, 2 cups cheddar, 375°F 30-35 min. Ours (700 g beef, homemade gravy of 2 cups liquid, 200 g cheddar, 900 g tots, 200°C 30 min) agrees; beef 71°C already stated.
+# tempeh-blt
+src Vegan Huggs | https://veganhuggs.com/vegan-blt-tempeh-bacon/
+src A Couple Cooks | https://www.acouplecooks.com/the-vegetarian-blt/
+ok  Vegan Huggs (serves 4) uses 8 oz tempeh, 3 tbsp tamari, 2 tbsp maple, 1 1/2 tsp liquid smoke, 1/4 cup vegan mayo; A Couple Cooks 8 oz tempeh, 3 tbsp soy, 1 1/2 tbsp liquid smoke, 3 tbsp oil, griddle 2-3 min a side. Ours (225 g, 2 tbsp soy, 1 tbsp maple, 1/2 tsp liquid smoke, 1/4 cup mayo) agrees.
+fix Marinate 10 -> 30 minutes, in the fridge: Vegan Huggs marinates 15-20 min or longer in the fridge and A Couple Cooks at least 30 minutes
+# tempeh-tacos-with-pineapple-salsa
+src Rainbow Plant Life | https://rainbowplantlife.com/tempeh-tacos
+src Kathy's Vegan Kitchen | https://www.kathysvegankitchen.com/tempeh-tacos/
+ok  Rainbow Plant Life (12 tacos) uses 2 blocks (454 g) crumbled tempeh fried 12-14 min with 2 tbsp tamari and lime; Kathy's Vegan Kitchen (serves 4) 1 cup diced pineapple, 3 tomatoes, 1/2 cup red onion, 1/2 cup cilantro, 1 jalapeño, 1 tbsp lime juice (and a beer marinade, which we leave out). Ours (450 g tempeh, 12 tortillas, 1 1/2 cups pineapple, 2 tbsp tamari) agrees; ours stays vegan and gluten-free.
+# teriyaki-beef-prep-bowls
+src A Pinch of Healthy | https://www.apinchofhealthy.com/beef-teriyaki/
+src Damn Delicious | https://damndelicious.net/2017/01/13/asian-meal-prep-bowls/
+ok  A Pinch of Healthy (serves 4) uses 1 lb flank, 3/4 cup soy, 1/3 cup brown sugar, 1/4 cup mirin, 3 tbsp cornstarch, 4-5 min sear; Damn Delicious (5 bowls, chicken) 1/3 cup soy, 1/4 cup sugar, 2 tbsp honey, 1 cup water, 1 tbsp cornstarch, 5 min steamed broccoli. Ours (800 g flank, 1/2 cup soy, 3 tbsp each mirin and sugar, 1 tbsp cornstarch, 2 cups rice to 3 cups water) is within range; mirin is simmered in the sauce so it may stay.
+fix Beef step now sears until cooked through (at least 63°C (145°F)): steak safety temperature was missing
+# teriyaki-chicken-and-rice-prep
+src Damn Delicious | https://damndelicious.net/2017/01/13/asian-meal-prep-bowls/
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/teriyaki-chicken-meal-prep/
+ok  Damn Delicious (5 bowls) uses 2 lb thighs, 1/3 cup soy, 1/4 cup sugar plus 2 tbsp honey, 1 tbsp cornstarch, 3-4 min a side; Feel Good Foodie (serves 4) 4 breasts, 1/4 cup soy, 1 tbsp cornstarch, rice 1 cup to 1 1/2 cups water, keeps 4-5 days. Ours (900 g thighs, 1/2 cup soy, 3 tbsp each mirin and sugar, rice 2 cups to 3 cups water, 4 days) agrees.
+fix Chicken step now cooks to 74°C (165°F): ours only said "cooked through" and Feel Good Foodie cites 165°F
+# teriyaki-chicken-lettuce-wraps
+src Cooking Classy | https://www.cookingclassy.com/?p=24577
+src MyPlate | https://www.myplate.gov/recipes/supplemental-nutrition-assistance-program-snap/teriyaki-lettuce-wraps
+ok  Cooking Classy (serves 5, 1 3/4 lb chicken) uses 1/2 cup teriyaki sauce, 1 tbsp honey, 1 cup carrots, one 8 oz can water chestnuts; MyPlate 1 lb ground meat, 1/2 cup teriyaki sauce, 1 cup water chestnuts, 1 tbsp cornstarch. Ours (500 g chicken, 3 tbsp soy, 2 tbsp mirin, 1 tbsp sugar, one 227 ml can water chestnuts) is a lighter glaze but in range; mirin cooked in the glaze may stay; chicken 74°C already stated.
+# teriyaki-chicken-meatballs
+src I Heart Naptime | https://www.iheartnaptime.net/teriyaki-meatballs
+src Jo Cooks | https://www.jocooks.com/recipes/teriyaki-chicken-meatballs/
+ok  I Heart Naptime (serves 6) uses 1 lb ground chicken, 1 egg, 1/4 cup panko, 400°F 16-20 min; Jo Cooks 1 lb chicken, 1 egg, 1 cup breadcrumbs, 400°F 20-25 min to 74°C. Ours (600 g chicken, 1/2 cup panko, 1 egg, 200°C, 74°C stated) agrees on the meatballs.
+fix Teriyaki sauce: add Water 1/3 cup and Cornstarch 1 tsp -> 1 tbsp: sources use 3/4-1 cup of sauce per lb of meatballs, ours made only about 1/2 cup raw volume and 1 tsp of starch would stay thin
+# thai-basil-pork-with-fried-egg
+src Grantourismo | https://grantourismotravels.com/thai-pad-kra-pao-recipe/
+src Hungry in Thailand | https://hungryinthailand.com/wprm_print/pad-kra-pao-recipe-authentic-thai-basil-pork
+ok  Grantourismo (serves 2) uses 300 g pork, 5 garlic, 6 chillies, 1 tbsp each oyster and soy sauce, 2 tsp fish sauce; Hungry in Thailand (serves 2) 12 oz pork, 4 garlic, 4 chilies, 2 tbsp each soy and oyster sauce, 1/2 tbsp fish sauce, 1 1/2 tbsp sugar. Ours (500 g pork, 6 garlic, 4 chilies, 2 tbsp oyster sauce, 1 tbsp each tamari and fish sauce, 2 tsp sugar) agrees; pork 71°C already stated.
+fix Eggs: fry until whites and yolks are set: both sources leave soft yolks, which the no-undercooked-egg rule does not allow

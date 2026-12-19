@@ -25,7 +25,7 @@ Carrots | 2 | V
 Sesame seeds | 1 tbsp | P
 Vegetable oil | 2 tbsp | S
 - Rice | 15 | Cook the rice with 3 cups water, covered, on low until tender.
-- Beef | 5 | Slice the steak thinly against the grain and sear in the oil in batches over high heat.
+- Beef | 5 | Slice the steak thinly against the grain and sear in the oil in batches over high heat until cooked through (at least 63°C (145°F)).
 - Sauce | 3 | Simmer the soy sauce, mirin, sugar, garlic and ginger and thicken with the cornstarch mixed in a little water. Toss with the beef.
 - Pack | 5 | Steam the broccoli and sliced carrots. Divide everything among 5 containers with sesame seeds. Keeps 4 days.
 
@@ -284,7 +284,7 @@ Jasmine rice | 1 1/2 cup | P
 Vegetable oil for frying | 2 cup | S
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
 - Coat | | Slice the beef into thin strips, toss with the egg, then the cornstarch.
-- Fry | 8 | Fry in batches at 190°C (375°F) until very crisp. Drain.
+- Fry | 8 | Fry in batches at 190°C (375°F) until very crisp and cooked through (at least 63°C (145°F)). Drain.
 - Sauce | 3 | In 1 tbsp of the oil, cook the garlic, ginger and sliced pepper, then add the soy sauce, vinegar, honey and sweet chili sauce and simmer until syrupy.
 - Toss | | Toss in the beef and green onions and serve right away.
 

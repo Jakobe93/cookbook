@@ -392,11 +392,11 @@ Sesame seeds | 1 tbsp | P
 - Bowls | 3 | Boil the edamame. Top the rice with tuna, edamame, avocado, cucumber and seaweed salad. Drizzle with spicy mayo and sprinkle with sesame seeds.
 
 # sushi-burritos | 4 | Medium
-Sushi rice | 2 cup | P
-Rice vinegar | 3 tbsp | P
-Sugar | 1 tbsp | P
-Nori sheets | 4 | P
-Sushi-grade salmon or cooked salmon | 300 g | M
+Sushi rice | 1 cup | P
+Rice vinegar | 1 1/2 tbsp | P
+Sugar | 1 1/2 tsp | P
+Nori sheets | 8 | P
+Salmon fillet | 300 g | M
 Imitation crab | 150 g | M
 Japanese mayonnaise | 3 tbsp | P
 Sriracha | 1 tbsp | P
@@ -407,8 +407,8 @@ Red cabbage, shredded | 1 cup | V
 Soy sauce | 1/4 cup | P
 Salt | pinch | S
 - Rice | 20 | Cook the rice and fold in the vinegar, sugar and salt. Cool to room temperature.
-- Fillings | | Slice the salmon. Shred the crab and mix with the mayo and sriracha. Cut the vegetables into long matchsticks.
-- Roll | | Lay a nori sheet on plastic wrap, spread with a thin layer of rice, leaving a strip at the top. Pile the fillings across the middle, then roll up tightly using the plastic. Wet the bare edge to seal.
+- Fillings | | Bake or pan-sear the salmon until it reaches 70°C (145°F), then cool and flake it. Shred the crab and mix with the mayo and sriracha. Cut the vegetables into long matchsticks.
+- Roll | | Lay two nori sheets on plastic wrap, overlapping them by 2 cm and wetting the seam to stick them. Spread with a thin layer of rice, leaving a strip at the top. Pile the fillings across the middle, then roll up tightly using the plastic. Wet the bare edge to seal.
 - Serve | | Cut each roll in half and serve with soy sauce.
 
 # mediterranean-mezze-plate | 4 | Easy

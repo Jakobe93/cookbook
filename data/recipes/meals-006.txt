@@ -339,7 +339,7 @@ Edamame, shelled, frozen | 1 cup | F
 Sesame seeds | 1 tbsp | P
 Vegetable oil | 1 tbsp | S
 - Rice | 15 | Cook the rice with 3 cups water, covered, on low until tender.
-- Chicken | 12 | Sear the chicken in the oil until golden and cooked through. Slice.
+- Chicken | 12 | Sear the chicken in the oil until golden and 74°C (165°F) inside. Slice.
 - Sauce | 3 | Simmer the soy sauce, mirin, sugar, garlic and ginger, thicken with the cornstarch mixed in a little water and toss with the chicken.
 - Pack | 5 | Steam the broccoli and edamame. Divide among 5 containers with the rice and sesame seeds. Keeps 4 days.
 
@@ -558,7 +558,7 @@ Salt and pepper | taste | S
 - Shells | 9 | Cook the shells until just tender, then rinse in cold water.
 - Filling | | Mix the ricotta, spinach, eggs, garlic, seasoning, half the mozzarella and half the parmesan. Season.
 - Fill | | Spread sauce in two 20 cm (8 in) foil pans. Fill the shells and nestle them in, then cover with the rest of the sauce and cheese.
-- Bake or freeze | 35 | Bake one covered at 190°C (375°F) for 25 minutes, then uncovered for 10. Wrap and freeze the other for up to 3 months and bake from frozen for about 75 minutes.
+- Bake or freeze | 35 | Bake one covered at 190°C (375°F) for 25 minutes, then uncovered for 10, until the filling reaches 74°C (165°F). Wrap and freeze the other for up to 3 months and bake from frozen for about 75 minutes, until the filling reaches 74°C (165°F).
 
 # pork-dumplings-freeze-50 | 10 | Medium
 Ground pork | 700 g | M
@@ -729,7 +729,7 @@ Soy sauce | 1 tbsp | P
 Jasmine rice | 1 1/2 cup | P
 Vegetable oil for frying | 2 cup | S
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
-- Fry | 10 | Cube the pork, toss with the egg, then all but 1 tbsp of the cornstarch. Shallow-fry until crisp and golden. Drain.
+- Fry | 10 | Cube the pork, toss with the egg, then all but 1 tbsp of the cornstarch. Shallow-fry in oil heated to 175°C (350°F) until crisp, golden and 71°C (160°F) inside. Drain.
 - Vegetables | 3 | Pour off all but 1 tbsp oil and stir-fry the chunked peppers and onion until crisp-tender.
 - Sauce | 3 | Add the pineapple and its juice, ketchup, vinegar, sugar, soy sauce and the last cornstarch mixed in a little water. Simmer until glossy.
 - Toss | | Add the pork, toss and serve right away with rice.

@@ -67,16 +67,15 @@ Salt | taste | S
 
 # tamagoyaki-on-rice | 2 | Medium
 Eggs | 4 | D
-Dashi or water | 3 tbsp | P
+Dashi or water | 4 tbsp | P
 Soy sauce | 1 tsp | P
-Mirin | 1 tbsp | P
-Sugar | 1 tsp | P
+Sugar | 2 tsp | P
 Cooked short-grain rice | 2 cup | P
 Furikake | 1 tbsp | P
 Green onions | 1 | V
 Vegetable oil | 1 tbsp | S
-- Mix | | Beat the eggs with the dashi, soy sauce, mirin and sugar without making them foamy.
-- Roll | 8 | Oil a small pan over medium-low. Pour in a thin layer, and when almost set, roll it to one end. Oil the pan, add another layer, lift the roll so egg flows under, and roll again. Repeat.
+- Mix | | Beat the eggs with the dashi, soy sauce and sugar without making them foamy.
+- Roll | 8 | Oil a small pan over medium-low. Pour in a thin layer, and when almost set, roll it to one end. Oil the pan, add another layer, lift the roll so egg flows under, and roll again. Repeat, then cook the finished roll a minute more on each side until no runny egg is left (74°C (165°F)).
 - Rest | 2 | Rest the roll, then slice. Serve over rice with furikake and green onions.
 
 # korean-egg-bread-gyeran-ppang | 6 | Easy
@@ -475,7 +474,7 @@ Cherry tomatoes | 150 g | V
 Olive oil | 1 tbsp | S
 Salt and pepper | taste | S
 - Steak | 8 | Season the steak and sear in the oil over high heat, 3 to 4 minutes a side, to {red}, basting with the butter and smashed garlic at the end. Rest.
-- Eggs | 3 | Fry the eggs in the same pan. Blister the tomatoes alongside.
+- Eggs | 4 | Fry the eggs in the same pan, covered, until the whites and yolks are firm. Blister the tomatoes alongside.
 - Serve | | Slice the steak and serve with the eggs and tomatoes.
 
 # keto-breakfast-casserole | 8 | Easy

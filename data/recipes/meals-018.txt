@@ -525,7 +525,7 @@ Vegan mayonnaise | 1/4 cup | P
 Ripe tomatoes | 2 | V
 Lettuce leaves | 4 | V
 Vegetable oil | 2 tbsp | S
-- Marinate | 10 | Slice the tempeh into thin strips and soak in the soy sauce, maple syrup, paprika, liquid smoke and 2 tbsp water.
+- Marinate | 30 | Slice the tempeh into thin strips and soak in the fridge in the soy sauce, maple syrup, paprika, liquid smoke and 2 tbsp water.
 - Fry | 6 | Fry in the oil until crisp and dark at the edges, adding the leftover marinade at the end to glaze.
 - Build | 2 | Toast the bread, spread with mayo and layer lettuce, tomato and tempeh bacon.
 
@@ -571,7 +571,7 @@ Salt | taste | S
 - Finish | 2 | Thicken with the rest of the cornstarch mixed with water, then slowly drizzle in the second beaten egg white while stirring. Finish with sesame oil, white pepper and green onions.
 
 # sweet-potato-and-black-bean-quesadillas | 4 | Easy
-Sweet potato | 1 | V
+Sweet potato | 2 | V
 Black beans (540 ml can) | 1 | P
 Ground cumin | 1 tsp | P
 Chili powder | 1 tsp | P
@@ -611,8 +611,8 @@ Fresh mint | 2 tbsp | V
 Fresh cilantro | 2 tbsp | V
 Shredded lettuce | 1 cup | V
 Salt | taste | S
-- Marinate | 20 | Mix 1/3 cup yogurt, the tandoori masala, garlic, half the lemon juice and salt and coat the chicken. 20 minutes works; 2 hours or more in the fridge (up to a day) gives the best flavour.
-- Cook | 15 | Broil or grill until charred and cooked through. Slice.
+- Marinate | 30 | Mix 1/3 cup yogurt, the tandoori masala, garlic, half the lemon juice and salt and coat the chicken. Marinate in the fridge: 30 minutes works; 2 hours or more (up to a day) gives the best flavour.
+- Cook | 15 | Broil or grill until charred and cooked through, 74°C (165°F). Slice.
 - Mint sauce | | Blend or chop the mint and cilantro into the rest of the yogurt with the rest of the lemon juice and salt.
 - Wrap | | Warm the naan and fill with lettuce, chicken, sliced onion and cucumber and mint sauce.
 

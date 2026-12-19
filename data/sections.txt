@@ -324,7 +324,7 @@ smoked-trout-salad | Salad: 1-6 | Dressing: 7-11
 italian-wedding-soup | Meatballs: 1-6,14 | Soup: 7-13
 wonton-soup | Wontons: 1-7,11 | Broth: 8,9,10
 spicy-tuna-poke-bowls | Tuna: 1,2,3 | Rice: 7,8,9 | Spicy mayo: 4,5 | Bowls: 6,10-14
-sushi-burritos | Sushi rice: 1,2,3,14 | Fillings: 4-6,9-12 | Spicy mayo: 7,8 | To serve: 13
+sushi-burritos | Sushi rice: 1-3,14 | Fillings: 4-6,9-12 | Spicy mayo: 7,8 | To serve: 13
 bulgogi-tofu-bowls | Tofu and marinade: 1-8,15 | Bowls: 9-14
 greek-orzo-salad-jars | Salad: 1-8 | Dressing: 9-13
 taco-pasta-salad | Salad: 1-9,13 | Dressing: 10,11,12

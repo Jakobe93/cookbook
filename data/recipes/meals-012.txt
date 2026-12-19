@@ -361,7 +361,7 @@ Chimichurri or salsa verde | 1/2 cup | P
 Olive oil | 3 tbsp | S
 Salt and pepper | taste | S
 - Roast | 25 | Heat the oven to 220°C (425°F). Roast the cubed sweet potatoes with 2 tbsp oil, paprika and salt. Add the broccoli for the last 12 minutes.
-- Steak | 8 | Season the steak with salt, pepper and garlic powder and sear in the rest of the oil to medium. Rest, then slice.
+- Steak | 8 | Season the steak with salt, pepper and garlic powder and sear in the rest of the oil to 63°C (145°F). Rest, then slice.
 - Pack | | Divide among 4 containers with the chimichurri on the side. Keeps 3 days. Reheat gently so the steak stays pink.
 
 # gochujang-chicken-prep-bowls | 5 | Easy
@@ -635,7 +635,7 @@ Green onions | 3 | V
 Jasmine rice | 1 1/2 cup | P
 Vegetable oil | 3 tbsp | S
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
-- Beef | 5 | Slice the beef thinly, toss with the cornstarch and 1 tbsp soy sauce and stir-fry in 2 tbsp oil over high heat until crisp at the edges. Set aside.
+- Beef | 5 | Slice the beef thinly, toss with the cornstarch and 1 tbsp soy sauce and stir-fry in 2 tbsp oil over high heat until crisp at the edges and cooked through (at least 63°C (145°F)). Set aside.
 - Aromatics | 3 | Fry the chilies, Sichuan pepper, garlic, ginger and bean paste in the rest of the oil, then the matchstick celery and carrot.
 - Sauce | 1 | Add the rest of the soy sauce, vinegar, sugar and beef and toss. Top with green onions and serve with rice.
 
