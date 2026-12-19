@@ -4,14 +4,14 @@ Butter, melted | 1/3 cup | D
 Sugar (crust) | 2 tbsp | P
 Cream cheese, softened | 900 g | D
 Sugar | 1 1/4 cup | P
-Sour cream | 1 cup | D
-Eggs, room temperature | 4 | D
+Sour cream | 1/2 cup | D
+Eggs, room temperature | 6 | D
 All-purpose flour | 2 tbsp | P
 Vanilla extract | 2 tsp | P
 Lemon zest | 1 tsp | V
 - Crust | 10 | Heat the oven to 175°C (350°F). Mix the crumbs, butter and sugar, press into a 23 cm springform pan and bake. Wrap the outside of the pan in foil.
 - Filling | | Beat the cream cheese and sugar on low until perfectly smooth, then the flour, sour cream, vanilla and zest. Add the eggs one at a time on low, just until mixed. Don't whip in air.
-- Bake | 70 | Pour over the crust, set the pan in a roasting pan and add hot water halfway up. Lower to 160°C (325°F) and bake until the edges are set and the centre still wobbles.
+- Bake | 90 | Pour over the crust, set the pan in a roasting pan and add hot water halfway up. Lower to 160°C (325°F) and bake until the edges are set and the centre reaches 74°C (165°F) on an instant-read thermometer; it will still wobble slightly.
 - Cool slowly | 60 | Turn off the oven, prop the door open and leave the cheesecake inside for an hour so it doesn't crack.
 - Chill | 480 | Run a knife around the edge and chill overnight before releasing the pan.
 
@@ -103,12 +103,12 @@ Eggs | 2 | D
 Vanilla extract | 1 tsp | P
 All-purpose flour | 1 1/2 cup | P
 Baking powder | 1 1/2 tsp | P
-Pineapple juice (from the can) | 1/2 cup | P
+Pineapple juice (from the can) | 3/4 cup | P
 Salt | 1/4 tsp | S
 - Topping | | Heat the oven to 175°C (350°F). Pour the melted butter into a 23 cm round pan, sprinkle with brown sugar and arrange the pineapple rings with a cherry in each.
 - Batter | 3 | Beat the butter and sugar, then the eggs and vanilla. Add the flour, baking powder and salt alternately with the pineapple juice. Spread over the fruit.
-- Bake | 40 | Bake until golden and a toothpick comes out clean.
-- Flip | 5 | Rest 5 minutes, then run a knife around the edge and flip onto a plate.
+- Bake | 45 | Bake until golden and a toothpick comes out clean.
+- Flip | 20 | Rest 20 minutes, then run a knife around the edge and flip onto a plate.
 
 # black-forest-cake | 12 | Hard
 All-purpose flour | 1 3/4 cup | P
@@ -407,7 +407,7 @@ Salt | pinch | S
 Whipping cream (35%) | 2 cup | D
 Milk | 1 cup | D
 Sugar | 1/3 cup | P
-Unflavoured gelatin | 1 tbsp | P
+Unflavoured gelatin | 2 1/2 tsp | P
 Vanilla extract | 2 tsp | P
 Mixed berries | 2 cup | F
 Sugar (compote) | 3 tbsp | P

@@ -170,12 +170,13 @@ Pumpkin purée | 1 cup | P
 Egg | 1 | D
 Vanilla extract | 1 tsp | P
 All-purpose flour | 2 cup | P
+Baking powder | 2 tsp | P
 Baking soda | 1 tsp | P
 Pumpkin pie spice | 2 tsp | P
 Chocolate chips | 1 1/2 cup | P
 Salt | 1/2 tsp | S
-- Dough | 3 | Heat the oven to 175°C (350°F). Beat the butter and sugar, then the pumpkin, egg and vanilla. Stir in the flour, baking soda, spice and salt, then the chips.
-- Bake | 14 | Scoop onto lined pans and bake until set. They stay soft and cakey.
+- Dough | 3 | Heat the oven to 175°C (350°F). Beat the butter and sugar, then the pumpkin, egg and vanilla. Stir in the flour, baking powder, baking soda, spice and salt, then the chips.
+- Bake | 12 | Scoop onto lined pans and bake until set. They stay soft and cakey.
 
 # almond-flour-cookies | 18 | Easy
 Almond flour | 2 cup | P
@@ -238,7 +239,7 @@ Anise extract or ground anise | 1/2 tsp | P
 Icing sugar | 1 1/2 cup | P
 Salt | 1/4 tsp | S
 - Dough | 3 | Beat the butter, brown sugar and molasses, then the egg. Stir in the flour, baking soda, spices, pepper, anise and salt.
-- Chill | 60 | Chill until firm. Heat the oven to 175°C (350°F).
+- Chill | 120 | Chill until firm. Heat the oven to 175°C (350°F).
 - Bake | 12 | Roll into 2.5 cm balls and bake until firm.
 - Coat | | Roll in icing sugar while warm, then again once cool. They get better after a few days.
 
@@ -504,7 +505,7 @@ Vanilla extract | 1 tsp | P
 Ripe pears or poached pears | 3 | V
 Apricot jam | 3 tbsp | P
 Salt | pinch | S
-- Pastry | 30 | Make a sweet pastry, press into a 23 cm tart tin and chill.
+- Pastry | 30 | Make a sweet pastry, press into a 23 cm tart tin and chill. Heat the oven to 190°C (375°F), line the shell with parchment and weights and bake 15 minutes, then remove the weights and bake 8 to 10 minutes more until pale golden. Lower the oven to 175°C (350°F).
 - Frangipane | 3 | Beat the soft butter and sugar, then the eggs, almond flour, vanilla and salt. Spread in the pastry.
 - Pears | | Peel, halve, core and thinly slice the pears, keeping each half together, and fan them into the frangipane like spokes.
 - Bake | 45 | Bake at 175°C (350°F) until golden and set.
@@ -561,7 +562,7 @@ Eggs | 3 | D
 Vegetable oil | 3/4 cup | S
 Sugar | 1 1/4 cup | P
 All-purpose flour | 2 cup | P
-Baking powder | 2 tsp | P
+Baking powder | 1 tsp | P
 Baking soda | 1 tsp | P
 Pumpkin pie spice | 2 tsp | P
 Cream cheese, softened | 225 g | D
@@ -810,7 +811,7 @@ Icing sugar (buttercream) | 1 1/2 cup | P
 Instant espresso powder | 1 tbsp | P
 Dark chocolate | 200 g | P
 Whipping cream (35%) | 3/4 cup | D
-- Joconde sponge | 8 | Heat the oven to 220°C (425°F) and line two 25 x 38 cm pans. Beat the almond flour, icing sugar and eggs until pale. Whip the whites with the sugar to stiff peaks and fold in with the flour and melted butter. Spread thin and bake until golden. Cool and cut into three equal rectangles.
+- Joconde sponge | 8 | Heat the oven to 220°C (425°F) and line one 25 x 38 cm pan. Beat the almond flour, icing sugar and eggs until pale. Whip the whites with the sugar to stiff peaks and fold in with the flour and melted butter. Spread thin and bake until golden. Cool and cut into three equal rectangles.
 - Syrup and buttercream | 4 | Dissolve the sugar in the hot coffee. Beat the soft butter with the icing sugar and espresso powder dissolved in a splash of water until fluffy.
 - Ganache | 5 | Pour the hot cream over 140 g of the chocolate and stir smooth.
 - Layer | 60 | Soak each sponge with coffee syrup. Layer sponge, buttercream, sponge, ganache, sponge, buttercream, chilling between layers until firm.

@@ -460,12 +460,12 @@ Salt | pinch | S
 
 # palmiers | 24 | Easy
 Frozen puff pastry sheet, thawed | 1 | F
-Sugar | 2/3 cup | P
+Sugar | 1/2 cup | P
 Ground cinnamon | 1 tsp | P
 Salt | pinch | S
 - Roll | | Sprinkle the counter with half the sugar mixed with the cinnamon and salt. Lay the pastry on it, sprinkle with the rest and roll into a 25 x 35 cm rectangle, pressing the sugar in.
 - Fold | 20 | Fold both long sides in to meet in the middle, then fold again, then close like a book. Chill.
-- Bake | 14 | Heat the oven to 200°C (400°F). Slice 1 cm thick and bake, flipping halfway, until caramelized and golden.
+- Bake | 16 | Heat the oven to 200°C (400°F). Slice 1 cm thick and bake, flipping halfway, until caramelized and golden.
 
 # cinnamon-sugar-doughnut-holes | 30 | Easy
 All-purpose flour | 2 cup | P
@@ -536,7 +536,7 @@ Dark chocolate | 115 g | P
 Whipping cream (35%) | 1/2 cup | D
 Salt | 1/4 tsp | S
 - Choux | 3 | Boil the water, butter and salt, add the flour and stir to a ball. Cool slightly and beat in the eggs one at a time until glossy.
-- Bake | 25 | Pipe 24 small mounds on lined pans and bake at 200°C (400°F) until puffed and deep golden. Cool.
+- Bake | 25 | Pipe 24 small mounds on lined pans and bake at 200°C (400°F) until puffed and deep golden. Turn the oven off, prop the door open and leave the puffs inside for 20 minutes to dry out. Cool.
 - Sauce | 2 | Pour the hot cream over the chocolate and stir smooth.
 - Fill | | Split the puffs, fill with small scoops of ice cream and pour the warm chocolate over to serve.
 
@@ -662,7 +662,7 @@ Cornstarch | 2 tbsp | P
 Whipped cream | 1 cup | D
 - Crust | 10 | Heat the oven to 175°C (350°F). Mix the crumbs and butter, press into a 23 cm springform pan and bake. Wrap the outside in foil.
 - Filling | | Beat the cream cheese and brown sugar until smooth, then the pumpkin, sour cream, spice, vanilla and cornstarch. Add the eggs one at a time on low.
-- Bake | 70 | Pour into the crust, set in a water bath and bake at 160°C (325°F) until the edges are set and the centre wobbles.
+- Bake | 90 | Pour into the crust, set in a water bath and bake at 160°C (325°F) until the edges are set and the centre reaches 74°C (165°F) on an instant-read thermometer; it will still wobble slightly.
 - Cool and chill | 480 | Cool in the turned-off oven with the door ajar for an hour, then chill overnight. Serve with whipped cream.
 
 # raspberry-white-chocolate-blondies | 16 | Easy

@@ -288,9 +288,9 @@ Salt | 1/2 tsp | S
 Sugar | 1 cup | P
 Light corn syrup | 1/2 cup | P
 Water | 1/4 cup | S
-Raw peanuts | 1 1/2 cup | P
+Raw peanuts | 1 cup | P
 Butter | 2 tbsp | D
-Baking soda | 1 tsp | P
+Baking soda | 1/2 tsp | P
 Vanilla extract | 1 tsp | P
 Salt | 1/2 tsp | S
 - Boil | 10 | Boil the sugar, corn syrup and water until it reaches 115°C (240°F).
@@ -316,7 +316,7 @@ Sprinkles or flaky salt | 2 tbsp | P
 - Dip | | Dip each pretzel with a fork, tap off the excess and lay on parchment.
 - Set | 20 | Add sprinkles or flaky salt and chill until set.
 
-# puppy-chow-muddy-buddies | 8 | Easy
+# puppy-chow-muddy-buddies | 16 | Easy
 Rice or corn square cereal (gluten-free) | 9 cup | P
 Semi-sweet chocolate chips | 1 cup | P
 Peanut butter | 1/2 cup | P

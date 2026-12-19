@@ -1,0 +1,213 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# nanaimo-bars
+src Taste of Home | https://www.tasteofhome.com/recipes/calgary-nanaimo-bars
+src Spend With Pennies | https://www.spendwithpennies.com/nanaimo-bars/
+ok  Taste of Home (8-inch pan): 1/4 cup sugar, 1/4 cup cocoa, 3/4 cup butter, 2 cups crumbs, 1 cup coconut; filling 2 cups icing sugar, 2 tbsp custard/pudding mix, 3 tbsp milk; glaze 3 oz chocolate. Spend With Pennies (9x9): 2 cups crumbs, 1 cup coconut, 3 tbsp custard powder, 3 cups icing sugar, 5 oz chocolate. Ours (20 cm pan) is in the same range.
+fix Base egg step: now cook, stirring constantly, until thickened and 74°C (165°F) on a thermometer: Taste of Home cooks the egg mixture to 160°F; our step had no temperature for the egg
+# neapolitan-ice-cream-bars
+src Straus Family Creamery | https://www.strausfamilycreamery.com/recipe/neapolitan-ice-cream-bars/
+src Very Best Baking | https://www.verybestbaking.com/node/30666
+ok  Straus uses 3 pints (about 6 cups) ice cream in a 9x5 loaf pan for 12 bars, chocolate then vanilla then strawberry, frozen at least 12 hours. Very Best Baking uses 3 x 14 oz tubs in a 9x5 pan, frozen at least 3 hours. Ours uses 9 cups in a larger 23 cm square pan, which scales fine.
+ok  Both sources layer softened ice cream over a cookie base and freeze until firm before slicing; ours freezes 40 min between layers then until solid (about 8 hours total), same method. No eggs or meat, so no safety temperature needed.
+# new-york-cheesecake
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/new-york-style-cheesecake.html
+src Brown Eyed Baker | https://www.browneyedbaker.com/new-york-style-cheesecake-recipe/comment-page-9/
+ok  Once Upon a Chef uses 32 oz cream cheese, 2 cups sugar, 3 tbsp flour, 6 eggs, 1/2 cup sour cream; Brown Eyed Baker 40 oz cream cheese, 1 1/2 cups sugar, 6 eggs plus 2 yolks, 1/3 cup sour cream. Ours (900 g cream cheese, 1 1/4 cups sugar, 2 tbsp flour) agrees on cheese, sugar and flour.
+fix Eggs 4 -> 6: both sources use 6 whole eggs for 900 g to 1.1 kg cream cheese; 4 would set too soft
+fix Sour cream 1 cup -> 1/2 cup: Once Upon a Chef uses 1/2 cup and Brown Eyed Baker about 1/3 cup; 1 cup made the batter too loose
+fix Bake step 70 -> 90 min and added centre temperature 74°C (165°F): Once Upon a Chef bakes 90 to 105 min at 165°C in a water bath; egg dishes must reach 74°C or be set
+# no-bake-chocolate-oat-cookies
+src Taste of Home | https://www.tasteofhome.com/recipes/no-bake-chocolate-oat-cookies/
+src Love and Lemons | https://www.loveandlemons.com/NO-BAKE-COOKIES/
+ok  Taste of Home uses 2 cups sugar, 1/2 cup butter, 1/2 cup milk, 6 tbsp cocoa, 3 cups oats; Love and Lemons 1 cup sugar, 1/2 cup butter, 1/2 cup milk, 1/4 cup cocoa, 3/4 cup peanut butter, 3 cups oats for 24 cookies. Ours (2 cups sugar, 1/2 cup peanut butter, 3 cups oats, 24) is within range.
+fix Boil 1 min -> 2 min: both sources hold a rolling boil for 2 minutes so the cookies set firm
+# no-churn-vanilla-ice-cream
+src Jessica Gavin | https://www.jessicagavin.com/how-to-make-no-churn-ice-cream/
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/no-churn-vanilla-ice-cream-1-12736856
+ok  Jessica Gavin uses 14 oz condensed milk, 2 tsp vanilla, 2 cups cream, freeze about 6 hours in a 9x5 loaf pan for about 10 servings; Food Network 14 oz can, 2 cups cream, about 2 1/2 tsp vanilla total, 1/4 tsp salt, freeze at least 5 hours. Ours (300 ml can, 2 cups cream, 1 tbsp vanilla, 6 hours) agrees.
+# oatmeal-chocolate-chip-cookies
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/oatmeal-chocolate-chip-cookies.html
+src Sally's Baking Addiction | https://sallysbakingaddiction.com:443/oatmeal-chocolate-chip-cookies/
+ok  Sally's: 1 cup butter, 1 1/2 cups sugar, 1 2/3 cups flour, 3 cups oats, 1 3/4 cups chips, 2 eggs, 350°F for 13-14 min (about 33 cookies). Ours is about 3/4 of that for butter and flour with the same 3 cups oats, so it is a bit oatier but the butter:flour ratio matches. Once Upon a Chef is flour-heavy (2 cups flour, 1 cup oats) and bakes 12-15 min at 350°F.
+ok  Oven 175°C (350°F), 1 tsp baking soda and 2 eggs match both sources. Our 11 min is slightly under their 12-15 min range, but the step says to bake until golden at the edges and soft in the middle, which is what both sources describe.
+# oatmeal-fudge-bars
+src Brown Eyed Baker | https://www.browneyedbaker.com/oatmeal-fudge-bars/comment-page-1/
+src The View from Great Island | https://theviewfromgreatisland.com/oatmeal-fudge-bars/
+ok  Brown Eyed Baker (8-inch pan, 16 bars): 1 1/4 cups brown sugar, 1 cup flour plus 1 cup oats, 10 tbsp butter, 1 1/2 cups chips, 325°F, base 12 min then 25-30 min. The View from Great Island (9x9, 12 bars): 1 cup butter, 2 cups flour, 1/2 cup condensed milk fudge, 350°F for 28-35 min. Ours (23 x 33 cm, 24 bars, 2 cups sugar, 2 1/2 cups flour, 3 cups oats, 2 cups chips plus condensed milk) scales to these.
+ok  Both press about two-thirds of the dough as a base, add the fudge and crumble the rest on top, as ours does; 175°C (350°F) and 25 min bake until golden agree with the 25-35 min range.
+# oatmeal-raisin-cookies
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/soft-chewy-oatmeal-raisin-cookies/comment-page-2/
+src RecipeTin Eats | https://www.recipetineats.com/oatmeal-raisin-cookie-soft-chewy/comment-page-11/
+ok  Sally's: 1 cup butter, 1 cup brown plus 1/4 cup white sugar, 2 eggs, 1 2/3 cups flour, 1 tsp soda, 1 1/2 tsp cinnamon, 3 cups oats, 1 cup raisins, 350°F for 12-14 min, 26-30 cookies. RecipeTin Eats: 250 g butter, 2 cups sugar, 1 1/2 cups flour, 3 cups oats, 1 1/2 cups raisins, 180°C, 22-25 min for big cookies.
+ok  Ours (3/4 cup butter, 1 1/4 cups flour, same sugars, eggs, soda, cinnamon, oats and raisins as Sally's, 175°C, 12 min, 24 cookies) agrees within normal variation; 2-tablespoon balls match Sally's size.
+# opera-cake
+src The Big Man's World | https://thebigmansworld.com/opera-cake/
+src Preppy Kitchen | https://preppykitchen.com/opera-cake/
+ok  Big Man's World: 1 1/4 cups almond flour, 1/4 cup flour, 1 cup powdered sugar, 2 tbsp melted butter, 5 eggs + 5 whites, joconde at 200°C for 9-10 min; ganache 3/4 cup cream + 170 g chocolate; 1 cup butter in the buttercream; serves 12. Preppy Kitchen: 1 1/4 cups almond flour, 1/4 cup flour, 3/4 cup powdered sugar, 3 tbsp butter, 4 eggs + 3 whites, 425°F for 8-10 min, serves 10. Ours (1 cup almond flour, 1 cup icing sugar, 3 eggs + 3 whites, 220°C, 8 min, 140 g chocolate + 3/4 cup cream) is in range. Both sources spike the syrup with Cointreau or brandy; ours has none, which stays.
+fix Sponge pan: "two 25 x 38 cm pans" -> "one 25 x 38 cm pan": Preppy Kitchen bakes this much batter (1 1/4 cups almond flour, 7 eggs and whites) in one jelly-roll pan and cuts it in three; ours has the same amount in about 3/4 of that area, so two pans would give sponge too thin to cut into three layers
+# paczki-polish-doughnuts
+src Brown Eyed Baker | https://www.browneyedbaker.com/paczki-recipe/
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/paczki-polish-doughnuts-recipe
+ok  Brown Eyed Baker (20-24 paczki): 2 cups milk, 5-6 cups flour, 3/4 cup sugar, 1 egg + 4 yolks, 4 tbsp butter, 3-inch rounds 1/2 inch thick, fry at 350°F. King Arthur (12): 2/3 cup milk, 2 3/4 cups flour, 1/3 cup sugar, 1 egg + 2 yolks, 4 tbsp butter, 2 3/4-inch cutter, 350-360°F, 2-3 min per side. Ours (1 cup milk, 4 cups flour, 1/3 cup sugar, 1 egg + 4 yolks, 7 cm rounds 1.5 cm thick, 175°C (350°F), 2 min per side) falls inside these ranges.
+ok  King Arthur's first rise is about 1 hour and second rise 30-45 min; Brown Eyed Baker's second rise is about 30 min. Ours (90 min, then rise until puffy) agrees. Neither source uses alcohol, and ours has none.
+# pain-au-chocolat
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/pain-au-chocolat-recipe
+src Tasting Table | https://www.tastingtable.com/1497437/easy-well-easier-pain-au-chocolat-recipe/?zsource=yahoo
+ok  King Arthur uses 4 x 6 inch pieces with 1-2 chocolate sticks each, egg glaze, 425°F for 18-20 min. Tasting Table uses 4 oz dark chocolate for 10 pastries, egg wash, 400°F for 25 min. Ours (10 x 13 cm pieces, 2 batons each, egg and milk wash, 200°C (400°F) for 20 min) agrees.
+ok  Both sources make laminated yeast dough; ours uses thawed all-butter puff pastry as a shortcut, so the long chilling and final proof do not apply. Our 30 min chill before baking keeps the pastry cold, as in both sources.
+# palmiers
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/palmiers.html
+src Sugar Spun Run | https://sugarspunrun.com/palmiers/
+ok  Once Upon a Chef: 3/4 cup sugar and 1 1/2 tsp cinnamon for 2 sheets (30 cookies), 1/2 inch slices, 400°F for 12 min then 5-6 min after flipping. Sugar Spun Run: 3/4 cup sugar and 2 tsp cinnamon, 1/2 inch slices, 415°F for 13-15 min, 35 cookies, chill 1 hour.
+fix Sugar 2/3 cup -> 1/2 cup: both sources use about 3/4 cup for two sheets of pastry, so ours (2/3 cup for one sheet) was nearly double and would burn
+fix Bake 14 min -> 16 min: our slices are 1 cm and the sources bake 13-18 min at 205-215°C
+# panna-cotta-with-berry-compote
+src Natasha's Kitchen | https://natashaskitchen.com/panna-cotta/
+src Women's Weekly Food | https://www.womensweeklyfood.com.au/recipe/dessert/vanilla-panna-cotta-with-berry-compote-15423/
+ok  Natasha's Kitchen: 2 cups cream, 1 cup milk, 1 cup sour cream, 1/2 cup + 1 tbsp sugar, 2 1/2 tsp gelatin, chill 4-6 hours, berry sauce from 2 cups berries with 1/4 cup sugar. Ours (2 cups cream, 1 cup milk, 1/3 cup sugar, 2 cups berries with 3 tbsp sugar) agrees on cream, milk, sugar, compote and a 4 hour chill.
+fix Gelatin 1 tbsp -> 2 1/2 tsp: Natasha's uses 2 1/2 tsp for 4 cups liquid and Women's Weekly 3/4 tsp for about 1 cup; 1 tbsp for 3 cups would set rubbery instead of with a gentle wobble
+# peach-cobbler
+src Well Plated | https://www.wellplated.com/prize-peach-cobbler/
+src Southern Plate | https://www.southernplate.com/peach-cobbler-easy/comment-page-5/
+ok  Well Plated (batter cobbler, serves 6-8): 3/4 cup flour, 1 cup sugar, 2 tsp baking powder, 3/4 cup milk, 1/2 cup butter melted in the dish, batter poured over without stirring, 3 lb (5-6) peaches with 3/4 cup sugar, 350°F for 1 hour. Southern Plate (serves 6): 1 cup flour, 1 cup sugar, 1 cup milk, 1 stick butter, 350°F for 45-55 min.
+ok  Ours (1 cup flour, 1 cup sugar, 2 tsp baking powder, 1 cup milk, 1/2 cup butter, 6 peaches with 1/2 cup brown sugar, 190°C (375°F) for 40 min, serves 8) uses the same batter method and ratios; a hotter oven explains the shorter time.
+# peach-pie
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/peach-pie-recipe
+src Natasha's Kitchen | https://natashaskitchen.com/peach-pie/
+ok  Sally's: 8 cups peaches, 2/3 cup sugar, 1/2 cup flour, 425°F 20 min then 375°F 45-50 min, cool at least 4 hours, serves 8-10. Natasha's: 6 1/2 cups sliced peaches, 2/3 cup sugar, 3 tbsp cornstarch, 425°F 20 min then 375°F 35-45 min, cool 2-4 hours, serves 8. Ours (6 peaches, 3/4 cup sugar, 1/4 cup cornstarch, 220°C then 190°C, 60 min total, 3 hour cool) agrees.
+ok  Both sources fill until bubbling in the centre (200°F / 93°C filling), as ours says "until bubbling thickly"; crust ingredients 2 1/2 cups flour, 1 cup butter match a standard double crust.
+# peanut-brittle
+src Sugar Spun Run | https://sugarspunrun.com/peanut-brittle-recipe/
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/the-best-peanut-brittle-7473890
+ok  Sugar Spun Run: 1 cup sugar, 1/2 cup corn syrup, 1/4 cup water, 1 cup peanuts, 2 tbsp butter; boil to 250°F, add peanuts, cook to 305°F (151°C). Ours uses the same sugar, syrup, water, butter and 150°C (300°F) peanut stage.
+fix Baking soda 1 tsp -> 1/2 tsp: both sources use 1/2 tsp (Food Network even for 2 cups sugar); 1 tsp for 1 cup sugar tastes soapy
+fix Peanuts 1 1/2 cups -> 1 cup: Sugar Spun Run uses 1 cup per 1 cup sugar and Food Network 1 1/2 cups per 2 cups sugar; ours had double the proportion
+# peanut-butter-cookies
+src Cooking Classy | https://www.cookingclassy.com/classic-peanut-butter-cookies/comment-page-42/
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/classic-peanut-butter-cookies
+ok  Cooking Classy (24 cookies): 1/2 cup butter, 3/4 cup peanut butter, 1 cup sugar total, 1 egg, 1 1/3 cups flour, 350°F for 9 min. Sally's (30 cookies): 1 cup butter, 1 cup peanut butter, 1 3/4 cups sugar, 2 eggs, 3 cups flour, 350°F for 12-13 min. Ours matches on butter, sugar, egg, flour, soda, oven and 10 min bake.
+fix Peanut butter 1 cup -> 3/4 cup: Cooking Classy uses 3/4 cup with the same butter, egg and flour for 24 cookies; Sally's uses even less per cup of flour, so 1 cup would be greasy and spread
+# peanut-butter-ice-cream-pie
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/peanut-butter-ice-cream-pie
+src Celebrating Sweets | https://celebratingsweets.com/peanut-butter-fudge-ice-cream-pie
+ok  Sally's (springform, serves 12): about 2 cups chocolate cookie crumbs with 5 tbsp butter, 1 quart ice cream, 1/4 cup peanut butter, freeze at least 6 hours. Celebrating Sweets (9-inch pie, serves 10): 20 cookies with 4 tbsp butter, 1 1/2 quarts ice cream, 1/2 cup peanut butter, 1/2 cup chopped peanut butter cups, fudge sauce. Ours (1 1/2 cups crumbs with 1/3 cup butter, 4 cups ice cream, 2/3 cup peanut butter, 1 cup peanut butter cups, 6 hour freeze) is in the same range.
+# peanut-butter-marshmallow-squares
+src Seasons and Suppers | https://www.seasonsandsuppers.ca/peanut-butter-marshmallow-squares
+src Food.com | https://www.food.com/recipe/peanut-butter-marshmallow-squares-406380
+ok  Seasons and Suppers (9x9, 16 squares): 2 cups butterscotch chips, 1 cup peanut butter, 1/2 cup butter, 4 cups mini marshmallows, cool 10-15 min before folding in, chill 1 hour. Food.com: 300 g butterscotch chips, 1 cup peanut butter, 1/2 cup butter, 200 g mini marshmallows.
+fix Butterscotch chips 1 1/2 cups -> 2 cups: Seasons and Suppers uses 2 cups and Food.com a 300 g bag for the same 1 cup of peanut butter, so the mixture sets properly
+fix Butter 1/4 cup -> 1/2 cup: both sources use 1/2 cup butter with 1 cup peanut butter
+# pear-crisp
+src Well Plated | https://www.wellplated.com/pear-crisp/
+src Taste of Home | https://www.tasteofhome.com/recipes/fresh-pear-crisp/
+ok  Well Plated (9x9, serves 6-8): 6 pears, 1/4 cup sugar, 2 tbsp flour, topping 1 cup oats, 1/2 cup + 1/4 cup flour, 1/2 cup butter, 350°F for 40-45 min. Taste of Home (13x9, serves 12): 8 pears, 1/2 cup sugar, topping 1 cup flour, 1 cup oats, 1/2 cup brown sugar, 1/2 cup butter, 350°F for 35-40 min.
+ok  Ours (6 pears, 1/4 cup sugar, 1 tbsp cornstarch, 1 cup oats, 3/4 cup flour, 3/4 cup brown sugar, 1/2 cup butter, 190°C (375°F) for 40 min) agrees; the brown sugar is a little above Taste of Home's 1/2 cup but within normal variation.
+# pear-frangipane-tart
+src The Little Epicurean | https://www.thelittleepicurean.com/pear-frangipane-tart
+src A Beautiful Plate | https://www.abeautifulplate.com/pear-frangipane-tart/comment-page-1/
+ok  The Little Epicurean: 3 pears, frangipane of 6 tbsp butter, 2 eggs, almond paste, 350°F for 38-40 min, serves 8. A Beautiful Plate (10-inch): 8 tbsp butter, 115 g sugar, 115 g almond flour, 3 eggs, 3 poached pears, 375°F for 40-55 min. Ours (1/2 cup butter, 1/2 cup sugar, 1 cup almond flour, 2 eggs, 3 pears, 175°C for 45 min) has the same 1:1:1 butter, sugar and almond ratio.
+fix Pastry step: added blind baking (190°C (375°F), weights 15 min, then 8-10 min without) and the oven drop to 175°C: both sources bake the shell first (Little Epicurean 8 + 6 min, A Beautiful Plate 20 + 10-15 min); an unbaked shell under wet frangipane stays raw and soggy
+# pecan-pie
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/my-favorite-pecan-pie-recipe/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/pecan-pie.html
+ok  Sally's: 3 eggs, 1 cup corn syrup, 1/2 cup brown sugar, 1/4 cup butter, 2 1/2 cups pecans, 350°F for 50-55 min. Once Upon a Chef: 3 eggs, 1 cup corn syrup, 1/2 cup brown sugar, 5 tbsp butter, 2 1/2 cups pecans, 350°F for 50-55 min, cool about 4 hours. Ours has the same eggs, butter, oven and 55 min bake.
+fix Brown sugar 1 cup -> 1/2 cup and syrup 3/4 cup -> 1 cup: both sources use 1/2 cup brown sugar with 1 cup syrup; ours was far sweeter and runnier
+fix Pecans 2 cups -> 2 1/2 cups: both sources use 2 1/2 cups for one 9-inch pie
+fix Bake step now says to bake until the centre reaches 74°C (165°F) with only a slight wobble: a custard filling with eggs must reach 74°C; neither source gives a temperature, ours had none
+fix Cool 120 min -> 240 min: Once Upon a Chef cools about 4 hours so the filling sets for clean slices
+# pecan-sandies
+src Taste Better From Scratch | https://tastesbetterfromscratch.com/pecan-sandies/
+src Brown Eyed Baker | https://www.browneyedbaker.com/pecan-sandies/
+ok  Taste Better From Scratch (24 cookies): 1 cup butter, 1/2 cup light brown + 1/4 cup white sugar, 2 cups flour, 1 1/2-2 cups pecans, 2 tsp vanilla, 350°F for 15-17 min after a 20 min chill. Brown Eyed Baker (12 cookies): 1/2 cup butter, 1/2 cup brown sugar, 1 cup flour, 1 cup pecans, 350°F for 15-17 min.
+ok  Ours (1 cup butter, 3/4 cup mixed sugars, 2 cups flour, 1 cup pecans, 2 tsp vanilla, 30 min chill, 160°C (325°F) for 18 min) matches; the lower oven and 18 min are a gentle variation for a pale sandy cookie.
+# peppermint-bark
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/peppermint-bark
+src Budget Bytes | https://www.budgetbytes.com/peppermint-bark/
+ok  Sally's (18 oz chocolate, 8-9 inch pan): 1/2 tsp peppermint extract total, 2-3 candy canes, chill 10-15 min between layers and about 1 hour at the end. Budget Bytes (16 oz, 8x8, 16 pieces): 1/2 tsp extract total, 5 candy canes, chill 10-12 min between layers and about 1 hour. Ours (600 g chocolate, 1/2 tsp extract, 6 candy canes, 15 then 60 min chill, 24 pieces) agrees.
+# pfeffernusse
+src Taste of Home | https://www.tasteofhome.com/recipes/pfeffernuesse-cookies/
+src The View from Great Island | https://theviewfromgreatisland.com/pfeffernusse-cookies-recipe/
+ok  Taste of Home: 4 cups flour, 1/2 cup butter and shortening, 1/2 cup molasses + 1/4 cup honey, 1 1/4 cups sugar, 2 eggs, 1 1/2 tsp baking soda, 1-inch balls, 325°F for 12-15 min, rolled in icing sugar while warm. The View from Great Island: 3 3/8 cups flour, 1 cup butter, 1/2 cup molasses + 1/2 cup honey, 2 eggs, 1 tsp soda, 350°F for 8-10 min. Ours (2 1/2 cups flour, 1/2 cup butter, 3/4 cup brown sugar, 1/4 cup molasses, 1 egg, 175°C for 12 min, 2.5 cm balls) is in range; the spice mix and pepper match.
+fix Chill 60 min -> 120 min: both sources chill the dough at least 2 hours so the balls hold their shape
+# pineapple-upside-down-cake
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/pineapple-upside-cake/
+src RecipeTin Eats | https://www.recipetineats.com/pineapple-upside-down-cake/
+ok  Sally's: 1/4 cup butter + 1/2 cup brown sugar topping, 6 tbsp butter, 3/4 cup sugar, 1 1/2 cups flour, 9-inch pan, 350°F for 43-48 min, serves 8-10. RecipeTin Eats: 1/2 cup brown sugar, 1 stick butter, 3/4 cup sugar, 2 eggs, 1 1/2 cups flour, 9-inch pan, 180°C for 45 min, serves 10-12. Ours matches on butter, sugar, eggs, flour and topping.
+fix Pineapple juice 1/2 cup -> 3/4 cup: both sources use about 5/6 cup of liquid (juice, milk and sour cream) for the same flour; ours with 1/2 cup was drier
+fix Bake 40 min -> 45 min: Sally's bakes 43-48 min and RecipeTin Eats 45 min at 175-180°C
+fix Rest 5 min -> 20 min before flipping: both sources cool the cake in the pan 20 minutes before inverting
+# plum-galette
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/plum-galette.html
+src Jo Cooks | https://www.jocooks.com/recipes/plum-galette/
+ok  Once Upon a Chef: 1 1/2 cups flour, 12 tbsp butter, 1/4 cup water, 1 lb plums, 2 tbsp flour thickener, 350°F for 55-65 min, serves 8. Jo Cooks: 1 1/4 cups flour, 8 tbsp butter, 1/4 cup sour cream + 1/4 cup ice water, 1 lb plums, 1/3 cup brown sugar, 425°F for 45 min, 12-inch round, serves 8.
+ok  Ours (1 1/4 cups flour, 1/2 cup butter, 4 tbsp ice water, 6 plums, 1/3 cup brown sugar, 1 tbsp cornstarch, 200°C, 40 min, 30 cm circle, serves 8) matches Jo Cooks closely and sits between the two on oven and time.
+# poached-pears-in-spiced-syrup
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/poached-pears.html
+src Pint Sized Baker | https://pintsizedbaker.com/easy-poached-pears-alcohol-free/
+ok  Once Upon a Chef (serves 4): 4 pears, 3 cups water, 3/4 cup sugar, cinnamon, citrus peel, 1 star anise, simmer 20-25 min until a knife slides in, then boil the liquid down by half (10-15 min). Pint Sized Baker: 3 pears, 1 quart water, 1 1/2 cups sugar, cinnamon, simmer 20 min. Ours (4 pears, 4 cups water or grape juice, 3/4 cup sugar, 25 min poach, reduce by half) agrees.
+ok  Once Upon a Chef uses 1 cup white wine; ours has none (water or red grape juice), and that stays. No safety temperature needed.
+# portuguese-custard-tarts-pasteis-de-nata
+src Delicious Magazine | https://www.deliciousmagazine.co.uk/recipes/portuguese-custard-tarts-pasteis-de-nata/
+src Leite's Culinaria | https://leitesculinaria.com/7759/recipes-pasteis-de-nata.html/comment-page-3
+ok  Leite's: 1 1/4 cups milk, 3 tbsp flour, 1 1/3 cups sugar, 2/3 cup water, 6 egg yolks, syrup to 104°C (220°F), oven 290°C, 15-17 min in classic tins. Delicious: 500 ml milk, 70 g flour, 485 g sugar, 200 ml water, 6 yolks, syrup to 108°C, 250°C for 15 min.
+fix Sugar 3/4 cup -> 1 cup and water 1/3 cup -> 1/2 cup: both sources use about 1 part sugar to 1 part milk; ours was far less sweet and the syrup too thick to stir into the custard
+fix Flour 2 tbsp -> 3 tbsp: Leite's uses 3 tbsp for 1 1/4 cups milk
+fix Bake step now says custard should be set and reach 74°C (165°F): yolk custard must be fully set; neither source gives a temperature
+# pouding-chomeur
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/pouding-chmeur-9390226.amp
+src Seasons and Suppers | https://www.seasonsandsuppers.ca/pudding-chomeur/
+ok  Food Network (9-inch pan, serves 6-8): 1 cup maple syrup + 1 cup cream, batter with 1/2 cup sugar, 6 tbsp butter, 2 eggs, 1 cup flour, 1 1/2 tsp baking powder, 375°F for 24-27 min. Seasons and Suppers (9x9, serves 12): 1 1/2 cups flour, 1/4 cup butter, 3/4 cup sugar, 1 egg, 3/4 cup milk, 1 tsp baking powder, maple sauce, 350°F for 30-40 min.
+ok  Ours (1 1/2 cups maple syrup + 1 cup cream, 1 1/2 cups flour, 1/3 cup butter, 1/2 cup sugar, 2/3 cup milk, 190°C (375°F) for 35 min in a 23 x 33 cm dish, serves 8) is the same method with a larger dish, so a little more sauce and time is right.
+# profiteroles
+src RecipeTin Eats | https://www.recipetineats.com/profiteroles/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/profiteroles.html
+ok  RecipeTin Eats: 1 cup water, 100 g butter, 1 cup flour, 4 eggs (40-50 small balls), chocolate sauce 250 g chocolate + 1 cup cream. Once Upon a Chef: 1/2 cup flour, 4 tbsp butter, 2 eggs (12 puffs), 1/4 cup cream + 2 oz chocolate. Ours (1 cup water, 1/2 cup butter, 1 cup flour, 4 eggs, 24 puffs, 115 g chocolate + 1/2 cup cream, 200°C) matches the ratios.
+fix Bake step: added piercing/drying - turn the oven off and leave the puffs inside with the door open about 20 min: both sources dry or re-bake pierced puffs so they stay crisp instead of collapsing
+# puffed-wheat-squares
+src Chatelaine | https://chatelaine.com/recipe/desserts/puffed-wheat-squares/
+src Jo Cooks | https://www.jocooks.com/recipes/puffed-wheat-squares/
+ok  Chatelaine (13 x 9, 20 squares): 7 cups puffed wheat, 1 cup brown sugar, 1/2 cup butter, 1/2 cup honey, boil 2-3 min. Jo Cooks (9x13, 12 servings): 8 cups puffed wheat, 1/2 cup butter, 1 cup corn syrup, 1 cup sugar, 1/4 cup cocoa, boil about 2 min. Ours has the same 8 cups cereal, 1/2 cup butter and 1 cup sugar.
+fix Boil 1 minute -> 2 minutes: both sources boil the syrup 2 minutes (Chatelaine 2-3) so the squares set instead of staying sticky
+# pumpkin-cheesecake
+src Jessica Gavin | https://www.jessicagavin.com/pumpkin-cheesecake/
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/classic-pumpkin-cheesecake-11770793
+ok  Food Network: 24 oz cream cheese, 1 can (15 oz) pumpkin, 1 1/2 cups sugar, 1/4 cup sour cream, 4 eggs, 325°F water bath for about 90 min. Jessica Gavin: 2 lb cream cheese, 1 1/2 cups pumpkin, 4 eggs, 1/3 cup sour cream, 325°F for 90-105 min, centre 150°F and edges 165-170°F. Ours (680 g cream cheese, 398 ml pumpkin, 3 eggs plus 2 tbsp cornstarch, 1/2 cup sour cream) agrees on the base.
+fix Bake step 70 -> 90 min and added centre temperature 74°C (165°F): both sources bake 90-105 min at 163°C in a water bath; egg dishes must be set or reach 74°C
+# pumpkin-cheesecake-bars
+src Dinner at the Zoo | https://www.dinneratthezoo.com/pumpkin-cheesecake-bars/
+src Live Well Bake Often | https://www.livewellbakeoften.com/pumpkin-cheesecake-bars/
+ok  Live Well Bake Often (9-inch pan, 16 bars): 452 g cream cheese, 3/4 cup sugar, 1 1/4 cups pumpkin, 2 eggs, 325°F for 33-38 min, chill 2-3 hours. Dinner at the Zoo (9x13, 24): 6 blocks cream cheese, 2 1/4 cups sugar, 1 1/2 cups pumpkin, 6 eggs, 300°F for 70 min. Ours (450 g cream cheese, 2/3 cup sugar, 1 cup pumpkin, 2 eggs, 160°C for 40 min) matches Live Well Bake Often.
+fix Bake step now says the centre reaches 74°C (165°F) with only a slight wobble: egg dishes must be set or reach 74°C and ours had no temperature
+# pumpkin-chocolate-chip-cookies
+src Cooking Classy | https://www.cookingclassy.com/pumpkin-chocolate-chip-cookies/
+src I Heart Naptime | https://www.iheartnaptime.net/pumpkin-chocolate-chip-cookies
+ok  Cooking Classy (30 cookies): 2 cups flour, 1/2 cup oil, 1 cup sugars, 1 cup pumpkin, 1 egg, 1 1/2 cups chips, 350°F for 11-13 min. I Heart Naptime: 2 cups flour, 1/2 cup oil, 1 cup sugar, 1 cup pumpkin, 1 egg, 1 cup chips, 350°F for 10-13 min. Ours (1/2 cup butter in place of oil, same flour, sugar, pumpkin, egg and chips) agrees.
+fix Added baking powder 2 tsp: both sources use 2 tsp baking powder as well as baking soda; with only soda our cookies would be dense
+fix Bake 14 min -> 12 min: sources bake 10-13 min
+# pumpkin-pie
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/the-great-pumpkin-pie-recipe/
+src Food Network | https://www.foodnetwork.com/recipes/perfect-pumpkin-pie-recipe-1970766
+ok  Sally's: 15 oz pumpkin, 3 eggs, 1 1/4 cups brown sugar, 1 cup cream + 1/4 cup milk, par-baked crust, 375°F for 55-60 min, centre almost set, cool at least 3 hours, serves 8-10. Food Network: 15 oz pumpkin, 14 oz condensed milk, 2 eggs, 425°F 15 min then 350°F 35-40 min until a knife comes out clean, serves 8. Ours (398 ml pumpkin, 1 cup evaporated milk, 2 eggs, 3/4 cup brown sugar, blind-baked crust, 175°C for 45 min) is in range.
+fix Bake step now says the centre reaches 74°C (165°F) with only a slight jiggle: egg custard must be set or reach 74°C; Food Network wants the centre fully set and ours gave no temperature
+fix Cool 120 min -> 180 min: Sally's cools the pie at least 3 hours so the filling sets
+# pumpkin-spice-bars
+src A Couple Cooks | https://www.acouplecooks.com/pumpkin-bars/
+src Cooking Classy | https://www.cookingclassy.com/pumpkin-bars/
+ok  A Couple Cooks (10 x 15 inch pan, 24 bars): 2 cups flour, 2 eggs, 1 1/4 cups sugars, 15 oz pumpkin, 3/4 cup oil, 350°F for 25-30 min; frosting 8 oz cream cheese, 4 tbsp butter, 2 1/2 cups powdered sugar. Cooking Classy (15 x 10, 20 bars): 2 cups flour, 2 eggs, 1 1/2 cups sugars, 22-25 min; frosting 8 oz cream cheese, 6 tbsp butter, 3 cups sugar. Ours matches on flour, oil, sugar, pan, oven and frosting.
+fix Baking powder 2 tsp -> 1 tsp: A Couple Cooks uses 1 tsp with 1 tsp soda and Cooking Classy uses soda only for the same 2 cups flour; double the baking powder gives a coarse, domed bar
+# puppy-chow-muddy-buddies
+src Brown Eyed Baker | https://www.browneyedbaker.com/muddy-buddies-puppy-chow-recipe/comment-page-1/
+src Crazy for Crust | https://www.crazyforcrust.com/puppy-chow-muddy-buddies
+ok  Brown Eyed Baker: 7 cups cereal, 1 cup chocolate chips, 1 cup peanut butter, 1 1/2 cups powdered sugar, 20 servings. Crazy for Crust: 9 cups cereal, 1 cup chips, 3/4 cup peanut butter, 1 tsp vanilla, 1 1/2 cups powdered sugar, 18 servings. Ours (9 cups cereal, 1 cup chips, 1/2 cup peanut butter plus 1/4 cup butter, 1 1/2 cups icing sugar) matches the amounts.
+fix Serves 8 -> 16: both sources get 18-20 servings from the same 7-9 cups of cereal, so 8 servings was about double the real portion
+# ranger-cookies
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/ranger-cookies-recipe
+src The Recipe Critic | https://therecipecritic.com/ranger-cookies/
+ok  King Arthur (60 cookies): 1 cup butter, 1 cup brown + 1 cup white sugar, 2 eggs, 2 cups flour, 1 tsp soda + 1/2 tsp baking powder, 1 cup oats, 1 cup coconut, 3 cups cereal, 350°F for 10-12 min. The Recipe Critic (24 cookies): 1/2 cup butter, 1/2 cup brown + 1/3 cup white sugar, 1 egg, 1 cup flour, 1 cup oats, 3/4 cup cornflakes, 1/3 cup coconut, 350°F for 10-12 min, doubled for 1 cup butter that is 2 cups flour, 2 cups oats, 1 1/2 cups cornflakes.
+ok  Ours (1 cup butter, 1 1/2 cups sugars, 2 eggs, 2 cups flour, 2 cups oats, 2 cups corn flakes, 1 cup coconut, 1/2 cup pecans, 175°C for 11 min, 30 cookies) agrees on every ratio and the oven and time.
+# raspberry-oat-crumble-bars
+src Jo Cooks | https://www.jocooks.com/recipes/raspberry-oatmeal-crumble-bars/
+src I Am Baker | https://iambaker.net/raspberry-oatmeal-crumble-bars
+ok  Jo Cooks (9-inch pan, 16): 1 cup oats, 3/4 cup flour, 1/2 cup brown sugar, 1/2 cup butter, 2 cups raspberries, 1/4 cup sugar, 2 tsp cornstarch, 1 tbsp lemon, 350°F for 30 min. I Am Baker (8x8, 9 bars): 1 cup oats, 1 cup flour, 1/2 cup brown sugar, 1/2 cup butter, 1/4 tsp soda, 350°F for 30-35 min. Ours filling (2 cups raspberries, 1/4 cup sugar, 1 tbsp cornstarch, lemon) matches.
+fix Crumb 1 1/2 cups oats, 1 1/2 cups flour, 3/4 cup brown sugar, 3/4 cup butter, 1/2 tsp soda -> 1 cup oats, 1 cup flour, 1/2 cup brown sugar, 1/2 cup butter, 1/4 tsp soda: both sources use these amounts for an 8-9 inch pan; ours was 1 1/2-2 times as much per pan area, a thick dry crust under a thin layer of fruit
+fix Bake 40 min -> 35 min: sources bake 30-35 min at 175°C
