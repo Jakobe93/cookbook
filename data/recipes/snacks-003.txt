@@ -1,7 +1,7 @@
 # sweet-potato-chips | 4 | Easy
-Sweet potatoes | 2 | V
-Smoked paprika | 1/2 tsp | P
-Olive oil | 2 tbsp | S
+Sweet potatoes | 4 | V
+Smoked paprika | 1 tsp | P
+Olive oil | 3 tbsp | S
 Salt | 1/2 tsp | S
 - Slice | | Heat the oven to 150°C (300°F). Slice the sweet potatoes paper-thin on a mandoline.
 - Bake | 35 | Toss with the oil and lay in a single layer on lined sheet pans. Bake, flipping halfway, until crisp at the edges. Pull out any that brown early.
@@ -331,13 +331,13 @@ Salt and pepper | taste | S
 Large shrimp, shell-on | 900 g | M
 Lemons | 2 | V
 Bay leaves | 2 | P
-Ketchup | 1/2 cup | P
-Prepared horseradish | 2 tbsp | P
+Ketchup | 3/4 cup | P
+Prepared horseradish | 3 tbsp | P
 Worcestershire sauce, gluten-free | 1 tsp | P
 Hot sauce | 1/2 tsp | P
 Ice | 4 cup | S
 Salt | 2 tbsp | S
-- Poach | 3 | Bring a large pot of water to a boil with the salt, bay leaves and a halved lemon. Add the shrimp, turn off the heat and let sit until pink, about 3 minutes.
+- Poach | 3 | Bring a large pot of water to a boil with the salt, bay leaves and a halved lemon. Add the shrimp, turn off the heat and let sit until pink and opaque, about 3 minutes.
 - Chill | 10 | Plunge into ice water, then peel, leaving the tails on, and devein.
 - Sauce | | Mix the ketchup, horseradish, Worcestershire, hot sauce and a squeeze of lemon.
 - Serve | | Arrange the shrimp over crushed ice with the sauce and lemon wedges.
@@ -414,7 +414,7 @@ Fresh dill | 1/4 cup | V
 Hard-boiled eggs | 4 | D
 Gluten-free crackers or rice cakes | 2 cup | P
 Black pepper | taste | S
-- Prep | | Thinly slice the onion and cucumber, cut the lemons into wedges and chop the eggs.
+- Prep | 10 | Boil the eggs in boiling water for 10 minutes until the yolks are firm all the way through, cool in cold water and peel. Thinly slice the onion and cucumber, cut the lemons into wedges and chop the eggs.
 - Arrange | | Fold the salmon onto a platter and surround with the cream cheese, onion, capers, cucumber, egg, dill, lemon and crackers. Grind pepper over the salmon.
 
 # holiday-cheese-ball | 10 | Easy

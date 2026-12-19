@@ -1,0 +1,226 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# shrimp-cocktail-platter
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/shrimp-cocktail.html
+src Jessica Gavin | https://www.jessicagavin.com/shrimp-cocktail/
+ok  Once Upon a Chef poaches 900 g (2 lb) shell-on shrimp 3 1/2 minutes until pink and opaque; Jessica Gavin 2 to 3 1/2 minutes with salt, bay and lemon peel, then an ice bath. Ours (3 minutes off the heat, ice bath, peel with tails on) agrees.
+fix Ketchup 1/2 cup -> 3/4 cup and horseradish 2 tbsp -> 3 tbsp: Once Upon a Chef uses 1 cup ketchup and 3 tbsp horseradish for the same 900 g of shrimp, Jessica Gavin makes about 1 cup of sauce; ours made only about 2/3 cup
+fix Poach step "until pink" -> "until pink and opaque": both sources judge doneness by pink and opaque shrimp (Health Canada: shrimp until pink and opaque)
+
+# shrimp-tempura-bites
+src Just One Cookbook | https://www.justonecookbook.com/shrimp-tempura
+src The Recipe Critic | https://therecipecritic.com/shrimp-tempura/
+ok  Just One Cookbook batter is 1 cup flour, 1 egg, 200 ml iced water, oil at 170-180C for about 2 minutes; Recipe Critic 3/4 cup flour, 1/4 cup cornstarch, 3/4 cup cold liquid, 1 egg, oil at 175-190C for 1 lb shrimp. Ours (3/4 cup flour, 1/4 cup cornstarch, 3/4 cup sparkling water, yolk, 180C, 1 1/2 minutes, 400 g shrimp) agrees.
+fix Dip: mirin is now simmered with the soy sauce and water for 2 minutes (no raw mirin), and water 1/4 cup -> 3/4 cup: Just One Cookbook simmers 3 tbsp soy, 2 tbsp mirin, 2 tsp sugar and 3/4 cup dashi; ours was 1/4 cup soy to only 1/4 cup water, far too salty to dip in
+
+# smoked-salmon-cucumber-bites
+src The Endless Meal | https://www.theendlessmeal.com/mini-cucumber-smoked-salmon-appetizer-bites/
+src Skinnytaste | https://www.skinnytaste.com/smoked-salmon-cucumber-bites/
+ok  The Endless Meal uses 3 mini cucumbers, 3/4 cup (about 170 g) lemon-dill cream cheese and 5 oz (140 g) salmon for about 30 bites; Skinnytaste 3/4 cup cream cheese and 12 oz salmon for 3 English cucumbers. Ours (1 English cucumber, 125 g cream cheese, 120 g salmon, dill, lemon zest, capers) is the same ratio of salmon to cream cheese and makes about 20 bites for 6.
+ok  Both serve the salmon cold-smoked as is with no cooking, as ours does.
+
+# smoked-salmon-dip
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/smoked-salmon-dip.html
+src Preppy Kitchen | https://preppykitchen.com/smoked-salmon-dip/
+ok  Once Upon a Chef uses 8 oz cream cheese, 1/4 cup sour cream, 4 oz salmon, 2 tbsp capers, 2 tbsp dill for 10 servings; Preppy Kitchen 8 oz cream cheese, 1/3 cup sour cream, 6 oz salmon, 1 tbsp lemon juice, chilled at least 30 minutes for 8. Ours (200 g cream cheese, 1/4 cup sour cream, 150 g salmon, 1/2 lemon, 1 tbsp capers, 20 minutes chill) agrees.
+
+# smoked-salmon-platter
+src Skinnytaste | https://www.skinnytaste.com/smoked-salmon-platter/
+src The Reluctant Entertainer | https://reluctantentertainer.com/smoked-salmon-appetizer-platter/
+ok  Skinnytaste uses 12 oz (340 g) salmon, 4 oz whipped cream cheese, 6 eggs and 1/3 cup capers for 6; Reluctant Entertainer 4-6 oz salmon, 1/2 cup cream cheese, 1/2 cup capers for 6. Ours (300 g salmon for 8, 200 g cream cheese, 3 tbsp capers, 4 eggs) is within that range.
+fix Prep step now says how to hard-boil the eggs (10 minutes in boiling water until the yolks are firm, then cool and peel): the ingredient is "hard-boiled eggs" but nothing told the cook to boil them; both sources boil the eggs first
+
+# smoked-trout-pate-on-crackers
+src Nigella Lawson | https://www.nigella.com/recipes/smoked-trout-pate
+src Taste of Home | https://www.tasteofhome.com/recipes/smoked-trout-pate/print/
+ok  Nigella uses 125 g trout, 50 g cream cheese, 1 tbsp horseradish, 2 tbsp lemon juice, blended smooth, serves 4; Taste of Home 1 lb trout, 3 oz cream cheese, 1/2 cup half-and-half, 1 tbsp horseradish, 1 tbsp lemon juice. Ours (200 g trout, 125 g cream cheese, 2 tbsp sour cream, 1 tsp horseradish, 1/2 lemon, pulsed) is creamier but within normal variation, and the horseradish per gram of trout matches Taste of Home.
+
+# soft-pretzel-buns
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/easy-pretzel-rolls/comment-page-2/
+src Handle the Heat | https://handletheheat.com/wprm_print/pretzel-buns
+ok  Sally's uses 4 cups flour, 1 1/2 cups water, 2 1/4 tsp yeast, 1 tbsp brown sugar, 1 tsp salt, 4 tbsp butter; Handle the Heat 4 1/2 cups flour, 1 1/2 cups water, 2 1/4 tsp yeast, 1 tbsp brown sugar, 2 tbsp butter. Ours dough (4 cups flour, 1 1/2 cups water, 2 tbsp butter) agrees; ours makes 8 larger buns where they make 12.
+fix Oven 220C (425F) -> 205C (400F) and bake 18 -> 20 minutes: both sources bake at 400F (204C), Sally's 22-26 minutes and Handle the Heat 15-16 minutes for smaller 78 g buns; ours are bigger, so 220C risked burning
+fix Bath now says 8 cups (2 l) water, boiled, then the baking soda stirred in: the recipe gave 1/3 cup soda but no water amount; Sally's uses 1/2 cup soda in 9 cups, Handle the Heat 1/4 cup in 6 cups
+
+# spanakopita-triangles
+src Our Best Bites | https://ourbestbites.com/wprm_print/spanakopita-triangles
+src Amira's Pantry | https://amiraspantry.com/wprm_print/spanakopita-triangles
+ok  Our Best Bites uses 10 oz spinach, 12 oz feta, 10 phyllo sheets stacked in pairs and cut into 5 strips, 175C for 20-25 minutes; Amira's Pantry 10 oz spinach, 1 cup feta, 6 tbsp butter, 16 sheets for about 24 triangles at 205C. Ours (300 g spinach, 200 g feta plus ricotta, 12 sheets in pairs cut into 4 strips = 24, 1/2 cup butter, 190C, 20 minutes) agrees.
+fix Bake step now says bake until golden and crisp and the filling is hot and set, 74C (165F) in the centre: ours has a raw egg in the filling and gave no doneness temperature
+
+# spiced-roasted-almonds
+src Rachel Cooks | https://www.rachelcooks.com/smoky-roasted-almonds
+src Tasty Thrifty Timely | https://tastythriftytimely.com/smoky-maple-spiced-almonds/
+ok  Rachel Cooks roasts 2 cups raw almonds with 1 tbsp olive oil and 1 tsp smoked paprika at 175C (350F) for 15-18 minutes, stirring once, for 8; Tasty Thrifty Timely 1 cup almonds with 1 tbsp maple syrup, 1 tsp smoked paprika, 350F, 10 minutes, cool on the pan. Ours (2 cups, 1 tbsp oil, 1 tbsp maple, 1 tsp paprika plus cumin, garlic, cayenne, 175C, 15 minutes, cool to crisp) agrees.
+
+# spicy-black-bean-dip
+src Food.com | https://www.food.com/amp/recipe/black-bean-chipotle-dip-147360
+src House & Home | https://houseandhome.com/food/recipes/chipotle-black-bean-dip-recipe
+ok  Food.com mashes 1 can (15 oz) black beans with 1/2 cup sour cream, 1/4 cup tomato paste, 1 tsp chipotle and 1/2 tsp cumin; House & Home purees 1 can beans with 1/2 to 1 chipotle in adobo, 1-2 cloves garlic and 1/4 to 1/2 cup water. Ours (1 can beans, 1/2 cup salsa, 1 chipotle, 1 tsp cumin, 1 clove garlic, bean liquid to thin) agrees; it is vegan, so no dairy was added.
+
+# spicy-feta-dip-tirokafteri
+src The Mediterranean Dish | https://www.themediterraneandish.com/tirokafteri
+src Gimme Some Oven | https://www.gimmesomeoven.com/spicy-greek-feta-dip-tirokafteri
+ok  The Mediterranean Dish blends 10 oz feta, 1 chili, 2 small roasted red peppers, 1 small garlic clove, 1 tbsp red wine vinegar and 2 tbsp oil for 6; Gimme Some Oven 10 oz feta, 2 roasted peppers, 2 tbsp oil, 1 tbsp red wine vinegar, 1/4 tsp pepper flakes for 8-10. Ours (200 g feta, 1 roasted pepper, 1 chili, 1 clove garlic, lemon, 1/3 cup yogurt, 2 tbsp oil) is a slightly softer, less sharp version and agrees within normal variation.
+
+# spicy-roasted-peanuts
+src Cooking with Carlee | https://cookingwithcarlee.com/spiced-peanuts/
+src Taste of Home | https://www.tasteofhome.com/recipes/spiced-peanuts/print/
+ok  Cooking with Carlee uses 3 cups peanuts, 1 tbsp oil, 1 tbsp chili powder, 1 tsp garlic powder, 1/2 tsp cayenne at 175C (350F); Taste of Home 16 oz peanuts, 2 tbsp oil, 1/2 tsp cayenne, 1 tsp salt at 150C (300F) for 20-25 minutes. Both start from already-roasted nuts; ours uses raw peanuts at 175C for 15 minutes "until golden and fragrant", with 1 tbsp oil, 1 tsp chili powder, 1/4 tsp cayenne and 1 tsp salt for 2 cups, which is in the same range.
+
+# spinach-artichoke-dip
+src Cooking Classy | https://www.cookingclassy.com/spinach-artichoke-dip/
+src Spend with Pennies | https://spendwithpennies.com/the-best-spinach-artichoke-dip/
+ok  Cooking Classy uses 8 oz cream cheese, 1/4 cup sour cream, 1/4 cup mayonnaise, 6 oz spinach, 14 oz artichokes, parmesan and mozzarella at 175C for 20 minutes for 8; Spend with Pennies 8 oz cream cheese, 2/3 cup sour cream, 10 oz spinach, 14 oz artichokes at 190C (375F) for 25-30 minutes for 12. Ours (250 g cream cheese, 1/2 cup sour cream, 1/4 cup mayo, 300 g spinach, 398 ml artichokes, 190C, 20 minutes, serves 8) agrees.
+
+# spinach-feta-muffins
+src The Healthy Epicurean | https://thehealthyepicurean.com/spinach-feta-muffins/
+src Dimitra's Dishes | https://www.dimitrasdishes.com/spinach-feta-muffins/
+ok  The Healthy Epicurean uses 2 1/2 cups flour, 1 tbsp baking powder plus 1/2 tsp baking soda, 2 eggs, 1 cup feta, 3 cups spinach, 5 tbsp oil, 12 muffins at 205C (400F) for 20-25 minutes; Dimitra's 2 1/2 cups flour, 1 tbsp baking powder, 2 eggs, 1/2 cup oil, 1 1/4 cups milk, 6 oz feta at 190C for 20 minutes. Scaled to our 2 cups flour, ours (2 tsp baking powder, 2 eggs, 3/4 cup yogurt plus 1/2 cup milk, 1/3 cup oil, 150 g feta, 190C, 22 minutes, 12 muffins) agrees.
+
+# strawberry-yogurt-bites
+src Beaming Baker | https://beamingbaker.com/strawberry-yogurt-bites
+src Healthy Little Foodies | https://www.healthylittlefoodies.com/frozen-strawberry-yogurt-bites/
+ok  Beaming Baker mixes 1 cup yogurt with 1/2 cup diced strawberries for 12 bites and freezes 2-4 hours; Healthy Little Foodies 1 cup Greek yogurt, 1 1/2 cups strawberries, 1 tbsp honey, 1/2 tsp vanilla, freezes about 2 hours. Ours (1 cup yogurt, 1 cup strawberries, 2 tbsp honey, 1/2 tsp vanilla, 3 hours, about 30 small dollops) agrees.
+
+# stuffed-mushrooms
+src Cooking Classy | https://www.cookingclassy.com/wprm_print/stuffed-mushrooms
+src Little Spice Jar | https://littlespicejar.com/spinach-and-cream-cheese-stuffed-mushrooms/
+ok  Cooking Classy fills 22 caps with 8 oz cream cheese, spinach, parmesan and a panko topping at 205C for 20-24 minutes; Little Spice Jar fills about 20 caps with 4 oz cream cheese, 1 cup spinach, sauteed stems and garlic, a parmesan panko topping at 190C for 14-19 minutes. Ours (24 caps, 125 g cream cheese, 1 cup spinach, sauteed stems, 190C, 20 minutes) is closest to Little Spice Jar and agrees.
+
+# sweet-and-sour-chicken-bites
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/sweet-and-sour-chicken.html
+src Jessica Gavin | https://www.jessicagavin.com/sweet-and-sour-chicken/
+ok  Once Upon a Chef uses 1 lb chicken in 1-inch chunks, sauce of pineapple juice, vinegar, sugar, ketchup, soy thickened with 1 1/2 tbsp cornstarch; Jessica Gavin 1 1/2 lb chicken coated in 1/4 cup cornstarch, sauce of honey, rice vinegar, tomato paste, pineapple juice, 1 tbsp soy, 1 tbsp cornstarch slurry. Ours (500 g chicken, 1/2 cup cornstarch, 1/4 cup each ketchup, vinegar, sugar, juice) has the same vinegar to sugar 1:1 and agrees.
+fix Fry step now says "cooked through, 74C (165F) inside": ours said only "cooked through" with no temperature for the chicken
+
+# sweet-and-spicy-pecans
+src Food Network (Vivian Howard) | https://www.foodnetwork.com/fnk/recipes/sweet-and-spicy-pecans-7151502
+src The Salty Pot | https://thesaltypot.com/sweet-and-spicy-pecans/
+ok  Food Network uses 4 cups pecans, 2 egg whites, 1/2 cup sugar, 2 tsp salt at 175C (350F) for 20-30 minutes; The Salty Pot 6 cups pecans, 1 egg white, 1/2 cup brown sugar, 250F for 50-60 minutes, stirring. Ours (2 cups pecans, 1 egg white, 1/3 cup brown sugar, 1 tsp salt, 150C for 20 minutes, until dry and toasted) is between the two and agrees; the egg-white coating is baked fully dry.
+
+# sweet-potato-chips
+src Minimalist Baker | https://minimalistbaker.com/baked-sweet-potato-chips/
+src The Cookie Rookie | https://www.thecookierookie.com/wprm_print/baked-sweet-potato-chips-recipe
+ok  Minimalist Baker slices 1/16-1/8 inch thin, bakes at 120C and flips once; The Cookie Rookie bakes at 220C for about 20 minutes. Ours (paper-thin, 150C, 35 minutes, flip halfway, pull out early browners) sits between them and agrees.
+fix Sweet potatoes 2 -> 4 and oil 2 tbsp -> 3 tbsp, paprika 1/2 tsp -> 1 tsp: both sources use about 1 sweet potato per serving (Minimalist Baker 2 for 2, Cookie Rookie 4 for 4); ours had 2 potatoes for 4 servings, which is only a small handful each once the chips shrink
+
+# sweet-potato-toast-bites
+src Eating Bird Food | https://www.eatingbirdfood.com/wprm_print/sweet-potato-bites
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/sweet-potato-toast-with-ricotta-berries-honey-and-almonds-3621738
+ok  Eating Bird Food bakes 1/4-inch rounds of 2 sweet potatoes at 190C for 35 minutes and tops with 1/2 cup ricotta, pecans and honey for 8; Food Network Kitchen roasts 2 sweet potatoes in 1/2-inch planks at 230C for 15 minutes with 1/2 cup ricotta for 6. Ours (1 potato, 1 cm rounds, 200C, 25 minutes, 1/3 cup ricotta, serves 4) agrees.
+
+# takoyaki
+src Hungry Huy | https://www.hungryhuy.com/takoyaki-recipe/
+src RecipeTin Japan | https://japan.recipetineats.com/takoyaki-recipe-octopus-balls/
+ok  Hungry Huy uses 116 g flour, 300 ml water, 2 eggs, 15 ml soy sauce for 20 balls; RecipeTin Japan 100 g flour, 450 ml dashi, 1 egg, 1 tbsp soy sauce for 24 balls. Ours (1 cup flour, 1 1/2 cups dashi, 2 eggs, 1 tsp soy sauce, cooked octopus, green onion, ginger, tenkasu) is in the same thin-batter range.
+fix Turn step now says cook "until round and golden all over and cooked through, 74C (165F) in the centre": the batter has eggs and ours gave no doneness temperature; Hungry Huy takes the balls to about 93C (200F) inside
+
+# tea-sandwich-platter
+src Preppy Kitchen | https://preppykitchen.com/english-tea-sandwiches/
+src Caroline's Cooking | https://www.carolinescooking.com/traditional-english-tea-sandwiches/
+ok  Preppy Kitchen makes 4 fillings with 6 slices each and 4 hard-boiled eggs for the egg filling, 4 oz cream cheese for cucumber, 2 oz for salmon; Caroline's Cooking uses 1 tbsp cream cheese and about 1 oz salmon per sandwich, trims crusts and cuts 3-4 fingers or 4 triangles. Ours fillings (125 g cream cheese, 100 g salmon, 100 g ham, 4 eggs, 1 cucumber) are right for 16 sandwiches, 4 of each, cut into fingers.
+fix Bread slices 16 -> 32: "four sandwiches of each" of 4 fillings is 16 sandwiches and every sandwich needs 2 slices, so 16 slices would only make 8; Caroline's Cooking uses 2 slices per sandwich
+
+# tomato-bruschetta
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/bruschetta.html
+src Jessica Gavin | https://www.jessicagavin.com/classic-italian-bruschetta/
+ok  Once Upon a Chef uses 1 1/2 lb tomatoes (3-4), 1/4 cup basil, 2 tsp balsamic, 1 garlic clove, 1 baguette for 4-6; Jessica Gavin 2 lb tomatoes, 1/4 cup onion, 1/4 cup basil, 2 tsp balsamic. Ours (4 tomatoes, 1/2 cup basil, 2 tbsp onion, 1 tsp balsamic, 2 garlic cloves, 1 baguette) agrees.
+fix Toast step now gives the oven: 220C (425F), brush both sides, flip once, timer 6 -> 10 minutes: ours said only "toast until golden" with no heat; Once Upon a Chef bakes at 220C for about 10 minutes and Jessica Gavin at 232C for 5 minutes a side
+
+# tortilla-pinwheel-platter
+src The Cookie Rookie | https://www.thecookierookie.com/ham-cheese-ranch-rollups
+src Chelsea's Messy Apron | https://chelseasmessyapron.com/pinwheels
+ok  The Cookie Rookie spreads 16 oz cream cheese with a ranch packet over 5 tortillas with ham, chills 1-2 hours, slices into 1/2-inch wheels; Chelsea's Messy Apron uses 8 oz cream cheese, 1 tbsp ranch seasoning and 1/2 lb ham on 3 large tortillas, chills 30 minutes, slices 1 inch for 30 pinwheels. Ours (6 large tortillas, 250 g cream cheese, 1 tbsp ranch seasoning, 350 g turkey and ham, 30 minutes chill, 2.5 cm slices) matches the ranch to cream cheese ratio and chill time.
+
+# tostones-with-garlic-mojo
+src Food Network Kitchen | https://www.foodnetwork.com/fnk/recipes/tostones-with-garlic-mojo-dipping-sauce-9415181
+src Cook's Hideout | https://www.cookshideout.com/cuban-tostones-with-mojo-sauce
+ok  Food Network fries 4 large plantains at 163C (325F) about 2 minutes, smashes to 1/2 inch, fries again 1-2 minutes, with a mojo of 5 garlic cloves, citrus juice and 1/3 cup olive oil for 4-6; Cook's Hideout 2 plantains, first fry 4-5 minutes, second fry 3-4 minutes, smash to 3/8 inch for 4. Ours (3 plantains, 160C first fry, 190C second fry, 4 garlic cloves, lime and orange juice) agrees.
+fix Mojo step: added "keep any leftover mojo covered in the fridge and use within 4 days": it is raw garlic and herbs in oil, which must be refrigerated and kept at most 4 days
+
+# tuna-cucumber-boats
+src Taste of Home | https://www.tasteofhome.com/recipes/cucumber-tuna-boats/
+src Pea and Crayons | https://peasandcrayons.com/tuna-salad-cucumber-boats/
+ok  Taste of Home uses 6 oz (170 g) tuna, 1/4 cup mayo-type dressing, 1/2 cup celery for 3 cucumbers (6 halves); Pea and Crayons 10 oz tuna, 1/4 cup mayo, 1/2 cup celery, 1-2 tsp mustard for 8 boats from 2 cucumbers. Ours (170 g tuna, 2 tbsp mayo, 1/2 tsp Dijon, 2 tbsp celery, 1 cucumber cut into 4 boats, serves 2) matches the tuna to mayo ratio.
+
+# tzatziki-and-pita-chips
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/tzatziki.html/comment-page-2
+src Iowa State Extension (SpendSmart) | https://spendsmart.extension.iastate.edu/recipe/tzatziki-pita-chips/
+ok  Once Upon a Chef uses 1 1/2 cups Greek yogurt, 1 cucumber squeezed dry, 2 garlic cloves, 2 tbsp oil for 8; Iowa State 12 oz yogurt, 1 cucumber, 1 tsp garlic, 1 Tbsp oil and 6 pitas cut in 8 pieces, baked at 175C for 10-16 minutes for 8. Ours (2 cups yogurt, 1 cucumber, 2 garlic cloves, 4 pitas, oven 190C, about 10 minutes, serves 6) agrees.
+
+# vegetable-gyoza
+src Just One Cookbook | https://www.justonecookbook.com/vegetable-gyoza
+src Ela Vegan | https://elavegan.com/vegan-dumplings-vegetable-gyoza/
+ok  Just One Cookbook fills about 1 tsp per wrapper with minced cabbage, mushrooms, carrot, tofu and 2 tbsp soy sauce, fries 3 minutes, adds 1/4 cup water and steams 3 minutes; Ela Vegan makes 30 dumplings, fries 2 minutes, adds 1/2 cup water and steams 8-10 minutes. Ours (30 wrappers, mushroom, napa, carrot, tofu, 1 tbsp soy in filling, 1/2 cup water, fry, steam, re-crisp) agrees and stays vegan.
+
+# vegetable-pakoras
+src Veg Recipes of India | https://www.vegrecipesofindia.com/mix-veg-pakora-recipe
+src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/pakora-recipe-vegetable-pakora-pakoda/
+ok  Veg Recipes of India uses 1/2 cup besan to 1/4 cup water (2:1), oil at 180-190C; Indian Healthy Recipes 1/2 cup besan plus 1/4 cup rice flour for 2 1/2 to 3 cups vegetables, fried medium until golden. Ours (1 1/2 cups besan to 3/4 cup water, 2 tbsp rice flour, onion, potato, spinach, 175C) has the same 2:1 batter and agrees.
+
+# vegetable-samosas
+src RecipeTin Eats | https://www.recipetineats.com/samosa-recipe/
+src Kitchen Sanctuary | https://www.kitchensanctuary.com/samosa-recipe/
+ok  RecipeTin Eats uses 1 1/2 cups flour, 4 tbsp oil or ghee, 6 tbsp water, 500 g potatoes, 1/2 cup peas, fries at 160C then 190C for 12 samosas; Kitchen Sanctuary 2 1/2 cups flour, 5 tbsp ghee, 7 tbsp water, 300 g potatoes, fries at 160-165C for 10-12 minutes. Ours (2 cups flour, 1/4 cup oil, 1/2 cup water, 3 potatoes, 1/2 cup peas, 160C for 15 minutes) agrees.
+
+# vegetable-tempura
+src Just One Cookbook | https://www.justonecookbook.com/vegetable-tempura/
+src Hungry Huy | https://www.hungryhuy.com/vegetable-tempura-batter/
+ok  Just One Cookbook uses 1 cup flour and about 3/4 cup iced water plus 1 egg for 2, oil at 160-180C; Hungry Huy 3/4 cup flour, 1/2 cup starch and about 1 cup liquid for 4 cups vegetables at 175C. Ours (1 cup flour, 1/4 cup cornstarch, 1 cup sparkling water, no egg to stay vegan, 180C) agrees.
+fix Dip: mirin is now simmered with the soy sauce and water for 2 minutes (no raw mirin), and water 1/4 cup -> 3/4 cup: Hungry Huy boils 1/4 cup soy, 1/4 cup mirin and 1 cup water for 1 minute, Just One Cookbook simmers 3 tbsp soy, 2 tbsp mirin, 3/4 cup dashi
+
+# watermelon-feta-mint-skewers
+src Salt & Baker | https://saltandbaker.com/watermelon-skewers
+src National Watermelon Promotion Board | https://www.watermelon.org/recipes/watermelon-feta-skewers/
+ok  Salt & Baker threads small feta squares with 1-2 watermelon balls, using 8 oz (227 g) feta for about 30 skewers; the Watermelon Board uses 2 cups watermelon to 1 cup (about 150 g) feta with mint or basil for 4, drizzled with balsamic glaze. Ours skewer method (watermelon, mint, feta, lime, balsamic glaze) agrees.
+fix Feta 150 g -> 200 g: 24 skewers need 24 two-centimetre cubes of feta (about 8 g each), Salt & Baker uses about 7.5 g feta per skewer
+fix Watermelon 1/4 -> 1/8: 24 two-centimetre cubes is only about 3/4 cup of fruit; 1/4 of a melon would be about 10 cups and mostly wasted
+
+# whipped-feta-dip-with-honey
+src Eating Bird Food | https://www.eatingbirdfood.com/whipped-feta-dip
+src Saving Dessert | https://www.savingdessert.com/whipped-feta-and-honey/
+ok  Eating Bird Food blends 8 oz (227 g) feta with 3/4 cup Greek yogurt for 4-5 minutes and tops with 1/4 cup honey for 6; Saving Dessert 8 oz feta, 2 tbsp milk or yogurt, 2 tbsp olive oil, 1/4 cup honey, 1 tsp lemon juice for 8. Ours (200 g feta, 1/2 cup cream cheese or yogurt, 2 tbsp oil, 2 tbsp honey, lemon zest, garlic) agrees.
+
+# white-bean-and-rosemary-dip
+src Salt & Lavender | https://www.saltandlavender.com/rosemary-white-bean-dip
+src Oprah.com | https://www.oprah.com/food/tuscan-white-bean-and-rosemary-dip-recipe
+ok  Salt & Lavender blends 1 can (19 fl oz) white beans, 1 clove garlic, 1 tbsp rosemary, 1 tbsp lemon juice and 1/4 cup olive oil for 4; Oprah.com 2 cans beans, 2 garlic cloves, 1 tbsp rosemary, 2-4 tbsp lemon juice, 2 tbsp oil. Ours (1 can, 1 clove, 1 sprig rosemary, lemon, 1/4 cup oil, serves 6) agrees.
+fix Serve step: added "keep leftovers covered in the fridge and use within 4 days": the dip holds garlic and rosemary infused in oil, which must be refrigerated and kept at most 4 days
+
+# zucchini-bread
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/zucchini-bread.html
+src A Couple Cooks | https://www.acouplecooks.com/zucchini-bread-recipe
+ok  A Couple Cooks bakes at 175C in a 9x5 inch pan for 60-65 minutes with 2 cups flour, 2 cups zucchini, 2 eggs, 1 tsp baking powder, 1/2 tsp baking soda, 2 tsp cinnamon; Once Upon a Chef 3 cups flour, 2 cups zucchini, 3 eggs, 1 tsp soda, 1/2 tsp baking powder at 165C for 60-65 minutes in two loaf pans.
+fix Flour 1 1/2 cups -> 2 cups: both sources use 1 to 1 1/2 cups flour per cup of zucchini; ours was 3/4 cup, a gummy batter
+fix Baking soda 1 tsp -> 1/2 tsp and baking powder 1/2 tsp -> 1 tsp: A Couple Cooks uses 1/2 tsp soda and 1 tsp powder for 2 cups flour; 1 tsp soda for 1 1/2 cups flour would taste soapy
+fix Sugar 3/4 cup -> 1 cup: both sources use about 1 1/4 cups per 2 eggs; 1 cup is a lighter middle
+fix Bake 55 -> 60 minutes ("60 to 65 minutes") and pan named as 9x5 inch (23x13 cm): both sources bake 60-65 minutes and ours named no pan size
+
+# zucchini-fries
+src Well Plated | https://wellplated.com/zucchini-fries
+src Budget Bytes | https://www.budgetbytes.com/baked-zucchini-fries/
+ok  Well Plated bakes 3 zucchini with 1/3 cup flour, egg whites, 1/2 cup panko and 1/4 cup parmesan at 220C (425F) for 20 minutes for 6; Budget Bytes 1 lb zucchini, 2 eggs, 1 cup panko, 1/4 cup parmesan, 2 tbsp flour at 425F for 20 minutes for 4, on wire racks. Ours (3 zucchini, 1/3 cup flour, 2 eggs, 1 cup panko, 40 g parmesan, 220C, 20 minutes on a rack, sprayed) agrees.
+
+# 5-minute-mug-cake
+src Well Plated | https://www.wellplated.com/chocolate-mug-cake/
+src Crazy for Crust | https://www.crazyforcrust.com/chocolate-mug-cake/
+ok  Well Plated uses 2 tbsp flour, 2 tbsp cocoa, 3 tbsp milk, 90 seconds at 1000 W; Crazy for Crust 1 tbsp plus 2 tsp flour, 1 tbsp sugar, 2 tsp oil, 40-60 seconds at 70% power. Ours (4 tbsp flour, 3 tbsp sugar, 2 tbsp cocoa, 3 tbsp milk, 2 tbsp oil, 70-90 seconds) is in the same range and has no egg.
+fix Baking powder 1/4 tsp -> 1/2 tsp: Well Plated uses 1/4 tsp for 2 tbsp flour and 2 tbsp cocoa; ours has twice the flour plus 3 tbsp sugar, so 1/4 tsp would rise too little
+
+# affogato
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/affogato.html
+src RecipeTin Eats | https://www.recipetineats.com/affogato/
+ok  Once Upon a Chef uses 1/2 cup (1-2 scoops) gelato with 1 shot (45 ml) hot espresso per serving; RecipeTin Eats 1-2 scoops with 1 shot (30 ml). Ours (1/2 cup gelato and a 60 ml shot per serving for 4, shaved chocolate) is a slightly larger shot but agrees, and keeps out the optional liqueur both sources mention.
+
+# alfajores
+src Brown Eyed Baker | https://www.browneyedbaker.com/alfajores-recipe/
+src Preppy Kitchen | https://preppykitchen.com/alfajores
+ok  Preppy Kitchen (cornstarch alfajores) uses 1 1/4 cups cornstarch, 1 cup flour, 1 tsp baking powder, 3/4 cup butter, 2/3 cup sugar, 3 yolks, rolled 1/8-1/4 inch, 175C for 10-12 minutes, 36 cookies; Brown Eyed Baker rolls 1/4 inch, 175C for 11-14 minutes for 18 sandwiches. Ours (1 1/2 cups cornstarch, 1 cup flour, 3/4 cup butter, 1/2 cup sugar, 3 yolks, 5 mm, 175C, 10 minutes, 40 rounds = 20 sandwiches) agrees.
+fix Chill 30 -> 60 minutes: both sources list 1 hour of chilling for the butter-rich dough
+
+# almond-crescent-cookies
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/almond-crescent-cookies/
+src Beyond Frosting | https://beyondfrosting.com/almond-crescent-cookies/
+ok  Sally's uses 1 cup butter, 2/3 cup sugar, 2 1/3 cups flour plus 3/4 cup ground almonds, 177C for 14-16 minutes, coated in confectioners' sugar once cool; Beyond Frosting 1 cup butter, 3/4 cup sugar, 2 2/3 cups flour plus 2/3 cup almond flour, 177C for 15 minutes. Ours bake time (175C, 14 minutes), shaping and double coat agree.
+fix All-purpose flour 1 3/4 cups -> 2 1/4 cups: both sources use about 1.6 times the butter's weight in flour and almond together; ours was about 1.4, a soft dough that would spread
+fix Sugar 1/3 cup -> 1/2 cup: both sources use 2/3 to 3/4 cup per cup of butter; 1/2 cup is a middle choice because ours also rolls in 1 cup icing sugar twice

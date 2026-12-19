@@ -360,7 +360,7 @@ Salt | pinch | S
 - Top | | Fill with the warm chickpeas, chopped tomatoes, cucumber, olives, onion, parsley and pine nuts. Drizzle with the rest of the oil and lemon juice. Serve with vegetables and crackers.
 
 # tea-sandwich-platter | 8 | Easy
-White and brown sandwich bread slices | 16 | B
+White and brown sandwich bread slices | 32 | B
 Butter, softened | 1/4 cup | D
 English cucumber | 1 | V
 Cream cheese | 125 g | D

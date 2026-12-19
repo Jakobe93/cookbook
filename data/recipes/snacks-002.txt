@@ -23,7 +23,7 @@ Baguette | 1 | B
 Olive oil | 1/4 cup | S
 Salt and pepper | taste | S
 - Topping | 15 | Dice the tomatoes and toss with 1 minced garlic clove, the torn basil, finely diced onion, vinegar, 2 tbsp oil, salt and pepper. Let it sit.
-- Toast | 6 | Slice the baguette, brush with the rest of the oil and toast until golden. Rub each slice with the cut side of the other garlic clove.
+- Toast | 10 | Heat the oven to 220°C (425°F). Slice the baguette, brush both sides with the rest of the oil and bake on a sheet pan, flipping once, until golden. Rub each slice with the cut side of the other garlic clove.
 - Serve | | Spoon the tomatoes onto the toasts just before serving.
 
 # chicken-satay-bites | 6 | Easy
@@ -54,7 +54,7 @@ Ground nutmeg | pinch | P
 Butter, melted | 1/2 cup | D
 - Filling | | Mix the spinach, feta, ricotta, egg, chopped green onions, dill and nutmeg.
 - Fold | 30 | Heat the oven to 190°C (375°F). Lay a phyllo sheet down, brush with butter, top with another and cut into 4 long strips. Put a spoonful of filling at the end of each strip and fold over and over into a triangle, like a flag.
-- Bake | 20 | Brush the tops with butter and bake on a lined pan until golden and crisp.
+- Bake | 20 | Brush the tops with butter and bake on a lined pan until golden and crisp and the filling is hot and set, 74°C (165°F) in the centre.
 
 # blueberry-muffins | 12 | Easy
 All-purpose flour | 2 cup | P
@@ -121,10 +121,10 @@ Salt | 1/2 tsp | S
 
 # zucchini-bread | 10 | Easy
 Zucchini, grated | 2 cup | V
-All-purpose flour | 1 1/2 cup | P
-Sugar | 3/4 cup | P
-Baking soda | 1 tsp | P
-Baking powder | 1/2 tsp | P
+All-purpose flour | 2 cup | P
+Sugar | 1 cup | P
+Baking soda | 1/2 tsp | P
+Baking powder | 1 tsp | P
 Ground cinnamon | 1 1/2 tsp | P
 Ground nutmeg | 1/4 tsp | P
 Eggs | 2 | D
@@ -132,9 +132,9 @@ Vegetable oil | 1/2 cup | S
 Vanilla extract | 1 tsp | P
 Walnuts (optional) | 1/2 cup | P
 Salt | 1/2 tsp | S
-- Prep | | Heat the oven to 175°C (350°F) and grease a loaf pan. Squeeze some moisture out of the zucchini.
+- Prep | | Heat the oven to 175°C (350°F) and grease a 9 x 5 inch (23 x 13 cm) loaf pan. Squeeze some moisture out of the zucchini.
 - Mix | | Whisk the dry ingredients. Whisk the eggs, oil and vanilla, stir into the dry, then fold in the zucchini and walnuts.
-- Bake | 55 | Bake until a toothpick comes out clean. Cool in the pan for 10 minutes.
+- Bake | 60 | Bake 60 to 65 minutes, until a toothpick comes out clean. Cool in the pan for 10 minutes.
 
 # morning-glory-muffins | 12 | Easy
 All-purpose flour | 1 1/2 cup | P
