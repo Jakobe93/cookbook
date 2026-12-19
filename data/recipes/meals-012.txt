@@ -65,7 +65,8 @@ Salt | taste | S
 # butter-poached-lobster-tails | 4 | Medium
 Lobster tails | 4 | M
 Cold butter, cubed | 1 cup | D
-Water | 3 tbsp | S
+Dry white wine (or vegetable broth + 1 tsp lemon juice) | 3 tbsp | P
+Water | 2 tbsp | S
 Lemon | 1 | V
 Fresh tarragon or chives | 1 tbsp | V
 Garlic | 1 clove | V
@@ -74,7 +75,7 @@ Asparagus | 450 g | V
 Salt | taste | S
 - Shell | | Cut through the top of each shell with scissors and gently pull the meat out in one piece.
 - Sides | 15 | Boil the potatoes until tender and steam the asparagus.
-- Beurre monté | 4 | Bring the water to a simmer, then whisk in the butter a few cubes at a time over low heat until creamy. Add the garlic. Keep it below 80°C.
+- Beurre monté | 4 | Combine the wine and water in a small pan and bring to a gentle simmer, then whisk in the butter a few cubes at a time over low heat until creamy. Add the garlic. Keep it below 80°C.
 - Poach | 7 | Slip the lobster into the butter and poach gently, spooning it over, until opaque and just firm. Season, add lemon and herbs and serve with the sides.
 
 # porchetta-style-pork-roast | 8 | Medium

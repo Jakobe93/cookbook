@@ -77,14 +77,15 @@ Prosciutto slices | 8 | M
 Fresh sage leaves | 8 | V
 Cornstarch | 2 tbsp | P
 Butter | 3 tbsp | D
-Chicken broth | 1 cup | P
+Dry white wine (or chicken broth + 1 tsp lemon juice) | 1/2 cup | P
+Chicken broth | 1/2 cup | P
 Lemon | 1/2 | V
 Baby spinach | 200 g | V
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Cutlets | | Halve the breasts horizontally and pound thin. Season lightly. Lay a sage leaf on each and wrap with prosciutto. Dust with cornstarch.
 - Sear | 6 | Cook prosciutto-side down first in the oil and 1 tbsp butter until crisp, then flip and cook until done. Set aside. The chicken is done at 74°C, with no pink left.
-- Sauce | 6 | Add the broth and 1 tsp lemon juice and reduce by half. Swirl in the rest of the butter and a squeeze of lemon.
+- Sauce | 4 | Deglaze the pan with the wine, scraping up the browned bits, then add the broth and reduce by half. Swirl in the rest of the butter and a squeeze of lemon.
 - Spinach | 2 | Wilt the spinach in a separate pan and serve with the chicken and sauce.
 
 # smash-burgers-with-special-sauce | 4 | Easy
@@ -711,7 +712,7 @@ White vinegar | 1 tsp | P
 Vegetable oil | 3 tbsp | S
 - Prep | | Separate the noodles. Stir the soy sauces, oyster sauce, sugar and vinegar together. Slice the chicken thinly and cut the greens into pieces.
 - Chicken | 4 | Stir-fry the garlic and chicken in 2 tbsp oil over high heat until cooked. Add the greens and cook until bright. The chicken is done at 74°C, with no pink left.
-- Egg | 1 | Push everything aside, add the last of the oil and scramble the eggs until fully set.
+- Egg | 1 | Push everything aside, add the last of the oil and scramble the eggs until just set.
 - Noodles | 3 | Add the noodles and sauce and toss, letting them sit against the hot pan so they char in spots.
 
 # sweet-and-sour-pork | 4 | Medium

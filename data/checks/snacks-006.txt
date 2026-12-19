@@ -369,8 +369,9 @@ fix Filling heated to 74°C, Health Canada's temperature for reheating cooked ch
 src Just One Cookbook | https://www.justonecookbook.com/yakitori
 src Once Upon a Chef | https://www.onceuponachef.com/recipes/yakitori.html
 ok  Follows Just One Cookbook (1 lb chicken thighs, green onion, 1/2 cup each soy sauce and mirin, 1/4 cup water, simmered about 30 minutes to a third; 12 skewers; broiled on high 20 cm from the element for 6, then 3 to 4, then 1 to 2 minutes, basting at each turn). Once Upon a Chef broils 5 minutes a side then 1 to 2 minutes more per side with basting, the same total
-ok  Both sources add sake to the tare; we leave it out and use water in its place (1/2 cup instead of 1/4 cup), with sugar raised from Just One Cookbook's 2 tsp to 1 tbsp to make up its sweetness (Once Upon a Chef uses 6 tbsp). Mirin stays, since the tare needs it and it simmers 30 minutes
 fix Chicken cooked to 74°C, Health Canada's temperature for poultry, and serving tare set aside before basting (as Once Upon a Chef does) so it never touches the brush used on raw chicken
+
+ok  Both sources add sake to the tare; ours matches Just One Cookbook with 1/4 cup sake, 1/4 cup water and 2 tsp brown sugar (sake can be swapped for water). Mirin stays and simmers 30 minutes
 
 # thai-fish-cakes-tod-mun-pla
 src Hot Thai Kitchen | https://hot-thai-kitchen.com/fish-cakes

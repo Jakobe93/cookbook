@@ -250,7 +250,8 @@ fix Brown Eyed Baker cooks the whites only with the 160°C syrup; we added that 
 src Taste of Home | https://www.tasteofhome.com/recipes/butterscotch-hard-candy/print
 src Pastry Chef Online | https://pastrychefonline.com/butterscotch-hard-candy
 ok  Amounts follow Taste of Home (1 cup butter, 2 1/2 cups sugar, 3/4 cup water, 1/2 cup corn syrup boiled covered then cooked to 132°C; honey, 1/2 tsp salt and butter added and cooked to 149°C; poured into a 25 x 38 cm pan and scored after 1-2 minutes); Pastry Chef Online uses butter, white and brown sugar, corn syrup and cream cooked to 146-147°C in a 20 cm pan, keeping about a week to 2-3 weeks airtight
-ok  Taste of Home flavours it with 1/2 tsp rum extract; we use vanilla extract instead so there is no rum, and the candy works the same
+
+ok  Taste of Home flavours it with 1/2 tsp rum extract; ours matches, with vanilla extract listed as the alcohol-free swap
 
 # chinese-spun-sugar-apples-ba-si-ping-guo
 src VICE | https://vice.com/en/article/toffee-apples-basi-pingguo

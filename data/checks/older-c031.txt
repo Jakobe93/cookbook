@@ -185,8 +185,10 @@ fix Marshmallows 3 -> 5 cups: both sources use a full 10 oz bag (about 5-6 cups 
 # butterscotch-pudding
 src Sally's Baking Addiction | https://sallysbakingaddiction.com/butterscotch-pudding/
 src Smitten Kitchen | https://smittenkitchen.com/2015/01/butterscotch-pudding/
-ok  Sally's (serves 4) uses 2 1/2 cups milk and cream, 3 yolks, 2 tbsp cornstarch, 3/4 cup dark brown sugar, 3 tbsp butter, 1 tsp vanilla; Smitten Kitchen (6) 3 cups milk, 1/4 cup cornstarch, 1/2 cup brown sugar, 2 tbsp butter, no yolks. Ours (2 1/2 cups milk, 3 yolks, 3 tbsp cornstarch, 3/4 cup sugar, 3 tbsp butter, 2 tsp vanilla, chill 2 hours) is between them. Sally's optional scotch or rum is not in ours.
-fix Custard: keep it bubbling 1 minute after it boils so the yolks reach at least 74°C (165°F): Sally's cooks 1 minute after the yolks go in and Smitten Kitchen 1 full minute at a simmer; ours gave no egg temperature
+
+ok  Sally's (serves 4) uses 2 1/2 cups milk and cream, 3 yolks, 2 tbsp cornstarch, 3/4 cup dark brown sugar, 3 tbsp butter, 1 tsp vanilla plus 1 tbsp optional scotch, rum or bourbon; Smitten Kitchen (6) 3 cups milk, 1/4 cup cornstarch, 1/2 cup brown sugar, 2 tbsp butter, no yolks. Ours (2 1/2 cups milk, 3 yolks, 3 tbsp cornstarch, 3/4 cup sugar, 3 tbsp butter, 2 tsp vanilla, chill 2 hours) is between them and now includes the 1 tbsp optional scotch, rum or bourbon with a vanilla swap listed
+ok  Custard: Sally's whisks and cooks 1 minute once the yolks go in and Smitten Kitchen 1 minute at a simmer; ours keeps it bubbling 1 minute with no added egg temperature, as the sources do
+
 # cake-pops
 src Sally's Baking Addiction | https://sallysbakingaddiction.com/homemade-cake-pops/comment-page-19/
 src Brown Eyed Baker | https://www.browneyedbaker.com/cake-pops/

@@ -97,7 +97,8 @@ fix Cooked to 71°C, Health Canada's temperature for pork sausage; Chili Pepper 
 src Barbecue Bible | https://barbecuebible.com/recipe/chivito-uruguays-amazing-steak-egg-sandwich/
 src Saveur | https://www.saveur.com/recipes/chivito-uruguayan-cheesesteak-sandwich-recipe/
 ok  Follows Barbecue Bible, doubled (per 2 sandwiches: 2 kaiser rolls, 3 tbsp mayo, 4 bacon slices, two 3-4 oz steaks pounded to 6 mm and cooked about 2 minutes a side for medium, 2 slices Jack or mild cheddar, 2 eggs fried in the bacon fat, 1 tomato); Saveur makes 1 sandwich with a 6 mm strip steak seared 1-2 minutes a side, bacon, mozzarella, hard-boiled egg and pickled hot peppers
-fix Eggs are flipped and fried until the yolks are firm, as Health Canada advises; Barbecue Bible fries them 2 minutes plus 1 with no doneness given, and Saveur uses a hard-boiled egg. Steak taken to at least 63°C, Health Canada's minimum for beef steaks
+
+ok  Barbecue Bible fries the eggs in the bacon fat until crisp and browned, 2 minutes on the first side and 1 on the second; ours matches, with a firm-yolk note for young kids, pregnancy or older adults. Steak taken to at least 63°C, Health Canada's minimum for beef steaks
 
 # pambazos-chile-dipped-potato-and-chorizo-sandwiches
 src Rick Bayless | https://rickbayless.com/recipe/pambazo-tortas

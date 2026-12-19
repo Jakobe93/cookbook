@@ -232,7 +232,8 @@ src Once Upon a Chef | https://www.onceuponachef.com/recipes/gingered-carrot-sou
 src A Spicy Perspective | https://www.aspicyperspective.com/carrot-souffle/
 ok  Once Upon a Chef uses 2 lb carrots boiled 10-15 minutes, 1/2 cup butter, 1 1/4 tsp salt, 1/4 cup milk, 1/2 cup brown sugar, 1/3 cup bread crumbs, 1 tsp baking powder, 1 1/4 tsp fresh ginger, 1/2 tsp cinnamon and 5 eggs in a 2-quart dish, 350°F for 50-60 minutes; assembling a day ahead is from its Q&A
 ok  A Spicy Perspective uses the same 2 lb carrots and 1/2 cup butter with 1/2 cup sugar, 4 eggs, 5 tbsp flour and 2 tsp baking powder in a 9-inch square dish, 350°F for 45-50 minutes until puffy and golden; leftovers keep 2-3 days
-fix Once Upon a Chef takes it out while the centre still jiggles; we bake until the centre is set and reaches 74°C, Health Canada's temperature for egg dishes, since neither source gives one
+
+ok  Once Upon a Chef takes it out while the centre still jiggles; ours bakes 50-60 minutes until puffed and golden with the centre still jiggling slightly, with no added temperature
 
 # cornbread-dressing
 src Dinner at the Zoo | https://www.dinneratthezoo.com/southern-cornbread-dressing

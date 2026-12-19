@@ -1,6 +1,6 @@
 # caesar-salad | 4 | Easy
 Romaine hearts | 2 | V
-Mayonnaise | 2 tbsp | P
+Egg yolk | 1 | D
 Anchovy fillets | 3 | M
 Garlic | 1 clove | V
 Lemon juice | 2 tbsp | V
@@ -11,7 +11,7 @@ Crusty bread, cubed | 2 cup | B
 Olive oil | 1/2 cup | S
 Salt and pepper | taste | S
 - Croutons | 10 | Toss the bread with 2 tbsp oil and a pinch of salt and bake at 200°C (400°F) until golden and crisp.
-- Dressing | | Mash the anchovies and garlic to a paste. Whisk in the mayonnaise, lemon, mustard and Worcestershire, then slowly whisk in the rest of the oil until thick. Stir in half the parmesan and plenty of pepper.
+- Dressing | | Mash the anchovies and garlic to a paste. Whisk in the egg yolk, lemon, mustard and Worcestershire, then slowly whisk in the rest of the oil until thick. Stir in half the parmesan and plenty of pepper. This uses raw eggs; for young kids, pregnancy or older adults, use pasteurized eggs.
 - Toss | | Tear the romaine, toss with the dressing and croutons and top with the rest of the parmesan.
 
 # simple-green-salad | 4 | Easy

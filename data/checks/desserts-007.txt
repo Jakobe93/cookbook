@@ -263,8 +263,9 @@ ok  Baking Sense uses 2 1/2 lb grapes and 1 1/4 cups sugar thickened with cornst
 # butterscotch-pie
 src Sally's Baking Addiction | https://sallysbakingaddiction.com/butterscotch-pie/
 src Taste of Home | https://www.tasteofhome.com/recipes/butterscotch-pie
-ok  Amounts follow Sally's (3/4 cup brown sugar, 3 tbsp cornstarch, 1 1/4 cups milk, 4 yolks; caramel of 1/3 cup sugar and 3 tbsp water with 1 cup cream; cooked to 91-93°C; 2 tbsp butter, 1/2 tsp salt; chilled at least 6 hours; whipped cream of 1 cup cream and 2 tbsp brown sugar); her optional 1 tsp bourbon, scotch or rum is swapped for the extra vanilla she offers
 ok  Taste of Home makes a butter, flour and 1 1/2 cup brown sugar base with 2 cups milk and 3 yolks boiled 2 minutes, topped with meringue baked at 175°C and chilled 3 hours; both cook the yolks well past 74°C
+
+ok  Amounts follow Sally's (3/4 cup brown sugar, 3 tbsp cornstarch, 1 1/4 cups milk, 4 yolks; caramel of 1/3 cup sugar and 3 tbsp water with 1 cup cream; cooked to 91-93°C; 2 tbsp butter, 1 tsp vanilla, 1 tsp bourbon, scotch or rum, 1/2 tsp salt; chilled at least 6 hours; whipped cream of 1 cup cream, 2 tbsp brown sugar and 1/2 tsp vanilla); ours matches, with her 'replace with more vanilla' listed as the swap
 
 # strawberry-pretzel-salad
 src Taste of Home | https://www.tasteofhome.com/recipes/strawberry-pretzel-dessert

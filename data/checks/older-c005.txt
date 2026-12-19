@@ -3,7 +3,9 @@
 src Just One Cookbook | https://www.justonecookbook.com/karaage
 src Hungry Huy | https://www.hungryhuy.com/chicken-karaage/
 ok  Just One Cookbook (serves 4) uses 680 g thighs, 1/2 to 1 tbsp soy, 2 tbsp each starch and flour, fries at 160°C then 180°C; Hungry Huy (serves 6) uses 900 g thighs, 5 1/2 tbsp soy, 200 g starch, fries at 190°C for 3 to 5 minutes. Ours (700 g, 3 tbsp soy, 3/4 cup starch, double fry 170°C then 190°C) sits between them.
-fix Sake 1 tbsp -> Chicken broth or water 1 tbsp plus a few drops of rice vinegar: both sources use sake, but our rule is no alcohol in any form
+
+ok  Both sources marinate the chicken with sake; ours uses 1 tbsp sake with a chicken broth or water + a few drops of rice vinegar swap listed
+
 # chicken-katsu-curry
 src Kitchen Sanctuary | https://www.kitchensanctuary.com/chicken-katsu-curry/
 src Marion's Kitchen | https://www.marionskitchen.com/japanese-chicken-katsu-curry/
@@ -46,7 +48,9 @@ ok  Taste of Home (serves 8) uses 340 g noodles, 3 cups cooked chicken, about 3 
 src RecipeTin Eats | https://www.recipetineats.com/thai-stir-fried-noodles-pad-see-ew/
 src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/pad-see-ew
 ok  RecipeTin Eats (serves 2 to 3) uses 450 g fresh noodles, 150 g chicken, 1 tbsp light soy, 2 tsp dark soy, 1 1/2 tbsp oyster sauce, 2 tsp sugar, 3 tbsp oil; Chili Pepper Madness (serves 3) uses 225 g noodles, 225 g chicken, 2 eggs, 2 tbsp sweet soy, 1 tbsp oyster sauce, 3 tbsp oil. Ours (450 g noodles, 400 g chicken, 2 eggs, 3 tbsp soy in total, 2 tbsp oyster sauce) is in range.
-fix Egg step: scramble the eggs "until fully set": Chili Pepper Madness cooks them until just set; ours gave no doneness cue for the eggs
+
+ok  Chili Pepper Madness scrambles the eggs until just set; ours matches
+
 # chicken-pakora-with-mint-chutney
 src A Spicy Perspective | https://www.aspicyperspective.com/indian-chicken-pakora-green-chutney-and-raita/
 src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/crispy-chicken-pakora-recipe-how-to-make-andhra-style-chicken-pakoda/
@@ -87,7 +91,9 @@ ok  Buns In My Oven (4 croissants) uses 2 cups chicken, 1/2 to 2/3 cup mayo, 1/2
 src Well Plated | https://www.wellplated.com/chicken-saltimbocca/
 src The Mediterranean Dish | https://www.themediterraneandish.com/chicken-saltimbocca
 ok  Well Plated (serves 4 to 6) uses 8 cutlets, 8 prosciutto slices, 8 sage leaves, 2 tbsp oil, 3 tbsp butter, 2 to 3 minutes a side; The Mediterranean Dish (serves 4) uses 680 g chicken, 3 tbsp oil, 2 tbsp butter, 3 minutes a side. Ours (2 breasts in 4 cutlets, 8 prosciutto, 8 sage, 2 tbsp oil, 3 tbsp butter, 74°C) agrees.
-fix Dry white wine 1/2 cup removed, Chicken broth 1/2 cup -> 1 cup plus 1 tsp lemon juice in the sauce (timer 4 -> 6 minutes): both sources deglaze with wine, and Well Plated allows extra broth in its place; ours may not use alcohol
+
+ok  Both sources deglaze with white wine; ours uses 1/2 cup dry white wine and 1/2 cup broth, with a broth + lemon juice swap listed (Well Plated allows extra broth in its place)
+
 # chicken-satay-noodles
 src RecipeTin Eats | https://www.recipetineats.com/satay-chicken-noodle-salad/
 src Skinnytaste | https://www.skinnytaste.com/asian-peanut-noodles-with-chicken
@@ -122,7 +128,9 @@ fix Grill step: "cooked through" -> "74°C (165°F) inside": neither source give
 src Girl Gone Gourmet | https://www.girlgonegourmet.com/chicken-and-mushroom-supreme/
 src Natasha's Kitchen | https://natashaskitchen.com/chicken-with-mushroom-white-wine-cream-sauce/comment-page-1
 ok  Girl Gone Gourmet (serves 4) uses 2 breasts, 1/4 cup cream and 1 cup veloute, chicken to 74°C (165°F); Natasha's Kitchen (serves 6) uses 4 breasts, 1/4 cup wine, 1/4 cup broth, 1 cup cream, 4 cups mushrooms. Ours (4 supremes, 300 g mushrooms, 180 ml cream, 200°C roast to 74°C) is in range.
-fix Dry white wine 1/2 cup removed, Chicken broth 1/2 cup -> 1 cup plus 1 tsp white wine vinegar: Natasha's Kitchen deglazes with wine and broth, ours may not use alcohol
+
+ok  Natasha's Kitchen deglazes with white wine and broth; ours uses 1/2 cup dry white wine and 1/2 cup broth, with a broth + white wine vinegar swap listed
+
 # chicken-tagine-with-olives-and-lemon
 src Food Network (Tyler Florence) | https://foodnetwork.com/recipes/tyler-florence/chicken-tagine-with-green-olives-and-preserved-lemon-recipe-1953250.amp
 src Alexandra Cooks | https://alexandracooks.com/2014/03/12/chicken-with-preserved-lemons-green-olives/

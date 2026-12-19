@@ -326,7 +326,7 @@ Eggs | 4 | D
 - Chorizo | 15 | Heat 1 tbsp of the oil in a large skillet over medium heat and cook the chorizos, turning, until browned and cooked through to 71°C (160°F), 12 to 15 minutes. Set aside and keep warm.
 - Hogao | 8 | Add 1 tbsp of the oil to the pan and cook the green onions and garlic 2 minutes. Add the tomatoes and salt and cook, stirring, until soft and saucy, about 6 minutes.
 - Calentado | 12 | Add the rice and beans and stir to coat them in the hogao. Cook over medium heat, stirring now and then, until steaming hot all the way through (74°C), 10 to 15 minutes. Meanwhile heat the arepas in a dry skillet or toaster oven as the package says until hot and lightly crisp.
-- Eggs | 5 | Heat the last 1 tbsp oil in a second pan over medium heat and fry the eggs, covering the pan for the last 2 minutes, until the whites and yolks are firm.
+- Eggs | 3 | Heat the last 1 tbsp oil in a second pan over medium heat and fry the eggs sunny-side up until the whites are set and the yolks are still runny. For young kids, pregnancy or older adults, cook until the yolk is firm.
 - Serve | 2 | Divide the rice and beans among plates, top each with an egg and serve a chorizo and an arepa alongside.
 
 # egg-bhurji-with-pav-indian-spiced-scrambled-eggs | 4 | Easy
@@ -832,7 +832,7 @@ Soy sauce | 3 tbsp | P
 Fish sauce | 1 1/2 tbsp | P
 Brown sugar | 1 1/2 tbsp | P
 - Cook the rice | 25 | Rinse the rice and cook it with the water in a covered pot or rice cooker. Spread it on a tray to cool, then refrigerate it, ideally overnight; cold rice fries best.
-- Eggs and chicken | 10 | Toss the chicken with 1/2 tsp of the salt and most of the pepper. Beat the eggs with the rest of the salt and pepper. Heat 1 tbsp of the oil in a wok or large non-stick skillet over medium-high heat and scramble the eggs until fully set, then set them aside. Add 3 tbsp oil, turn the heat to high and cook the chicken 6-7 minutes, stirring now and then, until no pink is left (74°C / 165°F). Set aside.
+- Eggs and chicken | 10 | Toss the chicken with 1/2 tsp of the salt and most of the pepper. Beat the eggs with the rest of the salt and pepper. Heat 1 tbsp of the oil in a wok or large non-stick skillet over medium-high heat and scramble the eggs, stirring often, until just softly set, 30 to 60 seconds, then set them aside. For young kids, pregnancy or older adults, cook the eggs until firm. Add 3 tbsp oil, turn the heat to high and cook the chicken 6-7 minutes, stirring now and then, until no pink is left (74°C / 165°F). Set aside.
 - Aromatics | 3 | Add the last 1 tbsp oil and turn to medium. Cook the garlic, ginger and shallots about 2 minutes, then add the green onions, peas and carrots and turmeric for 1 minute.
 - Fry the rice | 5 | Add the cold rice, soy sauce, fish sauce and brown sugar, breaking up the clumps. Return the chicken and eggs and stir until everything is steaming hot. Taste and add more soy or fish sauce if needed.
 

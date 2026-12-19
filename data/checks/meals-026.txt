@@ -339,8 +339,9 @@ ok  Food Network also bakes at 450°F (about 25 minutes, rotating halfway) and a
 # butternut-squash-risotto
 src Love and Lemons | https://www.loveandlemons.com/butternut-squash-risotto/
 src Jessica Gavin | https://www.jessicagavin.com/butternut-squash-risotto/
-ok  Love and Lemons is the base for 4: 1 Tbsp oil, 1 onion with 1/2 tsp salt for 2-3 minutes, 2 cups squash in 1/4-inch cubes for 6-8 minutes, 2 garlic cloves, 1 tsp rosemary or sage, 1 cup Arborio, 1/2 cup white wine, 4 cups warm broth added 3/4 cup at a time, optional 1/2 cup Parmesan; both sources use wine, which I left out and replaced with an extra 1/2 cup of broth, since the risotto works without it
 ok  Jessica Gavin (2 cups Arborio and 8 cups stock for 8, the same rice-to-liquid ratio) adds the stock gradually for 25-35 minutes until tender with a slight chew and stirs in 1 cup Parmesan off the heat, which matches ours; I made the Parmesan standard rather than optional. Check that the broth is labelled gluten-free
+
+ok  Love and Lemons is the base for 4: 1 Tbsp oil, 1 onion with 1/2 tsp salt for 2-3 minutes, 2 cups squash in 1/4-inch cubes for 6-8 minutes, 2 garlic cloves, 1 tsp rosemary or sage, 1 cup Arborio, 1/2 cup white wine, 4 cups warm broth added 3/4 cup at a time, optional 1/2 cup Parmesan; both sources use wine and ours matches with 1/2 cup dry white wine and 4 cups broth, with a vegetable broth + lemon swap listed
 
 # malai-kofta
 src Swasthi's Recipes (Indian Healthy Recipes) | https://indianhealthyrecipes.com/malai-kofta-recipe/

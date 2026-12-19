@@ -134,7 +134,9 @@ src Omnivore's Cookbook | https://omnivorescookbook.com/chinese-chive-pockets/
 src Red House Spice | https://redhousespice.com/chinese-chive-pockets/
 ok  Follows Omnivore's Cookbook (12 pockets; 300 g flour, 180 ml hot water, 4 eggs, 225 g chives, 2 tbsp oyster sauce, 2 tsp sesame oil, 1 tsp salt in the filling, 30 minute dough rest, about 2 minutes per side). Red House Spice uses 3 cups flour to 1 cup hot water, also 4 eggs and 170 g chives, and fries 5 minutes covered then 2 minutes uncovered
 ok  I fried 3 minutes covered then 2 minutes, between the two sources. Freezing 2 months is from Omnivore's Cookbook; Red House Spice says 3 months. The salt total is 1 tsp in the dough plus 1 tsp in the filling (the dough salt is from Omnivore's)
-fix Omnivore's Cookbook prints 2 cups (300 g) flour, which does not match (2 cups is about 250 g); I used 300 g to match the water. I left out the optional Shaoxing wine, dried shrimp and vermicelli. The eggs are scrambled until fully set and then fried again in the pocket
+
+fix Omnivore's Cookbook prints 2 cups (300 g) flour, which does not match (2 cups is about 250 g); I used 300 g to match the water. I left out the optional dried shrimp and vermicelli
+ok  Omnivore's Cookbook mixes 2 tsp Shaoxing wine (or chicken stock) into the eggs and scrambles them until they just begin to firm up; ours matches, with chicken broth listed as the swap and a firm-eggs note for young kids, pregnancy or older adults
 
 # malaysian-beef-satay-with-spicy-peanut-sauce
 src Rasa Malaysia | https://rasamalaysia.com/beef-satay-recipe/?pid=3709

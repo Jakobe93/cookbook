@@ -328,7 +328,8 @@ All-purpose flour | 1/3 cup | P
 Eggs | 2 | D
 Parmesan, grated | 30 g | D
 Butter | 4 tbsp | D
-Chicken broth | 1 1/4 cup | P
+Dry white wine (or chicken broth + 1 tsp lemon juice) | 1/2 cup | P
+Chicken broth | 3/4 cup | P
 Lemon | 1 | V
 Fresh parsley | 2 tbsp | V
 Angel hair pasta | 300 g | P
@@ -336,7 +337,7 @@ Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Cutlets | | Halve the breasts horizontally and pound thin. Season, dust in flour, then dip in the eggs beaten with the parmesan.
 - Fry | 6 | Fry in the oil and 1 tbsp butter until golden. Set aside. The chicken is done at 74°C, with no pink left.
-- Sauce | 5 | Add the broth and the lemon juice, with 1 tsp extra juice in place of the wine, and reduce by half. Swirl in the rest of the butter.
+- Sauce | 5 | Add the wine, broth and the lemon juice and reduce by half. Swirl in the rest of the butter.
 - Serve | 4 | Cook the pasta. Return the chicken to the sauce, add lemon slices and parsley and serve over the pasta.
 
 # veal-parmesan | 4 | Medium
@@ -542,13 +543,12 @@ Salt and pepper | taste | S
 Bucatini | 400 g | P
 Guanciale or pancetta | 150 g | M
 Red pepper flakes | 1/2 tsp | P
+Dry white wine (or chicken or vegetable broth + 1/2 tsp white wine vinegar) | 1/4 cup | P
 Whole tomatoes (796 ml can) | 1 | P
-Chicken or vegetable broth | 1/4 cup | P
-White wine vinegar | 1/2 tsp | P
 Pecorino Romano (optional; leave off for dairy-free) | 40 g | D
 Salt | taste | S
 - Guanciale | 8 | Cook the guanciale strips slowly in a dry pan until the fat renders and they turn crisp.
-- Sauce | 15 | Add the pepper flakes, broth and vinegar, then the tomatoes, crushed by hand, and simmer until thick.
+- Sauce | 15 | Add the pepper flakes, then deglaze with the wine, scraping up the browned bits. Add the tomatoes, crushed by hand, and simmer until thick.
 - Pasta | 10 | Cook the bucatini in salted water until al dente.
 - Toss | | Toss the pasta in the sauce with a splash of pasta water. Top with pecorino if using.
 

@@ -129,7 +129,8 @@ src Dash of Jazz | https://www.dashofjazz.com/?p=49775
 src Global Table Adventure | https://globaltableadventure.com/recipe/nigerian-chapman-cocktail/
 ok  Follows Dash of Jazz (12 oz each orange soda and lemon-lime soda, 8 oz blackcurrant juice, 2 oz lime juice, cucumber, lemon and mint garnish; serves 6; not made ahead)
 ok  Global Table Adventure mixes equal orange and lemon-lime soda with grenadine or cassis (about 6 tbsp per 2 cups soda) and lime and orange slices, so the equal sodas and citrus garnish match; if you swap grenadine for the blackcurrant juice, use about 1/3 cup
-fix Left out the Angostura bitters both sources add, since aromatic bitters are made with alcohol; the drink is fruity enough without them
+
+ok  Dash of Jazz uses 3 teaspoons angostura bitters for 6 and Global Table Adventure adds bitters too; ours matches, with omitting them listed as the alcohol-free option
 
 # masala-soda-indian-spiced-lime-soda
 src Whisk Affair | https://www.whiskaffair.com/masala-soda-recipe/

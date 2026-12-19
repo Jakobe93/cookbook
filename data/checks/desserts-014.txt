@@ -99,8 +99,9 @@ ok  Pretty Simple Sweet uses 3 tbsp water, 2 1/4 tsp gelatin, 1 cup cream, 1/2 c
 # chocolate-bread-pudding
 src Once Upon a Chef | https://www.onceuponachef.com/recipes/dark-chocolate-bread-pudding-vanilla-ice-cream.html
 src Sally's Baking Addiction | https://sallysbakingaddiction.com/dark-chocolate-bread-pudding
-fix Left out the 2 tbsp bourbon in Once Upon a Chef's custard (it works without; the source offers an alcohol-free version). Added a doneness check of 74°C in the centre because the egg custard bakes inside the bread.
 ok  Once Upon a Chef (base): 2 cups milk, 4 eggs, 4 oz chocolate, 1 cup sugar, 2 tbsp cocoa, 3 tbsp butter, 4 packed cups (255 g) challah, soak 2 hours, bake 45-55 minutes at 165°C (325°F); I used 140 g chocolate and 3/4 cup sugar, between its amounts and Sally's (8 oz chocolate and 1/2 cup sugar for about 3 1/2 cups of milk and cream), Sally's bakes at 177°C and soaks only 30 minutes
+
+ok  Once Upon a Chef adds 2 tbsp bourbon to the custard off the heat (brewed coffee or milk if you prefer no alcohol) and bakes until slightly puffed and set in the centre; ours matches, with a coffee or milk swap listed and no added 74°C check
 
 # croissant-bread-pudding
 src Little Sunny Kitchen | https://littlesunnykitchen.com/croissant-bread-pudding/

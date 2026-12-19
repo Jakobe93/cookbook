@@ -98,7 +98,8 @@ src My Colombian Recipes | https://www.mycolombianrecipes.com/?p=933
 src Sweetysalado | https://sweetysalado.com/en/colombian-calentado-traditional-breakfast/
 ok  Method follows My Colombian Recipes (rice and beans mixed with hogao and warmed over medium about 15 minutes, served with a chorizo, an arepa and an egg each for 4); Sweetysalado warms beans, rice, steak and chorizo in 1 tbsp oil with optional hogao and serves 2-4 eggs and arepas for 2
 ok  My Colombian Recipes uses 4 cups each of rice and beans and 3 cups of hogao, Sweetysalado about 1/2 cup of each per person; we use the middle, 3 cups each, with a small quick hogao of tomato, green onion and garlic made in the same pan (our own amounts, as the hogao recipe is on a separate page we did not use)
-fix Eggs fried until the yolks are firm and the leftovers reheated until steaming (74°C), chorizo cooked to 71°C, since neither source gives a doneness
+
+ok  My Colombian Recipes tops the dish with eggs fried sunny side up (no time given); ours fries them sunny-side up until the whites are set and the yolks are runny, with a firm-yolk note for young kids, pregnancy or older adults. The rice and beans are reheated until steaming (74°C) and chorizo cooked to 71°C, since neither source gives a doneness
 
 # egg-bhurji-with-pav-indian-spiced-scrambled-eggs
 src Whisk Affair | https://www.whiskaffair.com/egg-bhurji-recipe/
@@ -271,7 +272,8 @@ src Once Upon a Chef | https://www.onceuponachef.com/recipes/chicken-nasi-goreng
 src RecipeTin Eats | https://www.recipetineats.com/nasi-goreng-indonesian-fried-rice/
 ok  Once Upon a Chef: 1 lb thighs, 3 eggs, 4 cups cold jasmine rice, 2 tbsp soy, 1 tbsp fish sauce, 1 tbsp brown sugar, turmeric, garlic, ginger, shallots and 1 1/2-2 cups vegetables for 2 large servings; ours is 1 1/2 times that for 4 lunches. It keeps 2-3 days and freezes 3 months
 ok  RecipeTin: the same quick method with garlic, chili, onion and chicken in kecap manis over 3 cups day-old rice; both stress cold, day-old rice
-fix We scramble the eggs until fully set and skip the traditional fried egg with a runny yolk that RecipeTin serves on top
+
+ok  Once Upon a Chef scrambles the eggs just until softly set, 30 to 60 seconds; ours matches, with a firm-eggs note for young kids, pregnancy or older adults. RecipeTin Eats' runny fried egg on top is not used
 
 # chicken-mee-goreng
 src Kitchen Sanctuary | https://www.kitchensanctuary.com/mee-goreng/

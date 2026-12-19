@@ -102,7 +102,7 @@ shrimp-and-chorizo-tacos-with-mango-slaw | Shrimp and chorizo: 1,2,11,12 | Mango
 osso-buco | Braise: 1-11,15,16 | Gremolata: 12,13 | To serve: 14
 korean-fried-chicken-sandwiches | Fried chicken: 1-4,14,15 | Gochujang glaze: 5-8 | Slaw: 10,11,12 | To build: 9,13
 wild-mushroom-pappardelle | Pasta and mushrooms: 1-5,12,13 | Sauce: 6-10 | To finish: 11
-chicken-saltimbocca | Chicken: 1-4,9,10 | Pan sauce: 5-7 | Spinach: 8
+chicken-saltimbocca | Chicken: 1-4,10,11 | Pan sauce: 5-8 | Spinach: 9
 smash-burgers-with-special-sauce | Burgers: 1,2,3,4,11,12 | Special sauce: 7-10 | Toppings: 5,6
 grilled-swordfish-with-salsa-verde | Swordfish and potatoes: 1,9,10,11 | Salsa verde: 2-8
 honey-sesame-chicken-prep-bowls | Chicken: 1,2,13 | Honey sesame sauce: 3-8 | Bowls: 9-12
@@ -227,7 +227,7 @@ chicken-kyiv | Chicken and coating: 1,7-11 | Garlic butter: 2-6
 lake-superior-whitefish-with-lemon-caper-butter | Fish: 1,2,9,10 | Lemon caper butter: 3-6 | Sides: 7,8
 herb-crusted-rack-of-lamb | Lamb: 1,2,9,10 | Herb crust: 3-7 | Potatoes: 8
 bouillabaisse | Soup: 1-13,17,18 | Rouille toasts: 14-16
-chicken-supreme-with-mushroom-cream | Chicken: 1,11,12 | Mushroom cream: 2-8,10 | To finish: 9
+chicken-supreme-with-mushroom-cream | Chicken: 1,11,12 | Mushroom cream: 2-9 | To finish: 10
 short-rib-ragu-pappardelle | Ragù: 1-11,14,15 | To serve: 12,13
 porchetta-style-pork-roast | Pork: 1,8,9,10 | Herb paste: 2-7
 pork-belly-bao-buns | Braised pork: 1-8,15 | To fill: 9-14
@@ -429,7 +429,7 @@ thai-basil-pork-with-fried-egg | Pork: 1-4,9,12 | Sauce: 5-8 | To serve: 10,11
 greek-sheet-pan-chicken-and-potatoes | Chicken and potatoes: 1,2,3,10,11 | Lemon marinade: 4-7 | To finish: 8,9
 lamb-biryani | Lamb marinade: 1-7 | Rice: 9-14 | Layers: 8,15,16,17,18
 jollof-rice-with-chicken | Chicken: 1 | Pepper base: 3-8 | Rice: 2,9-15
-chicken-francaise | Chicken: 1-4,10,11 | Lemon sauce: 5-8 | To serve: 9
+chicken-francaise | Chicken: 1-4,11,12 | Lemon sauce: 5-9 | To serve: 10
 maple-glazed-arctic-char | Fish: 1,10 | Maple glaze: 2-6 | Sides: 7,8,9
 pork-medallions-with-cider-cream | Pork: 1,10,11 | Cider cream: 2-9
 steak-diane | Steak: 1,12,13 | Diane sauce: 2-10 | To finish: 11
@@ -646,7 +646,7 @@ vegan-carrot-cake | Cake: 1-12,16 | Frosting: 13-15
 chocolate-peanut-butter-cupcakes | Cupcakes: 1-8,14 | Frosting: 9-13
 pumpkin-roll | Cake: 1-7,12 | Filling: 8-11
 blueberry-buckle | Cake: 1-8,13 | Streusel: 9-12
-butterscotch-pudding | Pudding: 1-6,8 | To serve: 7
+butterscotch-pudding | Pudding: 1-7,9 | To serve: 8
 lemon-curd-mousse | Lemon curd: 1-4 | Mousse: 5 | To serve: 6
 steamed-christmas-pudding | Pudding: 1-14 | To serve: 15
 maple-walnut-ice-cream | Ice cream: 1-4,7 | Candied walnuts: 5,6
@@ -677,7 +677,7 @@ green-bean-casserole | Beans: 1 | Sauce: 2-7,9 | Topping: 8
 roasted-cauliflower-with-tahini | Cauliflower: 1,2,7 | Tahini sauce: 3-6,8,9
 stir-fried-mixed-vegetables | Vegetables: 1-6,10 | Sauce: 7-9
 sweet-potato-casserole-with-pecans | Sweet potatoes: 1-7,11 | Pecan topping: 8-10
-caesar-salad | Salad: 1 | Dressing: 2-8,10,11 | Croutons: 9
+caesar-salad | Salad: 1,2 | Dressing: 3-8,10,11 | Croutons: 9
 simple-green-salad | Salad: 1-3 | Vinaigrette: 4-9
 creamy-coleslaw | Slaw: 1,2 | Dressing: 3-8
 italian-pasta-salad | Salad: 1-8 | Dressing: 9-13

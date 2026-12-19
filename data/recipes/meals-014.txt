@@ -304,7 +304,7 @@ Butter, melted | 3 tbsp | D
 Maple syrup | 1 tbsp | P
 Everything bagel seasoning | 1 tsp | P
 Salt and pepper | taste | S
-- Eggs | 15 | Heat the oven to 180°C (350°F). Whisk the eggs, milk, salt and pepper and bake in a greased 23 x 33 cm (9 x 13 in) pan until set in the centre (74°C / 165°F).
+- Eggs | 15 | Heat the oven to 180°C (350°F). Whisk the eggs, milk, salt and pepper and bake in a greased 23 x 33 cm (9 x 13 in) pan until just set.
 - Build | | Slice the whole slab of buns in half. Layer the bottoms with ham, the egg cut to fit, and cheese. Replace the tops.
 - Bake | 12 | Brush with the butter mixed with maple syrup, sprinkle with seasoning and bake until golden and melted. Cut apart.
 
@@ -524,7 +524,7 @@ Breakfast sausage patties, gluten-free | 2 | M
 Cheddar slices | 2 | D
 Butter | 1 tsp | D
 - Chaffles | 12 | Mix 2 eggs, the mozzarella and almond flour. Cook 4 small chaffles in a hot greased waffle iron until crisp and golden. Let them crisp on a rack.
-- Fillings | 8 | Cook the sausage patties. Fry the other 2 eggs in the butter until the whites and yolks are firm. Make sure no pink is left in the sausage (71°C).
+- Fillings | 8 | Cook the sausage patties. Fry the other 2 eggs in the butter until the whites are set and the yolks are as runny as you like. Make sure no pink is left in the sausage (71°C). For young kids, pregnancy or older adults, cook the eggs until the yolk is firm.
 - Build | | Sandwich a sausage, egg and slice of cheese between two chaffles.
 
 # cauliflower-hash-breakfast-bowls | 2 | Easy
@@ -539,7 +539,7 @@ Cheddar, shredded | 40 g | D
 Salt and pepper | taste | S
 - Bacon | 6 | Cook the chopped bacon until crisp and cooked through (71°C (160°F)). Set aside, keeping the fat.
 - Hash | 12 | Cook the small cauliflower florets, onion and pepper in the bacon fat over medium-high, stirring now and then, until tender and browned. Season with paprika, salt and pepper.
-- Eggs | 5 | Make two wells, crack in the eggs, cover until the whites are opaque and the yolks firm, 74°C (165°F).
+- Eggs | 3 | Make two wells, crack in the eggs, cover and cook about 3 minutes until the whites are set and the yolks are still runny. For young kids, pregnancy or older adults, cook until the yolk is firm.
 - Serve | | Top with the bacon, cheese and sliced avocado.
 
 # tofu-shakshuka | 4 | Easy

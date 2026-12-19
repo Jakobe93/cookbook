@@ -275,7 +275,9 @@ src Spice Cravings | https://spicecravings.com/chicken-kathi-roll
 src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/chicken-kathi-roll
 ok  Follows Spice Cravings (1 lb chicken, 2 tbsp yogurt, 2 tsp each ginger and garlic, 1 tsp salt, 1/4 tsp turmeric, 1 tsp chili powder, 1 tbsp lime juice, red and green pepper and onion, 1/2 cup cilantro, 1 tbsp beaten egg per wrap, small tortillas, onion relish). Indian Healthy Recipes uses 300 g chicken with 2 tbsp yogurt, 3/4 tsp garam masala, 1 tsp fenugreek leaves, egg wrap and a lemon-onion topping, and bakes no tortillas but parottas
 ok  Spice Cravings uses 2 tsp garam masala and 1 tbsp fenugreek leaves per pound and Indian Healthy Recipes about 1 tsp and 1 1/2 tsp for the same weight, so I used the middle: 1 1/2 tsp garam masala and 2 tsp fenugreek leaves
-fix  Spice Cravings gives no chicken temperature (cook until done) so I added 74°C (165°F), which Indian Healthy Recipes also uses and is Health Canada's temperature for poultry. Egg layer cooked until fully set. Each roll is cut in half for snack-size bites
+
+fix  Spice Cravings gives no chicken temperature (cook until done) so I added 74°C (165°F), which Indian Healthy Recipes also uses and is Health Canada's temperature for poultry. Each roll is cut in half for snack-size bites
+ok  Spice Cravings cooks the egg layer 30 seconds after flipping, until the egg cooks through; ours matches
 
 # martabak-telur-indonesian-savoury-stuffed-pancakes
 src Taras Multicultural Table | https://tarasmulticulturaltable.com/martabak-javanese-beef-rolls/

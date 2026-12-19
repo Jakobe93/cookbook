@@ -8,7 +8,9 @@ ok  Both mash or scramble the chickpeas in a pan over medium heat for about 5 to
 src Went Here 8 This | https://www.wenthere8this.com/chilaquiles-rojos/
 src Maricruz Avalos | https://www.maricruzavalos.com/chilaquiles-rojos/
 ok  Maricruz Avalos (serves 4) uses 12 corn tortillas, 4 tomatoes, 2 guajillo, 1/2 onion, 1 garlic clove, 5 minute sauce simmer, 1 minute toss, and bakes chips at 200°C (400°F) for 10 minutes as an option; Went Here 8 This (serves 6) uses 4 guajillo and 3 tomatoes. Ours matches.
-fix Eggs: both sources top with fried eggs, ours only said "fry the eggs"; now fry until the whites and yolks are fully set (no undercooked eggs rule)
+
+ok  Both sources top with fried eggs (Went Here 8 This notes runny eggs work) and give no doneness; ours fries the eggs until the whites are set and the yolks are runny, with a firm-yolk note for young kids, pregnancy or older adults
+
 # chili-lime-shrimp-tacos
 src How Sweet Eats | https://www.howsweeteats.com/2025/03/chili-lime-shrimp-tacos/
 src Dinner at the Zoo | https://www.dinneratthezoo.com/shrimp-tacos-with-mango-salsa

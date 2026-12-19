@@ -149,7 +149,7 @@ Salt | 1/2 tsp | S
 # chicken-karaage | 4 | Easy
 Chicken thighs, boneless, skin-on | 700 g | M
 Soy sauce | 3 tbsp | P
-Chicken broth or water | 1 tbsp | P
+Sake (or chicken broth or water + a few drops of rice vinegar) | 1 tbsp | P
 Fresh ginger, grated | 1 tbsp | V
 Garlic | 2 cloves | V
 Potato starch or cornstarch | 3/4 cup | P
@@ -158,7 +158,7 @@ Lemon | 1 | V
 Shredded cabbage | 2 cup | V
 Jasmine rice | 1 1/2 cup | P
 Vegetable oil for frying | 1 l | S
-- Marinate | 20 | Cut the chicken into large bite-size pieces and toss with the soy sauce, broth, a few drops of rice vinegar if you have it, ginger and garlic. 20 minutes works; 1 hour or more in the fridge (up to 12 hours) gives the best flavour.
+- Marinate | 20 | Cut the chicken into large bite-size pieces and toss with the soy sauce, sake, ginger and garlic. 20 minutes works; 1 hour or more in the fridge (up to 12 hours) gives the best flavour.
 - Rice | 15 | Cook the rice with 2 1/4 cups water, covered, on low until tender.
 - Fry | 10 | Toss the chicken in the starch and fry at 170°C (340°F) until pale golden. Rest 3 minutes, then fry again at 190°C (375°F) for a minute until very crisp. The chicken is done at 74°C, with no pink left.
 - Serve | | Serve with lemon wedges, mayo, shredded cabbage and rice.
@@ -449,7 +449,7 @@ Sour cream | 1/2 cup | D
 Salt and pepper | taste | S
 - Batter | | Whisk the flour, baking powder, salt and pepper. Stir in the milk, 2 eggs and butter, then fold in the cheese and chives.
 - Cook | 20 | Cook in a hot greased waffle iron until crisp and golden.
-- Serve | 4 | Fry the other eggs until the whites and yolks are firm and serve on the waffles with sour cream and more chives.
+- Serve | 4 | Fry the other eggs until the whites are set and the yolks are still runny, and serve on the waffles with sour cream and more chives. For young kids, pregnancy or older adults, cook until the yolk is firm.
 
 # cream-cheese-stuffed-french-toast | 4 | Easy
 Thick brioche or challah slices | 8 | B
@@ -480,7 +480,7 @@ Fresh berries | 1 cup | V
 Salt | pinch | S
 - Custard | | Whisk the eggs, milk, sugar, vanilla, cinnamon and salt.
 - Soak | | Soak each slice for 5 to 10 seconds a side.
-- Cook | 10 | Cook in the butter over medium-low until golden and the centre reaches 74°C (165°F).
+- Cook | 10 | Cook in the butter over medium-low, 2 to 4 minutes a side, until golden.
 - Serve | | Serve with maple syrup and berries.
 
 # croque-madame | 4 | Medium
@@ -578,7 +578,7 @@ Fresh chives | 1 tbsp | V
 Sourdough bread slices | 2 | B
 Salt and pepper | taste | S
 - Toast | 2 | Toast the bread and butter it lightly.
-- Scramble | 4 | Whisk the eggs with a pinch of salt. Melt the rest of the butter over low heat, add the eggs and stir slowly and constantly until creamy curds form and no runny egg is left, 74°C (165°F).
+- Scramble | 4 | Whisk the eggs with a pinch of salt. Melt the rest of the butter over low heat, add the eggs and stir slowly and constantly until creamy curds form and the eggs are just set but still soft and shiny. For young kids, pregnancy or older adults, cook until no runny egg is left.
 - Cheese | | Off the heat, fold in the cheese and pepper. Pile onto the toast and top with chives.
 
 # egg-white-veggie-scramble | 2 | Easy
@@ -714,7 +714,7 @@ Salt | taste | S
 - Chips | 10 | Cut the tortillas into wedges and fry in the oil until crisp, or toss with a little oil and bake at 200°C (400°F). Salt them.
 - Salsa roja | 12 | Toast and soak the chilies. Blend with the tomatoes, chipotle, half the onion, garlic and broth, then simmer in 1 tbsp oil until slightly thick. Season.
 - Toss | 1 | Toss the chips in the hot salsa just until coated. They should soften a little but not go soggy.
-- Serve | 3 | Fry the eggs until the whites and yolks are fully set and set on top. Add crumbled cheese, sour cream, sliced onion and cilantro.
+- Serve | 3 | Fry the eggs until the whites are set and the yolks are still runny and set on top. Add crumbled cheese, sour cream, sliced onion and cilantro. For young kids, pregnancy or older adults, cook until the yolk is firm.
 
 # migas | 2 | Easy
 Eggs | 5 | D

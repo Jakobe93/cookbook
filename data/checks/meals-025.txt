@@ -37,7 +37,8 @@ src Feel Good Foodie | https://feelgoodfoodie.net/recipe/loaded-breakfast-sweet-
 src Damn Delicious | https://damndelicious.net/?p=1654
 ok  Feel Good Foodie: 2 sweet potatoes baked at 220°C (425°F) 40-50 min, 4 eggs scrambled with 2 tbsp milk in 1 tbsp butter, topped with salsa, avocado and sour cream, for 2; we double the potatoes, eggs and milk
 ok  Damn Delicious: 4 sweet potatoes baked at 200°C (400°F) about 1 hour, filled with scrambled eggs, sausage, tomatoes and 1 cup cheddar for 4; we add half its cheddar and swap the sour cream for Greek yogurt to keep it lighter
-fix Feel Good Foodie stops the eggs with a little liquid egg left; we cook until no runny egg is left, as Health Canada advises
+
+ok  Feel Good Foodie scrambles the eggs 2-3 minutes until almost cooked through with a little liquid egg remaining; ours matches, with a firm-eggs note for young kids, pregnancy or older adults
 
 # greek-yogurt-waffles
 src Creme De La Crumb | https://www.lecremedelacrumb.com/greek-yogurt-waffles
@@ -70,7 +71,8 @@ src The Endless Meal | https://www.theendlessmeal.com/healthy-breakfast-salad/
 src Wholesome Yum | https://www.wholesomeyum.com/breakfast-salad/
 ok  The Endless Meal: for 2, 1 1/2 cups cucumber, 1 cup cherry tomatoes, 1 red pepper, 1 avocado, 1/4 cup each basil, parsley and toasted cashews, 1 tbsp olive oil and 1/4 tsp each salt and pepper, each plate topped with one egg fried 3-5 min over medium in butter; we follow the salad and fry in olive oil
 ok  Wholesome Yum: 2 fried eggs per serving over greens, tomatoes and avocado with lemon wedges, flipped for over-easy if you like; we use its 2 eggs a person so the salad is a full meal
-fix Both suggest a runny yolk; we flip and cook until the yolks are firm, as Health Canada advises
+
+ok  Both sources suggest a runny yolk (The Endless Meal fries 3-5 min over medium, Wholesome Yum allows over-easy); ours matches, frying 3-5 min until the whites are set and the yolks are runny, with a firm-yolk note for young kids, pregnancy or older adults
 
 # gyeran-jjim-korean-steamed-eggs
 src Maangchi | https://www.maangchi.com/?p=17388

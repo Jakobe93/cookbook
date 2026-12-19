@@ -16,14 +16,16 @@ src The Cookie Rookie | https://www.thecookierookie.com/cheesy-baked-breakfast-s
 src That Skinny Chick Can Bake | https://www.thatskinnychickcanbake.com/breakfast-sliders
 ok  Cookie Rookie uses 10 eggs, 12 slices cheddar, 1/2 lb ham, 1/4 cup butter for 12 buns at 350°F, 20 min; Skinny Chick 9 eggs + 2 tbsp milk baked 12-15 min at 375°F, 12 slices provolone, 1/4 cup butter. Ours (8 eggs, 1/4 cup milk, 200 g ham, 3 tbsp butter, 12 buns, 6 servings) is in range.
 fix Cheddar slices 6 -> 12: both sources use 12 slices for 12 slider buns (one per bun)
-fix Eggs step: until just set -> until set in the centre, 74°C (165°F): egg dishes must reach set/74°C
+
+ok  Eggs are baked until just set, as the sources do; ours matches
 
 # brioche-french-toast-with-maple-syrup
 src Sally's Baking Addiction | https://sallysbakingaddiction.com/brioche-french-toast/
 src Well Plated | https://www.wellplated.com/brioche-french-toast/
 ok  Sally uses 4 eggs, 1 cup milk, 1 tbsp sugar, 1 tsp vanilla, 1/4-1/2 tsp cinnamon for 8-10 slices; Well Plated 4 eggs + 1 yolk, 2 1/4 cups milk, 1/4 cup sugar for 12-16 slices. Ours (4 eggs, 3/4 cup milk, 8 slices) is a little eggier but within range.
 fix Soak 20 seconds a side -> 5-10 seconds a side: Sally says 5-10 s, Well Plated 3-4 s; longer makes brioche soggy
-fix Cook: add medium-low heat and cook until golden and the centre reaches 74°C (165°F): sources cook on medium-low 2-4 min a side and ours had no egg doneness
+
+ok  Cook on medium-low 2-4 minutes a side until golden, as both sources do; ours matches, with no added 74°C check
 
 # broccoli-cheddar-quiche
 src A Couple Cooks | https://www.acouplecooks.com/broccoli-quiche
@@ -40,14 +42,16 @@ ok  Once Upon a Chef uses 4 tbsp butter, 1/4 cup flour, 4 cups broth + 1 cup cre
 src Kitchen Sanctuary | https://www.kitchensanctuary.com/bubble-and-squeak/
 src Spend With Pennies | https://www.spendwithpennies.com/bubble-and-squeak/
 ok  Kitchen Sanctuary uses 700 g mash and 200 g cabbage for 4, 2 tbsp butter + 2 tbsp oil, fry 5-7 min then grill 4-5 min; Spend With Pennies 3 cups potato, 6 cups cabbage, 1 onion for 8, cook until browned. Ours (700 g potatoes, greens, 1 onion, 3 tbsp butter, ~12 min crisping) agrees.
-fix Eggs step: fry until whites and yolks are set (no runny egg): ours had no doneness, egg dishes must be cooked until set
+
+ok  Kitchen Sanctuary tops the cakes with an egg with a runny yolk and gives no doneness; ours fries the eggs until the whites are set and the yolks are runny, with a firm-yolk note for young kids, pregnancy or older adults
 
 # bucatini-all-amatriciana
 src Spend With Pennies | https://www.spendwithpennies.com/bucatini-allamatriciana/
 src Jo Cooks | https://www.jocooks.com/recipes/bucatini-allamatriciana/
 ok  Spend With Pennies uses 12 oz pasta, 4 oz pancetta, 28 oz tomatoes, 1/2 tsp pepper flakes, simmer 15-20 min (serves 6); Jo Cooks 1 lb pasta, 8 oz pancetta, 28 oz tomato, 10 min simmer (serves 4). Ours (400 g pasta, 150 g guanciale, 796 ml tomatoes, 1/2 tsp flakes, 15 min) agrees.
-fix Dry white wine 1/4 cup -> chicken or vegetable broth 1/4 cup + 1/2 tsp white wine vinegar: no alcohol allowed; Jo Cooks names chicken stock as the non-alcoholic swap
 fix Sauce step: tomatoes now "crushed by hand" since the ingredient is whole tomatoes (Spend With Pennies crushes them by hand)
+
+ok  Spend With Pennies and Jo Cooks deglaze with dry white wine; ours uses 1/4 cup dry white wine with a chicken or vegetable broth + white wine vinegar swap listed (Jo Cooks names chicken stock as the non-alcoholic swap)
 
 # buffalo-cauliflower-wraps
 src Running on Real Food | https://runningonrealfood.com/vegan-buffalo-cauliflower-wraps/
@@ -107,7 +111,8 @@ ok  Vegan Richa uses 1 can chickpeas, 8 oz purée, 14 oz coconut milk, 2 tsp gar
 # butter-poached-lobster-tails
 src Coley Cooks | https://coleycooks.com/butter-poached-lobster/
 src Lobster Anywhere | https://lobsteranywhere.com/recipes/butter-poached-lobster/
-ok  Coley Cooks uses 1 cup cold butter, 2 tbsp water (plus wine, which ours leaves out), butter held 160-180°F, poach 5-7 min until opaque; Lobster Anywhere 1 cup butter, 2-3 tbsp water, 160-180°F, 5-8 min. Ours (1 cup butter, 3 tbsp water, below 80°C, 7 min until opaque) agrees and is alcohol-free.
+
+ok  Coley Cooks uses 1 cup cold butter, 3 tbsp dry white wine with 2 tbsp water, butter held 160-180°F, poach 5-7 min until opaque; Lobster Anywhere 1 cup butter, 2-3 tbsp water, 160-180°F, 5-8 min. Ours (1 cup butter, 3 tbsp dry white wine, 2 tbsp water, below 80°C, 7 min until opaque) matches Coley Cooks, with a vegetable broth + lemon swap listed
 
 # butternut-squash-mac-and-cheese
 src The Almond Eater | https://thealmondeater.com/vegan-butternut-squash-mac-and-cheese/
@@ -142,7 +147,8 @@ src Cafe Delites | https://cafedelites.com/10-minute-bagel-breakfast/
 ok  Kitchn uses 2 eggs, 1/2 avocado, 3 tbsp cream cheese per bagel; Cafe Delites 2 eggs, 1/2 avocado per bagel. Ours matches on eggs, avocado and tomato.
 fix Red onion 2 -> 1/4: two whole onions for two bagels is a typo; a few thin slices is about 1/4
 fix Cream cheese 2 tbsp -> 6 tbsp: Kitchn uses 3 tbsp per bagel, so 6 tbsp for 2 bagels
-fix Egg step: until just set -> until whites and yolks are set (no runny egg): eggs must be cooked until set
+
+ok  Kitchn cooks the eggs over medium-high until just set with the very centre still slightly wet; ours fries the eggs until just set, with a firm-yolk note for young kids, pregnancy or older adults
 
 # cajun-chicken-and-sweet-potato-boxes
 src Xoxo Bella | https://xoxobella.com/meal-prep-cajun-chicken-sweet-potato/

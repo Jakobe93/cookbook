@@ -590,7 +590,7 @@ Eggs | 5 | D
 - Boil | 15 | Boil the carrots in a large pot of water for 10 to 15 minutes, until very soft.
 - Purée | 5 | Drain the carrots well while they are hot and put them in a food processor with the butter. Process until the butter has melted and the carrots are very finely chopped.
 - Blend | 5 | Add the salt, cayenne, milk, brown sugar, bread crumbs, baking powder, ginger, cinnamon and eggs. Process for a few minutes, scraping down the bowl, until completely smooth with no bits of carrot left, like a thick milkshake.
-- Bake | 55 | Pour into the dish, smooth the top and bake 50 to 60 minutes, until puffed, golden at the edges and set in the centre with only a slight wobble; a thermometer in the middle should read 74°C (165°F). Serve hot.
+- Bake | 55 | Pour into the dish, smooth the top and bake 50 to 60 minutes, until puffed, golden at the edges and the centre still jiggles slightly. Serve hot.
 
 # cornbread-dressing | 10 | Medium
 Cornbread, one 23 cm (9-inch) square pan, homemade or store-bought, cooled | 1 | B

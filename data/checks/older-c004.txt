@@ -14,12 +14,16 @@ fix Fish step: added to use fish frozen at -20°C for 7 days (Health Canada guid
 src Ruled.me | https://www.ruled.me/keto-breakfast-chaffle-sandwich/
 src Keto Diet App | https://ketodietapp.com/Blog/lchf/keto-chaffle-breakfast-sandwich
 ok  Ruled.me uses 1 egg and 1/2 cup cheese per 2 chaffles, 3-5 min each in a mini iron; Keto Diet App 1 egg, 1/2 cup (57 g) mozzarella and 1/4 cup almond flour per 2 chaffles, 2-3 min each. Ours (2 eggs, 100 g mozzarella, almond flour for 4 chaffles, 3 min each) matches.
-fix Fried eggs: added "until the whites and yolks are firm" because both sources leave egg doneness open and our rule is no runny eggs
+
+ok  Ruled.me says to cook the egg until it gets done to your liking (its photo shows a runny yolk) and Keto Diet App gives no doneness; ours fries the egg until the whites are set and the yolk as runny as you like, with a firm-yolk note for young kids, pregnancy or older adults
+
 # cheddar-chive-waffles
 src Cuisinart | https://www.cuisinart.com/recipes/breakfast/savory-cheddar-chive-waffles---8-waffles-recipe.html
 src Umami Girl | https://umamigirl.com/savory-waffles-with-cheddar-and-chives/comment-page-1/
 ok  Cuisinart uses 2 cups flour, 1 3/4 cups buttermilk, 2 eggs, 1/2 cup oil, 1 cup cheddar, 2 tbsp chives (1/2 tsp soda); Umami Girl about 1 3/4 cups dry mix, 2 cups buttermilk, 2 eggs, 4 tbsp butter, 84 g cheddar, 1/3 cup chives (1 tsp baking powder + 1/2 tsp soda). Ours (1 3/4 cups flour, 1 1/2 cups milk, 2 eggs, 1/3 cup butter, 150 g cheese, 2 tsp baking powder) is within range.
-fix Fried eggs: added "until the whites and yolks are firm" (sources top with a fried egg or leave it open; our rule is no runny eggs)
+
+ok  Umami Girl tops the waffles with a fried egg (a reader uses over easy) and gives no doneness; ours fries the eggs until the whites are set and the yolks are runny, with a firm-yolk note for young kids, pregnancy or older adults
+
 # cheese-shell-chicken-enchiladas
 src Cast Iron Keto | https://www.castironketo.net/blog/keto-cheese-wrap-enchiladas/
 src The Little Pine | https://www.thelittlepine.com/cheese-taco-shells/
@@ -58,7 +62,9 @@ ok  Feasting at Home (serves 6) cooks 1 cup raw rice in 2 cups liquid for 15-20 
 src Emily Laurae | https://emilylaurae.com/classic-scrambled-egg-cheese-toast/
 src Salt & Baker | https://saltandbaker.com/scrambled-eggs-on-toast
 ok  Emily Laurae uses 2 eggs, 1 tsp butter and 2 slices cheese on 1 thick sourdough slice, 1 min over medium-low; Salt & Baker 4 eggs, 1 tbsp butter, 1/4 cup cheese for 2 slices, 2 min plus 30-60 s for the cheese. Ours (5 eggs, 2 tbsp butter incl. toast, 50 g cheddar, 2 slices, 4 min on low) agrees.
-fix Scramble step: added "no runny egg is left, 74°C (165°F)": both sources pull the eggs off while shiny, but our rule is eggs cooked until set
+
+ok  Both sources pull the eggs off the heat while soft and shiny; ours matches, with a note for young kids, pregnancy or older adults to cook until no runny egg is left
+
 # cheesy-taco-pasta
 src Budget Bytes | https://www.budgetbytes.com/one-pot-taco-pasta/
 src Jo Cooks | https://www.jocooks.com/recipes/cheesy-taco-pasta/
@@ -148,7 +154,9 @@ ok  Feasting at Home uses Shaoxing wine or rice vinegar; ours already uses rice 
 src The Daring Gourmet | https://www.daringgourmet.com/chicken-cacciatore-with-polenta
 src Taste of Home | https://www.tasteofhome.com/recipes/chicken-cacciatore-with-polenta
 ok  Daring Gourmet (serves 4) uses 8 bone-in thighs and drumsticks, a 28 oz can tomatoes, polenta at 1 part cornmeal to 4 parts broth stirred 15-20 min, chicken simmered 30 min; Taste of Home (serves 6) 28 oz tomatoes plus sauce and paste, simmers 30 min then 45-60 min with the chicken. Ours (8 thighs, 796 ml tomatoes, 1 cup cornmeal to 1 l water, 20 min) agrees.
-fix Dry red wine 1/2 cup -> chicken broth 1/2 cup + red wine vinegar 1 1/2 tsp: no alcohol in recipes; both sources use wine (Taste of Home allows water), so ours uses broth and vinegar and "reduce by half" like the Daring Gourmet
+
+ok  Daring Gourmet and Taste of Home use red wine, reduced by half; ours uses 1/2 cup dry red wine reduced by half, with a chicken broth + red wine vinegar swap listed
+
 # chicken-caesar-pasta-salad
 src The Cookie Rookie | https://www.thecookierookie.com/chicken-caesar-pasta-salad
 src Spend With Pennies | https://www.spendwithpennies.com/caesar-pasta-salad/
@@ -181,14 +189,18 @@ ok  Well Plated (serves 4) uses 4 small breasts, 10-12 oz spinach, 3/4 cup half-
 src Well Plated | https://www.wellplated.com/chicken-francaise/
 src Blue Jean Chef | https://bluejeanchef.com/recipes/chicken-francaise/
 ok  Well Plated (serves 4) uses 4 breasts split into 8 cutlets, 1/2 cup flour, 2 eggs, 4 tbsp butter, 1/2 cup broth + 1/2 cup wine; Blue Jean Chef 4 breasts, 1/2 cup flour, 2 eggs, 3 tbsp butter, 1/2 cup wine + 1 cup stock, reduce by half. Ours (2 breasts as 4 cutlets, 1/3 cup flour, 2 eggs, 4 tbsp butter, reduce by half) agrees, and 74°C is stated.
-fix Dry white wine 1/2 cup removed, broth 3/4 cup -> 1 1/4 cup, plus 1 tsp extra lemon juice: no alcohol in recipes; Well Plated gives additional stock as the no-wine option, and our rule is broth plus 1 tsp lemon juice per 1/2 cup wine
+
+ok  Well Plated and Blue Jean Chef deglaze with white wine and stock, reduced by half; ours uses 1/2 cup dry white wine and 3/4 cup broth, with a broth + lemon juice swap listed (Well Plated gives additional stock as the no-wine option)
+
 # chicken-fricassee
 src Natasha's Kitchen | https://natashaskitchen.com/chicken-fricassee/
 src Well Plated | https://www.wellplated.com/chicken-fricassee/
 ok  Natasha's Kitchen (serves 6) uses 8 thighs and legs, 1/2 cup wine + 1 1/2 cups stock, 1/2 cup cream, 2 tbsp flour, 45 min at 350°F; Well Plated (serves 4-6) 3 lb chicken, 1 cup wine + 3 cups broth, 1/2 cup half-and-half, 1 tbsp cornstarch, 30 + 10 min. Ours (1.2 kg chicken, 2 1/2 cups liquid, 1/2 cup cream, 2 tbsp cornstarch) agrees.
-fix Dry white wine 1/2 cup removed, broth 2 cup -> 2 1/2 cup, plus 1 tsp lemon juice in the braise: no alcohol in recipes; Well Plated allows chicken stock instead of wine
 fix Braise 30 -> 40 min: Well Plated simmers bone-in pieces 30 min plus 10 min after adding the cream and Natasha's Kitchen 45 min, so 30 was short for drumsticks
 fix Finish step: added sauce must reach 74°C (165°F) because ours thickens with a raw egg yolk (neither source uses one)
+
+ok  Natasha's Kitchen and Well Plated braise with white wine and stock; ours uses 1/2 cup dry white wine and 2 cups broth, with a broth + lemon juice swap listed (Well Plated allows chicken stock instead of wine)
+
 # chicken-gnocchi-soup
 src Well Plated | https://www.wellplated.com/chicken-gnocchi-soup/
 src Spend With Pennies | https://www.spendwithpennies.com/chicken-gnocchi-soup/

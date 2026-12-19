@@ -792,7 +792,8 @@ Mushrooms | 200 g | V
 Carrots | 2 | V
 Garlic | 2 cloves | V
 Cornstarch | 2 tbsp | P
-Chicken broth | 2 1/2 cup | P
+Dry white wine (or chicken broth + 1 tsp lemon juice) | 1/2 cup | P
+Chicken broth | 2 cup | P
 Fresh thyme | 3 | V
 Heavy cream | 1/2 cup | D
 Egg yolk | 1 | D
@@ -801,5 +802,5 @@ Fresh parsley | 2 tbsp | V
 Salt and pepper | taste | S
 - Sear | 10 | Season the chicken and cook gently in the butter until lightly golden, not brown. Set aside.
 - Vegetables | 6 | Cook the onion, mushrooms, carrots and garlic until soft.
-- Braise | 40 | Add the broth, 1 tsp lemon juice and the thyme, return the chicken, cover and simmer until tender. The chicken is done at 74°C, with no pink left.
+- Braise | 40 | Add the wine and let it bubble for a minute, then add the broth and the thyme, return the chicken, cover and simmer until tender. The chicken is done at 74°C, with no pink left.
 - Finish | 3 | Whisk the cornstarch, cream and egg yolk, stir into the sauce off the boil and heat gently, stirring, until thick and silky and the sauce reaches 74°C (165°F). Add lemon juice, season and top with parsley.

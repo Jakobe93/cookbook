@@ -76,7 +76,8 @@ ok  Nancy Fuller: 2 lb frozen peas, 6 tbsp butter, 1 shallot, 2 tbsp mint for 8,
 src Jessica Gavin | https://www.jessicagavin.com/classic-caesar-salad/
 src The Mediterranean Dish | https://www.themediterraneandish.com/caesar-salad/
 ok  Jessica Gavin: 1/2 cup oil, 2 tbsp lemon, 1 tsp mustard, 3 tbsp parmesan for 4. Mediterranean Dish: 1/3 cup oil, 2 tbsp lemon, 375°F croutons 15-20 min for 8. Our oil, lemon, anchovy and crouton amounts agree.
-fix Egg yolk 1 -> Mayonnaise 2 tbsp: both sources whisk in a raw yolk, which we cannot use; Jessica Gavin offers mayonnaise as the substitute
+
+ok  Both sources whisk in a raw egg yolk; ours matches with 1 egg yolk, no mayonnaise, and a pasteurized-eggs note for young kids, pregnancy or older adults
 
 # caprese-salad
 src Love & Lemons | https://www.loveandlemons.com/CAPRESE-SALAD/
