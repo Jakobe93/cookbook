@@ -18,7 +18,7 @@ src Laylita's Recipes | https://www.laylita.com/recipes/quesillo-venezuelan-flan
 src Baked Bree | https://bakedbree.com/quesillo-recipe
 ok  Follows Laylita's (1 cup sugar caramel, 5 eggs, one 14 oz can condensed milk, vanilla, 20 cm pan covered with foil, water bath, toothpick test, cool then chill).
 ok  Baked Bree uses 1/4 cup water for the caramel and 1 cup milk, bakes 75 minutes at 175°C; Laylita uses 1/2 cup water, 1 1/2 cups milk and bakes about 1 hour at 180°C. I used the middle: 1/3 cup water, 1 1/4 cups milk, 175°C for about 70 minutes.
-fix Both sources add 1 tsp or 1 tbsp of rum or brandy; left out because it is not needed. Vanilla set at 2 tsp between 1 tsp and 1 tbsp. Baked until set rather than to a temperature, as both sources do.
+ok  Laylita adds 1 tsp optional rum or brandy to the custard (Baked Bree 1 tbsp); ours matches Laylita with 1 tsp rum or brandy, optional, and an apple juice swap listed. Vanilla set at 2 tsp between 1 tsp and 1 tbsp. Baked until set rather than to a temperature, as both sources do.
 
 # guava-and-cream-cheese-pastelitos
 src Preppy Kitchen | https://preppykitchen.com/pastelitos-de-guayaba/

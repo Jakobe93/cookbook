@@ -185,7 +185,7 @@ src Highlands Ranch Foodie | https://highlandsranchfoodie.com/breakfast-burrito-
 src New Mexico True | https://www.newmexico.org/things-to-do/cuisine/recipes/smothered-breakfast-burritos/
 ok  Highlands Ranch Foodie: 8 oz bacon, 1.5 lb Yukon Gold potatoes par-boiled 5 min then fried in 1/8 cup oil with 1 tsp salt and 1 tsp chile powder, 1 onion, 4 garlic cloves, 5 eggs, 5-6 flour tortillas, 3-4 cups warm green chile (1/2 to 1 cup each), 2 cups cheddar, baked at 350°F 5-10 min; she makes the chile from a separate recipe or buys it, so we use jarred green chile sauce or salsa verde (3 cups)
 ok  New Mexico True: 3 shredded russets fried 12-15 min with onion and garlic, eggs, bacon, 4 tortillas, 3-4 cups green chile and 6-8 oz cheddar, baked at 400 for about 5 min until the cheese melts; we keep the base's 350°F for 8-10 min
-fix Highlands Ranch leaves the eggs slightly wet to finish in the oven; we cook them until no runny egg is left, since the short bake does not cook them through
+ok  Highlands Ranch leaves the eggs slightly wet to finish in the oven; ours matches, with the fully-set safety sentence added
 
 # chorizo-potato-breakfast-burritos
 src Pinch and Swirl | https://pinchandswirl.com/chorizo-breakfast-burritos/

@@ -17,9 +17,9 @@ Carrot | 1 | V
 Celery stalk | 1 | V
 Garlic | 4 cloves | V
 Tomato paste | 2 tbsp | P
+Dry red wine (or beef broth + 1 tbsp red wine vinegar) | 250 ml | P
 Crushed tomatoes (796 ml can) | 1 | P
-Beef broth | 500 ml | P
-Red wine vinegar | 1 tbsp | P
+Beef broth | 250 ml | P
 Fresh rosemary | 1 | V
 Bay leaves | 2 | P
 Pappardelle | 500 g | P
@@ -27,8 +27,8 @@ Parmesan, grated | 60 g | D
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Brown | 15 | Season and brown the short ribs in the oil. Set aside.
-- Base | 10 | Cook the finely chopped onion, carrot and celery, then the garlic and tomato paste. Add half the broth and the vinegar and reduce.
-- Braise | 180 | Add the tomatoes, the rest of the broth, herbs and ribs. Cover and braise at 160°C (325°F) until the meat falls off the bone.
+- Base | 10 | Cook the finely chopped onion, carrot and celery, then the garlic and tomato paste. Add the wine and reduce.
+- Braise | 180 | Add the tomatoes, broth, herbs and ribs. Cover and braise at 160°C (325°F) until the meat falls off the bone.
 - Ragù | 10 | Shred the meat, discarding bones and fat, and return to the sauce. Simmer until thick.
 - Pasta | 5 | Cook the pappardelle, toss with the ragù and a splash of pasta water and top with parmesan.
 
@@ -52,14 +52,14 @@ Spaghetti | 400 g | P
 Littleneck or manila clams | 1 kg | M
 Garlic | 5 cloves | V
 Red pepper flakes | 1/2 tsp | P
-Chicken or vegetable broth | 1/2 cup | P
+Dry white wine (or chicken or vegetable broth + 1 tsp lemon juice) | 1/2 cup | P
 Fresh parsley | 1/2 cup | V
 Lemon | 1/2 | V
 Olive oil | 1/3 cup | S
 Salt | taste | S
 - Clams | 20 | Soak the clams in cold salted water to purge sand, then scrub.
 - Pasta | 8 | Cook the spaghetti until 2 minutes short of al dente.
-- Steam | 5 | Meanwhile warm the sliced garlic and pepper flakes in the oil, add the clams, broth and 1 tsp lemon juice, cover and cook until they open. Throw away any that stay closed.
+- Steam | 5 | Meanwhile warm the sliced garlic and pepper flakes in the oil, add the clams and wine, cover and cook until they open. Throw away any that stay closed.
 - Finish | 2 | Add the pasta and a splash of pasta water and toss over high heat until the sauce is glossy. Add parsley and a squeeze of lemon.
 
 # butter-poached-lobster-tails | 4 | Medium

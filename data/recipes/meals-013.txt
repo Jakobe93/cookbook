@@ -632,7 +632,7 @@ Salt and pepper | taste | S
 - Blind bake | 15 | Heat the oven to 200°C (400°F). Line the crust with parchment and weights and bake, then remove the weights and bake 5 minutes more until dry.
 - Filling | 8 | Cook the chopped bacon until crisp, then soften the onion in the fat. Scatter both with the cheese in the crust.
 - Custard | | Whisk the eggs, cream, milk, nutmeg, salt and pepper and pour over.
-- Bake | 45 | Lower the oven to 165°C (325°F) and bake until just set with a slight wobble in the middle and the centre reaches 74°C (165°F). Rest 15 minutes.
+- Bake | 45 | Lower the oven to 165°C (325°F) and bake until just set with a slight wobble in the middle. Rest 15 minutes. For young kids, pregnancy or older adults, cook until the eggs are fully set.
 
 # broccoli-cheddar-quiche | 6 | Medium
 Frozen deep-dish pie crust | 1 | F

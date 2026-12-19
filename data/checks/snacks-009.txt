@@ -3,7 +3,7 @@
 src The Mediterranean Dish | https://www.themediterraneandish.com/saganaki-fried-greek-cheese/
 src My Greek Dish | https://www.mygreekdish.com/recipe/saganaki-pan-seared-greek-cheese-appetizer/
 ok  Follows The Mediterranean Dish (8 oz kefalotyri, graviera or pecorino cut into two 1/2-inch slices, rinsed, floured with pepper, fried about 2 minutes a side in olive oil over medium heat, lemon); olive oil cut from 1/4 cup to 3 tbsp for a smaller pan
-ok  My Greek Dish uses 110 g graviera in a 1.5 cm slab with plain flour and medium heat; also no egg. The optional brandy or ouzo flambé in both sources is left out, since the dish works without it and the app's rule is no alcohol
+ok  My Greek Dish uses 110 g graviera in a 1.5 cm slab with plain flour and medium heat; also no egg. The Mediterranean Dish's optional flambé (about 1/2 oz brandy or ouzo, off the heat, lit with a long match, then lemon) is back as an optional step with an apple juice swap listed
 
 # keftedes-greek-meatballs
 src RecipeTin Eats | https://www.recipetineats.com/wprm_print/greek-meatballs

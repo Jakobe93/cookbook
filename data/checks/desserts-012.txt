@@ -39,7 +39,7 @@ ok  Rabri sugar set at 3 tbsp, between Veg Recipes of India's 2 to 2 1/2 tbsp an
 src Nigella Lawson | https://www.nigella.com/recipes/simnel-cake
 src Jane's Patisserie | https://www.janespatisserie.com/wprm_print/simnel-cake
 ok  Cake follows Nigella (20 cm springform, 175 g butter, 175 g sugar, 225 g flour, 3 eggs, 600 g dried fruit and cherries, 170°C for 30 minutes then 150°C for about 1 1/2 hours, 11 apostle balls); Jane's Patisserie bakes an 8-inch cake at 150°C for 2 hours with more ground almonds (150 g) and mixed spice
-fix Marzipan set at 750 g, between Nigella's 1 kg and Jane's 500 g, split 300 g middle, 300 g top and 150 g for 11 balls (about 14 g each, smaller than Nigella's 2.5 cm balls). Nigella and Jane's both brush with egg or egg white and torch it; I left raw egg white out for safety and stick the balls on with warm jam, with the torch or grill optional
+fix Marzipan set at 750 g, between Nigella's 1 kg and Jane's 500 g, split 300 g middle, 300 g top and 150 g for 11 balls (about 14 g each, smaller than Nigella's 2.5 cm balls). Nigella and Jane's both stick the balls on and brush the marzipan with egg white, then torch it; ours matches with 1 egg white, torch or grill, and the raw-egg safety sentence
 ok  Total 260 minutes: batter 20, layering 10, baking 120 (30 at 170°C plus 90 at 150°C, as Nigella; Jane's bakes 120 at 150°C), cooling 90, decorating 20
 
 # witch-finger-cookies

@@ -22,7 +22,7 @@ fix Freezing note is ours (neither source gives one): tofu turns spongy when fro
 # ribollita-tuscan-bean-and-bread-soup
 src Love and Lemons | https://loveandlemons.com/ribollita
 src 101 Cookbooks | https://101cookbooks.com/ribollita-recipe/
-ok  Love and Lemons: 8 oz bread dried at 350°F 10-20 min, onion, 2 celery, 2 carrots softened 10-15 min, 3 garlic, 1 tsp rosemary, 14 oz tomatoes, 4 cups broth, Parmesan rind, 20 min covered, 8 oz kale 5 min, half the bread stirred in; ours follows it. Their 1/4 cup white wine is left out (the soup works without it), and the bread is kept separate for making ahead and freezing, as they suggest
+ok  Love and Lemons: 8 oz bread dried at 350°F 10-20 min, onion, 2 celery, 2 carrots softened 10-15 min, 3 garlic, 1 tsp rosemary, 1/4 cup dry white wine stirred in with the garlic, 14 oz tomatoes, 4 cups broth, Parmesan rind, 20 min covered, 8 oz kale 5 min, half the bread stirred in; ours follows it, with a vegetable broth and lemon swap listed for the wine. The bread is kept separate for making ahead and freezing, as they suggest
 ok  Love and Lemons uses 1 1/2 cups beans for 6; 101 Cookbooks uses 4 cups beans and 1/2 lb bread for 10. Our 540 ml can (about 2 cups) for 4 main-meal bowls sits between them
 
 # irish-stew

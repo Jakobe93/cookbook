@@ -444,6 +444,7 @@ Carrot | 1 | V
 Celery stalk | 1 | V
 Garlic | 3 cloves | V
 Tomato paste | 2 tbsp | P
+Dry red wine (or beef broth + 1 tbsp red wine vinegar) | 1 cup | P
 Crushed tomatoes (796 ml can) | 1 | P
 Milk | 1 cup | D
 Beef broth | 1/2 cup | P
@@ -453,7 +454,7 @@ Parmesan, grated | 60 g | D
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Soffritto | 8 | Cook the finely chopped onion, carrot and celery in the oil until soft.
-- Meat | 15 | Add the meats and cook until browned, then the garlic and tomato paste. Add the milk and simmer until it disappears (this makes it tender). Make sure no pink is left in the meat (71°C).
+- Meat | 23 | Add the meats and cook until browned, then the garlic and tomato paste. Add the wine and cook until it has reduced by half, then add the milk and simmer until it disappears (this makes it tender). Make sure no pink is left in the meat (71°C).
 - Simmer | 90 | Add the tomatoes, broth and bay leaf and simmer gently, stirring now and then, until rich and thick.
 - Pasta | 10 | Cook the spaghetti, toss with the sauce and a splash of pasta water and top with parmesan.
 

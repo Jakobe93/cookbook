@@ -80,7 +80,7 @@ ok  Just One Cookbook's red wine (3 tbsp to steam, 3 tbsp in the sauce) is back,
 src Just One Cookbook | https://www.justonecookbook.com/ginger-pork-shogayaki
 src RecipeTin Japan | https://japan.recipetineats.com/pork-shogayaki-ginger-pork/
 ok  Doubled from Just One Cookbook (serves 2: 340 g thin pork loin, 2 tbsp each soy sauce, mirin and sake, 1 tsp sugar, 1 tbsp ginger juice split between sauce and pork, 1 tbsp grated onion, 1 tbsp flour; seared in batches, onion 6-8 minutes, simmered with the sauce about 2 minutes). RecipeTin Japan (300 g pork for 2, 1 tbsp each soy and mirin, 2 tbsp sake, 1 tsp sugar, 1 tbsp grated ginger) sears 1-2 minutes a side, the same method
-ok  Both use sake in the sauce and on the pork; it is left out because the dish works without it, with water in its place in the sauce. Mirin stays, since it is the sauce's main sweetness and simmers about 2 minutes
+ok  Just One Cookbook uses sake in the sauce (2 tbsp for 2) and on the pork (1 tbsp for 2); ours matches doubled, 1/4 cup in the sauce and 2 tbsp on the pork, with a water swap listed. Mirin stays as the sauce's main sweetness and simmers about 2 minutes
 fix Pork cooked until no pink is left (71°C), Health Canada's temperature, since neither source gives one; rice amount is mine (both serve it with rice and shredded cabbage)
 
 # jjajangmyeon-korean-black-bean-noodles
@@ -279,7 +279,7 @@ src Spanish Food Guide | https://www.spanishfoodguide.com/?p=1359
 src Spanish Fiestas | https://www.spanish-fiestas.com/recipes/revuelto-con-setas/
 ok  Follows Spanish Food Guide (serves 4: 500 g mushrooms, 100 g serrano ham, 4-6 eggs, 2 garlic cloves, olive oil; garlic browned, ham a few minutes, mushrooms 5-10 minutes over medium, eggs cracked in whole until the whites set, then yolks broken and stirred); it gives no oil amount, so we use 3 tbsp
 ok  Spanish Fiestas (serves 3-4 as a starter) cooks 200 g wild mushrooms 5-6 minutes in butter with lemon, drains them and stirs them through 8 eggs with milk and butter over gentle heat until set, with crusty bread; we use 6 eggs and cook the mushroom liquid off instead of draining it
-fix Spanish Food Guide allows soft, creamy eggs; we cook them until fully set (74°C), as Health Canada advises
+ok  Spanish Food Guide leaves the eggs soft and creamy; ours matches, with the fully-set safety sentence added
 
 # kiymali-yumurta-turkish-eggs-with-ground-beef-and-tomatoes
 src Turkeys for Life | https://www.turkeysforlife.com/2026/07/minced-beef-eggs-kiymali-yumurta.html

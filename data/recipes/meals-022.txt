@@ -151,8 +151,8 @@ Arborio rice | 1 1/2 cup | P
 Saffron threads | 1/2 tsp | P
 Shallots | 2 | V
 Garlic | 1 clove | V
-White wine vinegar | 1 tsp | P
-Chicken broth | 1.4 l | P
+Dry white wine (or chicken broth + 1 tsp white wine vinegar) | 1/2 cup | P
+Chicken broth | 1.25 l | P
 Butter | 3 tbsp | D
 Parmesan, grated | 50 g | D
 Large shrimp, peeled | 400 g | M
@@ -161,7 +161,7 @@ Fresh parsley | 2 tbsp | V
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Saffron broth | 5 | Warm the broth with the saffron and keep it hot.
-- Risotto | 22 | Soften the shallots and garlic in 1 tbsp oil and 1 tbsp butter, toast the rice, stir in the vinegar, then add the broth a ladle at a time, stirring, until creamy.
+- Risotto | 22 | Soften the shallots and garlic in 1 tbsp oil and 1 tbsp butter, toast the rice, stir in the wine and cook until it is absorbed, then add the broth a ladle at a time, stirring, until creamy.
 - Finish | | Off the heat, beat in 1 tbsp butter and the parmesan. Season.
 - Shrimp | 3 | Sear the seasoned shrimp in the rest of the oil and butter until pink and opaque, at least 74°C (165°F). Add lemon juice and serve on the risotto with parsley.
 
@@ -379,15 +379,15 @@ Scallops | 200 g | M
 Mussels | 300 g | M
 Shallots | 2 | V
 Garlic | 2 cloves | V
-Seafood or fish stock, extra | 1/2 cup | P
+Dry white wine (or seafood or fish stock + 1 tsp lemon juice) | 1/2 cup | P
 Seafood or fish stock | 1.25 l | P
 Butter | 2 tbsp | D
 Lemon | 1 | V
 Fresh parsley | 1/4 cup | V
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
-- Mussels | 5 | Steam the mussels with a splash of stock until open. Discard any that stay closed. Shell most of them and strain the liquid into the stock.
-- Risotto | 22 | Soften the shallots and garlic in the oil, toast the rice, add the extra 1/2 cup stock mixed with 1 tsp of the lemon juice, then the hot stock a ladle at a time, stirring, until creamy.
+- Mussels | 5 | Steam the mussels with a splash of the wine until open. Discard any that stay closed. Shell most of them and strain the liquid into the stock.
+- Risotto | 22 | Soften the shallots and garlic in the oil, toast the rice, add the rest of the wine and cook until it is absorbed, then the hot stock a ladle at a time, stirring, until creamy.
 - Seafood | 4 | Sear the scallops and shrimp in the butter until the shrimp are pink and opaque and the scallops are opaque, 74°C (165°F). Fold them and the mussels into the risotto.
 - Finish | | Add lemon zest and juice and parsley. Season.
 
@@ -565,7 +565,7 @@ Salt | taste | S
 - Guanciale | 8 | Cook the guanciale in a dry pan until crisp. Take off the heat.
 - Egg mix | | Whisk the eggs, yolks, cheeses and most of the pepper into a thick paste.
 - Pasta | 9 | Cook the spaghetti in salted water. Save a cup of water.
-- Toss | 2 | Add the pasta to the guanciale pan off the heat, then pour in the egg mixture with a splash of hot pasta water and toss fast. Set the pan over the lowest heat and keep tossing until the sauce thickens and reaches 74°C (165°F), then take it off right away: silky and creamy, not scrambled. Add more water if needed. Top with pepper.
+- Toss | 2 | Add the pasta to the guanciale pan off the heat, then pour in the egg mixture with a splash of hot pasta water and toss fast until the sauce is silky and creamy, not scrambled. Add more water if needed. Top with pepper. This uses raw eggs; for young kids, pregnancy or older adults, use pasteurized eggs.
 
 # eggplant-involtini | 4 | Medium
 Eggplants | 2 | V
@@ -708,12 +708,12 @@ Celery stalks | 2 | V
 Garlic | 4 cloves | V
 Tomato paste | 3 tbsp | P
 Crushed tomatoes (796 ml can) | 1 | P
-Beef broth | 1 cup | P
-Red wine vinegar | 1 1/2 tsp | P
+Beef broth | 1/2 cup | P
+Dry red wine (or beef broth + 1/2 tbsp red wine vinegar) | 1/2 cup | P
 Dried Italian seasoning | 2 tsp | P
 Bay leaves | 2 | P
 Salt and pepper | taste | S
-- Load | | Put the finely chopped vegetables and garlic in the slow cooker. Season the beef and set on top. Whisk the tomato paste, tomatoes, broth, vinegar and seasoning and pour over. Add the bay leaves.
+- Load | | Put the finely chopped vegetables and garlic in the slow cooker. Season the beef and set on top. Whisk the tomato paste, tomatoes, broth, wine and seasoning and pour over. Add the bay leaves.
 - Cook | 480 | Cook on low for 8 hours until the beef shreds easily.
 - Finish | | Shred the beef into the sauce and season. Serve over gluten-free pasta or polenta. Keeps 4 days, freezes 3 months.
 

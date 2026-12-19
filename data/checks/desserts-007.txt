@@ -246,7 +246,7 @@ src Preppy Kitchen | https://preppykitchen.com/smores-pie/
 src Lil' Luna | https://lilluna.com/smores-pie/
 ok  Amounts follow Preppy Kitchen (2 cups crumbs, 1/2 cup butter, 1/4 cup sugar in an unbaked crust; 8 oz chocolate chips, 1 cup cream, 2 eggs, 2 tsp vanilla; 175°C for 25-30 minutes; chilled 2 hours; 2 cups mini marshmallows broiled 1-2 minutes just before serving)
 ok  Lil' Luna uses 1 1/2 cups crumbs, 1/3 cup butter, 10 oz chocolate, 1 1/4 cups cream and 2 eggs at 165°C for 25-30 minutes, chilled 4 hours, with marshmallows broiled just before serving
-fix Baked until the centre reaches 74°C, Health Canada's temperature for egg dishes, since neither source gives one; left off Vegetarian because marshmallows contain gelatin
+ok  Preppy Kitchen bakes 25-30 minutes until the centre is just set and Lil' Luna the same; ours matches (no temperature), with the fully-set safety sentence added; left off Vegetarian because marshmallows contain gelatin
 
 # cranberry-curd-tart
 src Sally's Baking Addiction | https://sallysbakingaddiction.com/cranberry-curd-tart/

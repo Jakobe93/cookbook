@@ -268,7 +268,7 @@ Salt | 1/2 tsp | S
 - Pastry | 30 | Rub the butter into the flour and a pinch of salt, add ice water to bring together, wrap and chill. Roll and fit into a 23 cm pie plate, crimping the edge.
 - Blind bake | 15 | Heat the oven to 200°C (400°F). Line with parchment and weights and bake until set. Remove the weights.
 - Filling | | Whisk the pumpkin, evaporated milk, eggs, brown sugar, spices and remaining salt until smooth. Pour into the crust.
-- Bake | 45 | Lower to 175°C (350°F) and bake until the edges are set and the centre reaches 74°C (165°F) on an instant-read thermometer; it should only jiggle slightly.
+- Bake | 45 | Lower to 175°C (350°F) and bake until the edges are set and the centre is almost set; it should only jiggle slightly. For young kids, pregnancy or older adults, cook until the eggs are fully set.
 - Cool | 180 | Cool completely at room temperature so it sets. Serve with whipped cream.
 
 # classic-apple-pie | 8 | Medium
@@ -672,7 +672,7 @@ Pumpkin pie spice | 1 1/2 tsp | P
 Vanilla extract | 1 tsp | P
 - Crust | 10 | Heat the oven to 160°C (325°F). Mix the crumbs and butter, press into a lined 20 cm square pan and bake.
 - Filling | | Beat the cream cheese and sugar until smooth, then the pumpkin, spice and vanilla, then the eggs one at a time on low.
-- Bake | 40 | Pour over the crust and bake until set at the edges and the centre reaches 74°C (165°F) on an instant-read thermometer, with only a slight wobble.
+- Bake | 40 | Pour over the crust and bake until set at the edges with only a slight wobble in the centre. For young kids, pregnancy or older adults, cook until the eggs are fully set.
 - Chill | 240 | Cool, then chill until firm before cutting.
 
 # cheesecake-brownies | 16 | Medium

@@ -3,7 +3,7 @@
 src Food Republic | https://www.foodrepublic.com/1348529/carciofi-alla-romana-roman-style-artichokes-recipe
 src Saveur | https://www.saveur.com/article/Recipes/Braised-Artichoke-Hearts-with-Mint-Carciofi-alla-Romana
 ok  Follows Food Republic (4 artichokes, 1/4 cup each parsley and mint, 4 garlic cloves, 1/2 cup olive oil split between filling and pot, stem-up, covered 30 minutes then 10 uncovered, serves 4); Saveur simmers trimmed hearts 15 to 20 minutes with the same herbs, garlic and 2 tbsp lemon juice
-ok  Both sources braise in white wine (Food Republic 1 cup with 1 cup water); the wine is left out and replaced with water plus 2 tbsp lemon juice (Saveur's amount) for the acidity, since the dish works without it
+ok  Both sources braise in white wine (Food Republic 1 cup with 1 cup water); ours matches with 1 cup dry white wine and 1 cup water, a water and lemon juice swap listed, plus 2 tbsp lemon juice (Saveur's amount)
 fix Leftovers kept 3 days in the fridge (garlic and herbs in oil: Health Canada says refrigerate, at most 4 days); Food Republic gives no time
 
 # gigantes-plaki-greek-baked-giant-beans

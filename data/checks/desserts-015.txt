@@ -86,7 +86,7 @@ ok  Stirring every 30 minutes for 2 to 3 hours without a machine comes from Choc
 src Food Network | https://www.foodnetwork.com/recipes/ree-drummond/raspberry-fool.html
 src Taste of Home | https://www.tasteofhome.com/recipes/raspberry-fool/
 ok  Ratio of berries to cream sits between the two: Food Network 2 pints raspberries (about 600 g) to 2 cups cream for 6, Taste of Home 1 cup berries to 2/3 cup cream for 2; mine is 375 g to 1 1/2 cups for 4. Sugar total is 1/3 cup icing sugar (Food Network uses 1/4 cup granulated plus 1/4 cup powdered, Taste of Home 2 to 3 tablespoons)
-fix  Left out the 3 tablespoons raspberry liqueur and the ladyfingers from Food Network; Taste of Home's lime juice replaces the flavour. Whipped cream is only whipped, no raw egg is used
+ok  Food Network adds 3 tbsp raspberry liqueur; ours matches, with an apple juice swap listed. Taste of Home's lime juice stays. Ladyfingers from Food Network are left out. Whipped cream is only whipped, no raw egg is used
 
 # balsamic-roasted-strawberries
 src Belly Full | https://bellyfull.net/roasted-balsamic-strawberries/

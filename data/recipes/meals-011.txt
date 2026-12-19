@@ -329,7 +329,7 @@ Red wine vinegar | 2 tbsp | P
 Shallot | 1 | V
 Olive oil | 1/2 cup | S
 Salt and pepper | taste | S
-- Boil | 18 | Boil the potatoes until tender, adding the eggs for the last 10 minutes and the green beans for the last 3. Cool everything in cold water. Peel and halve the eggs.
+- Boil | 18 | Boil the potatoes until tender, adding the eggs for the last 8 minutes and the green beans for the last 3. Cool everything in cold water. Peel and halve the eggs. For young kids, pregnancy or older adults, cook until the yolk is firm.
 - Salmon | 10 | Season the salmon and roast at 200°C (400°F) or pan-sear until it flakes and reaches 70°C (158°F).
 - Dressing | | Whisk the mustard, vinegar, minced shallot and most of the oil with salt and pepper.
 - Arrange | | Arrange the lettuce, potatoes, beans, eggs, tomatoes, olives and salmon on plates and drizzle with dressing.
@@ -519,8 +519,8 @@ Garlic | 5 cloves | V
 Ground cumin | 2 tsp | P
 Dried oregano | 1 tsp | P
 Tomato sauce | 398 ml | P
-Beef broth | 2 1/2 cup | P
-White wine vinegar | 1 tsp | P
+Beef broth | 2 cup | P
+Dry white wine (or beef broth + 1 tsp white wine vinegar) | 1/2 cup | P
 Bay leaves | 2 | P
 Green olives with pimento | 1/2 cup | P
 Long-grain rice | 1 1/2 cup | P
@@ -528,7 +528,7 @@ Black beans (540 ml can) | 1 | P
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Brown | 10 | Season the beef and brown in the oil in a Dutch oven.
-- Braise | 120 | Add the sliced onion, peppers and garlic, then the spices, tomato sauce, broth, vinegar and bay leaves. Cover and simmer until the beef falls apart.
+- Braise | 120 | Add the sliced onion, peppers and garlic, then the spices, tomato sauce, broth, wine and bay leaves. Cover and simmer until the beef falls apart.
 - Shred | 10 | Shred the beef in the sauce with two forks, add the olives and simmer until thick.
 - Serve | 15 | Serve with rice and warm black beans.
 

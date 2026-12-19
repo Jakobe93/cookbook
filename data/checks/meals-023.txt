@@ -17,8 +17,8 @@ ok  Neither source gives a fridge time; 3 days is ours for cooked chicken, with 
 src Just One Cookbook | https://www.justonecookbook.com/tori-soboro-don/
 src No Recipes | https://norecipes.com/soboro-don-chicken-rice-bowl/
 ok  Just One Cookbook (per 2): 1/2 lb ground chicken with 1 tsp ginger, 1 tbsp each sake and mirin, 1-1 1/2 tbsp sugar and 2 1/2 tbsp soy, stirred from a cold pan on medium-low until glossy; 3 eggs with 1 tbsp sugar and 1/4 tsp kosher salt, stirred into curds; peas and 500 g cooked short-grain rice
-ok  No Recipes (per 2): 210 g chicken with 2 tbsp sake or water, 1 tbsp soy, 2 tsp sugar and 1 tsp ginger, liquid boiled off at the end; 4 eggs with 2 tsp sugar and 1/4 tsp salt. Ours doubles for 4 and takes the middle (1/4 cup soy and 2 tbsp sugar for 450 g chicken), using water instead of sake and mirin as No Recipes allows, so there's no alcohol
-fix Eggs cooked until no wet egg is left (Just One Cookbook stops while still moist) and chicken to 74°C, since this is packed and reheated
+ok  No Recipes (per 2): 210 g chicken with 2 tbsp sake or water, 1 tbsp soy, 2 tsp sugar and 1 tsp ginger, liquid boiled off at the end; 4 eggs with 2 tsp sugar and 1/4 tsp salt. Ours doubles for 4 and takes the middle (1/4 cup soy and 2 tbsp sugar for 450 g chicken) with 1/4 cup sake (or water) as Just One Cookbook and No Recipes use
+ok  Just One Cookbook stops the eggs while still moist; ours matches, with the fully-set safety sentence added. Chicken is cooked to 74°C since this is packed and reheated
 
 # hiyashi-chuka-japanese-cold-ramen-salad
 src Pickled Plum | https://pickledplum.com/hiyashi-chuka-recipe/
@@ -116,7 +116,7 @@ ok  Cabbage is 125 g a sandwich, between Maangchi's 140-170 g and Korean Bapsang
 src The Woks of Life | https://thewoksoflife.com/chinese-hamburgers-rou-jia-mo/
 src Red House Spice | https://redhousespice.com/chinese-pork-burger/
 ok  Follows The Woks of Life scaled to two-thirds (for 12: 2 lb pork belly blanched then simmered in 3 cups water with 2 tbsp light and 1 tbsp dark soy, 12 g rock sugar, scallions, ginger, star anise, cinnamon, Sichuan pepper and bay 90-120 minutes; buns of 3 1/2 cups flour, 2 tsp yeast, 3/4 tsp salt, 1-1 1/4 cups water, kneaded 10 minutes, risen 1 hour, coiled and griddled covered 2 minutes then uncovered 1 minute a side); Red House Spice braises 1 lb belly at least 1 hour with similar spices and dried chilies and dry-cooks 4 buns from 2 cups flour on low with a lid
-ok  Shaoxing wine is left out of the braise (The Woks of Life uses 1/4 cup, Red House Spice 1 tbsp); the soy and spices carry the flavour without it. The Woks of Life's black cardamom and galangal are left out too; Red House Spice uses neither
+ok  The Woks of Life braises with 1/4 cup Shaoxing wine for the full batch (Red House Spice 1 tbsp); ours matches at two-thirds (2 2/3 tbsp), with a chicken broth and rice vinegar swap listed. The Woks of Life's black cardamom and galangal are left out; Red House Spice uses neither
 
 # macanese-pork-chop-buns
 src Omnivore's Cookbook | https://omnivorescookbook.com/pork-chop-bun/
