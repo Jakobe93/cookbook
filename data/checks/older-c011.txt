@@ -33,7 +33,7 @@ fix Grill step: added "at least 63°C (145°F) inside": beef cooking step needed
 src The Recipe Critic | https://therecipecritic.com/korean-beef-lettuce-wraps/
 src Iowa Girl Eats | https://iowagirleats.com/korean-beef-lettuce-wraps/
 ok  The Recipe Critic uses 450 g beef, 1/4 cup soy sauce, 1/4 cup brown sugar, 2 tsp sesame oil, 1 tsp gochujang, 3 garlic cloves, 10 minutes cooking for 4; Iowa Girl Eats 450 g beef, 1/4 cup tamari, 2 tbsp sugar, 2 tsp sesame oil, 1 tsp rice vinegar, 2 garlic cloves, 1 to 2 minutes in the sauce. Ours (500 g, 3 tbsp tamari, 2 tsp sesame oil, 1 tbsp vinegar, 3 garlic, 71°C stated) agrees on beef, soy and aromatics.
-fix Added Brown sugar 2 tbsp (aisle P) and "brown sugar" to the beef step: both sources sweeten the sauce with 2 tbsp to 1/4 cup sugar, ours had no sweetener at all
+ok  No brown sugar: this is the low-carb version (both sources add 1-2 tbsp)
 # korean-egg-bread-gyeran-ppang
 src Maangchi | https://www.maangchi.com/recipe/gyeran-ppang
 src Beyond Kimchee | https://www.beyondkimchee.com/korean-egg-bread

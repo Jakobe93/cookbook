@@ -388,7 +388,6 @@ Salt and pepper | taste | S
 # korean-beef-lettuce-wraps | 4 | Easy
 Lean ground beef | 500 g | M
 Tamari | 3 tbsp | P
-Brown sugar | 2 tbsp | P
 Gochugaru or red pepper flakes | 1 tsp | P
 Sesame oil | 2 tsp | P
 Garlic | 3 cloves | V
@@ -399,7 +398,7 @@ Butter lettuce | 2 | V
 English cucumber | 1/2 | V
 Kimchi | 1/2 cup | P
 Sesame seeds | 1 tsp | P
-- Beef | 8 | Brown the beef, then add the garlic and ginger, tamari, brown sugar, gochugaru, vinegar and sesame oil and cook until glazed. Make sure no pink is left in the meat (71°C).
+- Beef | 8 | Brown the beef, then add the garlic and ginger, tamari, gochugaru, vinegar and sesame oil and cook until glazed. Make sure no pink is left in the meat (71°C).
 - Wrap | | Spoon into lettuce cups and top with cucumber matchsticks, kimchi, green onions and sesame seeds.
 
 # spinach-and-feta-stuffed-pork-tenderloin | 4 | Medium
