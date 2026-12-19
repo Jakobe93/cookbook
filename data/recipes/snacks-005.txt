@@ -19,7 +19,7 @@ Salt | 1 tsp | S
 
 # beet-chips | 4 | Easy
 Beets, mixed colours | 3 | V
-Olive oil | 1 tbsp | S
+Olive oil | 2 tbsp | S
 Fresh thyme | 1 tsp | V
 Flaky salt | 1/2 tsp | S
 - Slice | | Heat the oven to 150°C (300°F). Peel and slice the beets paper-thin on a mandoline.
@@ -247,11 +247,11 @@ White chocolate (for drizzle) | 1/4 cup | P
 Popped popcorn | 6 cup | P
 Mini pretzels | 2 cup | P
 Rice cereal squares | 2 cup | P
-White chocolate or candy melts | 1 cup | P
+White chocolate or candy melts | 2 cup | P
 Pastel candy-coated chocolates | 1 cup | P
 Sprinkles | 2 tbsp | P
 - Mix | | Toss the popcorn, pretzels and cereal in a big bowl.
-- Coat | 2 | Melt the white chocolate and drizzle over, tossing gently to coat.
+- Coat | 2 | Melt the white chocolate in the microwave in 30-second bursts, stirring each time until smooth. Pour over the mix and toss gently to coat.
 - Set | 20 | Spread on parchment, scatter with candies and sprinkles and let set. Break into clusters.
 
 # mozzarella-stick-mummies | 8 | Easy
@@ -334,6 +334,7 @@ Red onion | 1/2 | V
 Capers | 3 tbsp | P
 Fresh dill | 1/4 cup | V
 Lemons | 2 | V
+- Boil eggs | 10 | Put the eggs in a pot, cover with cold water and bring to a boil. Boil 10 minutes until the whites and yolks are fully set, then cool in cold water and peel.
 - Prep | | Halve and lightly toast the bagels. Slice the eggs, cucumber, tomatoes and onion.
 - Arrange | | Arrange the bagels, salmon, cream cheeses and all the toppings on a big board with lemon wedges so everyone builds their own.
 

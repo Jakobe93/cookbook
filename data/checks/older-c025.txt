@@ -1,0 +1,188 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# bacon-wrapped-dates
+src Food Network (Ree Drummond) | https://www.foodnetwork.com/recipes/ree-drummond/bacon-wrapped-dates-2660166
+src Spend With Pennies | https://www.spendwithpennies.com/bacon-wrapped-dates/
+ok  Food Network: 35-40 dates, half a bacon slice each, 1-2 almonds, 425°F, 15-18 min turning once. Spend With Pennies: 24 dates, 12 slices halved, 425°F, 20-24 min turning once. Ours (24 dates, 12 slices, almond, 200°C/400°F, 18 min, turned once) agrees; the 25°F lower oven is normal variation.
+fix Bake step: added that the bacon must be cooked through (pork 71°C (160°F)) as well as crisp, because the step cooks pork and stated no temperature
+# bacon-wrapped-scallops
+src Well Plated | https://www.wellplated.com/bacon-wrapped-scallops/
+src Preppy Kitchen | https://preppykitchen.com/bacon-wrapped-scallops/
+ok  Well Plated: 16 scallops for 4, 1 bacon slice per 2 scallops, 425°F, par-cook bacon 4 min, then bake only 5-7 min. Preppy Kitchen: 16 scallops, 8 slices halved, 425°F, 15 min with raw bacon. Our 18 scallops, 9 slices, 220°C (425°F) and 5 min par-cook agree.
+fix Bake time 14 -> 9 minutes: our bacon is already par-cooked, and Well Plated finishes par-cooked bacon in 5-7 min; 14 min would make the scallops rubbery (Preppy's 15 min is for raw bacon). Step now says to bake until opaque and firm with the bacon cooked (pork 71°C (160°F))
+fix Wrap step: added patting the scallops dry and pulling off the small side muscle; both sources do this so the bacon sticks and the scallops brown
+# bagel-and-lox-board
+src Rachel Cooks | https://www.rachelcooks.com/wprm_print/bagel-and-lox-board
+src The Reluctant Entertainer | https://reluctantentertainer.com/diy-lox-and-bagels-board
+ok  Rachel Cooks (serves 4): 8 oz lox, 8 oz cream cheese, 1/4 cup capers, 2 tomatoes, 1/2 red onion, cucumber. Reluctant Entertainer (serves 8): 8 bagels, 8 oz lox, 8 oz cream cheese, 1/4 cup capers, 10 eggs. Ours for 8 (12 mini bagels, 300 g salmon, 300 g cream cheese, 3 tbsp capers, 4 eggs) sits within that range.
+fix Added a "Boil eggs" step (10 min, whites and yolks fully set): the ingredient is hard-boiled eggs but no step cooked them; Reluctant Entertainer uses soft-boiled, which we avoid
+# baked-apple-chips
+src Well Plated | https://www.wellplated.com/apple-chips/
+src Downshiftology | https://downshiftology.com/recipes/apple-chips/
+ok  Well Plated: 3 large apples, 3/4 tsp cinnamon, 200°F, 2 1/2 hours total with a swap and 1 hour rest in the cooling oven. Downshiftology: 3 apples, 1 tsp cinnamon, 200°F (90°C), 2 hours flipping once, cool 30 min. Ours (3 apples, 1 tsp cinnamon, 100°C, 120 min, flip halfway, cool in oven) agrees.
+# baked-brie-with-cranberry
+src Betty Crocker | https://bettycrocker.com/recipes/brie-in-puff-pastry-with-cranberry-sauce/5e839e4b-daec-4e22-9dee-42d4f624d1a1
+src Savor the Best | https://savorthebest.com/baked-brie-in-puff-pastry-with-cranberry-sauce/
+ok  Betty Crocker: 1 sheet puff pastry, 14-15 oz brie, cranberry sauce plus nuts, egg wash, 400°F for 20-25 min. Savor the Best: 13.4 oz brie, 1/2 cup cranberry sauce, 350°F for 30 min, rest 10 min. Ours (225 g brie, one sheet, 1/3 cup sauce, 200°C/400°F, 22 min, 10 min rest) agrees; the smaller wheel and single sheet suit the hotter, shorter bake.
+# baked-kale-chips
+src Inspired Taste | https://inspiredtaste.net/10207/how-to-bake-kale-chips
+src Wholesome Yum | https://www.wholesomeyum.com/kale-chips/
+ok  Inspired Taste: 1 bunch kale, 2 tbsp oil, 1/4 tsp salt, 350°F for 10-12 min. Wholesome Yum: 1 lb kale, 1 tbsp oil, 1/2 tsp salt, 300°F for 25-30 min. Ours (1 bunch, 1 tbsp oil, 1/2 tsp salt, 150°C/300°F) agrees on amounts.
+fix Bake time 18 -> 25 minutes: at 300°F Wholesome Yum needs 25-30 min to crisp; 18 min would leave them limp. Step now says to check from 20 minutes
+# baked-pita-chips
+src Cookie and Kate | https://cookieandkate.com/pita-chips-recipe/
+src Natasha's Kitchen | https://natashaskitchen.com/how-to-make-pita-chips/
+ok  Cookie and Kate: 4 pitas split into rounds, 2-3 tbsp oil, 1 tsp salt, 350°F, 10-12 min. Natasha's Kitchen: 4 pitas, 1/4 cup oil, 1/2 tsp garlic powder, 1/4 tsp salt, dried herbs, 400°F, 8-12 min flipping once. Ours (4 pitas, 3 tbsp oil, 1/2 tsp garlic powder, 1/2 tsp salt, 190°C/375°F, 10 min, turned once) sits between them.
+# baked-wonton-chips
+src Skinnytaste | https://www.skinnytaste.com/baked-wonton-chips/
+src The Baker Mama | https://thebakermama.com/recipes/light-and-crispy-baked-wonton-chips/
+ok  Skinnytaste: 12 wrappers halved, lightly oiled, sesame seeds and salt, 400°F, 6-8 min. The Baker Mama: 12 wrappers halved, 1 tbsp sesame oil, salt, pepper, garlic powder, 400°F, 5-6 min rotating once. Ours (30 wrappers, 2 tbsp oil, 1/2 tsp salt, 190°C/375°F, 7 min) matches the oil-per-wrapper ratio; the slightly cooler oven is why it runs 7 min.
+# baked-zucchini-chips
+src Montana State Extension | https://montana.edu/extension/buyeatlivebetter/recipes/bakedzucchinichips/index.html
+src The Big Man's World | https://thebigmansworld.com/keto-zucchini-chips
+ok  Montana State: 3 small zucchini, 2 tbsp oil, salt and pepper. Big Man's World: 2 large zucchini, 1 tbsp oil, 1/2 tsp salt, slices patted dry. Ours (2 zucchini, 1 tbsp oil, 1/2 tsp salt, paper-thin, moisture pressed out) agrees on amounts and method.
+fix Oven 110°C (225°F) -> 150°C (300°F): Montana State bakes at 300°F and Big Man's World at 400°F; both are done in 25-30 min
+fix Bake time 60 -> 30 minutes: both sources get crisp chips in 25-30 min, so 60 min at the higher oven would burn them; step still says to pull out early crispers
+# banana-bread
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/banana-bread.html
+src Love and Lemons | https://www.loveandlemons.com/banana-bread/
+ok  Once Upon a Chef: 1 3/4 cups flour, 1 tsp soda plus 1 tsp baking powder, 1/2 cup butter, 3/4 cup sugar, 2 eggs, 1 cup mashed banana, 350°F, 40-45 min in a 9 x 5 pan. Love and Lemons: 1 1/2 cups flour, 1 tsp soda, 1/2 cup butter, 1/2 cup sugar, 2 eggs, 2 cups banana, 350°F, 50-60 min. Ours (1 1/2 cups flour, 1 tsp soda, 1/3 cup butter, 3/4 cup sugar, 1 egg, 3 bananas, 175°C/350°F, 60 min, 9 x 5 pan) is the classic leaner one-egg loaf and agrees on soda per cup of flour, pan, temperature and time.
+# banana-sushi
+src Wholefully | https://wholefully.com/banana-sushi
+src Farm Boy | https://www.farmboy.ca/recipes/banana-sushi-rolls/
+ok  Wholefully: 1 taco-size tortilla, 1 banana, 3 tbsp peanut butter, 1/2 cup chopped peanuts, cut into 1-inch pieces. Farm Boy: 1 tortilla, 2-3 tbsp nut butter or chocolate hazelnut spread, 1 banana, rolled and cut into 1-inch pieces. Ours (1 banana, 1 tortilla, 2 tbsp spread, granola topping, 1 tsp honey; serves 2) agrees.
+# beer-free-battered-onion-rings
+src Elephantastic Vegan | https://www.elephantasticvegan.com/vegan-onion-rings/
+src BBC Good Food Middle East | https://bbcgoodfoodme.com/recipes/onion-rings
+ok  Elephantastic Vegan (1 onion): 1/4 cup batter flour plus 1/4 cup flour to coat, 1 tbsp cornstarch, 1/4 cup sparkling water, 1/4 tsp salt, oil at 175°C, fry 3-4 min. BBC Good Food ME (1 onion): 150 g flour, 180 ml sparkling water, oil at 180°C, fry 2-3 min. Ours (2 onions, 1 cup batter flour plus 1/4 cup to coat, 1/4 cup cornstarch, 1 cup sparkling water, 180°C/350°F) matches the cornstarch, flour:water and salt ratios.
+# beet-chips
+src A Spicy Perspective | https://www.aspicyperspective.com/oven-baked-beet-chips-recipe/
+src A Family Feast | https://www.afamilyfeast.com/oven-baked-beet-chips/
+ok  A Spicy Perspective: 12 beets, 1/2 cup oil, 2 tsp salt, 300°F, 45-60 min. A Family Feast: about 6 beets (2 lb), 6 tbsp oil, 2 tsp salt, 450°F, 15-25 min, flipping once. Ours (150°C/300°F, 50 min, flipped once, salt 1/2 tsp for 3 beets) matches A Spicy Perspective.
+fix Olive oil 1 tbsp -> 2 tbsp for 3 beets: A Spicy Perspective uses 2 tbsp per 3 beets and A Family Feast about 3 tbsp per 3 beets; 1 tbsp would not coat the slices
+# beet-hummus
+src Love and Lemons | https://www.loveandlemons.com/beet-hummus/
+src Well Plated | https://www.wellplated.com/beet-hummus/
+ok  Love and Lemons: 1 small beet, 1 1/2 cups chickpeas, 1/3 cup tahini, 2 tbsp lemon juice, 2 tbsp oil, 5 tbsp water, 1 garlic clove, 1/2 tsp cumin. Well Plated: 1 large beet, 1 can chickpeas, 2/3 cup tahini, 1/3 cup lemon juice, 1/3 cup oil, 2-3 ice cubes, 1 clove garlic, 1/2 tsp cumin. Ours matches on beet, garlic, cumin and lemon.
+fix Tahini 1/4 cup -> 1/2 cup: sources use 0.22 to 0.38 cup tahini per cup of chickpeas; ours (about 2 cups chickpeas) was well under
+fix Blend step: added cold water, 1 tbsp at a time (about 4 tbsp), because both sources add water or ice water for a silky texture and ours had no liquid besides lemon juice
+# bell-pepper-hummus-nachos
+src AARP Staying Sharp | https://stayingsharp.aarp.org/recipes/hummus-stuffed-peppers/
+src Hungry Girl | https://hungry-girl.com/recipe-makeovers/greek-pepper-nachos
+ok  AARP (serves 4): 8 mini peppers, 1/2 cup hummus, chopped Kalamata olives, about 1 tbsp hummus per pepper. Hungry Girl (serves 4): 12 mini peppers halved, 1/2 cup chopped tomato, 1/4 cup olives, 2 tbsp red onion, mint, no cucumber. Ours (serves 2: 10 mini peppers halved, 1/2 cup hummus, 6 cherry tomatoes, olives, onion, cucumber, parsley) is a no-cook version in the same proportions.
+# black-olive-tapenade
+src Alexandra's Kitchen | https://alexandracooks.com/2018/04/20/olive-tapenade/
+src Saveur | https://saveur.com/black-olive-tapenade-recipe
+ok  Alexandra's Kitchen: 2 cups olives, 2 tbsp capers, 2 garlic cloves, 1/3 cup oil, lemon, parsley. Saveur: 1 cup olives, 2 tsp capers, 2 anchovies, 1 garlic clove, 1/2 cup oil, thyme. Ours (1 1/2 cups olives, 2 tbsp capers, 2 anchovies, 1 garlic clove, 1/4 cup oil, thyme, parsley, lemon) is in range, a coarse paste like both.
+fix Storage "Keeps 2 weeks" -> "Keeps up to 4 days in the fridge": garlic and herbs in oil are kept 4 days at most (Alexandra's Kitchen says 1 week, Saveur 2 weeks, but our rule is stricter)
+# blueberry-muffins
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/blueberry-muffins/
+src King Arthur | https://www.kingarthurbaking.com/recipes/blueberry-muffins-recipe
+ok  Sally's: 1 3/4 cups flour, 1 tsp each soda and baking powder, 3/4 cup total sugar, 2 eggs, 1 1/2 cups blueberries, 12 muffins, 425°F then 350°F, 21-24 min. King Arthur: 2 1/4 cups flour, 1 1/2 tsp baking powder plus 1/2 tsp soda, 3/4 cup sugar, 1/4 cup oil, 2 eggs, 1 1/2 cups berries, 375°F, 18-24 min. Ours (2 cups flour, 2 tsp baking powder, 3/4 cup sugar, 3/4 cup milk, 1/3 cup oil, 1 egg, 1 1/2 cups berries, 200°C/400°F, 22 min) is the classic milk-and-oil version and agrees on flour, sugar, berries, temperature and time.
+# boneless-wing-bites
+src State of Dinner | https://stateofdinner.com/baked-boneless-wings/
+src Lemon Tree Dwelling | https://www.lemontreedwelling.com/boneless-buffalo-wings/
+ok  State of Dinner: 1 lb chicken, 1 cup flour, 2 eggs, 1/2 cup hot sauce, 4 tbsp butter, 425°F, 16-18 min to 165°F (74°C). Lemon Tree Dwelling: 1 1/2 lb chicken, 1 cup flour, 1 cup buffalo sauce, 450°F, 165°F. Ours (600 g chicken, 1 cup flour plus cornstarch, 1/2 cup hot sauce, 2 tbsp butter) agrees; frying or air-frying is a normal swap for baking.
+fix Fry step: added the doneness temperature 74°C (165°F) for the chicken, for both the fried and air-fried versions; both sources cook to 165°F and ours only said "cooked through"
+# bran-muffins
+src Preppy Kitchen | https://preppykitchen.com/bran-muffins/
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/bran-muffins-recipe/
+ok  Preppy Kitchen: 1 1/2 cups bran soaked 10 min in 1 1/2 cups buttermilk, 1 cup flour, 1/2 tsp soda plus 1 1/2 tsp baking powder, 1/2 cup brown sugar, 1/3 cup oil, 1 egg, 1/2 cup raisins, 375°F, 20 min. Sally's: 1 cup bran, 1 1/2 cups whole wheat flour, 1/2 tsp soda, 1 tsp baking powder, 1 egg, 1 cup milk, 12 muffins, about 20 min. Ours (1 1/2 cups bran, 1 cup buttermilk plus 1/4 cup molasses, 1 cup flour, 1 tsp each soda and baking powder, 1/3 cup oil, 1 egg, 375°F, 18 min) agrees; the extra soda is balanced by the acidic buttermilk and molasses.
+# brie-bites-in-phyllo
+src Taste of Home | https://www.tasteofhome.com/recipes/brie-phyllo-cups/
+src Peas and Crayons | https://peasandcrayons.com/cranberry-brie-phyllo-cups/
+ok  Taste of Home: 15 mini phyllo shells, 6 oz brie, 1/4 cup fruit spread, 325°F, about 5 min. Peas and Crayons: 15 shells, 8 oz brie, 350°F, 8 min until melted. Ours (15 shells, 120 g brie, 1/4 cup jam, nut piece, 180°C/350°F, 8 min) matches on shells, jam, temperature and time; the smaller brie cube leaves room for the jam and nut.
+# bruschetta-bar
+src What's Gaby Cooking | https://whatsgabycooking.com/bruschetta-bar/comment-page-1/
+src Modern Honey | https://www.modernhoney.com/ultimate-bruschetta-bar
+ok  What's Gaby Cooking (serves 10): 1 large loaf in 1/2-inch slices, oil, rubbed with garlic, 1/2 cup sautéed mushrooms, 1/2 cup caramelized onions, corn, assorted cheeses. Modern Honey: baguette slices, fresh mozzarella, ricotta, tomatoes, basil, pesto, honey, balsamic glaze, olives. Ours (serves 10: 2 baguettes, tomato-basil, honey ricotta, garlic mushrooms, pesto, mozzarella, balsamic glaze) covers the same bar.
+fix Toasts step: added how to toast (under the broiler 3 to 4 minutes, turning once, until golden); Modern Honey broils 3-4 minutes and Gaby grills each side, ours only said "toast"
+# buffalo-cauliflower-bites
+src Spend With Pennies | https://www.spendwithpennies.com/oven-baked-buffalo-cauliflower/?adt_ei=*%7CEMAIL%7C*
+src Wholesome Yum | https://www.wholesomeyum.com/buffalo-cauliflower/?wy_mode=620ilz
+ok  Spend With Pennies: 1 head cauliflower, 1 cup milk, 1 cup flour, 450°F, 15 min, toss in 2/3 cup buffalo sauce (1/3 cup butter and 2/3 cup hot sauce), 5-10 more min. Wholesome Yum: 1 head, no batter, 400°F, 25-30 min, 1/2 cup buffalo sauce with 1/4 cup butter. Ours (1 head, 3/4 cup flour and 3/4 cup plant milk, 230°C/450°F, 20 min, then sauce of 1/2 cup hot sauce and 2 tbsp vegan butter, 8 min) agrees on batter ratio, temperature and timing.
+# buffalo-chicken-dip
+src RecipeTin Eats | https://www.recipetineats.com/hot-buffalo-chicken-dip/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/buffalo-chicken-dip.html
+ok  Once Upon a Chef (serves 8): 8 oz cream cheese, 1/2 cup mayo, 1/2 cup hot sauce, 2 cups shredded chicken, 2 cups pepper jack, 375°F, 20 min. RecipeTin Eats (serves 16-20): 250 g cream cheese, 1 cup hot sauce, 3 cups chicken, about 3 3/4 cups cheese, 350°F, 20 min. Ours (250 g cream cheese, 1/2 cup hot sauce, 1/2 cup dressing, 400 g chicken, 150 g cheddar, 190°C/375°F, 20 min) agrees.
+fix Bake step: added that the dip is hot in the centre at 74°C (165°F), since it reheats cooked chicken and gave no temperature
+# build-your-own-nacho-bar
+src The Mom 100 | https://themom100.com/recipe/how-to-make-a-nacho-bar
+src Eating on a Dime | https://www.eatingonadime.com/easy-nacho-bar-recipe
+ok  The Mom 100 (serves 8): one 13 oz bag chips, 4 cups cheese, toppings in bowls. Eating on a Dime (serves 8): 1 lb ground beef, 2 tbsp taco seasoning, 2 large bags chips, black beans, tomatoes, olives, jalapeños, guacamole, queso. Ours (serves 8: 600 g chips, 500 g meat, 2 tbsp taco seasoning, 2 cups queso, beans, pico, guacamole, sour cream) agrees.
+fix Meat step: replaced "(74°C)" with 71°C (160°F) for ground beef and 74°C (165°F) for chicken, written in our standard form; neither source gives a temperature
+# bunny-bait-snack-mix
+src Lil Luna | https://lilluna.com/bunny-bait-recipe/
+src Chelsea's Messy Apron | https://www.chelseasmessyapron.com/bunny-bait
+ok  Lil Luna (serves 8): 6 cups cereal and pretzels, 2 cups candy, 1-2 cups peanuts, 24 oz white almond bark (3 cups), sets 1 hour. Chelsea's Messy Apron (serves 8): about 7 cups cereal and pretzels, 1 cup candy, 16 oz (3 cups) white chocolate chips plus 2 tsp oil, melted in 30-second microwave bursts. Ours matches on cereal, pretzels and candy.
+fix White chocolate 1 cup -> 2 cups: both sources coat 6-7 cups of dry mix with 16-24 oz (3 cups) white chocolate; ours had 6 oz for 10 cups of mix, only a drizzle that would not bind clusters (popcorn is light, so 2 cups rather than 3)
+fix Coat step: added how to melt (microwave in 30-second bursts, stirring each time) and to pour it over rather than drizzle, as in both sources
+# buttermilk-cheese-biscuits
+src Our Best Bites | https://ourbestbites.com/buttermilk-cheddar-biscuits/
+src Taste of Home | https://www.tasteofhome.com/recipes/cheddar-buttermilk-biscuits/
+ok  Our Best Bites: 2 cups flour, 1 tbsp baking powder, 3/4 cup butter, 1 cup cheddar, 1/2 cup buttermilk plus an egg, 425°F, 20-25 min. Taste of Home: 2 cups flour, 4 tsp baking powder, 1/2 cup butter, 1/2 cup cheddar, 3/4 cup buttermilk, 1 inch thick, 425°F, 15-18 min. Ours (2 1/2 cups flour, 1 tbsp baking powder, 1/2 cup butter, 150 g cheddar, 1 cup buttermilk, 1 inch thick, 220°C/425°F) agrees on ratios and temperature.
+fix Bake time 14 -> 16 minutes: both sources bake 1-inch biscuits at 425°F for 15 minutes or more (15-18 and 20-25), and ours are packed close together
+# caprese-skewers
+src Cookie and Kate | https://cookieandkate.com/simple-caprese-skewers-recipe/
+src Downshiftology | https://downshiftology.com/recipes/caprese-skewers/
+ok  Cookie and Kate: about 20 skewers from 1 pint cherry tomatoes, 8 oz mini mozzarella, basil, 2 tbsp olive oil, 1 tbsp balsamic reduction. Downshiftology: 16 skewers from 1 pint tomatoes, 6 oz (16) mozzarella balls, 32 basil leaves, 2 tbsp balsamic glaze. Ours (24 tomatoes, 24 bocconcini, 24 basil, 1 tbsp oil, 2 tbsp glaze) agrees with the same order and drizzle-at-serving method.
+# caramel-popcorn
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/grandmas-caramel-corn/
+src Live Well Bake Often | https://www.livewellbakeoften.com/caramel-popcorn/
+ok  Sally's: 10-11 cups popcorn, 1/2 cup butter, 1 cup brown sugar, 1/4 cup corn syrup, 1/2 tsp baking soda, boil 4 min, 200°F, 1 hour stirring every 20. Live Well Bake Often: 8-9 cups popcorn, same butter, 1 cup sugar, 1/3 cup syrup, 1/4 tsp soda, 5 min boil, 250°F, 45 min stirring every 15. Ours has the same caramel, 4 min boil and 120°C/250°F oven.
+fix Popcorn kernels 1/2 cup -> 1/3 cup: 1/2 cup kernels pops to about 16 cups, but both sources coat only 8-11 cups with this much caramel (1/3 cup gives about 10 cups)
+fix Bake time 30 -> 45 minutes, stirring every 15 minutes: at 250°F Live Well Bake Often bakes 45 min (Sally's 60 min at 200°F), so 30 min would leave it sticky
+# caramelized-onion-and-bacon-dip
+src Savoring The Good | https://www.savoringthegood.com/caramelized-onion-dip-with-bacon/
+src Food.com | https://www.food.com/recipe/caramelized-onion-bacon-dip-280839
+ok  Savoring The Good (serves 12): 1 lb onions, 8 oz cream cheese, 1/2 cup sour cream, 1/2 cup mayo, 6 or so slices bacon, onions 35-45 min. Food.com (serves 16): 1 lb onion, 4 oz cream cheese, 1/2 cup sour cream, 6 slices bacon, onions about 50 min total, chilled. Ours (2 onions, 6 slices bacon, 1 cup sour cream, 125 g cream cheese, 1/4 cup mayo, served cold) agrees on ratios.
+fix Onions timer 30 -> 40 minutes: both sources need 35-45 minutes (Food.com about 50) to reach deep golden
+fix Bacon step: added that bacon is cooked through (pork 71°C (160°F)) as well as crisp, since the step cooks pork with no temperature
+# carrot-cake-muffins
+src A Couple Cooks | https://www.acouplecooks.com/carrot-cake-muffins/
+src Shugary Sweets | https://www.shugarysweets.com/carrot-cake-muffins/
+ok  A Couple Cooks: 1 3/4 cups flour, 2 tsp baking powder, about 0.8 cup sugar, 2 eggs, 1/3 cup oil plus 2/3 cup applesauce, 2 cups carrots, 12 muffins, 400°F, 23-25 min. Shugary Sweets: 1 cup flour, 1/2 tsp each soda and baking powder, 1 cup sugar, 1/2 cup oil, 2 eggs, 1 cup carrots, 350°F, 20-24 min. Ours (1 3/4 cups flour, 3/4 cup brown sugar, 2 eggs, 1/2 cup oil, 2 cups carrots, 190°C/375°F, 22 min) sits between them.
+# celery-with-cream-cheese-and-everything-spice
+src Whole Lotta Yum | https://wholelottayum.com/stuffed-celery-with-cream-cheese/
+src Aleka's Get-Together | https://alekasgettogether.com/everything-bagel-stuffed-celery-sticks
+ok  Whole Lotta Yum (serves 4): 8 celery sticks cut in thirds, 1/2 cup whipped cream cheese, 1 tbsp seasoning. Aleka's (serves 4): 3 stalks, 4 oz (1/2 cup) cream cheese, 1/2 tbsp seasoning. Scaled to 2 servings that is 1 1/2-4 stalks, 1/4 cup cream cheese, 3/4-1 1/2 tsp seasoning; ours (4 stalks, 1/3 cup, 1 tsp) agrees.
+# cheddar-chive-scones
+src Chew Out Loud | https://www.chewoutloud.com/savory-cheddar-and-chive-scones-recipe/
+src Fifteen Spatulas | https://www.fifteenspatulas.com/cheddar-chive-scones/
+ok  Chew Out Loud: 2 cups flour, 1 tbsp baking powder, 5 tbsp butter, 1 cup cheddar, 2 tbsp chives, 2 eggs plus 1/3 cup cream, 375°F, 13-15 min small or 20-23 large. Fifteen Spatulas: 2 cups flour, 2 tsp baking powder, 5 oz cheddar, 1 1/8 cups cream, 400°F, 15 min for 12. Ours (2 cups flour, 1 tbsp baking powder, 1/2 cup butter, 150 g cheddar, 3 tbsp chives, 2/3 cup milk plus egg, 220°C/425°F, 18 min, 8 wedges) agrees.
+# cheese-and-charcuterie-board
+src Food Network | https://www.foodnetwork.com/how-to/packages/food-network-essentials/how-to-make-a-perfect-charcuterie-board
+src Whole Foods Market | https://www.wholefoodsmarket.com/department/article/build-cheese-plate
+ok  Food Network: about 3 oz cheese and 2-3 oz meat per person for a meal-size board, at least one cracker per slice of meat, take the board out of the fridge 30 minutes ahead. Whole Foods: 1-2 oz cheese per person, 3-4 cheeses, unwrap about 1 hour ahead. Ours (serves 8: 420 g cheese is about 1.9 oz each, 200 g meat about 0.9 oz each, 30 min tempering) fits a snack-size board and agrees.
+# cheese-and-cracker-stacks
+src Food.com (Snack Stackers) | https://www.food.com/amp/recipe/snack-stackers-lunch-box-surprise-251773
+src Special Olympics Canada (Build and Bite Stackers) | https://nutritionguide.specialolympics.ca/node/131
+ok  Food.com: 4 crackers per 1 slice of meat and 1 slice of cheese, cut into small circles with a cutter or glass. Special Olympics Canada: 3 slices turkey (30 g) and 30 g cheddar cut in 3 pieces, plus cucumber and tomato slices, between crackers. Ours (24 crackers, 6 cheddar slices cut into 4 rounds each, 100 g deli meat, cucumber and tomatoes) matches.
+# cheese-empanaditas
+src Food Fanatic | https://foodfanatic.com/2019/09/cheese-empanadas/
+src Goodnes (Maggi) | https://www.goodnes.com/recipes/easy-cheese-empanadas
+ok  Food Fanatic: 15 medium discs, 3 cups mozzarella with onion, egg wash, 400°F, 20-25 min. Goodnes: 12 discs, 1 1/2 cups queso fresco, 375°F, 25-30 min. Ours (16 discs, 300 g mixed cheese, 200°C/400°F) has the same filling per disc (about 19 g; sources 14-20 g).
+fix Bake time 18 -> 22 minutes: both sources bake 20-30 minutes (400°F for 20-25, 375°F for 25-30) until golden and the filling is hot
+# cheesy-quesadilla-triangles
+src House of Yumm | https://houseofyumm.com/cheese-quesadilla/
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/cheese-quesadilla/
+ok  House of Yumm: 4 flour tortillas, 1 cup cheese for 4 servings, medium heat, 1-2 min then 2-3 min per side. Feel Good Foodie: 2 tortillas, 1/2 cup cheddar, medium-high, 2-3 min per side, cut into 6 triangles. Ours (4 tortillas into 2 quesadillas, 100 g cheese, medium heat, golden both sides) agrees.
+# chicharrones-pork-rinds
+src Kawaling Pinoy | https://www.kawalingpinoy.com/pork-chicharon/
+src The Meatwave | https://meatwave.com/recipes/chicharrones-homemade-fried-pork-rinds-recipe
+ok  Kawaling Pinoy: 2-inch pieces simmered 40-50 min, dried at 200°F for 3-4 hours, fried at 350°F for 2-4 min. The Meatwave: whole skin simmered 1 1/2-2 hours, dried at 200°F about 8 hours, broken up, fried at 400°F about 30 seconds. Ours (5 cm pieces, 60 min simmer, 100°C/200°F drying, 200°C/400°F fry for about 1 minute) follows the same simmer-dry-fry method.
+fix Dry time 120 -> 180 minutes: for 2-inch pieces Kawaling Pinoy needs 3-4 hours at 200°F, so 2 hours would leave them chewy and they would not puff; step still says to dry until hard and glassy
+fix Simmer step: added that the pork skin must be cooked through, at least 71°C (160°F) inside; the step cooks pork and stated no temperature
+# chicken-satay-bites
+src RecipeTin Eats | https://www.recipetineats.com/thai-chicken-satay-peanut-sauce/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/chicken-satay.html
+ok  RecipeTin Eats: 600 g thighs, 1/4 cup coconut milk, 1 tbsp curry powder, 1 tsp sugar, 20 min to overnight marinade, 3 min per side; sauce of coconut milk, peanut butter, soy, curry paste. Once Upon a Chef: 2 lb chicken, 4+ hours marinade, 5-6 min per side for thighs; sauce of 3/4 cup coconut milk, 1/4 cup peanut butter, sriracha, soy, lime. Ours (500 g thighs, coconut milk, curry, turmeric, tamari, 1/3 cup peanut butter, sriracha, lime) agrees.
+fix Skewer step: added 74°C (165°F) in the centre; ours only said "cooked through" and neither source gives a temperature
+fix Marinate step: now says to marinate covered in the fridge for the full 20 minutes as well as the longer time, so raw chicken is never left out
+# chicken-wonton-cups
+src Taste of Home | https://www.tasteofhome.com/recipes/chicken-wonton-cups
+src Healthy Seasonal Recipes | https://www.healthyseasonalrecipes.com/sesame-chicken-wonton-cups/
+ok  Taste of Home: 36 wrappers pressed into mini muffin tins, 350°F, 5-6 min, then filled and baked 8-10 min; 1 1/2 cups cooked chicken, 8 oz cream cheese. Healthy Seasonal Recipes: 24 wrappers, 350°F, 10-14 min until golden, 8 oz chicken cooked until no pink (cubed) in a sauce of tahini, soy, maple, mayo. Ours (24 wrappers, 300 g cooked chicken, 60 g cream cheese, sweet chili sauce, 180°C/350°F, 8 min) agrees; the chicken is already cooked.
+# chocolate-pretzel-rod-dippers
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/2015/07/30/chocolate-covered-pretzels/
+src The Wicked Noodle | https://www.thewickednoodle.com/chocolate-covered-pretzel-rods/
+ok  Sally's: 8 oz chocolate plus 1/2 tsp oil for 4 cups pretzels, microwave in 20-second bursts, set in the fridge 20-30 min. The Wicked Noodle: about 6 oz base chocolate per 8-10 rods, melt in 30-second bursts, sprinkles while wet, white drizzle in layers. Ours (12 rods, 1 cup chips (about 6 oz), 1/4 cup white chocolate drizzle, short microwave bursts, chill 15 min) agrees.

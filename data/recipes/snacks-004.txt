@@ -77,8 +77,8 @@ Smoked paprika | 1/4 tsp | P
 Black pepper | 1/4 tsp | P
 Lemon | 1/2 | V
 - Par-cook | 5 | Heat the oven to 220°C (425°F). Halve the bacon slices and bake on a rack for 5 minutes until partly cooked but still bendy.
-- Wrap | | Wrap each scallop with a piece of bacon and secure with a toothpick.
-- Bake | 14 | Brush with maple syrup, sprinkle with paprika and pepper and bake until the bacon is crisp and the scallops are opaque. Squeeze lemon over.
+- Wrap | | Pat the scallops dry and pull off the small side muscle if it is attached. Wrap each scallop with a piece of bacon and secure with a toothpick.
+- Bake | 9 | Brush with maple syrup, sprinkle with paprika and pepper and bake until the scallops are opaque and firm and the bacon is cooked and browned (pork needs 71°C (160°F)). Squeeze lemon over.
 
 # pork-potstickers | 6 | Medium
 Ground pork | 400 g | M
@@ -232,7 +232,7 @@ Egg | 1 | D
 Chimichurri or salsa | 1/2 cup | P
 - Filling | | Mix the cheeses, chopped green onions and oregano.
 - Fill | | Heat the oven to 200°C (400°F). Put a spoonful of filling on each disc, fold over and crimp the edges with a fork.
-- Bake | 18 | Brush with beaten egg and bake until golden. Serve with chimichurri or salsa.
+- Bake | 22 | Brush with beaten egg and bake until golden. Serve with chimichurri or salsa.
 
 # falafel-bites-with-tahini | 6 | Medium
 Dried chickpeas, soaked overnight | 1 cup | P
@@ -692,8 +692,8 @@ Smoked paprika | 1/2 tsp | P
 Garlic powder | 1/4 tsp | P
 Olive oil | 1 tbsp | S
 Salt | 1/2 tsp | S
-- Slice | 10 | Heat the oven to 110°C (225°F). Slice the zucchini paper-thin, spread on towels, sprinkle with salt and press to draw out moisture.
-- Bake | 60 | Toss with the oil and spices, arrange in a single layer on parchment and bake until crisp, rotating the pans halfway. Pull out any that crisp early.
+- Slice | 10 | Heat the oven to 150°C (300°F). Slice the zucchini paper-thin, spread on towels, sprinkle with salt and press to draw out moisture.
+- Bake | 30 | Toss with the oil and spices, arrange in a single layer on parchment and bake until crisp, rotating the pans halfway. Pull out any that crisp early.
 
 # pear-and-cheddar-slices | 2 | Easy
 Pear | 1 | V

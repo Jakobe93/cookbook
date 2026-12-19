@@ -38,7 +38,7 @@ Dried dill | 1 tsp | P
 - Bake | 20 | Spread on a sheet pan and bake, stirring twice, until the coating is absorbed. Cool.
 
 # caramel-popcorn | 8 | Medium
-Popcorn kernels | 1/2 cup | P
+Popcorn kernels | 1/3 cup | P
 Vegetable oil | 3 tbsp | S
 Butter | 1/2 cup | D
 Brown sugar | 1 cup | P
@@ -49,7 +49,7 @@ Salt | 1/2 tsp | S
 - Pop | 5 | Pop the kernels in the oil in a large covered pot. Spread in a large greased roasting pan, picking out unpopped kernels. Heat the oven to 120°C (250°F).
 - Caramel | 5 | Boil the butter, sugar, corn syrup and salt for 4 minutes without stirring. Off the heat, stir in the baking soda (it foams) and vanilla.
 - Coat | | Pour over the popcorn and stir to coat.
-- Bake | 30 | Bake, stirring every 10 minutes, until glossy and crisp when cooled. Spread out to cool and break apart.
+- Bake | 45 | Bake, stirring every 15 minutes, until glossy and crisp when cooled. Spread out to cool and break apart.
 
 # furikake-snack-mix | 10 | Easy
 Rice cereal squares (Chex-style) | 6 cup | P
@@ -90,8 +90,8 @@ Vegetable oil for frying | 1.5 l | S
 Lime | 1 | V
 Chili powder or chili-lime seasoning (like Tajín) | 1 tsp | P
 Salt | 2 tsp | S
-- Simmer | 60 | Cut the skin into 5 cm pieces and simmer in salted water until soft and translucent.
-- Dry | 120 | Scrape off any remaining fat, lay the pieces on a rack and dry in a 100°C (200°F) oven (or overnight in the fridge) until hard and glassy.
+- Simmer | 60 | Cut the skin into 5 cm pieces and simmer in salted water until soft and translucent and cooked through (at least 71°C (160°F) inside).
+- Dry | 180 | Scrape off any remaining fat, lay the pieces on a rack and dry in a 100°C (200°F) oven (or overnight in the fridge) until hard and glassy.
 - Fry | 5 | Fry in batches at 200°C (400°F) until they puff up dramatically, about 1 minute.
 - Season | | Drain, then season with salt, chili and lime.
 
@@ -366,7 +366,7 @@ Sour cream | 1 cup | D
 Pickled jalapeños | 1/2 cup | P
 Black olives, sliced | 1/2 cup | P
 Green onions | 4 | V
-- Meat | 10 | Brown the beef, drain and add the taco seasoning and 1/3 cup water. Keep warm. Make sure no pink is left in the meat (74°C).
+- Meat | 10 | Brown the beef, drain and add the taco seasoning and 1/3 cup water. Keep warm. Cook ground beef to 71°C (160°F) and chicken to 74°C (165°F), with no pink left.
 - Warm | 5 | Warm the queso and beans.
 - Set out | | Set out the chips with bowls of everything so guests build their own plates.
 
@@ -399,7 +399,7 @@ Fresh mozzarella | 200 g | D
 Balsamic glaze | 2 tbsp | P
 Olive oil | 1/2 cup | S
 Salt and pepper | taste | S
-- Toasts | 10 | Slice the baguettes, brush with oil and toast. Rub with a cut garlic clove.
+- Toasts | 10 | Slice the baguettes, brush with oil and toast on a sheet pan under the broiler for 3 to 4 minutes, turning once, until golden. Rub with a cut garlic clove.
 - Toppings | 10 | Make three toppings: diced tomato with basil, oil and salt; ricotta with honey and pepper; mushrooms sautéed with garlic and thyme.
 - Set out | | Set out the toasts with the toppings, pesto, sliced mozzarella and balsamic glaze so everyone builds their own.
 
@@ -566,21 +566,21 @@ Mayonnaise | 1/4 cup | P
 Fresh chives | 2 tbsp | V
 Potato chips or gluten-free crackers | 300 g | P
 Salt and pepper | taste | S
-- Bacon | 8 | Cook the chopped bacon until crisp. Lift out, leaving the fat.
-- Onions | 30 | Cook the finely chopped onions in the bacon fat over medium-low, stirring often, until deep golden. Cool.
+- Bacon | 8 | Cook the chopped bacon until crisp and cooked through (pork needs 71°C (160°F)). Lift out, leaving the fat.
+- Onions | 40 | Cook the finely chopped onions in the bacon fat over medium-low, stirring often, until deep golden. Cool.
 - Mix | | Beat the cream cheese, sour cream and mayo, then fold in the onions, most of the bacon, salt and pepper.
 - Serve | | Top with the rest of the bacon and chives. Serve with chips.
 
 # beet-hummus | 6 | Easy
 Cooked beets | 2 | V
 Chickpeas (540 ml can) | 1 | P
-Tahini | 1/4 cup | P
+Tahini | 1/2 cup | P
 Lemon | 1 | V
 Garlic | 1 clove | V
 Ground cumin | 1/2 tsp | P
 Olive oil | 2 tbsp | S
 Salt | taste | S
-- Blend | 3 | Blend the chopped beets, drained chickpeas, tahini, lemon juice, garlic, cumin and salt until silky and bright pink.
+- Blend | 3 | Blend the chopped beets, drained chickpeas, tahini, lemon juice, garlic, cumin and salt, adding cold water 1 tbsp at a time (about 4 tbsp), until silky and bright pink.
 - Serve | | Drizzle with oil and serve with vegetables or gluten-free crackers.
 
 # cowboy-caviar | 8 | Easy
@@ -665,7 +665,7 @@ Lemon | 1/2 | V
 Fresh thyme | 1 | V
 Olive oil | 1/4 cup | S
 - Pulse | | Pulse everything in a food processor into a coarse paste. Don't make it too smooth.
-- Serve | | Serve with crackers, crostini or vegetables. Keeps 2 weeks in the fridge.
+- Serve | | Serve with crackers, crostini or vegetables. Keep covered in the fridge up to 4 days.
 
 # hot-corn-dip | 8 | Easy
 Corn kernels, frozen | 3 cup | F

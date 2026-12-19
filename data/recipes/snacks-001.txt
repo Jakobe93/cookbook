@@ -94,7 +94,7 @@ Green onions | 2 | V
 Celery and carrot sticks | 3 cup | V
 Tortilla chips, gluten-free | 300 g | P
 - Mix | | Heat the oven to 190°C (375°F). Mix the cream cheese, hot sauce and dressing until smooth, then stir in the chicken and half the cheddar.
-- Bake | 20 | Spread in a dish, top with the rest of the cheese and bake until bubbling.
+- Bake | 20 | Spread in a dish, top with the rest of the cheese and bake until bubbling and the centre reaches 74°C (165°F).
 - Serve | | Top with green onions and serve with vegetables and chips.
 
 # french-onion-dip | 8 | Easy
@@ -424,7 +424,7 @@ Blue cheese dressing | 1/2 cup | P
 Vegetable oil for frying | 1 l | S
 Salt | taste | S
 - Coat | | Cut the chicken into bite-size pieces, dip in buttermilk, then in the flour mixed with cornstarch, spices and salt.
-- Fry | 8 | Fry at 180°C (350°F) until golden and cooked through. Or air-fry at 200°C (400°F) for 12 minutes, sprayed with oil.
+- Fry | 8 | Fry at 180°C (350°F) until golden and cooked through, 74°C (165°F) in the centre. Or air-fry at 200°C (400°F) for 12 minutes, sprayed with oil, until the chicken reaches 74°C (165°F).
 - Toss | | Toss in the hot sauce mixed with the melted butter. Serve with celery and dressing.
 
 # cocktail-meatballs | 10 | Easy
@@ -448,7 +448,7 @@ Almonds or Manchego cubes (optional) | 24 | P
 Smoked paprika | pinch | P
 - Stuff | | Heat the oven to 200°C (400°F). Stuff each date with an almond if you like.
 - Wrap | | Wrap each date in half a bacon slice and secure with a toothpick.
-- Bake | 18 | Bake on a rack, turning once, until the bacon is crisp. Sprinkle with paprika and cool for a few minutes before serving.
+- Bake | 18 | Bake on a rack, turning once, until the bacon is crisp and cooked through (pork needs 71°C (160°F)). Sprinkle with paprika and cool for a few minutes before serving.
 
 # stuffed-mushrooms | 8 | Easy
 Cremini mushrooms | 24 | V
