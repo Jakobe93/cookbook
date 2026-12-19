@@ -1,0 +1,57 @@
+# Searches Wikimedia Commons for candidate photos of dishes that have none, and pushes them to the
+# photo-candidates branch (never main): each candidate is checked by eye before it reaches the app.
+name: Commons photo candidates
+
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: 'Only search this many dishes (blank for all)'
+        required: false
+        default: ''
+
+concurrency:
+  group: commons-photos
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - run: npm install --no-save --no-package-lock sharp@0.35.6
+
+      # Pick up earlier results so a second run only searches what is left.
+      - name: Restore earlier candidates
+        run: |
+          if git ls-remote --exit-code --heads origin photo-candidates >/dev/null; then
+            git fetch origin photo-candidates
+            git checkout origin/photo-candidates -- candidates || true
+          fi
+
+      - name: Search Commons
+        env:
+          LIMIT: ${{ inputs.limit }}
+        run: node scripts/commons-photos.mjs
+
+      # Runs even if the search stopped early, so finished candidates aren't lost.
+      - name: Push candidates
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B photo-candidates
+          git add candidates
+          git commit -m "Commons photo candidates (unreviewed)" || exit 0
+          git push -f origin photo-candidates
