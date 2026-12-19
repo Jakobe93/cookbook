@@ -1,0 +1,67 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# southern-sweet-tea
+src Add a Pinch | https://addapinch.com/southern-sweet-tea/
+src The Country Cook | https://thecountrycook.net/southern-sweet-tea/
+ok  Add a Pinch uses 4-5 family tea bags, 1 1/2-2 cups sugar and a pinch of baking soda per gallon; The Country Cook 3 family bags, 2 cups sugar and 1/4 tsp soda per gallon. Ours (6 regular bags, 3/4 cup sugar, pinch soda for 2 quarts) is in line.
+fix Steep 10 min -> 15 min: both sources steep the tea 15 minutes
+
+# sparkling-apple-cider-punch
+src Mel's Kitchen Cafe | https://www.melskitchencafe.com/sparkling-cranberry-apple-cider-punch/
+src Culinary Ginger | https://culinaryginger.com/sparkling-apple-punch/
+ok  Mel's Kitchen Cafe uses 4 cups cider, 2 cups cranberry juice and 2 cups ginger ale (8 cups); Culinary Ginger 2 cups cider, 1 cup cranberry, 1/2 cup orange juice, 1/2 cup seltzer. Ours (4 cups cider, 2 cups cranberry, 4 cups ginger ale for 10) keeps the same cider-to-cranberry ratio and is a bit fizzier, which is normal variation.
+ok  Both add the fizz just before serving and use apple slices and cinnamon as garnish, same as ours. No alcohol in ours.
+
+# sparkling-pomegranate-punch
+src Dash of Jazz | https://www.dashofjazz.com/pomegranate-mocktail-punch/
+src Southern Discourse | https://southerndiscourse.com/pomegranate-lime-punch/
+ok  Dash of Jazz uses 4 cups pomegranate juice, 2 cups orange juice, 2 cups ginger beer and 1 cup arils for 12; Southern Discourse 3 cups pomegranate juice, 2 L ginger ale, 1 lime and 1 cup arils. Ours (4 cups pomegranate, 2 cups orange, 1/4 cup lime, 4 cups ginger ale for 10) sits between them.
+ok  Both add the fizzy part and fruit garnish at the end, same as our method. Ours has no alcohol.
+
+# spiced-apple-cider
+src A Couple Cooks | https://www.acouplecooks.com/hot-apple-cider/
+src Food Network (Ina Garten) | https://www.foodnetwork.com/recipes/ina-garten/hot-spiced-apple-cider-9558589.amp
+ok  A Couple Cooks warms 1/2 gallon (8 cups) cider with 4 cinnamon sticks, 10 cloves and 2 star anise for 8; Ina Garten simmers 4 cups cider with 3 cloves, 1 star anise and orange peel for 5 minutes. Ours (8 cups, 3 cinnamon, 6 cloves, 2 star anise, orange) matches in spice level.
+fix Added heating cider to at least 71°C (160°F): Ina boils her cider for 5 minutes, and unpasteurized cider should be heated to 71°C (160°F); ours said never to boil with no safe temperature
+
+# strawberry-basil-lemonade
+src Damn Delicious | https://damndelicious.net/wprm_print/strawberry-basil-meyer-lemonade
+src Closet Cooking | https://www.closetcooking.com/strawberry-basil-lemonade/
+ok  Damn Delicious uses 2 cups strawberries, 1/4 cup basil, 1 cup lemon juice, 1/2 cup sugar and 4 cups water; Closet Cooking 1 cup strawberries, 1/4 cup basil, 1 cup lemon juice, 1 cup syrup (1/2 cup sugar) and 4 cups water for 4.
+ok  Ours (2 cups strawberries, 1 cup lemon juice, 2/3 cup sugar, 4 cups cold water plus syrup water, 6 servings) matches both. Basil is steeped in syrup and strained, so 1/2 cup is fine.
+
+# strawberry-milkshake
+src Dinner, Then Dessert | https://dinnerthendessert.com/strawberry-milkshake/
+src Rachel Cooks | https://www.rachelcooks.com/homemade-strawberry-milkshake/
+ok  Dinner, Then Dessert uses 2 cups ice cream, 1 cup milk and 1 cup frozen strawberries for 2; Rachel Cooks 2 cups ice cream, 2 cups strawberries and 1/2 cup milk for 2.
+ok  Ours (2 1/2 cups ice cream, 1 1/2 cups strawberries, 1/2 cup milk, 1 tbsp sugar, serves 2) is thick like Rachel Cooks and within normal range.
+
+# thai-iced-tea
+src The Woks of Life | https://thewoksoflife.com/thai-iced-tea/
+src Hungry Huy | https://www.hungryhuy.com/thai-tea/
+ok  Woks of Life uses 2/3 cup Thai tea mix per 4 cups water (serves 2) and steeps 2 hours; Hungry Huy 1 cup mix per 4 cups water, boiled 3 minutes then steeped 20 minutes (serves 2). Both pour over ice, so the tea is strong.
+fix Thai tea mix 1/2 cup -> 1 cup and boiling water 4 cups -> 5 cups: ours had 1/4 of the tea per serving of the sources even though it serves 4; 1 cup per 5 cups matches Hungry Huy's ratio
+fix Brew 5 min -> 20 min: Hungry Huy steeps 20 minutes after a 3 minute boil; a 5 minute steep would be pale
+
+# tropical-green-smoothie
+src Cookie and Kate | https://cookieandkate.com/mango-pineapple-green-smoothie/
+src The Little Epicurean | https://www.thelittleepicurean.com/wprm_print/tropical-green-smoothie
+ok  Cookie and Kate uses 2 cups spinach, 1 cup coconut water, 2 cups mango, 1 cup pineapple and 1/2 lime for 2; The Little Epicurean 10 oz coconut water, 1/2 cup each mango and pineapple, 1 banana and 4 handfuls spinach for 2.
+ok  Ours (2 cups spinach, 1 cup each frozen pineapple and mango, 1 banana, 1 1/2 cups coconut water, ginger, lime) matches, and blending greens with the liquid first is the same method.
+
+# virgin-caesar
+src Oh She Glows | https://ohsheglows.com/homemade-vegan-caesar-cocktail/comment-page-1/
+src Spend with Pennies | https://www.spendwithpennies.com/caesar-drink/
+ok  Oh She Glows uses 4 cups vegetable juice, 1-1 1/2 tbsp vegan Worcestershire and 2-2 1/2 tsp hot sauce for two big glasses; Spend with Pennies 3/4 cup Clamato, 2 dashes Worcestershire, 1 dash Tabasco and 1/2 tsp horseradish per drink. Ours (2 cups juice, 1 tsp Worcestershire, 1/2 tsp hot sauce) is in range, and celery-salt rim and celery garnish match both.
+fix Horseradish 1/2 tsp -> 1 tsp: Spend with Pennies uses 1/2 tsp per 3/4 cup, about 1 1/3 tsp for our 2 cups; ours was too mild for a Caesar
+
+# virgin-mojito
+src Chelsea's Messy Apron | https://www.chelseasmessyapron.com/virgin-mojito-recipe/
+src Dinner at the Zoo | https://www.dinneratthezoo.com/mojito-mocktail
+ok  Chelsea's Messy Apron uses 10 mint leaves, 2 tbsp lime juice, 2 tbsp simple syrup and 1/2 cup soda per glass; Dinner at the Zoo 8 mint leaves, 1 1/2 tbsp sugar, 1 oz lime juice and 5 oz club soda per glass.
+ok  Ours per glass (8 mint leaves, 1/2 lime, 1 tbsp sugar, 3/4 cup soda) matches, with the same muddle then ice then soda order.
+
+# wild-blueberry-smoothie
+src Flavor the Moments | https://flavorthemoments.com/blueberry-banana-oat-smoothie/
+src Kitchen Treaty | https://www.kitchentreaty.com/blueberry-oatmeal-smoothie/
+ok  Flavor the Moments uses 1 cup blueberries, 1 cup banana, 1/2 cup oats and 3/4-1 cup milk for 2; Kitchen Treaty 1/2 cup blueberries, 1/2 banana, 1/4 cup oats and 1/2 cup milk plus 1/2 cup yogurt for 1.
+ok  Ours (1 1/2 cups blueberries, 1 banana, 1 cup oat milk, 2 tbsp oats, 1 tbsp almond butter, serves 2) has the same fruit and liquid amounts; oats are lighter because the almond butter adds body. Gluten-free oats kept.

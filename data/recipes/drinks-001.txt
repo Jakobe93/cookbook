@@ -30,7 +30,7 @@ Whole cloves | 6 | P
 Star anise | 2 | P
 Orange, sliced | 1 | V
 Maple syrup (optional) | 2 tbsp | P
-- Simmer | 20 | Warm everything over low heat without boiling until fragrant.
+- Simmer | 20 | Warm everything over low heat, without a hard boil, until steaming hot (at least 71°C / 160°F, which makes unpasteurized cider safe) and fragrant.
 - Serve | | Strain into mugs and garnish with a cinnamon stick or orange slice.
 
 # masala-chai | 4 | Easy
@@ -212,7 +212,7 @@ Boiling water | 4 cup | S
 Sugar | 3/4 cup | P
 Cold water | 4 cup | S
 Lemon slices | 1 | V
-- Steep | 10 | Pour the boiling water over the tea bags and baking soda (it smooths out bitterness) and steep. Remove the bags without squeezing.
+- Steep | 15 | Pour the boiling water over the tea bags and baking soda (it smooths out bitterness) and steep. Remove the bags without squeezing.
 - Sweeten | | Stir in the sugar until dissolved, then the cold water.
 - Chill | 120 | Chill and serve over ice with lemon.
 
@@ -229,13 +229,13 @@ Ice | 2 cup | F
 - Mix | 60 | Stir in the peach syrup and cold water and chill. Serve over ice with peach slices.
 
 # thai-iced-tea | 4 | Easy
-Thai tea mix (or strong black tea with 1 star anise) | 1/2 cup | P
-Boiling water | 4 cup | S
+Thai tea mix (or strong black tea with 1 star anise) | 1 cup | P
+Boiling water | 5 cup | S
 Sugar | 1/2 cup | P
 Sweetened condensed milk | 1/3 cup | D
 Evaporated milk or half-and-half | 1/2 cup | D
 Ice | 3 cup | F
-- Brew | 5 | Steep the tea in the boiling water, then strain through a fine sieve or cloth.
+- Brew | 20 | Steep the tea in the boiling water, then strain through a fine sieve or cloth.
 - Sweeten | 60 | Stir in the sugar and condensed milk while hot, then cool and chill.
 - Serve | | Fill glasses with ice, pour in the tea and float the evaporated milk on top.
 
@@ -297,7 +297,7 @@ Ice | 4 cup | F
 Clamato or tomato juice | 2 cup | P
 Gluten-free, anchovy-free Worcestershire sauce | 1 tsp | P
 Hot sauce | 1/2 tsp | P
-Prepared horseradish | 1/2 tsp | P
+Prepared horseradish | 1 tsp | P
 Lime | 1 | V
 Celery salt | 1 tbsp | S
 Celery sticks and pickled beans | 4 | V
