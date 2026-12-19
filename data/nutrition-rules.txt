@@ -50,6 +50,7 @@ red wine|dry red wine|^port$|port wine | 2850
 coconut water | 0
 apple cider$|apple juice|orange juice|cranberry juice|pomegranate juice|pineapple juice|fruit juice|grape juice | 1616 | ml=1
 ginger ale|ginger beer|lemon-lime soda|\bcola\b|root beer|cream soda|coconut soda|tonic|grenadine | 4318 | ml=0.1
+brown ale|\bale\b|stout|guinness|\bbeer\b | 2943
 club soda|soda water|seltzer | 0
 coffee|espresso|tea bag|^tea$|black tea|green tea | 0
 
