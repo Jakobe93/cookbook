@@ -21,3 +21,10 @@ only to verify it. Never change a recipe to suit a safety or diet preference of 
   source cooks the dish.
 - The Drinks list is non-alcoholic by design (mocktails, sodas, smoothies).
 - Dish names stay generic; brand names appear only as "(like X)" hints on ingredients.
+
+## Canada-wide ingredients
+
+`data/availability.tsv` rates every ingredient name: 1 any Canadian supermarket (small towns included),
+2 bigger stores / Bulk Barn / Costco / an ethnic grocer (where-to-find hint), 3 specialty or import only
+(swap required). The app shows the hint under the ingredient; the recipe itself stays as published.
+Rate any new ingredient name when recipes are added (the build lists names with no rating).

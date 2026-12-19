@@ -1,0 +1,3709 @@
+// Ingredient availability across Canada (see scripts/build-recipes.mjs): name<TAB>level<TAB>where<TAB>swap
+// 1 = any supermarket, small towns included; 2 = bigger stores, Bulk Barn, Costco or an ethnic grocer; 3 = specialty or import only (swap required)
+00 flour or all-purpose flour	1		
+2% milk	1		
+achiote paste or paprika	1		
+achiote powder	2	Latin grocers; Walmart or Superstore Mexican aisle	paprika + a pinch of turmeric
+acini di pepe or orzo	1		
+acorn squash	1		
+active dry or instant yeast	1		
+active dry yeast	1		
+adobo all-purpose seasoning	2	Mexican aisle at Superstore or Walmart; Latin grocers	garlic powder, oregano, cumin and salt
+adobo seasoning	2	Mexican aisle at Superstore or Walmart; Latin grocers	garlic powder, oregano, cumin and salt
+adobo seasoning or salt	1		
+advieh	3	Persian grocers in larger cities; online (Amazon.ca)	equal parts cinnamon, cumin, cardamom, a little nutmeg
+agar agar powder	2	Asian grocers; health food stores; Bulk Barn	unflavoured gelatin (follow package ratio)
+agar powder	2	Asian grocers; health food stores; Bulk Barn	unflavoured gelatin (follow package ratio)
+agave or simple syrup	1		
+aged cheddar	1		
+aged white cheddar	1		
+aged white cheddar or goat cheese	1		
+aged white cheddar slices	1		
+aji amarillo paste	3	Latin grocers in larger cities; online (Amazon.ca)	yellow bell pepper + a pinch of cayenne
+ajvar	2	international aisle or deli; Eastern European grocers	roasted red peppers blended with garlic
+ajwain	2	Indian grocers; international aisle at Superstore	thyme or cumin seeds
+ajwain or cumin seeds	1		
+ají amarillo or fresno chiles	2	Fresno at larger stores; Latin grocers	red jalapeño or red finger chile
+ají amarillo paste	3	Latin grocers in larger cities; online (Amazon.ca)	yellow bell pepper + a pinch of cayenne
+ají panca paste	3	Latin grocers in larger cities; online (Amazon.ca)	ancho chili powder + a splash of vinegar
+aleppo or urfa pepper	3	Middle Eastern grocers; spice shops; online	paprika + a pinch of chili flakes or cayenne
+aleppo pepper	3	Middle Eastern grocers; spice shops; online	paprika + a pinch of chili flakes or cayenne
+aleppo pepper flakes	3	Middle Eastern grocers; spice shops; online	paprika + a pinch of chili flakes or cayenne
+aleppo pepper or chili flakes	1		
+aleppo pepper or mild chili flakes	1		
+aleppo pepper or paprika with a pinch of cayenne	1		
+aleppo pepper or red pepper flakes	1		
+all-beef hot dogs	1		
+all-purpose flour	1		
+all-purpose flour for the almond cream	1		
+all-purpose flour for the apricots	1		
+all-purpose or bread flour	1		
+all-purpose or whole wheat flour	1		
+all-purpose or whole wheat pastry flour	1		
+all-purpose seasoning	1		
+allspice	1		
+allspice berries	1		
+almond butter	1		
+almond butter or sunflower seed butter	1		
+almond extract	1		
+almond flour	1		
+almond meal	1		
+almond milk	1		
+almond or peanut butter	1		
+almond paste	2	baking aisle at larger stores; Bulk Barn	marzipan (sweeter)
+almonds	1		
+almonds and pistachios	1		
+almonds or manchego cubes	1		
+almonds or peanuts	1		
+almonds or pistachios	1		
+amaretti cookies	2	Italian aisle at larger stores; Italian delis	crushed plain biscotti + a drop of almond extract
+amaretto liqueur	2	liquor store	a few drops of almond extract
+amba or mango chutney	1		
+amchur or lemon juice	1		
+american cheese slice	1		
+american cheese slices	1		
+american or cheddar cheese slices	1		
+anaheim chile or cubanelle pepper	2	larger Superstore or Sobeys; Latin grocers	green bell pepper + a pinch of chili
+ancho chili powder	2	Mexican aisle at larger stores; Bulk Barn	chili powder + a pinch of smoked paprika
+anchovy fillets	1		
+anchovy fillets in oil	1		
+anchovy fillets packed in oil	1		
+anchovy or vegetable broth	1		
+anchovy paste	2	tube near canned fish or condiments at larger stores	mashed anchovy fillets
+andouille or smoked sausage	1		
+angel food cake	1		
+angel hair pasta	1		
+angostura bitters	2	drink-mixer aisle at larger stores; liquor stores	any cocktail bitters, or leave out
+anise extract	2	baking aisle at larger stores; Bulk Barn	a pinch of ground fennel or anise seed
+anise extract or ground anise	2	baking aisle at larger stores; Bulk Barn	a pinch of ground fennel or anise seed
+anise seeds	2	Bulk Barn; spice aisle at larger stores	fennel seeds
+aniseed	2	Bulk Barn; spice aisle at larger stores	fennel seeds
+annatto powder	2	Latin grocers; Walmart or Superstore Mexican aisle	paprika + a pinch of turmeric
+annatto seeds	3	Latin or Filipino grocers in larger cities; online	paprika + a pinch of turmeric (for colour)
+aonori	3	Japanese grocers in larger cities; online	crumbled toasted nori
+apple	1		
+apple and cinnamon	1		
+apple cider	1		
+apple cider or apple juice	1		
+apple cider vinegar	1		
+apple juice	1		
+apple juice or water	1		
+apple or pear	1		
+apple or pear slices	1		
+apple slices and strawberries	1		
+apples	1		
+applesauce	1		
+apricot jam	1		
+apricot jam or preserves	1		
+apricots	1		
+aquafaba	1		
+arborio or short-grain rice	1		
+arborio rice	1		
+arborio rice or polenta	1		
+arctic char fillets	2	fish counter at Superstore, Sobeys or Costco	salmon or steelhead trout fillets
+arepa flour	2	Latin grocers; some Superstore intl aisles (P.A.N.)	masa harina (slightly different taste)
+armagnac or brandy	1		
+artichoke hearts	1		
+artichoke hearts in brine	1		
+artichoke hearts in water	1		
+arugula	1		
+arugula or lettuce	1		
+asafoetida	2	Indian grocers; international aisle at Superstore	a pinch of garlic powder
+asian pear or apple	1		
+asian pears	2	Asian grocers; Superstore in fall	firm Bosc or Bartlett pears
+asparagus	1		
+asparagus or green beans	1		
+avocado	1		
+avocado oil	1		
+avocado oil or melted coconut oil	1		
+avocado oil or vegetable oil	1		
+avocados	1		
+açaí powder	2	health food stores; Bulk Barn; Amazon.ca	frozen blueberries or blackberries
+baba ganoush or muhammara	2	deli or dip case at Superstore; Middle Eastern grocers	hummus
+baba ghanoush	2	deli or dip case at Superstore; Middle Eastern grocers	hummus
+baby arugula	1		
+baby bella mushrooms	1		
+baby bok choy	1		
+baby bok choy or spinach	1		
+baby carrots	1		
+baby gold potatoes	1		
+baby or new potatoes	1		
+baby potatoes	1		
+baby spinach	1		
+baby spinach or escarole	1		
+back bacon slices	1		
+bacon	1		
+bacon slice	1		
+bacon slices	1		
+bagel chips	1		
+bagels	1		
+baguette	1		
+baguette or breadsticks	1		
+baguette or italian loaf	1		
+baguette slices	1		
+baguettes	1		
+baked beans	1		
+baked vanilla or chocolate cake	1		
+baking apples	1		
+baking powder	1		
+baking soda	1		
+baking spray with flour	1		
+balsamic glaze	1		
+balsamic or sherry vinegar	1		
+balsamic vinegar	1		
+bamboo shoots	2	international aisle at Superstore or Walmart; Asian grocers	canned water chestnuts or sliced celery
+bamboo skewers	1		
+banana	1		
+banana and peanut butter	1		
+banana bread loaf	1		
+banana ketchup	3	Filipino grocers; international aisle in big cities	ketchup + a pinch of sugar
+banana ketchup or regular ketchup	1		
+banana leaves	2	frozen at Asian or Latin grocers	parchment paper or foil
+banana peppers	1		
+bananas	1		
+barbecue sauce	1		
+basil pesto	1		
+basmati rice	1		
+bay leaf	1		
+bay leaves	1		
+bbq sauce	1		
+bean liquid or water	1		
+bean sprouts	1		
+beef bouillon cube	1		
+beef brisket	1		
+beef broth	1		
+beef chuck	1		
+beef chuck or sirloin	1		
+beef chuck roast	1		
+beef drippings or vegetable oil	1		
+beef eye of round or flank steak	1		
+beef eye of round or sirloin	1		
+beef eye of round roast	1		
+beef hot dogs	1		
+beef or chicken broth	1		
+beef rib-eye or sirloin	1		
+beef shank or stewing beef	1		
+beef sirloin	1		
+beef sirloin cutlets	1		
+beef sirloin or flank steak	1		
+beef sirloin steak	1		
+beef sirloin steaks	1		
+beef skirt or chuck	1		
+beef tenderloin	1		
+beef tenderloin or sirloin medallions	1		
+beef tenderloin roast	1		
+beef tenderloin steaks	1		
+beef top round or sirloin	1		
+beer	1		
+beet	1		
+beets	1		
+belgian endive	2	produce at larger stores; Costco	small romaine leaves
+belgian pearl sugar	3	specialty baking shops; IKEA; online (Amazon.ca)	crushed sugar cubes or coarse sanding sugar
+bell pepper	1		
+bell peppers	1		
+berbere or mitmita spice	3	Ethiopian grocers in larger cities; online	paprika + cayenne + pinch cumin, ginger, cloves
+berbere spice	3	Ethiopian grocers in larger cities; online	paprika + cayenne + pinch cumin, ginger, cloves
+berbere spice blend	3	Ethiopian grocers in larger cities; online	paprika + cayenne + pinch cumin, ginger, cloves
+berries	1		
+berries or chopped peaches	1		
+berries or sliced banana	1		
+berry jam	1		
+berry juice	1		
+besan	2	Bulk Barn; Superstore intl aisle; Indian grocers	
+bird's eye chilies	2	Asian grocers; produce at larger stores	serrano or red finger chile
+biryani masala or garam masala	1		
+biscuit or baking mix	1		
+bittersweet chocolate	1		
+bittersweet chocolate chips	1		
+bittersweet or semi-sweet chocolate	1		
+black and green olives	1		
+black beans	1		
+black cod fillets	3	fish counters in larger cities; Costco (BC); online	salmon or halibut fillets
+black forest ham	1		
+black forest ham slices	1		
+black glutinous rice	2	Asian grocers; Bulk Barn	white glutinous (sweet) rice
+black mustard seeds	2	Indian grocers; international aisle at Superstore; Bulk Barn	yellow mustard seeds
+black olives	1		
+black pepper	1		
+black peppercorns	1		
+black pudding slices	3	British shops; some larger butchers	sliced smoked sausage or bacon
+black salt	3	Indian grocers in larger cities; online (Amazon.ca)	regular salt (less eggy flavour)
+black salt or regular salt	1		
+black salt or salt	1		
+black sesame seeds	2	Bulk Barn; international aisle; Asian grocers	toasted white sesame seeds
+black tea	1		
+black tea bags	1		
+black tea leaves	1		
+black vinegar or balsamic vinegar	1		
+black-eyed peas	1		
+blackberries	1		
+blackberry or raspberry jam	1		
+blackcurrant juice	2	juice aisle at larger stores; health food stores	black cherry or cranberry juice
+blanched almond flour	1		
+blanched almonds	1		
+blanched sliced almonds	1		
+blanched slivered almonds	1		
+blood oranges	2	winter at larger stores; Costco	regular oranges + a little cranberry juice
+blue cheese	1		
+blue cheese crumbles	1		
+blue cheese dressing	1		
+blue cheese or gorgonzola	1		
+blue cheese or gouda	1		
+blue cheese or ranch dressing	1		
+blue curaçao-flavoured syrup	3	drink-syrup shops; online (Amazon.ca)	orange syrup + a drop of blue food colouring
+blueberries	1		
+blueberries or blackberries	1		
+bocconcini	1		
+boiling water	1		
+boiling water for soaking	1		
+bok choy	1		
+bolillo or crusty rolls	1		
+bolillo rolls	1		
+bolillo rolls or small baguette	1		
+bolillos or teleras	2	Latin bakeries; some Walmart or Superstore bakeries	crusty sub rolls or baguette
+bone-in beef shank	2	meat counter at Superstore or Sobeys; ask the butcher	stewing beef + a soup bone
+bone-in beef short ribs	1		
+bone-in chicken thighs and drumsticks	1		
+bone-in chicken thighs or drumsticks	1		
+bone-in lamb leg or shoulder	2	meat counter at Superstore, Sobeys or Costco; halal butchers	
+bone-in pork chops	1		
+bone-in pork shoulder	1		
+bone-in pork shoulder roast	1		
+bone-in prime rib roast	1		
+bone-in skin-on chicken thighs	1		
+bone-in smoked ham	1		
+boneless beef chuck	1		
+boneless chicken thighs or breast	1		
+boneless lamb shoulder	2	meat counter at Superstore, Sobeys or Costco; halal butchers	
+boneless pork belly or shoulder	1		
+boneless pork chops	1		
+boneless pork loin chops	1		
+boneless pork loin roast	1		
+boneless pork shoulder	1		
+boneless pork shoulder roast	1		
+boneless salt cod	2	Portuguese or Italian grocers; fish counters	fresh cod salted overnight
+boneless skinless chicken breast	1		
+boneless skinless chicken breasts	1		
+boneless skinless chicken breasts or thighs	1		
+boneless skinless chicken thighs	1		
+boneless skinless mackerel fillets	2	fish counters; Asian grocers (frozen)	any firm white fish fillet
+bonito flakes and aonori	3	Japanese grocers in larger cities; online	crumbled toasted nori
+boondi	3	Indian grocers in larger cities; online	crushed Bombay mix (Bulk Barn)
+boston lettuce leaves	1		
+bottled clam juice	1		
+bourbon	1		
+bow tie pasta	1		
+brandy	1		
+brandy or cognac	1		
+brandy or dry white wine	1		
+brandy or ouzo	1		
+brandy or tequila	1		
+bread flour	1		
+bread or pita	1		
+bread slices	1		
+breadcrumbs	1		
+breakfast sausage meat	1		
+breakfast sausage patties	1		
+breakfast sausages	1		
+brewed coffee	1		
+brick cheese or monterey jack	1		
+brick cream cheese	1		
+brie	1		
+brie wheel	1		
+brioche buns	1		
+brioche or soft white bread slices	1		
+brioche slices	1		
+broccoli	1		
+broccoli florets	1		
+broccoli heads	1		
+broccoli or cauliflower	1		
+broccolini	1		
+broccolini bunches	1		
+broken rice	3	Vietnamese or Asian grocers; online	jasmine rice
+brown ale or guinness	1		
+brown gravy mix	1		
+brown lentils	1		
+brown mustard seeds	2	Indian grocers; international aisle at Superstore; Bulk Barn	yellow mustard seeds
+brown or granulated sugar	1		
+brown or green lentils	1		
+brown rice	1		
+brown rice cakes	1		
+brown rice flour	2	baking aisle at larger stores; Bulk Barn	white rice flour
+brown rice or quinoa	1		
+brown sugar	1		
+brown sugar for the swirl	1		
+brown sugar or maple sugar	1		
+browning	3	Caribbean grocers; some international aisles	dark molasses + a dash of soy sauce
+browning sauce	3	Caribbean grocers; some international aisles	dark molasses + a dash of soy sauce
+brussels sprouts	1		
+brussels sprouts or leftover veg	1		
+bucatini	2	pasta aisle at larger stores; Costco	spaghetti
+buckwheat flour	2	Bulk Barn; baking aisle (Bob's Red Mill)	whole wheat flour
+buffalo wing sauce	1		
+bugles or bagel chips	1		
+bulk breakfast sausage	1		
+bulk pork sausage	1		
+butter	1		
+butter croissants	1		
+butter for frosting	1		
+butter for greasing the pan	1		
+butter for the pan	1		
+butter lettuce	1		
+butter lettuce leaves	1		
+butter or cooking spray for the pan	1		
+butter or ghee	1		
+butter or lard	1		
+butter or niter kibbeh	1		
+butter or oil	1		
+butter or vegan butter	1		
+butter-flavoured cracker crumbs	1		
+butter-flavoured vegetable shortening	1		
+buttermilk	1		
+butternut squash	1		
+butterscotch chips	2	baking aisle at larger stores; Bulk Barn	extra chocolate chips or toffee bits
+butterscotch ice cream topping	1		
+butterscotch or chocolate chips	1		
+butterscotch sauce	1		
+buttery round crackers	1		
+button mushrooms	1		
+button or cremini mushrooms	1		
+cabbage	1		
+caerphilly cheese	3	cheese counters in larger cities	crumbly aged white cheddar
+caesar dressing	1		
+cajun seasoning	1		
+cajun seasoning or paprika	1		
+cake and pastry flour	1		
+cake flour	1		
+calamansi juice	3	Filipino grocers (frozen); online	lime juice + a little orange juice
+calamansi or lemon	1		
+calamari rings	2	frozen seafood at larger stores; Costco	sliced squid tubes or shrimp
+callaloo	3	Caribbean grocers (canned); larger cities	spinach + a little kale
+calrose or jasmine rice	1		
+camembert	1		
+camembert wheel	1		
+candied ginger	2	baking aisle; Bulk Barn	minced fresh ginger + a pinch of sugar
+candied lemon peel	2	baking aisle at holiday time; Bulk Barn	fresh citrus zest + chopped raisins
+candied mixed peel	2	baking aisle at holiday time; Bulk Barn	fresh citrus zest + chopped raisins
+candied orange peel	2	baking aisle at holiday time; Bulk Barn	fresh citrus zest + chopped raisins
+candied peel	2	baking aisle at holiday time; Bulk Barn	fresh citrus zest + chopped raisins
+candy canes	1		
+candy eyes or peppercorns	1		
+candy melts	2	Walmart baking aisle; Bulk Barn; craft stores	white or dark chocolate melting wafers
+candy-coated chocolates	1		
+cane or white vinegar	1		
+cane vinegar or white vinegar	1		
+canned ackee	3	Caribbean grocers in larger cities; online	soft-scrambled firm tofu + a pinch of turmeric
+canned artichoke hearts	1		
+canned artichoke hearts in water	1		
+canned baby clams	1		
+canned bamboo shoots	2	international aisle at Superstore or Walmart; Asian grocers	canned water chestnuts or sliced celery
+canned black beans	1		
+canned chickpeas	1		
+canned chili with beans	1		
+canned chopped green chiles	1		
+canned chopped tomatoes	1		
+canned chunk light tuna in water	1		
+canned coconut milk	1		
+canned corn kernels	1		
+canned crushed pineapple	1		
+canned crushed tomatoes	1		
+canned diced green chiles	1		
+canned diced tomatoes	1		
+canned diced tomatoes with green chilies	2	Mexican aisle at Walmart or Superstore	canned diced tomatoes + canned green chiles
+canned fava beans	2	international aisle; Middle Eastern grocers	canned chickpeas or butter beans
+canned fruit cocktail	1		
+canned lychees in syrup	2	international aisle at Superstore or Walmart; Asian grocers	canned peaches or pineapple
+canned mackerel	2	canned fish aisle at larger stores; Asian grocers	canned salmon or tuna
+canned minced clams	1		
+canned pitted tart red cherries	2	canned fruit at larger stores	frozen sour cherries or cherry pie filling
+canned poppy seed filling	3	Polish or Eastern European shops; online	ground poppy seeds simmered with milk and sugar
+canned pumpkin puree	1		
+canned pumpkin purée	1		
+canned red kidney beans	1		
+canned refried beans	1		
+canned salmon	1		
+canned tomato sauce	1		
+canned tuna	1		
+canned tuna in oil	1		
+canned tuna in olive oil	1		
+canned white kidney beans	1		
+canned whole green chiles	1		
+canned whole kernel corn	1		
+canned whole or sliced beets	1		
+canned whole tomatoes	1		
+canned whole water chestnuts	2	Asian aisle at Superstore or Walmart	diced celery or radish for crunch
+cannellini beans	1		
+canola oil	1		
+cantaloupe	1		
+cantaloupe or honeydew	1		
+capers	1		
+capicola or soppressata	1		
+capicola slices	1		
+caramel or vanilla sauce	1		
+caramel sauce	1		
+caraway seeds	1		
+cardamom	1		
+cardamom pods	2	Bulk Barn; spice aisle at larger stores; Indian grocers	ground cardamom (a pinch per pod)
+cardamom powder	1		
+carom seeds	2	Indian grocers; international aisle at Superstore	thyme or cumin seeds
+carrot	1		
+carrot and celery sticks	1		
+carrot and cucumber sticks	1		
+carrot and cucumber sticks or pita chips	1		
+carrot sticks	1		
+carrots	1		
+cashews	1		
+cassava	2	yuca at Latin or Asian grocers; some Superstores	potato (texture differs)
+cassava flour	2	health food stores; Bulk Barn; Costco; Amazon.ca	
+catfish fillets	2	frozen or fish counter at Superstore or Walmart	cod, haddock or tilapia
+catfish or basa fillets	2	frozen fish at Superstore or Walmart; Asian grocers	tilapia or cod
+catfish or basa steaks or thick fillets	2	frozen fish at Superstore; Asian grocers	thick cod or haddock
+cauliflower	1		
+cauliflower florets	1		
+cauliflower head	1		
+cavatappi or shells	1		
+cayenne	1		
+cayenne or chili powder	1		
+cayenne pepper	1		
+cayenne pepper hot sauce	1		
+cedar plank	2	BBQ aisle at Superstore; Canadian Tire; Costco	foil-lined sheet pan (no smoke flavour)
+celeriac	2	larger Superstore or Sobeys; farmers' markets	parsnips or potatoes
+celery	1		
+celery and carrot sticks	1		
+celery leaves	1		
+celery rib	1		
+celery ribs	1		
+celery salt	1		
+celery seed	1		
+celery stalk	1		
+celery stalks	1		
+celery sticks	1		
+celery sticks and gluten-free crackers	1		
+celery sticks and pickled beans	1		
+certified gluten-free oat flour	2	Bulk Barn; gluten-free aisle; health food	gluten-free oats blended fine
+certified gluten-free quick oats	2	gluten-free aisle at Superstore or Walmart; Bulk Barn	
+chaat masala	2	Indian grocers; international aisle at Superstore	garam masala + lemon juice + pinch of salt
+chaat masala or ground cumin	1		
+chai tea bag	1		
+chai tea bags	1		
+challah or brioche	1		
+challah or french bread	1		
+chana dal	2	Indian grocers; international aisle at Superstore; Bulk Barn	yellow split peas
+chana dal or split peas	1		
+char siu	3	Chinese BBQ shops; Asian grocers in larger cities	roast pork glazed with hoisin and honey
+cheddar	1		
+cheddar cheese	1		
+cheddar cheese powder	2	Bulk Barn; popcorn seasoning aisle	finely grated old cheddar or Parmesan
+cheddar cubes	1		
+cheddar or colby jack	1		
+cheddar or cotija	1		
+cheddar or feta	1		
+cheddar or monterey jack	1		
+cheddar or monterey jack cheese	1		
+cheddar or monterey jack slices	1		
+cheddar or swiss slices	1		
+cheddar slices	1		
+cheerios-style o cereal	1		
+cheese crackers	1		
+cheese spread	1		
+cheese tortellini	1		
+cherries	1		
+cherry juice	2	juice aisle at larger stores; health food	cranberry or pomegranate juice
+cherry or grape tomatoes	1		
+cherry pie filling	1		
+cherry pie filling or fresh berries	1		
+cherry tomatoes	1		
+chia seeds	1		
+chia seeds or ground flax	1		
+chicken bouillon cube	1		
+chicken bouillon paste	1		
+chicken bouillon powder	1		
+chicken breast	1		
+chicken breasts	1		
+chicken breasts or thighs	1		
+chicken broth	1		
+chicken broth or milk	1		
+chicken drumettes	1		
+chicken drumsticks	1		
+chicken drumsticks and thighs	1		
+chicken fat or vegetable oil	1		
+chicken gizzards	2	meat counter at Superstore; Asian, Latin or halal grocers	boneless chicken thigh pieces
+chicken legs	1		
+chicken livers	1		
+chicken livers or ground pork	1		
+chicken or beef bouillon powder	1		
+chicken or turkey broth	1		
+chicken or vegetable broth	1		
+chicken pieces	1		
+chicken sausages	1		
+chicken stock	1		
+chicken stock or water	1		
+chicken stuffing mix	1		
+chicken supremes or breasts	1		
+chicken tenderloins	1		
+chicken tenders	1		
+chicken thigh	1		
+chicken thigh fillets	1		
+chicken thighs	1		
+chicken thighs and drumsticks	1		
+chicken wings	1		
+chickpea flour	2	Bulk Barn; Superstore intl aisle; Indian grocers	
+chickpeas	1		
+chikuwa	3	Japanese grocers (frozen); online	fish cake or imitation crab sticks
+chili crisp	2	international aisle at Superstore or Walmart; Asian grocers	olive oil gently warmed with chili flakes
+chili crisp or chili oil	2	international aisle at Superstore or Walmart; Asian grocers	olive oil gently warmed with chili flakes
+chili flakes	1		
+chili flakes or chili-lime seasoning	1		
+chili oil	2	international aisle at Superstore or Walmart; Asian grocers	olive oil gently warmed with chili flakes
+chili powder	1		
+chili powder or chili-lime seasoning	1		
+chili sauce	1		
+chili sauce for serving	1		
+chili sauce or chili crisp	1		
+chili sauce or ketchup	1		
+chili-garlic sauce	1		
+chili-lime seasoning	2	Mexican aisle at Superstore or Walmart; Latin grocers; Costco	chili powder + lime zest + salt
+chimichurri	2	deli or condiment aisle; Costco	parsley, garlic, oil, vinegar, oregano
+chimichurri or salsa	1		
+chimichurri or salsa verde	1		
+chinese bbq pork or ham	1		
+chinese black vinegar	2	international aisle at Superstore or Walmart; Asian grocers	balsamic + a splash of rice vinegar
+chinese black vinegar or rice vinegar	1		
+chinese broccoli or broccolini	1		
+chinese chives	3	Asian grocers in larger cities	regular chives + a little garlic
+chinese cooking wine or rice wine	2	Asian grocers; international aisle	dry sherry
+chinese eggplant	2	Asian grocers; Superstore produce in summer	small regular eggplant
+chinese eggplants	2	Asian grocers; Superstore produce in summer	small regular eggplant
+chinese five-spice powder	1		
+chinese fried dough sticks	3	Chinese bakeries; Asian grocers (frozen)	crisp breadsticks or fried wonton strips
+chinese preserved vegetable or extra soy sauce	1		
+chinese sausage	2	Asian grocers; some Superstore meat cases	chopped bacon or dry chorizo + pinch of sugar
+chinese sausages	2	Asian grocers; some Superstore meat cases	chopped bacon or dry chorizo + pinch of sugar
+chipotle chili powder	2	spice aisle at larger stores; Latin grocers	chili powder + a pinch of smoked paprika
+chipotle in adobo	2	Mexican aisle at Superstore or Walmart; Latin grocers	chili powder + smoked paprika + splash of vinegar
+chipotle pepper in adobo	2	Mexican aisle at Superstore or Walmart; Latin grocers	chili powder + smoked paprika + splash of vinegar
+chipotle peppers in adobo	2	Mexican aisle at Superstore or Walmart; Latin grocers	chili powder + smoked paprika + splash of vinegar
+chipotle peppers in adobo sauce	2	Mexican aisle at Superstore or Walmart; Latin grocers	chili powder + smoked paprika + splash of vinegar
+chipotle powder or paprika	1		
+chives	1		
+chives or green onion	1		
+chives or parsley	1		
+chocolate	1		
+chocolate cake mix	1		
+chocolate chips	1		
+chocolate chips or melting wafers	1		
+chocolate cookie crumbs	1		
+chocolate graham cracker or chocolate wafer cookie crumbs	2	cookie or baking aisle at larger stores	crushed chocolate sandwich cookies, filling scraped
+chocolate graham crackers	2	cookie or baking aisle at larger stores	crushed chocolate sandwich cookies, filling scraped
+chocolate hazelnut spread	1		
+chocolate ice cream	1		
+chocolate malt balls	2	Bulk Barn; Walmart candy aisle	Maltesers or chocolate chips + malted milk powder
+chocolate mint candies	2	Bulk Barn; Walmart candy aisle	chopped dark chocolate + peppermint extract
+chocolate protein powder	2	Costco; Walmart; Shoppers; supplement shops	vanilla protein powder + 1 tbsp cocoa
+chocolate pudding	1		
+chocolate sandwich cookies	1		
+chocolate sauce	1		
+chocolate shavings	1		
+chocolate sprinkles	1		
+chocolate syrup	1		
+chocolate wafer cookies	2	cookie or baking aisle at larger stores	crushed chocolate sandwich cookies, filling scraped
+chocolate wafer crumbs	2	cookie or baking aisle at larger stores	crushed chocolate sandwich cookies, filling scraped
+chocolate-covered caramel candies	1		
+chocolate-hazelnut spread	1		
+chopped nuts or seeds	1		
+chopped peanut butter cups	1		
+chopped peanuts	1		
+chopped pecans or sprinkles	1		
+chopped walnuts	1		
+chopped walnuts or pecans	1		
+chouriço or smoked sausage	1		
+chow mein noodles	2	international aisle at Superstore or Walmart; Asian grocers	cooked spaghetti or ramen noodles
+chow mein or steamed egg noodles	2	international aisle at Superstore or Walmart; Asian grocers	cooked spaghetti or ramen noodles
+ciabatta buns	1		
+ciabatta loaf	1		
+ciabatta or crusty loaf	1		
+ciabatta rolls	1		
+cider vinegar	1		
+cilantro	1		
+cilantro leaves	1		
+cilantro roots or stems	1		
+cilantro sprigs	1		
+cilantro stems and roots	2	cilantro with roots at Asian grocers	regular cilantro stems
+cinnamon	1		
+cinnamon extract or vanilla	1		
+cinnamon stick	1		
+cinnamon sticks	1		
+cinnamon sugar	1		
+citrus mint tea bag	2	tea aisle; specialty tea shops	peppermint tea bag + a lemon slice
+clamato or tomato juice	1		
+clean packed snow or crushed ice	1		
+clear fruit juice	1		
+clementines	1		
+club soda	1		
+club soda or seltzer	1		
+club soda or sparkling water	1		
+coarse black pepper	1		
+coarse bulgur	2	Bulk Barn; Middle Eastern grocers	medium bulgur (cook a little less)
+coarse cassava flour	3	Caribbean or Latin grocers; online	fine cassava flour (smoother)
+coarse cornmeal or polenta	1		
+coarse kosher salt	1		
+coarse or flaky sea salt	1		
+coarse or granulated sugar	1		
+coarse or kosher salt	1		
+coarse pretzel or kosher salt	1		
+coarse salt	1		
+coarse salt and black pepper	1		
+coarse salt for lining the pan	1		
+coarse salt for sprinkling	1		
+coarse salt for the soaking water	1		
+coarse sanding sugar	2	baking aisle at larger stores; Bulk Barn	granulated sugar
+coarse sea salt	1		
+coarse semolina	2	Bulk Barn; Italian grocers; Bob's Red Mill	fine semolina or cornmeal
+coarse sugar	2	baking aisle at larger stores; Bulk Barn	granulated sugar
+coarse sugar for sprinkling	2	baking aisle at larger stores; Bulk Barn	granulated sugar
+coarse turbinado sugar	1		
+cocktail rye bread or pretzel crisps	1		
+cocktail sauce	1		
+cocktail sausages	1		
+cocktail sausages or hot dogs cut in thirds	1		
+cocoa powder	1		
+cocoa powder or ground cinnamon	1		
+coconut aminos or tamari	2	gluten-free aisle at Superstore; health food	soy sauce
+coconut chutney	3	Indian grocers in larger cities	mango chutney
+coconut cream	1		
+coconut extract	2	baking aisle at larger stores; Bulk Barn	vanilla + a little shredded coconut
+coconut flakes	1		
+coconut flour	2	baking or gluten-free aisle; Bulk Barn	
+coconut milk	1		
+coconut milk beverage	1		
+coconut oil	1		
+coconut oil or butter	1		
+coconut oil or olive oil	1		
+coconut oil or other neutral oil	1		
+coconut oil or vegetable oil	1		
+coconut or vegetable oil	1		
+coconut slivers or unsweetened flakes	2	Bulk Barn; health food aisle	sweetened shredded coconut (sweeter)
+coconut soda	2	Asian, Latin or Caribbean grocers	coconut water + club soda + a pinch of sugar
+coconut sugar or brown sugar	1		
+coconut sugar or light brown sugar	1		
+coconut water	1		
+coconut whipped topping	2	dairy-free aisle at Superstore; health food	chilled coconut cream, whipped
+coconut yogurt	1		
+cod fillet	1		
+cod fillets	1		
+cod or other firm white fish fillets	1		
+coffee	1		
+coffee beans	1		
+cognac	1		
+cognac or brandy	1		
+cointreau	1		
+cola	1		
+colby jack cheese	1		
+colby-jack cheese	1		
+cold beer	1		
+cold brew coffee	1		
+cold brew coffee concentrate	1		
+cold butter	1		
+cold butter or lard	1		
+cold club soda	1		
+cold filtered water	1		
+cold light beer	1		
+cold milk	1		
+cold milk or beer	1		
+cold sparkling water	1		
+cold vegetable shortening	1		
+cold water	1		
+cold water for soaking	1		
+cold-smoked salmon slices	1		
+coleslaw mix	1		
+collard green bunches	2	larger Superstore or Sobeys; Caribbean grocers	kale or Swiss chard
+collard greens	2	larger Superstore or Sobeys; Caribbean grocers	kale or Swiss chard
+collard greens or kale	1		
+colombian chorizo or fresh pork chorizo sausages	3	Latin grocers; some butchers	hot Italian sausage + pinch of smoked paprika
+coloured mini marshmallows	1		
+coloured sugar or sprinkles	1		
+complete pancake mix	1		
+conch meat	3	Caribbean seafood shops; online (frozen)	calamari or scallops
+concord grapes	2	fall only; farmers' markets; larger stores	red seedless grapes + splash of lemon
+condensed cream of chicken soup	1		
+cooked bacon	1		
+cooked bacon pieces	1		
+cooked basmati rice	1		
+cooked beets	1		
+cooked brown rice	1		
+cooked chicken	1		
+cooked chicken breast	1		
+cooked chicken breast or rotisserie chicken	1		
+cooked chicken breast or turkey	1		
+cooked cold-water shrimp	1		
+cooked corned beef	1		
+cooked ham	1		
+cooked ham slices	1		
+cooked japanese short-grain rice	1		
+cooked jasmine rice	1		
+cooked lobster meat	2	seafood counter at larger stores; Costco (frozen)	cooked crab or large shrimp
+cooked lobsters	2	seafood counter at larger stores; Costco (frozen)	cooked crab or large shrimp
+cooked long-grain white rice	1		
+cooked octopus or shrimp	1		
+cooked peeled shrimp	1		
+cooked pinto beans	1		
+cooked potatoes	1		
+cooked pulled chicken	1		
+cooked pulled pork	1		
+cooked quinoa	1		
+cooked rice	1		
+cooked risotto	1		
+cooked short-grain rice	1		
+cooked shredded beef	1		
+cooked shrimp	1		
+cooked shrimp or ham	1		
+cooked small shrimp	1		
+cooked turkey	1		
+cooked white rice	1		
+cooked wild rice or quinoa	1		
+cookie butter spread	2	peanut butter aisle at Superstore, Walmart, Costco	peanut butter + brown sugar + pinch of cinnamon
+cooking apples	1		
+cooking liquid from the chickpeas or water	1		
+cooking oil or spray	1		
+cooking oil spray	1		
+cooking onions	1		
+cooking spray	1		
+cool water	1		
+coriander powder	1		
+coriander seeds	1		
+corn chips	1		
+corn flakes	1		
+corn flakes cereal	1		
+corn kernels	1		
+corn masa harina or extra cornmeal	1		
+corn on the cob	1		
+corn or flour tortillas	1		
+corn salsa or pico de gallo	1		
+corn syrup	1		
+corn syrup or maple syrup	1		
+corn tortilla	1		
+corn tortilla chips	1		
+corn tortillas	1		
+cornbread	1		
+corned beef brisket with spice packet	1		
+corned beef or pastrami	1		
+cornflake crumbs	1		
+cornflakes	1		
+cornflakes cereal	1		
+cornichons	1		
+cornish hens	2	freezer at Superstore or Sobeys; Costco	small chickens or bone-in thighs
+cornmeal	1		
+cornmeal or flour for the pan	1		
+cornmeal or semolina	1		
+cornstarch	1		
+cornstarch or rice flour	1		
+cotija cheese	2	Mexican aisle at Superstore or Walmart; Latin grocers	feta or Parmesan
+cotija or feta	1		
+cotija or queso fresco	2	Mexican aisle at Superstore or Walmart; Latin grocers	feta or Parmesan
+cottage cheese	1		
+couscous	1		
+cracked freekeh	2	Bulk Barn; Middle Eastern grocers; health food	bulgur or farro
+cracked wheat	2	Bulk Barn; health food stores	coarse bulgur
+cracker crumbs	1		
+crackers	1		
+crackers and toasted baguette slices	1		
+crackers and vegetable sticks	1		
+crackers or sliced baguette	1		
+crackers or sliced bread	1		
+crackers or toasted baguette slices	1		
+cranberries	1		
+cranberries and orange slices	1		
+cranberry juice	1		
+cranberry juice cocktail	1		
+cranberry sauce	1		
+cream cheese	1		
+cream cheese or butter	1		
+cream cheese or greek yogurt	1		
+cream of coconut	2	drink-mixer aisle; Latin grocers	coconut cream + a little sugar
+cream of tartar	1		
+cream soda	1		
+cream-style corn	1		
+creamed horseradish	1		
+creamy oat milk	1		
+creamy peanut butter	1		
+creamy peanut or almond butter	1		
+cremini and portobello mushrooms	1		
+cremini mushrooms	1		
+cremini or button mushrooms	1		
+creole seasoning	1		
+crisp eating apples	1		
+crisp rice cereal	1		
+crispy chow mein noodles	2	international aisle; Asian grocers; Bulk Barn	crushed ramen noodles or kettle chips
+crispy fried onions	1		
+crispy fried shallots	2	international aisle at Superstore or Walmart; Asian grocers	crispy fried onions
+crispy fried shallots or onions	1		
+crispy rice cereal	1		
+croissants or bread	1		
+croutons	1		
+crumble: flour	1		
+crunchy vanilla cookies or ladyfingers	1		
+crushed candy cane	1		
+crushed candy canes	1		
+crushed crackers	1		
+crushed fire-roasted tomatoes	1		
+crushed ice	1		
+crushed ice or small ice cubes	1		
+crushed peanuts	1		
+crushed pineapple	1		
+crushed pineapple with its juice	1		
+crushed pistachios	1		
+crushed potato chips or panko	1		
+crushed red pepper flakes	1		
+crushed tomatoes	1		
+crushed tortilla chips	1		
+crusty baguette	1		
+crusty bread	1		
+crusty bread loaf	1		
+crusty bread slices	1		
+crusty bread slices or simit	1		
+crusty rolls	1		
+crusty rustic bread	1		
+crusty sub or hero rolls	1		
+crusty white rolls	1		
+crystallized ginger	2	baking aisle; Bulk Barn	minced fresh ginger + a pinch of sugar
+crème fraîche or sour cream	1		
+crème fraîche or vanilla ice cream	1		
+cuban or soft italian loaves	1		
+cucumber	1		
+cucumber and cabbage wedges	1		
+cucumber and mini peppers	1		
+cucumber slices	1		
+cucumbers	1		
+cumin	1		
+cumin powder	1		
+cumin seeds	1		
+cured chorizo	2	deli at Superstore; Costco; Portuguese or Latin shops	dry salami + pinch of smoked paprika
+currants	1		
+curry leaf sprigs	3	Indian grocers (fresh or frozen); online	a bay leaf + a little lime zest
+curry leaves	3	Indian grocers (fresh or frozen); online	a bay leaf + a little lime zest
+curry powder	1		
+custard or golden syrup	2	baking aisle at Superstore; British aisle	light corn syrup or honey
+custard powder	2	international or British aisle; Costco	vanilla pudding powder
+cylinder rice cakes	3	Korean grocers (frozen); online	potato gnocchi, boiled briefly
+dabeli masala	3	Indian grocers in larger cities; online	garam masala + a pinch of chili powder
+daikon	2	Asian grocers; produce at larger stores	turnip or large radishes
+daikon radish	2	Asian grocers; produce at larger stores	turnip or large radishes
+dairy-free chocolate chips	2	gluten-free aisle at Superstore; Bulk Barn	plain dark chocolate chopped, no milk
+dairy-free dark chocolate	1		
+dairy-free dark chocolate chips	2	gluten-free aisle at Superstore; Bulk Barn	plain dark chocolate chopped, no milk
+dairy-free plain yogurt	1		
+dairy-free semi-sweet chocolate chips	2	gluten-free aisle at Superstore; Bulk Barn	plain dark chocolate chopped, no milk
+dairy-free yogurt	1		
+dark brown sugar	1		
+dark chocolate	1		
+dark chocolate batons or bar pieces	1		
+dark chocolate chips	1		
+dark chocolate chunks	1		
+dark corn syrup	1		
+dark molasses	1		
+dark or milk chocolate	1		
+dark or semi-sweet chocolate	1		
+dark or semi-sweet chocolate chips	1		
+dark palm sugar or dark brown sugar	1		
+dark raisins	1		
+dark roast coffee	1		
+dark roast ground coffee	1		
+dark rum	1		
+dark rum or coffee liqueur	1		
+dark rye bread slices	1		
+dark rye flour	2	Bulk Barn; baking aisle (Bob's Red Mill)	whole wheat flour
+dark soy sauce	2	international aisle at Superstore or Walmart; Asian grocers	soy sauce + a little molasses or brown sugar
+dark-roast espresso-grind coffee	1		
+dashi or chicken broth	1		
+dashi or vegetable broth	1		
+dashi or water	1		
+dashi stock	2	dashi powder in international aisle; Asian grocers	light chicken broth + a splash of soy sauce
+date syrup	2	Middle Eastern grocers; health food stores	maple syrup
+dates	1		
+day-old bagels	1		
+day-old bread	1		
+day-old bread or brioche	1		
+day-old bread or gluten-free bread	1		
+day-old challah	1		
+day-old cornbread	1		
+day-old croissants	1		
+day-old crusty bread	1		
+day-old french bread	1		
+deli corned beef	1		
+deli ham	1		
+deli roast beef	1		
+deli turkey	1		
+deli-style processed cheese slices	1		
+delicata squash	2	fall produce at larger grocers; farmers' markets	butternut or acorn squash
+demerara sugar	2	baking aisle at larger stores; Bulk Barn	light brown sugar
+demi baguettes	1		
+dense rye bread slices	2	bakery or deli at larger grocers; Costco	pumpernickel or dark rye
+dense rye or crispbread	1		
+desiccated coconut	1		
+diced green chiles	1		
+diced ham	1		
+diced tomatoes	1		
+diced tomatoes with green chilies	2	Mexican aisle at Walmart or Superstore	diced tomatoes + canned green chiles
+diced tomatoes with juice	1		
+digestive biscuits	1		
+digestive biscuits or graham crackers	1		
+dijon mustard	1		
+dijon or english mustard	1		
+dill pickle	1		
+dill pickle brine	1		
+dill pickle chips	1		
+dill pickle juice	1		
+dill pickle relish	1		
+dill pickle slices	1		
+dill pickle spears	1		
+dill pickles	1		
+dill relish	1		
+dill seeds	2	spice aisle at larger stores; Bulk Barn	caraway seeds or dried dill
+dinner rolls	1		
+distilled white vinegar	1		
+ditalini or small pasta	1		
+dolmades	2	deli or international aisle; Costco; Greek grocers	
+dominican-style salami	3	Latin grocers in larger cities	any firm cooked salami, fried until browned
+doubanjiang	2	international aisle at Superstore; Asian grocers	chili garlic sauce + a little miso
+double pie crust	1		
+dried adzuki beans	2	Bulk Barn; Asian grocers	canned sweetened red bean paste
+dried ancho chiles	2	Mexican aisle at Superstore or Walmart; Bulk Barn	ancho chili powder, about 1 tbsp per chile
+dried ancho chilies	2	Mexican aisle at Superstore or Walmart; Bulk Barn	ancho chili powder, about 1 tbsp per chile
+dried anchovies	3	Asian grocers in larger cities	a splash of fish sauce
+dried apples	2	Bulk Barn; Costco; snack aisle	dried apricots or raisins
+dried apricots	1		
+dried apricots or figs	1		
+dried arbol chiles	2	Mexican aisle at Superstore or Walmart; Bulk Barn	dried red chilies or red pepper flakes
+dried barberries or cranberries	1		
+dried basil	1		
+dried bay leaves	1		
+dried black beans	1		
+dried black-eyed peas	1		
+dried butterfly pea flowers	3	Asian grocers in larger cities; online (Amazon.ca)	a drop of blue food colouring
+dried chamomile flowers	2	Bulk Barn; health food stores	chamomile tea bags, 1 per tbsp
+dried cherries	1		
+dried chickpeas	1		
+dried chiles de árbol	2	Mexican aisle at Superstore or Walmart; Bulk Barn	dried red chilies or red pepper flakes
+dried chrysanthemum flowers	3	Asian grocers in larger cities; online (Amazon.ca)	chamomile tea bags
+dried cranberries	1		
+dried cranberries or cherries	1		
+dried culinary lavender	2	Bulk Barn; health food stores; tea shops	lavender or chamomile tea bags
+dried culinary lavender buds	2	Bulk Barn; health food stores; tea shops	lavender or chamomile tea bags
+dried currants	1		
+dried cut wakame seaweed	2	international aisle at big chains; Asian grocers	
+dried dill	1		
+dried dill weed	1		
+dried epazote	3	Latin grocers in larger cities; online (Amazon.ca)	half as much dried oregano
+dried fenugreek leaves	2	international aisle; Indian grocers	a pinch of curry powder, or leave out
+dried figs	1		
+dried giant white beans or large lima beans	2	Bulk Barn; bulk beans at Superstore	dried cannellini or great northern beans
+dried goji berries	2	Bulk Barn; Costco; Asian grocers	dried cranberries, or leave out
+dried green or brown lentils	1		
+dried green split peas	1		
+dried guajillo chiles	2	Mexican aisle at Superstore or Walmart; Bulk Barn	dried ancho chilies or mild chili powder
+dried guajillo chilies	2	Mexican aisle at Superstore or Walmart; Bulk Barn	dried ancho chilies or mild chili powder
+dried guajillo or ancho chilies	2	Mexican aisle at Superstore or Walmart; Bulk Barn	mild chili powder, about 1 tbsp per chile
+dried hawthorn slices	3	Chinese grocers in larger cities; online (Amazon.ca)	tart dried cherries or cranberries
+dried hibiscus flowers	2	Latin aisle (flor de jamaica); Bulk Barn	hibiscus tea bags, 1 per tbsp
+dried hominy or large corn kernels	2	Latin aisle at big chains; Latin grocers	canned hominy, drained and patted dry
+dried italian herb seasoning	1		
+dried italian herbs	1		
+dried italian seasoning	1		
+dried italian seasoning or herbes de provence	1		
+dried kashmiri chilies	2	international aisle; Indian grocers	dried red chilies + a little paprika
+dried kelp	3	Korean or Japanese grocers in larger cities	leave out; add a little extra soy sauce
+dried lavender	2	Bulk Barn; health food stores; tea shops	lavender or Earl Grey tea bags
+dried mango powder	2	Indian grocers; international aisle	lemon juice, 1 tsp per tsp powder
+dried mexican oregano	2	Mexican aisle at Superstore or Walmart; Bulk Barn	regular dried oregano
+dried minced onion	1		
+dried mint	2	Bulk Barn; Middle Eastern grocers	fresh mint, 3 times as much
+dried mission figs	1		
+dried mixed herbs	1		
+dried mung bean noodles	2	Asian aisle at Superstore or Walmart; Asian grocers	rice vermicelli
+dried navy beans	1		
+dried onion flakes	1		
+dried oregano	1		
+dried oregano or za'atar	1		
+dried osmanthus flowers	3	Chinese grocers in larger cities; online (Amazon.ca)	jasmine tea bag
+dried parsley	1		
+dried pears	2	Bulk Barn; Costco	dried apples or apricots
+dried pinto beans	1		
+dried porcini	2	international aisle; Costco; Italian grocers	dried shiitake, or double the fresh cremini
+dried purple corn	3	Latin grocers in larger cities; online (Amazon.ca)	blueberries, blackberries; milder taste
+dried ramen noodles	1		
+dried red chili	2	spice or international aisle; Asian grocers	red pepper flakes, 1/2 tsp per chili
+dried red chilies	2	spice or international aisle; Asian grocers	red pepper flakes, 1/2 tsp per chili
+dried red dates	3	Chinese grocers in larger cities; online (Amazon.ca)	pitted dates, halved
+dried red kidney beans	1		
+dried red lentils	1		
+dried rice paper wrappers	2	Asian aisle at Superstore or Walmart; Asian grocers	
+dried rice vermicelli	1		
+dried rose petals	3	Middle Eastern grocers in larger cities; online	a few drops of rose water, or leave out
+dried rosemary	1		
+dried rosemary or thyme	1		
+dried rubbed sage	1		
+dried sage	1		
+dried savory	1		
+dried savory or thyme	1		
+dried shiitake mushrooms	2	Asian aisle; Asian grocers; Costco	fresh shiitake or cremini + soy sauce
+dried short pasta	1		
+dried shrimp	3	Asian grocers in larger cities	1 tsp fish sauce per tbsp, or leave out
+dried shrimp powder	3	Asian grocers in larger cities	a splash of fish sauce
+dried smoked plums	3	Chinese grocers in larger cities; online (Amazon.ca)	prunes + a squeeze of lemon juice
+dried sorrel	2	Caribbean or Latin grocers; Bulk Barn	dried hibiscus flowers or tea bags
+dried soybeans	2	Bulk Barn; Asian and health food stores	unsweetened soy milk
+dried split fava beans	3	Middle Eastern grocers in larger cities	dried split yellow peas; taste differs
+dried split peeled fava beans	3	Middle Eastern grocers in larger cities	dried split yellow peas; taste differs
+dried split peeled mung beans	2	Indian or Asian grocers; Bulk Barn	dried split yellow peas
+dried summer savory	1		
+dried tarragon	1		
+dried thyme	1		
+dried thyme or savory	1		
+dried wakame seaweed	2	international aisle at big chains; Asian grocers	
+dried wheat noodles	1		
+dried white peas	2	Indian grocers; Bulk Barn	dried yellow or green peas
+dried wild blueberries	2	Costco; Bulk Barn; Atlantic stores	dried blueberries or cranberries
+dried wood ear mushrooms	3	Asian grocers in larger cities	sliced fresh shiitake
+dry bread crumbs	1		
+dry bread crumbs or panko	1		
+dry breadcrumbs	1		
+dry italian dressing mix	1		
+dry mango powder	2	Indian grocers; international aisle	lemon juice, 1 tsp per tsp powder
+dry mustard	1		
+dry mustard powder	1		
+dry ranch dressing mix	1		
+dry ranch seasoning	1		
+dry ranch seasoning mix	1		
+dry ranch seasoning or italian seasoning	1		
+dry red wine	1		
+dry roasted unsalted peanuts	1		
+dry sherry	2	liquor store; some larger grocers	dry white wine + a splash of vinegar
+dry sherry or white wine	1		
+dry sun-dried tomatoes	2	bulk or Italian aisle; Costco	oil-packed sun-dried tomatoes, drained
+dry white wine	1		
+dry white wine or marsala	1		
+dry white wine or sherry	1		
+dry-cured spanish chorizo	2	deli at Superstore or Costco; Spanish grocers	pepperoni + a pinch of smoked paprika
+dry-roasted unsalted peanuts	1		
+duck breasts	2	Costco; butcher; frozen at larger grocers	skin-on chicken thighs
+duck fat or olive oil	1		
+duck legs	2	Costco; butcher; frozen at larger grocers	chicken legs; cook less time
+dulce de leche	2	Latin aisle at Superstore or Walmart; Costco	thick caramel sauce
+dumplings: all-purpose flour	1		
+durban masala or hot curry powder	1		
+dutch-process cocoa powder	2	baking aisle at larger stores; Bulk Barn	regular cocoa; slightly sharper
+earl grey tea bags	1		
+edamame	1		
+edible wafer paper sheets	3	cake decorating shops; online (Amazon.ca)	parchment paper, lightly oiled
+egg	1		
+egg noodles	1		
+egg roll wrappers	2	produce section at Superstore; Asian grocers	spring roll wrappers
+egg white	1		
+egg whites	1		
+egg yolk	1		
+egg yolks	1		
+egg-free gyoza wrappers	2	fridge at big chains; Asian grocers	round wonton wrappers
+egg-free lo mein or spaghetti	1		
+egg-free spaghetti	1		
+egg-free wonton wrappers	2	fridge at big chains; Asian grocers	spring roll wrappers, cut to size
+eggnog	2	dairy case, November to January	half milk, half cream + nutmeg
+eggplant	1		
+eggplants	1		
+eggs	1		
+elbow macaroni	1		
+elderflower cordial	3	Ikea; specialty food shops; online (Amazon.ca)	lemon juice + simple syrup
+emmental cheese	2	cheese counter at larger grocers; Costco	Swiss cheese
+emmental or gruyère	2	cheese counter at larger grocers; Costco	Swiss cheese
+empanada discs or pie dough	1		
+empanada dough rounds	2	freezer at Latin grocers; some Superstores	store-bought pie dough cut in rounds
+enchilada sauce	1		
+english cucumber	1		
+english cucumbers	1		
+english muffins	1		
+english muffins or kaiser rolls	1		
+epazote or bay leaf	1		
+escarole	2	produce at larger grocers; Italian grocers	Swiss chard or kale
+espresso	1		
+espresso or strong brewed coffee	1		
+espresso or strong moka pot coffee	1		
+espresso or very strong brewed coffee	1		
+espresso powder	2	baking aisle at larger stores; Bulk Barn	instant coffee granules
+evaporated milk	1		
+evaporated milk or half-and-half	1		
+everything bagel seasoning	1		
+everything bagels	1		
+extra virgin olive oil	1		
+extra yogurt	1		
+extra-firm tofu	1		
+extra-large flour tortillas	1		
+extra-sharp cheddar	1		
+extra-virgin olive oil	1		
+extra-virgin olive oil for shallow-frying	1		
+fajita or cajun seasoning	1		
+falafel	2	deli or freezer at big chains; Costco	
+fancy molasses	1		
+farmer's cheese	2	dairy case at larger grocers; Costco	well-drained ricotta
+farmer's cheese or dry cottage cheese	2	dairy case at larger grocers; Polish delis	regular cottage cheese, well drained
+farmer's cheese or dry curd cottage cheese	2	dairy case at larger grocers; Polish delis	regular cottage cheese, well drained
+farmer's cheese or dry-curd cottage cheese	2	dairy case at larger grocers; Polish delis	regular cottage cheese, well drained
+farmer's cheese or well-drained ricotta	1		
+farro	2	Costco; Bulk Barn; larger Superstores	pearl barley
+farro or brown rice	1		
+fava beans	2	canned at international aisle; Middle Eastern grocers	canned chickpeas
+fennel bulb	2	produce at larger grocers	celery + a little fennel seed
+fennel bulbs	2	produce at larger grocers	celery + a little fennel seed
+fennel seed	1		
+fennel seeds	1		
+fenugreek seeds	2	Bulk Barn; Indian grocers	leave out
+fermented black beans	2	Asian aisle; Asian grocers	black bean garlic sauce
+feta	1		
+feta cheese	1		
+feta or cottage cheese	1		
+fettuccine	1		
+fideo or thin spaghetti	1		
+fig jam	2	jam aisle at larger stores; Costco	any fruit jam
+fig jam or honey	1		
+fig or cranberry jam	1		
+filo pastry sheets	1		
+fine almond flour	2	baking aisle at larger stores; Bulk Barn; Costco	ground almonds, whirled fine
+fine bulgur	2	bulk or international aisle; Middle Eastern grocers	regular bulgur, pulsed fine
+fine cornmeal	1		
+fine dry bread crumbs	1		
+fine dry breadcrumbs	1		
+fine salt	1		
+fine sea salt	1		
+fine semolina	2	Bulk Barn; Italian grocers	cream of wheat
+fine semolina flour	2	Bulk Barn; Italian grocers	all-purpose flour
+fine sev	2	Indian grocers; international aisle	crushed Bombay mix
+fine sugar	1		
+fine vermicelli or orzo	1		
+fine vermicelli pasta	1		
+fine yellow cornmeal	1		
+finely grated parmesan	1		
+fire-roasted diced tomatoes	1		
+firm pears	1		
+firm pressed or five-spice dried tofu	3	Asian grocers in larger cities	extra-firm tofu, pressed well
+firm tart apple	1		
+firm tofu	1		
+firm white fish	1		
+firm white fish fillets	1		
+firm white sandwich bread	1		
+firm-ripe pears	1		
+firm-ripe tomatoes	1		
+fish cake sheets	3	Korean grocers in larger cities; online	thinly sliced kamaboko or fish balls
+fish cakes	3	Korean grocers in larger cities; freezer	thinly sliced kamaboko or fish balls
+fish or chicken broth	1		
+fish or seafood stock	2	stock aisle at larger stores; Costco	chicken broth + a little clam juice
+fish or vegetable broth	1		
+fish sauce	1		
+fish sauce or soy sauce	1		
+five-spice powder	1		
+five-spice powder or garlic salt	1		
+flaked sea salt	1		
+flaky salt	1		
+flaky salt and pepper	1		
+flaky sea salt	1		
+flank or sirloin steak	1		
+flank or skirt steak	1		
+flank steak	1		
+flank steak or chuck	1		
+flank steak or sirloin	1		
+flank steak or top sirloin	1		
+flanken-cut beef short ribs	2	ask the butcher; Asian grocers; Costco	short ribs cut thin across the bone
+flat rice noodles	1		
+flat-leaf parsley	1		
+flatbread	1		
+flatbread or pita	1		
+flatbreads or large pitas	1		
+flatbreads or naan	1		
+flavoured syrup	2	coffee-syrup aisle; Costco; Walmart	fruit syrup or thinned jam
+flavouring extract	1		
+fleur de sel or flaky sea salt	1		
+flour paste for crosses	1		
+flour tortillas	1		
+floury potatoes	1		
+fontina	2	cheese counter at larger grocers	provolone or mozzarella
+food colouring	1		
+freeze-dried blueberries	2	Costco; Bulk Barn; larger grocers	dried blueberries, chopped fine
+freeze-dried raspberries	2	Costco; Bulk Barn; larger grocers	dried raspberries, chopped fine
+freeze-dried strawberries	2	Costco; Bulk Barn; larger grocers	dried strawberries, chopped fine
+french baguette	1		
+french bread loaf	1		
+french bread loaves	1		
+french bread slices	1		
+french fries	1		
+french green lentils	2	Bulk Barn; Costco; larger Superstores	green or brown lentils; cook less
+fresh banana	1		
+fresh basil	1		
+fresh basil and cilantro	1		
+fresh basil and mint leaves	1		
+fresh basil leaves	1		
+fresh basil or chives	1		
+fresh basil or cilantro	1		
+fresh basil or mint	1		
+fresh basil or parsley	1		
+fresh basil sprigs	1		
+fresh berries	1		
+fresh berries or kiwi	1		
+fresh berries or sliced banana	1		
+fresh blueberries	1		
+fresh blueberries or sliced strawberries	1		
+fresh breadcrumbs	1		
+fresh cheese curds	2	cheese counter; dairy case in Ontario and Quebec	fresh mozzarella, torn
+fresh cheese ravioli	1		
+fresh cherries	1		
+fresh chives	1		
+fresh chives and thyme	1		
+fresh chives or basil	1		
+fresh chives or parsley	1		
+fresh chorizo	2	Superstore meat counter; Latin grocers	spicy Italian sausage + smoked paprika
+fresh cilantro	1		
+fresh cilantro and parsley	1		
+fresh cilantro leaves	1		
+fresh cilantro or culantro sprigs	1		
+fresh cilantro or green onion	1		
+fresh cilantro or mint	1		
+fresh cilantro or parsley	1		
+fresh cilantro or vietnamese mint	1		
+fresh cilantro stems	1		
+fresh coconut meat	2	produce at larger grocers; Asian grocers	unsweetened shredded coconut
+fresh coriander	1		
+fresh cranberries	1		
+fresh cranberries or berries	1		
+fresh curry leaves	3	Indian grocers in larger cities	bay leaf + a little lime zest
+fresh dill	1		
+fresh dill and chives	1		
+fresh dill and parsley	1		
+fresh dill or chives	1		
+fresh dill or parsley	1		
+fresh dill sprigs	1		
+fresh egg noodles	2	fridge at big chains; Asian grocers	dried egg noodles
+fresh fenugreek leaves	3	Indian grocers in larger cities	baby spinach + pinch of curry powder
+fresh figs	2	summer produce at larger grocers; Costco	dried figs, soaked in warm water
+fresh flat-leaf parsley	1		
+fresh fruit or berries	1		
+fresh galangal or ginger	1		
+fresh ginger	1		
+fresh ginger slices	1		
+fresh herbs	1		
+fresh italian parsley leaves	1		
+fresh jalapeños	1		
+fresh kiwi	1		
+fresh lemon juice	1		
+fresh lime juice	1		
+fresh mexican chorizo	2	Superstore meat counter; Latin grocers	spicy Italian sausage + chili powder
+fresh mexican-style chorizo	2	Superstore meat counter; Latin grocers	spicy Italian sausage + chili powder
+fresh mint	1		
+fresh mint and cilantro	1		
+fresh mint leaves	1		
+fresh mint or basil	1		
+fresh mint or dill	1		
+fresh mint or parsley	1		
+fresh mint or thai basil	1		
+fresh mint sprigs	1		
+fresh mint sprigs for garnish	1		
+fresh mozzarella	1		
+fresh mozzarella or bocconcini	1		
+fresh noodles	2	fridge at Asian grocers and big chains	dried noodles
+fresh okra	2	produce at larger grocers; Asian grocers	frozen okra, thawed and dried
+fresh or frozen cranberries	1		
+fresh or frozen fenugreek leaves	3	Indian grocers in larger cities	baby spinach + pinch of curry powder
+fresh or thawed frozen raspberries	1		
+fresh orange juice	1		
+fresh oregano	2	herb section at larger grocers	dried oregano, 1/3 as much
+fresh oregano or 1 tsp dried	1		
+fresh oregano or dried	1		
+fresh oregano sprigs	2	herb section at larger grocers	dried oregano, 1/3 as much
+fresh parsley	1		
+fresh parsley and basil	1		
+fresh parsley and dill	1		
+fresh parsley and mint	1		
+fresh parsley leaves	1		
+fresh parsley or basil	1		
+fresh parsley or chives	1		
+fresh parsley or green onion	1		
+fresh pineapple	1		
+fresh pork chorizo sausages	2	Latin or Portuguese butchers; Superstore	mild Italian sausages
+fresh ramen noodles	2	fridge at Asian grocers	dried ramen noodles, no flavour packet
+fresh raspberries	1		
+fresh red chili	1		
+fresh ricotta	1		
+fresh rosemary	1		
+fresh rosemary and thyme	1		
+fresh rosemary sprig	1		
+fresh rosemary sprigs	1		
+fresh sage	1		
+fresh sage leaves	1		
+fresh sage or rosemary	1		
+fresh sage or thyme	1		
+fresh shiitake mushrooms	2	produce at larger grocers; Asian grocers	cremini mushrooms
+fresh spinach	1		
+fresh spinach and ricotta ravioli	1		
+fresh strawberries	1		
+fresh tagliatelle	2	fridge pasta at larger grocers	dried fettuccine
+fresh tarragon	2	herb section at larger grocers	parsley + a pinch of fennel seed
+fresh tarragon or chervil	2	herb section at larger grocers	parsley + a pinch of fennel seed
+fresh tarragon or chives	1		
+fresh tarragon or parsley	1		
+fresh thyme	1		
+fresh thyme leaves	1		
+fresh thyme or basil	1		
+fresh thyme or parsley	1		
+fresh thyme or sage	1		
+fresh thyme sprig	1		
+fresh thyme sprigs	1		
+fresh white breadcrumbs	1		
+fresh yellow egg noodles	2	fridge at big chains; Asian grocers	dried egg noodles or spaghetti
+fresh yuca	2	Superstore produce; Latin and Caribbean grocers	frozen cassava or russet potatoes
+fried shallots	2	Asian aisle at Superstore; Asian grocers	crispy fried onions (like French's)
+fried tofu puffs	3	Asian grocers in larger cities	firm tofu cubes, pan-fried
+frosted corn flakes cereal	1		
+frosting	1		
+frozen acai packs	2	freezer at Costco or Superstore; health food stores	frozen blueberries + blackberries
+frozen all-butter puff pastry sheets	1		
+frozen banana	1		
+frozen bananas	1		
+frozen bao buns	2	freezer at Asian grocers; Costco	soft dinner rolls, warmed
+frozen blueberries	1		
+frozen cassava chunks	2	freezer at Latin or Asian grocers	boiled russet potatoes
+frozen cheese ravioli	1		
+frozen chopped spinach	1		
+frozen cooked meatballs or cooked homemade	1		
+frozen corn	1		
+frozen corn kernels	1		
+frozen deep-dish pie crust	1		
+frozen deep-dish pie crusts	1		
+frozen deep-dish pie shell	1		
+frozen diced hash brown potatoes	1		
+frozen diced potatoes	1		
+frozen dragon fruit cubes	2	freezer at Costco or Superstore; health food stores	frozen mixed berries
+frozen edamame in pods	1		
+frozen falafel	2	freezer at Costco or big chains	
+frozen fava beans	2	freezer at Middle Eastern grocers	frozen lima beans
+frozen french fries	1		
+frozen fries	1		
+frozen grape juice concentrate	1		
+frozen green beans	1		
+frozen green peas	1		
+frozen hash brown patties	1		
+frozen hash browns	1		
+frozen hash browns or diced potatoes	1		
+frozen lemonade concentrate	1		
+frozen lima beans	1		
+frozen mango	1		
+frozen mango chunks	1		
+frozen mini pierogi	1		
+frozen mixed berries	1		
+frozen mixed vegetables	1		
+frozen mixed vegetables or green beans	1		
+frozen or homemade falafel	1		
+frozen orange juice concentrate	1		
+frozen pandan leaves	3	Southeast Asian grocers in larger cities	vanilla + a drop of green colouring
+frozen peach slices	1		
+frozen peas	1		
+frozen peas and carrots	1		
+frozen peas and corn	1		
+frozen phyllo pastry	1		
+frozen pierogi	1		
+frozen pineapple	1		
+frozen pineapple chunks	1		
+frozen pitted sweet cherries	1		
+frozen potato and cheddar pierogi	1		
+frozen puff pastry	1		
+frozen puff pastry sheet	1		
+frozen puff pastry sheets	1		
+frozen raspberries	1		
+frozen raspberries or strawberries	1		
+frozen shelled edamame	1		
+frozen shredded hash browns	1		
+frozen sliced strawberries	1		
+frozen spinach	1		
+frozen squid tubes	2	freezer at big chains; Asian grocers	frozen calamari rings
+frozen strawberries	1		
+frozen sweet cherries	1		
+frozen sweet corn	1		
+frozen tater tots	1		
+frozen udon noodles	2	freezer at big chains; Asian grocers	dried udon
+frozen unsweetened açaí purée packs	2	freezer at Costco or Superstore; health food stores	frozen blueberries + blackberries
+frozen unsweetened raspberries	1		
+frozen waffles	1		
+frozen whipped topping	1		
+frozen whole strawberries	1		
+frozen wild blueberries	1		
+fruit juice	1		
+frying cheese	2	cheese counter at larger grocers; Latin grocers	halloumi
+frying cheese or halloumi	2	cheese counter at larger grocers; Costco	paneer
+full-fat coconut milk	1		
+full-fat sour cream	1		
+fully cooked breakfast sausages	1		
+fully cooked ham	1		
+furikake	2	Asian aisle at Superstore; Asian grocers	sesame seeds + crumbled nori + salt
+furikake or chili salt	2	Asian aisle at Superstore; Asian grocers	sesame seeds + crumbled nori + salt
+furikake or sesame seeds	1		
+furikake seasoning	2	Asian aisle at Superstore; Asian grocers	sesame seeds + crumbled nori + salt
+gai lan	2	Asian grocers; some Superstore produce	broccolini or broccoli stems
+galangal	3	Thai or Asian grocers in larger cities	fresh ginger + a little lime zest
+garam masala	1		
+garlic	1		
+garlic chives or green onions	1		
+garlic clove	1		
+garlic cloves	1		
+garlic head	1		
+garlic heads	1		
+garlic pepper seasoning	1		
+garlic powder	1		
+garlic powder for the mayo	1		
+garlic salt	1		
+gel food colouring	2	baking aisle at Walmart or Superstore; Bulk Barn	liquid food colouring; paler
+gelatin powder	1		
+genoa salami	1		
+genoa salami slices	1		
+german chocolate cake mix	2	baking aisle; some Costco and Walmart	chocolate or devil's food cake mix
+ghee	2	international aisle at Superstore or Walmart; Costco	clarified or regular butter
+ghee or butter	1		
+ghee or oil	1		
+ghee or vegetable oil	1		
+giardiniera	2	pickle aisle at larger stores; Italian delis	pickled mixed veg or hot pepper rings
+ginger	1		
+ginger ale	1		
+ginger ale or club soda	1		
+ginger ale or lemon-lime soda	1		
+ginger and green chili paste	2	Indian grocers; international aisle	grated ginger + minced green chili
+ginger garlic paste	2	international aisle; Indian grocers	equal parts grated ginger and garlic
+ginger powder	1		
+ginger-garlic paste	2	international aisle; Indian grocers	equal parts grated ginger and garlic
+gingerbread spice	2	spice aisle in fall; Bulk Barn	equal parts cinnamon, ginger, cloves, nutmeg
+gingersnap or graham crumbs	1		
+glace cherries	2	baking aisle, best in fall; Bulk Barn	dried cherries or cranberries
+glacé cherries	2	baking aisle, best in fall; Bulk Barn	dried cherries or cranberries
+gluten-free	1		
+gluten-free all-purpose flour	1		
+gluten-free baguette slices	2	bakery or freezer at larger grocers	
+gluten-free bread	1		
+gluten-free breadcrumbs	1		
+gluten-free chocolate chips	1		
+gluten-free crackers	1		
+gluten-free crackers and rice crackers	1		
+gluten-free crackers or cucumber slices	1		
+gluten-free crackers or rice cakes	1		
+gluten-free crackers or vegetables	1		
+gluten-free dark chocolate chips	1		
+gluten-free granola	1		
+gluten-free measure-for-measure flour	2	baking or health aisle at larger stores	gluten-free all-purpose flour blend
+gluten-free rolled oats	1		
+gluten-free sprinkles	1		
+gluten-free tamari	2	Asian or health aisle at larger stores	
+glutinous or jasmine rice	1		
+glutinous rice	2	Asian aisle; Asian grocers	sushi rice; less sticky
+glutinous rice flour	2	Asian aisle; Asian grocers; Bulk Barn	rice flour; less chewy
+glycerin	2	baking aisle; pharmacy (Shoppers Drug Mart)	light corn syrup, a little
+goat cheese	1		
+goat cheese log	1		
+goat cheese or blue cheese	1		
+goat cheese or feta	1		
+gochugaru	2	Asian aisle at Superstore; Korean grocers	red pepper flakes + a little paprika
+gochugaru or red pepper flakes	1		
+gochujang	1		
+golden or corn syrup	1		
+golden raisins	1		
+golden syrup	2	baking aisle at larger stores; Bulk Barn	corn syrup or light honey
+gooseberries	3	farmers' markets in summer; frozen at specialty shops	rhubarb or fresh cranberries
+gouda	1		
+gouda cheese	1		
+graham cracker	1		
+graham cracker crumbs	1		
+graham cracker or digestive crumbs	1		
+graham cracker sheets	1		
+graham crackers	1		
+grainy mustard	1		
+gram flour	2	Indian grocers; Bulk Barn; health food stores	
+grand marnier	2	liquor store	orange juice + 1 tsp orange zest
+grand marnier or orange liqueur	2	liquor store	orange juice + 1 tsp orange zest
+granny smith apple	1		
+granny smith apples	1		
+granola	1		
+granola or crushed cereal	1		
+granola or hemp hearts	1		
+granulated sugar	1		
+granulated sweetener	1		
+granulated tapioca	2	Bulk Barn; Asian grocers	quick-cooking tapioca
+grape jelly	1		
+grape juice	1		
+grape or cherry tomatoes	1		
+grape tomatoes	1		
+grapefruits	1		
+grapes	1		
+grated coconut	2	freezer at Indian or Asian grocers; Bulk Barn	unsweetened shredded coconut, moistened
+grated parmesan	1		
+greek or plain yogurt	1		
+greek yogurt	1		
+greek yogurt or sour cream	1		
+greek yogurt or vanilla ice cream	1		
+green apple	1		
+green bananas	1		
+green beans	1		
+green beans or long beans	1		
+green bell pepper	1		
+green bell pepper or turkish peppers	1		
+green bell peppers	1		
+green cabbage	1		
+green cabbage or kale	1		
+green cardamom pods	2	spice aisle at larger stores; Bulk Barn; Indian grocers	ground cardamom, 1/4 tsp per pod
+green chile sauce or salsa verde	1		
+green chili	1		
+green chilies	1		
+green chilli sauce	2	international aisle; Indian grocers	green hot sauce or salsa verde
+green chutney	2	international aisle; Indian grocers	blend cilantro, mint, jalapeño, lemon juice
+green chutney or tamarind chutney	2	international aisle; Indian grocers	blend cilantro, mint, jalapeño, lemon juice
+green cilantro-mint chutney	2	international aisle; Indian grocers	blend cilantro, mint, jalapeño, lemon juice
+green curry paste	1		
+green food coloring	1		
+green food colouring	1		
+green food colouring drops	1		
+green grapes	1		
+green leaf lettuce and mint	1		
+green olives	1		
+green olives with pimento	1		
+green onion	1		
+green onions	1		
+green onions or chives	1		
+green or red bell pepper	1		
+green papaya	3	Asian grocers in larger cities	shredded green cabbage + carrot
+green papaya or more carrot	1		
+green peas	1		
+green pepper	1		
+green plantains	2	produce at Superstore or Walmart; Latin grocers	
+green seedless grapes	1		
+green tea bag	1		
+green tea bags	1		
+green tomatoes	3	farmers' markets in late summer	firm underripe red tomatoes
+grenadine	2	mixer aisle at larger grocers; liquor store	pomegranate juice + a little sugar
+grenadine syrup	2	mixer aisle at larger grocers; liquor store	pomegranate juice + a little sugar
+ground allspice	1		
+ground almonds	1		
+ground almonds with skins	1		
+ground anise	2	spice aisle at larger stores; Bulk Barn	ground fennel seed
+ground beef	1		
+ground beef or lamb	1		
+ground bison	2	meat counter at larger grocers; Costco	lean ground beef
+ground black pepper	1		
+ground cardamom	1		
+ground chicken	1		
+ground chipotle pepper	2	spice aisle at larger stores; Bulk Barn	smoked paprika + a pinch of cayenne
+ground chuck	1		
+ground cinnamon	1		
+ground cinnamon or mixed spice	1		
+ground cloves	1		
+ground coffee	1		
+ground coriander	1		
+ground cumin	1		
+ground cumin and coriander mix	1		
+ground dark-roast coffee	1		
+ground dried chili pepper	1		
+ground fennel	2	spice aisle at larger stores; Bulk Barn	fennel seeds, crushed
+ground fenugreek	2	Indian grocers; Bulk Barn	a pinch of curry powder
+ground flax seed	1		
+ground flaxseed	1		
+ground ginger	1		
+ground hazelnuts	2	Bulk Barn; baking aisle; Costco	whole hazelnuts ground, or almond flour
+ground italian sausage	1		
+ground lamb	2	meat counter at larger grocers; Costco	ground beef
+ground lamb or beef	1		
+ground mace	2	spice aisle at larger stores; Bulk Barn	a little less ground nutmeg
+ground mustard	1		
+ground nutmeg	1		
+ground nutmeg or cinnamon	1		
+ground pork	1		
+ground pork or italian sausage	1		
+ground red chili	1		
+ground saffron	2	spice aisle (small jars); Costco; Persian grocers	pinch of turmeric for colour; taste differs
+ground sichuan pepper	3	Asian grocers in larger cities; online (Amazon.ca)	black pepper + a little lemon zest
+ground turkey	1		
+ground turmeric	1		
+ground turmeric or saffron	1		
+ground white pepper	1		
+gruyere	2	cheese counter at larger grocers; Costco	Swiss cheese or aged white cheddar
+gruyère	2	cheese counter at larger grocers; Costco	Swiss cheese or aged white cheddar
+gruyère cheese	2	cheese counter at larger grocers; Costco	Swiss cheese or aged white cheddar
+gruyère or cheddar	1		
+gruyère or edam cheese	1		
+gruyère or emmental cheese	2	cheese counter at larger grocers; Costco	Swiss cheese
+gruyère or mozzarella	1		
+gruyère or swiss	1		
+gruyère or swiss slices	1		
+guacamole	1		
+guanciale or pancetta	2	deli at Superstore or Costco	thick-cut bacon
+guava paste	3	Latin grocers in larger cities; online	quince paste or thick strawberry jam
+guavas	3	Latin or Asian grocers in larger cities	ripe pear + a few strawberries
+guinness or other stout	2	liquor store; some grocers	any dark beer or beef broth
+gummy worms	1		
+gunpowder green tea	2	tea shops; Asian grocers	any green tea bag
+habanero or other hot chili	1		
+habanero or scotch bonnet pepper	2	produce at big chains; Caribbean grocers	jalapeño + a pinch of cayenne
+habanero pepper	2	produce at big chains; Latin grocers	jalapeño + a pinch of cayenne
+habanero peppers	2	produce at big chains; Latin grocers	jalapeño + a pinch of cayenne
+haddock fillets	2	fish counter or freezer; common in the East	cod fillets
+haddock or cod	1		
+haddock or cod fillets	1		
+half-and-half	1		
+half-and-half cream	1		
+halibut fillets	2	fish counter or freezer at larger grocers	cod fillets
+halloumi	2	cheese counter at larger grocers; Costco	paneer, pan-fried
+halloumi cheese	2	cheese counter at larger grocers; Costco	paneer, pan-fried
+halloumi or queso panela	2	cheese counter at larger grocers; Costco	paneer, pan-fried
+ham	1		
+ham hock or ham bone	2	butcher; larger grocers	diced ham + a little extra broth
+ham hock or meaty ham bone	2	butcher; larger grocers	diced ham + a little extra broth
+ham slices	1		
+ham steak	1		
+hamburger buns	1		
+hard bread	1		
+hard corn taco shells	1		
+hard-boiled eggs	1		
+harissa	2	international aisle at Superstore; Costco	chili garlic sauce + cumin + a little oil
+harissa paste	2	international aisle at Superstore; Costco	chili garlic sauce + cumin + a little oil
+harissa spice blend	3	Middle Eastern grocers in larger cities; online	paprika, cumin, coriander, cayenne
+hawaiian sweet rolls	2	bakery or bread aisle at Walmart or Costco	soft dinner rolls
+hazelnut coffee syrup	2	coffee-syrup aisle; Costco; Walmart	any coffee syrup
+hazelnut praline paste	3	baking supply shops; online (Amazon.ca)	chocolate hazelnut spread; sweeter
+hazelnuts	1		
+hearty bread	1		
+hearty white or whole wheat sandwich bread	1		
+heavy cream	1		
+hemp hearts	1		
+hemp hearts or chia	1		
+hemp hearts or chopped nuts	1		
+hemp seeds	1		
+herbes de provence	2	spice aisle at larger stores; Bulk Barn	dried thyme + a little rosemary
+hibiscus tea bags	2	tea aisle at larger grocers; Bulk Barn	berry herbal tea bags
+hoagie rolls	1		
+hoisin sauce	1		
+hojicha powder	3	Japanese grocers in larger cities; online	matcha or strong black tea
+hominy	2	Latin aisle at Superstore or Walmart	canned corn kernels; less chewy
+honey	1		
+honey mustard or bbq sauce	1		
+honey mustard or ketchup	1		
+honey or fig jam	1		
+honey or maple syrup	1		
+honey or sugar	1		
+honeydew melon	1		
+horseradish sauce	1		
+hot chili oil or garlic chili sauce	1		
+hot chili powder	1		
+hot chili sauce	1		
+hot chilies	1		
+hot chocolate mix	1		
+hot cocoa mix	1		
+hot coffee	1		
+hot coffee or hot water	1		
+hot coffee or water	1		
+hot cross buns	2	bakery or bread aisle near Easter; Costco	raisin bread
+hot dog buns	1		
+hot dogs	1		
+hot espresso	1		
+hot espresso or strong coffee	1		
+hot fudge sauce	1		
+hot honey	2	condiment aisle at larger stores; Costco	honey + a pinch of chili flakes
+hot italian sausage	1		
+hot madras curry powder	1		
+hot mustard	1		
+hot pepper flakes	1		
+hot pepper sauce	1		
+hot pepper sauce or minced hot pepper	1		
+hot sauce	1		
+hot strong black tea	1		
+hot tap water	1		
+hot water	1		
+hulled millet	2	Bulk Barn; health food stores	quinoa
+hummus	1		
+hummus or ranch	1		
+hungarian wax pepper or 2 fresno chilies	2	produce at larger grocers	banana pepper or jalapeño
+ice	1		
+ice and lemon slices	1		
+ice cream	1		
+ice cream sandwiches	1		
+ice cubes	1		
+ice water	1		
+ice-cold sparkling water	1		
+ice-cold water	1		
+iceberg lettuce	1		
+iceberg lettuce leaves	1		
+iceberg or butter lettuce	1		
+iceberg or romaine lettuce leaves	1		
+icing sugar	1		
+icing sugar for dusting	1		
+icing sugar for the cream	1		
+icing sugar or sprinkles	1		
+idli rice	3	Indian grocers in larger cities	parboiled rice (like Uncle Ben's)
+imitation crab	1		
+imitation crab or cooked shrimp	1		
+indian chili powder	2	Indian grocers; international aisle	cayenne + paprika
+indian red chili powder or paprika	1		
+injera	3	Ethiopian grocers in larger cities	thin crêpes or pita; texture differs
+injera or basmati rice	1		
+injera or rice	1		
+instant chocolate pudding mix	1		
+instant coffee	1		
+instant coffee granules	1		
+instant espresso powder	2	baking aisle at larger stores; Bulk Barn	instant coffee granules
+instant french vanilla pudding mix	1		
+instant lemon pudding mix	1		
+instant or active dry yeast	1		
+instant pistachio pudding mix	3	specialty or US import; online	vanilla pudding mix + almond extract + green colouring
+instant ramen	1		
+instant ramen noodles	1		
+instant vanilla pudding mix	1		
+instant yeast	1		
+irish whiskey	2	liquor store	vanilla extract or strong tea
+italian breadcrumbs	1		
+italian dressing	1		
+italian or globe eggplants	1		
+italian prune plums	2	late summer produce; farmers' markets	any firm plum
+italian sausage	1		
+italian seasoning	1		
+italian-seasoned bread crumbs	1		
+italian-seasoned breadcrumbs	1		
+italian-style bread crumbs	1		
+italian-style breadcrumbs	1		
+jaggery	2	Indian grocers; Bulk Barn	brown sugar + a dash of molasses
+jaggery or brown sugar	1		
+jalapeno	1		
+jalapeno peppers	1		
+jalapenos	1		
+jalapeño	1		
+jalapeño or serrano peppers	1		
+jalapeño peppers	1		
+jalapeños	1		
+jam or honey	1		
+jam or jelly	1		
+jamón serrano or prosciutto slices	2	deli at larger grocers	thinly sliced ham
+japanese curry powder	2	Asian aisle at Superstore; Asian grocers	curry powder + a pinch of sugar
+japanese curry roux	2	Asian aisle at Superstore; Asian grocers	curry powder + butter + flour
+japanese curry roux blocks	2	Asian aisle at Superstore; Asian grocers	curry powder + butter + flour
+japanese mayonnaise	2	Asian aisle; Costco; Asian grocers	mayo + dash of rice vinegar and sugar
+japanese milk bread or thick white bread	1		
+japanese or chinese eggplants	2	produce at larger grocers; Asian grocers	Italian eggplant, cut thinner
+japanese or mini cucumbers	1		
+japanese or persian cucumber	1		
+japanese pickles	3	Japanese grocers in larger cities	quick-pickled cucumber or radish
+japanese short-grain rice	2	Asian aisle at larger stores; Asian grocers	sushi rice
+japanese tonkatsu sauce	2	Asian aisle at Superstore; Asian grocers	ketchup, Worcestershire, soy sauce, sugar
+jarred grape leaves	2	international aisle; Costco; Middle Eastern grocers	blanched cabbage or chard leaves
+jarred pimentos or roasted red peppers	1		
+jarred piquillo peppers	2	Costco; international aisle; specialty shops	jarred roasted red peppers
+jarred roasted red pepper	1		
+jarred roasted red peppers	1		
+jasmine green tea	1		
+jasmine or long-grain white rice	1		
+jasmine rice	1		
+jicama	2	produce at Superstore; Latin grocers	crisp apple or water chestnuts
+joshinko	3	Japanese grocers in larger cities; online	regular rice flour
+jumbo pasta shells	1		
+juustoleipä	3	Finnish or Scandinavian shops; some cheese counters	halloumi, pan-fried
+kabocha or butternut squash	1		
+kaffir lime leaves	3	Asian grocers in larger cities; freezer	lime zest, 1 tsp per 2 leaves
+kaiser or ciabatta rolls	1		
+kaiser rolls	1		
+kaiser rolls or rye bread	1		
+kalamata olives	1		
+kalamata or black olives	1		
+kalamata or green olives	1		
+kale	1		
+kale or collard greens	1		
+kasha	2	Bulk Barn; kosher or international aisle	bulgur; texture differs
+kashmiri chili powder	2	Indian grocers; international aisle	paprika + a pinch of cayenne
+kashmiri chili powder or mild paprika	1		
+kashmiri chili powder or paprika	1		
+kashmiri chili powder or sweet paprika	1		
+kashmiri or other mild chili powder	1		
+kashmiri red chili powder	2	Indian grocers; international aisle	paprika + a pinch of cayenne
+kataifi	3	Greek or Middle Eastern grocers; freezer	filo sheets cut into thin strips
+kaya	3	Asian grocers in larger cities	thick coconut cream + sugar
+kaşar cheese or low-moisture mozzarella	1		
+kefalotyri or graviera cheese	3	Greek grocers in larger cities	Gruyère or aged provolone
+kefalotyri or parmesan cheese	1		
+ketchup	1		
+ketchup and mustard	1		
+ketchup and yellow mustard	1		
+ketchup or hp sauce	1		
+ketchup potato chips	1		
+key lime juice	2	bottled at larger grocers	lime juice + a little lemon juice
+key lime or regular lime juice	1		
+khoya	3	Indian grocers in larger cities	whole milk powder + a little cream
+kielbasa	1		
+kimchi	2	fridge at Superstore, Costco; Asian grocers	sauerkraut + a pinch of chili flakes
+kimchi brine from the jar	2	fridge at Superstore, Costco; Asian grocers	pickle brine + a pinch of chili flakes
+kimchi juice	2	fridge at Superstore, Costco; Asian grocers	pickle brine + a pinch of chili flakes
+kimchi juice from the jar	2	fridge at Superstore, Costco; Asian grocers	pickle brine + a pinch of chili flakes
+kirby or english cucumbers	1		
+kirsch	2	liquor store	cherry juice
+kiwi	1		
+kiwis	1		
+kombu	3	Asian grocers in larger cities	dashi powder (like Hondashi)
+kombu dashi	2	dashi powder in Asian aisle; Asian grocers	dashi powder or vegetable broth
+kombu dashi or vegetable broth	1		
+kombu-shiitake dashi or vegetable broth	1		
+korean black bean paste	3	Korean grocers in larger cities	hoisin sauce + a dash of soy sauce
+korean chili flakes	2	Asian aisle at Superstore; Korean grocers	red pepper flakes + a little paprika
+korean chili paste	1		
+korean curry powder	1		
+korean radish or daikon	2	Asian grocers; some Superstore produce	white turnip
+korean red pepper flakes	2	Asian aisle at Superstore; Korean grocers	red pepper flakes + a little paprika
+korean red pepper paste	1		
+korean rice cakes	3	Korean grocers in larger cities; freezer	potato gnocchi, simmered briefly
+korean rice syrup or corn syrup	1		
+kosher salt	1		
+labneh or thick greek yogurt	1		
+labneh or thick plain yogurt	1		
+lacinato kale	2	produce at larger grocers	curly kale
+ladyfingers	2	bakery; Italian aisle; Costco	thin sponge cake slices
+lake perch fillets	2	fish counter in Ontario; freezer at larger grocers	cod or pickerel (walleye)
+laksa paste	2	Asian aisle at Superstore or Walmart	red curry paste + lime juice
+lamb leg or shoulder	2	meat counter at larger grocers; Costco	beef chuck or pork shoulder
+lamb or chicken stock	1		
+lamb rib chops	2	meat counter at larger supermarkets; Costco	
+lamb shanks	2	meat counter at larger supermarkets; Costco	beef short ribs or pork hock
+lamb shoulder	2	meat counter at larger supermarkets; Costco	beef chuck or pork shoulder
+lard	1		
+lard or neutral oil	1		
+lard or vegetable oil	1		
+large apples	1		
+large bananas	1		
+large butter croissants	1		
+large carrot	1		
+large carrots	1		
+large cucumbers	1		
+large eggs	1		
+large firm tomatoes	1		
+large flatbreads	1		
+large flour tortilla	1		
+large flour tortillas	1		
+large freezer bags	1		
+large freezer bags or containers	1		
+large globe artichokes	2	larger supermarkets in season; Costco	
+large green bell peppers	1		
+large hot dogs	1		
+large jalapeños	1		
+large marshmallows	1		
+large mild green chilies	2	Indian/Asian grocers; Superstore produce	banana peppers or Anaheim
+large mild red chili	2	Asian grocers; some Superstore produce sections	red jalapeño or Fresno chili
+large onion	1		
+large onions	1		
+large oranges	1		
+large pita or flatbreads	1		
+large pitas	1		
+large pitas or lavash	1		
+large pitted green olives	1		
+large raw shrimp	1		
+large red bell peppers	1		
+large red onion	1		
+large ripe tomato	1		
+large russet potatoes	1		
+large sea scallops	2	frozen seafood at Superstore or Costco; fish counters	
+large shrimp	1		
+large slices crusty bread	1		
+large strawberries	1		
+large sweet onions	1		
+large sweet potato	1		
+large tomato	1		
+large tomatoes	1		
+large unsliced white sandwich loaf	1		
+large white onion	1		
+large white or cremini mushrooms	1		
+large whole wheat tortillas	1		
+large yellow onion	1		
+large-flake oats	1		
+large-flake rolled oats	1		
+lasagna noodles	1		
+lavash flatbreads or large flour tortillas	1		
+leafy greens	1		
+lean ground beef	1		
+lean ground beef or lamb	1		
+lean ground beef or shredded chicken	1		
+lean ground turkey	1		
+lean pork loin	1		
+lebanese seven-spice	3	Middle Eastern grocers in larger cities; online	allspice + a little cinnamon, pepper, nutmeg
+leek	1		
+leek or yellow onion	1		
+leeks	1		
+lemon	1		
+lemon and orange peel	1		
+lemon cake mix	1		
+lemon curd	1		
+lemon extract	1		
+lemon juice	1		
+lemon or orange wedges	1		
+lemon peel	1		
+lemon peel strip	1		
+lemon pepper seasoning	1		
+lemon slices	1		
+lemon slices and basil leaves	1		
+lemon wedge	1		
+lemon wedges	1		
+lemon zest	1		
+lemon zest and juice	1		
+lemon-lime soda	1		
+lemonade	1		
+lemongrass stalk	2	Asian grocers; some Superstore, Walmart produce	1 tsp lemon zest per stalk
+lemongrass stalks	2	Asian grocers; some Superstore, Walmart produce	1 tsp lemon zest per stalk
+lemons	1		
+lentils	1		
+lettuce	1		
+lettuce and fresh herbs	1		
+lettuce leaves	1		
+light brown sugar	1		
+light coconut milk	1		
+light corn syrup	1		
+light olive oil	1		
+light soy sauce	1		
+lime	1		
+lime juice	1		
+lime wedges	1		
+lime zest	1		
+limes	1		
+lingonberry jam	2	IKEA food market; larger supermarkets	cranberry sauce or jam
+lingonberry or cranberry sauce	1		
+linguine	1		
+liquid egg whites	1		
+liquid food colouring	1		
+liquid from the chickpea can	1		
+liquid honey	1		
+liquid smoke	2	BBQ or spice aisle at Superstore or Walmart	smoked paprika
+littleneck or cherrystone clams	3	fish counters in larger cities; Asian grocers	canned whole baby clams or mussels
+littleneck or manila clams	3	fish counters in larger cities; Asian grocers	canned whole baby clams or mussels
+lo mein or egg noodles	1		
+lo mein or spaghetti noodles	1		
+lobster ravioli	2	fresh pasta or freezer at larger stores; Costco	shrimp or crab ravioli
+lobster shells and bodies	3	ask a fish counter or fish market	shrimp shells + seafood stock
+lobster tails	2	frozen at Superstore or Costco; fish counters	
+lollipop sticks	2	cake-decorating aisle at Walmart, Michaels	short wooden skewers
+long asian eggplants	2	Asian grocers; some Superstore produce sections	small Italian eggplants, halved
+long beans or green beans	1		
+long green chilies	2	Asian/Latin grocers; larger supermarkets	banana peppers or Anaheim
+long mild green chilies	2	Asian/Latin grocers; larger supermarkets	banana peppers or Anaheim
+long pasta	1		
+long-grain brown rice	1		
+long-grain or basmati rice	1		
+long-grain parboiled rice	1		
+long-grain rice	1		
+long-grain white rice	1		
+loose black tea	2	Bulk Barn; tea aisle at Superstore	black tea bags (1 per tsp loose)
+loose black tea leaves	2	Bulk Barn; tea aisle at Superstore	black tea bags (1 per tsp loose)
+loose chai tea	2	Bulk Barn; tea shops	chai tea bags
+loose green tea leaves	2	Bulk Barn; tea shops	green tea bags
+lotus root	3	Asian grocers in larger cities	thin-sliced parsnip or potato
+low-moisture mozzarella	1		
+low-sodium beef broth	1		
+low-sodium chicken broth	1		
+low-sodium chicken stock	1		
+low-sodium soy sauce	1		
+low-sodium vegetable or chicken broth	1		
+lukewarm water	1		
+lump crab meat	2	canned at Superstore or Costco; fish counter	
+lump crab meat or imitation crab	1		
+macadamia nuts	2	Bulk Barn; nut aisle at Superstore	cashews or toasted almonds
+macapuno	3	Filipino/Asian grocers; online (Amazon.ca)	sweetened shredded coconut, a little
+mahleb	3	Middle Eastern grocers in larger cities; online	few drops almond extract
+makhana	3	Indian grocers in larger cities; online (Amazon.ca)	plain popped popcorn
+makrut lime leaves	2	Asian grocers (fresh or frozen); online	lime zest (1 tsp per 2 leaves)
+malt vinegar	1		
+malted milk balls	1		
+malted milk powder	2	drink-mix or baking aisle at Superstore, Walmart	malted drink mix (like Ovaltine)
+manchego cheese	2	cheese counter at Superstore, Sobeys; Costco	aged gouda or Parmesan
+manchego or gouda	1		
+manchego or gruyère	2	cheese counter at Superstore, Sobeys; Costco	Swiss or aged gouda
+mandarin oranges	1		
+mandarin pancakes or small flour tortillas	1		
+mango	1		
+mango chutney	1		
+mango or passion fruit	1		
+mango pickle	2	Indian grocers; international aisle at Superstore	mango chutney + pinch chili
+mango powder	2	Indian grocers; online (Amazon.ca)	lemon juice, a squeeze
+mango purée	2	canned pulp at Indian grocers, Superstore	blended ripe or frozen mango
+mangoes	1		
+maple cream cookies	1		
+maple extract	2	Bulk Barn; baking aisle at Superstore	vanilla + 1 tbsp maple syrup
+maple syrup	1		
+maple syrup or honey	1		
+maple syrup or salsa	1		
+maple syrup or sugar	1		
+maraschino cherries	1		
+maraschino cherries with stems	1		
+maraschino or fresh cherries	1		
+marcona almonds or walnuts	1		
+margarine or butter	1		
+maria cookies	2	Latin or Portuguese grocers; Superstore int'l	plain tea biscuits or Digestives
+marie or other plain tea biscuits	1		
+marinara or plain tomato pasta sauce	1		
+marinara sauce	1		
+marinated artichoke hearts	1		
+marinated mushrooms	1		
+marinated olives	1		
+mars bars	1		
+marsala	2	liquor store; wine aisle in some provinces	dry sherry
+marsala wine	2	liquor store; wine aisle in some provinces	dry sherry
+marshmallow creme	1		
+marzipan	2	Bulk Barn; baking aisle at Superstore	almond paste (less sweet)
+masa harina	2	Latin grocers; Mexican aisle at Superstore or Walmart; Bulk Barn	fine cornmeal (texture differs)
+mascarpone	1		
+mascarpone or cream cheese	1		
+mashed potatoes	1		
+massaman curry paste	2	Asian aisle at Superstore or Walmart; Asian grocers	red curry paste + pinch cinnamon
+matcha powder	2	tea aisle at Superstore; Asian grocers; Costco	
+matzo meal	2	kosher aisle at Superstore, Sobeys (Passover)	fine dry breadcrumbs
+matzo meal or all-purpose flour	1		
+matzo sheets	2	kosher aisle at Superstore, Sobeys (Passover)	unsalted soda crackers
+mayonnaise	1		
+meat ragù or tomato pasta sauce	1		
+meatless pasta sauce	1		
+medium beets	1		
+medium cornmeal	1		
+medium eggplants	1		
+medium oatmeal	3	British shops; Bulk Barn steel-cut; online	pulsed steel-cut oats
+medium onions	1		
+medium pasta shells	1		
+medium shells	1		
+medium sweet onion	1		
+medium tomatoes	1		
+medium-grain rice	1		
+medjool dates	1		
+mexican cheese blend	1		
+mexican chocolate	2	Latin grocers; Mexican aisle at Superstore or Walmart	dark chocolate + pinch cinnamon
+mexican chocolate tablet or dark chocolate	1		
+mexican crema or sour cream	1		
+mexican-blend cheese	1		
+mexican-style chorizo	2	Latin grocers; meat counter at Superstore	spicy sausage + chili powder + vinegar
+mexican-style shredded cheese	1		
+meyer lemons	2	larger supermarkets in winter; Costco	lemon + splash orange juice
+mild cheddar	1		
+mild italian sausage	1		
+mild provolone	1		
+milk	1		
+milk bread or thick white sandwich bread	1		
+milk chocolate	1		
+milk chocolate bars	1		
+milk chocolate chips	1		
+milk chocolate kisses	1		
+milk of choice	1		
+milk or buttermilk	1		
+milk or cream	1		
+milk or dark chocolate	1		
+milk or half-and-half	1		
+milk or oat milk	1		
+milk or unsweetened almond milk	1		
+milk or water	1		
+milk powder	1		
+millet	2	Bulk Barn; health aisle at Superstore	quinoa or couscous
+mini bagels	1		
+mini bocconcini	1		
+mini candy-coated chocolate eggs	2	candy aisle around Easter	mini candy-coated chocolates
+mini chocolate chips	1		
+mini cucumber	1		
+mini cucumbers	1		
+mini m&m candies	1		
+mini marshmallows	1		
+mini marshmallows or whipped cream	1		
+mini peanut butter cups	1		
+mini pepperoni	1		
+mini pepperoni or diced ham	1		
+mini phyllo shells	1		
+mini potatoes	1		
+mini pretzel twists	1		
+mini pretzels	1		
+mini semi-sweet chocolate chips	1		
+mini sub sandwiches	1		
+mini sweet peppers	1		
+mini tapioca pearls	2	Asian grocers; Bulk Barn	small pearl tapioca
+mint extract	1		
+mint sprigs	1		
+mirin	2	Asian aisle at Superstore or Walmart; Asian grocers	rice vinegar + pinch of sugar
+misal masala or goda masala	3	Indian grocers in larger cities; online	garam masala + pinch chili powder
+mixed berries	1		
+mixed candied citrus peel	2	Bulk Barn; baking aisle at Christmas	chopped raisins + extra zest
+mixed candied peel	2	Bulk Barn; baking aisle at Christmas	chopped raisins + extra zest
+mixed dried fruit	1		
+mixed fresh berries	1		
+mixed frozen vegetables	1		
+mixed greens	1		
+mixed greens or arugula	1		
+mixed mushrooms	1		
+mixed nuts	1		
+mixed nuts or peanuts	1		
+mixed olives	1		
+mixed red berries	1		
+mixed seeds	1		
+mixed spice	3	British aisle at big stores; online	pumpkin pie spice
+mixed spice or pumpkin pie spice	1		
+mixed vegetables	1		
+mixed wild mushrooms	2	Costco; larger supermarkets; Asian grocers	cremini + shiitake
+molasses	1		
+molasses or sorghum syrup	1		
+monterey jack	1		
+monterey jack cheese	1		
+monterey jack or mild cheddar	1		
+monterey jack or mild provolone	1		
+montreal smoked meat	2	deli counter; Costco; Superstore	pastrami or corned beef
+moong dal	2	Indian grocers; international aisle at Superstore	red lentils (cook faster)
+mortadella slices	2	deli counter at larger stores; Italian shops	bologna or ham
+mozzarella	1		
+mozzarella and cheddar	1		
+mozzarella balls	1		
+mozzarella cheese	1		
+mozzarella or fontina	1		
+mozzarella or queso blanco	1		
+mozzarella or queso fresco	1		
+mozzarella slices	1		
+mozzarella string cheese	1		
+mung bean or chickpea flour	2	Bulk Barn; health aisle; Indian grocers	all-purpose flour (softer crepe)
+mung bean sprouts	1		
+mushrooms	1		
+mussels	2	fish counter; frozen at Superstore, Costco	
+mustard powder	1		
+mustard seeds	1		
+naan breads	1		
+naan or flatbreads	1		
+naan or large flatbreads	1		
+nacho cheese sauce	1		
+nam prik pao	2	Asian grocers; Asian aisle at big Superstore	sambal oelek + pinch of sugar
+napa cabbage	2	larger supermarkets; Asian grocers	green or savoy cabbage
+napa cabbage kimchi	2	refrigerated aisle at Superstore; Asian grocers; Costco	
+napa or green cabbage	1		
+nata de coco	2	Asian grocers; jarred in Asian aisle	canned lychees
+natural almond butter	1		
+natural creamy peanut butter	1		
+natural or regular peanut butter	1		
+natural peanut butter	1		
+natural peanut butter or chocolate hazelnut spread	1		
+natural peanut butter or sunflower seed butter	1		
+navel orange	1		
+navel oranges	1		
+navy beans	1		
+nectarines	1		
+neutral oil	1		
+neutral oil for the pan	1		
+neutral oil or cooking spray for the pan	1		
+new carrots	1		
+new potatoes	1		
+nigella or sesame seeds	1		
+niter kibbeh	3	Ethiopian/African grocers; online	ghee + pinch turmeric and cardamom
+niçoise or black olives	1		
+niçoise or kalamata olives	1		
+no-boil lasagna noodles	1		
+non-alcoholic ginger beer	2	drink aisle at Superstore, Sobeys; Costco	ginger ale + lime + pinch ginger
+non-iodized salt	1		
+nonpareils	1		
+nopal cactus paddles	3	Latin grocers; jarred at Superstore int'l	blanched green beans or asparagus
+nori sheet	2	Asian aisle at Superstore or Walmart; Asian grocers	
+nori sheets	2	Asian aisle at Superstore or Walmart; Asian grocers	
+nori strips or sesame seeds	1		
+nut butter	1		
+nutmeg	1		
+nutmeg or cinnamon	1		
+nutritional yeast	2	Bulk Barn; health aisle at Superstore	skip, or Parmesan if not vegan
+oat flour	2	Bulk Barn; baking or health aisle	rolled oats blended fine
+oat milk	1		
+oatcakes	2	cracker aisle at larger Superstore, Sobeys	plain whole-grain crackers
+oaxaca cheese	3	Latin grocers in larger cities	low-moisture mozzarella, pulled
+oaxaca cheese or monterey jack	1		
+octopus	3	Greek/Portuguese/Asian fish counters; frozen	large squid or jumbo shrimp
+oil	1		
+oil-packed anchovy fillets	1		
+oil-packed sun-dried tomatoes	1		
+oil-packed tuna	1		
+okra	2	frozen at Superstore; Asian/Indian grocers	frozen cut okra
+old bay or seafood seasoning	2	spice aisle at Superstore or Walmart	celery salt + paprika + pinch cayenne
+old bay seasoning	2	spice aisle at Superstore or Walmart	celery salt + paprika + pinch cayenne
+old cheddar	1		
+old cheddar cheese	1		
+old cheddar or gouda	1		
+old cheddar slices	1		
+old white cheddar	1		
+old-fashioned rolled oats	1		
+olive brine from the jar	1		
+olive oil	1		
+olive oil for pan-frying	1		
+olive oil for poaching the potatoes	1		
+olive oil for the marinade	1		
+olive oil or cooking spray	1		
+olive oil or vegetable oil	1		
+olive oil to cover the balls	1		
+olive tapenade	1		
+olives	1		
+onion	1		
+onion powder	1		
+onion soup mix	1		
+onions	1		
+orange	1		
+orange blossom water	2	Middle Eastern grocers; big Superstore int'l	orange zest + drop of vanilla
+orange extract	1		
+orange gel food coloring	2	baking aisle at Walmart; Bulk Barn	liquid red + yellow colouring
+orange juice	1		
+orange liqueur	2	liquor store; wine aisle in some provinces	orange juice + zest
+orange marmalade	1		
+orange or rainbow sherbet	1		
+orange or tangerine	1		
+orange peel strips	1		
+orange slices	1		
+orange slices and pineapple wedges	1		
+orange soda	1		
+orange zest	1		
+orange zest in strips	1		
+orange-flavoured milk chocolate	2	candy aisle; seasonal at Christmas	milk chocolate + orange zest
+oranges	1		
+orecchiette	2	pasta aisle at Superstore, Sobeys; Italian shops	small shells or penne
+orgeat	3	cocktail shops; online	simple syrup + drops of almond extract
+orujo or vodka	2	liquor store	
+orzo	1		
+orzo or rice	1		
+ouzo	2	liquor store; wine aisle in some provinces	pinch of fennel or anise seed
+oyster crackers	1		
+oyster mushrooms	2	larger supermarkets; Asian grocers	cremini or shiitake
+oyster or cremini mushrooms	1		
+oyster or king oyster mushrooms	2	larger supermarkets; Asian grocers	cremini or shiitake
+oyster sauce	1		
+padrón peppers	3	farmers' markets, Costco in summer	shishito or small sweet green peppers
+palm or brown sugar	1		
+palm sugar	2	Asian grocers; Superstore int'l	brown sugar, same amount
+palm sugar or brown sugar	1		
+palm sugar or dark brown sugar	1		
+pambazo rolls	3	Latin bakeries	soft bolillo or sub rolls
+panang curry paste	2	Asian aisle at Superstore or Walmart; Asian grocers	red curry paste
+pancake batter	1		
+pancake syrup or maple syrup	1		
+pancetta	2	deli counter at Superstore, Sobeys; Costco	thick-cut bacon, blanched
+pancit canton	3	Filipino grocers; Asian aisles	chow mein or lo mein noodles
+pandan extract	3	Asian grocers in larger cities (frozen)	vanilla extract + pinch of sugar
+pandan leaf or vanilla extract	1		
+pandan leaves	3	Asian grocers in larger cities (frozen)	vanilla extract + pinch of sugar
+paneer	2	dairy at Superstore; Indian grocers; Costco	halloumi or firm tofu
+panela	3	Latin grocers in larger cities	dark brown sugar + dash molasses
+panettone	2	Christmas season at Superstore, Costco	brioche or challah
+panko bread crumbs	1		
+panko breadcrumbs	1		
+panko crumbs	1		
+papadums	2	Indian grocers; international aisle at Superstore	baked tortilla or pita chips
+papaya	2	larger supermarkets; Asian/Latin grocers	ripe mango
+papdi	3	Indian grocers in larger cities; online	crushed tostadas or tortilla chips
+papdi or flat puris	3	Indian grocers in larger cities; online	crushed tostadas or tortilla chips
+pappardelle	2	pasta aisle at Superstore, Sobeys; Costco	fettuccine
+paprika	1		
+parchment paper	1		
+parmesan	1		
+parmesan cheese	1		
+parmesan or kefalotyri	1		
+parmesan or pecorino romano	1		
+parmesan rind	2	save from Parmesan wedges; cheese counter	extra Parmesan, or skip
+parmigiano-reggiano	1		
+parsley	1		
+parsnips	1		
+part-skim mozzarella	1		
+passion fruit juice	2	Latin/Asian grocers; Costco, some Superstore	pineapple + orange juice
+passion fruit or kiwi	1		
+passion fruit pulp	3	Latin grocers (frozen); online	mango purée + lime juice
+passion fruit pulp with seeds	3	Latin grocers (frozen); online	mango purée + lime juice
+pasta sauce	1		
+pastel candy-coated chocolates	1		
+pastina	2	pasta aisle at Superstore, Sobeys	orzo or tiny stars
+pastitsio pasta	3	Greek grocers in larger cities	ziti or bucatini, broken
+pastry cream or nutella	1		
+pav bhaji masala	2	Indian grocers; international aisle at Superstore	garam masala + chili powder
+pav or soft dinner rolls	1		
+peach herbal tea bag	1		
+peach or nectarine	1		
+peach preserves	1		
+peaches	1		
+peaches or apricots	1		
+peameal bacon	1		
+peameal bacon or ham slices	1		
+peameal bacon slices	1		
+peameal or back bacon slices	1		
+peameal or canadian back bacon slices	1		
+peanut	1		
+peanut butter	1		
+peanut butter candy-coated pieces	1		
+peanut butter or cocoa	1		
+peanut butter or sunflower seed butter	1		
+peanut oil or ghee	1		
+peanut or vegetable oil	1		
+peanuts	1		
+peanuts or cashews	1		
+pear	1		
+pear juice	1		
+pearl barley	1		
+pearl millet flour	3	Indian grocers in larger cities; online	whole wheat flour
+pearl onions	1		
+pearl sugar	3	IKEA food market; online	crushed sugar cubes
+pearl sugar or sliced almonds	1		
+pears	1		
+peas	1		
+pecan halves	1		
+pecans	1		
+pecans or almonds	1		
+pecans or cashews	1		
+pecans or pumpkin seeds	1		
+pecans or walnuts	1		
+pecorino cheese	2	cheese counter at larger supermarkets; Costco	Parmesan
+pecorino romano	2	cheese counter at larger supermarkets; Costco	Parmesan
+pecorino romano or parmesan	1		
+penne	1		
+penne or farfalle	1		
+penne or other short pasta	1		
+pepitas	1		
+pepper	1		
+pepper jack cheese	1		
+pepper jelly	2	jelly aisle at Superstore; farmers' markets	apricot jam + chili flakes
+peppermint candies or candy canes	1		
+peppermint extract	1		
+pepperoncini	1		
+pepperoncini or giardiniera	1		
+pepperoni	1		
+pepperoni or capicola	1		
+pepperoni slices	1		
+perilla leaves	3	Korean grocers in larger cities	fresh basil + a little mint
+pernod	2	liquor store	pinch of fennel seed
+persian cucumbers	1		
+pesto	1		
+phyllo dough	2	freezer aisle at Superstore, Sobeys; Greek grocers	
+phyllo pastry	2	freezer aisle at Superstore, Sobeys; Greek grocers	
+phyllo pastry sheets	2	freezer aisle at Superstore, Sobeys; Greek grocers	
+picanha	3	Brazilian butchers; some Costco as rump cap	thick top sirloin with fat cap
+pickerel fillets	2	fish counters in Ontario, Prairies; frozen	cod or haddock fillets
+pickle brine or lemon juice	1		
+pickle juice	1		
+pickle slices	1		
+pickled banana pepper rings	1		
+pickled beets	1		
+pickled carrot and daikon	2	Asian grocers; or quick-pickle yourself	carrot + radish in vinegar, sugar
+pickled carrots or quick pickles	1		
+pickled ginger	2	Asian aisle at Superstore or Walmart; Asian grocers	fresh ginger in rice vinegar + sugar
+pickled guindilla peppers	3	Spanish shops; online	pepperoncini or banana pepper rings
+pickled hot cherry peppers	1		
+pickled hot pepper rings	1		
+pickled jalapeño	1		
+pickled jalapeño slices	1		
+pickled jalapeños	1		
+pickled mustard greens	2	Asian grocers	rinsed sauerkraut
+pickled onions	1		
+pickled red ginger	3	Japanese grocers; online	regular pickled ginger
+pickled red onion	1		
+pickled turnips or dill pickles	1		
+pickled turnips or pickles	1		
+pickled yellow radish	2	Korean/Asian grocers	dill pickle strips or fresh daikon
+pickles	1		
+pickling spice	1		
+pico de gallo	1		
+pie crust	1		
+pie crusts for a 9-inch double-crust pie	1		
+pie dough	1		
+pie dough for a deep-dish 9-inch crust	1		
+pie dough for a single 9-inch crust	1		
+pie dough for a single crust	1		
+pigeon peas	2	Latin/Caribbean grocers; Superstore int'l	chickpeas or black-eyed peas
+pigs in a blanket	1		
+piloncillo	2	Latin grocers; Mexican aisle at Superstore or Walmart	dark brown sugar + a little molasses
+pimento-stuffed green olives	1		
+pimentos	1		
+pimiento-stuffed green olives	1		
+pine nuts	2	nut aisle at Superstore; Bulk Barn; Costco	toasted sliced almonds or walnuts
+pine nuts or walnuts	1		
+pineapple	1		
+pineapple chunks	1		
+pineapple chunks in juice	1		
+pineapple chunks or crushed pineapple	1		
+pineapple chunks or peaches	1		
+pineapple juice	1		
+pineapple juice or water	1		
+pineapple rings	1		
+pineapple tidbits	1		
+pineapple tidbits in juice	1		
+pineapple wedges	1		
+pink grapefruit	1		
+pink grapefruit juice	1		
+pink or red food colouring	1		
+pink or red kidney beans	1		
+pinto beans	1		
+pinto beans in seasoned tomato sauce	1		
+piri-piri hot sauce	2	hot sauce aisle at Superstore; Portuguese shops	hot sauce + garlic + lemon juice
+pistachio cream or sweet pistachio spread	3	Italian/Middle Eastern shops; online	pistachio butter + icing sugar
+pistachio ice cream	1		
+pistachios	1		
+pistachios and almonds	1		
+pistachios or almonds	1		
+pistachios or walnuts	1		
+pita bread	1		
+pita bread or roti	1		
+pita bread rounds	1		
+pita breads	1		
+pita breads or a crusty loaf	1		
+pita chips or vegetable sticks	1		
+pita or crusty bread	1		
+pita or lebanese flatbread	1		
+pita pockets	1		
+pitas	1		
+pitted black olives	1		
+pitted dates	1		
+pitted green manzanilla olives	1		
+pitted green olives	1		
+pitted kalamata olives	1		
+pitted medjool dates	1		
+pitted prunes	1		
+pizza dough	1		
+pizza or marinara sauce	1		
+pizza sauce	1		
+pizza sauce or marinara	1		
+plain breadcrumbs	1		
+plain dry breadcrumbs	1		
+plain full-fat greek yogurt	1		
+plain full-fat yogurt	1		
+plain greek yogurt	1		
+plain kefir or buttermilk	1		
+plain or vanilla greek yogurt	1		
+plain or vanilla yogurt	1		
+plain popped popcorn	1		
+plain potato chips	1		
+plain tea biscuits	1		
+plain tea biscuits or digestive cookies	1		
+plain tomato sauce	1		
+plain unsweetened plant-based yogurt	1		
+plain whole milk yogurt	1		
+plain whole-milk greek yogurt	1		
+plain whole-milk yogurt	1		
+plain yogurt	1		
+plain yogurt and butter	1		
+plain yogurt or sour cream	1		
+plant-based breakfast sausage patties	1		
+plum	1		
+plums	1		
+poblano pepper	2	larger Superstore produce; Latin grocers	green bell pepper + a little jalapeño
+poblano peppers	2	larger Superstore produce; Latin grocers	green bell pepper + a little jalapeño
+pomegranate juice	1		
+pomegranate molasses	2	Middle Eastern aisle; Superstore int'l aisle	lemon juice + brown sugar
+pomegranate seeds	1		
+popcorn	1		
+popcorn kernels	1		
+popiah or spring roll wrappers	2	freezer at Asian grocers; Superstore	rice paper or thin flour tortillas
+popped popcorn	1		
+poppy seeds	1		
+poppy seeds or black sesame seeds	1		
+pork back ribs	1		
+pork belly	2	meat counter at larger supermarkets; Costco; Asian grocers	thick-cut bacon, blanched
+pork belly or bacon	1		
+pork belly or shoulder	1		
+pork breakfast sausage links	1		
+pork breakfast sausage meat	1		
+pork breakfast sausage patties	1		
+pork fat or fatty pork belly	2	butcher counter; Asian grocers	fatty ground pork + a little lard
+pork floss	2	Asian grocers	finely crumbled crisp bacon
+pork liver pâté	1		
+pork loin	1		
+pork loin or tenderloin	1		
+pork or chicken bouillon cube	1		
+pork rinds	2	snack aisle at Superstore, Walmart; Latin grocers	crushed cornflakes
+pork sausage meat	1		
+pork sausages	1		
+pork shoulder	1		
+pork shoulder or belly	1		
+pork shoulder or loin	1		
+pork shoulder or pork belly	1		
+pork shoulder or tenderloin	1		
+pork skin	3	butchers; Latin or Asian grocers	ready-made pork rinds
+pork spare ribs	1		
+pork tenderloin	1		
+pork tenderloin or shoulder	1		
+portobello mushroom caps	1		
+portuguese rolls or crusty soft rolls	1		
+portuguese sausage	3	Portuguese shops and butchers	chorizo or smoked kielbasa
+potato	1		
+potato buns	1		
+potato chips	1		
+potato chips or gluten-free crackers	1		
+potato gnocchi	1		
+potato starch	2	Asian aisle; Bulk Barn; kosher aisle	cornstarch, same amount
+potato starch or cornstarch	1		
+potato starch or flour	1		
+potatoes	1		
+poultry seasoning	1		
+pound cake	1		
+pound cake or sponge cake	1		
+powdered milk	1		
+pre-cooked white corn arepas	3	Latin grocers in larger cities (frozen)	small thick corn tortillas, toasted
+pre-cooked white cornmeal	3	Latin grocers in larger cities; online	masa harina (a bit more water)
+precooked cornmeal	3	Latin grocers in larger cities; online	masa harina (a bit more water)
+precooked white corn flour	3	Latin grocers in larger cities; online	masa harina (a bit more water)
+prepared horseradish	1		
+prepared mincemeat	2	Christmas season at Superstore; British aisle	chopped raisins, apple, spice
+preserved lemon	3	Middle Eastern grocers; online	zest of 1 lemon + pinch salt
+preserved mustard greens or chopped olives	1		
+preserved mustard stem	3	Chinese grocers in larger cities; online	chopped dill pickle
+pretzel rods	1		
+pretzel twists	1		
+pretzels	1		
+processed cheese slices	1		
+processed cheese slices or cheddar slices	1		
+prosciutto	1		
+prosciutto slices	1		
+protein powder	1		
+provolone	1		
+provolone cheese	1		
+provolone cheese slices	1		
+provolone or mozzarella slices	1		
+provolone slices	1		
+puff pastry	1		
+puff pastry sheet	1		
+puff pastry sheets	1		
+puffed rice	2	Bulk Barn; Indian grocers; cereal aisle	plain puffed rice cereal
+puffed wheat cereal	2	cereal aisle at Superstore; Bulk Barn	puffed rice cereal
+pul biber or mild red pepper flakes	1		
+pulled pork or smoked meat	1		
+pumpkin pie spice	1		
+pumpkin puree	1		
+pumpkin purée	1		
+pumpkin seeds	1		
+pumpkin seeds or chopped nuts	1		
+pure almond extract	1		
+pure maple syrup	1		
+pure pumpkin purée	1		
+purple grape juice	1		
+quail eggs	3	Asian grocers in larger cities; Costco	hard-boiled hen egg, halved
+quark	3	European delis; some Sobeys, Superstore	drained ricotta or Greek yogurt
+queso blanco or halloumi	1		
+queso dip	1		
+queso dip or shredded cheese	1		
+queso fresco	2	Latin aisle at Superstore; Latin grocers	feta, rinsed
+queso fresco or farmer's cheese	2	Latin aisle at Superstore; Sobeys	feta or fresh ricotta
+queso fresco or feta	1		
+queso fresco or monterey jack	1		
+queso fresco or mozzarella	1		
+quick oats	1		
+quick or old-fashioned rolled oats	1		
+quick-cooking grits	2	Walmart or Superstore cereal aisle; Bulk Barn	coarse cornmeal or polenta
+quick-cooking oats	1		
+quick-cooking polenta	2	pasta/rice aisle at Superstore	medium cornmeal (cook longer)
+quick-cooking rolled oats	1		
+quince	3	fall only; Middle Eastern/Greek grocers	firm pears (shorter cook)
+quinoa	1		
+quinoa or rice	1		
+racks of lamb	2	meat counter at larger supermarkets; Costco	
+raclette cheese	2	cheese counter; Costco; Sobeys in winter	gruyère or Swiss
+radishes	1		
+rainbow nonpareil sprinkles	1		
+rainbow sprinkles	1		
+rainbow trout fillets	2	fish counter; frozen at Costco, Superstore	arctic char or salmon fillets
+raisins	1		
+raisins or currants	1		
+raisins or dairy-free chocolate chips	1		
+raisins or dried cranberries	1		
+raisins or mixed dried fruit	1		
+raisins or pecans	1		
+rakija or brandy	2	liquor store	
+ramen noodles	1		
+ranch dressing	1		
+ranch dressing mix	1		
+ranch or blue cheese dressing	1		
+ranch or marinara	1		
+ranch seasoning	1		
+ranch seasoning mix	1		
+rapini	2	Superstore, Sobeys produce; Italian/Asian grocers	broccolini or broccoli
+rare roast beef	1		
+raspberries	1		
+raspberries or shortbread	1		
+raspberry jam	1		
+raspberry liqueur	2	liquor store; wine aisle in some provinces	mashed raspberries + a little sugar
+raspberry or apricot jam	1		
+raspberry or cherry jam	1		
+raspberry or strawberry jam	1		
+raw almonds	1		
+raw beet	1		
+raw cashews	1		
+raw italian sausage meat	1		
+raw nuts	1		
+raw oysters in the shell	3	fish counters in larger cities; Costco	large mussels or clams on the half shell
+raw peanuts	2	Bulk Barn; Asian/Indian grocers	unsalted roasted peanuts
+raw peanuts in the shell	3	fall produce; Asian/Latin grocers	shelled raw peanuts, boiled 2-3 h
+raw pepitas	1		
+raw pork breakfast sausage links	1		
+raw pumpkin seeds	1		
+raw pumpkin seeds from 1 pumpkin	1		
+raw pumpkin seeds or sunflower seeds	1		
+raw sesame seeds	1		
+raw shelled peanuts	2	Bulk Barn; Asian/Indian grocers	unsalted roasted peanuts
+raw shelled pistachios	2	Bulk Barn; Costco	unsalted roasted pistachios
+raw shelled pumpkin seeds	1		
+raw shelled sunflower seeds	1		
+raw shrimp	1		
+raw small shrimp	1		
+raw sunflower seeds	1		
+raw unsalted mixed nuts	1		
+raw unsalted peanuts	2	Bulk Barn; Asian/Indian grocers	unsalted roasted peanuts
+raw unsalted sunflower seed kernels	1		
+raw veggie sticks	1		
+raw white rice	1		
+raw white sesame seeds	1		
+raw whole almonds	1		
+ready-made cannoli shells	2	Italian bakeries; Costco, Superstore seasonally	pizzelle or waffle cone pieces
+ready-made pani puri shells	3	Indian grocers in larger cities; online	crushed tostadas or tortilla chips
+ready-made puri shells	3	Indian grocers in larger cities; online	crushed tostadas or tortilla chips
+red and green food colouring	1		
+red and yellow bell peppers	1		
+red apple	1		
+red bell pepper	1		
+red bell peppers	1		
+red bird's eye chili	2	Asian grocers; some Superstore produce sections	red jalapeño or cayenne chili
+red bird's eye chilies	2	Asian grocers; some Superstore produce sections	red jalapeño or cayenne chili
+red cabbage	1		
+red chile	1		
+red chili	1		
+red chili flakes	1		
+red chili or pepper flakes	1		
+red chili powder	1		
+red chili powder or cayenne	1		
+red chilies	1		
+red curry paste	1		
+red enchilada sauce	1		
+red food coloring	1		
+red food colouring	1		
+red fresno chilies	2	larger Superstore, Sobeys produce	red jalapeño
+red gel food colouring	2	baking aisle at Walmart; Bulk Barn	liquid red colouring (use more)
+red glace cherries	2	Bulk Barn; baking aisle at Christmas	maraschino cherries, patted dry
+red grapes	1		
+red grapes or golden raisins	1		
+red kidney beans	1		
+red lentils	1		
+red onion	1		
+red onions	1		
+red or green chili	1		
+red or pink gel food colouring	1		
+red or sweet onion	1		
+red or yukon gold potatoes	1		
+red pepper flakes	1		
+red pepper flakes or black pepper	1		
+red pepper paste	3	Turkish/Middle Eastern grocers; online	tomato paste + paprika + chili flakes
+red pepper paste or paprika	1		
+red potatoes	1		
+red thai chili	2	Asian grocers; some Superstore produce sections	red jalapeño or cayenne chili
+red wine	2	liquor store; wine aisle in some provinces	
+red wine vinegar	1		
+reduced-sodium soy sauce	1		
+refined coconut oil	1		
+refined coconut oil or vegetable oil	1		
+refried beans	1		
+refried black beans	2	Latin grocers; Mexican aisle at Superstore or Walmart	refried beans or mashed black beans
+refrigerated biscuit dough	1		
+refrigerated cheese tortellini	1		
+refrigerated crescent dough	1		
+refrigerated crescent dough or puff pastry	1		
+refrigerated crescent dough sheet	1		
+refrigerated crescent or pizza dough	1		
+refrigerated crescent roll dough	1		
+refrigerated large buttermilk biscuit dough	1		
+refrigerated pie crusts	1		
+refrigerated pie dough rounds	1		
+refrigerated pizza dough	1		
+refrigerated pizza or crescent dough	1		
+regular grits	2	Walmart or Superstore cereal aisle; Bulk Barn	coarse cornmeal or polenta
+regular ground beef	1		
+reusable freezer pouches or popsicle bags	2	kitchen aisle; online (Amazon.ca)	zip bags with a corner snipped
+rhubarb	2	fresh in spring; frozen at Superstore	frozen rhubarb
+rhubarb stalks	2	fresh in spring; frozen at Superstore	frozen rhubarb
+ribeye or sirloin steak	1		
+ribeye steak	1		
+ribeye steaks	1		
+rice cereal	1		
+rice cereal squares	1		
+rice crackers	1		
+rice flour	2	baking or Asian aisle at Superstore; Bulk Barn	cornstarch for batters
+rice flour or all-purpose flour	1		
+rice noodles	1		
+rice noodles or lo mein	1		
+rice noodles or spaghetti	1		
+rice or corn square cereal	1		
+rice paper wrappers	2	Asian aisle at Superstore or Walmart; Asian grocers	lettuce leaves for wraps
+rice syrup or corn syrup	1		
+rice vermicelli	1		
+rice vermicelli or jasmine rice	1		
+rice vinegar	1		
+rice wine	2	Asian aisle at Superstore or Walmart; Asian grocers	dry sherry or rice vinegar + sugar
+rice wine or mirin	2	Asian aisle at Superstore or Walmart; Asian grocers	dry sherry or rice vinegar + sugar
+riced cauliflower	1		
+ricotta	1		
+ricotta cheese	1		
+ricotta or greek yogurt	1		
+ricotta salata cheese	3	Italian delis; Costco; big cheese counters	feta or mild pecorino
+ricotta salata or pecorino romano	2	cheese counter at larger supermarkets; Costco	Parmesan
+ridged potato chips	1		
+rigatoni	1		
+ripe avocado	1		
+ripe avocados	1		
+ripe banana	1		
+ripe bananas	1		
+ripe but firm bananas	1		
+ripe but firm pears	1		
+ripe camembert	1		
+ripe guavas	3	Latin/Asian grocers; canned nectar at Superstore	canned guava nectar
+ripe kimchi	2	refrigerated aisle at Superstore; Asian grocers; Costco	
+ripe mango	1		
+ripe mango flesh	1		
+ripe mango or 1 1/2 cups frozen mango	1		
+ripe mango or banana	1		
+ripe mangoes	1		
+ripe mangoes or 2 cups frozen mango	1		
+ripe peaches	1		
+ripe pear	1		
+ripe pears	1		
+ripe pears or poached pears	1		
+ripe pineapple	1		
+ripe plantains	2	larger Superstore, Walmart produce; Latin grocers	very ripe bananas
+ripe plums	1		
+ripe tomato	1		
+ripe tomatoes	1		
+ripe yellow peaches	1		
+roast pork	1		
+roast turkey	1		
+roasted almonds or peanuts	1		
+roasted barley tea grains	3	Korean grocers in larger cities; online	pearl barley toasted in dry pan
+roasted buckwheat groats	2	kosher/int'l aisle; Bulk Barn	buckwheat groats toasted in a pan
+roasted cashews	1		
+roasted chana dal or peanuts	1		
+roasted cumin powder	2	Indian grocers; or toast ground cumin	ground cumin, dry-toasted 30 sec
+roasted garlic and pepper seasoning	1		
+roasted ground cumin	2	Indian grocers; or toast ground cumin	ground cumin, dry-toasted 30 sec
+roasted nori sheet	2	Asian aisle at Superstore or Walmart; Asian grocers	
+roasted peanuts	1		
+roasted piquillo peppers	3	Spanish jars at Costco; delis; online	jarred roasted red peppers
+roasted red pepper	1		
+roasted red pepper salsa	2	salsa aisle at Superstore	salsa + chopped jarred red pepper
+roasted red pepper strips	1		
+roasted red peppers	1		
+roasted red peppers from a jar	1		
+roasted salted almonds	1		
+roasted salted cashews	1		
+roasted salted peanuts	1		
+roasted salted pistachios	1		
+roasted salted pumpkin seeds	1		
+roasted seaweed sheet	2	Asian aisle at Superstore or Walmart; Asian grocers; snack aisle	
+roasted seaweed snack sheets	2	Asian aisle at Superstore or Walmart; Asian grocers; snack aisle	
+roasted soybean powder	3	Korean/Japanese grocers; online	finely ground roasted peanuts
+roasted split chickpeas	2	Indian grocers	roasted unsalted peanuts
+roasted unsalted cashews	1		
+roasted unsalted peanuts	1		
+rock sugar	2	Chinese grocers; Asian aisle	white sugar (a bit less)
+rock sugar or sugar	1		
+rock sugar or white sugar	1		
+rolled oats	1		
+roma tomato	1		
+roma tomatoes	1		
+romaine hearts	1		
+romaine leaves	1		
+romaine lettuce	1		
+romaine lettuce leaves	1		
+rooibos tea bags	2	tea aisle at Superstore; health food stores	any herbal or black tea
+root beer	1		
+rose water	2	international aisle; Middle Eastern/Indian grocers	a few drops of vanilla (flavour differs)
+rosemary sprigs	1		
+rotini	1		
+rotini or penne	1		
+rotini pasta	1		
+round crackers	1		
+round dumpling wrappers	2	refrigerated or freezer at Asian grocers; big Superstores	square wonton wrappers, trimmed round
+round italian loaf	1		
+round sourdough loaf	1		
+round wonton or dumpling wrappers	2	refrigerated or freezer at Asian grocers; big Superstores	square wonton wrappers, trimmed round
+rum	1		
+rum extract	2	Bulk Barn; baking aisle at Superstore or Walmart	vanilla extract
+rum or brandy	1		
+rum or marsala	1		
+runny honey	1		
+russet or yukon gold potatoes	1		
+russet potato	1		
+russet potatoes	1		
+russet potatoes or frozen fries	1		
+rustic italian bread	1		
+rutabaga	1		
+rye bread or soft pretzels	1		
+rye bread slices	1		
+rye flour	2	Bulk Barn; baking aisle at Superstore or Walmart	whole wheat flour
+saba bananas	3	Filipino/Asian grocers in larger cities	ripe plantains or firm regular bananas
+sabudana	3	Indian grocers in larger cities; online (Amazon.ca)	large pearl tapioca, soaked (Bulk Barn)
+safflower or turmeric	1		
+saffron	2	spice aisle (small jars); Bulk Barn; Costco	pinch of turmeric for colour
+saffron strands	2	spice aisle (small jars); Bulk Barn; Costco	pinch of turmeric for colour
+saffron threads	2	spice aisle (small jars); Bulk Barn; Costco	pinch of turmeric for colour
+sake	2	liquor stores; Asian grocers	dry sherry or dry white wine
+salami	1		
+salmon fillet	1		
+salmon fillets	1		
+salmon side	1		
+salsa	1		
+salsa and sour cream	1		
+salsa or pico de gallo	1		
+salsa or sour cream	1		
+salsa roja	1		
+salsa roja or salsa verde	1		
+salsa verde	1		
+salt	1		
+salt and black pepper	1		
+salt and pepper	1		
+salt and white pepper	1		
+salt cod	2	fish counter or freezer; Atlantic stores; Portuguese grocers	fresh cod, salted lightly
+salt cod or cooked fresh cod	1		
+salt for the dough	1		
+salt for the filling	1		
+salt pork	2	meat counter at Superstore; Atlantic stores	unsmoked bacon or fatty pork belly
+salted boondi	3	Indian grocers in larger cities; online (Amazon.ca)	crushed salted potato sticks
+salted butter	1		
+salted peanuts	1		
+salted pretzels	1		
+salted pumpkin seeds	1		
+salted roasted mixed nuts	1		
+salted roasted peanuts	1		
+saltine crackers	1		
+sambal oelek	2	international aisle at Superstore or Walmart; Asian grocers	chili flakes + a little vinegar
+sambar powder	2	Indian grocers; international aisle at Superstore	curry powder + a pinch of chili powder
+samosa pastry sheets	3	Indian grocers' freezer; online (Amazon.ca)	spring roll wrappers cut into strips
+sandwich bread	1		
+sandwich bread slices	1		
+sardines in olive oil	1		
+saskatoon berries	3	Prairie farmers' markets; frozen in western stores	blueberries, fresh or frozen
+saskatoon berry or strawberry jam	1		
+sauerkraut	1		
+sautéed mushrooms	1		
+sazón seasoning	2	Latin aisle at Superstore or Walmart	cumin, garlic powder, paprika, pinch turmeric
+sazón seasoning with annatto	2	Latin aisle at Superstore or Walmart	cumin, garlic powder, paprika, pinch turmeric
+scallions	1		
+scallops	1		
+scotch	1		
+scotch bonnet or habanero pepper	2	produce at larger Superstores; Caribbean grocers	habanero or another hot chili
+scotch bonnet or other hot pepper	1		
+scotch bonnet pepper	2	produce at larger Superstores; Caribbean grocers	habanero or another hot chili
+scottish oatmeal	2	Bulk Barn; baking aisle at Superstore or Walmart	steel-cut oats, pulsed in a blender
+sea bass fillets	2	fish counter or freezer at larger Superstores; Costco	halibut or cod
+sea salt	1		
+sea scallops	1		
+seafood or chicken stock	1		
+seafood or fish stock	2	broth aisle at Superstore; fish counter	chicken broth + bottled clam juice
+seafood seasoning	1		
+seafood stock	2	broth aisle at Superstore; fish counter	chicken broth + bottled clam juice
+seasoned bread crumbs	1		
+seasoned breadcrumbs	1		
+seasoned dry breadcrumbs	1		
+seasoned inari tofu pouches	3	Japanese/Asian grocers in larger cities; online	fried tofu simmered in soy sauce + sugar
+seasoned salt	1		
+seasoned seaweed flakes	2	international aisle at Superstore or Walmart; Asian grocers	toasted sesame seeds + crumbled nori
+seasoning cube	1		
+seasoning salt	1		
+seaweed salad or nori strips	2	sushi aisle at Superstore; Asian grocers	toasted sesame seeds
+seaweed sheets	2	sushi aisle at Superstore or Walmart; Asian grocers	
+seedless grapes	1		
+seedless raisins	1		
+seedless raspberry jam	1		
+seedless red grapes	1		
+seedless strawberry jam	1		
+seedless tamarind block	2	Asian grocers; international aisle at larger Superstores	lime juice + a little brown sugar
+seedless watermelon	1		
+seitan	2	refrigerated vegan section; health food stores	firm tofu or mushrooms
+self-raising flour	2	Bulk Barn; baking aisle at Superstore or Walmart	per cup: 1 cup flour + 1½ tsp baking powder
+self-rising flour	2	Bulk Barn; baking aisle at Superstore or Walmart	per cup: 1 cup flour + 1½ tsp baking powder
+seltzer or club soda	1		
+seltzer or soda water	1		
+semi-sweet baking chocolate	1		
+semi-sweet chocolate	1		
+semi-sweet chocolate chips	1		
+semi-sweet chocolate chunks	1		
+semi-sweet or bittersweet chocolate	1		
+semi-sweet or dark chocolate	1		
+semi-sweet or milk chocolate bars	1		
+semi-sweet or white chocolate	1		
+semolina	2	Bulk Barn; baking aisle at Superstore or Walmart; Italian grocers	cream of wheat or fine cornmeal
+semolina flour	2	Bulk Barn; baking aisle at Superstore or Walmart	all-purpose flour
+serrano chiles	2	produce at larger Superstores; Latin grocers	jalapeño (milder)
+serrano ham	2	deli counter at Costco or larger grocers	prosciutto
+serrano ham slices	2	deli counter at Costco or larger grocers	prosciutto
+serrano or cooked ham	1		
+serrano or jalapeño peppers	1		
+serrano pepper	2	produce at larger Superstores; Latin grocers	jalapeño (milder)
+serrano peppers	2	produce at larger Superstores; Latin grocers	jalapeño (milder)
+sesame oil	1		
+sesame or poppy seeds	1		
+sesame seed buns	1		
+sesame seed hamburger buns	1		
+sesame seeds	1		
+sesame seeds or cracked black pepper	1		
+sesame seeds or everything bagel seasoning	1		
+sev	3	Indian grocers in larger cities; online (Amazon.ca)	crushed salted potato sticks
+seven-layer dip	1		
+seven-spice blend	2	Middle Eastern grocers; spice aisle at larger Superstores	allspice + a pinch of cinnamon
+seven-spice or allspice and cinnamon	1		
+shallot	1		
+shallot or onion	1		
+shallot or red onion	1		
+shallots	1		
+shaoxing wine	2	Asian grocers; international aisle at larger Superstores	dry sherry
+shaoxing wine or dry sherry	1		
+sharp cheddar	1		
+sharp cheddar cheese	1		
+shawarma spice blend	2	Middle Eastern grocers; spice aisle at larger Superstores	cumin, paprika, cinnamon, turmeric, garlic powder
+shelf-stable potato gnocchi	1		
+shelled pistachios	1		
+shelled unsalted pistachios	1		
+sherry or red wine vinegar	1		
+sherry vinegar	2	vinegar aisle at larger Superstores	red wine vinegar + pinch of sugar
+sherry vinegar or red wine vinegar	1		
+shichimi togarashi	2	international aisle at Superstore or Walmart; Asian grocers	chili flakes + sesame seeds
+shichimi togarashi or chili flakes	1		
+shiitake mushrooms	1		
+shirataki noodles	2	refrigerated health aisle at Superstore; Asian grocers	thin rice noodles
+shiratamako	3	Japanese grocers in larger cities; online	glutinous rice flour (Asian grocers)
+shishito peppers	2	produce at Superstore or Costco in season; Asian grocers	mild small green peppers
+shiso leaves	3	Japanese/Korean grocers in larger cities	fresh basil + a little mint
+short skewers	1		
+short wooden skewers	1		
+short-grain rice	1		
+short-grain sticky rice	2	Asian grocers; international aisle at larger Superstores	sushi rice (less sticky)
+short-grain white rice	1		
+shortbread cookie crumbs	1		
+shortbread or lady fingers	1		
+shortening	1		
+shortening or butter	1		
+shredded cabbage	1		
+shredded cheddar	1		
+shredded coconut	1		
+shredded iceberg lettuce	1		
+shredded lettuce	1		
+shredded mozzarella	1		
+shredded mozzarella or gruyère	1		
+shredded mozzarella or italian cheese blend	1		
+shredded unsweetened coconut	1		
+shreddies or wheat squares cereal	1		
+shrimp	1		
+shrimp paste	2	Asian grocers; international aisle at larger Superstores	fish sauce + a little miso
+shucked raw oysters	2	fish counter at larger grocers; jarred oysters	chunks of firm white fish or shrimp
+sichuan pepper	2	Asian grocers; Bulk Barn; larger Superstores	black pepper + lemon zest
+sichuan peppercorns	2	Asian grocers; Bulk Barn; larger Superstores	black pepper + lemon zest
+silken tofu	2	tofu section at Superstore; Asian grocers	soft regular tofu
+single-serve bags of corn chips	1		
+sirloin or ribeye steak	1		
+sirloin or strip loin steak	1		
+sirloin or striploin steak	1		
+sirloin or striploin steaks	1		
+sirloin steak	1		
+skim milk powder	1		
+skin-off pork belly	2	meat counter at Superstore or Costco; Asian grocers	fresh side pork or thick unsmoked bacon
+skin-on pork belly	2	Asian grocers; butcher counters	skin-off pork belly
+skinless cod fillets	1		
+skinless haddock or cod fillet	1		
+skinless salmon fillet	1		
+skinless salmon fillets	1		
+skirt steak	2	butcher counter; Costco	flank steak
+sliced almonds	1		
+sliced black forest ham or cooked canadian back bacon	1		
+sliced black olives	1		
+sliced cooked ham	1		
+sliced deli ham	1		
+sliced deli turkey	1		
+sliced deli turkey or ham	1		
+sliced green olives with pimientos	1		
+sliced ham	1		
+sliced pistachios or almonds	1		
+sliced roast turkey	1		
+sliced white american-style cheese slices	1		
+sliced white sandwich bread	1		
+slider buns	1		
+slider-size sweet dinner rolls	1		
+slivered almonds	1		
+small apples	1		
+small baguettes or banh mi rolls	1		
+small banana	1		
+small cookies or granola bites	1		
+small corn tortillas	1		
+small cucumber	1		
+small dill pickle	1		
+small dried red chilies	2	international aisle; Bulk Barn; Latin grocers	chili flakes, ½ tsp per chili
+small eggplants	1		
+small flour or corn tortillas	1		
+small flour tortillas	1		
+small flour tortillas or frozen paratha	1		
+small flour tortillas or mandarin pancakes	1		
+small flour tortillas or tostada shells	1		
+small green bell pepper	1		
+small green cabbage	1		
+small new potatoes	1		
+small onion	1		
+small pasta	1		
+small pearl tapioca	2	Bulk Barn; baking aisle at Superstore or Walmart	
+small plums	1		
+small pretzel twists	1		
+small red bell pepper	1		
+small red or yellow onion	1		
+small romaine or butter lettuce leaves	1		
+small russet potatoes	1		
+small shells or macaroni	1		
+small shells or orecchiette	1		
+small shrimp	1		
+small square pretzels or mini twists	1		
+small sub rolls	1		
+small tapioca pearls	2	Bulk Barn; baking aisle at Superstore or Walmart	
+small white onion	1		
+small yellow bell pepper	1		
+small yellow onion	1		
+smoked fish or crayfish powder	3	African/Caribbean grocers in larger cities; online	fish sauce + a pinch of smoked paprika
+smoked gouda	1		
+smoked haddock or cod fillet	2	fish counter at larger grocers; frozen; Atlantic stores	fresh cod + pinch of smoked paprika
+smoked ham	1		
+smoked ham hocks	2	meat counter at Superstore; Portuguese grocers	smoked bacon or a ham bone
+smoked kielbasa	1		
+smoked mackerel fillets	2	deli or fish counter at larger grocers; Costco	smoked trout or hot-smoked salmon
+smoked mozzarella	2	cheese counter at larger grocers	mozzarella + pinch of smoked paprika
+smoked or sweet paprika	1		
+smoked paprika	1		
+smoked paprika and chili powder	1		
+smoked paprika or cinnamon sugar	1		
+smoked salmon	1		
+smoked salmon slices	1		
+smoked sausage	1		
+smoked sausage or kielbasa	1		
+smoked spanish paprika	1		
+smoked trout	2	deli or fish counter at larger grocers	smoked salmon
+smoked trout fillets	2	deli or fish counter at larger grocers	smoked salmon
+smoked turkey leg or ham hock	2	meat counter at Superstore or Walmart	smoked bacon or a ham bone
+smoked turkey slices	1		
+smoked whitefish	2	deli or fish counter at larger grocers	smoked trout or smoked salmon
+smooth almond butter	1		
+smooth apricot jam	1		
+smooth peanut butter	1		
+snap peas	1		
+snow peas	1		
+soba noodles	2	Asian aisle at Superstore; Asian grocers	whole wheat spaghetti
+soda water	1		
+sofrito	2	Latin freezer or aisle at Superstore	chopped onion, pepper, garlic, cilantro
+sofrito or recaito	2	Latin freezer or aisle at Superstore	chopped onion, pepper, garlic, cilantro
+soft butter	1		
+soft caramel candies	1		
+soft caramels	1		
+soft chocolate chip cookies	1		
+soft date paste	2	Middle Eastern grocers; Bulk Barn	pitted dates mashed with warm water
+soft dinner rolls	1		
+soft dried apricots	1		
+soft fresh cheese or fresh mozzarella	1		
+soft goat cheese	1		
+soft or medium tofu	1		
+soft pretzels or pretzel twists	1		
+soft rolls	1		
+soft sandwich bread	1		
+soft sandwich bread slices	1		
+soft white bread slices	1		
+soft white sandwich bread	1		
+sorghum flour	2	Bulk Barn; baking aisle at Superstore or Walmart	whole wheat flour (flavour differs)
+sour cherries	2	jarred or frozen at larger grocers; Costco	sweet cherries + squeeze of lemon
+sour cherries in syrup	2	jarred or frozen at larger grocers; Costco	sweet cherries + squeeze of lemon
+sour cream	1		
+sour cream or crème fraîche	1		
+sour cream or jam	1		
+sour cream or mexican crema	1		
+sour cream or plain greek yogurt	1		
+sour cream or plain yogurt	1		
+sour orange juice	3	Latin grocers in larger cities	2 parts orange juice + 1 part lime juice
+sourdough bread slices	1		
+sourdough discard	2	from your own starter; local bakeries	buttermilk + a pinch of baking soda
+sourdough or ciabatta	1		
+sourdough or pain de mie slices	1		
+sourdough or rustic bread	1		
+sourdough slices	1		
+soy sauce	1		
+soy sauce or seasoning sauce	1		
+soy sauce or tamari	1		
+soybean sprouts	2	Asian grocers; produce at larger Superstores	mung bean sprouts
+spaghetti	1		
+spaghetti or egg noodles	1		
+spaghetti or tonnarelli	1		
+spaghetti squash	1		
+spam	1		
+spanish paprika	1		
+sparkling apple juice	1		
+sparkling water	1		
+sparkling white grape juice	1		
+speculoos cookie butter or almond butter	1		
+speculoos cookie spread	2	peanut butter aisle at Superstore or Walmart; Costco	peanut butter + cinnamon + brown sugar
+speculoos cookies	2	cookie aisle at Superstore or Walmart; Costco	gingersnaps
+spicy fried snack mix or thick sev	2	Indian grocers; international aisle at Superstore	Bombay mix or crushed potato sticks
+spinach	1		
+split mung beans	2	Indian grocers; international aisle at Superstore; Bulk Barn	red lentils
+split yellow moong dal	2	Indian grocers; international aisle at Superstore; Bulk Barn	red lentils
+split-top hot dog buns	2	bakery at larger Superstores	regular hot dog buns, buttered and toasted
+split-top hot dog buns or brioche rolls	1		
+spring onion	1		
+spring onion greens	1		
+spring onions	1		
+spring roll or egg roll wrappers	2	freezer at Superstore; Asian grocers	wonton wrappers
+spring roll wrappers	2	freezer at Superstore; Asian grocers	wonton wrappers
+sprinkles	1		
+sprinkles or crushed nuts	1		
+sprinkles or flaky salt	1		
+sprouted moth beans or sprouted green mung beans	2	Indian grocers; or sprout your own mung beans	mung bean sprouts
+sprouted whole green moong beans	2	Indian grocers; or sprout your own mung beans	mung bean sprouts
+square cereal	1		
+square rice and corn cereal	1		
+square rice cereal	1		
+square spring roll wrappers	2	freezer at Superstore; Asian grocers	wonton wrappers
+squid rings	2	freezer at Superstore; fish counter	large shrimp, cooked briefly
+squid tubes	2	freezer at Superstore; fish counter	large shrimp, cooked briefly
+squid tubes and tentacles	2	freezer at Superstore; fish counter	large shrimp, cooked briefly
+sriracha	1		
+sriracha hot sauce	1		
+stale bread	1		
+stale crusty white bread	1		
+star anise	2	spice aisle at Superstore; Bulk Barn; Asian grocers	pinch of fennel seed + cinnamon
+starchy potatoes	1		
+steel-cut oats	1		
+stewing beef	1		
+stone-ground grits or polenta	2	pasta or baking aisle; Bulk Barn	coarse yellow cornmeal
+stone-ground mustard	1		
+store-bought or homemade meringue nests	2	bakery at larger grocers	crushed plain meringue cookies
+strawberries	1		
+strawberries and blueberries	1		
+strawberries and mint	1		
+strawberries or mango	1		
+strawberries or mixed berries	1		
+strawberry ice cream	1		
+strawberry jam	1		
+strawberry jelly powder	1		
+strawberry or grape jam	1		
+strawberry or raspberry jam	1		
+string cheese	1		
+striploin or sirloin grilling steaks	1		
+striploin steaks	1		
+strong brewed coffee	1		
+strong brewed coffee or espresso	1		
+strong brewed dark roast coffee	1		
+strong coffee	1		
+strong coffee or espresso	1		
+strong hot black tea	1		
+sub rolls	1		
+sucuk	3	Turkish/halal grocers in larger cities	spicy beef sausage or pepperoni
+sugar	1		
+sugar cane	3	Latin/Caribbean grocers in larger cities	brown sugar + a cinnamon stick
+sugar for syrup	1		
+sugar for the apricots	1		
+sugar for the brine	1		
+sugar for the rhubarb	1		
+sugar for the sauce	1		
+sugar for the soaking syrup	1		
+sugar or agave	1		
+sugar or coconut sugar	1		
+sugar or honey	1		
+sugar or maple syrup	1		
+sugar or simple syrup	1		
+sugar snap peas	1		
+sugar-free syrup	1		
+sultanas	1		
+sultanas or currants	1		
+sultanas or raisins	1		
+sumac	2	spice aisle at larger Superstores; Middle Eastern grocers	lemon zest + a little lemon juice
+sumac or smoked paprika	1		
+sun-dried tomato paste	2	Italian aisle at larger Superstores	tomato paste + pinch of sugar
+sun-dried tomatoes	1		
+sun-dried tomatoes in oil	1		
+sunflower oil	1		
+sunflower or grapeseed oil	1		
+sunflower or vegetable oil	1		
+sunflower seed butter	1		
+sunflower seeds	1		
+sunflower seeds or pine nuts	1		
+superfine sugar	2	baking aisle at Superstore or Walmart	granulated sugar whizzed in a blender
+sushi rice	1		
+sushi-grade salmon	2	frozen sushi-grade at Costco; fish counters; Asian grocers	
+sushi-grade salmon or tuna	2	frozen sushi-grade at Costco; fish counters; Asian grocers	
+sushi-grade tuna	3	Costco; fish shops in larger cities; online	sushi-grade salmon, or sear cooked tuna steak
+sushi-grade tuna loin	3	Costco; fish shops in larger cities; online	sushi-grade salmon, or sear cooked tuna steak
+sweet and sour or plum sauce	1		
+sweet apple cider or unfiltered apple juice	1		
+sweet apples	1		
+sweet baking chocolate	2	baking aisle at larger Superstores	semi-sweet chocolate + 1 tbsp sugar per oz
+sweet bean sauce or hoisin	1		
+sweet bell peppers	1		
+sweet cherries	1		
+sweet chili sauce	1		
+sweet corn kernels	1		
+sweet dinner rolls	1		
+sweet dinner rolls or hawaiian rolls	1		
+sweet gherkins	1		
+sweet glutinous rice flour	2	Asian grocers; international aisle at larger Superstores	rice flour (less chewy)
+sweet hungarian paprika	1		
+sweet onion	1		
+sweet onions	1		
+sweet paprika	1		
+sweet pickle or chutney	1		
+sweet pickle relish	1		
+sweet potato	1		
+sweet potato glass noodles	2	Asian grocers; international aisle at larger Superstores	mung bean vermicelli or thin rice noodles
+sweet potatoes	1		
+sweet red bean paste	2	Asian grocers; international aisle at larger Superstores	
+sweet relish	1		
+sweet rice flour	2	Asian grocers; international aisle at larger Superstores	rice flour (less chewy)
+sweet smoked paprika	1		
+sweet soy sauce	2	international aisle at Superstore or Walmart; Asian grocers	soy sauce + brown sugar, 1 tbsp each
+sweet spanish paprika	1		
+sweet tamarind chutney	2	Indian grocers; international aisle at Superstore	tamarind paste + brown sugar + water
+sweetened condensed milk	1		
+sweetened flake coconut	1		
+sweetened flaked coconut	1		
+sweetened jackfruit strips in syrup	3	Filipino/Asian grocers in larger cities	canned mango or peach slices
+sweetened red beans in syrup	3	Filipino/Asian grocers in larger cities	cooked kidney beans simmered with sugar
+sweetened red beans or red bean paste	2	Asian grocers; international aisle at larger Superstores	
+sweetened shredded coconut	1		
+swiss chard	1		
+swiss cheese	1		
+swiss cheese slices	1		
+swiss or cheddar slices	1		
+swiss-style or alpine cheese	1		
+swordfish steaks	2	fish counter or freezer at larger Superstores; Costco	halibut or tuna steaks
+szechuan peppercorns	2	Asian grocers; Bulk Barn; larger Superstores	black pepper + lemon zest
+table cream	1		
+taco seasoning	1		
+tahini	1		
+tahini or chinese sesame paste	1		
+takoyaki or okonomiyaki sauce	3	Japanese grocers in larger cities; online	tonkatsu sauce or Worcestershire + ketchup
+tamari	1		
+tamari or soy sauce	1		
+tamarind chutney	2	Indian grocers; international aisle at Superstore	tamarind paste + brown sugar + water
+tamarind or mint chutney	1		
+tamarind paste	2	Asian grocers; international aisle at larger Superstores	lime juice + a little brown sugar
+tamarind pods	2	Asian grocers; international aisle at larger Superstores	lime juice + a little brown sugar
+tamarind pulp	2	Asian grocers; international aisle at larger Superstores	lime juice + a little brown sugar
+tamarind soup base	3	Filipino grocers in larger cities; online	tamarind paste + lime juice + salt
+tandoori masala	2	Indian grocers; international aisle at Superstore	garam masala + paprika + cumin
+tangerines or mandarins	1		
+tapioca flour	2	Bulk Barn; baking aisle at Superstore or Walmart; Asian grocers	
+tapioca flour or rice flour	2	Bulk Barn; baking aisle at Superstore or Walmart; Asian grocers	
+tapioca starch	2	Bulk Barn; baking aisle at Superstore or Walmart; Asian grocers	
+tapioca starch or cornstarch	1		
+taro or small potatoes	1		
+taro root	2	produce at Asian/Caribbean grocers	sweet potato or parsnip
+tartar sauce	1		
+tartar sauce or remoulade	1		
+tejocotes or crab apples	3	Latin grocers in larger cities; crab apples in fall	small tart apples + a little lemon
+tempeh	2	refrigerated health aisle at Superstore; health stores	firm tofu
+tempura bits	3	Asian grocers in larger cities; online	toasted panko
+thai basil	2	Asian grocers; produce at larger Superstores	sweet basil + a little mint
+thai basil and cilantro	2	Asian grocers; produce at larger Superstores	sweet basil + a little mint
+thai basil leaves	2	Asian grocers; produce at larger Superstores	sweet basil + a little mint
+thai bird chili	2	produce at Asian grocers or larger Superstores	serrano or red chilies; or chili flakes
+thai bird chilies	2	produce at Asian grocers or larger Superstores	serrano or red chilies; or chili flakes
+thai bird's eye chilies	2	produce at Asian grocers or larger Superstores	serrano or red chilies; or chili flakes
+thai chili	2	produce at Asian grocers or larger Superstores	serrano or red chilies; or chili flakes
+thai chili sauce	1		
+thai chilies	2	produce at Asian grocers or larger Superstores	serrano or red chilies; or chili flakes
+thai green curry paste	1		
+thai holy basil or thai basil	2	Asian grocers; produce at larger Superstores	sweet basil + a little mint
+thai red chilies	2	produce at Asian grocers or larger Superstores	serrano or red chilies; or chili flakes
+thai red curry paste	1		
+thai sweet chili sauce	1		
+thai tea mix	2	Asian grocers; international aisle at larger Superstores	strong black tea + a little vanilla
+thai yellow curry paste	2	international aisle at Superstore or Walmart; Asian grocers	red curry paste + pinch of turmeric
+thai yellow or red curry paste	1		
+thick bread slices	1		
+thick brioche or challah slices	1		
+thick brioche slices	1		
+thick caramel sauce	1		
+thick cod loin fillets	1		
+thick day-old bread slices	1		
+thick greek yogurt	1		
+thick jam	1		
+thick pita breads with pockets	1		
+thick poha	3	Indian grocers in larger cities; online	rolled oats, lightly toasted (texture differs)
+thick porterhouse or t-bone steak	1		
+thick soft white bread slices	1		
+thick-cut bacon	1		
+thick-sliced deli ham	1		
+thick-sliced japanese milk bread or thick white bread	1		
+thick-sliced white bread	1		
+thick-sliced white bread or sourdough	1		
+thin asparagus spears	1		
+thin beef steaks	1		
+thin bone-in pork chops	1		
+thin boneless pork chops or pork cutlets	1		
+thin boneless pork loin chops	1		
+thin dried wheat noodles or soba	2	Asian aisle at Superstore; Asian grocers	angel hair pasta
+thin flatbread or large flour tortillas	1		
+thin green beans	1		
+thin pocket pitas	1		
+thin poha	3	Indian grocers in larger cities; online	rolled oats, lightly toasted (texture differs)
+thin rice noodles or instant noodles	2	international aisle at Superstore or Walmart	rice noodles of any thin type
+thin rice vermicelli	2	international aisle at Superstore or Walmart	rice noodles of any thin type
+thin rice vermicelli noodles	2	international aisle at Superstore or Walmart	rice noodles of any thin type
+thin sev	3	Indian grocers in larger cities; online (Amazon.ca)	crushed salted potato sticks
+thin wheat noodles	2	Asian aisle at Superstore; Asian grocers	angel hair pasta or ramen
+thinly sliced beef	2	Asian grocers' meat case; Superstore sometimes	partly frozen roast, sliced very thin
+thinly sliced pork loin	2	Asian grocers' meat case; Superstore sometimes	partly frozen roast, sliced very thin
+thousand island dressing	1		
+thyme honey or runny honey	1		
+tikka or tandoori paste	1		
+tilapia fillets	1		
+tilapia or cod fillets	1		
+toasted almonds	1		
+toasted black sesame seeds	2	Asian grocers; Bulk Barn; larger Superstores	toasted white sesame seeds
+toasted cashews	1		
+toasted cashews or almonds	1		
+toasted coconut flakes	1		
+toasted hazelnuts	1		
+toasted hazelnuts or walnuts	1		
+toasted pecans	1		
+toasted pine nuts	1		
+toasted sesame oil	1		
+toasted sesame seeds	1		
+toasted sesame seeds or mung beans	1		
+toasted sliced almonds	1		
+toasted slivered almonds or pine nuts	1		
+toasted white sesame seeds	1		
+toffee bits	1		
+tomatillos	2	Mexican aisle (canned) at Superstore; produce at larger stores	canned tomatillos, or green tomatoes + lime
+tomato	1		
+tomato bruschetta topping	1		
+tomato passata	1		
+tomato paste	1		
+tomato purée	1		
+tomato sauce	1		
+tomatoes	1		
+tonic water	1		
+tonkatsu sauce	2	international aisle at Superstore or Walmart; Asian grocers	Worcestershire + ketchup, 1:1
+toor dal	2	Indian grocers; international aisle at Superstore; Bulk Barn	yellow split peas or red lentils
+tortilla chips	1		
+tortilla chips or corn chip scoops	1		
+tortilla chips or tostada scoops	1		
+tortilla strips or chips	1		
+tostada shells	1		
+truffle oil	2	specialty aisle at larger Superstores	olive oil + extra parmesan
+truffle oil or truffle paste	2	specialty aisle at larger Superstores	olive oil + extra parmesan
+tuna	1		
+tuna in olive oil	1		
+tuna steaks	2	freezer or fish counter at Superstore; Costco	salmon steaks
+turbinado or coarse sugar	2	baking aisle at Superstore or Walmart	regular sugar (less crunch)
+turbinado sugar	2	baking aisle at Superstore or Walmart	regular sugar (less crunch)
+turkey breast	1		
+turkey or chicken broth	1		
+turkey pan drippings	1		
+turkey sausage	1		
+turkish red pepper paste	3	Turkish/Middle Eastern grocers in larger cities	tomato paste + paprika + pinch of chili flakes
+turmeric	1		
+turmeric powder	1		
+turnips	1		
+tzatziki	1		
+ube halaya	3	Filipino grocers in larger cities; online	mashed purple sweet potato + sugar
+ube or vanilla ice cream	1		
+udon or ramen noodles	1		
+unbaked 9-inch deep-dish pie crust	1		
+unbaked deep-dish pie shell	1		
+unbaked pie crust	1		
+uncooked jasmine rice	1		
+unfed sourdough starter discard	2	from your own starter; local bakeries	buttermilk + a pinch of baking soda
+unfiltered apple cider	1		
+unflavored gelatin	1		
+unflavoured gelatin	1		
+unflavoured gelatin powder	1		
+unflavoured powdered gelatin	1		
+unripe green mango	2	Asian or Latin grocers	tart green apple + squeeze of lime
+unsalted butter	1		
+unsalted chicken or beef stock	1		
+unsalted peanuts	1		
+unsalted pistachios	1		
+unsalted roasted peanuts	1		
+unseasoned meat tenderizer	1		
+unseasoned rice vinegar	1		
+unsweetened almond milk	1		
+unsweetened almond milk or water	1		
+unsweetened almond or coconut beverage	1		
+unsweetened almond or oat milk	1		
+unsweetened apple juice	1		
+unsweetened applesauce	1		
+unsweetened applesauce or apple butter	1		
+unsweetened chocolate	1		
+unsweetened cocoa powder	1		
+unsweetened cocoa powder or cinnamon	1		
+unsweetened coconut flakes	1		
+unsweetened coconut milk beverage	1		
+unsweetened cranberry juice	1		
+unsweetened dark cocoa powder	2	Bulk Barn; baking aisle at Superstore or Walmart	regular unsweetened cocoa
+unsweetened desiccated coconut	1		
+unsweetened dried coconut	1		
+unsweetened dutch-process cocoa powder	2	Bulk Barn; baking aisle at Superstore or Walmart	regular unsweetened cocoa
+unsweetened fine desiccated coconut	1		
+unsweetened flaked coconut	1		
+unsweetened grapefruit juice	1		
+unsweetened grated coconut	1		
+unsweetened large coconut flakes	1		
+unsweetened oat milk	1		
+unsweetened oat or almond milk	1		
+unsweetened pineapple juice	1		
+unsweetened plain vegan yogurt or applesauce	1		
+unsweetened plant milk	1		
+unsweetened pure cherry juice	2	juice aisle at larger Superstores; health stores	unsweetened cranberry juice
+unsweetened pure pomegranate juice	1		
+unsweetened pure red grape juice	1		
+unsweetened shaved coconut	1		
+unsweetened shredded coconut	1		
+unsweetened soy milk	1		
+unsweetened soy or almond milk	1		
+unsweetened soy or oat milk	1		
+unsweetened vanilla almond milk	1		
+urad dal	2	Indian grocers; international aisle at Superstore; Bulk Barn	yellow split peas (for tempering)
+vanilla bean	2	baking aisle at Superstore; Bulk Barn	1 tbsp vanilla extract per bean
+vanilla bean or 2 tsp extract	1		
+vanilla bean paste	2	baking aisle at Superstore or Walmart	vanilla extract, same amount
+vanilla bean paste or extract	1		
+vanilla bean paste or vanilla extract	1		
+vanilla beans	2	baking aisle at Superstore; Bulk Barn	1 tbsp vanilla extract per bean
+vanilla extract	1		
+vanilla extract for frosting	1		
+vanilla gelato or ice cream	1		
+vanilla greek yogurt	1		
+vanilla ice cream	1		
+vanilla ice cream or thick greek yogurt	1		
+vanilla or almond extract	1		
+vanilla or caramel syrup	2	coffee aisle at Superstore or Walmart	maple syrup + a drop of vanilla
+vanilla or chocolate protein powder	1		
+vanilla protein powder	1		
+vanilla syrup	2	coffee aisle at Superstore or Walmart	maple syrup + a drop of vanilla
+vanilla syrup or 2 tsp sugar + 1/2 tsp vanilla	1		
+vanilla wafer cookies	1		
+vanilla wafer crumbs	1		
+vanilla yogurt	1		
+veal cutlets	2	meat counter at Superstore; butcher	thin chicken or pork cutlets
+veal shanks	2	butcher counter; Costco; Italian grocers	beef or lamb shanks
+vegan burger buns	1		
+vegan butter	1		
+vegan butter or coconut oil	1		
+vegan cheese slices	2	dairy-free section at Superstore; health stores	
+vegan cream cheese	2	dairy-free section at Superstore; health stores	
+vegan mayonnaise	2	dairy-free or condiment aisle at Superstore; health stores	
+vegan mayonnaise or mayonnaise	1		
+vegan mozzarella shreds	2	dairy-free section at Superstore; health stores	
+vegan oyster sauce	3	Asian grocers in larger cities; online	soy sauce + a little hoisin
+vegan ranch dressing	2	dairy-free section at Superstore; health stores	vegan mayo + dill + lemon juice
+vegan sausages	2	freezer or fridge, plant-based section at Superstore	
+vegan shredded cheese	2	dairy-free section at Superstore; health stores	
+vegetable bouillon powder	1		
+vegetable broth	1		
+vegetable broth or water	1		
+vegetable oil	1		
+vegetable oil for brushing	1		
+vegetable oil for frying	1		
+vegetable oil for greasing	1		
+vegetable oil for greasing the pan	1		
+vegetable oil for shallow-frying	1		
+vegetable oil for the iron	1		
+vegetable oil for the pan	1		
+vegetable oil or beef drippings	1		
+vegetable oil or cooking spray	1		
+vegetable oil or ghee	1		
+vegetable oil or ghee for frying	1		
+vegetable oil or mustard oil	1		
+vegetable oil or nonstick cooking spray	1		
+vegetable oil spray	1		
+vegetable or chicken broth	1		
+vegetable or coconut oil	1		
+vegetable or mushroom broth	1		
+vegetable or mustard oil	1		
+vegetable or olive oil	1		
+vegetable or peanut oil	1		
+vegetable shortening	1		
+vegetable shortening or lard	1		
+vegetable stock	1		
+vegetable suet	3	British food aisle at larger stores; online	frozen grated butter or shortening
+vegetables and gluten-free crackers	1		
+vegetables or gluten-free crackers	1		
+vegetarian refried black beans	1		
+venison loin	3	specialty butchers; hunters; online	beef tenderloin or bison
+vermicelli	1		
+very fresh firm white fish	1		
+very ripe bananas	1		
+very ripe cherry tomatoes	1		
+very ripe hachiya persimmons	3	Superstore or Costco in late fall; Asian grocers	pumpkin purée or ripe fuyu persimmon
+very ripe plantains	2	produce at Superstore; Latin/Caribbean grocers	very ripe bananas
+very ripe tomatoes	1		
+vodka	1		
+wakame seaweed	2	Asian grocers; international aisle at larger Superstores	baby spinach or nori
+walleye fillets	2	fish counter in Ontario/Prairies; frozen	pickerel, perch or cod
+walnut halves	1		
+walnut pieces	1		
+walnuts	1		
+walnuts or almonds	1		
+walnuts or chocolate chips	1		
+walnuts or pecans	1		
+walnuts or pine nuts	1		
+walnuts or pistachios	1		
+warabiko or potato starch	2	baking aisle; Asian grocers; Bulk Barn	cornstarch
+warm milk	1		
+warm water	1		
+warm water for the dough	1		
+warm water for the filling	1		
+wasabi	1		
+water	1		
+water chestnuts	1		
+water for boiling	1		
+water for soaking	1		
+water for the bath	1		
+water for the dipping bath	1		
+water for the rice	1		
+water for the soda bath	1		
+water or broth	1		
+water or cold coffee	1		
+water or vegetable broth	1		
+water spinach	3	Asian grocers in larger cities	regular spinach, cooked briefly
+watercress	1		
+watercress or baby spinach	1		
+watercress or chives	1		
+watermelon	1		
+watermelon or peach	1		
+well-fermented napa cabbage kimchi	2	refrigerated at Superstore; Costco; Asian grocers	sauerkraut + a pinch of chili flakes
+wheat and barley nugget cereal	1		
+wheat beer	1		
+wheat berries	2	Bulk Barn; baking aisle at Superstore or Walmart	pearl barley or farro
+wheat bran	2	Bulk Barn; baking aisle at Superstore or Walmart	oat bran
+wheat germ	2	Bulk Barn; baking aisle at Superstore or Walmart; cereal aisle	ground flax or rolled oats
+wheat noodles	2	Asian aisle at Superstore	spaghetti or ramen
+wheat noodles or ramen	1		
+wheat starch	3	Asian grocers in larger cities; online	tapioca starch + cornstarch, 1:1
+wheat vermicelli	1		
+whipped cream	1		
+whipped cream or berries	1		
+whipped cream or chocolate shavings	1		
+whipped cream or marshmallows	1		
+whipped topping	1		
+whipping cream	1		
+whipping cream or milk	1		
+whisky	1		
+white american cheese	1		
+white and brown sandwich bread slices	1		
+white baking chips	1		
+white basmati rice	1		
+white beans	1		
+white bread	1		
+white bread dough	1		
+white bread slice	1		
+white bread slices	1		
+white button mushrooms	1		
+white cabbage	1		
+white cheddar	1		
+white cheddar cheese	1		
+white cheddar slices	1		
+white chocolate	1		
+white chocolate chips	1		
+white chocolate chunks	1		
+white chocolate or candy melts	1		
+white corn syrup	1		
+white fish fillets	1		
+white glutinous rice	2	Asian grocers; international aisle at larger Superstores	sushi rice
+white grape juice	1		
+white kidney beans	1		
+white kidney or navy beans	1		
+white miso	2	produce or Asian aisle at Superstore; Asian grocers	yellow miso, or a little extra salt
+white miso paste	2	produce or Asian aisle at Superstore; Asian grocers	yellow miso, or a little extra salt
+white mushrooms	1		
+white onion	1		
+white onions	1		
+white or black pepper	1		
+white or brown bread slices	1		
+white or cane vinegar	1		
+white or cremini mushrooms	1		
+white or milk bread slices	1		
+white or semi-sweet chocolate	1		
+white or yellow miso paste	2	produce or Asian aisle at Superstore; Asian grocers	yellow miso, or a little extra salt
+white pepper	1		
+white pepper or black pepper	1		
+white rice	1		
+white sandwich bread	1		
+white sandwich bread slices	1		
+white sesame seeds	1		
+white sugar	1		
+white urad dal	2	Indian grocers; international aisle at Superstore; Bulk Barn	yellow split peas (for tempering)
+white vinegar	1		
+white vinegar or lemon juice	1		
+white vinegar or pickle juice	1		
+white whole wheat flour	1		
+white wine vinegar	1		
+white yam	3	African/Caribbean grocers in larger cities	yukon gold or sweet potato
+whitefish fillets	1		
+whole allspice	1		
+whole almond	1		
+whole almonds	1		
+whole black urad dal	3	Indian grocers in larger cities; online (Amazon.ca)	black beans or brown lentils
+whole blanched almonds	1		
+whole chicken	1		
+whole clove	1		
+whole cloves	1		
+whole egg	1		
+whole grain baguette	1		
+whole grain bread slices	1		
+whole green mung beans	2	Indian grocers; international aisle at Superstore; Bulk Barn	green lentils
+whole milk	1		
+whole milk powder	2	Bulk Barn; baking aisle at Superstore or Walmart	skim milk powder
+whole peeled tomatoes	1		
+whole peppercorns	1		
+whole raw almonds	1		
+whole roasted red peppers	1		
+whole skinned urad dal	2	Indian grocers; international aisle at Superstore; Bulk Barn	yellow split peas (for tempering)
+whole snapper or firm white fish fillets	1		
+whole spices	1		
+whole tomatoes	1		
+whole turkey	1		
+whole wheat bread slices	1		
+whole wheat flour	1		
+whole wheat pastry flour	2	Bulk Barn; baking aisle at Superstore or Walmart	half whole wheat, half all-purpose flour
+whole wheat spaghetti	1		
+whole wheat tortillas	1		
+whole-berry cranberry sauce	1		
+whole-grain bread slices	1		
+whole-grain dijon mustard	1		
+whole-grain or creole mustard	1		
+whole-grain or sourdough bread slices	1		
+whole-grain sorghum	3	health food stores; Bulk Barn sometimes; online	pearl barley or farro
+whole-milk ricotta	1		
+whole-wheat bread slices	1		
+whole-wheat pitas	1		
+wide egg noodles	1		
+wide fresh rice noodles	2	refrigerated at Asian grocers	dried wide rice noodles
+wild blueberries	1		
+wild blueberry jam	1		
+wild rice	1		
+wild rice blend	1		
+winter squash	1		
+wonton crackers or crispy wonton strips	1		
+wonton wrappers	2	refrigerated produce section at Superstore; Asian grocers	
+wonton wrappers or fresh pasta sheets	2	refrigerated produce section at Superstore; Asian grocers	
+wooden skewers	1		
+worcestershire sauce	1		
+worcestershire sauce or salsa lizano	1		
+xanthan gum	2	Bulk Barn; baking aisle at Superstore or Walmart; gluten-free aisle	omit (looser texture)
+yakisoba or ramen noodles	1		
+yellow bell pepper	1		
+yellow bell peppers or sweet banana peppers	1		
+yellow cake mix	1		
+yellow chili paste	3	Latin grocers in larger cities; online	roasted orange pepper + pinch of cayenne
+yellow cornmeal	1		
+yellow food coloring	1		
+yellow gel food coloring	1		
+yellow lentils	2	Bulk Barn; baking aisle at Superstore or Walmart; Indian grocers	red lentils
+yellow moong dal	2	Indian grocers; international aisle at Superstore; Bulk Barn	red lentils
+yellow mustard	1		
+yellow onion	1		
+yellow onions	1		
+yellow or orange bell pepper	1		
+yellow or russet potatoes	1		
+yellow peaches	1		
+yellow potatoes	1		
+yellow soybean paste or miso	2	produce or Asian aisle at Superstore; Asian grocers	yellow miso, or a little extra salt
+yellow split pea flour	2	Bulk Barn; baking aisle at Superstore or Walmart; Indian grocers	chickpea flour
+yellow squash	1		
+yellow summer squash	1		
+yellow wax beans	1		
+yellow-fleshed potatoes	1		
+young coconut meat	3	Asian/Latin grocers (frozen or canned) in larger cities	fresh coconut or canned coconut
+young green jackfruit in brine	2	Asian grocers; international aisle at larger Superstores	hearts of palm or artichoke hearts
+yuca	2	produce at Superstore; Latin/Caribbean grocers	starchy potatoes
+yukon gold potato	1		
+yukon gold potatoes	1		
+za'atar	2	Middle Eastern grocers; spice aisle at larger Superstores	thyme + sesame seeds + pinch of sumac
+za'atar spice blend	2	Middle Eastern grocers; spice aisle at larger Superstores	thyme + sesame seeds + pinch of sumac
+ziti or penne	1		
+zucchini	1		
+zucchini blossoms	3	farmers' markets in summer; Italian grocers	thin zucchini slices or sage leaves
+zucchini or mexican grey squash	1		

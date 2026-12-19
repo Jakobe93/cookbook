@@ -8,6 +8,7 @@ import DishArt from '@/components/DishArt';
 import { photos } from '@/data/photos';
 import checks from '@/data/checks.json';
 import tools from '@/data/tools.json';
+import finding from '@/data/finding.json';
 import { DishTile } from '@/components/DishCard';
 import { Body, Button, Card, Label, Screen, Segmented, Title } from '@/components/ui';
 import DonenessPicker from '@/components/DonenessPicker';
@@ -39,6 +40,19 @@ function RoundButton({ icon, label, onPress, color }: { icon: 'chevron-left' | '
       style={{ width: 44, height: 44, borderRadius: 22, backgroundColor: 'rgba(10,10,12,0.72)', alignItems: 'center', justifyContent: 'center' }}>
       <Feather name={icon} size={20} color={color ?? '#FFFFFF'} />
     </Pressable>
+  );
+}
+
+/** Where to find a harder ingredient in Canada, and a swap for specialty ones (scripts/build-recipes.mjs). */
+function FindHint({ hint: [level, where, swap] }: { hint: [number, string, string] }) {
+  const c = useTheme();
+  return (
+    <View style={{ flexDirection: 'row', gap: 6, marginTop: 4 }}>
+      <Feather name={level === 3 ? 'repeat' : 'map-pin'} size={12} color={c.link} style={{ marginTop: 2 }} />
+      <Text style={{ flex: 1, fontFamily: F.body, fontSize: 12, lineHeight: 17, color: c.muted }}>
+        {level === 3 ? `Hard to find${where ? ` (${where})` : ''}. Swap: ${swap}` : `Find it: ${where}${swap ? `. Or use ${swap}` : ''}`}
+      </Text>
+    </View>
   );
 }
 
@@ -473,6 +487,7 @@ export default function RecipeScreen() {
                   <ToolsNeeded id={dish.id} />
                   <Body style={{ fontSize: 13, color: c.muted }}>Tap what you already have. It stays off your shopping list.</Body>
                   {full.ingredients.map((i, n) => {
+                    const find = (finding as unknown as Record<string, Record<string, [number, string, string]>>)[dish.id];
                     const h = have.includes(i.key);
                     const header = i.group && i.group !== full.ingredients[n - 1]?.group;
                     return (
@@ -490,6 +505,7 @@ export default function RecipeScreen() {
                             <View style={{ width: 7, height: 7, borderRadius: 4, backgroundColor: c.aisle[i.aisle] }} />
                             <Text style={{ fontFamily: F.label, fontSize: 12, letterSpacing: 1.2, color: c.muted }}>{h ? 'IN YOUR KITCHEN' : i.aisle.toUpperCase()}</Text>
                           </View>
+                          {!h && find?.[i.key] ? <FindHint hint={find[i.key]} /> : null}
                         </View>
                         <Text style={{ fontFamily: F.display, fontSize: 18, color: h ? c.muted : c.text }}>{formatAmount(i.amount, i.unit, scale, imperial)}</Text>
                       </Pressable>

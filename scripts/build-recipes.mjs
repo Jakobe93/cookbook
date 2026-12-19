@@ -15,7 +15,7 @@
 // no unit for a count (Eggs | 3), or "taste".
 // Aisles: M meat & seafood, D dairy & eggs, V produce, P pantry, F frozen, B bakery,
 // S staple (salt, pepper, oil, water: assumed at home, kept off the shopping list).
-import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadNutrition } from './nutrition.mjs';
@@ -316,6 +316,33 @@ for (const id of Object.keys(tools.fixes)) if (!recipes[id]) errors.push(`data/t
 const toolsOut = {};
 for (const d of library) { const r = recipes[d.id]; if (!r) continue; const t = tools.toolsFor(d.id, r); if (t.length) toolsOut[d.id] = t; }
 writeFileSync(join(root, 'src/data/tools.json'), JSON.stringify(toolsOut) + '\n');
+// Where to find harder ingredients in Canada (src/data/finding.json): data/availability.tsv rates every
+// ingredient name 1 (any supermarket), 2 (bigger stores / ethnic grocers) or 3 (specialty: swap given).
+// Only 2 and 3 reach the app, per recipe and ingredient key, so recipes themselves stay as published.
+const availFile = join(root, 'data/availability.tsv');
+const finding = {};
+const unrated = new Set();
+if (existsSync(availFile)) {
+  const avail = new Map();
+  readFileSync(availFile, 'utf8').split('\n').forEach((line, n) => {
+    if (!line.trim() || line.startsWith('//')) return;
+    const [name, level, where = '', swap = ''] = line.split('\t');
+    if (!['1', '2', '3'].includes(level)) return errors.push(`availability.tsv:${n + 1}: level must be 1, 2 or 3`);
+    if (level === '3' && !swap.trim()) errors.push(`availability.tsv:${n + 1}: level 3 needs a swap`);
+    avail.set(name.trim(), [Number(level), where.trim(), swap.trim()]);
+  });
+  const norm = (s) => s.replace(/\s*\(.*?\)/g, '').split(',')[0].trim().toLowerCase();
+  for (const d of library) {
+    const r = recipes[d.id]; if (!r) continue;
+    for (const i of r.ingredients) {
+      const a = avail.get(norm(i.name));
+      if (!a) unrated.add(norm(i.name));
+      if (a && a[0] >= 2) (finding[d.id] ??= {})[i.key] = a;
+    }
+  }
+}
+writeFileSync(join(root, 'src/data/finding.json'), JSON.stringify(finding) + '\n');
+if (existsSync(availFile) && unrated.size) console.log(`Not rated in data/availability.tsv (${unrated.size}): ${[...unrated].slice(0, 12).join('; ')}`);
 // Search aliases (src/data/aka.json): brands named as shopping hints in ingredients, e.g.
 // "Chili-lime seasoning (like Tajín)", plus data/aka.txt lines "id | Ritz, butter crackers".
 // Lowercased and accent-free, so "tajin" finds Tajín.
