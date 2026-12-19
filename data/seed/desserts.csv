@@ -982,7 +982,7 @@ Lemon Blueberry Cookies,Cookies,"Everyday, Brunch",American,185,0.40,"Vegetarian
 Strawberry Crumb Bars,Bars & Squares,"Everyday, Brunch, Party",American,170,0.70,"Vegetarian, Kid-friendly",Idea
 Apricot Oatmeal Cookies,Cookies,Everyday,American,35,0.20,"Vegetarian, Kid-friendly",Idea
 Chocolate Orange Loaf Cake,Cakes & Cupcakes,"Everyday, Brunch",British,105,0.75,"Vegetarian, Kid-friendly",Idea
-Chocolate Cherry Cake,Cakes & Cupcakes,"Everyday, Party",American,90,1.10,"Vegetarian, Kid-friendly",Idea
+Chocolate Cherry Cake,Cakes & Cupcakes,"Everyday, Party",American,90,1.10,Vegetarian,Idea
 Chocolate Olive Oil Cake,Cakes & Cupcakes,"Everyday, Date Night",Italian,125,1.20,Vegetarian,Idea
 Double Chocolate Banana Bread,Cakes & Cupcakes,"Everyday, Brunch",American,135,0.60,"Vegetarian, Kid-friendly",Idea
 Chocolate Peanut Butter Pie,Pies & Tarts,"Party, Holiday",American,280,1.40,"Vegetarian, Kid-friendly",Idea

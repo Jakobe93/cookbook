@@ -550,7 +550,7 @@ pineapple-upside-down-cake | Topping: 1-4 | Cake: 5-12
 black-forest-cake | Cake: 1-8,15 | Cherry filling: 9,10 | Whipped cream: 11,12 | To decorate: 13,14
 tres-leches-cake | Sponge: 1-6,12 | Three-milk soak: 7,8 | Topping: 9,10,11
 angel-food-cake-with-berries | Cake: 1-6,9 | To serve: 7,8
-boston-cream-pie | Cake: 1-8,15 | Pastry cream: 9-12 | Chocolate glaze: 13,14
+boston-cream-pie | Cake: 1-7,15 | Pastry cream: 8-12 | Chocolate glaze: 13,14
 coffee-cake-with-streusel | Streusel: 1-4 | Cake: 5-13
 gingerbread-cake | Cake: 1-10,12 | To serve: 11
 buche-de-noel-yule-log | Sponge: 1-6,11 | Cream filling: 7,8 | Ganache: 9,10
@@ -677,7 +677,7 @@ green-bean-casserole | Beans: 1 | Sauce: 2-7,9 | Topping: 8
 roasted-cauliflower-with-tahini | Cauliflower: 1,2,7 | Tahini sauce: 3-6,8,9
 stir-fried-mixed-vegetables | Vegetables: 1-6,10 | Sauce: 7-9
 sweet-potato-casserole-with-pecans | Sweet potatoes: 1-7,11 | Pecan topping: 8-10
-caesar-salad | Salad: 1,2 | Dressing: 3-8,10,11 | Croutons: 9
+caesar-salad | Salad: 1 | Dressing: 2-8,10,11 | Croutons: 9
 simple-green-salad | Salad: 1-3 | Vinaigrette: 4-9
 creamy-coleslaw | Slaw: 1,2 | Dressing: 3-8
 italian-pasta-salad | Salad: 1-8 | Dressing: 9-13
