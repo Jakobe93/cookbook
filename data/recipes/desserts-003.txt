@@ -1,5 +1,5 @@
 # apple-crisp | 8 | Easy
-Apples, peeled and sliced | 6 | V
+Apples, peeled and sliced | 8 | V
 Sugar | 1/4 cup | P
 Lemon juice | 1 tbsp | V
 Ground cinnamon | 1 1/2 tsp | P
@@ -130,15 +130,16 @@ Coconut oil | 1 tsp | P
 - Drizzle | 20 | Melt the white chocolate and drizzle over in thin lines. Chill until set.
 
 # bananas-foster | 4 | Easy
-Butter | 1/4 cup | D
-Brown sugar | 1/2 cup | P
+Butter | 1/2 cup | D
+Brown sugar | 3/4 cup | P
 Ground cinnamon | 1/2 tsp | P
 Bananas, halved lengthwise | 4 | V
-Dark rum (optional) or 1 tsp rum extract | 1/4 cup | P
+Apple juice | 1/4 cup | P
+Vanilla extract | 1 tsp | P
 Vanilla ice cream | 2 cup | D
 - Caramel | 3 | Melt the butter, brown sugar and cinnamon in a wide pan until bubbly.
 - Bananas | 3 | Add the bananas and cook, spooning sauce over, until softened.
-- Flambé | 1 | Off the heat, add the rum and carefully light it with a long lighter, or simply simmer it 1 minute. Spoon over ice cream.
+- Finish | 1 | Add the apple juice and vanilla and simmer 1 minute until syrupy. Spoon over the ice cream.
 
 # cherry-clafoutis | 6 | Easy
 Sweet cherries, pitted | 3 cup | V
@@ -163,13 +164,13 @@ Apples, peeled and cored | 4 | V
 Brown sugar | 1/2 cup | P
 Ground cinnamon | 1 tsp | P
 Butter (filling) | 2 tbsp | D
-Water (syrup) | 1 1/2 cup | S
+Water (syrup) | 1 cup | S
 Sugar (syrup) | 1 cup | P
 Butter (syrup) | 2 tbsp | D
 Salt | 1 tsp | S
-- Pastry | 30 | Make a double crust pastry and chill.
+- Pastry | 30 | Rub the butter into the flour and salt until pea-sized, stir in the ice water until the dough holds, split in two and chill.
 - Wrap | | Heat the oven to 200°C (400°F). Halve the apples. Roll the pastry, cut into 8 squares, set an apple half on each, fill the core with brown sugar, cinnamon and a bit of butter and wrap the pastry up around it.
-- Syrup | 3 | Boil the water, sugar and butter until the sugar dissolves.
+- Syrup | 8 | Boil the water, sugar and butter until the sugar dissolves.
 - Bake | 45 | Set the dumplings in a baking dish, pour the syrup around and bake, basting twice, until golden and the apples are tender.
 
 # saskatoon-berry-crumble | 8 | Easy
@@ -338,14 +339,14 @@ Cinnamon extract or vanilla | 1/4 tsp | P
 - Dip | 15 | Tilt the pot and dip each apple, twirling to coat. Let the excess drip and set on buttered parchment until hard.
 
 # cake-pops | 24 | Medium
-Baked vanilla or chocolate cake (one 23 x 33 cm) | 1 | B
-Frosting | 1/2 cup | D
+Baked vanilla or chocolate cake (one 23 cm round) | 1 | B
+Frosting | 1 cup | D
 Candy melts | 500 g | P
 Coconut oil | 1 tbsp | P
 Sprinkles | 1/4 cup | P
 Lollipop sticks | 24 | P
 - Crumble | | Crumble the cooled cake finely and mix in the frosting until it holds like dough.
-- Roll | 30 | Roll into 24 balls and chill until firm.
+- Roll | 120 | Roll into 24 balls (about 2 tbsp each) and chill 2 hours, or freeze 1 hour, until firm.
 - Dip | 3 | Melt the candy melts with the coconut oil. Dip each stick in melt, push into a ball, then dip the whole pop and tap off the excess.
 - Decorate | 20 | Add sprinkles before it sets and stand upright in a foam block to dry.
 
@@ -446,7 +447,7 @@ Salt | 1 tsp | S
 - Dough | 6 | Mix the milk, water, yeast, sugar, egg and oil, then both flours and the salt. Knead until smooth.
 - Rise | 45 | Cover and let rise until doubled.
 - Shape | | Divide into 8 and stretch each into a thin oval like a beaver's tail, about 20 cm long.
-- Fry | 10 | Fry at 175°C (350°F) one or two at a time until puffed and golden, about a minute per side. Drain.
+- Fry | 15 | Fry at 195°C (385°F) one or two at a time until puffed and golden, about 2 minutes per side. Drain.
 - Top | | Toss in cinnamon sugar and squeeze lemon over, or spread with chocolate-hazelnut spread.
 
 # baked-glazed-doughnuts | 12 | Easy
@@ -520,7 +521,7 @@ Salt | 1/4 tsp | S
 # baklava | 24 | Medium
 Phyllo pastry, thawed | 450 g | F
 Butter, melted | 1 cup | D
-Walnuts, finely chopped | 2 cup | P
+Walnuts, finely chopped | 3 cup | P
 Pistachios, finely chopped | 1 cup | P
 Ground cinnamon | 1 tsp | P
 Sugar | 1 cup | P
@@ -528,7 +529,7 @@ Water | 3/4 cup | S
 Honey | 1/2 cup | P
 Lemon juice | 1 tbsp | V
 - Nuts | | Heat the oven to 175°C (350°F). Mix the nuts with the cinnamon.
-- Layer | | Brush a 23 x 33 cm pan with butter. Layer 8 phyllo sheets, brushing each with butter. Scatter a third of the nuts, add 4 buttered sheets, repeat twice, and finish with 8 buttered sheets.
+- Layer | | Cut the phyllo to fit a 23 x 33 cm pan and keep it under a damp towel. Brush the pan with butter. Layer 14 phyllo sheets, brushing each with butter. Scatter a third of the nuts, add 6 buttered sheets, scatter another third, add 6 more buttered sheets, scatter the last third and finish with 14 buttered sheets.
 - Cut and bake | 50 | Cut into diamonds all the way through and bake until deep golden and crisp.
 - Syrup | 10 | Simmer the sugar, water, honey and lemon juice. Pour the cooled syrup over the hot baklava.
 - Rest | 240 | Let soak uncovered for at least 4 hours before serving.
@@ -560,8 +561,8 @@ Lemon juice | 1 tsp | V
 Egg | 1 | D
 Coarse sugar | 2 tbsp | P
 - Filling | 8 | Cook the apples, brown sugar, butter, cinnamon and lemon until tender. Stir in the cornstarch and cook until thick. Cool.
-- Fill | | Heat the oven to 200°C (400°F). Cut each sheet into 4 squares, spoon filling on one half, fold into triangles and crimp with a fork.
-- Bake | 20 | Brush with egg, sprinkle with coarse sugar, cut a slit in each and bake until puffed and golden.
+- Fill | | Heat the oven to 200°C (400°F). Cut each sheet into 4 squares, spoon filling on one half, fold into triangles and crimp with a fork. Chill the shaped turnovers 15 minutes.
+- Bake | 25 | Brush with egg, sprinkle with coarse sugar, cut a slit in each and bake until puffed and golden.
 
 # cannoli | 12 | Hard
 Ricotta, drained overnight | 2 cup | D

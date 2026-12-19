@@ -1,0 +1,206 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# almond-flour-cookies
+src Well Plated | https://www.wellplated.com/almond-flour-cookies/
+src Wholesome Yum | https://www.wholesomeyum.com/almond-flour-chocolate-chip-cookies/
+ok  Well Plated uses 2 cups almond flour, 1/2 cup sugar, 1 egg, 1/2 tsp baking soda, 1/2 cup chips, 350°F for 10-12 min (12 cookies); Wholesome Yum 2 cups almond flour, 1 egg, 1/2 tsp baking soda, 350°F for 10-12 min (18 cookies). Ours (2 cups flour, 1/3 cup sugar, 1/4 cup butter, 175°C, 10 min, 18) agrees.
+ok  Both cool the cookies on the pan or rack until they firm up; ours says the same. Egg is baked through.
+# angel-food-cake-with-berries
+src Once Upon a Chef | https://onceuponachef.com/recipes/angel-food-cake.html
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/angel-food-cake/
+ok  Once Upon a Chef uses 1 cup cake flour, 1 1/2 cups sugar, 12 whites, 1 tsp cream of tartar, 1/2 tsp almond extract (serves 10-12); Sally's 1 cup + 2 tbsp flour, 1 3/4 cups sugar, 12 whites, 1 1/2 tsp cream of tartar. Ours ratios agree.
+fix Oven 175°C (350°F) -> 165°C (325°F): both sources bake at 325°F (163-165°C); 350°F browns the outside before the tall cake sets
+fix Bake 40 -> 45 minutes: Once Upon a Chef bakes 45-55 min, Sally's 40-45 min at the lower temperature
+fix Cool 90 -> 150 minutes: Once Upon a Chef cools upside down 2-3 hours, Sally's about 3 hours
+# apple-crisp
+src Sally's Baking Addiction | https://www.sallysbakingaddiction.com/apple-crisp
+src Feel Good Foodie | https://feelgoodfoodie.net/recipe/easy-apple-crisp/?load_all_comments=1
+ok  Sally's topping is 3/4 cup flour, 3/4 cup brown sugar, 1/2 cup cold butter, 1 cup oats, 350°F for 45 min in 9x13 (serves 8-10); Feel Good Foodie 3/4 cup oats, 3/4 cup flour, 1/2 cup sugar, 1/2 cup butter, 375°F for 35-40 min. Ours topping, 190°C and 45 min agree.
+fix Apples 6 -> 8: Sally's uses 8 medium apples (about 1.2 kg) for a 9x13 dish serving 8-10; 6 apples would be thin in our 23 x 33 cm dish
+# apple-dumplings
+src Taste of Home | https://www.tasteofhome.com/recipes/apple-dumplings-with-syrup/
+src Jo Cooks | https://www.jocooks.com/recipes/apple-dumplings/
+ok  Jo Cooks (8 servings) uses 3 cups flour, 18 tbsp fat, 6 tbsp ice water, 4 apples halved, 3 tbsp brown sugar, 2 tbsp butter, bakes 425°F 40 min; Taste of Home bakes 350°F with a 15 min head start then syrup 35-40 min. Ours (2 1/2 cups flour, 1 cup butter, 4 apples, 200°C, 45 min) is in range.
+fix Syrup water 1 1/2 cup -> 1 cup and boil 3 -> 8 minutes: Jo Cooks uses 1 cup water to 1 cup sugar simmered 8-10 minutes until reduced by half; ours was thin and watery
+fix Pastry step now says how to make it (rub butter into flour and salt, add ice water, split in two, chill): both sources describe the dough method, ours only said "make a double crust pastry"
+# apple-fritters
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/homemade-apple-fritters/
+src Preppy Kitchen | https://preppykitchen.com/apple-fritters
+ok  Preppy Kitchen uses 1 1/2 cups flour, 2 1/2 tsp baking powder, 3/4 cup milk, 2 eggs, 2 apples for 10 fritters, fried at 350°F about 2 minutes a side; ours (2 cups flour, 1 tbsp baking powder, 3/4 cup milk, 2 eggs, 3 apples, 12 fritters) scales the same way.
+ok  Glaze: Preppy 2 cups powdered sugar with 3-4 tbsp milk, Sally's 3 cups to 6 tbsp; ours 2 cups to 1/4 cup milk agrees. Sally's fries at 350-360°F, matching our 175°C (350°F).
+# apple-pie-bars
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/apple-pie-bars-recipe?from=search-overlay
+src A Couple Cooks | https://www.acouplecooks.com/apple-pie-bars/
+ok  King Arthur (8-inch pan, 16 bars) uses about 1 1/2 cups flour with 12 tbsp butter in crust and topping, 325-350°F, 15-20 min crust then 35-40 min; A Couple Cooks 1 1/4 cups flour plus 1 cup oats, 12 tbsp butter, 375°F for 55-60 min. Scaled to our 23 x 33 cm pan (about 1.8x), our 3 cups flour, 1 1/4 cups butter, 190°C, 20 + 40 min agree.
+fix Apples 6 -> 8: A Couple Cooks uses 4 cups sliced apples (about 4 medium) for an 8-inch pan and King Arthur 6 cups diced for the same pan; scaled 1.8x for our 23 x 33 cm pan that is 7-11 apples, so 6 was thin
+# apple-strudel
+src The Kitchn | https://www.thekitchn.com/apple-strudel-22971258
+src The Mediterranean Dish | https://www.themediterraneandish.com/easy-apple-strudel-with-phyllo/
+ok  The Kitchn (serves 8) uses 6 phyllo sheets, 1/2 cup butter, 1/2 cup toasted panko, 350°F for 45-55 min; Mediterranean Dish 10 sheets, 375°F for 35 min (serves 10). Ours (8 sheets, 1/2 cup butter, 1/2 cup crumbs, 190°C, 40 min) agrees.
+fix Apples 5 -> 4 and sugar 1/2 -> 1/3 cup: Kitchn uses 1 1/2 lb (3 medium) apples with 5 tbsp sugar for 8 servings, Mediterranean Dish 3 apples with 1/4 cup sugar; 5 apples with 1/2 cup sugar would burst through the phyllo
+# apple-turnovers
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/caramel-apple-turnovers
+src RecipeTin Eats | https://www.recipetineats.com/apple-turnovers/
+ok  RecipeTin Eats (8 turnovers, 2 puff pastry sheets) uses 4 apples, 2 tsp cornstarch, 1/2 cup sugar, 200°C; Sally's (8-9) uses 2 cups diced apples, 1 tsp cornstarch, 1/2 cup sugar, 204°C. Ours (3 apples, 1/3 cup brown sugar, 1 tsp cornstarch, 200°C) sits between them.
+fix Bake 20 -> 25 minutes: RecipeTin bakes 25 min and Sally's 23-25 min at 200-204°C
+fix Fill step now says to chill the shaped turnovers 15 minutes before baking: Sally's chills 15-60 min and RecipeTin 20 min so the pastry stays flaky and does not leak
+# baked-cinnamon-apples
+src Natasha's Kitchen | https://natashaskitchen.com/2016/10/12/baked-apples-recipe/
+src Taste of Home | https://www.tasteofhome.com/recipes/cinnamon-baked-apples/print/
+ok  Natasha's Kitchen bakes 6 whole cored apples at 375°F with 1 cup water in the dish for 45-60 min until soft; Taste of Home bakes wedges at 375°F for 20 min. Ours (4 whole apples, 190°C, 1/2 cup water, 40 min "until tender when pierced") matches the whole-apple method; the pierce test decides, so larger apples may need up to 55 min.
+ok  Filling: Natasha's uses 1/2 cup brown sugar, 3 tbsp butter, 1/3 cup dried fruit for 6 apples; ours 3 tbsp maple syrup, 2 tbsp coconut oil, 2 tbsp raisins for 4 is in proportion and keeps the vegan, gluten-free tags.
+# baked-glazed-doughnuts
+src Taste of Home | https://www.tasteofhome.com/recipes/baked-doughnuts/
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/baked-doughnuts-three-ways-recipe
+ok  King Arthur (12 doughnuts) uses 2 2/3 cups flour, 1 cup milk, 2 eggs, 1/2 cup + 1/3 cup sugar, 1 1/2 tsp baking powder, 375°F for 10-12 min; Taste of Home 1 cup flour, 2/3 cup buttermilk, 1 egg, 1/2 cup sugar, 350°F for 10-12 min. Per cup of flour ours (2 cups flour, 3/4 cup buttermilk, 2 eggs, 2/3 cup sugar, 2 tsp baking powder, 175°C, 10 min) agrees.
+# bakewell-tart
+src Olive Magazine | https://www.olivemagazine.com/recipes/baking-and-desserts/bakewell-tart/
+src Smitten Kitchen | https://smittenkitchen.com/2010/03/bakewell-tart/
+ok  Olive (22 cm tin, serves 8) uses 125 g butter, 125 g sugar, 2 eggs for the frangipane and bakes 25-30 min at 180°C; Smitten Kitchen 9 tbsp butter, 2/3 cup sugar, 1 egg + 1 white, 45 min at 350°F. Ours (1/2 cup butter, 1/2 cup sugar, 2 eggs, 175°C, 35 min) agrees on butter, sugar and eggs.
+fix Almond flour 1 cup -> 1 1/2 cups: Olive uses 150 g ground almonds plus 50 g flour for 125 g butter and Smitten Kitchen about 140 g almonds for 128 g butter; ours had only about 100 g so the filling would be loose and eggy
+fix Blind bake step now removes the weights after 15 minutes and bakes 5 more until dry and lightly golden: Olive does exactly this, ours never said to take the weights out
+fix Fill and bake: doneness is a skewer coming out clean: both sources test with a skewer or tester so the egg filling is set
+# baklava
+src RecipeTin Eats | https://www.recipetineats.com/baklava/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/baklava.html
+ok  RecipeTin Eats (24 pieces, 23 x 33 cm) uses 40 sheets, 285 g butter, 500 g walnuts, syrup 1 cup sugar, 3/4 cup water, 1/2 cup honey, 2 tbsp lemon; Once Upon a Chef 40 sheets, 1 cup butter, 4 cups nuts, syrup 1 cup sugar, 1/2 cup water, 1/2 cup honey, 1 tbsp lemon, bakes at 175°C 40-45 min. Ours syrup, butter, 175°C, cooled syrup poured on hot baklava and a long soak all agree.
+fix Walnuts 2 -> 3 cups: both sources use 4-5 cups (500 g) of nuts for the 23 x 33 cm pan; ours totalled 3 cups and would be sparse
+fix Layer step: 8/4/4/8 sheets -> 14/6/6/14 sheets and phyllo is cut to fit the pan: Once Upon a Chef layers 14, 6, 6, 14 (40 sheets) with a third of the nuts between, RecipeTin also uses 40 sheets; ours used only 24 of the 450 g pack
+# banana-cake-with-brown-butter-frosting
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/banana-cake-with-brown-butter-cream-cheese-frosting
+src Our Best Bites | https://ourbestbites.com/banana-cake-with-cream-cheese-or-brown-butter-frosting-you-pick/
+ok  Both sources make 12 servings in a 9x13 pan with 3 cups flour, 3/4 cup butter, 3 eggs, 1 1/2 cups buttermilk and 1 1/2 cups mashed banana; ours had the right ratios but only 2/3 of the amounts, which makes a thin cake in a 23 x 33 cm pan.
+fix Scaled the cake up 1.5x for the 23 x 33 cm pan: flour 2 -> 3 cups, butter 1/2 -> 3/4 cup, sugar 1 -> 1 1/2 cups, eggs 2 -> 3, sour cream 1/2 -> 3/4 cup, bananas 3 -> 4, baking soda 1 -> 1 1/2 tsp (Sally's 1 tsp soda + 1 tsp powder, Our Best Bites 1 1/2 tsp soda)
+fix Bake 30 -> 40 minutes: Sally's 45-50 min at 350°F, Our Best Bites 35-50 min for the full 9x13 batter
+# banana-cream-pie
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/homemade-banana-cream-pie/
+src Mel's Kitchen Cafe | https://www.melskitchencafe.com/old-fashioned-banana-cream-pie/
+ok  Sally's uses 4 yolks, 1/4 cup cornstarch, 2 1/2 cups milk and cream, 1/2 cup sugar, 4 bananas; Mel's 5 yolks, 1/4 cup cornstarch, 2 1/2 cups milk and cream, 5/8 cup sugar, 2 bananas (serves 8), both topped with 1 cup cream whipped with 2 tbsp sugar. Ours custard, bananas and topping match; the graham crust is a normal swap for their pastry crust.
+fix Custard: keep it bubbling 1 minute so the yolks reach at least 74°C (165°F): both sources cook a full minute after it bubbles, ours gave no yolk safety temperature
+# banana-nice-cream
+src Live Eat Learn | https://www.liveeatlearn.com/how-to-make-nice-cream/
+src The Slow Roasted Italian | https://theslowroasteditalian.com/nice-cream
+ok  Live Eat Learn uses 4 bananas, 1 tsp vanilla and a splash of milk for 4 servings, frozen at least 2 hours, then 30 minutes more to scoop; Slow Roasted Italian 6 bananas with no liquid for 4 servings, blended 2-3 minutes. Ours (4 bananas, 3 tbsp almond milk, 4 hours freeze, 30 minutes) agrees.
+# banana-pudding
+src Savor the Best | https://savorthebest.com/old-fashioned-banana-pudding/
+src Food Network | https://www.foodnetwork.com/recipes/homemade-banana-pudding-11901560
+ok  Savor the Best (serves 10) uses 2 cups milk, 3 yolks, 1/3 cup flour, 1/2 cup sugar, about 45 wafers, 5 bananas; Food Network (10-12) 3 1/2 cups milk, 8 yolks, 1/2 cup flour, 1 1/2 cups sugar, 1 box wafers, 5 bananas, 3 layers or 2. Ours (3 cups milk, 4 yolks, 1/4 cup cornstarch, 4 bananas, 8 servings) scales the same way.
+fix Custard: thick and bubbling now also says at least 74°C (165°F): ours has egg yolks and neither source gives a temperature, so the safety temperature is added
+# bananas-foster
+src Preppy Kitchen | https://preppykitchen.com/bananas-foster/
+src Taste Better From Scratch | https://tastesbetterfromscratch.com/bananas-foster/
+ok  Preppy Kitchen (serves 4) uses 1/2 cup butter, 3/4 cup brown sugar, 1/2 tsp cinnamon, 3 bananas, 4 minutes sauce then 4 minutes bananas; Taste Better 1 cup butter, 1 cup sugar, 3 bananas for 6 with 1-2 minutes for the bananas. Both finish with rum over vanilla ice cream.
+fix Rum (or rum extract) 1/4 cup removed and replaced with 1/4 cup apple juice plus 1 tsp vanilla extract: no alcohol allowed; Taste Better also gives an alcohol-free version with vanilla
+fix Flambé step -> "Finish": no flames; the juice and vanilla simmer 1 minute to a syrup
+fix Butter 1/4 -> 1/2 cup and brown sugar 1/2 -> 3/4 cup: Preppy Kitchen uses 1/2 cup butter and 3/4 cup sugar for 4 servings; ours made too little sauce for 4 bananas
+# basque-burnt-cheesecake
+src RecipeTin Eats | https://www.recipetineats.com/basque-cheesecake
+src Just One Cookbook | https://www.justonecookbook.com/basque-burnt-cheesecake/
+ok  RecipeTin Eats (20 cm pan, serves 12) uses 750 g cream cheese, 1 cup sugar, 1 1/4 cups cream, 4-5 eggs, 1/4 cup flour, 220°C for 45-65 min; Just One Cookbook (15 cm) 450 g cheese, 1/2 cup sugar, 1 cup cream, 3 eggs, 2 tbsp flour + 2 tsp cornstarch. Ours (900 g cheese for a 23 cm pan, 1 1/4 cups sugar, 1 1/2 cups cream, 5 eggs, 2 tbsp cornstarch, 220°C, 60 min) scales the same.
+fix Bake: centre should reach at least 74°C (165°F) and wobble rather than "very jiggly": the cake has 5 eggs and the egg rule says custard-type dishes reach 74°C; both sources only go by the jiggle
+# beavertail-style-fried-dough
+src Not Quite Nigella | https://www.notquitenigella.com/2016/03/04/beaver-tail-recipe/
+src Seasons and Suppers | https://www.seasonsandsuppers.ca/canadian-beavertails
+ok  Not Quite Nigella (10 pastries) uses 2 1/2 cups flour half whole wheat, 3/4 cup milk and water, 2 1/2 tsp yeast, 1/4 cup sugar, 1 egg, 2 tbsp fat; Seasons and Suppers (12) 2 1/2 cups flour, 3/4 cup liquid, 3 tbsp oil. Ours (3 cups flour with 1 cup whole wheat, 1 cup liquid, 1 egg, 3 tbsp oil, 8 tails about 20 cm) agrees, and both roll thin ovals about 20 cm long.
+fix Fry 175°C (350°F) -> 195°C (385°F) and about 1 -> 2 minutes per side, timer 10 -> 15: both sources fry at 385°F (Not Quite Nigella 2-3 minutes a side); 350°F would give pale, greasy tails
+# beignets
+src Handle the Heat | https://handletheheat.com/how-to-make-beignets/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/beignets.html
+ok  Handle the Heat (25-30 beignets) uses 4 cups flour, 3/4 cup water, 1/2 cup evaporated milk, 1 egg + 1 yolk, 1/4 cup sugar, 2 tbsp butter, 1/4 inch thick, 350°F, 2 1/2 inch squares; Once Upon a Chef (24) 3 cups flour, 1 cup water, 2 yolks, 1/4 inch, 350°F about 3 minutes. Ours (3 1/2 cups flour, same liquids, 6 mm, 6 cm squares, 180°C) agrees.
+# berry-pavlova
+src The View from Great Island | https://theviewfromgreatisland.com/berry-pavlova/
+src Natasha's Kitchen | https://natashaskitchen.com/very-berry-pavlova-recipe-and-giveaway/
+ok  The View from Great Island (serves 6) uses 4 whites, 1 cup sugar, 2 tsp cornstarch, 1 tsp lemon juice, 250°F for 90 min then 1 hour in the oven; Natasha's (serves 8) 6 whites, 1 1/2 cups sugar, 2 tsp cornstarch, 250°F 90 min, 1 1/2 cups cream, 4-5 cups berries. Ours (4 whites, 1 cup sugar, 120°C, 90 min, 1 1/2 cups cream, 3 cups berries) agrees; the meringue is baked dry so no raw egg.
+# biscotti
+src RecipeTin Eats | https://www.recipetineats.com/biscotti/
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/almond-anise-biscotti.html
+ok  RecipeTin Eats uses 1 3/4 cups flour, 3/4 cup sugar, 2 eggs, 4 tbsp butter, 2 tsp baking powder, 1 1/4 cups almonds, first bake 350°F 25-30 min; Once Upon a Chef 2 1/2 cups flour, 1 1/3 cups sugar, 2 eggs, 10 tbsp butter, 1 tsp powder, first bake 350°F 25-30 min. Ours (2 cups flour, 3/4 cup sugar, 3 eggs, 1 1/2 tsp powder, 1 cup almonds, 175°C, 30 min) is the traditional no-butter version and agrees.
+fix Slice step: cool 10 -> 20 minutes: Once Upon a Chef cools the logs 20 minutes and RecipeTin cools them fully (about 1 hour) so they slice cleanly without crumbling
+# black-forest-cake
+src RecipeTin Eats | https://www.recipetineats.com/black-forest-cake/comment-page-4/
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/black-forest-cake/
+ok  Sally's (serves 12) uses 1 3/4 cups flour, 3/4 cup cocoa, 1 3/4 cups sugar, 2 tsp baking soda, 2 eggs, 1/2 cup oil, buttermilk plus sour cream, 1/2 cup hot coffee, bakes at 350°F; ours (same flour, cocoa, soda, eggs, oil, 1 cup buttermilk, 1 cup hot coffee, 175°C) matches. RecipeTin whips 4 cups cream with 1/3 cup icing sugar, ours 3 cups with 1/3 cup for 4 layers.
+ok  Both sources make kirsch or cherry liqueur optional; ours has none, so no alcohol to remove.
+fix Cherries 2 -> 3 cups: RecipeTin uses a 670 g jar of sour cherries and Sally's two 15-oz cans; ours needs 1 cup of syrup plus enough cherries for 4 layers
+fix Cake step now has a bake time and doneness test (about 30-35 minutes, toothpick clean): Sally's bakes 21-25 minutes for three thinner pans and RecipeTin 25 minutes with a skewer test; ours gave none
+# blondies
+src Love and Lemons | https://www.loveandlemons.com/blondie-recipe/
+src Budget Bytes | https://www.budgetbytes.com/blondies/
+ok  Love and Lemons (8x8 pan, 16 bars) uses 3/4 cup butter, 1 1/2 cups brown sugar, 2 eggs + 1 yolk, 1 1/2 cups flour, 350°F for 28-30 min; Budget Bytes (8x8, 12 bars) 3/4 cup butter, 1 1/2 cups sugar, 2 eggs, 1 1/2 cups flour, 1/2 tsp baking powder, 35 min. Ours had the right ratios but only two thirds of the batch for the same 20 cm pan.
+fix Butter 1/2 -> 3/4 cup, brown sugar 1 -> 1 1/2 cups, egg 1 -> 2 eggs, flour 1 -> 1 1/2 cups: both sources use these amounts for an 8x8 pan; 16 bars from our smaller batch would be thin
+fix Bake 25 -> 30 minutes: Love and Lemons 28-30 minutes, Budget Bytes 35
+# blueberry-buckle
+src Taste of Home | https://www.tasteofhome.com/recipes/classic-blueberry-buckle/
+src Preppy Kitchen | https://preppykitchen.com/blueberry-buckle/
+ok  Taste of Home (9 servings, 9-inch pan) uses 2 cups flour, 2 tsp baking powder, 1/4 cup butter, 3/4 cup sugar, 1 egg, 1/2 cup milk, 2 cups blueberries, 375°F for 40-45 min, which is identical to ours; Preppy Kitchen (8x8) 1 1/2 cups flour, 1/2 cup butter, 1 cup sugar, 2 eggs, 2 1/2 cups berries, 50-55 min. Ours streusel (1/2 cup brown sugar, 1/3 cup flour, 1/4 cup butter) is smaller than Taste of Home's but in range.
+# blueberry-frozen-yogurt-bites
+src Live Eat Learn | https://www.liveeatlearn.com/frozen-blueberry-bites/
+src Texas A&M Dinner Tonight | https://dinnertonight.tamu.edu/recipe/fro-yo-blueberry-lemon-bites/
+ok  Live Eat Learn uses 1 cup blueberries to 1/2 cup yogurt (2 to 1) and freezes about 1 hour; Texas A&M Dinner Tonight 1 pint (2 cups) berries, 2 cups Greek yogurt and 1 tbsp honey, 15 bites, 1 hour freeze. Ours (2 cups berries, 1 cup yogurt, 1 tbsp honey, 60 minutes) agrees.
+# blueberry-hand-pies
+src King Arthur Baking | https://www.kingarthurbaking.com/recipes/blueberry-hand-pies-recipe
+src Baker by Nature | https://bakerbynature.com/blueberry-hand-pies/
+ok  King Arthur (8 pies) uses 2 cups flour, 1 cup butter, 1/2 cup sour cream, 2 cups blueberries, 2 tbsp cornstarch, 1/3 cup sugar, 425°F for 18-20 min; Baker by Nature 2 cups flour, 1 cup butter, 2 cups berries, 1 1/2 tbsp cornstarch, 1/4 cup sugar, 425°F 20 min. Ours (2 1/2 cups flour, 1 cup butter, 8 tbsp water, 2 cups berries, 1/3 cup sugar, 10 pies, 200°C 22 min) agrees.
+fix Pastry step now says how to make the dough (rub butter into flour and salt, stir in ice water until it holds, divide in two, chill): both sources spell out the pastry method, ours only said "make a double crust pastry"
+# bomboloni
+src Preppy Kitchen | https://preppykitchen.com/bomboloni/
+src The Slow Roasted Italian | https://www.theslowroasteditalian.com/bomboloni-italian-donuts/
+ok  Slow Roasted Italian (18 donuts) uses 3 cups flour, 1/3 cup sugar, 4 tbsp butter, 2 eggs, 2/3 cup milk, fried at 350°F for 2-3 minutes a side; Preppy Kitchen (12) 4 cups flour, 1/2 cup butter, 3 eggs, 1/2 cup milk, fried at 300-310°F for 2 1/2 minutes a side. Ours (3 1/2 cups flour, 1/4 cup butter, 2 eggs, 3/4 cup milk, 170°C, 2 minutes a side, 16) sits between them.
+# boston-cream-pie
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/boston-cream-pie
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/boston-cream-pie.html
+ok  Once Upon a Chef (serves 8) uses 1 3/4 cups milk, 4 yolks, 2/3 cup sugar, 1/4 cup cornstarch for the pastry cream, a 1 cup cake flour sponge at 350°F and a ganache of 1/2 cup cream to 4 oz chocolate; Sally's (10-12) 2 cups half-and-half, 6 yolks, 1/2 cup sugar, 1 1/2 cups flour sponge, same 1/2 cup cream to 4 oz chocolate glaze. Ours (1 1/2 cups milk, 4 yolks, 3 tbsp cornstarch, 1 1/2 cups flour sponge, 115 g chocolate to 1/2 cup cream) agrees. Their rum is not in ours.
+fix Pastry cream: after it bubbles, cook 1 more minute so the yolks reach at least 74°C (165°F): both sources cook a minute past bubbling, ours gave no safety temperature
+# bread-pudding
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/bread-pudding.html
+src Sugar Spun Run | https://sugarspunrun.com/bread-pudding
+ok  Sugar Spun Run (serves 9) uses 10 cups bread, 1 1/2 cups milk, 1 cup cream, 5 eggs, 3/4 cup sugar, 190°C; Once Upon a Chef (6-8) 4 cups bread, 2 cups milk, 4 eggs, 1 cup sugar, 175°C. Ours (8 cups bread, 2 cups milk, 1 cup cream, 4 eggs, 3/4 cup sugar, 175°C) agrees.
+fix Bake 45 -> 50 minutes and doneness is the centre at least 74°C (165°F): both sources bake 50-60 minutes until the centre is set; ours gave no egg temperature
+# brigadeiros
+src Preppy Kitchen | https://preppykitchen.com/brigadeiros/
+src Our Best Bites | https://ourbestbites.com/brazilian-brigadeiros/
+ok  Preppy Kitchen uses one 14 oz can condensed milk, 3 tbsp cocoa, 2 tbsp butter, 25 balls; Our Best Bites one 14 oz can, 4 tbsp cocoa, 2 tbsp butter, about 30 pieces. Both cook until the spatula leaves a clear track and the mixture pulls into a mass, then cool, which ours says too.
+fix Cocoa 2 -> 3 tbsp and butter 1 -> 2 tbsp: both sources use 3-4 tbsp cocoa and 2 tbsp butter per can; ours would taste weak and be too firm
+# buche-de-noel-yule-log
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/buche-de-noel-yule-log/comment-page-15/
+src Saveur | https://www.saveur.com/article/Recipes/Buche-de-Noel-Recipe
+ok  Sally's (serves 10-12) uses 6 eggs, 1 cup sugar, 12x17 pan, 350°F for 15-16 min, rolled hot in a towel, 1 1/2 cups cream filling, ganache of 6 oz chocolate to 3/4 cup cream; Saveur bakes the sponge 10-12 min at 375°F. Ours (5 eggs, 3/4 cup sugar, 25 x 38 cm pan, 190°C, 1 1/2 cups cream, 200 g chocolate to 3/4 cup cream) agrees. Their Frangelico and rum are not in ours.
+# butter-tart-squares
+src Seasons and Suppers | https://www.seasonsandsuppers.ca/butter-tart-squares/
+src Simply Stacie | https://www.simplystacie.net/butter-tart-squares/
+ok  Seasons and Suppers (8-inch pan, 16 squares) uses a crust of 1 cup flour, 1/2 cup butter, 2 tbsp sugar, a filling of 1 1/2 cups brown sugar, 2 eggs, 3 tbsp flour, 1 cup raisins, 350°F for 15 min then 20 min; Simply Stacie (9-inch, 12) 5 min crust then 35-40 min. Ours (1 1/4 cups flour, 1/2 cup butter, 1 cup brown sugar plus corn syrup, 2 eggs, 2 tbsp flour, 175°C, 15 + 25 min, "bake until set and golden") agrees.
+# butter-tarts
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/canadian-butter-tarts.html
+src Well Plated | https://www.wellplated.com/butter-tarts/
+ok  Once Upon a Chef (12 tarts) uses 3/4 cup brown sugar, 1/4 cup syrup, 4 tbsp butter, 1 egg, 1 tsp vinegar, 1 tsp vanilla, which is identical to our filling; Well Plated 2/3 cup sugar, 2 eggs, 1/3 cup syrup for 14 tarts at 350°F.
+fix Oven 200°C (400°F) -> 190°C (375°F) and bake 15 -> 25 minutes: Once Upon a Chef bakes 25 minutes at 375°F and Well Plated 25-35 minutes at 350°F; 400°F for 15 minutes browns the pastry before the filling sets
+fix Doneness: bubbling all over and set with a soft gooey centre, not "a bit runny": egg rule, both sources bake until set (Well Plated to 200°F / 93°C)
+# butterscotch-confetti-squares
+src Art and the Kitchen | https://www.artandthekitchen.com/butterscotch-confetti-squares/
+src The Salty Pot | https://thesaltypot.com/butterscotch-confetti-square/
+ok  Art and the Kitchen (8x8 pan, 16 squares) uses 10 oz butterscotch chips, 1/2 cup peanut butter, 1/4 cup butter, one 10 oz bag marshmallows; The Salty Pot (9x13, 12) 8 oz chips, 1 cup peanut butter, 1/2 cup butter, 10 oz marshmallows. Ours (1 1/2 cups chips, 1/2 cup peanut butter, 1/4 cup butter) matches Art and the Kitchen, and both cool the melted mix before adding marshmallows, as ours does.
+fix Marshmallows 3 -> 5 cups: both sources use a full 10 oz bag (about 5-6 cups of minis); ours was about half, so the squares would be mostly candy with few marshmallows
+# butterscotch-pudding
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/butterscotch-pudding/
+src Smitten Kitchen | https://smittenkitchen.com/2015/01/butterscotch-pudding/
+ok  Sally's (serves 4) uses 2 1/2 cups milk and cream, 3 yolks, 2 tbsp cornstarch, 3/4 cup dark brown sugar, 3 tbsp butter, 1 tsp vanilla; Smitten Kitchen (6) 3 cups milk, 1/4 cup cornstarch, 1/2 cup brown sugar, 2 tbsp butter, no yolks. Ours (2 1/2 cups milk, 3 yolks, 3 tbsp cornstarch, 3/4 cup sugar, 3 tbsp butter, 2 tsp vanilla, chill 2 hours) is between them. Sally's optional scotch or rum is not in ours.
+fix Custard: keep it bubbling 1 minute after it boils so the yolks reach at least 74°C (165°F): Sally's cooks 1 minute after the yolks go in and Smitten Kitchen 1 full minute at a simmer; ours gave no egg temperature
+# cake-pops
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/homemade-cake-pops/comment-page-19/
+src Brown Eyed Baker | https://www.browneyedbaker.com/cake-pops/
+ok  Sally's makes 40 pops from one 9-inch cake with about 1 cup frosting and 24 oz coating, and Brown Eyed Baker 48 pops from one 9-inch cake with about 1 cup frosting and 24 oz coating; both chill the balls 2-3 hours (or freeze 1 hour), push in a stick dipped in coating, then dip. Ours dip method, 500 g candy melts and sprinkles agree.
+fix Cake "one 23 x 33 cm" -> "one 23 cm round" and frosting 1/2 -> 1 cup: a 9x13 cake gives about 80-90 pops, not 24, and both sources use about 1 cup frosting per 9-inch cake; 24 balls of about 2 tbsp come from one round cake
+fix Roll step: chill 30 -> 120 minutes (or freeze 1 hour) until firm: both sources chill 2-3 hours or freeze 1 hour so the balls stay on the stick
+# candied-pecans
+src Brown Eyed Baker | https://www.browneyedbaker.com/cinnamon-sugar-candied-pecans-recipe/comment-page-2/
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/homemade-candied-pecans/
+ok  Brown Eyed Baker uses 1 lb pecans, 2 egg whites, 2 tbsp water, 1 cup sugar, 1 tsp salt, 250°F for 1 hour stirring every 15 minutes; Sally's 6 cups pecans, 2 whites, 2 tbsp water, 2 cups sugar, 2 tsp salt, 300°F for 45 minutes. Ours (3 cups, 1 white, 1 tbsp water, 1 cup sugar, 1 tsp salt, 120°C, 60 minutes, stir every 15) matches. The egg white is baked dry and crisp.
+fix Cinnamon 1 tbsp -> 2 tsp: both sources use 2 tsp for 4-6 cups of pecans; ours was 3 times as strong for 3 cups
+# candy-apples
+src The Recipe Critic | https://therecipecritic.com/candy-apples/
+src Tastes of Lizzy T | https://www.tastesoflizzyt.com/how-to-make-candy-apples/
+ok  The Recipe Critic (10 apples) uses 3 cups sugar, 1/2 cup corn syrup, 3/4 cup water, cooked to 300-310°F; Tastes of Lizzy T 3 cups sugar, 1/2 cup corn syrup, 1 cup water, to at least 302°F. Ours (8 small apples, 2 cups sugar, 1/2 cup corn syrup, 3/4 cup water, 150°C (300°F) hard crack, colour stirred in after) agrees.
+# cannoli
+src Cooking Classy | https://www.cookingclassy.com/cannoli/
+src Brown Eyed Baker | https://www.browneyedbaker.com/cannoli/comment-page-3/
+ok  Cooking Classy uses 32 oz strained whole milk ricotta, 1 1/2 cups powdered sugar, 3/4 cup mini chips, cinnamon for 28 cannoli, filled just before serving so shells stay crisp; Brown Eyed Baker 32 oz ricotta with 2 cups sugar (cooked). Scaled to our 2 cups ricotta, 3/4 cup icing sugar and 1/2 cup chips for 12 agrees, and draining the ricotta matches Cooking Classy.
+ok  Brown Eyed Baker's homemade shells use white wine, but ours uses ready-made shells, so there is no alcohol to remove.

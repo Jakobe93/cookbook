@@ -189,7 +189,7 @@ Whole almonds | 1 cup | P
 Salt | 1/4 tsp | S
 - Dough | | Heat the oven to 175°C (350°F). Whisk the flour, sugar, baking powder and salt. Beat in the eggs, extracts and zest, then the almonds, to a sticky dough.
 - First bake | 30 | Shape into two logs on a lined pan and bake until firm and lightly golden.
-- Slice | 10 | Cool 10 minutes, then cut on a sharp angle into 1.5 cm slices with a serrated knife.
+- Slice | 20 | Cool 20 minutes, then cut on a sharp angle into 1.5 cm slices with a serrated knife.
 - Second bake | 20 | Lay the slices flat and bake, flipping halfway, until dry and crisp. Cool completely.
 
 # french-macarons | 24 | Hard
@@ -246,9 +246,9 @@ White vinegar | 1 tsp | P
 Raisins or pecans | 1/2 cup | P
 Salt | 1/2 tsp | S
 - Pastry | 30 | Rub the cold butter into the flour and a pinch of salt until pea-sized, add ice water to bring it together, wrap and chill.
-- Shells | | Heat the oven to 200°C (400°F). Roll thin, cut 10 cm rounds and press into a muffin tin. Add a few raisins or pecans to each.
+- Shells | | Heat the oven to 190°C (375°F). Roll thin, cut 10 cm rounds and press into a muffin tin. Add a few raisins or pecans to each.
 - Filling | | Whisk the brown sugar, corn syrup, melted butter, egg, vanilla, vinegar and remaining salt. Fill each shell two-thirds full.
-- Bake | 15 | Bake until the pastry is golden and the filling is bubbling but still a bit runny in the middle. Cool in the tin.
+- Bake | 25 | Bake until the pastry is golden and the filling is bubbling all over and set, with a soft, gooey centre that is not liquid. Cool in the tin.
 
 # pumpkin-pie | 8 | Medium
 All-purpose flour | 1 1/4 cup | P
@@ -420,7 +420,7 @@ Whipping cream (35%) | 1 1/2 cup | D
 Icing sugar | 2 tbsp | P
 Salt | 1/4 tsp | S
 - Crust | 10 | Mix the crumbs, melted butter and 2 tbsp of the sugar, press into a 23 cm plate and bake at 175°C (350°F). Cool.
-- Custard | 8 | Whisk the remaining sugar, cornstarch, salt, milk and yolks and cook, whisking, until thick and bubbling. Stir in the butter and vanilla.
+- Custard | 8 | Whisk the remaining sugar, cornstarch, salt, milk and yolks and cook, whisking, until thick and bubbling, then keep it bubbling 1 minute so the yolks reach at least 74°C (165°F). Stir in the butter and vanilla.
 - Layer | | Slice the bananas over the crust and pour the warm custard over. Press plastic on the surface.
 - Chill | 240 | Chill until set. Top with cream whipped with the icing sugar.
 
@@ -581,18 +581,18 @@ Salt | pinch | S
 - Set | 30 | Press lightly into a greased 23 x 33 cm pan with buttered hands. Don't pack too hard. Cool and cut.
 
 # blondies | 16 | Easy
-Butter, melted | 1/2 cup | D
-Brown sugar | 1 cup | P
-Egg | 1 | D
+Butter, melted | 3/4 cup | D
+Brown sugar | 1 1/2 cup | P
+Eggs | 2 | D
 Vanilla extract | 2 tsp | P
-All-purpose flour | 1 cup | P
+All-purpose flour | 1 1/2 cup | P
 Baking powder | 1/2 tsp | P
 White chocolate chips | 1/2 cup | P
 Butterscotch or chocolate chips | 1/2 cup | P
 Salt | 1/4 tsp | S
 - Mix | | Heat the oven to 175°C (350°F) and line a 20 cm square pan. Whisk the butter and brown sugar, then the egg and vanilla.
 - Fold | | Fold in the flour, baking powder and salt, then the chips.
-- Bake | 25 | Spread in the pan and bake until golden and just set in the centre. Cool before cutting.
+- Bake | 30 | Spread in the pan and bake until golden and just set in the centre. Cool before cutting.
 
 # date-squares-matrimonial-cake | 16 | Easy
 Pitted dates, chopped | 2 1/2 cup | P
@@ -717,7 +717,7 @@ Flaky salt | pinch | S
 Butterscotch chips | 1 1/2 cup | P
 Smooth peanut butter | 1/2 cup | P
 Butter | 1/4 cup | D
-Coloured mini marshmallows | 3 cup | P
+Coloured mini marshmallows | 5 cup | P
 Gluten-free sprinkles | 2 tbsp | P
 - Melt | 5 | Melt the butterscotch chips, peanut butter and butter over low heat until smooth.
 - Mix | 10 | Let it cool until just warm, then fold in the marshmallows.

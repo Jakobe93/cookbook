@@ -331,14 +331,14 @@ Raspberry jam | 1/2 cup | P
 Butter, softened (frangipane) | 1/2 cup | D
 Sugar | 1/2 cup | P
 Eggs | 2 | D
-Almond flour | 1 cup | P
+Almond flour | 1 1/2 cup | P
 Almond extract | 1/2 tsp | P
 Sliced almonds | 1/4 cup | P
 Salt | pinch | S
 - Pastry | 30 | Make a sweet pastry with the flour, icing sugar, salt, butter and yolk. Press into a 23 cm tart tin and chill.
-- Blind bake | 20 | Bake at 190°C (375°F) with foil and weights until set. Lower to 175°C (350°F).
+- Blind bake | 20 | Bake at 190°C (375°F) with foil and weights for 15 minutes, then remove them and bake 5 more minutes until dry and lightly golden. Lower to 175°C (350°F).
 - Frangipane | 3 | Beat the soft butter and sugar, then the eggs, almond flour and extract.
-- Fill and bake | 35 | Spread the jam over the base, top with frangipane and scatter with sliced almonds. Bake until golden and set.
+- Fill and bake | 35 | Spread the jam over the base, top with frangipane and scatter with sliced almonds. Bake until golden and a skewer in the centre comes out clean.
 
 # peach-pie | 8 | Medium
 All-purpose flour | 2 1/2 cup | P
@@ -385,7 +385,7 @@ Egg | 1 | D
 Icing sugar | 1 cup | P
 Lemon juice | 2 tbsp | V
 Salt | 1 tsp | S
-- Pastry | 60 | Make a double crust pastry and chill.
+- Pastry | 60 | Rub the butter into the flour and salt, stir in the ice water until the dough holds, divide in two and chill.
 - Filling | 5 | Simmer half the blueberries with the sugar, cornstarch and zest until thick, then stir in the rest. Cool.
 - Shape | | Heat the oven to 200°C (400°F). Roll and cut 20 rectangles. Spoon filling onto half, top with the others and crimp with a fork. Cut a slit in each.
 - Bake | 22 | Brush with egg and bake until golden.
@@ -621,7 +621,7 @@ Salt | 1 tsp | S
 All-purpose flour | 3 cup | P
 Sugar | 1/2 cup | P
 Butter, cold, cubed | 1 1/4 cup | D
-Apples, peeled and thinly sliced | 6 | V
+Apples, peeled and thinly sliced | 8 | V
 Brown sugar | 1/2 cup | P
 Cornstarch | 2 tbsp | P
 Ground cinnamon | 2 tsp | P
@@ -840,7 +840,7 @@ Vanilla extract | 1 tsp | P
 Salt | 1/2 tsp | S
 - Prep | | Heat the oven to 220°C (425°F). Line a 23 cm springform pan with two crumpled sheets of parchment so they stand 5 cm above the rim.
 - Batter | 5 | Beat the cream cheese and sugar until smooth, then the eggs one at a time, the cream, vanilla and salt. Sift in the cornstarch and mix until silky.
-- Bake | 60 | Pour into the pan and bake until deeply browned, almost black on top, and still very jiggly in the middle.
+- Bake | 60 | Pour into the pan and bake until deeply browned, almost black on top, and still wobbly in the middle. The centre should read at least 74°C (165°F) on a thermometer.
 - Cool | 240 | Cool to room temperature; it sinks and sets. Chill if you like it firmer, or serve at room temperature for a creamy centre.
 
 # matcha-swiss-roll | 10 | Hard

@@ -8,7 +8,7 @@ Vanilla extract | 2 tsp | P
 Whipped cream | 1/2 cup | D
 Salt | 1/2 tsp | S
 - Caramelize | 4 | Melt the butter with the brown sugar and cook, stirring, until bubbling and a shade darker.
-- Custard | 8 | Whisk the cornstarch, salt, milk and yolks, then whisk into the sugar (it may seize, then melts). Cook, whisking, until it boils and thickens.
+- Custard | 8 | Whisk the cornstarch, salt, milk and yolks, then whisk into the sugar (it may seize, then melts). Cook, whisking, until it boils and thickens, then keep it bubbling 1 minute so the yolks reach at least 74°C (165°F).
 - Chill | 120 | Stir in the vanilla, pour into cups, press plastic on top and chill. Serve with whipped cream.
 
 # vanilla-bean-custard | 4 | Easy
@@ -432,7 +432,7 @@ Egg white | 1 | D
 Water | 1 tbsp | S
 Sugar | 1/2 cup | P
 Brown sugar | 1/2 cup | P
-Ground cinnamon | 1 tbsp | P
+Ground cinnamon | 2 tsp | P
 Salt | 1 tsp | S
 - Coat | | Heat the oven to 120°C (250°F). Whisk the egg white and water until frothy and toss with the pecans. Toss with the sugars, cinnamon and salt.
 - Bake | 60 | Spread on a lined pan and bake, stirring every 15 minutes, until dry and crisp. Cool and break apart.
@@ -450,8 +450,8 @@ Chopped pecans or sprinkles | 1/2 cup | P
 
 # brigadeiros | 24 | Easy
 Sweetened condensed milk (300 ml can) | 1 | D
-Cocoa powder | 2 tbsp | P
-Butter | 1 tbsp | D
+Cocoa powder | 3 tbsp | P
+Butter | 2 tbsp | D
 Chocolate sprinkles | 1/2 cup | P
 Salt | pinch | S
 - Cook | 10 | Cook the condensed milk, cocoa, butter and salt over medium-low heat, stirring constantly, until it pulls away from the pan and holds a trail when you drag a spatula through.
@@ -579,8 +579,8 @@ Salt | 1 tsp | S
 Phyllo pastry sheets, thawed | 8 | F
 Butter, melted | 1/2 cup | D
 Breadcrumbs | 1/2 cup | P
-Apples, peeled and thinly sliced | 5 | V
-Sugar | 1/2 cup | P
+Apples, peeled and thinly sliced | 4 | V
+Sugar | 1/3 cup | P
 Ground cinnamon | 1 1/2 tsp | P
 Raisins | 1/3 cup | P
 Walnuts, chopped | 1/3 cup | P

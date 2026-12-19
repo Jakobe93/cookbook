@@ -119,14 +119,14 @@ Eggs | 2 | D
 Buttermilk | 1 cup | D
 Vegetable oil | 1/2 cup | S
 Hot coffee | 1 cup | P
-Sour cherries in syrup (jar) | 2 cup | P
+Sour cherries in syrup (jar) | 3 cup | P
 Cornstarch | 2 tbsp | P
 Whipping cream (35%) | 3 cup | D
 Icing sugar | 1/3 cup | P
 Dark chocolate (for shavings) | 100 g | P
 Maraschino or fresh cherries | 12 | V
 Salt | 1 tsp | S
-- Cake | 32 | Make the chocolate batter as for a layer cake (dry ingredients, then eggs, buttermilk, oil and hot coffee) and bake in two lined 23 cm pans at 175°C (350°F). Cool fully and split each into two layers.
+- Cake | 32 | Make the chocolate batter as for a layer cake (dry ingredients, then eggs, buttermilk, oil and hot coffee) and bake in two lined 23 cm pans at 175°C (350°F) for about 30 to 35 minutes, until a toothpick comes out clean. Cool fully and split each into two layers.
 - Cherries | 3 | Drain the cherries, keeping the syrup. Simmer 1 cup syrup with the cornstarch until thick, then stir in the cherries and cool.
 - Cream | 4 | Whip the cream with the icing sugar to firm peaks.
 - Assemble | | Brush each layer with the remaining cherry syrup, then layer with cream and cherry filling. Cover with cream.
@@ -160,11 +160,11 @@ Almond extract | 1/2 tsp | P
 Mixed berries | 3 cup | V
 Coconut whipped topping | 1 cup | P
 Salt | 1/4 tsp | S
-- Prep | | Heat the oven to 175°C (350°F). Sift the flour with 3/4 cup of the sugar twice. Use an ungreased tube pan.
+- Prep | | Heat the oven to 165°C (325°F). Sift the flour with 3/4 cup of the sugar twice. Use an ungreased tube pan.
 - Meringue | 6 | Whip the whites, cream of tartar and salt to soft peaks, then add the remaining sugar slowly and whip to glossy medium peaks. Add the extracts.
 - Fold | | Sift the flour mixture over in four additions, folding gently each time so the whites stay airy.
-- Bake | 40 | Spoon into the pan, run a knife through to remove air pockets and bake until golden and springy.
-- Cool | 90 | Invert the pan right away and cool completely upside down. Loosen and serve with berries and coconut whip.
+- Bake | 45 | Spoon into the pan, run a knife through to remove air pockets and bake until golden and springy.
+- Cool | 150 | Invert the pan right away and cool completely upside down. Loosen and serve with berries and coconut whip.
 
 # boston-cream-pie | 10 | Hard
 All-purpose flour | 1 1/2 cup | P
@@ -181,7 +181,7 @@ Cornstarch | 3 tbsp | P
 Semi-sweet chocolate | 115 g | P
 Whipping cream (35%) | 1/2 cup | D
 Salt | 1/4 tsp | S
-- Pastry cream | 8 | Whisk the yolks, sugar and cornstarch. Heat the milk and whisk it in, then cook, whisking, until thick and bubbling. Stir in 1 tsp vanilla. Press plastic on top and chill 2 hours.
+- Pastry cream | 8 | Whisk the yolks, sugar and cornstarch. Heat the milk and whisk it in, then cook, whisking, until thick and bubbling, then cook 1 more minute so the yolks reach at least 74°C (165°F). Stir in 1 tsp vanilla. Press plastic on top and chill 2 hours.
 - Cake | 30 | Heat the oven to 175°C (350°F). Beat the butter and sugar, then the eggs and remaining vanilla. Add the flour, baking powder and salt alternately with the milk. Bake in a lined 23 cm round pan until springy. Cool.
 - Assemble | | Split the cake into two layers and spread the pastry cream between them.
 - Glaze | 30 | Heat the cream, pour over the chopped chocolate and stir until glossy. Pour over the top, letting it drip down the sides, and chill until set.
@@ -290,20 +290,20 @@ Salt | 1/2 tsp | S
 - Assemble | | Whip the cream with the vanilla. Split the biscuits and fill with berries, juices and cream.
 
 # banana-cake-with-brown-butter-frosting | 12 | Medium
-Ripe bananas, mashed | 3 | V
-Butter, softened | 1/2 cup | D
-Sugar | 1 cup | P
-Eggs | 2 | D
-Sour cream | 1/2 cup | D
+Ripe bananas, mashed | 4 | V
+Butter, softened | 3/4 cup | D
+Sugar | 1 1/2 cup | P
+Eggs | 3 | D
+Sour cream | 3/4 cup | D
 Vanilla extract | 2 tsp | P
-All-purpose flour | 2 cup | P
-Baking soda | 1 tsp | P
+All-purpose flour | 3 cup | P
+Baking soda | 1 1/2 tsp | P
 Butter (frosting) | 1/2 cup | D
 Cream cheese, softened | 115 g | D
 Icing sugar | 2 1/2 cup | P
 Salt | 1/2 tsp | S
 - Batter | 3 | Heat the oven to 175°C (350°F) and line a 23 x 33 cm pan. Beat the butter and sugar, then the eggs, bananas, sour cream and vanilla. Stir in the flour, baking soda and salt.
-- Bake | 30 | Bake until golden and a toothpick comes out clean. Cool.
+- Bake | 40 | Bake until golden and a toothpick comes out clean. Cool.
 - Brown butter | 5 | Melt the frosting butter and cook, swirling, until it smells nutty and the bits are brown. Chill until solid but soft.
 - Frost | | Beat the brown butter and cream cheese, then the icing sugar until fluffy. Spread over the cake.
 
@@ -373,7 +373,7 @@ Raisins | 1/2 cup | P
 Caramel or vanilla sauce | 1/2 cup | P
 Salt | 1/4 tsp | S
 - Soak | 20 | Whisk the milk, cream, eggs, sugar, butter, vanilla, cinnamon and salt. Toss with the bread and raisins in a buttered 23 x 33 cm dish and let soak.
-- Bake | 45 | Bake at 175°C (350°F) until puffed, golden and set in the middle.
+- Bake | 50 | Bake at 175°C (350°F) until puffed, golden and set in the middle, at least 74°C (165°F) on a thermometer.
 - Serve | | Serve warm with caramel or vanilla sauce.
 
 # mango-sticky-rice | 4 | Medium
@@ -442,7 +442,7 @@ Ripe bananas, sliced | 4 | V
 Whipping cream (35%) | 1 1/2 cup | D
 Icing sugar | 2 tbsp | P
 Salt | pinch | S
-- Custard | 8 | Whisk the sugar, cornstarch, salt, milk and yolks and cook, whisking, until thick and bubbling. Stir in the butter and vanilla. Cool.
+- Custard | 8 | Whisk the sugar, cornstarch, salt, milk and yolks and cook, whisking, until thick and bubbling, at least 74°C (165°F). Stir in the butter and vanilla. Cool.
 - Layer | | In a trifle bowl or dish, layer wafers, bananas and custard, three times over.
 - Top | | Whip the cream with the icing sugar and spread over the top. Crumble a few wafers on top.
 - Chill | 240 | Chill so the wafers soften into cake.
