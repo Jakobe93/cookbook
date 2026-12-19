@@ -25,7 +25,7 @@ const WIDTH = 560;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 const LICENCE_OK = /^(cc0|public domain|pd|cc by(-sa)? \d(\.\d)?( [a-z]+)?|cc by(-sa)?)$/i;
-const BAD_TITLE = /\b(map|logo|diagram|chart|menu|sign|label|packag|poster|book|cover|stamp|coin|flag|drawing|illustration|clip ?art|icon|screenshot|advert|recipe card|restaurant front|storefront|shop front|market stall|vending|statue|painting|museum)\b/i;
+const BAD_TITLE = /\b(map|logo|diagram|chart|menu|sign|label|packag|poster|book|cover|stamp|coin|flag|drawing|illustration|clip ?art|icon|screenshot|advert|recipe card|restaurant front|storefront|shop front|market stall|vending|statue|painting|museum|frozen|swanson|hungry man|tv dinner|microwave|box(ed)? meal)\b/i;
 const STOP = new Set(['with', 'and', 'the', 'a', 'of', 'in', 'on', 'style', 'easy', 'classic', 'homemade', 'quick', 'simple', 'best', 'my', 'mini', 'big', 'batch', 'one', 'pan', 'sheet', 'skillet', 'instant', 'pot', 'slow', 'cooker', 'air', 'fryer', 'baked', 'freezer', 'make', 'ahead', 'prep', 'bowls', 'bowl', 'jars', 'kit', 'packs', 'boxes', 'box', 'for', 'two', 'or']);
 
 const stem = (w) => w.replace(/(ies)$/, 'y').replace(/(es|s)$/, '');
