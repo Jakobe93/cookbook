@@ -58,7 +58,7 @@ src Rick Bayless | https://rickbayless.com/recipe/scrambled-eggs-with-mexican-fl
 src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/huevos-a-la-mexicana/
 ok  Rick Bayless: 3 tbsp fat, 3 serranos or 1 jalapeño, 1 small onion, 1 medium-large tomato, 8 eggs and a scant 1 tsp salt, vegetables 5 min over medium, eggs scrambled over medium-low; we follow it with 2 tbsp oil and 3/4 tsp salt
 ok  Chili Pepper Madness: 6 eggs, 1/2 small onion, 1-2 serranos and 1-2 Roma tomatoes (cooked 2-3 min to drive off liquid), eggs 2-3 min on medium-low, served with warm tortillas, beans and salsa, for 3; we take its tomato step and serving
-fix Both stop at soft, moist curds; we cook until no runny egg is left, as Health Canada advises
+ok  Both stop at soft, moist curds (2-3 minutes); ours matches, with a safety note
 
 # microwave-mug-omelette
 src MyPlate | https://www.myplate.gov/recipes/veggie-omelet-mug
@@ -213,7 +213,7 @@ src Maricruz Avalos | https://www.maricruzavalos.com/huevos-motulenos-the-authen
 src Saveur | https://www.saveur.com/article/Recipes/Mexico-Eggs-Tortillas-Ham-Peas/
 ok  Maricruz Avalos: 5 tomatoes, garlic, 1 habanero and 2 cups water simmered about 10 min with sautéed onion; 2 cups black beans blended with 1/2 cup water, strained and simmered with epazote 5 min; 8 eggs, 8 lightly fried tortillas, 1 cup ham, 1/2 cup peas, queso fresco and 2 fried plantains for 4; sauce and beans can be made a day or two ahead
 ok  Saveur also serves 4 with 8 tortillas, a black bean, habanero and epazote paste, a tomato-habanero salsa reduced about 10 min, ham, peas, cheese (2 oz Gouda or Edam plus 1/4 cup Cotija) and fried plantain; it uses 1 egg each between two tortillas, and we keep Maricruz's 2 eggs each; neither gives a cheese amount we could copy for queso fresco, so we use 100 g
-fix Maricruz leaves the yolks runny and Saveur fries them over easy; we cover the eggs until the yolks are set
+ok  Maricruz fries the eggs sunny-side up with a runny yolk to taste and Saveur fries them over easy; ours matches, with a safety note
 
 # montreal-smoked-meat-hash-with-eggs
 src Food Network | https://www.foodnetwork.com/recipes/montreal-smoked-meat-hash-with-chile-sauce-2126583

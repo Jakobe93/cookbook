@@ -27,7 +27,7 @@ ok  Salt kept at Alton's 1/4 tsp (Food52 uses 1/8 tsp); drying 1 hour (Alton) ra
 # joulutorttu-finnish-christmas-prune-pastries
 src Tara's Multicultural Table | https://tarasmulticulturaltable.com/joulutorttu-finnish-christmas-tarts/
 src Not Quite Nigella | https://www.notquitenigella.com/2021/12/17/joulutorttu-finnish-christmas-tart/
-fix Left out the optional Cognac in Tara's cream dough; the dough works without it
+ok  Tara's whisks 1 tbsp optional Cognac or brandy into the cream; ours matches, with an apple juice swap listed
 ok  Base is Tara's Multicultural Table (300 g prunes, 50 g sugar, 1 1/2 cups cream, 3 cups flour, 1 cup salted butter, 6 mm thick, 8 cm squares, 200°C, 12 to 15 minutes, 28 to 30 pastries); Not Quite Nigella also uses 300 g prunes, puff pastry, egg yolk wash and 200°C but shapes a wreath and bakes 20 to 25 minutes, and adds vanilla and spices to the jam (not used here)
 ok  Prunes soaked 2 hours as in Tara's (Not Quite Nigella simmers dry prunes 8 minutes); jam makes about 1 1/2 cups
 

@@ -24,7 +24,7 @@ src Japanese Cooking 101 | https://japanesecooking101.com/wprm_print/egg-and-may
 src No Recipes | https://norecipes.com/japanese-egg-toast-recipe/
 ok  Follows Japanese Cooking 101 (a ridge of Japanese mayonnaise piped around a slice of shokupan, an egg cracked in the middle, baked in a toaster oven about 10 minutes until golden, salt and pepper); it gives no oven temperature, so we use 200°C (400°F), a common toaster-oven setting
 ok  No Recipes uses about 2 tbsp mayonnaise per slice (our 1/2 cup for 4), presses a well into the bread with a spoon first, and finishes with green onion; it toasts only 4-5 minutes for a runny yolk and says to leave the egg in longer for a firmer one
-fix We bake until the yolk is firm all the way through (about 10 minutes, as Japanese Cooking 101 does), since this app serves egg dishes cooked through
+ok  We bake about 10 minutes until golden, as Japanese Cooking 101 does; the yolk is left soft (No Recipes says to leave it in longer for a firmer yolk), with a safety note
 
 # yogurt-custard-toast-with-strawberries
 src Feel Good Foodie | https://feelgoodfoodie.net/recipe/yogurt-toast/
@@ -62,7 +62,7 @@ src Olive Magazine | https://www.olivemagazine.com/recipes/baking-and-desserts/h
 src Kitchen Confidante | https://kitchenconfidante.com/hot-cross-bun-pain-perdu-french-toast
 ok  Olive Magazine, serves 2: 2 eggs, 1 tbsp light brown sugar, 1 tsp vanilla, pinch of cinnamon or mixed spice, 50 ml milk, zest of 1 large orange, 2 stale buns split, soaked 5-10 min, fried in 1 tbsp butter 2-3 min a side, orange segments macerated in 2 tsp icing sugar; ours is doubled to serve 4 and leaves out the optional orange liqueur (it works without it)
 ok  Kitchen Confidante, serves 4: 4 buns halved, 4 eggs, 2 cups buttermilk, 2-3 tbsp sugar, vanilla and 1 tsp orange zest, cooked in butter over medium-low until browned, with berries; a wetter custard, same method
-fix Fry time raised to 3-4 min a side with a set-in-the-middle (74°C) test, since the thick soaked halves need it to cook through and neither source gives a doneness test
+ok  Fry time is Olive Magazine's 2-3 min a side until golden; ours matches, without the added 74°C test
 
 # asparagus-and-goat-cheese-frittata
 src The Mediterranean Dish | https://www.themediterraneandish.com/wprm_print/asparagus-frittata

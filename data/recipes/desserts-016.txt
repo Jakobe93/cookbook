@@ -323,7 +323,7 @@ Eggs | 2 | D
 Egg yolks | 6 | D
 Vanilla extract | 2 1/2 tsp | P
 Ground cinnamon | 1/2 tsp | P
-- Custard | 25 | Heat 1 1/2 cups of the milk with a pinch of the salt until steaming. Whisk the yolks with 1/2 cup of the sugar until pale, then whisk in a little hot milk, pour it all back into the pan and cook on medium-low, stirring constantly, until it coats a spoon and reaches 74°C (do not let it boil). Stir in 1 1/2 tsp of the vanilla, strain, press plastic wrap onto the surface and chill or keep warm.
+- Custard | 25 | Heat 1 1/2 cups of the milk with a pinch of the salt until steaming. Whisk the yolks with 1/2 cup of the sugar until pale, then whisk in a little hot milk, pour it all back into the pan and cook on medium-low, stirring constantly, until thickened and it coats the back of a spoon, 3 to 4 minutes (do not let it boil). Stir in 1 1/2 tsp of the vanilla, strain, press plastic wrap onto the surface and chill or keep warm.
 - Dry mix | 15 | Heat the oven to 190°C (375°F) and grease and flour a 23 cm (9 inch) springform pan. Whisk the flour, baking powder, salt and spices, rub in the cold butter until it looks like fine crumbs, then stir in 1 cup of the sugar. Peel, core and dice the apples and toss them through.
 - Batter | 5 | Whisk the remaining 3/4 cup milk, the eggs and the remaining 1 tsp vanilla. Pour over the apple mixture and fold gently until just combined (it will be lumpy). Spread in the pan and sprinkle with the remaining 2 tbsp sugar mixed with the cinnamon.
 - Bake | 50 | Bake until golden and a toothpick in the centre comes out clean, 45 to 50 minutes.
@@ -394,10 +394,10 @@ Lemon juice | 1/2 tsp | V
 Salt | 1 pinch | S
 Slivered almonds | 1/3 cup | P
 Water | 2 tbsp | S
-- Custard | 20 | Whisk the yolks with 1/3 cup of the sugar. Heat the milk until steaming, whisk a little into the yolks, then pour all back into the pan and cook on low, stirring constantly, until it coats a spoon and reaches 74°C (do not let it boil). Strain, stir in the vanilla and chill.
+- Custard | 20 | Whisk the yolks with 1/3 cup of the sugar. Heat the milk until steaming, whisk a little into the yolks, then pour all back into the pan and cook on low, stirring constantly, until it thickens slightly to the consistency of single cream, about 5 minutes (do not let it boil). Strain, stir in the vanilla and chill.
 - Chill | 240 | Cover the surface with plastic wrap and chill at least 4 hours.
 - Praline | 15 | Line a tray with parchment. Heat the remaining 1/3 cup sugar with the water until dissolved, boil until bubbling, add the almonds and cook, stirring, about 5 minutes until deep golden. Pour onto the tray and spread thin. Keep children back; hot sugar burns badly. Cool, then break into small pieces.
-- Meringues | 15 | Whisk the whites with the icing sugar, lemon juice and salt until stiff and glossy. Drop 6 large spoonfuls into a wide pan of barely simmering water and poach 3 to 4 minutes, turning once, until puffed and firm all the way through (74°C, 165°F). Lift out onto parchment.
+- Meringues | 15 | Whisk the whites with the icing sugar, lemon juice and salt until stiff and glossy. Drop 6 large spoonfuls into a wide pan of barely simmering water and poach 2 to 3 minutes, turning once, until slightly puffed and just set. Lift out onto parchment.
 - Serve | 5 | Pour custard into 6 glasses or shallow bowls, float a meringue on each and top with praline.
 
 # apple-charlotte | 10 | Medium
@@ -685,11 +685,12 @@ Ricotta cheese, whole or part-skim, at room temperature | 680 g | D
 Eggs, at room temperature | 6 | D
 Sugar | 1/2 cup | P
 Vanilla extract | 2 tsp | P
+Amaretto liqueur (or apple juice) | 1/4 cup | P
 Orange zest | 1/2 tsp | V
 Orange marmalade, warmed (for serving) | 1/4 cup | P
 - Crust | 10 | Heat the oven to 175°C (350°F). Butter a 23 cm pie plate at least 4 cm deep generously. Grind the graham crumbs, 1 tbsp sugar, almonds and a pinch of the salt in a food processor until fine but not powdery. Press over the base and up the sides of the plate and set it on a baking sheet.
-- Filling | 10 | Mix the ricotta, eggs, 1/2 cup sugar, vanilla, orange zest and the rest of the salt and beat slowly until combined. For a smoother texture pulse briefly in a food processor.
-- Bake | 55 | Pour the filling into the crust nearly to the rim. Bake 50 to 55 minutes until the edge is browned, the center is just set with a slight wobble and a thermometer in the center reads 74°C (165°F).
+- Filling | 10 | Mix the ricotta, eggs, 1/2 cup sugar, vanilla, amaretto, orange zest and the rest of the salt and beat slowly until combined. For a smoother texture pulse briefly in a food processor.
+- Bake | 50 | Pour the filling into the crust nearly to the rim. Bake 45 to 50 minutes until the edge is browned, the center is just set with a slight wobble and a thermometer in the center reads 71°C (160°F).
 - Cool | 180 | Cool to room temperature, about 1 hour, then refrigerate at least 2 hours until chilled. Serve plain or with a spoonful of warmed marmalade.
 
 # apricot-squares | 16 | Easy

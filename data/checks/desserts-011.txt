@@ -246,7 +246,8 @@ src Souvlaki for the Soul | https://souvlakiforthesoul.com/kourabiethes-recipe/
 src Taste of Home | https://www.tasteofhome.com/recipes/kourabiedes-greek-butter-cookies/print/
 ok  Follows Souvlaki for the Soul: 100 g almonds, 250 g butter, 120 g icing sugar, 2 egg yolks, 375 g flour, 1 tsp baking powder, 1 tsp vanilla, 30 g cookies, 175°C (350°F) for 18-20 minutes, 300 g icing sugar to coat
 ok  Taste of Home has no nuts, 1 lb butter, 6 cups flour, 1 egg yolk and 3 1/2 cups sugar for 5 dozen, baked at 400°F for 12-15 minutes; its flour to butter ratio (about 1.6 to 1) is close to ours (1.5 to 1)
-fix Left out the 2 tbsp ouzo (alcohol); the dough comes together without it. Rose water goes in the dough as a flavouring instead of a spritz on the baked cookies, and the creaming is cut from 10 + 10 minutes to 5 + 3, since the long beating is not needed for a mixer
+ok  Souvlaki for the Soul beats 2 tbsp ouzo in with the yolks and vanilla; ours matches, with an apple juice swap listed
+fix Rose water goes in the dough as a flavouring instead of a spritz on the baked cookies, and the creaming is cut from 10 + 10 minutes to 5 + 3, since the long beating is not needed for a mixer
 ok  Makes about 25 cookies (Souvlaki for the Soul)
 
 # peppermint-meringue-cookies

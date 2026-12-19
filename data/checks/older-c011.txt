@@ -16,7 +16,8 @@ src RecipeTin Eats | https://www.recipetineats.com/korean-kimchi-fried-rice/
 src Taste of Home | https://www.tasteofhome.com/recipes/kimchi-fried-rice
 ok  RecipeTin Eats uses 3 cups day-old rice, 1 cup kimchi, 1/4 cup kimchi juice, 1 tbsp gochujang for 4 to 5 as a side; Taste of Home 3 cups rice, 1 cup kimchi, 1/4 cup juice, 4 fried eggs for 4. Ours (4 cups rice, 1 1/2 cups kimchi, 1/4 cup juice, 1 tbsp gochujang, 4 eggs) is a bit more rice and kimchi as it is a main with pork.
 fix Pork step: added "cooked through, 71°C (160°F)": pork must state its safe temperature (Health Canada)
-fix Eggs step: now fry "until the whites and yolks are fully set (no runny egg)" instead of leaving doneness open: no undercooked eggs
+ok  RecipeTin Eats tops the rice with a sunny-side-up fried egg with a runny yolk; ours matches, with a safety note
+
 # kitchen-sink-frittata
 src Sally's Baking Addiction | https://sallysbakingaddiction.com/frittata-recipe
 src Food Network | https://www.foodnetwork.com/recipes/nancy-fuller/kitchen-sink-frittata-3305955.amp
@@ -38,7 +39,8 @@ ok  No brown sugar: this is the low-carb version (both sources add 1-2 tbsp)
 src Maangchi | https://www.maangchi.com/recipe/gyeran-ppang
 src Beyond Kimchee | https://www.beyondkimchee.com/korean-egg-bread
 ok  Maangchi makes 3 in mini loaf pans with 1/2 cup flour, 1/2 cup milk, 3 tbsp sugar, 1 tsp baking powder, 1 tbsp butter, 1 egg in the batter, 200°C for 13 to 15 minutes; Beyond Kimchee makes 8 at 190°C with 2 cups dry mix to 1 cup milk, 2 tbsp butter, 1 egg, 20 to 25 minutes. Ours (1 cup flour to 1/2 cup milk, 1 tsp baking powder, 2 tbsp sugar, 2 tbsp butter, 1 egg, 190°C) has the same batter ratio.
-fix Bake 18 -> 20 minutes and wording: Beyond Kimchee bakes 20 to 25 minutes at 190°C; step now says the toothpick comes out clean and the egg white and yolk are fully set (no runny egg)
+fix Bake 18 -> 20 minutes: Beyond Kimchee bakes 20 to 25 minutes at 190°C; the step says the toothpick comes out clean and the egg white is set with the yolk still soft (Maangchi: longer for a solid egg), with a safety note
+
 # kung-pao-chicken
 src Once Upon a Chef | https://www.onceuponachef.com/recipes/kung-pao-chicken.html
 src RecipeTin Eats | https://www.recipetineats.com/kung-pao-chicken/comment-page-3/
@@ -62,7 +64,8 @@ src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/laksa/
 ok  RecipeTin Eats (2 bowls) uses 400 ml coconut milk, 750 ml stock, 2 tsp fish sauce, 80 g tofu puffs, 50 g vermicelli, 80 g sprouts; Chili Pepper Madness (8 servings) 800 ml coconut milk, 4 to 6 cups stock, 450 g shrimp with fish simmered 8 to 10 minutes, 1 tbsp fish sauce. Ours (800 ml coconut milk, 750 ml broth, 2 tbsp fish sauce, 400 g shrimp, 250 g noodles for 4) is richer but in range.
 fix Laksa paste 1/4 cup -> 1/2 cup: RecipeTin Eats uses 1/2 cup (135 g) paste for 2 bowls and Chili Pepper Madness about 1 cup of paste for 4 servings, ours was a quarter of that per serving (1/2 cup is still lighter, jar paste strength varies)
 fix Shrimp step: "until pink" -> "until pink and opaque, 74°C (165°F)": shellfish must state a safe doneness
-fix Eggs: boil 7 minutes -> 10 minutes until the yolks are fully set: a 7 minute egg has a runny yolk and the rule is no undercooked eggs
+ok  Eggs boiled 7 minutes so the yolks stay soft, with a safety note
+
 # lamb-biryani
 src Veena Azmanov | https://veenaazmanov.com/lamb-biryani-gosht-ki-biryani/
 src Food Network (Maya Kaimal) | https://www.foodnetwork.com/recipes/lamb-biriyani-recipe-1955597?ic1=amp_reviews
@@ -81,9 +84,10 @@ fix Lamb step 8 -> 15 minutes, added "cover and simmer 7 minutes": both sources 
 src Wholesome Yum | https://www.wholesomeyum.com/lamb-kleftiko/
 src The Mediterranean Dish | https://www.themediterraneandish.com/kleftiko-greek-lamb-in-parchment/
 ok  Wholesome Yum (serves 4) uses 700 g lamb, 450 g potatoes, 6 garlic cloves, 2 tsp rosemary, 1/4 cup olive oil, 2 tbsp lemon juice, sealed parchment at 163°C for 2 to 3 hours to 93°C; Mediterranean Dish (serves 8) 1.6 kg lamb, 3 lb potatoes, 10 garlic cloves, juice of 1 lemon, 2 1/2 tbsp oregano, sealed parchment 3 1/2 to 4 1/2 hours until it falls apart, then uncovered at 220°C 15 to 20 minutes. Ours (2 kg bone-in, 1 kg potatoes, 1 head garlic, 160°C 3 hours sealed, then 200°C 20 minutes) agrees.
-fix Dry white wine 1/2 cup -> Chicken broth 1/2 cup with 1 tsp lemon juice: no alcohol in any form (Mediterranean Dish also uses wine, ours keeps the broth substitute)
+ok  Both sources use wine; ours uses 1/2 cup dry white wine, with chicken broth and lemon juice listed as the swap
 fix Slow roast step: added "about 93°C (200°F) inside": Wholesome Yum cooks to 93 to 96°C and ours had no temperature
 fix Marinate step: "in the fridge" now applies to every length (60 minutes included): marinating must be cold
+
 # lamb-vindaloo
 src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/lamb-vindaloo/
 src The Big Man's World | https://thebigmansworld.com/lamb-vindaloo-recipe/

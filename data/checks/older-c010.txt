@@ -60,7 +60,8 @@ fix Warm step: added "until steaming hot, at least 74°C (165°F)": reheated tur
 src Muy Bueno | https://muybuenoblog.com/huevos-divorciados
 src Maricruz Avalos | https://www.maricruzavalos.com/divorced-eggs-huevos-divorciados/
 ok  Muy Bueno (serves 2): 2 eggs, 2 tortillas, 1/2 cup refried beans, 1/4 cup each salsa, tortillas fried 20-40 seconds a side; Maricruz Avalos (serves 4): 8 eggs, 8 tortillas, two tortillas per plate with beans between. Ours (4 eggs, 4 tortillas, 1 cup beans, 1/2 cup of each salsa for 2) is the same dish at double Muy Bueno's quantities.
-fix Eggs step: sunny-side up with runny yolks -> cooked until whites are firm and yolks set (74°C/165°F), timer 3 -> 4 min: both sources leave yolks runny, but our rules do not allow undercooked eggs
+ok  Both sources fry the eggs sunny-side up with runny yolks; ours matches, with a safety note
+
 # hummus-turkey-pinwheels
 src Healthy Family Project | https://healthyfamilyproject.com/recipes/turkey-hummus-pinwheels/
 src Unsophisticook | https://unsophisticook.com/turkey-hummus-pinwheels/
@@ -101,15 +102,17 @@ fix Storage 5 days -> 4 days: Love and Lemons says refrigerate up to 4 days
 # instant-pot-pot-roast
 src Jessica Gavin | https://www.jessicagavin.com/instant-pot-pot-roast/
 src Damn Delicious | https://damndelicious.net/2018/04/12/instant-pot-pot-roast/print/
-ok  Jessica Gavin: 3 lb chuck, 1 cup stock plus wine, 65 min high, natural release 15, serves 4; Damn Delicious: 3 lb chuck, 3 cups stock, 45 min high, then vegetables 6 min, serves 6. Ours (1.5 kg chuck, 1 1/2 cups broth, 60 min high, natural release 15, vegetables 5 min after, 2 tbsp cornstarch gravy) sits between them. Both use wine; ours has none.
+ok  Jessica Gavin: 3 lb chuck, 1 cup stock plus 1/2 cup dry red wine, 65 min high, natural release 15, serves 4; Damn Delicious: 3 lb chuck, 3 cups stock, 45 min high, then vegetables 6 min, serves 6. Ours (1.5 kg chuck, 1 cup broth and 1/2 cup red wine, 60 min high, natural release 15, vegetables 5 min after, 2 tbsp cornstarch gravy) sits between them and deglazes with the wine as Jessica Gavin does, with a broth and vinegar swap listed.
 fix Pressure cook step: added "done when it shreds easily with a fork (about 90°C/195°F, well above the 63°C minimum)": Jessica Gavin says braised beef is tender at 195-205°F, and ours gave no beef temperature
+
 # irish-boxty-with-eggs
 src RTE | https://www.rte.ie/lifestyle/recipes/2025/0411/1507101-trisha-lewis-boxty-with-poached-eggs-today
 src Egg Info (British Lion) | https://www.egginfo.co.uk/recipes/irish-boxty-pancakes
 ok  RTE: 250 g mash + 250 g grated raw potato, 100 g flour, 125 ml milk, 3-4 min a side; Egg Info: 450 g potato, 100 g flour, 100 ml buttermilk, 1 tsp bicarbonate, medium heat. Ours matches on the method (half boiled and mashed, half grated and squeezed, fried 4 minutes a side in butter) but not on the flour.
 fix Flour 1/2 cup -> 1 1/4 cups: both sources use 100 g (about 3/4 cup) flour per 450-500 g potato, so about 155 g (1 1/4 cups) for four russets; 1/2 cup would not hold the cakes together
 fix Baking powder 1/2 tsp -> 1 tsp and Buttermilk 1/2 cup -> 3/4 cup: scaled with the flour and potato (Egg Info 1 tsp raising agent and 100 ml buttermilk per 450 g)
-fix Eggs step: fried eggs now cooked covered until whites are firm and yolks set (74°C/165°F), timer 3 -> 4 min: RTE poaches and Egg Info fries, but our rules do not allow runny yolks
+ok  RTE poaches and Egg Info fries the eggs; ours fries them sunny-side up with runny yolks, with a safety note
+
 # italian-sub
 src The Cookie Rookie | https://www.thecookierookie.com/italian-sub
 src Food Network (Jeff Mauro) | https://www.foodnetwork.com/recipes/jeff-mauro/the-most-perfect-italian-sub-18224375.amp
@@ -132,12 +135,15 @@ src Just One Cookbook (tamagoyaki) | https://justonecookbook.com/tamagoyaki-japa
 ok  Japanese Cooking 101 (serves 2): salted salmon 3-4 minutes covered then 3 minutes after turning, miso soup 2 1/2 cups dashi to 3 tbsp miso; Tiffy Cooks also uses 2 cups dashi, 1.5 tbsp miso, 1 cup tofu, 1 tbsp wakame. Ours (2 cups dashi, 2 tbsp miso, 150 g tofu, 1 tbsp wakame, rice 1 cup to 1 1/4 cups water) agrees.
 ok  Just One Cookbook tamagoyaki: 3 eggs, 2 tsp sugar, 1 tsp soy sauce, 1 tsp mirin, 3 tbsp dashi, thin layers rolled; No Recipes uses 4 eggs, 2 tsp sugar, 1/2 tsp soy sauce. Ours matches the method and sugar (1 tsp for 2 eggs).
 fix Soy sauce 1 tbsp -> 1 tsp: both sources use only 1/2 to 1 tsp soy sauce for 3-4 eggs; 1 tbsp for 2 eggs was about four times as salty
-fix Salmon step: added "reaches 70°C (158°F)", and Rolled egg step: added "until the egg is fully set (74°C/165°F)": ours gave no fish temperature and rolled omelettes are often left soft inside
+fix Salmon step: added "reaches 70°C (158°F)": ours gave no fish temperature
+ok  Rolled egg is cooked in thin layers and rolled as the sources do, with a safety note
+
 # japanese-egg-sando
 src Just One Cookbook | https://www.justonecookbook.com/japanese-egg-sandwich/
 src Hungry Huy | https://www.hungryhuy.com/japanese-egg-sandwich/
 ok  Just One Cookbook (2 sandwiches): 3 eggs boiled 12 min, 2 tbsp mayo, 2 tsp milk, 1/4 tsp sugar, press 5 minutes, keep 2 days; Hungry Huy (2 sandwiches): 6 eggs, 4 tbsp mayo, 2 tsp milk, 1/2 tsp sugar, hard eggs 9 min. Ours (4 mashed eggs, 3 tbsp mayo, 1 tsp milk, 1/2 tsp sugar) agrees.
-fix Eggs step: all 5 eggs now boiled 10 minutes (was 4 for 10 and 1 for 6 1/2 min), plus matching wording in Filling, Build and Cut steps: Hungry Huy's centre egg is boiled 7 1/2 minutes with a soft yolk, but our rules do not allow a runny or undercooked yolk
+ok  Hungry Huy boils the centre egg 7 1/2 minutes with a soft yolk; ours matches (the other 4 eggs boil 10 minutes), with a safety note
+
 # japanese-souffle-pancakes
 src Taste of Home | https://www.tasteofhome.com/recipes/fluffy-japanese-pancakes/
 src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/fluffy-japanese-pancakes-3686850
@@ -171,7 +177,8 @@ fix Fry step: broken placeholder "{pork}" replaced with "the centre reaches 71°
 src Caroline's Cooking | https://www.carolinescooking.com/wprm_print/kaya-toast
 src Food Network (Susan Feniger) | https://www.foodnetwork.com/recipes/susan-fenigers-kaya-toast-recipe-1926064.amp
 ok  Caroline's Cooking: 2 slices bread, 2 tbsp kaya, 1/2 tbsp cold butter, 2 eggs, 1 tsp dark soy, pinch white pepper per person; Food Network: 2 tbsp jam and 1 1/2 tbsp shaved butter per sandwich, 1 egg with 1 tsp soy and a dash of white pepper. Ours (4 slices, 1/4 cup kaya, 2 tbsp butter, 4 eggs, 1 tsp soy, pinch of pepper for 2) agrees.
-fix Soft eggs step: 7 minutes steeped (very soft) -> simmered 9 minutes until whites and yolks are fully set, timer 7 -> 9: Caroline's steeps 7 minutes and Food Network boils 6 minutes for runny yolks, but our rules do not allow undercooked eggs
+ok  Caroline's takes the water off the boil, adds the eggs, covers and steeps 7 minutes for a set but soft white and a runny yolk; ours matches, with a safety note
+
 # kerala-beef-fry
 src Happy and Harried | https://happyandharried.com/2018/01/24/beef-ularthiyathu-kerala-beef-fry
 src Nish Kitchen | https://nishkitchen.com/wprm_print/kerala-beef-fry
@@ -191,7 +198,8 @@ fix Bake step: added "the centre reaches 74°C (165°F)": egg dishes must be set
 src All Day I Dream About Food | https://alldayidreamaboutfood.com/wprm_print/keto-chicken-marsala-recipe
 src Leite's Culinaria | https://leitesculinaria.com/print/low-carb-chicken-marsala
 ok  All Day I Dream About Food (serves 6): 2 lb chicken, 8 oz mushrooms, 1/2 cup Marsala, 1/3 cup broth, 1/2 cup cream; Leite's (serves 2): 8 oz chicken, 4 oz mushrooms, 1/4 cup Marsala, 1/2 cup broth, sear to 165°F (74°C). Ours (2 breasts as 4 cutlets, 250 g mushrooms, 1/2 cup broth, 1/2 cup cream, 74°C) agrees apart from the wine.
-fix Marsala wine 1/3 cup -> Chicken broth 1/3 cup + Red wine vinegar 1 tsp, Sauce step and Finish note reworded: both sources use 1/4-1/2 cup Marsala, but no alcohol is allowed; red wine is replaced by broth with 1 tbsp red wine vinegar per cup
+ok  Both sources use 1/4-1/2 cup Marsala; ours uses 1/3 cup Marsala in the sauce, with chicken broth and red wine vinegar listed as the swap
+
 # keto-gumbo
 src Wholesome Yum | https://www.wholesomeyum.com/keto-gumbo/comment-page-1/
 src Low Carb Yum | https://lowcarbyum.com/keto-gumbo

@@ -214,7 +214,8 @@ fix Brown Eyed Baker lists 1 tsp salt and Baking a Moment 1 tsp kosher salt (abo
 src Jo Cooks | https://www.jocooks.com/recipes/karydopita-greek-walnut-cake/
 src The Greek Foodie | https://thegreekfoodie.com/karidopita-greek-walnut-cake/
 ok  Amounts, 175°C oven, about 35 minutes and cooled syrup over the hot cake follow Jo Cooks (7 eggs, 3/4 cup sugar, 3 cups walnuts, 1 1/2 cups breadcrumbs, 1 tbsp each baking powder and cinnamon; 2 cups each sugar and water for the syrup); The Greek Foodie uses fewer nuts and crumbs per egg, a 200°C oven and hot syrup on a cooled cake, which gives the same soaked result
-fix Left out the 1/4 cup cognac that Jo Cooks puts in the batter and the syrup; The Greek Foodie says it can be omitted, and the cake works without it. Walnuts given as 340 g for Jo Cooks' 3 cups (12-13 oz)
+ok  Jo Cooks puts 1/4 cup cognac in the batter and 1/4 cup in the syrup; ours matches, with an apple juice swap listed
+fix Walnuts given as 340 g for Jo Cooks' 3 cups (12-13 oz)
 
 # bolo-de-fuba-brazilian-cornmeal-cake
 src Goya | https://goya.com/en/recipes/Brazilian-Cornmeal-Cake

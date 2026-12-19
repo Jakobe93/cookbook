@@ -702,7 +702,7 @@ Vegetable oil for frying | 1 l | S
 
 # kaiserschmarrn | 4 | Medium
 Raisins | 1/4 cup | P
-Water, hot | 3 tbsp | S
+Dark rum (or hot water) | 3 tbsp | P
 Butter, softened and melted | 4 1/2 tbsp | D
 Sugar | 1/2 cup | P
 Eggs, separated | 3 | D
@@ -711,8 +711,8 @@ Milk | 3/4 cup | D
 Vanilla extract | 1 tsp | P
 All-purpose flour | 3/4 cup | P
 Icing sugar, for dusting | 1 tbsp | P
-- Prep | 5 | Heat the oven to 200°C (400°F) with a rack in the middle. Soak the raisins in the hot water. Grease a 25 cm ovenproof skillet with 1 tbsp of the softened butter and coat it with 1 tbsp of the sugar.
-- Batter | 10 | Beat the egg whites, salt and 1/3 cup of the sugar to soft peaks. In a large bowl whisk the yolks, milk and vanilla, then the flour and 2 tbsp melted butter until smooth. Stir in a quarter of the whites, then fold in the rest gently.
+- Prep | 5 | Heat the oven to 200°C (400°F) with a rack in the middle. Soak the raisins in the rum: microwave them together 30 seconds and set aside. Grease a 25 cm ovenproof skillet with 1 tbsp of the softened butter and coat it with 1 tbsp of the sugar.
+- Batter | 10 | Beat the egg whites, salt and 1/3 cup of the sugar to soft peaks. In a large bowl whisk the yolks, milk, vanilla and 1 tbsp of the rum from the raisins, then the flour and 2 tbsp melted butter until smooth. Stir in a quarter of the whites, then fold in the rest gently.
 - Cook | 18 | Pour the batter into the skillet and cook over medium heat 2 minutes. Scatter the drained raisins on top and bake 14 to 16 minutes, until puffed, golden and set in the middle.
 - Tear | 7 | Melt the last 1 1/2 tbsp butter in a large skillet over medium heat. Cut the pancake into 5 cm pieces in its pan, move them to the hot skillet, sprinkle with the last 1 1/2 tbsp sugar and stir occasionally until golden. Dust with icing sugar and serve right away with fruit or jam.
 

@@ -87,7 +87,7 @@ fix Pork cooked until no pink is left (71°C), Health Canada's temperature, sinc
 src Korean Bapsang | https://www.koreanbapsang.com/?p=146
 src Maangchi | https://www.maangchi.com/recipe/jjajangmyeon
 ok  Follows Korean Bapsang (serves 4: 5 tbsp chunjang fried 2-3 minutes with 2 tbsp oil, 1 tbsp sugar and 1 tbsp oyster sauce; 8-10 oz pork, 1 extra-large onion, 8 oz each cabbage and zucchini; 1 cup stock boiled 3-4 minutes and 1 tbsp starch in 1/4 cup stock). Maangchi (serves 2-3) uses 1/4 cup plus 1 tbsp chunjang fried 1 minute, pork belly, radish and potato, 2 cups water simmered 10 minutes and thickened with potato starch, the same build
-ok  Korean Bapsang's 1 tbsp rice wine in the pork marinade is left out, as the dish works without it
+ok  Korean Bapsang puts 1 tbsp rice wine in the pork marinade; ours matches, with a stock and rice vinegar swap listed
 fix Pork stir-fried until no pink is left (71°C), Health Canada's temperature for pork; Korean Bapsang only says until no longer pink. Noodle weight is its 4 servings of about 6 oz each
 
 # taiwanese-three-cup-chicken-san-bei-ji
@@ -247,7 +247,7 @@ ok  Neither source gives a walnut amount (we use 1/2 cup) or a time per side for
 src Food Network | https://www.foodnetwork.com/fnk/recipes/huevos-rotos-9968623
 src Spanish Sabores | https://spanishsabores.com/huevos-rotos-spanish-broken-eggs-recipe/
 ok  Follows Food Network (serves 2: 1 lb baby potatoes and an onion roasted at 425°F 15-20 minutes with 2 tsp smoked paprika, 1 tsp pepper and 1/3 cup olive oil; 4 slices jamón fried 30 seconds a side in 1/4-1/3 cup oil; 2 eggs basted in the paprika oil; parsley and pepper flakes); Spanish Sabores slow-fries 4 sliced potatoes with onion, green pepper and garlic on low 30 minutes, sets 4 eggs on top under a lid, breaks the yolks and adds chorizo and serrano
-fix Food Network bastes off the heat until the yolks are just barely set; we keep the pan on low and cover it until the yolks are firm, as Health Canada advises for eggs
+ok  Food Network bastes the eggs in the paprika oil off the heat until the yolks are just barely set; ours matches, with a safety note
 
 # batata-wa-bayd-lebanese-potatoes-and-eggs
 src Tara's Multicultural Table | https://tarasmulticulturaltable.com/batata-wa-bayd-mfarakeh-lebanese-potatoes-and-eggs/
@@ -272,7 +272,7 @@ ok  Caroline's Cooking uses 1 1/2 cups semolina, 1/3 cup flour, 1 tsp yeast, 2 t
 src Caroline's Cooking | https://www.carolinescooking.com/flamenco-eggs-huevos-a-la-flamenca
 src The Spanish Chef | https://www.thespanishchef.com/recipes/eggs-chorizo-tomato
 ok  Follows Caroline's Cooking (serves 2: 1/2 red pepper, 1/2 onion, 1 garlic clove, 2 peeled tomatoes, 1 tbsp oil, 2 oz chorizo crisped 1-2 minutes a side, 1 tsp paprika, 4 eggs, 2 slices serrano, 3 tbsp peas, baked at 400°F/200°C about 10 minutes); The Spanish Chef uses canned tomatoes, onion, garlic, chorizo, peas and asparagus, bakes 5 eggs at 180°C 7-8 minutes and serves bread
-fix Caroline's bakes about 10 minutes and says to go longer for firmer yolks; we bake 13-15 minutes until the yolks are firm, as Health Canada advises
+ok  Caroline's bakes about 10 minutes with soft yolks and says to go longer for firmer yolks; ours matches, with a safety note
 
 # revuelto-de-setas-y-jamon-spanish-scrambled-eggs-with-mushrooms-and-ham
 src Spanish Food Guide | https://www.spanishfoodguide.com/?p=1359
@@ -285,7 +285,7 @@ fix Spanish Food Guide allows soft, creamy eggs; we cook them until fully set (7
 src Turkeys for Life | https://www.turkeysforlife.com/2026/07/minced-beef-eggs-kiymali-yumurta.html
 src Cooking Gorgeous | https://cookingorgeous.com/blog/kiymali-yumurta-turkish-ground-beef-and-eggs/
 ok  Follows Turkeys for Life (serves 2: 150 g lean minced beef, 4 eggs, onion, large tomato, bell pepper, 2 garlic cloves, 2 tsp tomato paste, 1 tsp each allspice, paprika, chilli flakes and dried thyme, 1 tbsp sunflower oil, a splash of water, simmered covered 10 minutes on low); Cooking Gorgeous uses 150 g ground beef or lamb, onion, 2 tomatoes, 1/2 tbsp tomato paste, chili, 1/2 tsp salt and 1/2 cup water, which sets our water amount
-fix Turkeys for Life poaches the eggs about 3 minutes for soft yolks; we follow Cooking Gorgeous's 5-7 minutes covered for fully set eggs, as Health Canada advises
+ok  Turkeys for Life poaches the eggs covered for about 3 minutes for soft yolks; ours matches, with a safety note
 
 # muhlama-turkish-black-sea-cheese-and-cornmeal
 src Cooking Gorgeous | https://cookingorgeous.com/blog/kuymak-mihlama/

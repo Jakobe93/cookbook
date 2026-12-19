@@ -114,7 +114,7 @@ ok  UMass also toasts the millet, softens onion with celery and pepper in a litt
 src Just One Cookbook | https://www.justonecookbook.com/japanese-mushroom-rice
 src RecipeTin Japan | https://japan.recipetineats.com/shimeji-gohan-rice-with-shimeji-mushrooms/
 ok  Follows Just One Cookbook (about 7 oz mixed mushrooms on 1 1/2 US cups short-grain rice in 400 ml liquid of dashi plus 2 tbsp each soy sauce, mirin and sake and 1/2 tsp kosher salt, which is 1/4 tsp table salt; soaked 20 to 30 minutes, 10 to 12 minutes to boil, 12 to 15 on low, 15 to steam, butter and chives; serves 4; keeps 2 days or freezes 1 month)
-ok  Sake left out and replaced with the same amount of dashi, since the rice works without it; mirin stays, as it cooks with the rice for over 20 minutes. Just One Cookbook suggests kombu and shiitake dashi for vegetarians, so we use that
+ok  Just One Cookbook uses 2 tbsp sake in the 400 ml cooking liquid; ours matches (310 ml dashi plus soy sauce, mirin and sake), with more kombu dashi listed as the swap; mirin cooks with the rice. Just One Cookbook suggests kombu and shiitake dashi for vegetarians, so we use that
 ok  RecipeTin Japan also soaks 360 ml rice 30 minutes and lays shimeji on top without stirring, in 295 ml dashi with sake, light soy and salt, and suggests kombu dashi for a vegetarian version
 
 # curd-rice-thayir-sadam

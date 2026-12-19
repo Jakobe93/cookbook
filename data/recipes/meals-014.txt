@@ -62,7 +62,7 @@ Salt | taste | S
 - Rice | 20 | Cook the rice with 1 1/4 cups water, covered, on low until tender.
 - Salmon | 10 | Salt the salmon and broil or pan-fry until the skin is crisp and it flakes and reaches 70°C (158°F).
 - Miso soup | 4 | Warm the dashi, add the soaked wakame and cubed tofu, then whisk in the miso off the heat. Add green onions.
-- Rolled egg | 4 | Beat the eggs with the soy sauce and sugar and cook in thin layers in a small pan, rolling each layer up, until the egg is fully set (74°C/165°F). Slice.
+- Rolled egg | 4 | Beat the eggs with the soy sauce and sugar and cook in thin layers in a small pan, rolling each layer up. Slice. For young kids, pregnancy or older adults, cook until the egg is fully set.
 - Serve | | Serve everything in small bowls with the pickles.
 
 # tamagoyaki-on-rice | 2 | Medium
@@ -90,7 +90,7 @@ Fresh parsley | 1 tbsp | V
 Salt | pinch | S
 - Batter | | Heat the oven to 190°C (375°F). Whisk the flour, baking powder, sugar and salt with the milk, butter and 1 egg until smooth.
 - Fill | | Grease 6 cups of a large muffin tin or ramekins and fill each halfway with batter. Sprinkle with cheese and crack an egg into each.
-- Bake | 20 | Bake until the bread is golden, a toothpick in the bread comes out clean and the egg white and yolk are fully set (no runny egg). Sprinkle with parsley and a pinch of salt.
+- Bake | 20 | Bake until the bread is golden, a toothpick in the bread comes out clean and the egg white is set with the yolk still soft (bake a few minutes longer for a solid egg). For young kids, pregnancy or older adults, cook until the yolk is firm. Sprinkle with parsley and a pinch of salt.
 
 # jianbing-chinese-breakfast-crepe | 2 | Medium
 All-purpose flour | 1/2 cup | P
@@ -244,7 +244,7 @@ Salt and pepper | taste | S
 - Potatoes | 20 | Boil 2 potatoes until tender and mash. Grate the other 2 raw and squeeze dry in a towel.
 - Batter | | Mix the mashed and grated potatoes with the flour, baking powder, buttermilk, green onions, salt and pepper.
 - Fry | 15 | Fry spoonfuls in butter over medium until deep golden and cooked through, about 4 minutes a side.
-- Eggs | 4 | Fry the eggs, covering the pan for the last minute, until the whites are firm and the yolks are set (74°C/165°F), and serve on the boxty with sour cream.
+- Eggs | 3 | Fry the eggs sunny-side up until the whites are set and the yolks are runny, and serve on the boxty with sour cream. For young kids, pregnancy or older adults, cook until the yolk is firm.
 
 # croissant-breakfast-sandwiches | 4 | Easy
 Butter croissants | 4 | B

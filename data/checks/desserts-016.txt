@@ -115,7 +115,7 @@ src Cooking Classy | https://www.cookingclassy.com/irish-apple-cake-custard-sauc
 src The View from Great Island | https://theviewfromgreatisland.com/irish-apple-cake/
 ok  Base is Cooking Classy: 3 cups flour, 1 tbsp baking powder, 3/4 cup cold butter, 1 cup plus 2 tbsp sugar, about 1 1/2 lb Granny Smith apples, 3/4 cup milk, 2 eggs, 190°C (375°F), 45-50 minutes; custard of 6 yolks, 1 1/2 cups milk, 1/2 cup sugar. The custard matches The View from Great Island (6 yolks, 1 1/2 cups milk, 6 tbsp sugar)
 ok  The View from Great Island makes a creamed butter cake with sliced apples and oat streusel at 175°C for 50-60 minutes, a different style, so I used it only to check the apple weight (about 450-680 g), custard ratios and that 45-60 minutes is right
-fix Neither source gives a temperature for the custard; I cooked it to 74°C, Health Canada's temperature for egg dishes
+ok  Custard cooked until it thickens and coats the back of a spoon, 3 to 4 minutes, as Cooking Classy does; ours matches
 
 # dundee-cake
 src Delicious magazine | https://www.deliciousmagazine.co.uk/recipes/dundee-cake/
@@ -140,7 +140,8 @@ ok  I used the National Trust amounts but baked at 180°C (the temperature Bakin
 src Food Network (Rachel Khoo) | https://www.foodnetwork.com/recipes/iles-flottantes-2126390.amp
 src Saveur (Daniel Boulud) | https://www.saveur.com/recipes/ile-flottante/
 ok  Base is Rachel Khoo (Food Network): 500 ml milk, 4 yolks, 80 g sugar, vanilla, chill 4 hours; praline of 75 g sugar and 50 g almonds; meringues poached 2-3 minutes. Saveur uses 2 cups milk, 6 yolks, 1/4 cup sugar and poaches meringues 3-4 minutes, and spins caramel on top, which I left out
-fix Neither source gives a custard temperature; I cooked it to 74°C, Health Canada's temperature for egg dishes. Khoo's 2 egg whites with 45 g icing sugar make very small islands (Saveur uses about 1 white per island); I used 3 whites and 1/2 cup icing sugar for 6 islands. Vanilla extract in place of a pod, and I left out the pepper in Khoo's custard. The custard keeps about 3 days but the assembled dessert is best the same day
+ok  Custard follows Khoo (cooked gently, never boiled, until it thickens slightly to the consistency of single cream, about 5 minutes) and the meringues poach 2 to 3 minutes until just set; ours matches
+fix Khoo's 2 egg whites with 45 g icing sugar make very small islands (Saveur uses about 1 white per island); I used 3 whites and 1/2 cup icing sugar for 6 islands. Vanilla extract in place of a pod, and I left out the pepper in Khoo's custard. The custard keeps about 3 days but the assembled dessert is best the same day
 
 # apple-charlotte
 src Sainsbury's Magazine | https://www.sainsburysmagazine.co.uk/recipes/desserts/apple-charlotte-pudding
@@ -265,8 +266,8 @@ ok  Base Food Network: 4 eggs, 3/4 cup sugar, 2 tbsp water, 10 tbsp butter, 1 cu
 # italian-ricotta-pie
 src King Arthur Baking | https://www.kingarthurbaking.com/recipes/ricotta-pie-recipe
 src America's Test Kitchen | https://www.americastestkitchen.com/recipes/4892-italian-ricotta-pie-ricotta-torta
-fix Baked to 74°C (165°F) in the center instead of King Arthur's 71°C (160°F), Health Canada's temperature for egg dishes; this adds a few minutes (50-55 instead of 45-50)
-fix Left out the optional 1/4 cup amaretto liqueur from the King Arthur recipe; the pie works without it
+ok  Bakes 45 to 50 minutes until the centre reads 71°C (160°F), as King Arthur does; ours matches
+ok  King Arthur adds 1/4 cup amaretto liqueur (optional) to the filling; ours matches, with an apple juice swap listed
 ok  Base King Arthur: 3 cups (680 g) ricotta, 6 eggs, 1/2 cup sugar, 2 tsp vanilla, 1/3 cup graham crumbs and 1/4 cup almonds crust, 175°C (350°F). America's Test Kitchen uses about 1.36 kg ricotta with 3 eggs and 2 yolks, 1 cup sugar and a much hotter bake (260°C then 165°C) to a 77°C center, so I kept the simpler King Arthur method; the lemon/orange zest and vanilla flavouring in both match. Orange zest is from King Arthur's optional list
 
 # apricot-squares

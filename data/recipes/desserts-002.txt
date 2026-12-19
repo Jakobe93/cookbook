@@ -320,7 +320,7 @@ Vanilla ice cream | 1 cup | D
 Salt | pinch | S
 - Prep | | Heat the oven to 220°C (425°F). Butter four ramekins and dust with cocoa.
 - Batter | 3 | Melt the chocolate and butter. Whisk in the icing sugar, then the eggs and yolks, then the flour and salt.
-- Bake | 13 | Divide among the ramekins and bake until the edges are firm and the centres still soft but a thermometer in the centre reads 74°C (165°F).
+- Bake | 13 | Divide among the ramekins and bake until the edges are firm and the centres still soft. For young kids, pregnancy or older adults, bake until the centre is set.
 - Unmould | 1 | Rest 1 minute, run a knife around and invert onto plates. Serve right away with ice cream.
 
 # tiramisu | 9 | Medium

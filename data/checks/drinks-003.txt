@@ -386,4 +386,4 @@ src Seasoned Skillet | https://seasonedskilletblog.com/peanut-punch/
 src Jamaican Foods and Recipes | https://jamaicanfoodsandrecipes.com/peanut-punch-recipe/
 ok  Base is Seasoned Skillet for 3 servings (1 cup raw peanuts, 1/2 cup oats, 1/4 cup condensed milk, 1/4 tsp nutmeg, 1/2 tsp cinnamon, blended and strained, chilled before serving); cinnamon cut to 1/4 tsp and vanilla set at 2 tsp as a middle between its 1 tbsp vanilla and the other source's 1/2 tsp.
 ok  Jamaican Foods and Recipes blends a much smaller 35 g of peanuts into 250 ml milk for 2 servings, strains through cheesecloth and serves cold, not over ice, and keeps it up to 3 days in the fridge, matching our strain, chill and keeps 3.
-fix Both sources add stout (131 ml Guinness there, 1/2 cup here). Left it out entirely and replaced it with 1/2 cup extra milk, which both pages give as their non-alcoholic version.
+ok  Both sources add stout (131 ml Guinness at Jamaican Foods, 1/2 cup at Seasoned Skillet); ours uses 1/2 cup stout, with whole milk listed as the swap, as Seasoned Skillet suggests for a virgin punch

@@ -463,7 +463,7 @@ Eggs | 2 | D
 Sliced cooked ham | 6 | M
 - Pasta | 12 | Bring 7 cups of water and the salt to a boil and cook the macaroni as the package says for al dente, or 1 to 2 minutes longer for soft. Drain and divide between two large bowls.
 - Broth | 6 | In another pot, bring the stock, soy sauce, oyster sauce, bouillon powder, sesame oil and sugar to a boil over high heat. Add the frozen vegetables and boil about 1 minute until hot and floating. Take off the heat and cover.
-- Eggs | 5 | Heat the oil in a skillet over medium heat and fry the eggs, covering the pan for the last 2 minutes, until the whites and yolks are firm.
+- Eggs | 5 | Heat the oil in a skillet over medium heat and fry the eggs sunny-side up until the whites are set and the yolks are still runny. For young kids, pregnancy or older adults, cook until the yolk is firm.
 - Serve | 2 | Top each bowl of macaroni with 3 slices of ham and an egg, ladle the hot broth over and serve right away.
 
 # pan-con-chicharron-peruvian-pork-belly-sandwiches | 6 | Medium
@@ -799,7 +799,8 @@ Black pepper | 1/4 tsp | S
 All-purpose flour | 1 tbsp | P
 Japanese curry powder (like S&B) | 1/2 tbsp | P
 Tomato paste | 1 tbsp | P
-Beef broth | 4 1/2 cup | P
+Beef broth | 4 cup | P
+Dry red wine (or beef broth + 1 tsp red wine vinegar) | 1/2 cup | P
 Honey | 1 tbsp | P
 Worcestershire sauce | 1 tbsp | P
 Milk | 2 tbsp | D
@@ -808,7 +809,7 @@ Japanese curry roux blocks (like S&B Golden Curry or House Vermont Curry) | 200 
 Japanese short-grain rice | 3 cup | P
 Water | 3 1/2 cup | S
 - Caramelize the onions | 30 | In a heavy pot over medium heat, cook the onions in half the butter and oil, stirring, 20-25 minutes, then on medium-low until soft and lightly caramelized. Meanwhile soak the potato chunks in water.
-- Sear the beef | 10 | Season the beef with the salt and pepper and dust it with the flour. Sear it in batches in a skillet over medium-high heat in the rest of the butter and oil, 3-4 minutes a side. Pour 1/2 cup of the broth into the hot skillet and scrape up the browned bits.
+- Sear the beef | 10 | Season the beef with the salt and pepper and dust it with the flour. Sear it in batches in a skillet over medium-high heat in the rest of the butter and oil, 3-4 minutes a side. Deglaze the hot skillet with the wine, scraping up the browned bits.
 - Build the curry | 5 | Add the garlic, ginger, curry powder and tomato paste to the onions and stir 1 minute. Add the beef with its juices and the skillet liquid, the carrot, mushrooms and the rest of the broth. Cover, bring to a boil and skim off any foam.
 - Simmer | 105 | Stir in the honey, Worcestershire, milk and bay leaf. Cover and simmer on low about 1 3/4 hours until the beef is tender. Meanwhile rinse the rice and cook it with the water in a rice cooker or covered pot.
 - Potatoes | 15 | Drain the potatoes, add them and simmer covered about 15 minutes until tender. Remove the bay leaf and turn off the heat.

@@ -332,7 +332,7 @@ src Kawaling Pinoy | https://www.kawalingpinoy.com/kwek-kwek/
 src Panlasang Pinoy | https://panlasangpinoy.com/?p=2237
 ok  Kawaling Pinoy uses 36 hard-boiled quail eggs with 1 cup flour, 1 cup cold water, baking powder, orange powder, deep-fried at 175°C (350°F) for 2 to 4 minutes, with a vinegar-ketchup dip; Panlasang Pinoy uses 12 to 18 eggs with 1 cup flour, 3 tbsp cornstarch and 3/4 to 1 cup water, and gives no oil temperature
 ok  I scaled to 24 eggs with 1 cup flour and 3/4 cup water, a middle between the two, and halved the Kawaling Pinoy vinegar dip, leaving out their seasoning-powder packet
-fix  Eggs boiled 5 minutes so the yolks are fully set, since the sources give no time or only about 3 to 4 minutes
+ok  Eggs boiled about 3 to 4 minutes until hard-boiled, as Kawaling Pinoy does
 
 # menchi-katsu-japanese-ground-meat-cutlets
 src RecipeTin Japan | https://japan.recipetineats.com/menchi-katsu-ground-meat-cutlet/comment-page-1/

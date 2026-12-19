@@ -149,7 +149,7 @@ fix Eggs fried and covered until the yolks are firm, since neither source gives 
 src Christie at Home | https://christieathome.com/blog/hong-kong-style-macaroni-soup
 src What To Cook Today | https://whattocooktoday.com/hong-kong-macaroni-soup.html
 ok  Follows Christie at Home (for 2 bowls: 8 oz macaroni, 4 cups low-sodium chicken stock with 1 tbsp each soy and oyster sauce and 1/2 tsp each sesame oil, bouillon powder and sugar, 1 cup frozen mixed vegetables boiled 30-45 seconds, a fried egg and 2-3 ham slices per bowl); What To Cook Today uses the same lightly seasoned chicken broth with corn, carrot and peas, 250 g macaroni for 5, and luncheon meat or ham with eggs
-fix Christie fries the eggs with runny yolks; we cover them for the last 2 minutes until the yolks are firm
+ok  Christie fries the eggs sunny-side up until the whites are set and the yolks are still runny; ours matches, with a safety note
 
 # pan-con-chicharron-peruvian-pork-belly-sandwiches
 src SBS Food | https://www.sbs.com.au/food/recipes/peruvian-pork-roll-pan-con-chicharron
@@ -265,7 +265,7 @@ src Just One Cookbook | https://www.justonecookbook.com/wprm_print/japanese-beef
 src Just Hungry | https://justhungry.com/node/551
 ok  Just One Cookbook: 1 1/4 lb chuck, 2 large onions caramelized, 1 potato, 1 carrot, 6 mushrooms, 4 cups stock, simmered about 1 3/4 hours, potatoes 15 min, then a 200-240 g box of roux added a bit at a time; it uses honey as its own swap for grated apple, which we use
 ok  Just Hungry: 450-500 g beef, slow-cooked onions, carrots, apple and potatoes simmered at least 1 hour and thickened with a curry roux; both say freeze without the potatoes, and JOC gives 3 days in the fridge and 1 month frozen
-ok  JOC deglazes with 1/2 cup red wine; we left it out and used 1/2 cup more broth, as the curry works without it
+ok  JOC deglazes with 1/2 cup red wine; ours matches, with a beef broth and red wine vinegar swap listed
 
 # chicken-nasi-goreng
 src Once Upon a Chef | https://www.onceuponachef.com/recipes/chicken-nasi-goreng-indonesian-fried-rice.html

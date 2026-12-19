@@ -398,7 +398,7 @@ Vegetable oil | 1 tbsp | S
 - Paste | 3 | Fry the laksa paste in the oil until fragrant.
 - Broth | 10 | Add the coconut milk, broth, fish sauce and sugar and simmer. Add the halved tofu puffs.
 - Shrimp | 3 | Add the shrimp and cook until pink and opaque, 74°C (165°F).
-- Serve | 10 | Boil the eggs for 10 minutes until the yolks are fully set, then halve. Cook the noodles. Divide noodles and sprouts among bowls, ladle over the soup and top with egg, herbs and lime.
+- Serve | 10 | Boil the eggs for 7 minutes so the yolks stay soft, then halve. For young kids, pregnancy or older adults, cook until the yolk is firm. Cook the noodles. Divide noodles and sprouts among bowls, ladle over the soup and top with egg, herbs and lime.
 
 # khao-soi | 4 | Medium
 Chicken thighs, bone-in | 6 | M
@@ -640,10 +640,10 @@ Milk | 1 tsp | D
 Soft white bread slices (milk bread) | 4 | B
 Butter | 1 tbsp | D
 Salt and white pepper | taste | S
-- Eggs | 10 | Boil all 5 eggs for 10 minutes so the yolks are fully set. Cool in ice water and peel.
-- Filling | | Mash 4 of the hard-boiled eggs finely and mix with the mayo, sugar, milk, salt and white pepper.
-- Build | | Butter the bread, spread with the egg salad and set the whole egg, halved, in the middle so it shows when cut.
-- Cut | | Cut off the crusts and slice through the middle of the whole egg.
+- Eggs | 10 | Boil 4 of the eggs for 10 minutes so the yolks are fully set, and the last egg for 7 1/2 minutes so the yolk stays soft. Cool in ice water and peel. For young kids, pregnancy or older adults, boil the soft-yolk egg 10 minutes as well so the yolk is firm.
+- Filling | | Mash the 4 hard-boiled eggs finely and mix with the mayo, sugar, milk, salt and white pepper.
+- Build | | Butter the bread, spread with the egg salad and set the whole soft-boiled egg in the middle so it shows when cut.
+- Cut | | Cut off the crusts and slice through the middle of the soft-boiled egg.
 
 # bacon-ranch-pasta-salad | 6 | Easy
 Rotini | 400 g | P

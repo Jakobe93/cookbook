@@ -312,7 +312,8 @@ fix Left out the white pepper, cloves and bouillon powder from Chili Pepper Madn
 src King Arthur Baking | https://www.kingarthurbaking.com/recipes/khachapuri-georgian-cheese-bread-recipe
 src Once Upon a Chef | https://www.onceuponachef.com/recipes/khachapuri-georgian-cheese-bread.html
 ok  Dough and filling follow King Arthur (330 g bread flour, 1 cup milk, 3 tbsp butter, 2 tsp yeast, 1 to 1 1/2 hour rise; mozzarella, ricotta, feta, egg and herbs; 375°F, bake 15 to 20 minutes, then eggs 8 to 15 minutes). Once Upon a Chef agrees on the shape (4 oval boats, egg cracked into the centre) but uses Gruyere, cheddar and feta and a 400°F then 450°F bake
-fix Both sources suggest a runny yolk. I bake the eggs 12 to 15 minutes (King Arthur's firmer option) until the whites are set and yolks are firm, to avoid undercooked egg. Salt is listed as a single total (1 1/2 tsp dough, 1/2 tsp filling) and each boat is cut in half to give 8 snack servings
+ok  King Arthur bakes the eggs 8 to 10 minutes for soft-set yolks, or 12 to 15 for firmer ones; ours matches, with a safety note
+fix Salt is listed as a single total (1 1/2 tsp dough, 1/2 tsp filling) and each boat is cut in half to give 8 snack servings
 
 # simit-turkish-sesame-bread-rings
 src King Arthur Baking | https://www.kingarthurbaking.com/recipes/turkish-simit-breads-recipe

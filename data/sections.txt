@@ -403,7 +403,7 @@ cheese-shell-chicken-enchiladas | Cheese shells: 1 | Filling: 2,3,5 | To bake: 4
 grilled-salmon-with-avocado-salsa | Salmon: 1,2,3,10,11 | Avocado salsa: 4-9
 meatza-meat-crust-pizza | Meat crust: 1-5,11 | Toppings: 6-10
 cabbage-rolls-with-cauliflower-rice | Cabbage rolls: 1-9,12 | Sauce: 10,11
-keto-chicken-marsala | Chicken: 1,11,12 | Marsala sauce: 2-9 | To finish: 10
+keto-chicken-marsala | Chicken: 1,10,11 | Marsala sauce: 2-8 | To finish: 9
 caprese-stuffed-chicken | Chicken: 1,6-9 | Filling: 2,3,4 | To finish: 5
 vegan-enchiladas-verdes | Filling: 2-6,12,13 | Cashew crema: 8,9 | Enchiladas: 1,7 | To serve: 10,11
 chickpea-pot-pie | Filling: 1-12,14 | Topping: 13
@@ -438,7 +438,7 @@ crab-cakes-with-remoulade | Crab cakes: 1-9,14,16 | Remoulade: 10-13 | To serve:
 sea-bass-with-lemon-herb-butter | Fish: 1,10,11 | Lemon herb butter: 2-7 | Sides: 8,9
 eggplant-involtini | Eggplant: 1,10,11 | Filling: 2-7,9 | Sauce: 8
 duck-a-l-orange | Duck: 1,10 | Orange sauce: 2-9
-instant-pot-pot-roast | Pot roast: 1-9,11,12 | Gravy: 10
+instant-pot-pot-roast | Pot roast: 1-10,12,13 | Gravy: 11
 freezer-lasagna | Meat sauce: 2-5,10,12 | Cheese filling: 6-9,11 | Noodles: 1
 chicken-and-black-bean-freezer-burritos | Filling: 1-7,9,10 | To roll: 8
 teriyaki-beef-prep-bowls | Beef: 1,12 | Teriyaki sauce: 2-7 | Bowls: 8-11

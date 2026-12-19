@@ -214,7 +214,7 @@ src Caroline's Cooking | https://carolinescooking.com/kladdkaka-swedish-sticky-c
 src Saveur | https://www.saveur.com/swedish-gooey-chocolate-cake-recipe
 ok  Amounts follow Caroline's Cooking (1/2 cup melted butter, 1 cup sugar, 2 eggs, 2/3 cup flour, 1/4 cup cocoa, 1/4 tsp salt, vanilla; 18-20 cm springform at 200°C for 10-15 minutes; serves 6)
 ok  Saveur uses 10 tbsp butter, 1 cup sugar, 7 tbsp cocoa, 2 eggs and 1 cup cake flour in a 23 cm springform at 200°C for about 10 minutes, cooled and chilled an hour
-fix Both sources pull the cake while the centre is still wet and wobbly; we bake a few minutes longer until the centre reaches 74°C, Health Canada's temperature for egg dishes, so it is fudgy but not raw
+ok  Both sources pull the cake at 200°C after 10 to 15 minutes while the centre is still wet and wobbly; ours matches, with a safety note
 
 # chess-pie
 src Well Plated | https://www.wellplated.com/chess-pie/

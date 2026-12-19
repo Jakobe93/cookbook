@@ -16,7 +16,8 @@ ok  Both make 4 cakes in 6 oz ramekins with 1/2 cup butter, 2 eggs and 2 yolks; 
 fix Dark chocolate 115 g -> 170 g: Sally uses 170 g and Food Network 6 oz (170 g) for 1/2 cup butter and 4 cakes; ours was about a third short
 fix Icing sugar 1 cup -> 1/2 cup: Sally uses 1/2 cup (60 g) confectioners' sugar, Food Network 1/4 cup granulated; ours was double and would be too sweet and cakey
 fix Flour 1/3 cup -> 1/4 cup: Sally uses 1/4 cup (31 g), Food Network 2 tbsp; ours was above both and would set the centre
-fix Bake step: added a 74°C (165°F) centre reading because the batter has 2 whole eggs and 2 yolks and the centre is meant to stay soft (egg safety rule)
+ok  Bake until the edges are firm and the centres still soft, as both sources do, with a safety note
+
 # lemon-bars
 src Sally's Baking Addiction | https://www.sallysbakingaddiction.com/lemon-bars-recipe/
 src Once Upon a Chef | https://onceuponachef.com/recipes/luscious-lemon-bars.html

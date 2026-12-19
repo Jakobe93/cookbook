@@ -186,7 +186,7 @@ src Once Upon a Chef | https://www.onceuponachef.com/sauces/hollandaise-sauce.ht
 src RecipeTin Eats | https://www.recipetineats.com/hollandaise-sauce/
 ok  Once Upon a Chef: 3 yolks, 1 1/2 tbsp lemon, 3/4 cup hot butter, pinch cayenne, 1/4 tsp salt. RecipeTin Eats: 3 yolks, 1 1/2 tbsp lemon, 1 1/2 tbsp water, 175 g (3/4 cup) hot butter, 1/4 tsp salt. Ours matches on yolks, water, salt and cayenne.
 fix Butter 1/2 cup -> 3/4 cup and Lemon juice 1 tbsp -> 1 1/2 tbsp: both sources use 3/4 cup butter and 1 1/2 tbsp lemon for 3 yolks
-fix Whisk step: added "until a thermometer reads 74°C (165°F)", lifting the bowl off the heat now and then: ours had no egg temperature and neither source cooks the yolks to a safe temperature
+ok  Neither source gives a yolk temperature, so ours has none; the yolks are whisked until thick, pale and doubled, with a pasteurized-egg note
 
 # homemade-corn-tortillas
 src King Arthur | https://www.kingarthurbaking.com/recipes/tortillas-de-maiz-corn-tortillas-recipe

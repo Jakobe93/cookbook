@@ -723,13 +723,14 @@ Carrots | 4 | V
 Onion | 1 | V
 Garlic | 4 cloves | V
 Tomato paste | 2 tbsp | P
-Beef broth | 1 1/2 cup | P
+Beef broth | 1 cup | P
+Dry red wine (or beef broth + 1 tsp red wine vinegar) | 1/2 cup | P
 Worcestershire sauce, gluten-free | 1 tbsp | P
 Fresh thyme | 4 | V
 Cornstarch | 2 tbsp | P
 Vegetable oil | 2 tbsp | S
 Salt and pepper | taste | S
-- Sear | 10 | Season the roast and sear on all sides in the oil on sauté. Set aside. Cook the onion and garlic, then the tomato paste. Add the broth and scrape the bottom.
+- Sear | 10 | Season the roast and sear on all sides in the oil on sauté. Set aside. Cook the onion and garlic, then the tomato paste. Add the wine and stir until it evaporates into a paste, about 1 minute, then the broth, scraping the bottom.
 - Pressure cook | 60 | Return the roast with the Worcestershire and thyme, seal and cook on high for 60 minutes. Release naturally for 15. The beef is done when it shreds easily with a fork (about 90°C/195°F, well above the 63°C minimum).
 - Vegetables | 5 | Add the chunked potatoes and carrots, seal and cook 5 minutes more. Quick release.
 - Gravy | 3 | Lift everything out and thicken the juices on sauté with the cornstarch mixed in a little water. Keeps 4 days.
