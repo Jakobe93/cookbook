@@ -1,0 +1,221 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# dinner-rolls
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/soft-dinner-rolls/
+src Taste of Home | https://www.tasteofhome.com/recipes/perfect-dinner-rolls/
+fix Flour 4 cup -> 3 cup: Sally uses 3 cups flour for 1 cup milk, 1 egg and 1/4 cup butter (15 rolls); ours was far too dry and stiff at 4 cups with the same liquid (Taste of Home is about 2 1/4 cups liquid per 6 1/2 cups flour)
+fix Sugar 1/4 cup -> 2 tbsp and Salt 1 1/2 tsp -> 1 tsp: for 3 cups flour Sally uses 2 tbsp sugar and 1 tsp salt, Taste of Home about 2 1/4 tbsp sugar and 3/4 tsp salt
+fix Bake 190°C -> 175°C (350°F), 20 -> 20 to 25 minutes, with doneness 91°C (195°F) inside: both sources bake at 350°F; Sally says rolls are done at 91-93°C inside, which also cooks the egg through
+
+# dirty-rice
+src Chili Pepper Madness | https://www.chilipeppermadness.com/recipes/dirty-rice
+src Not Quite Nigella | https://www.notquitenigella.com/2019/09/01/cajun-dirty-rice
+ok  Chili Pepper Madness: 1 1/2 cups rice, 3 cups broth, 10 oz ground pork, 1/2 cup chicken livers, 20-30 min covered simmer, 5-10 min rest for 6. Not Quite Nigella: 1 1/2 cups rice, 3 cups stock, 200 g mince, 180 g livers. Ours (225 g pork, 115 g livers, 20 min, 5 min rest) agrees.
+fix Cajun seasoning 2 tsp -> 2 tbsp: Chili Pepper Madness uses 2 tbsp and Not Quite Nigella 4 tbsp for 1 1/2 cups rice
+fix Brown step "no pink (71°C)" -> "no pink and 74°C (165°F)": chicken livers are poultry, which needs 74°C, higher than the 71°C for pork
+
+# dry-fried-szechuan-green-beans
+src Omnivore's Cookbook | https://omnivorescookbook.com/szechuan-dry-fried-green-beans/
+src Red House Spice | https://redhousespice.com/dry-fried-green-beans/
+ok  Omnivore's Cookbook: 1 lb beans, 2-3 tbsp oil, 3 dried chilies, 1/4 tsp ground Sichuan pepper, 3 cloves garlic, 1 tsp ginger, 1 tbsp soy, 1 tsp sugar, 6-12 min to char the beans. Red House Spice: 350 g beans, 6 chilies, 1 tsp whole peppercorns, 1 tbsp garlic, 1 tsp ginger, 12-15 min. Ours (450 g beans, 3 tbsp oil, 6 chilies, 1 tsp peppercorns, 4 cloves garlic, 1 tbsp tamari, 1 tsp sugar, 8 min) agrees; both sources add pork and Shaoxing wine, which ours leaves out to stay vegan and alcohol-free.
+
+# duchess-potatoes
+src Preppy Kitchen | https://preppykitchen.com/duchess-potatoes/
+src The Kitchen Magpie | https://www.thekitchenmagpie.com/duchess-potatoes/
+ok  Preppy Kitchen: 900 g potatoes, 4 tbsp butter, 3 yolks, 425°F, 20 min for 6. Kitchen Magpie: 2 lb potatoes, 6 tbsp butter, 2 yolks, 420°F, 15-20 min. Ours (900 g, 1/4 cup butter, 3 yolks, 220°C/425°F, 20 min) matches.
+fix Bake step: added "and the middle reaches 74°C (165°F)": the yolks and egg wash must cook through and neither source gives a safe temperature
+
+# edamame-succotash
+src Love and Lemons | https://www.loveandlemons.com/edamame-corn-succotash/
+src University of Maryland Extension | https://extension.umd.edu/programs/family-consumer-sciences/snap-ed/eat-smart/recipes/edamame-and-corn-succotash/
+ok  Love and Lemons: 1/2 cup edamame, 1/2 cup corn, 1 red pepper, 1/2 red onion for 2, about 1 minute cooking after the vegetables are soft. UMD Extension: 1 1/2 cups edamame, 2 cups corn, 1/2 cup pepper, 1/2 onion for 6, 2 + 4 min. Ours (1 1/2 cups each of edamame and corn, 1 pepper, 1/2 onion, 2 tbsp butter, 4 + 5 min) is in the same range.
+
+# edamame-with-sea-salt
+src Sudachi | https://sudachirecipes.com/salt-boiled-edamame/
+src Eating Bird Food | https://www.eatingbirdfood.com/wprm_print/easy-edamame
+ok  Sudachi: 200 g pods per 6 as a small snack, boil about 3 min (5 for large pods) in water with 3 tbsp salt per litre. Eating Bird Food: 1 bag frozen pods for 4, boil 4-5 min, 1/2-1 tsp flaky salt. Ours (450 g frozen pods, 5 min, 1 tsp flaky salt) agrees.
+
+# egg-drop-soup-side
+src The Woks of Life | https://thewoksoflife.com/egg-drop-soup/
+src Budget Bytes | https://www.budgetbytes.com/2011/11/easy-egg-drop-soup/
+ok  Woks of Life: 4 cups stock, 3 tbsp cornstarch in 1/3 cup water, 3 eggs, for 6. Budget Bytes: 6 cups liquid, 1-2 tbsp cornstarch, 2 eggs. Ours (4 cups broth, 2 tbsp cornstarch, 3 eggs) sits between them.
+fix Eggs step: added "keep the soup at a gentle simmer until the eggs are fully set, 74°C (165°F)": neither source gives an egg temperature and ours had none
+
+# egg-fried-rice-side
+src Omnivore's Cookbook | https://omnivorescookbook.com/egg-fried-rice/
+src Red House Spice | https://redhousespice.com/egg-fried-rice/
+ok  Omnivore's Cookbook: 3 cups rice, 4 eggs, 2 tbsp oil, 4 green onions. Red House Spice: 3 cups rice, 2 eggs, 1 1/2 tbsp oil, 1 scallion. Scaled to 4 cups of rice, ours (3 eggs, 2 tbsp oil, 3 green onions, 1/2 cup peas) is in range.
+fix Soy sauce 2 tbsp -> 1 tbsp: Red House Spice uses 1 tsp soy for 3 cups rice and Omnivore's only 1/2 tsp salt, so 2 tbsp for 4 cups was far saltier than either
+fix Eggs step "until just set" -> "until fully set, 74°C (165°F)": scrambled eggs must be fully cooked and ours gave no temperature
+
+# fluffy-steamed-buns-mantou
+src Red House Spice | https://redhousespice.com/mantou-steamed-buns/
+src Hungry Huy | https://www.hungryhuy.com/mantou-steamed-buns/
+ok  Red House Spice: 250 g flour, 1 tsp yeast, 3/4 tsp baking powder, 1 tbsp sugar, 130 g water, steam 10 min. Hungry Huy: 285 g flour and wheat starch, 2 1/4 tsp yeast, 1 tsp baking powder, 50 g sugar, 130 g water + 24 g oil, steam 20 min, rest 4 min with the lid on. Ours matches on yeast, baking powder, sugar, 12 min steam and the 5 min lid rest.
+fix Warm water 1 cup -> 3/4 cup: sources use about 52% water to flour by weight (130 g to 250 g) and Hungry Huy about 46%; 1 cup to 3 cups flour was about 65% and would give a sticky dough
+
+# fresh-fruit-salad
+src The Old Farmer's Almanac | https://almanac.com/recipe/fruit-salad-maple-mint-dressing
+src Love and Lemons | https://www.loveandlemons.com/fruit-salad-recipe/
+ok  Almanac: about 10 cups fruit for 8-10, 2 tsp maple syrup, 1/4 cup mint. Love and Lemons: about 12 cups for 12, juice of 1 lime and 1 mandarin, 1 tbsp honey or maple. Ours (about 9 cups fruit for 6, 2 tbsp lime, 1 tbsp maple, 2 tbsp mint) agrees.
+
+# fried-okra
+src House of Nash Eats | https://houseofnasheats.com/fried-okra/
+src Lana's Cooking | https://www.lanascooking.com/fried-okra/
+ok  House of Nash Eats: 1 lb okra, 1 1/2 cups cornmeal + 3/4 cup flour, oil at 350-375°F, 2-3 min a batch. Lana's Cooking: 1 lb okra, 1/3 cup cornmeal, fry until golden. Ours (450 g okra, 3/4 cup cornmeal + 1/4 cup flour, oil at 180°C/356°F, 8 min in batches) is in range, with a plant milk and lemon soak in place of egg.
+
+# frijoles-de-la-olla
+src Muy Bueno | https://muybuenoblog.com/frijoles-de-la-olla
+src A Spicy Perspective | https://www.aspicyperspective.com/frijoles-de-la-olla-mexican-pinto-beans/
+ok  Muy Bueno: 2 cups dry beans, 2 litres water, simmer 3-4 hours, salt about an hour before done. A Spicy Perspective: 1 lb beans soaked overnight, 4-6 cloves garlic, 3-4 inches of water, 2-4 hours, salt when soft. Ours (450 g soaked beans, 4 cloves garlic, 5 cm of water topped up, about 2 hours, salt near the end) agrees; the step says to cook until creamy, so older beans can go longer.
+
+# garlic-bok-choy
+src The Woks of Life | https://thewoksoflife.com/garlic-baby-bok-choy/
+src Rasa Malaysia | https://rasamalaysia.com/garlic-bok-choy/
+fix Garlic 4 cloves -> 6 cloves: Woks of Life uses 5 cloves per 450 g and Rasa Malaysia 3 cloves per 230 g, so 4 for 680 g was too little for a garlic dish
+fix Vegetable oil 1 tbsp -> 2 tbsp: Woks of Life uses 2 tbsp per 450 g and Rasa Malaysia 1 tbsp per 230 g; 1 tbsp for 680 g was too little to sear
+
+# garlic-bread
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/garlic-bread-recipe/
+src Love and Lemons | https://www.loveandlemons.com/garlic-bread/
+ok  Sally's: 340 g loaf, 1/2 cup butter, 3 cloves garlic, 1 tbsp parsley, 1/3 cup parmesan, 400°F, 16-18 min. Love and Lemons: 15 oz loaf, 1/2 cup butter, 2 cloves, 2 tbsp parmesan, 350°F 8 min then broil 2-5 min. Ours (1 loaf, 1/2 cup butter, 4 cloves, 30 g parmesan, 200°C/400°F 12 min + 1 min broil) agrees.
+
+# garlic-butter-lima-beans
+src Food Network (Trisha Yearwood) | https://www.foodnetwork.com/recipes/trisha-yearwood/baby-lima-beans-5126934.amp
+src Food.com | https://www.food.com/recipe/easy-lima-beans-451160?nav=recipe
+ok  Trisha Yearwood: two 10 oz bags frozen baby limas, 4 tbsp butter, about 10 min in boiling water for 8. Food.com: 12 oz frozen limas, 4 tbsp butter, simmer 25-30 min in broth. Ours (3 cups frozen limas, 3 tbsp butter, 3 cloves garlic) is in range on amounts.
+fix Boil timer 10 -> 15 and step text "(about 10 minutes for baby limas, up to 25 for large ones)": the two sources give 10 and 25-30 minutes, so one fixed 10 minutes could leave larger limas hard
+
+# garlic-butter-mushrooms
+src Skinnytaste | https://www.skinnytaste.com/garlic-butter-mushrooms/
+src Rachel Cooks | https://www.rachelcooks.com/sauteed-mushrooms-with-garlic-butter/comment-page-1/
+ok  Skinnytaste: 1 lb cremini, 1 tbsp oil, 2 tbsp butter, 4 cloves garlic, 10-12 min. Rachel Cooks: 16 oz mushrooms, 1 tbsp oil, 3 tbsp butter, 2-4 cloves, 4 min unstirred + 2 + 3-4 min. Ours (450 g, 1 tbsp oil, 3 tbsp butter, 3 cloves, 8 + 2 min) agrees.
+
+# garlic-butter-rice
+src RecipeTin Eats | https://www.recipetineats.com/garlic-rice/
+src Cooked by Julie | https://www.cookedbyjulie.com/garlic-buttery-rice
+ok  RecipeTin Eats: 2 cups rice, 3 cups stock (1.5:1, less if rinsed), 4-5 tbsp butter, 5 cloves garlic, 15 min covered, 10 min rest. Cooked by Julie: 1 cup rice, 1 1/2 cups water, 4 tbsp butter, 15 min. Ours (1 1/2 cups rice, 2 1/4 cups broth, 3 tbsp butter, 4 cloves, 18 min, 5 min rest) agrees.
+
+# garlic-mashed-potatoes
+src The Kitchn | https://www.thekitchn.com/garlic-mashed-potatoes-recipe-23582639
+src Love and Lemons | https://www.loveandlemons.com/garlic-mashed-potatoes/
+ok  The Kitchn: 2 1/2 lb potatoes, 6 cloves garlic, 1/2 cup butter, 1 cup milk, 15-20 min simmer for 4-6. Love and Lemons: 2 lb Yukon Gold, 1 roasted garlic head, 1/3 cup oil, boil about 20 min. Ours (1.2 kg, 6 cloves, 1/3 cup butter, 3/4 cup milk, 20 min) is within range.
+
+# garlic-naan
+src Once Upon a Chef | https://onceuponachef.com/recipes/homemade-naan.html
+src Rasa Malaysia | https://rasamalaysia.com/garlic-naan/comment-page-1
+ok  Once Upon a Chef: 2 cups flour, 3/4 cup water, 3 tbsp yogurt, 1 tsp yeast, 6 naan, 1-1 1/2 hr rise, hot cast iron. Rasa Malaysia: about 2 1/4 cups flour, 1/2 cup yogurt, 1/2 cup water, 2 1/4 tsp yeast, 8 naan, 1 hr rise, high heat cast iron. Ours (3 cups flour, 1/2 cup yogurt, 3/4 cup water, 2 tsp yeast, 8 naan, 60 min rise) has the same liquid-to-flour ratio.
+
+# garlic-parmesan-risotto
+src Natasha's Kitchen | https://natashaskitchen.com/classic-risotto-recipe/
+src We Are Not Martha | https://wearenotmartha.com/garlic-parmesan-risotto/
+ok  Natasha's Kitchen: 2 cups Arborio, 7-8 cups stock (3.5-4 cups per cup of rice), 20-25 min of stirring. We Are Not Martha: 1 1/2 cups Arborio, 5 cups broth, 1 cup parmesan, add broth 1 cup at a time. Ours matches on rice, parmesan and stirring time.
+fix Dry white wine 1/2 cup removed: replaced by 1/2 cup more hot broth (broth now 5 1/2 cups) plus 1 tsp lemon juice, as Natasha's Kitchen suggests (broth + 1 tsp lemon juice) and We Are Not Martha allows lemon juice instead; the Wine step is now a Deglaze step
+
+# garlic-parmesan-zucchini
+src Damn Delicious | https://damndelicious.net/2014/06/21/baked-parmesan-zucchini/
+src The Recipe Critic | https://therecipecritic.com/roasted-parmesan-garlic-zucchini-spears/comment-page-1
+ok  Damn Delicious: 4 zucchini quartered, 2 tbsp oil, 1/2 cup parmesan, 400°F, 10-15 min then broil 2-3 min. The Recipe Critic: 3 zucchini, 1 tbsp oil, 1 clove garlic, 350°F, 15 min + 3 min broil. Ours (4 zucchini, 2 tbsp oil, 2 cloves, 40 g parmesan, 220°C/425°F, 15 min) is slightly hotter but the same amounts and time.
+
+# garlic-roasted-asparagus
+src RecipeTin Eats | https://www.recipetineats.com/roasted-asparagus/
+src Spend with Pennies | https://www.spendwithpennies.com/easy-oven-roasted-asparagus/
+ok  RecipeTin Eats: 500 g asparagus, 1 1/2 tbsp oil, 1 clove garlic, 220°C, 7 min (10-12 for thick). Spend with Pennies: 1 bunch, 2 tbsp oil, 1 clove, 425°F, 6-12 min. Ours (450 g, 2 tbsp oil, 3 cloves, 220°C/425°F, 12 min, lemon at the end) is at the thick-spear end of the range.
+
+# garlicky-white-beans
+src Jessfuel | https://www.jessfuel.com/easyrecipe-print/23782-0/
+src Food Network (Food Network Kitchen) | https://www.foodnetwork.com/recipes/food-network-kitchen/tuscan-white-beans-recipe-2109852
+ok  Jessfuel: one 15 oz can beans, 4 cloves garlic, 1/2 cup stock, 1 tbsp oil, 5 min simmer for 3-4. Food Network Kitchen: 2 cans, 2 cloves, 1/2 cup water, rosemary sprig, about 5 min with partial mashing for 4. Ours (2 cans, 4 cloves, 1/2 cup broth, 3 tbsp oil, 8 min) agrees; only the oil is richer.
+
+# ghee-rice
+src Veg Recipes of India | https://www.vegrecipesofindia.com/ghee-rice-recipe-rice-recipes/comment-page-3
+src Indian Healthy Recipes | https://www.indianhealthyrecipes.com/ghee-rice/
+ok  Veg Recipes of India: 1 cup soaked basmati, 3 tbsp ghee, 1 3/4-2 cups water on the stovetop, 8-9 min then 5-6 min rest. Indian Healthy Recipes: 1 cup basmati, 2 tbsp ghee, 2 cups water in a regular pot, 10-15 min rest. Ours matches on soak, onion, spices and rest.
+fix Water 2 1/4 cup -> 2 1/2 cup: both sources use 1 3/4 to 2 cups water per cup of basmati on the stovetop, so 1.5:1 was too dry
+fix Ghee 2 tbsp -> 3 tbsp: sources use 2-3 tbsp ghee per cup of rice (3-4 1/2 tbsp for 1 1/2 cups) and ours also fries the onion and cashews in it
+
+# ginger-garlic-carrots
+src The Endless Meal | https://www.theendlessmeal.com/sticky-ginger-soy-glazed-carrots/
+src Food.com | https://www.food.com/amp/recipe/stir-fried-ginger-and-garlic-carrots-171766
+ok  The Endless Meal: 2 lb carrots, 1 tbsp ginger, 2 cloves garlic, 1/2 cup water, boil off then glaze, 10 min cook for 4. Food.com: carrots with 3 cloves garlic, 1 tsp ginger, cooked until caramelized. Ours (6 carrots, 1 tbsp ginger, 2 cloves, covered steam then glaze) matches.
+fix Tamari 1 tsp -> 1 tbsp: The Endless Meal uses 3 tbsp soy for 2 lb carrots and Food.com seasons with salt; ours had no other salt, so 1 tsp was too bland
+
+# glazed-snap-peas
+src The Mom 100 | https://themom100.com/recipe/soy-glazed-sugar-snap-peas
+src Spend with Pennies | https://www.spendwithpennies.com/sesame-ginger-snap-peas/
+ok  The Mom 100: 1 1/2 lb peas, 2 tbsp soy, 2 tbsp butter, about 3 min total for 6. Spend with Pennies: 3 cups peas, 1 tbsp soy, 1 tbsp oil, 1 clove garlic, 4-6 min for 4. Ours (450 g peas, 1 tbsp tamari, 1 tbsp oil, 1 clove garlic, 3 + 1 min) agrees.
+
+# greek-salad
+src The Mediterranean Dish | https://www.themediterraneandish.com/traditional-greek-salad-recipe/
+src Veg Recipes of India | https://www.vegrecipesofindia.com/greek-salad/
+ok  Mediterranean Dish: 4 tomatoes, 1 cucumber, 1 pepper, 1 onion, 1 1/2 tsp oregano, 1/4 cup oil, 1-2 tbsp red wine vinegar, 7 oz feta for 6. Veg Recipes of India: 1 cup tomato, 12 olives, 80 g feta, 2 tbsp oil, 2 tsp vinegar for 3. Ours (3 tomatoes, 1 cucumber, 1 pepper, 200 g feta slab, 1/4 cup oil, 1 tbsp vinegar for 4) is in range; the feta is on the generous side but a slab is traditional.
+
+# green-bean-casserole
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/2014/11/21/creamy-green-bean-casserole-from-scratch/
+src Love and Lemons | https://www.loveandlemons.com/green-bean-casserole/comment-page-2/
+ok  Sally's: 1 lb beans, 8 oz mushrooms, 2 tbsp butter + 2 tbsp flour, 3/4 cup broth, 1 1/4 cups half-and-half, 400°F, 10-15 min. Love and Lemons: 1 1/2 lb beans, 8 oz mushrooms, 1 1/2 cups cream + 1/2 cup broth, 400°F, 20 + 10 min for 8. Ours (680 g beans, 225 g mushrooms, 3 tbsp flour with 1 cup broth + 1 cup milk, 190°C/375°F, 25 + 5 min) agrees; the extra flour makes up for milk instead of cream.
+
+# grilled-corn-salad
+src Skinnytaste | https://www.skinnytaste.com/mexican-inspired-grilled-corn-salad-with-cotija/
+src Smitten Kitchen | https://smittenkitchen.com/2019/07/corn-salad-with-chile-and-lime/
+ok  Skinnytaste: 6 large ears, 2 tbsp oil, 1/2 cup cotija, 10-12 min on medium-high for 8. Smitten Kitchen: 6 ears, about 1/2 cup cotija, charred on medium-high, lime and chile for 4-6. Ours (4 ears plus 1 cup tomatoes, 2 tbsp oil, 1/2 cup cheese, 12 min, 2 tbsp lime) agrees.
+
+# grilled-vegetable-platter
+src Damn Delicious | https://damndelicious.net/2017/07/05/grilled-vegetable-platter/
+src Natasha's Kitchen | https://natashaskitchen.com/balsamic-grilled-vegetables/
+ok  Damn Delicious: 1 lb asparagus plus 5 other vegetables, 1/4 cup oil, 2 tbsp balsamic, 10-12 min on medium-high for 6. Natasha's Kitchen: about 2 lb vegetables, 1/4 cup oil, 3 tbsp balsamic, 10-12 min for 6. Ours (6 kinds of vegetables, 1/4 cup oil, 2 tbsp balsamic, 12 min) matches.
+
+# hasselback-potatoes
+src Love and Lemons | https://www.loveandlemons.com/hasselback-potatoes/
+src A Couple Cooks | https://www.acouplecooks.com/hasselback-potatoes/
+ok  Love and Lemons: 6 Yukon Golds, 1/8 inch slices, 425°F, 50 + 25 min, garlic butter at the 50 min mark. A Couple Cooks: 6 russets, 450°F, 60 + 10-15 min, 3 tbsp butter. Ours (6 Yukon Golds, 220°C/425°F, 1/4 cup butter) matches on oven and method.
+fix Roast 30 -> 45 min and Baste 30 -> 25 min (total 60 -> 70): both sources roast 70-75 minutes in total and add the butter near the end, so 60 min would leave the potatoes undone in the middle
+
+# herb-popovers
+src A Beautiful Mess | https://abeautifulmess.com/all-the-herbs-popovers/
+src Food.com | https://www.food.com/recipe/herb-popovers-179581?ref=amp
+ok  A Beautiful Mess: 1 cup flour, 1 1/3 cups milk, 2 eggs, 1/4 cup butter, 1/2 tsp salt, 450°F for 15 min then 300°F for 8-10 min, 10 popovers. Food.com: 1 1/4 cups flour, 1 1/4 cups milk, 3 eggs, 425°F 20 min then 325°F 15-20 min, 6 popovers. Ours (1 cup flour, 1 cup milk, 2 eggs, 1/2 tsp salt) agrees on the batter.
+fix Bake step: 30 min at 220°C -> 20 min at 220°C (425°F), then 165°C (325°F) for 10-15 more (timer 30 -> 35), until set in the middle at 74°C (165°F): both sources drop the oven after the first 15-20 minutes so the centre sets without over-browning, and ours had no egg temperature
+
+# herbed-couscous
+src Love and Lemons | https://www.loveandlemons.com/how-to-cook-couscous/
+src What's Gaby Cooking | https://whatsgabycooking.com/herbed-couscous/
+ok  Love and Lemons: 1 cup couscous to 1 cup boiling water, stand 5 min, 1/3 cup parsley, lemon zest and 1 tbsp juice, 1 tbsp+ oil for 4-6. What's Gaby Cooking: 1 1/2 cups couscous to 1 1/2 cups water, stand 10 min, 1 cup herbs, 1 lemon, 2 tbsp oil. Ours (1:1 broth, 5 min, 1/2 cup herbs, 1/2 lemon, 2 tbsp oil) agrees.
+
+# hollandaise-sauce
+src Once Upon a Chef | https://www.onceuponachef.com/sauces/hollandaise-sauce.html
+src RecipeTin Eats | https://www.recipetineats.com/hollandaise-sauce/
+ok  Once Upon a Chef: 3 yolks, 1 1/2 tbsp lemon, 3/4 cup hot butter, pinch cayenne, 1/4 tsp salt. RecipeTin Eats: 3 yolks, 1 1/2 tbsp lemon, 1 1/2 tbsp water, 175 g (3/4 cup) hot butter, 1/4 tsp salt. Ours matches on yolks, water, salt and cayenne.
+fix Butter 1/2 cup -> 3/4 cup and Lemon juice 1 tbsp -> 1 1/2 tbsp: both sources use 3/4 cup butter and 1 1/2 tbsp lemon for 3 yolks
+fix Whisk step: added "until a thermometer reads 74°C (165°F)", lifting the bowl off the heat now and then: ours had no egg temperature and neither source cooks the yolks to a safe temperature
+
+# homemade-corn-tortillas
+src King Arthur | https://www.kingarthurbaking.com/recipes/tortillas-de-maiz-corn-tortillas-recipe
+src Love and Lemons | https://www.loveandlemons.com/corn-tortillas/
+ok  King Arthur: 2 1/2 cups masa harina, 1 2/3 cups warm water, pinch salt, 16 tortillas, cook 30-45 s, 60-90 s, then puff 10-15 s. Love and Lemons: 1 cup masa to 3/4 cup water, 1/4 tsp salt, about 1 min a side, 8-12 tortillas. Ours (2 cups masa, 1 1/2 cups water, 12 tortillas, 40 s + 1 min + puff) agrees.
+
+# homemade-flour-tortillas
+src Natasha's Kitchen | https://natashaskitchen.com/flour-tortillas-recipe/comment-page-1/
+src Five Heart Home | https://www.fivehearthome.com/easy-homemade-flour-tortillas
+ok  Natasha's Kitchen: 3 cups flour, 1 tsp baking powder, 5 tbsp butter, 1 cup hot water, 10 tortillas, rest 20-30 min, 20-30 s a side. Five Heart Home: 2 cups flour, 1 tsp baking powder, 1 tbsp butter, 3/4 cup water, 10 tortillas, rest 15 min. Ours (2 1/2 cups, 1 tsp baking powder, 1/3 cup fat, 20 min rest, 30-45 s a side) matches on everything but the water.
+fix Hot water 3/4 cup -> 7/8 cup: scaled to 2 1/2 cups flour the sources use 0.83 cup (Natasha's Kitchen) and 0.94 cup (Five Heart Home), so 3/4 cup made a dry dough that is hard to roll thin
+
+# homemade-pita-bread
+src The Mediterranean Dish | https://themediterraneandish.com/homemade-pita-bread-recipe
+src Budget Bytes | https://www.budgetbytes.com/pita-bread/
+ok  Mediterranean Dish: 3 cups flour, 2 tsp yeast, 1 cup water, 2 tbsp oil, 1-2 tsp salt, 8 pitas, 1 hr rise, 475°F, 2 + 1 min. Budget Bytes: 3 cups flour, 1 1/2 tsp yeast, 1 1/8 cups water, 1 tbsp oil, 1 tsp salt, 8 pitas, 1 hr rise, 500°F. Ours (3 cups, 2 tsp yeast, 1 cup water, 2 tbsp oil, 250°C/480°F) matches.
+
+# honey-balsamic-brussels-sprouts
+src Food Network (Food Network Kitchen) | https://www.foodnetwork.com/recipes/food-network-kitchen/brussels-sprouts-with-balsamic-honey-3363796.amp
+src Creme de la Crumb | https://www.lecremedelacrumb.com/roasted-brussels-sprouts-with-parmesan-and-balsamic/comment-page-1/
+ok  Food Network Kitchen: 2 lb sprouts, 1/4 cup oil, 400°F, 30-35 min. Creme de la Crumb: 1 1/2 lb sprouts, 3 tbsp oil, 450°F, 15-20 min. Ours (680 g, 2 tbsp oil, 220°C/425°F, 25 min, parmesan) is in range.
+fix Balsamic 2 tbsp -> 1/3 cup, Honey 1 tbsp -> 2 tbsp, Glaze 2 -> 6 min until reduced by about half: Food Network Kitchen glazes 2 lb with 3/4 cup vinegar (10-12 min) and Creme de la Crumb 1 1/2 lb with 1 cup vinegar and 4 tbsp honey (6-8 min); 2 tbsp for 680 g was only a few drops of glaze
+
+# honey-glazed-carrots-and-parsnips
+src Fuss Free Flavours | https://fussfreeflavours.com/honey-roasted-carrots-parsnips/
+src Cake n Knife | https://www.cakenknife.com/honey-roasted-carrots-and-parsnips/
+ok  Fuss Free Flavours: 600 g carrots and parsnips, 2 tbsp oil, 2 tbsp honey, 400°F, 15 min then honey and 10-15 min more. Cake n Knife: 2 lb, 3 tbsp oil, 1 tbsp butter, 1 tbsp honey, 400°F, 20-30 min. Ours (4 carrots and 3 parsnips, 2 tbsp butter, 2 tbsp honey, 220°C/425°F, 25 + 5 min) is in range, with the oven a little hotter.
+
+# hummus-and-warm-pita
+src Cookie and Kate | https://cookieandkate.com/best-hummus-recipe/comment-page-34/
+src The Mediterranean Dish | https://www.themediterraneandish.com/how-to-make-hummus/comment-page-5/
+ok  Cookie and Kate: one 15 oz can chickpeas, 1/2 cup tahini, 1/4 cup lemon juice, 1 clove garlic, 1/2 tsp cumin, 2-4 tbsp ice water for 8. Mediterranean Dish: 2 cans, 1/3 cup tahini, juice of 1 lemon, 1-2 cloves, ice cubes for 8. Ours (one 540 ml can, 1/3 cup tahini, 3 tbsp lemon, 1 clove, 3 tbsp ice water, 1/2 tsp cumin) agrees.

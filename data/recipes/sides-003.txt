@@ -190,11 +190,11 @@ Salt and pepper | taste | S
 
 # ghee-rice | 4 | Easy
 Basmati rice | 1 1/2 cup | P
-Ghee | 2 tbsp | D
+Ghee | 3 tbsp | D
 Onion, thinly sliced | 1 | V
 Whole spices (cinnamon stick, 3 cardamom, 3 cloves, bay leaf) | 1 | P
 Cashews | 2 tbsp | P
-Water | 2 1/4 cup | S
+Water | 2 1/2 cup | S
 Salt | 1 tsp | S
 - Soak | 20 | Rinse and soak the rice. Drain.
 - Fry | 8 | Fry the onion in the ghee until deep golden. Remove half for garnish with the cashews, also fried golden.
@@ -474,7 +474,7 @@ Butter, melted | 1 tbsp | D
 Fresh chives and thyme, chopped | 1 tbsp | V
 Salt | 1/2 tsp | S
 - Batter | | Heat the oven to 220°C (425°F) with a greased popover or muffin tin inside. Whisk the flour, milk, eggs, butter, herbs and salt until smooth.
-- Bake | 30 | Fill the hot cups halfway and bake without opening the oven until tall, crisp and deep golden.
+- Bake | 35 | Fill the hot cups halfway and bake 20 minutes at 220°C (425°F) without opening the oven, then lower to 165°C (325°F) and bake 10 to 15 minutes more until tall, crisp, deep golden and set in the middle, 74°C (165°F).
 - Serve | | Pierce each to let steam out and serve right away.
 
 # cumin-black-beans | 4 | Easy
@@ -539,7 +539,7 @@ Garlic, minced | 3 cloves | V
 Lemon zest | 1 tsp | V
 Fresh parsley | 2 tbsp | V
 Salt and pepper | taste | S
-- Boil | 10 | Simmer the lima beans in salted water until tender. Drain.
+- Boil | 15 | Simmer the lima beans in salted water until tender (about 10 minutes for baby limas, up to 25 for large ones). Drain.
 - Butter | 2 | Melt the butter with the garlic until fragrant, add the beans and toss.
 - Finish | | Add lemon zest, parsley, salt and pepper.
 
@@ -595,12 +595,12 @@ Salt and pepper | taste | S
 
 # hollandaise-sauce | 4 | Medium
 Egg yolks | 3 | D
-Lemon juice | 1 tbsp | V
-Butter, melted and hot | 1/2 cup | D
+Lemon juice | 1 1/2 tbsp | V
+Butter, melted and hot | 3/4 cup | D
 Cayenne | pinch | P
 Warm water | 1 tbsp | S
 Salt | 1/4 tsp | S
-- Whisk | 3 | In a bowl over barely simmering water, whisk the yolks, lemon juice and water until thick, pale and doubled.
+- Whisk | 3 | In a bowl over barely simmering water, whisk the yolks, lemon juice and water constantly, lifting the bowl off the heat now and then, until thick, pale and doubled and a thermometer reads 74°C (165°F).
 - Emulsify | 2 | Off the heat, drizzle in the hot butter slowly while whisking until thick and glossy.
 - Season | | Add salt and cayenne. Thin with a few drops of warm water if needed and keep warm, not hot.
 

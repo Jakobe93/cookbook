@@ -62,10 +62,10 @@ Salt and pepper | taste | S
 
 # garlic-bok-choy | 4 | Easy
 Baby bok choy, halved | 680 g | V
-Garlic, minced | 4 cloves | V
+Garlic, minced | 6 cloves | V
 Tamari | 1 tbsp | P
 Toasted sesame oil | 1 tsp | P
-Vegetable oil | 1 tbsp | S
+Vegetable oil | 2 tbsp | S
 Water | 2 tbsp | S
 - Sear | 2 | Heat the oil in a wok over high heat and sear the bok choy cut-side down until browned.
 - Steam | 2 | Add the garlic, then the water, cover and steam until the stems are just tender.
@@ -412,7 +412,7 @@ Salt and pepper | taste | S
 - Mash | 20 | Boil the potatoes until tender, drain, steam-dry and press through a ricer.
 - Mix | | Beat in the butter, yolks, parmesan, nutmeg, salt and pepper until smooth.
 - Pipe | | Heat the oven to 220°C (425°F). Pipe rosettes with a large star tip onto a lined pan and brush gently with egg.
-- Bake | 20 | Bake until the ridges are deep golden.
+- Bake | 20 | Bake until the ridges are deep golden and the middle reaches 74°C (165°F).
 
 # hasselback-potatoes | 4 | Medium
 Yukon Gold potatoes | 6 | V
@@ -423,8 +423,8 @@ Parmesan, grated | 30 g | D
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Slice | | Heat the oven to 220°C (425°F). Set each potato between two chopsticks and slice thinly, stopping at the chopsticks.
-- Roast | 30 | Brush with the oil and half the butter, season and roast.
-- Baste | 30 | Brush with the rest of the butter mixed with the garlic and thyme, getting it between the slices, and roast until crisp and fanned. Sprinkle with parmesan.
+- Roast | 45 | Brush with the oil and half the butter, season and roast.
+- Baste | 25 | Brush with the rest of the butter mixed with the garlic and thyme, getting it between the slices, and roast until crisp and fanned. Sprinkle with parmesan.
 
 # bombay-potatoes | 4 | Easy
 Yukon Gold potatoes, cubed | 680 g | V
@@ -545,14 +545,14 @@ Arborio rice | 1 1/2 cup | P
 Butter | 3 tbsp | D
 Shallot, minced | 1 | V
 Garlic, minced | 4 cloves | V
-Dry white wine (or extra broth) | 1/2 cup | P
-Chicken or vegetable broth, hot | 5 cup | P
+Lemon juice | 1 tsp | V
+Chicken or vegetable broth, hot | 5 1/2 cup | P
 Parmesan, grated | 75 g | D
 Fresh parsley | 2 tbsp | V
 Salt and pepper | taste | S
 - Base | 3 | Soften the shallot and garlic in half the butter, then stir in the rice for 2 minutes.
-- Wine | 2 | Add the wine and stir until absorbed.
-- Stir | 20 | Add the hot broth a ladle at a time, stirring often and letting each addition absorb, until the rice is creamy and just tender.
+- Deglaze | 2 | Add 1/2 cup of the hot broth and the lemon juice and stir until absorbed.
+- Stir | 20 | Add the rest of the hot broth a ladle at a time, stirring often and letting each addition absorb, until the rice is creamy and just tender.
 - Finish | 2 | Off the heat, beat in the rest of the butter and the parmesan. Season and rest 2 minutes. Top with parsley.
 
 # quinoa-pilaf-with-herbs | 4 | Easy
@@ -574,11 +574,11 @@ Cooked rice, cold | 4 cup | P
 Eggs | 3 | D
 Green onions | 3 | V
 Frozen peas | 1/2 cup | F
-Soy sauce | 2 tbsp | P
+Soy sauce | 1 tbsp | P
 Toasted sesame oil | 1 tsp | P
 Vegetable oil | 2 tbsp | S
 Salt and white pepper | taste | S
-- Eggs | 1 | Scramble the eggs in half the oil in a very hot wok until just set, then remove.
+- Eggs | 1 | Scramble the eggs in half the oil in a very hot wok until fully set, 74°C (165°F), then remove.
 - Fry | 5 | Fry the rice in the rest of the oil, pressing and tossing, until hot and slightly crisp. Add the peas and white parts of the onions.
 - Season | 1 | Add the soy sauce, sesame oil and eggs and toss. Top with the green onions.
 
@@ -590,12 +590,12 @@ Onion, diced | 1 | V
 Green bell pepper, diced | 1 | V
 Celery, diced | 2 | V
 Garlic, minced | 3 cloves | V
-Cajun seasoning (gluten-free) | 2 tsp | P
+Cajun seasoning (gluten-free) | 2 tbsp | P
 Chicken broth | 3 cup | P
 Green onions | 3 | V
 Vegetable oil | 1 tbsp | S
 Salt | taste | S
-- Brown | 8 | Brown the pork and livers in the oil until crusty. Make sure no pink is left in the meat (71°C).
+- Brown | 8 | Brown the pork and livers in the oil until crusty. Make sure no pink is left in the meat and it reaches 74°C (165°F), the safe temperature for the chicken livers.
 - Vegetables | 6 | Add the onion, pepper and celery and cook until soft, then the garlic and Cajun seasoning.
 - Cook | 20 | Stir in the rice and broth, boil, cover and simmer until tender.
 - Finish | 5 | Rest covered, fluff and fold in the green onions.
