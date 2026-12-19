@@ -15,8 +15,8 @@ Tortilla chips, gluten-free | 300 g | P
 
 # hummus-with-veggie-sticks | 6 | Easy
 Chickpeas (540 ml can) | 1 | P
-Tahini | 1/3 cup | P
-Lemon | 1 | V
+Tahini | 1/2 cup | P
+Lemon | 2 | V
 Garlic | 1 clove | V
 Ground cumin | 1/2 tsp | P
 Ice water | 3 tbsp | S
@@ -182,7 +182,7 @@ Salt | taste | S
 - Serve | | Top with cilantro and serve with chips. Warm it up if you like.
 
 # hot-crab-dip | 8 | Easy
-Lump crab meat or imitation crab | 250 g | M
+Lump crab meat or imitation crab | 450 g | M
 Cream cheese, softened | 250 g | D
 Sour cream | 1/3 cup | D
 Mayonnaise | 1/4 cup | P
@@ -193,7 +193,7 @@ Lemon | 1/2 | V
 Green onions | 2 | V
 Gluten-free crackers | 3 cup | P
 - Mix | | Heat the oven to 190°C (375°F). Mix the cream cheese, sour cream, mayo, half the cheddar, seasoning, Worcestershire and lemon juice. Fold in the crab and green onions.
-- Bake | 20 | Spread in a small dish, top with the rest of the cheese and bake until bubbling. Serve with crackers.
+- Bake | 20 | Spread in a small dish, top with the rest of the cheese and bake until bubbling and hot in the middle, 74°C (165°F). Serve with crackers.
 
 # smoked-salmon-dip | 6 | Easy
 Smoked salmon | 150 g | M

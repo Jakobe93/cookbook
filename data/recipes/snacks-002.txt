@@ -101,7 +101,7 @@ Yellow mustard | 1/4 cup | P
 - Dough | 10 | Mix the flour, yeast, sugar and salt with the warm water and 2 tbsp butter and knead until smooth.
 - Rise | 60 | Cover and leave until doubled.
 - Shape | 10 | Heat the oven to 230°C (450°F). Divide into 8, roll each into a long rope and twist into a pretzel shape.
-- Bath | 5 | Dissolve the baking soda in a wide pot of simmering water and dip each pretzel for 30 seconds. Lift out onto a lined pan.
+- Bath | 5 | Dissolve the baking soda in a wide pot with about 2 l (8 cups) of simmering water and dip each pretzel for 30 seconds. Lift out onto a lined pan.
 - Bake | 12 | Brush with beaten egg, sprinkle with coarse salt and bake until deep brown. Brush with the rest of the butter. Serve with mustard.
 
 # cheddar-chive-scones | 8 | Easy
@@ -611,7 +611,7 @@ Salt | 1/2 tsp | S
 
 # homemade-tortilla-chips | 4 | Easy
 Corn tortillas | 12 | B
-Vegetable oil | 3 tbsp | S
+Vegetable oil | 1 1/2 tbsp | S
 Lime | 1/2 | V
 Salt | 1 tsp | S
 - Cut | | Heat the oven to 190°C (375°F). Brush the tortillas lightly with oil and cut each into 6 wedges.

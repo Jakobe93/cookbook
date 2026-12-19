@@ -1,0 +1,179 @@
+// Recipe checks: see the format above the checks section in scripts/build-recipes.mjs.
+# garlic-parmesan-pretzels
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/garlic-parmesan-pretzels-1-13594968
+src Little Spice Jar | https://littlespicejar.com/parmesan-garlic-ranch-seasoned-pretzels/
+ok  Food Network: 4 cups mini pretzels, 6 tbsp butter, 1/4 cup parmesan, 1/2 tsp garlic powder (+1 clove), 350°F 5 min, serves 6-8. Little Spice Jar: 13 oz pretzels, 10 tbsp butter/oil, 1/4 cup parmesan, 1 tbsp garlic powder, 250°F 35-40 min, stirring every 15 min, serves 10. Ours (4 cups, 1/4 cup butter, 40 g parmesan, 1 tsp garlic powder, 150°C/300°F 15 min, serves 8) sits between the quick and slow methods and agrees on ratios.
+# gougeres-cheese-puffs
+src Once Upon a Chef | https://www.onceuponachef.com/recipes/gougeres-french-cheese-puffs.html
+src RecipeTin Eats | https://www.recipetineats.com/gougeres-french-cheese-puffs-finger-food/comment-page-2/
+ok  Once Upon a Chef: 1 cup liquid, 1/2 cup butter, 1 cup flour, 4 eggs (+1 white), 2 tsp Dijon, 2 cups cheese, 1 tsp salt, 425°F dropping to 375°F for 30 min, 28-30 puffs. RecipeTin Eats: 250 ml water, 80 g butter, 150 g flour, 4 eggs, 200 g + 50 g Gruyère, 3/4 tsp salt, 220°C 25 min. Ours (1 cup water+milk, 1/2 cup butter, 1 cup flour, 4 eggs, 150 g Gruyère, 1 tsp Dijon, 1/2 tsp salt, 200°C/400°F 25 min, 30 puffs) matches on the paste ratios, dry-out step and oven; cheese and salt are a little lighter but within range (King Arthur uses only 113 g cheese per 30).
+# grazing-board
+src Food Network | https://www.foodnetwork.com/how-to/packages/food-network-essentials/how-to-make-a-perfect-charcuterie-board
+src Culinary Hill | https://www.culinaryhill.com/wprm_print/131582
+ok  Food Network: about 3 oz cheese and 2-3 oz meat per person; Culinary Hill: 1-2 oz each of meat and cheese per person (4 oz each if the board is the meal). Ours has 550 g cheese for 12 (about 1.6 oz each), which agrees with Culinary Hill and sits below Food Network's party figure because the board is also loaded with fruit, nuts, hummus and chocolate.
+fix Prosciutto 120 g -> 180 g and Salami 120 g -> 180 g: ours was 240 g meat for 12 (under 1 oz each), below both sources (1-3 oz per person); 360 g total is about 1 oz each, the low end of Culinary Hill, suited to a board with this many extras
+# greek-yogurt-berry-pops
+src The Mediterranean Dish | https://www.themediterraneandish.com/homemade-popsicles/
+src Smitten Kitchen | https://smittenkitchen.com/2015/05/swirled-berry-yogurt-popsicles/
+ok  Mediterranean Dish: 1 cup Greek yogurt, 1 cup berries, 1/4 cup honey makes 5 pops, freeze 6+ hours; Smitten Kitchen: 1 1/2 cups yogurt, 2 cups berries, 40 g honey + syrup makes 10 pops in 1/3-cup molds, freeze 3-4 hours. Ours (2 cups yogurt, 1 1/2 cups berries, 3 tbsp honey, 8 pops, 4 hours) is in the same range; lighter on sweetness but honey is easy to adjust.
+# guacamole-and-chips
+src Love and Lemons | https://www.loveandlemons.com/GUACAMOLE-RECIPE/
+src Natasha's Kitchen | https://natashaskitchen.com/best-guacamole-recipe/
+ok  Love and Lemons: 3 avocados, 1/4 cup onion, 1/4 cup cilantro, 2 limes, 1 small jalapeño, 1-2 tomatoes, 1/2 tsp salt, serves 4-6. Natasha's Kitchen: 3 avocados, 1/2 onion, 1/2 cup cilantro, 3 tbsp lime juice, 1 tomato, 1/2 tsp salt, serves 6. Ours (3 avocados, 1 lime, 1/4 onion, 1 jalapeño, 1 tomato, 1/4 cup cilantro, salt to taste, serves 4) agrees; the method tells the cook to taste for salt and lime.
+# halloumi-fries
+src RecipeTin Eats | https://www.recipetineats.com/haloumi-fries/
+src Real Balanced | https://realbalanced.com/recipe/halloumi-fries/
+ok  RecipeTin Eats: 360 g halloumi for 5, coated in flour/egg/panko, deep-fried at 180°C for 1 1/2 min per batch. Real Balanced: 227 g halloumi for 2, coated in 2 tbsp flour + 2 tbsp cornstarch + 3/4 tsp smoked paprika, baked. Ours (250 g, 2 tbsp cornstarch, 1/2 tsp paprika, shallow-fried 4 min total turning on all sides, serves 4) agrees on the coating ratio and the cooking style; gluten-free is kept.
+# halloween-mummy-dogs
+src The Recipe Critic | https://therecipecritic.com/mummy-hot-dogs/
+src Belly Full | https://bellyfull.net/mummy-hot-dogs/
+ok  The Recipe Critic: 8 hot dogs, 8 oz crescent dough in 1/4 inch strips, 375°F for 10-12 min, mustard eyes. Belly Full: 8 hot dogs, 8 oz crescent dough, egg wash, 350°F for 10-12 min. Ours (8 hot dogs, 1 egg wash, 190°C/375°F, mustard eyes) matches on amounts and oven.
+fix Bake time 15 min -> 12 min: both sources bake 10-12 min at 350-375°F (pizza dough may need a few minutes more, noted in the step)
+fix Added hot dog doneness: bake until golden and the hot dogs are steaming hot, 74°C (165°F) in the middle, so the meat step states a safe temperature
+# ham-and-cheese-croquetas
+src The Spanish Chef | https://thespanishchef.com/recipes/ham-bechamel-croquettes
+src Salted Mint | https://saltedmint.com/croquetas-de-jamon/
+ok  The Spanish Chef: 50 g butter, 60 g flour, 800 ml milk, 2 eggs, 100 g breadcrumbs, chill about 4 h, fry at 180°C for 1 1/2 min per batch. Salted Mint: 3 1/2 tbsp butter, about 70 g flour, 3 1/2 cups milk, 2 eggs, 1/2 cup breadcrumbs, chill 3-6 h, fry at 350°F. Ours matches on butter (1/4 cup), chill time (3 h to overnight) and frying temperature.
+fix Flour 2/3 cup -> 1/3 cup: ours had about 85 g flour for 2 cups (480 ml) milk, roughly 17 percent, while both sources use about 60-70 g per 800 ml (7-8 percent), so ours would set as a stiff paste; 1/3 cup (about 42 g) keeps their ratio
+# ham-and-cheese-pinwheels
+src The Cookie Rookie | https://www.thecookierookie.com/ham-cheese-ranch-rollups
+src Berly's Kitchen | https://www.berlyskitchen.com/ham-cream-cheese-pinwheels-recipe/
+ok  The Cookie Rookie: 5 large tortillas, 16 oz cream cheese (about 3 oz per tortilla), 1/2 cup ham, chill 1-2 h. Berly's Kitchen: 1 tortilla, 8 oz cream cheese, 1/2 lb ham, chill at least 1 h, about 12 pinwheels for 6 servings. Ours has 2 large tortillas and 150 g ham for 4, in range.
+fix Cream cheese 1/3 cup -> 1/2 cup: ours was about 40 g per tortilla; sources use 80-230 g per tortilla and need it to glue the roll
+fix Chill 10 min -> 60 min: both sources chill 1-2 hours so the rolls firm up and slice cleanly
+# ham-and-cheese-scones
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/ham-cheese-scones/
+src Damn Delicious | https://damndelicious.net/2015/09/09/ham-and-cheese-scones/
+ok  Sally's: 2 cups flour, 2 1/2 tsp baking powder, 1/2 cup butter, 1 cup cheddar, 3/4 cup ham, 2/3 cup buttermilk + 1 yolk, 400°F 22-25 min, makes 8. Damn Delicious: 2 cups flour, 1 tbsp baking powder, 1/2 cup butter, 1 cup cheddar, 1/3 cup ham, 3/4 cup buttermilk, 425°F 18-20 min, makes 8. Ours (2 cups flour, 1 tbsp baking powder, 1/2 cup butter, 120 g cheddar, 120 g ham, 2/3 cup milk + egg, 220°C/425°F 18 min, 8 wedges) agrees; salt is lighter (1/4 tsp vs 1/2 tsp) but the ham and cheese are salty, so left alone.
+# hard-boiled-egg-snack-packs
+src Egg Farmers of Canada | https://eggs.ca/recipes/boiled-egg-snack-packs
+src Natasha's Kitchen | https://natashaskitchen.com/how-to-cook-perfect-hard-boiled-eggs/
+ok  Egg Farmers of Canada: packs of 2 hard-boiled eggs with cheddar cubes, snap peas or veg, keep chilled, no more than 2 hours out of the fridge, unpeeled eggs 5 days. Natasha's Kitchen: 10-12 minutes in boiling water, then 10 minutes in ice water, store up to a week. Ours (8 eggs, 2 per pack, boil 11 min, ice bath, keeps 4 days) agrees and is fully cooked.
+# hidden-veggie-muffins
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/veggie-muffins-for-kids-19656752
+src Yummy Toddler Food | https://www.yummytoddlerfood.com/easy-zucchini-carrot-muffins
+ok  Food Network: 12 regular muffins at 350°F for 18-20 min, 1 cup squeezed zucchini, 1 banana, 2 eggs, 3/4 cup milk, 1 tsp baking soda for about 3 cups oats and flour. Yummy Toddler Food: 375°F, 1 1/4 cups flour, 1 tsp baking powder + 1/2 tsp baking soda, 2 eggs, 1/4 cup butter, 1/2 cup banana, 1/2 cup each carrot and zucchini, makes 24 minis. Ours (2 cups flour and oats, 2 tsp baking powder, 2 eggs, 1/3 cup oil, 1/2 cup milk, 190°C/375°F 20 min, makes 12) agrees.
+# holiday-cheese-ball
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/cranberry-pecan-cheese-ball
+src The Recipe Critic | https://therecipecritic.com/cranberry-pecan-cheese-ball/
+ok  Sally's: 452 g cream cheese, 175 g cheddar, 3/4 cup cranberries, 3/4 cup pecans, chill at least 1 h, serves 24. The Recipe Critic: 2 packages (454 g) cream cheese, 1 cup cheddar, 3/4 cup cranberries, 1 cup pecans, chill 1 h, serves 10. Ours has the same cheddar (200 g), pecans (3/4 cup), chill (60 min) and gluten-free swaps.
+fix Cream cheese 250 g -> 500 g: both sources use about 450 g (16 oz); ours had cheddar at 80 percent of the cream cheese (sources 22-40 percent), too crumbly to hold a ball, and was small for 10 servings
+# homemade-animal-crackers
+src Bigger Bolder Baking | https://www.biggerbolderbaking.com/homemade-animal-crackers-recipe/
+src How Sweet Eats | https://www.howsweeteats.com/2010/11/homemade-animal-crackers/
+ok  Bigger Bolder Baking: 129 g butter, 1/4 cup sugar, 2 tbsp honey, 284 g mixed flours, 1 tsp baking powder, chill 30 min, 165-180°C for 12-15 min at 6 mm, makes 25. How Sweet Eats: 1/4 cup butter, 1 tbsp honey, 1/4 tsp baking soda, 1 1/4 cups flour and oats, chill 30 min, 400°F for 4-5 min for mini cutters. Ours (1/2 cup butter, 1/3 cup sugar, 2 tbsp honey, 1 1/4 cups flour + 1/2 cup oats, 1/4 tsp baking soda, chill 20 min, 175°C 10 min at 3 mm) sits between them.
+# homemade-bagel-chips
+src Spend With Pennies | https://www.spendwithpennies.com/bagel-chips/
+src The Practical Kitchen | https://thepracticalkitchen.com/homemade-bagel-chips/
+ok  Spend With Pennies: 2 bagels, 2 tbsp oil, 350°F for 10 min, serves 8. The Practical Kitchen: 2 bagels, 2 tbsp oil, 350°F for 15-20 min, tossing every 5 min, makes 3 cups. Ours (3 bagels, 3 tbsp oil, 1 tbsp seasoning, 165°C/325°F 18 min, flip once) keeps the same 1 tbsp oil per bagel and a gentler oven.
+# homemade-bear-shaped-graham-crackers
+src Weelicious | https://weelicious.com/graham-crackers
+src Feeding Tiny Bellies | https://feedingtinybellies.com/homemade-teddy-grahams/
+ok  Weelicious: 2 1/2 cups flour, 1/2 cup brown sugar, 1 tsp baking soda, 1 tsp cinnamon, 1/2 cup butter, 1/4 cup honey, 1/4 cup water, 350°F 15 min. Scaled to our 1 1/2 cups flour that is about 0.3 cup sugar, 0.6 tsp soda, 0.3 cup butter, 2.4 tbsp honey, 2.4 tbsp liquid; ours (1/3 cup, 1/2 tsp, 1/3 cup, 3 tbsp, 3 tbsp) matches. Feeding Tiny Bellies: 1 cup flour, 4 tbsp butter, 3 tbsp maple syrup, 325°F for 15-18 min in molds. Ours bakes 10 min at 175°C rolled 3 mm, fine for thin bears.
+# homemade-cheese-crackers
+src The Kitchn | https://www.thekitchn.com/how-to-make-cheese-crackers-247275
+src Brown Eyed Baker | https://www.browneyedbaker.com/homemade-cheez-its/
+ok  The Kitchn: 1 cup flour, 4 tbsp butter, 6 oz cheddar + cheese powder, 1/2 tsp salt, 2 tbsp water, 1/8 inch thick, chill 30 min, 350°F 10-12 min. Brown Eyed Baker: 1 cup flour, 1/4 cup butter, 227 g cheddar, 1 tsp salt, 2-3 tbsp water, chill 1 h, 375°F 15-17 min. Ours (225 g cheddar, 1/4 cup butter, 1 cup flour, 1/2 tsp salt, 2 tbsp water, 3 mm, chill 20 min, 175°C/350°F 14 min) matches.
+# homemade-corn-nuts
+src Served From Scratch | https://www.servedfromscratch.com/healthier-homemade-corn-nuts/
+src Sweet C's Designs | https://sweetcsdesigns.com/homemade-corn-nuts
+ok  Served From Scratch: 15 oz dried hominy, 2 tbsp oil, 2 tsp salt, soak 6-12 h, air-dry 1 h, bake at 400°F about 40-45 min, stirring. Sweet C's: 1 lb hominy, 2 tbsp olive oil, soak overnight, dry, bake at 400°F about 45 min. Ours (1 cup hominy, 2 tbsp oil, soak overnight, dry, 200°C/400°F 45 min, shaking every 10 min) matches.
+# homemade-frozen-yogurt-tubes
+src Baby Foode | https://babyfoode.com/blog/homemade-yogurt-tubes-pouches
+src Real Mom Nutrition | https://www.realmomnutrition.com/frozen-homemade-yogurt-tubes/
+ok  Baby Foode: 2 cups yogurt, 1 cup fruit, 2-3 tbsp maple syrup or honey, 1/4 tsp vanilla, makes 6 tubes, freeze at least 5 h. Real Mom Nutrition: 3/4 cup yogurt, 1/4 cup milk, 1 cup fruit, 2 tbsp honey, makes 5-6. Ours has the same amounts as Baby Foode.
+fix Yield 8 -> 6 and pouches 8 -> 6: the same 2 cups yogurt and 1 cup fruit makes 6 tubes in Baby Foode (5-6 in Real Mom Nutrition), about 120 ml each
+fix Freeze 240 min -> 300 min: Baby Foode says at least 5 hours until solid
+# homemade-fruit-gummies
+src Bigger Bolder Baking | https://www.biggerbolderbaking.com/homemade-gummy-bears/
+src Farmhouse on Boone | https://www.farmhouseonboone.com/homemade-gummy-bears-juice-gelatin
+ok  Bigger Bolder Baking: 3 tbsp gelatin, 1 cup juice, 2 tbsp honey, 1 tbsp lemon juice, bloom gelatin, simmer juice, chill about 4 h, keep refrigerated, makes about 40. Farmhouse on Boone: 1 cup juice, 2 tbsp honey, 1/4 cup gelatin, set 30 min, keep refrigerated. Ours (1 cup juice, 3 tbsp gelatin, 2 tbsp honey, 1/2 lemon, no boil, set 3 h, keep refrigerated) matches.
+# homemade-fruit-leather
+src Fresh Off The Grid | https://www.freshoffthegrid.com/strawberry-fruit-leathers/
+src Food Network (Ree Drummond) | https://www.foodnetwork.com/recipes/ree-drummond/strawberry-fruit-leather-3883773.amp
+ok  Fresh Off The Grid: 1 lb strawberries, 1 tbsp lemon juice, 3 tbsp sugar, simmer 10 min, lowest oven 170-200°F with door propped, about 3 h. Food Network: 1 lb strawberries, 1/3 cup honey, 1 tbsp lemon, simmer 10 min, 175°F for about 5 h. Ours (3 cups strawberries + apple, 2 tbsp maple, 1/2 lemon, cook 10 min, 75°C/170°F door ajar, 4 h) agrees.
+# homemade-granola-bars
+src Love and Lemons | https://www.loveandlemons.com/granola-bars/
+src Well Plated | https://www.wellplated.com/healthy-granola-bars/
+ok  Love and Lemons (no-bake): 2 1/2 cups oats, 1 cup nut butter, 2/3 cup honey, 1/3 cup chocolate chips, 8x8 inch pan, chill at least 1 h, cut 8-16. Well Plated: 2 cups oats plus about 1 1/4 cups nuts/seeds/coconut, 1/2 cup honey, 1/3 cup peanut butter, 8-9 inch pan, 325°F toast, bakes 15-20 min, makes 10. Ours (2 cups oats, 1 cup cereal, 1/3 cup honey, 1/2 cup peanut butter, 1/4 cup sugar, 2 tbsp butter, toast oats at 175°C, bubbling binder, 20 cm pan, chill 30 min, 16 bars) has a binder ratio between the two and a hot sugar-honey binder that sets firm.
+# homemade-maki-platter
+src Just One Cookbook | https://www.justonecookbook.com/how-to-make-sushi-rice/
+src Food Network | https://www.foodnetwork.com/recipes/basic-thin-rolls-hoso-maki-recipe-1917418
+ok  Just One Cookbook: 1 1/2 cups rice needs 1 1/2 cups water, 4 tbsp rice vinegar, 2 tbsp sugar, 1 tsp salt; 2 1/4 cups rice needs 1/3 cup vinegar, 3 tbsp sugar, 1 1/2 tsp salt; fish for rolls is sashimi-grade. Food Network: 3 1/3 cups rice, 6 tbsp vinegar, 5 tbsp sugar, 3 tsp salt, 4 1/4 cups water. Ours has 3 cups rice for 8 nori sheets and 1/3 cup vinegar, which matches both; sugar and salt were too low. Raw fish is the dish itself; we kept it as sushi-grade fish and did not change it.
+fix Sugar 2 tbsp -> 4 tbsp and salt 1 tsp -> 2 tsp: for 3 cups rice Just One Cookbook scales to 4 tbsp sugar and 2 tsp salt, Food Network to about 4 1/2 tbsp and 2 3/4 tsp
+fix Rice step now says to rinse the rice and cook it with 3 cups water: ours gave no rice-to-water ratio, and Just One Cookbook uses equal volumes of rice and water
+# homemade-pizza-rolls
+src Wholefully | https://wholefully.com/baked-homemade-pizza-rolls/
+src Tasty | https://tasty.co/recipe/homemade-pizza-rolls
+ok  Wholefully: about 48 wonton wrappers with 1 tbsp filling, 1 cup mozzarella, 1/2 cup pepperoni, baked at 375°F for 12-15 min, brush edges with water. Tasty: 30 wrappers, 240 g cheese, 60 g pepperoni, 3/4 cup marinara, baked at 425°F for 10-12 min. Ours (30 wrappers, 150 g mozzarella, 75 g pepperoni, 1 tsp filling each, bake at 200°C/400°F for 12 min) agrees; fry option at 180°C is the standard wonton-wrapper method. Pepperoni is already cured and cooked.
+# homemade-potato-chips
+src Food Network | https://www.foodnetwork.com/recipes/potato-chips-recipe-1939994
+src Preppy Kitchen | https://preppykitchen.com/homemade-potato-chips/
+ok  Food Network: 2 lb Yukon Gold potatoes for 4, oil at 350°F, 2-3 min per batch. Preppy Kitchen: 2 russets (570 g) for 4, 10 min ice water soak, oil at 325°F, about 3 min per batch in 5 batches, salt right away. Ours (3 potatoes for 4, 20 min soak, 175°C/350°F, 15 min total across batches, salt hot) matches.
+# homemade-soft-pretzels
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/easy-homemade-soft-pretzels/
+src What's Gaby Cooking | https://whatsgabycooking.com/garlic-herb-parmesan-pretzel-twists
+ok  Sally's: 3 3/4-4 cups flour, 2 1/4 tsp yeast, 1 tbsp sugar, 1 1/2 cups warm water, 1 tsp salt, 1/2 cup baking soda in 9 cups water, 20-30 s dip, 400°F 12-15 min, makes 12. What's Gaby Cooking: 4 1/2 cups flour, 1 packet yeast, 1 tbsp sugar, 1 1/2 cups warm water, 2 tsp salt, 2/3 cup baking soda in 10 cups water, 30 s boil, 450°F 12-14 min, makes 10. Ours (4 cups flour, 2 1/4 tsp yeast, 1 1/2 cups water, 1/2 cup baking soda, 30 s bath, 230°C/450°F 12 min, makes 8) matches on ratios and bake.
+fix Bath step now says use about 2 l (8 cups) of water: ours had 1/2 cup baking soda but no water amount; both sources use 9-10 cups water with 1/2-2/3 cup baking soda
+# homemade-taro-chips
+src Salima's Kitchen | https://salimaskitchen.com/taro-chips/
+src Food.com | https://www.food.com/recipe/taro-chips-like-potato-chips-108515
+ok  Salima's Kitchen: 1/2 lb taro for 4, oil at 350°F, 5-8 min per batch, salt right after. Food.com: 2-3 taro roots, oil at 350°F, about 2 min per batch, salt lightly. Ours (2 taro roots, 175°C/350°F, 15 min total in batches, paper-thin) agrees.
+# homemade-tortilla-chips
+src Budget Bytes | https://www.budgetbytes.com/baked-tortilla-chips/
+src Rachel Cooks | https://www.rachelcooks.com/baked-corn-tortilla-chips
+ok  Budget Bytes: 6 small corn tortillas, 1/2 tbsp oil, 350°F for 13-15 min, serves 2. Rachel Cooks: 6 tortillas, oil spray, 350°F for 12-15 min, serves 3. Ours bakes at 190°C/375°F for 12 min, cut into 6 wedges, 12 tortillas for 4, and oven agrees.
+fix Oil 3 tbsp -> 1 1/2 tbsp: sources use about 1/2 tbsp (or a spray) per 6 tortillas, so 1-1 1/2 tbsp for 12; 3 tbsp would leave the chips greasy
+# homemade-trail-mix
+src The Endless Meal | https://www.theendlessmeal.com/homemade-trail-mix/
+src Five Heart Home | https://www.fivehearthome.com/trail-mix-recipe
+ok  The Endless Meal: about 6 cups from 3 cups nuts, 1 cup banana chips, 1 cup coconut, 1/2 cup raisins, 1/2 cup chocolate, 1/2 cup servings, keeps up to 2 months. Five Heart Home: about 60 percent nuts, 1 part dried fruit, 1 part chocolate, 1 part coconut, keeps at least a month. Ours (2 1/2 cups nuts, 1/2 cup seeds, 1 1/4 cups dried fruit, 1/2 cup chocolate, 1/2 cup coconut, keeps a month, 8 servings of 1/2 cup) agrees.
+# homemade-veggie-tots
+src Picky Eater | https://pickyeaterblog.com/baked-veggie-tots/
+src Heinen's | https://www.heinens.com/recipes/baked-broccoli-tater-tots/
+ok  Picky Eater: about 2 1/2 cups veg and potato with 1/2 cup breadcrumbs, 3/4 tsp salt, bakes at 400°F for 30-35 min, serves 6. Heinen's: 2 russets and 16 oz broccoli, 1 tbsp starch, 1 tsp garlic powder, bakes at 450°F for 20-25 min, flipping halfway. Ours (2 cups broccoli, carrot, 1 potato, 1 egg, 75 g cheddar, 1/2 cup breadcrumbs, 200°C/400°F 25 min turning once, makes 24) agrees; egg is baked until golden and set.
+# honey-roasted-peanuts
+src Food Network Kitchen | https://www.foodnetwork.com/recipes/food-network-kitchen/almost-famous-honey-roasted-peanuts-recipe-2109220.amp
+src Brown Eyed Baker | https://www.browneyedbaker.com/spicy-honey-roasted-peanuts/
+ok  Food Network: 2 cups raw peanuts, 3/4 cup sugar, 1 tbsp honey, 1/2 tsp salt, bake at 400°F for 12-14 min. Brown Eyed Baker: 1 lb (about 3 cups) peanuts, 1/3 cup honey, 1/2 cup sugar, 1/2 tsp salt, bake at 300°F for 20-30 min, stir every 5 min. Ours (2 cups raw peanuts, 3 tbsp honey, 1 tbsp butter, 175°C/350°F for 15 min, stir every 5 min) agrees on honey, oven and method.
+fix Sugar 2 tbsp -> 1/4 cup: both sources use about 2.5-6 times more sugar per cup of peanuts (Brown Eyed Baker 1/2 cup per 3 cups, Food Network 3/4 cup per 2 cups); ours gave a barely sweet finish
+# hot-corn-dip
+src RecipeTin Eats | https://www.recipetineats.com/hot-corn-dip/
+src I Heart Naptime | https://www.iheartnaptime.net/hot-cheesy-corn-dip/
+ok  RecipeTin Eats: 500 g frozen corn, 250 g cream cheese, 3/4 cup sour cream, 3/4 cup mayo, 250 g Monterey Jack, 160°C for 30 min, serves 12-15. I Heart Naptime: 33 oz corn, 4 oz cream cheese, 1/4 cup each sour cream and mayo, 2 cups Monterey Jack, 350°F for 30 min, serves 24. Ours (3 cups corn, 125 g cream cheese, 1/3 cup sour cream, 150 g Jack, 200°C/400°F 18 min, serves 8) has the same corn-to-cheese balance, bakes hotter and shorter, until bubbling.
+# hot-crab-dip
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/crab-dip
+src The Cookie Rookie | https://www.thecookierookie.com/crab-dip/
+ok  Sally's: 226 g cream cheese, 1/4 cup mayo, 1/2 cup sour cream, 155 g cheddar, 454 g crab, 1 3/4 tsp Old Bay, 2 tsp Worcestershire, 375°F for 25 min, serves 8. The Cookie Rookie: 8 oz cream cheese, 1/4 cup mayo and sour cream, 1 cup cheddar, 1 lb crab, 350°F for 20 min, serves 10. Ours matches on cream cheese, mayo, sour cream, cheddar, seasoning and oven.
+fix Crab 250 g -> 450 g: both sources use 1 lb (454 g) crab per 8 oz cream cheese; ours was 1:1 crab to cream cheese, closer to a cheese dip
+fix Bake step now says bake until bubbling and hot in the middle, 74°C (165°F): ours had no doneness temperature for a seafood dish
+# hot-cross-buns
+src RecipeTin Eats | https://www.recipetineats.com/hot-cross-buns/
+src Taste of Home | https://www.tasteofhome.com/recipes/traditional-hot-cross-buns/
+ok  RecipeTin Eats: 4 1/4 cups flour, 3 tsp yeast, 1/2 cup sugar, 1 1/2 cups milk, 50 g butter, 1 egg, 1 1/2 cups sultanas, 2 tsp cinnamon, 2 tsp allspice, 1/2 tsp salt, cross paste 1/2 cup flour with 5 tbsp water, 180°C for 22 min, makes 12. Taste of Home: 6-7 cups flour, 2 packets yeast, 2 cups milk, 2 eggs, 1/3 cup butter, 1/4 cup sugar, 1 1/2 tsp salt, 1 cup dried fruit, 375°F for 15-20 min, makes 30. Scaled to 4 cups flour, Taste of Home gives about 1 1/4 cups milk, 3 tbsp butter, 2 1/2 tbsp sugar, which matches ours; cross paste is 1:1 flour to water by weight in both.
+# hot-pizza-dip
+src Sally's Baking Addiction | https://sallysbakingaddiction.com/my-favorite-pepperoni-pizza-dip
+src Rachel Cooks | https://www.rachelcooks.com/pepperoni-pizza-dip/
+ok  Sally's: 226 g cream cheese, 1 cup pizza sauce, 1 cup (113 g) mozzarella, 1/4 cup pepperoni, 2 tbsp parmesan, 400°F for 18-20 min, serves 8-10. Rachel Cooks: 8 oz cream cheese, 1/2 cup sauce, 8 oz mozzarella, 1/2 cup parmesan, 1/2 cup pepperoni, 425°F for 20 min, serves 15. Ours (250 g cream cheese, 1 cup sauce, 200 g mozzarella, 30 g parmesan, 75 g pepperoni, 190°C/375°F 20 min, serves 8) is in range.
+# hot-wing-platter
+src RecipeTin Eats | https://www.recipetineats.com/truly-crispy-oven-baked-buffalo-wings/
+src The Kitchn | https://www.thekitchn.com/buffalo-chicken-wings-recipe-23625835
+ok  RecipeTin Eats: 2 kg wings, 5 tsp baking powder, 3/4 tsp salt, 250°F then 425°F for 40-50 min, sauce 1/2 cup Frank's + 4 tbsp butter, serves 8. The Kitchn: 3 lb wings, 1 1/2 tsp baking powder, 1 3/4 tsp salt, 425°F for 40-50 min, sauce 1/3 cup hot sauce + 4 tbsp butter, serves 6-8. Ours (2 kg, 1 tbsp baking powder, 1 tsp salt, 220°C/425°F 45 min, 1/2 cup hot sauce + 1/4 cup butter) matches, and already states 74°C.
+# hummus-cucumber-cups
+src Food Network (Giada De Laurentiis) | https://www.foodnetwork.com/recipes/giada-de-laurentiis/roasted-red-pepper-hummus-in-cucumber-cups-recipe-2047819
+src She Wears Many Hats | https://shewearsmanyhats.com/olive-cucumber-hummus-cups/
+ok  Food Network: 2 cucumbers cut in 1-inch rounds make at least 12 cups, hollowed with a melon baller, serves 4-6. She Wears Many Hats: 2 cucumbers, 6-8 oz hummus, about 1 tbsp per cup, 12 cups, olive on top. Ours (2 cucumbers, 1 cup hummus, tomato or olive, paprika, serves 6) agrees.
+# hummus-with-veggie-sticks
+src Cookie and Kate | https://cookieandkate.com/best-hummus-recipe/comment-page-47/
+src Well Plated | https://www.wellplated.com/homemade-hummus/
+ok  Cookie and Kate: 1 can (425 ml) chickpeas, 1/2 cup tahini, 1/4 cup lemon juice, 1 clove garlic, 1/2 tsp cumin, 2-4 tbsp ice water, 1 tbsp olive oil, blend about 2 min, serves 8. Well Plated: 1 can, 1/2 cup + 2 tbsp tahini, 1/4 cup lemon juice, 1 clove, 1 tsp salt, 3-5 tbsp ice water. Ours has the same garlic, cumin, ice water and blend time, with a bigger 540 ml can.
+fix Tahini 1/3 cup -> 1/2 cup: both sources use 1/2 cup or more with a smaller 425 ml can; ours had about half the tahini per can
+fix Lemon 1 -> 2: both sources use 1/4 cup juice per 425 ml can, about 5 tbsp for our 540 ml can, which is nearly 2 lemons
+# irish-soda-bread
+src RecipeTin Eats | https://www.recipetineats.com/no-yeast-bread-irish-soda-bread/comment-page-11/
+src The Kitchn | https://www.thekitchn.com/irish-soda-bread-recipe-23635136
+ok  RecipeTin Eats: 3 3/4 cups flour, 1 1/2 tsp baking soda, 1 1/2 tsp salt, 2 cups buttermilk, 220°C for 20 min then 200°C for 20 min, serves 12. The Kitchn: 4 cups flour, 1 tsp baking soda, 1 1/4 tsp salt, 1 3/4 cups buttermilk, 425°F, 30-45 min, loaf sounds hollow, serves 8-12. Ours (4 cups flour, 1 tsp baking soda, 1 tsp salt, 1 3/4 cups buttermilk, 220°C 15 min then 200°C, 40 min, serves 8) agrees.
+# italian-antipasto-platter
+src Scarlati Family Kitchen | https://scarlatifamilykitchen.com/antipasto-platter/
+src Spend With Pennies | https://www.spendwithpennies.com/antipasto-platter/
+ok  Scarlati Family Kitchen: 3-4 oz of meat and cheese combined per person as an appetizer (6-8 oz as a main), serves 8 at 4 oz each. Spend With Pennies: about 8-10 oz of total food per person (not counting bread), with meats, cheeses, artichokes, roasted peppers, pepperoncini and olives. Ours has 650 g meat and cheese for 8 (about 2 3/4 oz each) and about 6 oz total per person with the marinated vegetables; it is on the light side of both but within range for a platter with olives, mushrooms and artichokes.
