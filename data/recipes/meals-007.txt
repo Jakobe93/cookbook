@@ -34,9 +34,9 @@ Garlic powder | 1/2 tsp | P
 Cornstarch | 1 tsp | P
 Vegetable oil for frying | 2 l | S
 Salt and pepper | taste | S
-- Fries | 8 | Cut the potatoes into thick fries, soak in cold water for 30 minutes, then dry well. Fry at 150°C (300°F) until soft but pale.
-- Gravy | 10 | Melt the butter, whisk in the flour and cook until light brown. Whisk in both broths, ketchup, Worcestershire and garlic powder and simmer until thick enough to coat a spoon. Season well.
-- Second fry | 4 | Fry again at 185°C (365°F) until deep golden and crisp. Salt.
+- Fries | 8 | Cut the potatoes into thick fries, soak in cold water for 30 minutes, then dry well. Fry at 160°C (325°F) until soft but pale.
+- Gravy | 10 | Melt the butter, whisk in the flour and cook until light brown. Whisk in both broths, ketchup, Worcestershire and garlic powder and simmer until thick enough to coat a spoon. Stir the cornstarch into 1 tbsp cold water, whisk it in and simmer 2 minutes more. Season well.
+- Second fry | 4 | Fry again at 180°C (350°F) until deep golden and crisp. Salt.
 - Assemble | | Bring the curds to room temperature. Layer fries and curds and pour over very hot gravy so the curds soften but don't fully melt.
 
 # chicken-souvlaki-plate-with-lemon-potatoes | 4 | Easy
@@ -287,7 +287,7 @@ English cucumber | 1/2 | V
 Green onions | 2 | V
 Soy sauce | 1 tbsp | P
 - Rice | 20 | Cook the rice and fold in the vinegar and sugar. Press into a 23 x 33 cm (9 x 13 in) dish and sprinkle with furikake.
-- Salmon | 12 | Bake the salmon at 200°C (400°F) until it flakes. Flake it with the chopped crab, softened cream cheese, half the mayonnaise, soy sauce and a little sriracha.
+- Salmon | 12 | Bake the salmon at 200°C (400°F) until it flakes and reaches 70°C (158°F). Flake it with the chopped crab, softened cream cheese, half the mayonnaise, soy sauce and a little sriracha.
 - Bake | 12 | Spread the salmon over the rice and bake until hot, then broil for a minute or two to brown.
 - Serve | | Drizzle with the rest of the mayo and sriracha and top with green onions. Scoop onto seaweed sheets with avocado and cucumber.
 

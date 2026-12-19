@@ -139,7 +139,7 @@ Apple cider vinegar | 1 tbsp | P
 Sugar | 1 tsp | P
 Dill pickle slices | 1/2 cup | P
 Salt and pepper | taste | S
-- Warm | 8 | Warm the pulled pork with the BBQ sauce and a splash of water.
+- Warm | 8 | Warm the pulled pork with the BBQ sauce and a splash of water until steaming hot, at least 74°C (165°F).
 - Slaw | | Toss the coleslaw mix with the mayonnaise, vinegar, sugar, salt and pepper.
 - Build | | Pile the pork on toasted buns and top with slaw and pickles.
 
@@ -370,7 +370,7 @@ Fresh mint | 1/2 cup | V
 Fresh basil | 1/2 cup | V
 Fish sauce | 2 tbsp | P
 Lime | 2 | V
-Sugar | 1 tbsp | P
+Sugar | 2 tbsp | P
 Garlic | 1 clove | V
 Red chili | 1 | V
 - Noodles | 4 | Cook the vermicelli, rinse in cold water and drain.
@@ -614,8 +614,8 @@ Dijon mustard | 1 tsp | P
 Honey | 1 tsp | P
 Olive oil | 1/3 cup | S
 Salt and pepper | taste | S
-- Roast | 45 | Wrap the scrubbed beets in foil and roast at 200°C (400°F) until a knife slides in easily. Cool, rub off the skins and cut into wedges.
-- Walnuts | 5 | Toast the walnuts in the oven.
+- Roast | 60 | Wrap the scrubbed beets in foil and roast at 200°C (400°F) until a knife slides in easily. Cool, rub off the skins and cut into wedges.
+- Walnuts | 8 | Toast the walnuts in the oven at 175°C (350°F) for 7 to 10 minutes until fragrant.
 - Dressing | | Whisk the minced shallot, vinegar, mustard, honey, oil, salt and pepper.
 - Assemble | | Toss the greens and beets with the dressing and top with orange segments, crumbled goat cheese and walnuts.
 
@@ -655,19 +655,19 @@ Salt and pepper | taste | S
 # quinoa-power-salad | 4 | Easy
 Quinoa | 1 cup | P
 Chickpeas (540 ml can) | 1 | P
-Kale | 3 cup | V
-Sweet potato | 1 | V
+Kale | 6 cup | V
+Sweet potato | 2 | V
 Red cabbage, shredded | 1 cup | V
 Avocado | 1 | V
 Pumpkin seeds | 1/4 cup | P
 Dried cranberries | 1/4 cup | P
-Tahini | 3 tbsp | P
+Tahini | 1/4 cup | P
 Lemon | 1 | V
-Maple syrup | 1 tsp | P
+Maple syrup | 1 tbsp | P
 Olive oil | 2 tbsp | S
 Salt | taste | S
 - Quinoa | 15 | Rinse and simmer the quinoa in 2 cups water until absorbed. Cool.
-- Roast | 25 | Roast the cubed sweet potato with the oil and salt at 220°C (425°F) until golden.
+- Roast | 30 | Roast the cubed sweet potato with the oil and salt at 220°C (425°F) until golden.
 - Dressing | | Whisk the tahini, lemon juice, maple syrup, salt and water until pourable.
 - Toss | | Massage the chopped kale with a little dressing, then toss with the quinoa, rinsed chickpeas, sweet potato, cabbage, seeds, cranberries and the rest of the dressing. Top with avocado.
 

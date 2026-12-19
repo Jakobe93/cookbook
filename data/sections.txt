@@ -424,7 +424,7 @@ pernil-puerto-rican-roast-pork | Pork: 1 | Marinade: 2-9
 pollo-asado | Chicken and marinade: 1-7,11,12 | To serve: 8,9,10
 escovitch-fish | Fish: 1,2,3,11,12 | Escovitch pickle: 4-10
 shrimp-creole | Creole sauce: 2-11,14,15 | Shrimp: 1 | To serve: 12,13
-saffron-risotto-with-seared-shrimp | Risotto: 1-8,13 | Shrimp: 9,10,11,12
+saffron-risotto-with-seared-shrimp | Risotto: 1-8,13 | Shrimp: 9-12
 thai-basil-pork-with-fried-egg | Pork: 1-4,9,12 | Sauce: 5-8 | To serve: 10,11
 greek-sheet-pan-chicken-and-potatoes | Chicken and potatoes: 1,2,3,10,11 | Lemon marinade: 4-7 | To finish: 8,9
 lamb-biryani | Lamb marinade: 1-7 | Rice: 9-14 | Layers: 8,15,16,17,18

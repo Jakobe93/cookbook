@@ -26,7 +26,7 @@ Cajun seasoning | 1 tbsp | P
 Smoked paprika | 1 tsp | P
 Bay leaves | 2 | P
 Dried thyme | 1 tsp | P
-Vegetable broth | 750 ml | P
+Vegetable broth | 500 ml | P
 Long-grain rice | 1 1/2 cup | P
 Green onions | 3 | V
 Hot sauce | 1 tsp | P
@@ -34,7 +34,7 @@ Olive oil | 2 tbsp | S
 Salt | taste | S
 - Trinity | 8 | Cook the onion, pepper and celery in the oil until soft, then the garlic and spices.
 - Simmer | 40 | Add the beans with their liquid, the broth, bay leaves and thyme and simmer, mashing some beans against the pot, until thick and creamy.
-- Rice | 15 | Cook the rice with 2 1/4 cups water meanwhile.
+- Rice | 15 | Cook the rice with 3 cups water meanwhile.
 - Serve | | Season with salt and hot sauce and serve over rice with green onions.
 
 # ground-turkey-stir-fry | 4 | Easy
@@ -364,7 +364,7 @@ Bacon slices, cooked and crumbled | 4 | M
 Olive oil | 3 tbsp | S
 Salt | taste | S
 - Potatoes | 15 | Heat the oven to 220°C (425°F). Toss the halved potatoes and carrot chunks with 1 tbsp oil and half the ranch seasoning and roast.
-- Chicken | 22 | Rub the chicken with the rest of the oil and ranch seasoning and add to the pan with the broccoli florets. Roast until the chicken reaches 74°C.
+- Chicken | 22 | Rub the chicken with the rest of the oil and ranch seasoning and add to the pan with the broccoli florets. Roast until the chicken reaches 74°C (165°F).
 - Finish | 2 | Sprinkle the chicken with cheese and bacon and return until melted.
 
 # pepperoni-calzones | 4 | Easy
