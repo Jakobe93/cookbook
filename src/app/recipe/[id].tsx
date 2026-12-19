@@ -411,7 +411,7 @@ export default function RecipeScreen() {
         {photos[dish.id] ? (
           <View style={{ flexDirection: 'row', justifyContent: 'space-between', paddingHorizontal: 20, paddingTop: 8 }}>
             <Pressable onPress={() => Linking.openURL(photos[dish.id].link).catch(() => {})} accessibilityRole="link" hitSlop={8}>
-              <Text style={{ fontFamily: F.body, fontSize: 11, color: c.muted }}>Photo: {photos[dish.id].by} on Pixabay</Text>
+              <Text style={{ fontFamily: F.body, fontSize: 11, color: c.muted }}>Photo: {photos[dish.id].by}{photos[dish.id].site === 'commons' ? `, ${photos[dish.id].licence}, via Wikimedia Commons` : ' on Pixabay'}</Text>
             </Pressable>
             <Pressable
               onPress={() =>
