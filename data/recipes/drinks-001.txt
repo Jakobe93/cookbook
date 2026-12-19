@@ -253,12 +253,12 @@ Ice | 2 cup | F
 # horchata | 6 | Easy
 Long-grain white rice | 1 cup | P
 Cinnamon stick | 1 | P
-Warm water (soaking) | 3 cup | S
+Cold water (soaking) | 3 cup | S
 Cold water | 3 cup | S
 Sugar | 1/2 cup | P
 Vanilla extract | 1 tsp | P
 Ground cinnamon | 1/2 tsp | P
-- Soak | 480 | Soak the rice and cinnamon stick in the warm water overnight.
+- Soak | 480 | Soak the rice and cinnamon stick in the cold water in the fridge overnight.
 - Blend | | Blend the rice, cinnamon and soaking water until as smooth as possible.
 - Strain | | Strain through a fine sieve lined with cheesecloth. Stir in the cold water, sugar and vanilla.
 - Serve | | Chill and serve over ice with a dusting of cinnamon.
@@ -309,7 +309,7 @@ Black pepper | pinch | S
 
 # shirley-temple | 2 | Easy
 Ginger ale or lemon-lime soda | 2 cup | P
-Grenadine | 2 tbsp | P
+Grenadine | 1/4 cup | P
 Maraschino cherries | 4 | P
 Orange slices | 2 | V
 Ice | 2 cup | F

@@ -402,6 +402,7 @@ Milk, warm | 1 cup | D
 Butter, melted | 1/4 cup | D
 Eggs | 2 | D
 Ground cinnamon | 1 tbsp | P
+Brown sugar | 1/2 cup | P
 Vegetable oil for frying | 2 l | S
 Butter, softened (icing) | 1/4 cup | D
 Icing sugar | 3 cup | P
@@ -410,7 +411,7 @@ Milk (icing) | 2 tbsp | D
 Salt | 1 tsp | S
 - Dough | 8 | Mix the milk, yeast, sugar, melted butter and eggs, then the flour and salt. Knead into a soft, smooth dough.
 - Rise | 60 | Cover and let rise until doubled.
-- Shape | 30 | Roll into a rectangle, brush with a little butter, sprinkle with cinnamon and roll up like cinnamon rolls. Cut into 12 thick slices, press flat into ovals and let rise again.
+- Shape | 30 | Roll into a rectangle, brush with a little butter, sprinkle with the brown sugar mixed with the cinnamon and roll up like cinnamon rolls. Cut into 12 thick slices, press flat into ovals and let rise again.
 - Fry | 10 | Fry at 175°C (350°F) a few at a time until deep golden, about 2 minutes per side. Drain and cool.
 - Pink icing | | Beat the soft butter and icing sugar with the berry juice and a little milk into a thick, bright pink icing. Spread generously over the tops.
 

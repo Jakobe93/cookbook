@@ -20,7 +20,7 @@ Sugar | 1/3 cup | P
 Cornstarch | 2 tbsp | P
 Salt | pinch | S
 - Infuse | 10 | Heat the milk and cream with the split vanilla bean until steaming. Let it steep.
-- Custard | 6 | Whisk the yolks, sugar, cornstarch and salt, then whisk in the hot milk. Return to the pot and cook, stirring, until thick enough to coat a spoon and just bubbling.
+- Custard | 6 | Whisk the yolks, sugar, cornstarch and salt, then whisk in the hot milk. Return to the pot and cook, stirring, until thick enough to coat a spoon, just bubbling and at least 74°C (165°F).
 - Chill | 120 | Strain into cups, press plastic on top and chill, or serve warm over fruit.
 
 # coconut-panna-cotta | 6 | Easy
@@ -47,8 +47,8 @@ Salt | pinch | S
 - Bake | 35 | Set in a water bath, cover with foil and bake until set at the edges with a slight wobble and the centre reads 74°C (165°F).
 - Chill | 240 | Cool, then chill until firm.
 
-# tapioca-pudding | 6 | Easy
-Small pearl tapioca | 1/3 cup | P
+# tapioca-pudding | 4 | Easy
+Small pearl tapioca | 1/2 cup | P
 Milk | 3 cup | D
 Sugar | 1/2 cup | P
 Eggs | 2 | D
@@ -56,7 +56,7 @@ Vanilla extract | 1 tsp | P
 Salt | 1/4 tsp | S
 - Soak | 30 | Soak the tapioca in the milk.
 - Cook | 20 | Add the sugar and salt and simmer gently, stirring, until the pearls are translucent.
-- Thicken | 3 | Whisk the eggs, temper with a ladle of hot pudding, stir back in and cook 2–3 minutes until thick. Stir in the vanilla.
+- Thicken | 3 | Whisk the eggs, temper with a ladle of hot pudding, stir back in and cook 2–3 minutes, stirring, until thick and a thermometer reads 74°C (165°F). Stir in the vanilla.
 - Serve | | Serve warm or chilled.
 
 # kheer-cardamom-rice-pudding | 6 | Easy
