@@ -243,9 +243,9 @@ Thin rice vermicelli | 225 g | P
 Shrimp, peeled | 250 g | M
 Chinese BBQ pork or ham, sliced | 150 g | M
 Eggs | 2 | D
-Curry powder | 1 tbsp | P
+Curry powder | 2 tbsp | P
 Ground turmeric | 1/2 tsp | P
-Soy sauce | 2 tbsp | P
+Soy sauce | 3 tbsp | P
 Sugar | 1 tsp | P
 Red bell pepper | 1 | V
 Onion | 1/2 | V
@@ -253,7 +253,7 @@ Bean sprouts | 1 cup | V
 Green onions | 3 | V
 Vegetable oil | 3 tbsp | S
 - Soak | 10 | Soak the vermicelli in hot water until soft. Drain well.
-- Egg and shrimp | 3 | Scramble the eggs in 1 tbsp oil and set aside. Cook the shrimp until pink and set aside.
+- Egg and shrimp | 3 | Scramble the eggs in 1 tbsp oil until fully set and set aside. Cook the shrimp until pink and opaque and set aside.
 - Vegetables | 3 | Stir-fry the sliced pepper and onion in the rest of the oil, then add the curry powder and turmeric for 30 seconds.
 - Toss | 3 | Add the noodles, soy sauce, sugar and a splash of water and toss until evenly yellow. Add the shrimp, pork, egg, sprouts and green onions and toss until hot.
 
@@ -465,7 +465,7 @@ Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Potatoes | 20 | Heat the oven to 220°C (425°F). Toss the diced potatoes with the oil, paprika and salt on a sheet pan and roast.
 - Sausage | 10 | Add the sliced sausages, pepper and onion and roast until browned. Make sure no pink is left in the sausage (71°C).
-- Eggs | 10 | Make 8 wells, crack in the eggs, sprinkle with cheese and bake until the whites are set.
+- Eggs | 10 | Make 8 wells, crack in the eggs, sprinkle with cheese and bake until the whites and yolks are set.
 - Serve | | Top with green onions. Leftovers keep 3 days.
 
 # belgian-waffles-with-berries | 4 | Easy

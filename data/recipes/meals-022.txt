@@ -123,7 +123,7 @@ Salt | taste | S
 - Rice | 18 | Cook the rice with 3 cups water, covered, until tender.
 - Base | 8 | Cook the onion, pepper and celery in the oil until soft, then the garlic, seasoning and tomato paste.
 - Simmer | 20 | Add the tomatoes, broth and bay leaves and simmer until thick.
-- Shrimp | 4 | Add the shrimp and cook until pink. Season with hot sauce and salt and serve over rice with green onions.
+- Shrimp | 4 | Add the shrimp and cook until pink and opaque. Season with hot sauce and salt and serve over rice with green onions.
 
 # chicken-and-sausage-jambalaya | 6 | Medium
 Chicken thighs, boneless | 500 g | M
@@ -273,7 +273,7 @@ Salt | taste | S
 - Prep | 5 | Warm the stock with the saffron. Sear the shrimp in the oil and set aside.
 - Sofrito | 10 | Cook the onion and pepper in the wide pan until soft, then the garlic, paprika and grated tomatoes until jammy. Add the squid.
 - Rice | 18 | Stir in the rice, pour in the hot stock, season and spread evenly. Simmer without stirring.
-- Seafood | 8 | Nestle in the mussels and shrimp and scatter the peas. Cook until the mussels open and the rice is tender.
+- Seafood | 8 | Nestle in the mussels and shrimp and scatter the peas. Cook until the shrimp are pink and opaque, the mussels open (discard any that stay closed) and the rice is tender.
 - Socarrat | 3 | Raise the heat until the bottom crackles. Rest 5 minutes and serve with lemon.
 
 # lamb-biryani | 6 | Hard
@@ -378,16 +378,16 @@ Scallops | 200 g | M
 Mussels | 300 g | M
 Shallots | 2 | V
 Garlic | 2 cloves | V
-Dry white wine | 1/2 cup | P
+Seafood or fish stock, extra | 1/2 cup | P
 Seafood or fish stock | 1.25 l | P
 Butter | 2 tbsp | D
 Lemon | 1 | V
 Fresh parsley | 1/4 cup | V
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
-- Mussels | 5 | Steam the mussels with a splash of wine until open. Shell most of them and strain the liquid into the stock.
-- Risotto | 22 | Soften the shallots and garlic in the oil, toast the rice, add the rest of the wine, then the hot stock a ladle at a time, stirring, until creamy.
-- Seafood | 4 | Sear the scallops and shrimp in the butter. Fold them and the mussels into the risotto.
+- Mussels | 5 | Steam the mussels with a splash of stock until open. Discard any that stay closed. Shell most of them and strain the liquid into the stock.
+- Risotto | 22 | Soften the shallots and garlic in the oil, toast the rice, add the extra 1/2 cup stock mixed with 1 tsp of the lemon juice, then the hot stock a ladle at a time, stirring, until creamy.
+- Seafood | 4 | Sear the scallops and shrimp in the butter until the shrimp are pink and opaque and the scallops are opaque, 74°C (165°F). Fold them and the mussels into the risotto.
 - Finish | | Add lemon zest and juice and parsley. Season.
 
 # pork-medallions-with-cider-cream | 4 | Easy
@@ -707,12 +707,12 @@ Celery stalks | 2 | V
 Garlic | 4 cloves | V
 Tomato paste | 3 tbsp | P
 Crushed tomatoes (796 ml can) | 1 | P
-Red wine | 1/2 cup | P
-Beef broth | 1/2 cup | P
+Beef broth | 1 cup | P
+Red wine vinegar | 1 1/2 tsp | P
 Dried Italian seasoning | 2 tsp | P
 Bay leaves | 2 | P
 Salt and pepper | taste | S
-- Load | | Put the finely chopped vegetables and garlic in the slow cooker. Season the beef and set on top. Whisk the tomato paste, tomatoes, wine, broth and seasoning and pour over. Add the bay leaves.
+- Load | | Put the finely chopped vegetables and garlic in the slow cooker. Season the beef and set on top. Whisk the tomato paste, tomatoes, broth, vinegar and seasoning and pour over. Add the bay leaves.
 - Cook | 480 | Cook on low for 8 hours until the beef shreds easily.
 - Finish | | Shred the beef into the sauce and season. Serve over gluten-free pasta or polenta. Keeps 4 days, freezes 3 months.
 

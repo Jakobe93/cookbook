@@ -522,7 +522,7 @@ Bay leaves | 3 | P
 Beef broth | 1 cup | P
 Salt | 2 tsp | S
 - Sauce | | Blend the chipotles, garlic, onion, lime juice, vinegar, spices, salt and broth until smooth.
-- Slow cook | 300 | Cut the beef into large chunks, put in a slow cooker with the sauce and bay leaves and cook on low until it shreds easily.
+- Slow cook | 480 | Cut the beef into large chunks, put in a slow cooker with the sauce and bay leaves and cook on low until it shreds easily.
 - Shred | 5 | Shred the beef and toss it in the juices.
 - Store | | Use for tacos, bowls or burritos. Keeps 4 days, or freeze with some of the juice.
 
@@ -635,7 +635,7 @@ Red pepper flakes | 1/2 tsp | P
 Vegetable oil | 3 tbsp | S
 - Soak | 10 | Soak the noodles in hot water until just pliable. Drain.
 - Sauce | | Stir the tamarind, fish sauce and sugar together until dissolved.
-- Shrimp | 3 | Fry the garlic and shallot in the oil, add the shrimp and cook until pink. Push aside and scramble the eggs.
+- Shrimp | 3 | Fry the garlic and shallot in the oil, add the shrimp and cook until pink and opaque. Push aside and scramble the eggs until fully set.
 - Noodles | 4 | Add the noodles and sauce and toss until tender and glossy, adding a splash of water if they stick.
 - Finish | | Toss in the sprouts and green onions. Top with peanuts, pepper flakes and lime wedges.
 

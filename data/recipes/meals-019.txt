@@ -25,7 +25,7 @@ Fresh parsley | 2 tbsp | V
 Olive oil | 4 tbsp | S
 - Potatoes | 15 | Heat the oven to 220°C (425°F). Toss the halved potatoes with 1 tbsp oil and half the Cajun seasoning and roast.
 - Corn and sausage | 10 | Add the corn, cut into chunks, and sliced sausage and roast.
-- Shrimp | 8 | Toss the shrimp with the rest of the oil and seasoning and the garlic, add to the pan and roast until pink.
+- Shrimp | 8 | Toss the shrimp with the rest of the oil and seasoning and the garlic, add to the pan and roast until pink and opaque.
 - Serve | | Squeeze lemon over and scatter with parsley.
 
 # honey-mustard-salmon | 4 | Easy
@@ -127,7 +127,7 @@ Sour cream | 1/4 cup | D
 Pico de gallo | 1/2 cup | V
 Olive oil | 1 tbsp | S
 Salt | taste | S
-- Shrimp | 4 | Toss the shrimp with chili powder, garlic and salt and cook in the oil until pink. Squeeze lime over.
+- Shrimp | 4 | Toss the shrimp with chili powder, garlic and salt and cook in the oil until pink and opaque. Squeeze lime over.
 - Build | | Spread each tostada with warm beans and top with cabbage, shrimp, avocado, pico, cheese and a drizzle of sour cream thinned with lime juice.
 
 # beef-taco-skillet | 4 | Easy
@@ -293,9 +293,9 @@ Ricotta | 1/2 cup | D
 Mozzarella, shredded | 200 g | D
 Parmesan, grated | 30 g | D
 Fresh basil | 2 tbsp | V
-Water | 1/2 cup | S
+Water | 1 cup | S
 - Beef | 8 | Brown the beef with the garlic in an oven-safe skillet and drain. Make sure no pink is left in the meat (71°C).
-- Simmer | 8 | Add the marinara, water and frozen ravioli, cover and simmer until tender, stirring gently.
+- Simmer | 12 | Add the marinara, water and frozen ravioli, cover and simmer until tender, stirring gently.
 - Top | | Dot with ricotta and top with mozzarella and parmesan.
 - Broil | 4 | Broil until bubbling and browned. Top with basil.
 
@@ -311,7 +311,7 @@ Fresh dill | 1 tbsp | V
 Olive oil | 3 tbsp | S
 Salt and pepper | taste | S
 - Toss | | Heat the oven to 220°C (425°F). Toss the frozen pierogi, sliced kielbasa, halved sprouts and onion wedges with the oil, spices, salt and pepper.
-- Roast | 25 | Spread on a large sheet pan and roast, flipping halfway, until the pierogi are golden and crisp.
+- Roast | 25 | Spread in a single layer on a large sheet pan (use two pans if crowded) and roast, flipping halfway, until the pierogi are golden and crisp.
 - Serve | | Serve with sour cream mixed with dill.
 
 # firecracker-chicken | 4 | Easy

@@ -162,8 +162,8 @@ Salt | taste | S
 # shrimp-po-boys | 4 | Medium
 Shrimp, peeled | 600 g | M
 Buttermilk | 1/2 cup | D
-Cornmeal | 1/2 cup | P
-All-purpose flour | 1/2 cup | P
+Cornmeal | 3/4 cup | P
+All-purpose flour | 3/4 cup | P
 Cajun seasoning | 1 tbsp | P
 French bread loaves | 2 | B
 Shredded lettuce | 2 cup | V
@@ -564,7 +564,7 @@ Fresh ginger, grated | 1 tbsp | V
 Honey | 1 tbsp | P
 Sesame seeds | 1 tbsp | P
 Vegetable oil | 2 tbsp | S
-- Salmon | 12 | Brush the salmon with 1 tbsp tamari and bake at 200°C (400°F) until it flakes.
+- Salmon | 12 | Brush the salmon with 1 tbsp tamari and bake at 200°C (400°F) until it flakes and reaches 70°C (158°F).
 - Dressing | | Whisk the rest of the tamari, the vinegar, sesame oil, ginger, honey and vegetable oil.
 - Salad | 3 | Boil the edamame. Toss the greens, cabbage, shredded carrot, cucumber and edamame with the dressing.
 - Serve | | Top with the salmon, avocado and sesame seeds.

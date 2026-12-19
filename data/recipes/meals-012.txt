@@ -17,9 +17,9 @@ Carrot | 1 | V
 Celery stalk | 1 | V
 Garlic | 4 cloves | V
 Tomato paste | 2 tbsp | P
-Dry red wine | 250 ml | P
 Crushed tomatoes (796 ml can) | 1 | P
-Beef broth | 250 ml | P
+Beef broth | 500 ml | P
+Red wine vinegar | 1 tbsp | P
 Fresh rosemary | 1 | V
 Bay leaves | 2 | P
 Pappardelle | 500 g | P
@@ -27,8 +27,8 @@ Parmesan, grated | 60 g | D
 Olive oil | 2 tbsp | S
 Salt and pepper | taste | S
 - Brown | 15 | Season and brown the short ribs in the oil. Set aside.
-- Base | 10 | Cook the finely chopped onion, carrot and celery, then the garlic and tomato paste. Add the wine and reduce.
-- Braise | 150 | Add the tomatoes, broth, herbs and ribs. Cover and braise at 160°C (325°F) until the meat falls off the bone.
+- Base | 10 | Cook the finely chopped onion, carrot and celery, then the garlic and tomato paste. Add half the broth and the vinegar and reduce.
+- Braise | 180 | Add the tomatoes, the rest of the broth, herbs and ribs. Cover and braise at 160°C (325°F) until the meat falls off the bone.
 - Ragù | 10 | Shred the meat, discarding bones and fat, and return to the sauce. Simmer until thick.
 - Pasta | 5 | Cook the pappardelle, toss with the ragù and a splash of pasta water and top with parmesan.
 
@@ -155,7 +155,7 @@ Salt | taste | S
 - Roux | 12 | Melt the butter and whisk in the flour. Cook over medium-low, stirring constantly, until it's the colour of peanut butter.
 - Trinity | 6 | Add the onion, pepper and celery and cook until soft, then the garlic and Cajun seasoning.
 - Simmer | 15 | Add the tomatoes and stock and simmer until thick. Cook the rice meanwhile.
-- Shrimp | 4 | Add the shrimp and simmer until pink. Season with hot sauce and salt and serve over rice with green onions.
+- Shrimp | 4 | Add the shrimp and simmer until pink and opaque. Season with hot sauce and salt and serve over rice with green onions.
 
 # pork-belly-bao-buns | 6 | Medium
 Skin-off pork belly | 900 g | M
@@ -282,7 +282,7 @@ Salt and pepper | taste | S
 - Load | | Put the chunked potatoes, carrots, celery and onion in the slow cooker. Add the beef, seasoned with salt and pepper.
 - Liquid | | Whisk the broth, tomato paste, Worcestershire, garlic and thyme and pour over. Add the bay leaves.
 - Cook | 480 | Cook on low for 8 hours until the beef is tender.
-- Thicken | 15 | Stir in the cornstarch mixed with a little cold water and the peas and cook 15 minutes more. Keeps 4 days, freezes well.
+- Thicken | 15 | Turn the slow cooker to high, stir in the cornstarch mixed with a little cold water and the peas and cook 15 minutes more. Keeps 4 days, freezes well.
 
 # turkey-meatballs-with-rice-and-broccoli | 5 | Easy
 Ground turkey | 900 g | M

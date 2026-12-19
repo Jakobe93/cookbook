@@ -129,8 +129,8 @@ Broccoli | 1 | V
 Red bell pepper | 1/2 | V
 Garlic | 2 cloves | V
 Fresh ginger, grated | 1 tsp | V
-Tamari | 3 tbsp | P
-Sesame oil | 1 tsp | P
+Tamari | 1 1/2 tbsp | P
+Sesame oil | 1 tbsp | P
 Green onions | 2 | V
 Sesame seeds | 1 tsp | P
 Vegetable oil | 1 tbsp | S
@@ -412,9 +412,9 @@ Tomatoes | 2 | V
 Red onion | 1/2 | V
 Olive oil | 3 tbsp | S
 Salt | taste | S
-- Marinate | 10 | Toss the seitan with 2 tbsp oil, 2 garlic cloves, the oregano, spices, soy sauce and half the lemon juice.
+- Marinate | 10 | In the fridge, toss the seitan with 2 tbsp oil, 2 garlic cloves, the oregano, spices, soy sauce and half the lemon juice.
 - Sear | 6 | Fry in a hot pan until crisp at the edges.
-- Tzatziki | | Mix the yogurt with grated cucumber, the last garlic clove, dill, lemon juice and salt.
+- Tzatziki | | Mix the yogurt with grated cucumber squeezed dry, the last garlic clove, dill, lemon juice and salt.
 - Wrap | | Warm the pitas and fill with seitan, tzatziki, tomato and onion.
 
 # lentil-loaf | 6 | Medium

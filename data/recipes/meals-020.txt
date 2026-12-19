@@ -401,8 +401,8 @@ Tamari | 3 tbsp | P
 Sesame oil | 1 tsp | P
 Green onions | 3 | V
 Vegetable oil | 2 tbsp | S
-- Shrimp | 3 | Stir-fry the shrimp in 1 tbsp oil until pink. Set aside.
-- Eggs | 1 | Scramble the eggs and set aside.
+- Shrimp | 3 | Stir-fry the shrimp in 1 tbsp oil until pink and opaque. Set aside.
+- Eggs | 1 | Scramble the eggs until fully set and set aside.
 - Fry | 5 | Fry the garlic, ginger, pepper and peas and carrots in the rest of the oil, then the quinoa until hot and slightly crisp.
 - Finish | | Add the shrimp, egg, tamari, sesame oil and green onions and toss.
 
@@ -543,14 +543,14 @@ Olive oil | 2 tbsp | S
 Salt | taste | S
 - Rice | 15 | Cook the rice with 2 cups water and stir in lime juice and half the cilantro.
 - Peppers | 8 | Cook the sliced peppers and onion in 1 tbsp oil until charred and soft.
-- Shrimp | 4 | Toss the shrimp with the spices and salt and cook in the rest of the oil until pink.
+- Shrimp | 4 | Toss the shrimp with the spices and salt and cook in the rest of the oil until pink and opaque.
 - Bowls | | Build bowls with rice, warm beans, peppers, shrimp, avocado, cilantro and lime.
 
 # shish-tawook | 4 | Easy
 Chicken breasts | 700 g | M
 Plain yogurt | 1/2 cup | D
 Lemon | 2 | V
-Garlic | 5 cloves | V
+Garlic | 8 cloves | V
 Tomato paste | 1 tbsp | P
 Paprika | 2 tsp | P
 Dried oregano | 1 tsp | P
@@ -558,8 +558,8 @@ Bell peppers | 2 | V
 Onion | 1 | V
 Vegetable oil | 3/4 cup | S
 Salt | taste | S
-- Marinate | 60 | Mix the yogurt, juice of one lemon, 2 garlic cloves, tomato paste, paprika, oregano, 2 tbsp oil and salt. Toss with the cubed chicken. 60 minutes works; 4 hours or more in the fridge (up to a day) gives the best flavour.
-- Garlic sauce | | Blend the rest of the garlic with the juice of the second lemon and salt, then slowly drizzle in the rest of the oil until thick and fluffy.
+- Marinate | 60 | Mix the yogurt, juice of one lemon, 2 garlic cloves, tomato paste, paprika, oregano, 2 tbsp oil and salt. Toss with the cubed chicken and marinate in the fridge. 60 minutes works; 4 hours or more (up to a day) gives the best flavour.
+- Garlic sauce | | Blend the rest of the garlic with the juice of the second lemon and salt, then slowly drizzle in the rest of the oil until thick and fluffy. Keeps 4 days in the fridge.
 - Grill | 12 | Thread the chicken onto skewers with peppers and onion and grill or broil until charred. The chicken is done at 74°C, with no pink left.
 - Serve | | Serve with the garlic sauce, rice or pita and pickles.
 
