@@ -1,0 +1,47 @@
+# Looser Pixabay search for dishes that still have no photo. Finds go to the
+# photo-candidates-pixabay branch (never main): each one is checked by eye before it reaches the app.
+# The key lives only in the PIXABAY_KEY repository secret; GitHub hides it from logs.
+name: Pixabay photo candidates
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: pixabay-review
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+      - run: npm install --no-save sharp@0.35.6
+
+      - name: Search Pixabay (looser match, for review)
+        env:
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+          REVIEW: '1'
+          LOOSE: '1'
+        run: node scripts/fetch-photos.mjs
+
+      # Runs even if the search stopped early, so finished candidates aren't lost.
+      - name: Push candidates
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B photo-candidates-pixabay
+          git add candidates
+          git commit -m "Pixabay photo candidates (unreviewed)" || exit 0
+          git push -f origin photo-candidates-pixabay

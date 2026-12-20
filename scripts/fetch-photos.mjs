@@ -5,6 +5,8 @@
 //   REDO=id1,id2 ...                                    pick again for these dishes ("all" for every dish)
 //   LOOSE=1 ...                                         second pass for dishes with no photo: the main word alone is
 //                                                       enough if it's the photo's first tag (spot-check these)
+//   REVIEW=1 ...                                        put the finds in candidates/ (pushed to a review branch)
+//                                                       instead of the app, to be checked by eye first
 //   node scripts/fetch-photos.mjs --generate            only rewrite src/data/photos.ts from data/photos.json
 //
 // data/photos.json is the cache: one entry per dish, so later runs only search for new dishes.
@@ -70,6 +72,12 @@ if (!KEY) {
 
 const { default: sharp } = await import('sharp');
 fs.mkdirSync(OUT_DIR, { recursive: true });
+const REVIEW = !!process.env.REVIEW;
+const REVIEW_DIR = path.join(ROOT, 'candidates');
+const REVIEW_META = path.join(REVIEW_DIR, 'candidates.json');
+const review = REVIEW && fs.existsSync(REVIEW_META) ? JSON.parse(fs.readFileSync(REVIEW_META, 'utf8')) : {};
+const rejects = readJson(path.join(ROOT, 'data/photo-rejects.json'), {});
+if (REVIEW) fs.mkdirSync(REVIEW_DIR, { recursive: true });
 
 // Words that say nothing about what the food looks like.
 const STOP = new Set(
@@ -196,10 +204,11 @@ async function save(d, h) {
   }
   if (!res.ok) throw new Error(`image download failed: HTTP ${res.status}`);
   const buf = Buffer.from(await res.arrayBuffer());
-  await sharp(buf).resize({ width: WIDTH, withoutEnlargement: true }).webp({ quality: QUALITY }).toFile(path.join(OUT_DIR, `${d.id}.webp`));
+  await sharp(buf).resize({ width: WIDTH, withoutEnlargement: true }).webp({ quality: QUALITY }).toFile(path.join(REVIEW ? REVIEW_DIR : OUT_DIR, `${d.id}.webp`));
 }
 
 const todo = dishes.filter((d) => {
+  if (REVIEW) return cache[d.id]?.none === true && overrides[d.id] !== null && !(d.id in review) && !fs.existsSync(path.join(OUT_DIR, `${d.id}.webp`));
   if (LOOSE) return cache[d.id]?.none === true && overrides[d.id] !== null;
   if (redo.includes('all') || redo.includes(d.id)) return true;
   if (d.id in overrides && overrides[d.id] === null) return false;
@@ -218,6 +227,16 @@ for (const [i, d] of todo.entries()) {
   }
   try {
     const best = await find(d);
+    if (REVIEW) {
+      if (best && !(rejects[d.id] ?? []).includes(`pixabay:${best.h.id}`)) {
+        await save(d, best.h);
+        used.add(best.h.id);
+        review[d.id] = { name: d.name, title: `pixabay:${best.h.id}`, pid: best.h.id, by: best.h.user, page: best.h.pageURL, licence: 'Pixabay Content License', tags: best.tags, query: best.q, pass: 'pixabay' };
+        found++;
+      } else { review[d.id] = null; missing++; }
+      if ((i + 1) % 50 === 0) { fs.writeFileSync(REVIEW_META, JSON.stringify(review, null, 1)); console.log(`${i + 1}/${todo.length} done (${found} found)`); }
+      continue;
+    }
     if (!best) {
       cache[d.id] = { none: true };
       fs.rmSync(path.join(OUT_DIR, `${d.id}.webp`), { force: true });
@@ -238,6 +257,11 @@ for (const [i, d] of todo.entries()) {
   }
 }
 
+if (REVIEW) {
+  fs.writeFileSync(REVIEW_META, JSON.stringify(review, null, 1));
+  console.log(`Finished: ${found} candidates for review, ${missing} without a match`);
+  process.exit(0);
+}
 fs.writeFileSync(CACHE, JSON.stringify(cache, null, 1));
 console.log(`Finished: ${found} found, ${missing} without a match`);
 generate();
