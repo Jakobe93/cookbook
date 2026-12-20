@@ -4,6 +4,7 @@ import { Text, type ColorValue } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Tabs } from 'expo-router/js-tabs';
 import { useApp, useTheme } from '@/lib/store';
+import { useSession } from '@/lib/supabase';
 import { F } from '@/lib/theme';
 import type { IconName } from '@/components/ui';
 
@@ -22,6 +23,10 @@ export default function TabsLayout() {
   const { state } = useApp();
   const c = useTheme();
   const insets = useSafeAreaInsets();
+  const { session, ready } = useSession();
+  // An account is required: no sign-in, back to the Welcome screen.
+  if (!ready) return null;
+  if (!session) return <Redirect href="/welcome" />;
   if (!state.onboarded) return <Redirect href="/onboarding" />;
 
   const listCount = state.list.filter((i) => !i.done).length;

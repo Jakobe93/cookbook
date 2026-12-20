@@ -117,6 +117,7 @@ function Shell({ fontsReady }: { fontsReady: boolean }) {
           <Stack.Screen name="history" />
           <Stack.Screen name="prep" />
           <Stack.Screen name="account" />
+          <Stack.Screen name="welcome" options={{ animation: 'fade', gestureEnabled: false }} />
         </Stack>
       </Animated.View>
       {intro && <IntroSplash dark={c.dark} reduceMotion={state.reduceMotion} exit={exit} onDone={() => setIntro(false)} />}

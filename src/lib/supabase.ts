@@ -1,7 +1,7 @@
 import 'react-native-url-polyfill/auto';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { createClient, type Session } from '@supabase/supabase-js';
-import { useEffect, useState } from 'react';
+import { useEffect, useState, useSyncExternalStore } from 'react';
 import { AppState } from 'react-native';
 
 // The project URL and publishable key are meant to ship in the app: they only allow what the
@@ -20,20 +20,30 @@ AppState.addEventListener('change', (s) => {
   else supabase.auth.stopAutoRefresh();
 });
 
-export type Account = { session: Session | null; premium: boolean; loading: boolean };
+// One shared copy of the sign-in for the whole app. The saved session is read from the phone,
+// so a signed-in person gets straight in, offline too.
+type SessionState = { session: Session | null; ready: boolean };
+let current: SessionState = { session: null, ready: false };
+const listeners = new Set<() => void>();
+const publish = (session: Session | null) => {
+  current = { session, ready: true };
+  listeners.forEach((f) => f());
+};
+supabase.auth.getSession().then(({ data }) => publish(data.session)).catch(() => publish(null));
+supabase.auth.onAuthStateChange((_e, s) => publish(s));
+
+export function useSession(): SessionState {
+  return useSyncExternalStore(
+    (f) => { listeners.add(f); return () => listeners.delete(f); },
+    () => current,
+  );
+}
 
 /** The signed-in person (if any) and whether their account has Premium. */
-export function useAccount(): Account & { refresh: () => void } {
-  const [session, setSession] = useState<Session | null>(null);
+export function useAccount() {
+  const { session, ready } = useSession();
   const [premium, setPremium] = useState(false);
-  const [loading, setLoading] = useState(true);
   const [tick, setTick] = useState(0);
-
-  useEffect(() => {
-    supabase.auth.getSession().then(({ data }) => { setSession(data.session); setLoading(false); }).catch(() => setLoading(false));
-    const { data } = supabase.auth.onAuthStateChange((_e, s) => setSession(s));
-    return () => data.subscription.unsubscribe();
-  }, []);
 
   useEffect(() => {
     const id = session?.user.id;
@@ -44,17 +54,26 @@ export function useAccount(): Account & { refresh: () => void } {
     return () => { live = false; };
   }, [session?.user.id, tick]);
 
-  return { session, premium, loading, refresh: () => setTick((t) => t + 1) };
+  return { session, premium, loading: !ready, refresh: () => setTick((t) => t + 1) };
+}
+
+/** Deletes the signed-in person's account (supabase/02-delete-account.sql), then signs out. */
+export async function deleteMyAccount() {
+  const { error } = await supabase.rpc('delete_my_account');
+  if (error) throw error;
+  await supabase.auth.signOut().catch(() => {});
 }
 
 /** Supabase's error text, in plain words where we know a better one. */
 export function authMessage(e: unknown): string {
-  const m = e instanceof Error ? e.message : String(e);
+  const m = e instanceof Error ? e.message : String((e as { message?: string })?.message ?? e);
   if (/invalid login credentials/i.test(m)) return 'That email and password don\'t match an account.';
   if (/already registered|already exists/i.test(m)) return 'There\'s already an account with that email. Sign in instead.';
-  if (/password should be at least/i.test(m)) return 'Use a password of at least 8 characters.';
+  if (/password should be at least|weak password/i.test(m)) return 'Use a password of at least 8 characters.';
   if (/email not confirmed/i.test(m)) return 'Confirm your email first, using the link we sent you.';
-  if (/rate limit/i.test(m)) return 'Too many tries. Wait a few minutes and try again.';
+  if (/token has expired|invalid.*(otp|token)|otp.*(expired|invalid)/i.test(m)) return 'That code is wrong or has expired. Ask for a new one.';
+  if (/rate limit|too many|security purposes/i.test(m)) return 'Too many tries. Wait a few minutes and try again.';
+  if (/could not find the function|delete_my_account/i.test(m)) return 'Deleting accounts isn\'t switched on yet. Email us and we\'ll delete it.';
   if (/network|fetch/i.test(m)) return 'No connection. Check your internet and try again.';
   return m;
 }

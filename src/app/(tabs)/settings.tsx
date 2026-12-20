@@ -145,8 +145,8 @@ export default function Settings() {
         <Section title="Account">
           <Row
             icon={account.premium ? 'star' : 'user'}
-            title={account.session ? account.session.user.email ?? 'Signed in' : 'Sign in or create an account'}
-            detail={account.session ? (account.premium ? 'Premium' : 'Free account') : 'For Premium. Everything else works without one.'}
+            title={account.session?.user.email ?? 'Account'}
+            detail={account.premium ? 'Premium · change password, sign out' : 'Free account · change password, sign out'}
             onPress={() => router.push('/account')}
           />
         </Section>

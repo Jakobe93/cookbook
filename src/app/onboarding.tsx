@@ -31,14 +31,14 @@ function Q({ eyebrow, title, body, children }: { eyebrow: string; title: string;
   );
 }
 
-type Step = 'welcome' | 'diet' | 'protein' | 'household' | 'time' | 'budget' | 'styles' | 'picks';
+type Step = 'diet' | 'protein' | 'household' | 'time' | 'budget' | 'styles' | 'picks';
 
 export default function Onboarding() {
   const { edit } = useLocalSearchParams<{ edit?: string }>();
   const editing = edit === '1';
   const steps: Step[] = editing
     ? ['diet', 'protein', 'household', 'time', 'budget', 'styles']
-    : ['welcome', 'diet', 'protein', 'household', 'time', 'budget', 'styles', 'picks'];
+    : ['diet', 'protein', 'household', 'time', 'budget', 'styles', 'picks'];
   const { state, update } = useApp();
   const c = useTheme();
   const insets = useSafeAreaInsets();
@@ -68,24 +68,13 @@ export default function Onboarding() {
   return (
     <Screen>
       <View style={{ paddingHorizontal: 20, paddingTop: 12, flexDirection: 'row', gap: 6 }}>
+        {/* First run: the account was step 1, so it shows as already done. */}
+        {!editing ? <View style={{ flex: 1, height: 4, borderRadius: 2, backgroundColor: c.accent }} /> : null}
         {steps.map((s, n) => (
           <View key={s} style={{ flex: 1, height: 4, borderRadius: 2, backgroundColor: n <= i ? c.accent : c.line }} />
         ))}
       </View>
       <ScrollView contentContainerStyle={{ padding: 20, paddingBottom: 140, gap: 20 }}>
-        {step === 'welcome' ? (
-          <View style={{ gap: 18, paddingTop: 24 }}>
-            <View style={{ width: 72, height: 72, borderRadius: 20, backgroundColor: c.accentSoft, alignItems: 'center', justifyContent: 'center' }}>
-              <Feather name="book-open" size={34} color={c.link} />
-            </View>
-            <Label>Welcome</Label>
-            <Title style={{ fontSize: 48, lineHeight: 46 }}>Let's set up your kitchen</Title>
-            <Body>
-              A few quick questions so ReadyMade suggests meals you'll actually cook. It takes under a minute, and you can change any answer later in Settings.
-            </Body>
-            <Body style={{ color: c.muted }}>{`${library.length.toLocaleString()} dishes ready to browse: meals, snacks, desserts, sides and drinks.`}</Body>
-          </View>
-        ) : null}
 
         {step === 'diet' ? (
           <Q eyebrow="Diet" title="Any diet to follow?" body="Pick any that apply. Leave them all off to see everything.">
@@ -154,7 +143,7 @@ export default function Onboarding() {
           <Button label={i === 0 ? 'Cancel' : 'Back'} kind="secondary" icon={i === 0 ? 'x' : 'chevron-left'} onPress={() => (i === 0 ? router.back() : setI(i - 1))} style={{ flex: 1 }} />
         ) : null}
         <Button
-          label={step === 'welcome' ? 'Get started' : i === steps.length - 1 ? (editing ? 'Save' : 'Start cooking') : 'Next'}
+          label={i === steps.length - 1 ? (editing ? 'Save' : 'Start cooking') : 'Next'}
           icon={i === steps.length - 1 ? 'check' : 'arrow-right'}
           onPress={next}
           style={{ flex: 2 }}
