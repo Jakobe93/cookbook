@@ -18,7 +18,7 @@ import { createClient } from '@supabase/supabase-js';
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const DIR = path.join(ROOT, 'assets/photos');
 const MANIFEST = path.join(ROOT, 'data/photos-remote.json');
-const URL = 'https://lnhqqenalecogxonxfly.supabase.co';
+const PROJECT_URL = 'https://lnhqqenalecogxonxfly.supabase.co';
 const BUCKET = 'photos';
 
 const KEY = process.env.SUPABASE_SECRET_KEY;
@@ -26,7 +26,7 @@ if (!KEY) {
   console.error('SUPABASE_SECRET_KEY is not set.');
   process.exit(1);
 }
-const sb = createClient(URL, KEY, { auth: { persistSession: false, autoRefreshToken: false } });
+const sb = createClient(PROJECT_URL, KEY, { auth: { persistSession: false, autoRefreshToken: false } });
 
 const { data: buckets, error: listErr } = await sb.storage.listBuckets();
 if (listErr) throw new Error(`Couldn't list buckets: ${listErr.message}`);
