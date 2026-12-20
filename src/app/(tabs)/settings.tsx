@@ -14,6 +14,7 @@ import { useApp, useTheme, type PlanSettings, type Slot, type ThemeChoice, type 
 import { F } from '@/lib/theme';
 import { currentBuild, currentVersion } from '@/lib/updates';
 import { useUpdates } from '@/lib/useUpdates';
+import { useAccount } from '@/lib/supabase';
 import DonenessPicker from '@/components/DonenessPicker';
 
 const TIMES: { v: number | null; label: string }[] = [
@@ -61,6 +62,7 @@ export default function Settings() {
   const c = useTheme();
   const { state, update, reset, restore } = useApp();
   const { result, checking, check, install } = useUpdates();
+  const account = useAccount();
   const p = state.prefs;
   const setPrefs = (patch: Partial<typeof p>) => update((s) => ({ prefs: { ...s.prefs, ...patch } }));
   const ps = state.planSettings;
@@ -139,6 +141,15 @@ export default function Settings() {
           <Label>{`ReadyMade ${currentVersion()} · build ${currentBuild()}`}</Label>
           <Title>Settings</Title>
         </View>
+
+        <Section title="Account">
+          <Row
+            icon={account.premium ? 'star' : 'user'}
+            title={account.session ? account.session.user.email ?? 'Signed in' : 'Sign in or create an account'}
+            detail={account.session ? (account.premium ? 'Premium' : 'Free account') : 'For Premium. Everything else works without one.'}
+            onPress={() => router.push('/account')}
+          />
+        </Section>
 
         <Section title="Your taste">
           <Row icon="sliders" title="Edit preferences" detail={prefSummary} onPress={() => router.push({ pathname: '/onboarding', params: { edit: '1' } })} />

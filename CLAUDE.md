@@ -28,3 +28,16 @@ only to verify it. Never change a recipe to suit a safety or diet preference of 
 2 bigger stores / Bulk Barn / Costco / an ethnic grocer (where-to-find hint), 3 specialty or import only
 (swap required). The app shows the hint under the ingredient; the recipe itself stays as published.
 Rate any new ingredient name when recipes are added (the build lists names with no rating).
+
+## Supabase (project "Ready Made App")
+
+- The app holds only the project URL and the publishable key (`src/lib/supabase.ts`); both are meant
+  to be public. The secret key lives only in the `SUPABASE_SECRET_KEY` GitHub secret. Never ask Jakobe
+  to paste the secret key, the service_role key or the database password into a chat or a file.
+- Database changes are SQL files in `supabase/`, numbered in order. Jakobe runs them in the SQL Editor.
+  Every table has row level security on.
+- Accounts: email + password. `profiles.premium` is set only by Jakobe (SQL Editor or Table Editor);
+  the app can read its own row and change nothing.
+- Photos: `.github/workflows/upload-photos.yml` uploads `assets/photos` to the public `photos` bucket
+  and writes `data/photos-remote.json`. `src/data/photos.ts` loads a photo from Supabase only when the
+  hosted copy matches the file's hash; any other photo stays bundled in the app.

@@ -1,4 +1,4 @@
-import { useMemo } from 'react';
+import { useMemo, useState } from 'react';
 import { Image } from 'react-native';
 import Svg, { Circle, Defs, Ellipse, RadialGradient, Rect, Stop } from 'react-native-svg';
 
@@ -51,11 +51,14 @@ type Props = { dish: Dish; size?: 'thumb' | 'card' | 'hero' };
 
 export default function DishArt({ dish, size = 'card' }: Props) {
   const photo = photos[dish.id];
+  // A hosted photo that can't load (offline before it was ever seen) falls back to the drawn plate.
+  const [failedId, setFailedId] = useState<string | null>(null);
+  const failed = failedId === dish.id;
   if (dish.image) {
     return <Image source={{ uri: dish.image }} resizeMode="cover" fadeDuration={150} accessibilityIgnoresInvertColors style={{ width: '100%', height: '100%', backgroundColor: '#1E1C1A' }} />;
   }
-  if (photo) {
-    return <Image source={photo.src} resizeMode="cover" fadeDuration={150} accessibilityIgnoresInvertColors style={{ width: '100%', height: '100%', backgroundColor: '#1E1C1A' }} />;
+  if (photo && !failed) {
+    return <Image source={photo.src} onError={() => setFailedId(dish.id)} resizeMode="cover" fadeDuration={150} accessibilityIgnoresInvertColors style={{ width: '100%', height: '100%', backgroundColor: '#1E1C1A' }} />;
   }
   return <PlateArt dish={dish} size={size} />;
 }

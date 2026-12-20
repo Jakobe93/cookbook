@@ -1,0 +1,57 @@
+# Uploads dish photos to Supabase Storage and switches the app to load them from there.
+# Runs after photos change on main, or by hand. The secret key lives only in the
+# SUPABASE_SECRET_KEY repository secret; GitHub hides it from logs.
+name: Upload photos to Supabase
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['assets/photos/**']
+
+concurrency:
+  group: upload-photos
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Upload new photos
+        env:
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+        run: node scripts/upload-photos.mjs
+
+      - name: Point the app at the hosted photos
+        id: commit
+        run: |
+          node scripts/fetch-photos.mjs --generate
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/photos-remote.json src/data/photos.ts
+          if git diff --cached --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git commit -m "Photos: load hosted photos from Supabase"
+          git pull --rebase -q origin main
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      # A push made by this workflow doesn't start other workflows, so start the app build directly.
+      - name: Build the app
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run android.yml --ref main
