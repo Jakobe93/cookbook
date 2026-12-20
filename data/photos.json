@@ -60,8 +60,13 @@
   "tags": "fajitas, meal, platter, sizzling plate, dinner, food, meat, lunch, cuisine, delicious, tasty, mexican, spicy, mexican food, mexican cuisine, food photography, fajitas, fajitas, fajitas, fajitas, fajitas, mexican food"
  },
  "shrimp-fried-rice": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Koh_Mak,_Thailand,_Fried_rice_with_seafood,_Thai_fried_rice",
+  "by": "Vyacheslav Argenberg",
+  "link": "https://commons.wikimedia.org/wiki/File:Koh_Mak,_Thailand,_Fried_rice_with_seafood,_Thai_fried_rice.jpg",
+  "site": "commons",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+  "reviewed": "by eye"
  },
  "black-bean-tostadas": {
   "none": true
@@ -197,8 +202,13 @@
   "reviewed": "wrong dish"
  },
  "tuna-melt-sandwiches": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Tuna_melt_sandwich_with_fries",
+  "by": "kweez mcG",
+  "link": "https://commons.wikimedia.org/wiki/File:Tuna_melt_sandwich_with_fries.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "pasta-e-fagioli": {
   "pid": "commons:Pasta e fagioli rapida",
@@ -309,8 +319,13 @@
   "reviewed": "wrong dish"
  },
  "classic-spaghetti-and-meatballs": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Spaghetti_and_meatballs_1",
+  "by": "jeffreyw",
+  "link": "https://commons.wikimedia.org/wiki/File:Spaghetti_and_meatballs_1.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "crispy-chicken-tenders-with-fries": {
   "pid": 4423990,
@@ -354,7 +369,13 @@
   "reviewed": "by eye"
  },
  "baked-ziti": {
-  "none": true
+  "pid": "commons:Ziti_al_ragù",
+  "by": "10Rosso",
+  "link": "https://commons.wikimedia.org/wiki/File:Ziti_al_rag%C3%B9.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "sloppy-joes": {
   "none": true
@@ -578,8 +599,13 @@
   "tags": "shrimp, skewers, marinade, barbeque, food, protein, spicy, shellfish, delicious, wholesome, natural, lunch, health, appetite, cooking, colorful, healthy, shrimp, marinade, marinade, marinade, marinade, marinade"
  },
  "turkey-and-black-bean-stuffed-peppers": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Quinoa_stuffed_peppers",
+  "by": "Mark Bonica",
+  "link": "https://commons.wikimedia.org/wiki/File:Quinoa_stuffed_peppers.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "spaghetti-squash-bolognese": {
   "none": true,
@@ -640,8 +666,13 @@
   "reviewed": "wrong dish"
  },
  "pork-chops-with-mushroom-cream-sauce": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Pork_chops_167541218",
+  "by": "penny",
+  "link": "https://commons.wikimedia.org/wiki/File:Pork_chops_167541218.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "chicken-cordon-bleu-bake": {
   "none": true,
@@ -795,8 +826,13 @@
   "tags": "mapo tofu, green onion, sauce, chinese food, fast food, brown onion, mapo tofu, mapo tofu, mapo tofu, mapo tofu, mapo tofu, chinese food"
  },
  "vegan-chili-mac": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Chili_mac",
+  "by": "jeffreyw",
+  "link": "https://commons.wikimedia.org/wiki/File:Chili_mac.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "teriyaki-tempeh-stir-fry": {
   "none": true,
@@ -815,8 +851,13 @@
   "none": true
  },
  "red-lentil-soup": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:EgFoodLentilSoup",
+  "by": "Roland Unger",
+  "link": "https://commons.wikimedia.org/wiki/File:EgFoodLentilSoup.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "bbq-jackfruit-sandwiches": {
   "none": true,
@@ -977,7 +1018,13 @@
   "reviewed": "by eye"
  },
  "lamb-rogan-josh": {
-  "none": true
+  "pid": "commons:Rogan_Josh_Kashmiri",
+  "by": "Spice Eats",
+  "link": "https://commons.wikimedia.org/wiki/File:Rogan_Josh_Kashmiri.jpg",
+  "site": "commons",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+  "reviewed": "by eye"
  },
  "peruvian-roast-chicken-with-green-sauce": {
   "pid": 4110208,
@@ -1055,7 +1102,13 @@
   "reviewed": "wrong dish"
  },
  "chicken-marsala": {
-  "none": true
+  "pid": "commons:Flickr_preppybyday_4843102799--Chicken_marsala",
+  "by": "Evan Joshua Swigart",
+  "link": "https://commons.wikimedia.org/wiki/File:Flickr_preppybyday_4843102799--Chicken_marsala.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "miso-black-cod": {
   "none": true
@@ -1071,7 +1124,13 @@
   "none": true
  },
  "coq-au-vin": {
-  "none": true
+  "pid": "commons:Gourmet_coq_au_vin",
+  "by": "Beck",
+  "link": "https://commons.wikimedia.org/wiki/File:Gourmet_coq_au_vin.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "beef-wellington-bites": {
   "pid": 4568239,
@@ -1306,8 +1365,13 @@
   "tags": "general tso chicken, breaded chicken, sweet and sour sauce, broccoli, sweet and sour, chinese food, fast food, broccoli, chinese food, chinese food, chinese food, chinese food, chinese food"
  },
  "orange-chicken": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Flickr_preppybyday_4786746354--Orange_chicken",
+  "by": "Evan Joshua Swigart",
+  "link": "https://commons.wikimedia.org/wiki/File:Flickr_preppybyday_4786746354--Orange_chicken.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "shrimp-pad-thai": {
   "pid": 4409871,
@@ -1338,7 +1402,13 @@
   "tags": "fish, dinner, chips, fish and chips, cooking, restaurant, gourmet, food, meal, seafood, healthy, lunch, plate, nature, fresh, fried, tasty, diet, delicious, cooked, grilled, sea, nutrition, brown cooking, brown fish, brown restaurant, brown diet, brown dinner, brown nutrition, brown fishing"
  },
  "chicken-pad-see-ew": {
-  "none": true
+  "pid": "commons:Pad_see_ew",
+  "by": "stu_spivack",
+  "link": "https://commons.wikimedia.org/wiki/File:Pad_see_ew.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "sweet-and-sour-pork": {
   "pid": 1264563,
@@ -1437,7 +1507,13 @@
   "reviewed": "by eye"
  },
  "panzerotti": {
-  "none": true
+  "pid": "commons:Panzerotti_chez_PanzerotTiamo_(Lyon)_-_2",
+  "by": "Benoît Prieur",
+  "link": "https://commons.wikimedia.org/wiki/File:Panzerotti_chez_PanzerotTiamo_(Lyon)_-_2.jpg",
+  "site": "commons",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "reviewed": "by eye"
  },
  "salmon-sushi-bake": {
   "pid": "commons:Salmon and Crab Sushi Bake",
@@ -1635,8 +1711,13 @@
   "tags": "dürüm, food, dish, wrap, meal, vegetables, tortilla, tomato, onion, chicken, kebab, meat, turkish wrap, tasty, delicious, dinner, lunch, plate, tortilla, kebab, kebab, kebab, kebab, kebab"
  },
  "egg-salad-sandwiches": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Egg_salad_01",
+  "by": "Mushki Brichta",
+  "link": "https://commons.wikimedia.org/wiki/File:Egg_salad_01.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "vietnamese-fresh-spring-rolls": {
   "pid": 6760871,
@@ -1646,8 +1727,13 @@
   "tags": "spring roll, roll, food, vietnamese, vietnamese food, food, food, food, food, food, vietnamese food, vietnamese food"
  },
  "french-onion-soup": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Soupe_à_l'oignon",
+  "by": "Ludovic Péron",
+  "link": "https://commons.wikimedia.org/wiki/File:Soupe_%C3%A0_l%27oignon.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "kale-caesar-with-crispy-chickpeas": {
   "none": true
@@ -1671,7 +1757,13 @@
   "reviewed": "wrong dish"
  },
  "tourtiere": {
-  "none": true
+  "pid": "commons:Tourtiere_Fin",
+  "by": "Dominic Genest",
+  "link": "https://commons.wikimedia.org/wiki/File:Tourtiere_Fin.jpg",
+  "site": "commons",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "reviewed": "by eye"
  },
  "prime-rib-roast": {
   "pid": 6105752,
@@ -1740,7 +1832,13 @@
   "tags": "tacos, shrimp taco, corn taco, cooking, tacos, tacos, tacos, tacos, tacos, shrimp taco, shrimp taco"
  },
  "beef-stroganoff": {
-  "none": true
+  "pid": "commons:Moscow_(8351271825)",
+  "by": "jimmyweee",
+  "link": "https://commons.wikimedia.org/wiki/File:Moscow_(8351271825).jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "chicken-lo-mein": {
   "none": true
@@ -1779,7 +1877,13 @@
   "tags": "chicken, recipe, flat, grill, barbecue, thigh, chicken thigh, skewer, white, food, tomato, onion, salt, pepper, map, restaurant, chief, vegetable, gourmet, farmer, turkey, dish of the day, couscous, couscous, couscous, couscous, couscous, couscous"
  },
  "penne-alla-vodka": {
-  "none": true
+  "pid": "commons:PenneAllaVodka",
+  "by": "Joseph O'Connell - https://www.flickr.com/photos/joconnell/",
+  "link": "https://commons.wikimedia.org/wiki/File:PenneAllaVodka.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "salmon-burgers-with-dill-sauce": {
   "none": true,
@@ -1814,8 +1918,13 @@
   "tags": "shrimp, curry, spices, taste, meal, indian, indian snacks, nourishment, cook, yummy, snack, food indian, tasty, enjoy the meal, indian food, asian cuisine, restaurant, asian, indian food, indian food, indian food, indian food, indian food"
  },
  "chicken-tortilla-soup": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Sopa_de_tortilla_con_chicharron_de_real_del_monte",
+  "by": "Elizabethcasasola",
+  "link": "https://commons.wikimedia.org/wiki/File:Sopa_de_tortilla_con_chicharron_de_real_del_monte.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "bean-and-rice-burrito-bowls": {
   "none": true,
@@ -1853,8 +1962,13 @@
   "tags": "roasted chicken thighs, potatoes, carrots, tomatoes, olive oil, garlic, food"
  },
  "egg-drop-noodle-soup": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:5-Minute_Egg_Drop_Soup-5_(32079790121)",
+  "by": "Sharon Chen",
+  "link": "https://commons.wikimedia.org/wiki/File:5-Minute_Egg_Drop_Soup-5_(32079790121).jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "mujadara-lentils-and-rice": {
   "pid": "commons:Baba ghannouj, mujadara, hoummos, and tabbouleh - Cambridge, MA",
@@ -1875,8 +1989,13 @@
   "reviewed": "by eye"
  },
  "tuna-noodle-casserole": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Tuna_Casserole2",
+  "by": "B.D.'s world",
+  "link": "https://commons.wikimedia.org/wiki/File:Tuna_Casserole2.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "omurice-omelette-rice": {
   "pid": 6396326,
@@ -1890,8 +2009,13 @@
   "reviewed": "wrong dish"
  },
  "red-beans-and-rice": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Red_beans",
+  "by": "Will7777 at en.wikipedia",
+  "link": "https://commons.wikimedia.org/wiki/File:Red_beans.jpg",
+  "site": "commons",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "reviewed": "by eye"
  },
  "ground-turkey-stir-fry": {
   "none": true,
@@ -2338,8 +2462,13 @@
   "reviewed": "wrong dish"
  },
  "kung-pao-tofu": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Kung-pao-shanghai",
+  "by": "Steven G. Johnson",
+  "link": "https://commons.wikimedia.org/wiki/File:Kung-pao-shanghai.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "chickpea-noodle-soup": {
   "none": true,
@@ -2482,8 +2611,13 @@
   "reviewed": "by eye"
  },
  "chicken-tamale-pie": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:A_whole_tamale_pie",
+  "by": "Serene Vannoy",
+  "link": "https://commons.wikimedia.org/wiki/File:A_whole_tamale_pie.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "persian-saffron-chicken-with-rice": {
   "pid": 2794836,
@@ -2493,8 +2627,13 @@
   "tags": "paella, rabbits, chicken, artichokes, saffron, rice dish, national dish, valencia, spain, meal, tasty, yummy, vegetables, nourishment, paella, paella, paella, paella, paella, artichokes, valencia, valencia, valencia, valencia, valencia"
  },
  "ropa-vieja": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:RealRopaVieja",
+  "by": "TGrey89",
+  "link": "https://commons.wikimedia.org/wiki/File:RealRopaVieja.jpg",
+  "site": "commons",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "reviewed": "by eye"
  },
  "goan-fish-curry": {
   "pid": 3688482,
@@ -2527,8 +2666,13 @@
   "tags": "feijoada, beef, wine, janar, food, nutrition, kitchen, restaurant, protein"
  },
  "hainanese-chicken-rice": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Hainanese_Chicken_Rice",
+  "by": "No machine-readable author provided. Terence assumed",
+  "link": "https://commons.wikimedia.org/wiki/File:Hainanese_Chicken_Rice.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.5",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.5",
+  "reviewed": "by eye"
  },
  "bibimbap": {
   "pid": 1738580,
@@ -2544,7 +2688,13 @@
   "none": true
  },
  "beef-bourguignon": {
-  "none": true
+  "pid": "commons:Beef_bourguignon_NYT",
+  "by": "Slayschips",
+  "link": "https://commons.wikimedia.org/wiki/File:Beef_bourguignon_NYT.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "chicken-kyiv": {
   "none": true
@@ -2557,7 +2707,13 @@
   "reviewed": "wrong dish"
  },
  "lobster-rolls": {
-  "none": true
+  "pid": "commons:Lobster_Roll",
+  "by": "Maguy23",
+  "link": "https://commons.wikimedia.org/wiki/File:Lobster_Roll.png",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "bouillabaisse": {
   "none": true,
@@ -2577,7 +2733,13 @@
   "none": true
  },
  "cacio-e-pepe": {
-  "none": true
+  "pid": "commons:Cacio_e_pepe",
+  "by": "Popo le Chien",
+  "link": "https://commons.wikimedia.org/wiki/File:Cacio_e_pepe.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "short-rib-ragu-pappardelle": {
   "pid": "commons:Short rib ragu on homemade pappardelle",
@@ -2589,7 +2751,13 @@
   "reviewed": "by eye"
  },
  "peking-style-duck-pancakes": {
-  "none": true
+  "pid": "commons:Peking_Duck,_2014_(02)",
+  "by": "City Foodsters",
+  "link": "https://commons.wikimedia.org/wiki/File:Peking_Duck,_2014_(02).jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "spaghetti-alle-vongole": {
   "pid": "commons:Spaghetti alle vongole",
@@ -2755,15 +2923,31 @@
   "reviewed": "by eye"
  },
  "honey-garlic-ribs": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Chicken_wings_with_honey-garlic_sauce",
+  "by": "Alpha",
+  "link": "https://commons.wikimedia.org/wiki/File:Chicken_wings_with_honey-garlic_sauce.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "chicken-chow-mein": {
-  "none": true
+  "pid": "commons:Homemade_Chow_mein_with_shrimps_and_meat_with_a_choy_and_Choung",
+  "by": "Peachyeung316",
+  "link": "https://commons.wikimedia.org/wiki/File:Homemade_Chow_mein_with_shrimps_and_meat_with_a_choy_and_Choung.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "canadian-chinese-lemon-chicken": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Lemonchicken",
+  "by": "Frances Ellen",
+  "link": "https://commons.wikimedia.org/wiki/File:Lemonchicken.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "calgary-style-ginger-beef": {
   "pid": "commons:Ginger Beef",
@@ -2775,7 +2959,13 @@
   "reviewed": "by eye"
  },
  "chicken-balls-with-sweet-and-sour-sauce": {
-  "none": true
+  "pid": "commons:Garlic-Chicken_balls_(6068563531)",
+  "by": "raasiel",
+  "link": "https://commons.wikimedia.org/wiki/File:Garlic-Chicken_balls_(6068563531).jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "panang-curry-chicken": {
   "none": true,
@@ -2791,8 +2981,13 @@
   "reviewed": "by eye"
  },
  "palak-paneer": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Palakpaneer_Rayagada_Odisha_0009",
+  "by": "Lopanayak",
+  "link": "https://commons.wikimedia.org/wiki/File:Palakpaneer_Rayagada_Odisha_0009.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "lamb-vindaloo": {
   "pid": "commons:Lamb vindaloo in Helsinki",
@@ -2804,7 +2999,13 @@
   "reviewed": "by eye"
  },
  "crunchwrap-supreme": {
-  "none": true
+  "pid": "commons:Crunch",
+  "by": "The original uploader was Fatlouie at English Wikipedia.",
+  "link": "https://commons.wikimedia.org/wiki/File:Crunch.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.5",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "reviewed": "by eye"
  },
  "carne-asada-burritos": {
   "pid": 7217208,
@@ -2905,7 +3106,13 @@
   "reviewed": "wrong dish"
  },
  "dutch-baby-pancake": {
-  "none": true
+  "pid": "commons:Dutchbaby-DSCN8394",
+  "by": "Jengod",
+  "link": "https://commons.wikimedia.org/wiki/File:Dutchbaby-DSCN8394.JPG",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "japanese-souffle-pancakes": {
   "none": true
@@ -3038,7 +3245,13 @@
   "none": true
  },
  "migas": {
-  "none": true
+  "pid": "commons:Migas_con_Naranja_(7068663227)",
+  "by": "Jonathan Pincas",
+  "link": "https://commons.wikimedia.org/wiki/File:Migas_con_Naranja_(7068663227).jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "breakfast-enchiladas": {
   "none": true
@@ -3072,11 +3285,22 @@
   "none": true
  },
  "korean-egg-bread-gyeran-ppang": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Gyeranppang_by_travel_oriented",
+  "by": "travel oriented",
+  "link": "https://commons.wikimedia.org/wiki/File:Gyeranppang_by_travel_oriented.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "jianbing-chinese-breakfast-crepe": {
-  "none": true
+  "pid": "commons:煎饼馃子制作过程5",
+  "by": "Amazingloong",
+  "link": "https://commons.wikimedia.org/wiki/File:%E7%85%8E%E9%A5%BC%E9%A6%83%E5%AD%90%E5%88%B6%E4%BD%9C%E8%BF%87%E7%A8%8B5.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "masala-omelette": {
   "pid": 10478949,
@@ -3086,7 +3310,13 @@
   "tags": "omelette, egg, indian omelette, folded omelette, tomato, green chili, coriander, high protein, breakfast, plate, food, nutrition, home cooking, wooden table, breakfast dish, fresh food, simple recipe, baked goods, rustic food, savory taste, herbs"
  },
  "poha-flattened-rice-with-peas": {
-  "none": true
+  "pid": "commons:Indori_Poha,_New_Delhi",
+  "by": "Kxnyshk",
+  "link": "https://commons.wikimedia.org/wiki/File:Indori_Poha,_New_Delhi.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "upma": {
   "pid": 346484,
@@ -3448,8 +3678,13 @@
   "none": true
  },
  "kaya-toast-with-soft-eggs": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Kaya_toast_on_a_plate",
+  "by": "Pinklily08",
+  "link": "https://commons.wikimedia.org/wiki/File:Kaya_toast_on_a_plate.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "swedish-pancakes-with-lingonberry": {
   "none": true,
@@ -3500,12 +3735,22 @@
   "tags": "burger, fastfood, chicken, wrap, food, burger, burger, burger, fastfood, fastfood, fastfood, fastfood, fastfood, wrap, wrap, wrap, wrap"
  },
  "reuben-sandwiches": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Katz's_Deli_-_Lunch",
+  "by": "Ernesto Andrade",
+  "link": "https://commons.wikimedia.org/wiki/File:Katz%27s_Deli_-_Lunch.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "cuban-sandwiches": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Tampa_Cuban_sandwich",
+  "by": "Zeng8r",
+  "link": "https://commons.wikimedia.org/wiki/File:Tampa_Cuban_sandwich.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "muffuletta": {
   "none": true
@@ -3607,8 +3852,13 @@
   "tags": "sandwich, bread, meal, lunch, snack, cheese, meat, dinner, tomato, fresh, healthy, lettuce, delicious, salad, bun, tasty, eat, nutrition, slice, cuisine, gourmet, toast, vegetables, restaurant, appetizer, roasted, tomatoes, refreshment, savory, diet, freshness, prepared, antipasti, bruschetta, mediterranean, buffet, delicacy, food, avocado, kitchen, peppers, salada, oil, dressing, cutting board, eating"
  },
  "curry-chicken-salad-sandwiches": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Chicken_salad_sandwich_01",
+  "by": "Lara604",
+  "link": "https://commons.wikimedia.org/wiki/File:Chicken_salad_sandwich_01.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "smoked-salmon-sm-rrebr-d": {
   "none": true
@@ -3658,8 +3908,13 @@
   "reviewed": "wrong dish"
  },
  "chicken-waldorf-salad": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Waldorfsalat",
+  "by": "Nillerdk",
+  "link": "https://commons.wikimedia.org/wiki/File:Waldorfsalat.jpg",
+  "site": "commons",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+  "reviewed": "by eye"
  },
  "chopped-italian-salad": {
   "pid": 2068220,
@@ -3703,7 +3958,13 @@
   "tags": "vegetables, beef, salad, dish, cuisine, food, meal, thai, dinner, plate, thailand, bowl, noodle, soup, spicy, healthy, lunch, chicken, gourmet, fish, pepper, asia"
  },
  "panzanella": {
-  "none": true
+  "pid": "commons:Italian_Panzanella",
+  "by": "Heather Katsoulis",
+  "link": "https://commons.wikimedia.org/wiki/File:Italian_Panzanella.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "lentil-feta-salad": {
   "pid": 5904093,
@@ -3788,11 +4049,22 @@
   "tags": "mushroom soup, soup, cream soup, meal, serving, bowl, food, annual, food amp drink, taste, place setting, homely, fine, offering, lunch, dinner, guest, world of taste, kitchen, mushroom soup, mushroom soup, mushroom soup, mushroom soup, mushroom soup"
  },
  "new-england-clam-chowder": {
-  "none": true
+  "pid": "commons:Quail_07_bg_041506",
+  "by": "Jon SullivanThe original uploader was Y6y6y6 at English Wikipedia.",
+  "link": "https://commons.wikimedia.org/wiki/File:Quail_07_bg_041506.jpg",
+  "site": "commons",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "reviewed": "by eye"
  },
  "italian-wedding-soup": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Minestra_maritata",
+  "by": "Napoli culturale",
+  "link": "https://commons.wikimedia.org/wiki/File:Minestra_maritata.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "mulligatawny-soup": {
   "pid": 622737,
@@ -3851,7 +4123,13 @@
   "tags": "soup, liver dumplings, liver dumpling soup, dumplings, specialty, bavaria, beef, flesh, bouillon, beef soup, bone, meat soup, consommé, broth, carrots, leek, onion, parsley root, prepare, cook, raw, meal, food, red, fresh, proteins, protein, spices, thermal dispensers, winter, soup, soup, soup, soup, soup, broth, broth, broth"
  },
  "zuppa-toscana": {
-  "none": true
+  "pid": "commons:Ribollita_toscana",
+  "by": "Ithunn",
+  "link": "https://commons.wikimedia.org/wiki/File:Ribollita_toscana.JPG",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "tom-yum-soup": {
   "pid": 5379242,
@@ -3861,7 +4139,13 @@
   "tags": "tom yum noodle, chicken noodle, spicy noodle, chilli, thai food, soup, noodle, chicken noodle, thai food, thai food, thai food, thai food, thai food, noodle"
  },
  "pasta-e-ceci": {
-  "none": true
+  "pid": "commons:Tortiglioni_con_ceci",
+  "by": "Joey Doll",
+  "link": "https://commons.wikimedia.org/wiki/File:Tortiglioni_con_ceci.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "caldo-verde": {
   "pid": "commons:Caldo Verde (kale soup) at O Faia (46934771085)",
@@ -4030,8 +4314,13 @@
   "reviewed": "by eye"
  },
  "jamaican-beef-patties": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Jamaican_patties_and_redstripe",
+  "by": "ritcharnd moskow",
+  "link": "https://commons.wikimedia.org/wiki/File:Jamaican_patties_and_redstripe.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "spanakopita": {
   "pid": 2680479,
@@ -4041,8 +4330,13 @@
   "tags": "spanakopita, onion, blue, golden, baked, filo, dough, appetizer, cuisine, food, pie, cooked, snack, crust, tasty, feta, greek, pastry, spinach, gourmet, homemade, vegetable, hot, roll, garlic, tapas, spanakopita, spanakopita, spanakopita, spanakopita, spanakopita"
  },
  "sausage-rolls": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Sausage_roll_-_One_Market,_One_Garden_Brighton_(cropped)",
+  "by": "Andy Li",
+  "link": "https://commons.wikimedia.org/wiki/File:Sausage_roll_-_One_Market,_One_Garden_Brighton_(cropped).jpg",
+  "site": "commons",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "reviewed": "by eye"
  },
  "stromboli": {
   "none": true
@@ -4347,8 +4641,13 @@
   "none": true
  },
  "kimchi-fried-rice": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Kimchi_fried_rice",
+  "by": "Sharon Ang",
+  "link": "https://commons.wikimedia.org/wiki/File:Kimchi_fried_rice.jpg",
+  "site": "commons",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "reviewed": "by eye"
  },
  "udon-beef-stir-fry": {
   "pid": "commons:Stir-fried Udon with beef @ Sushi Bar Montparnasse @ Montparnasse @ Paris (33877967906)",
@@ -4395,7 +4694,13 @@
   "none": true
  },
  "pasta-primavera": {
-  "none": true
+  "pid": "commons:Pasta_primavera",
+  "by": "Jeremy Keith",
+  "link": "https://commons.wikimedia.org/wiki/File:Pasta_primavera.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "blackened-chicken-alfredo": {
   "pid": 8305773,
@@ -4436,11 +4741,22 @@
   "reviewed": "wrong dish"
  },
  "chicken-and-rice-soup": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Chicken_Noodle_Soup",
+  "by": "Hoyabird8",
+  "link": "https://commons.wikimedia.org/wiki/File:Chicken_Noodle_Soup.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "rajma-kidney-bean-curry": {
-  "none": true
+  "pid": "commons:Rajma_Masala_(32081557778)",
+  "by": "Gaurav Nemade",
+  "link": "https://commons.wikimedia.org/wiki/File:Rajma_Masala_(32081557778).jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "ground-beef-and-potato-skillet": {
   "none": true,
@@ -4505,14 +4821,25 @@
   "tags": "pancit canton, food, pasta, noodles, shrimp, guisado, calamansi, vegetables, spoon, yummy, delicious food, asian food, filipino food, pancit canton, filipino food, filipino food, filipino food, filipino food, filipino food"
  },
  "arroz-caldo": {
-  "none": true
+  "pid": "commons:Home_-_Dinner",
+  "by": "Ernesto Andrade",
+  "link": "https://commons.wikimedia.org/wiki/File:Home_-_Dinner.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "vegetable-lo-mein": {
   "none": true
  },
  "corned-beef-and-cabbage": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Cooked_corned_beef",
+  "by": "BrokenSphere",
+  "link": "https://commons.wikimedia.org/wiki/File:Cooked_corned_beef.JPG",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "homemade-potato-gnocchi-in-marinara": {
   "none": true
@@ -4624,8 +4951,13 @@
   "reviewed": "wrong dish"
  },
  "taco-pizza": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Taco_pizza_from_Casey's_General_Store",
+  "by": "Junk Food Living",
+  "link": "https://commons.wikimedia.org/wiki/File:Taco_pizza_from_Casey%27s_General_Store.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "breaded-chicken-burgers": {
   "pid": 3141127,
@@ -5044,7 +5376,13 @@
   "tags": "chicken, asian cuisine, food, chopsticks, dish, meal, cuisine, delicious, tasty, plate, kitchen, asian, coriander, rice, sesame"
  },
  "pernil-puerto-rican-roast-pork": {
-  "none": true
+  "pid": "commons:Pernil.1",
+  "by": "Ekem",
+  "link": "https://commons.wikimedia.org/wiki/File:Pernil.1.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "pollo-asado": {
   "none": true
@@ -5079,8 +5417,13 @@
   "tags": "rice, risotto, vegetables, mushrooms, shiitake, video, herbs, vegetarian, rosemary, shrimp, nutrition, snack, lunch, food, chinese, risotto, risotto, risotto, risotto, risotto"
  },
  "kerala-beef-fry": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:ബീഫ്ഫ്രൈ",
+  "by": "Challiyan at Malayalam Wikipedia",
+  "link": "https://commons.wikimedia.org/wiki/File:%E0%B4%AC%E0%B5%80%E0%B4%AB%E0%B5%8D%E0%B4%AB%E0%B5%8D%E0%B4%B0%E0%B5%88.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.5",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "reviewed": "by eye"
  },
  "thai-basil-pork-with-fried-egg": {
   "pid": 908333,
@@ -5157,7 +5500,13 @@
   "reviewed": "wrong dish"
  },
  "steak-diane": {
-  "none": true
+  "pid": "commons:Steak_Diane",
+  "by": "Jason Hutchens",
+  "link": "https://commons.wikimedia.org/wiki/File:Steak_Diane.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "lobster-thermidor": {
   "pid": "commons:Lobster Thermidor",
@@ -5185,7 +5534,13 @@
   "tags": "sea bass, fish, sea, nature, bass, fishmonger, health, healthy, dinner, food, chef"
  },
  "moules-frites": {
-  "none": true
+  "pid": "commons:Moules-frites_at_Chez_Leon_in_Brussels",
+  "by": "Edward",
+  "link": "https://commons.wikimedia.org/wiki/File:Moules-frites_at_Chez_Leon_in_Brussels.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "bucatini-all-amatriciana": {
   "pid": "commons:Bucatini amatriciana",
@@ -5384,12 +5739,22 @@
   "reviewed": "by eye"
  },
  "nashville-hot-chicken": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Princes_hot_chicken",
+  "by": "Sean Russell",
+  "link": "https://commons.wikimedia.org/wiki/File:Princes_hot_chicken.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "bourbon-street-chicken": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Bourbon_chicken_-_01",
+  "by": "barnyardmama",
+  "link": "https://commons.wikimedia.org/wiki/File:Bourbon_chicken_-_01.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "chicago-deep-dish-pizza": {
   "pid": 329523,
@@ -5496,7 +5861,13 @@
   "tags": "hummus, chickpeas, paste, seeds, grains, olive oil, lemon, healthy, plate, served, starter, sunflower, flax, sesame, sesame paste, parsely, food, enjoy the meal, vegetables, dish, appetizing, cook, nourishment, yummy, kitchen, cold plate, tasty, mediterranean, garnish, enjoyment, loaf, baguette, snack, meal, hummus, hummus, hummus, hummus, hummus"
  },
  "seven-layer-dip": {
-  "none": true
+  "pid": "commons:Seven_layer_dip",
+  "by": "lauren",
+  "link": "https://commons.wikimedia.org/wiki/File:Seven_layer_dip.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "tzatziki-and-pita-chips": {
   "none": true
@@ -5516,8 +5887,13 @@
   "reviewed": "wrong dish"
  },
  "french-onion-dip": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:French_onion_dip_topped_with_caramelized_onion",
+  "by": "Whitney in Chicago",
+  "link": "https://commons.wikimedia.org/wiki/File:French_onion_dip_topped_with_caramelized_onion.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "queso-dip": {
   "none": true
@@ -5545,8 +5921,13 @@
   "reviewed": "wrong dish"
  },
  "hot-crab-dip": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:CrabDipAndFlatbread",
+  "by": "Imjustmatthew",
+  "link": "https://commons.wikimedia.org/wiki/File:CrabDipAndFlatbread.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "smoked-salmon-dip": {
   "none": true
@@ -5603,14 +5984,25 @@
   "tags": "mozzarella sticks, dip, food, vegetarian, snack, appetizer, delicious, eat, tasty, sauce, lunch, salsa, italian, fried, deep fried, greasy, dirty, mozzarella sticks, mozzarella sticks, mozzarella sticks, mozzarella sticks, mozzarella sticks"
  },
  "loaded-potato-skins": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Potato_skins_arranged_on_a_plate_as_an_appetizer",
+  "by": "don_naked",
+  "link": "https://commons.wikimedia.org/wiki/File:Potato_skins_arranged_on_a_plate_as_an_appetizer.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "air-fryer-pickles": {
   "none": true
  },
  "jalapeno-poppers": {
-  "none": true
+  "pid": "commons:Cooking-food-stuffed-jalapenos-peppers",
+  "by": "Jon Sullivan",
+  "link": "https://commons.wikimedia.org/wiki/File:Cooking-food-stuffed-jalapenos-peppers.jpg",
+  "site": "commons",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "reviewed": "by eye"
  },
  "buffalo-cauliflower-bites": {
   "none": true
@@ -5654,8 +6046,13 @@
   "tags": "meal, cook, kitchen, food, preparation, yummy, party, gourmet, enjoy the meal, tasty, nourishment, dates, bacon coat, bacon, slate"
  },
  "stuffed-mushrooms": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Portobello_with_goats'_cheese,_bacon_and_thym",
+  "by": "FotoosVanRobin",
+  "link": "https://commons.wikimedia.org/wiki/File:Portobello_with_goats%27_cheese,_bacon_and_thym.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "mini-egg-rolls": {
   "pid": 4255184,
@@ -5682,7 +6079,13 @@
   "tags": "arancini, fried rice, breadcrumb, mozzarella, tomato sauce, parmesan, parsley, chili, appetizer, street food, food, cutting board, frying oil, garlic, wooden table, snack, guacamole, bowl, spoon, food details, italian cuisine"
  },
  "scotch-eggs": {
-  "none": true
+  "pid": "commons:One_scotch_egg_(No_jar_of_Marmite)",
+  "by": "Unhindered by Talent",
+  "link": "https://commons.wikimedia.org/wiki/File:One_scotch_egg_(No_jar_of_Marmite).jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "mini-quiches": {
   "pid": 1566258,
@@ -5720,8 +6123,13 @@
   "tags": "wontons, fried, food, sauce, chili, plate, dish, meal, cuisine, delicious, tasty, traditional, chinese food, thai food, wontons, wontons, wontons, chinese food, thai food, thai food, thai food, thai food, thai food"
  },
  "fried-cheese-curds": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Fried_Cheese_Curds_Green_Bay_Wisconsin",
+  "by": "Greg Tally - User:WineCountryInn at wts wikivoyage",
+  "link": "https://commons.wikimedia.org/wiki/File:Fried_Cheese_Curds_Green_Bay_Wisconsin.JPG",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "beer-free-battered-onion-rings": {
   "none": true,
@@ -5784,8 +6192,13 @@
   "tags": "scones, creamtea, cream, jam, food, sweet, dessert, delicious, homemade, plate, tasty, snack, brown dessert, scones, scones, scones, scones, scones"
  },
  "zucchini-bread": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Zucchini_Cake_(4804574268)",
+  "by": "Katrin Gilger",
+  "link": "https://commons.wikimedia.org/wiki/File:Zucchini_Cake_(4804574268).jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "morning-glory-muffins": {
   "pid": 1424177,
@@ -5805,17 +6218,40 @@
   "tags": "focaccia, bread, rosemary, sea salt, garlic, olive oil, baked, food, gourmet, rustic, savory, fresh, homemade, appetizer, flatbread, aroma, slate, tasty, dining"
  },
  "garlic-knots": {
-  "none": true
+  "pid": "commons:Garlic_knots",
+  "by": "Wayne Truong",
+  "link": "https://commons.wikimedia.org/wiki/File:Garlic_knots.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "pao-de-queijo-brazilian-cheese-bread": {
-  "none": true
+  "pid": "commons:Cheesebread",
+  "by": "Murilo manzini",
+  "link": "https://commons.wikimedia.org/wiki/File:Cheesebread.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "pulla-finnish-cardamom-bread": {
-  "none": true
+  "pid": "commons:Cardamom_bread",
+  "by": "Julia",
+  "link": "https://commons.wikimedia.org/wiki/File:Cardamom_bread.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "hot-cross-buns": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Hot_cross_buns_for_Easter,_April_2006",
+  "by": "Tim Collins",
+  "link": "https://commons.wikimedia.org/wiki/File:Hot_cross_buns_for_Easter,_April_2006.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "bran-muffins": {
   "pid": 1424175,
@@ -5947,8 +6383,13 @@
   "reviewed": "wrong dish"
  },
  "baked-apple-chips": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Dried_Apples_(8167923741)",
+  "by": "Leslie Seaton",
+  "link": "https://commons.wikimedia.org/wiki/File:Dried_Apples_(8167923741).jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "smoked-salmon-cucumber-bites": {
   "pid": 1911730,
@@ -5958,8 +6399,13 @@
   "tags": "salmon, salmon tartar, tartare, fish, cucumber, tomato, cream cheese, food, nourishment, yummy, meal, nature, smoked fish, fishing, delicacies, gourmet, starter, plate, christmas, christmas dinner, tasty, porcelain, festive, specialty"
  },
  "almond-butter-stuffed-dates": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Dattes_Majhoul_fourées",
+  "by": "Moundibus",
+  "link": "https://commons.wikimedia.org/wiki/File:Dattes_Majhoul_four%C3%A9es.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "roasted-pumpkin-seeds": {
   "none": true,
@@ -5986,8 +6432,13 @@
   "tags": "chips, crisps, bowl, food, snack, tasty, delicious, eat, unhealthy, fried, salt, chip, potato, yellow, potatoes, golden, junk, fat, crisp, crunchy"
  },
  "kettle-corn": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Kettle_Corn",
+  "by": "msgohan",
+  "link": "https://commons.wikimedia.org/wiki/File:Kettle_Corn.jpg",
+  "site": "commons",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "reviewed": "by eye"
  },
  "homemade-tortilla-chips": {
   "pid": 2169275,
@@ -6189,8 +6640,13 @@
   "tags": "salmon, fish, meal, food, gourmet, gastronomy, cook, enjoy the meal, nourishment, yummy, salmon fillet, raw, asian, buffet, smoked salmon, fish platter, healthy, fishing, tasty, hunger, nature, enjoyment, feed, fresh, onions, smoked salmon, smoked salmon, smoked salmon, smoked salmon, smoked salmon"
  },
  "holiday-cheese-ball": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Cheese_ball",
+  "by": "Valereee",
+  "link": "https://commons.wikimedia.org/wiki/File:Cheese_ball.jpg",
+  "site": "commons",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "reviewed": "by eye"
  },
  "tortilla-pinwheel-platter": {
   "none": true
@@ -6399,8 +6855,13 @@
   "reviewed": "wrong dish"
  },
  "sweet-and-sour-chicken-bites": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Sweet_and_sour_pork",
+  "by": "ProjectManhattan",
+  "link": "https://commons.wikimedia.org/wiki/File:Sweet_and_sour_pork.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "rosemary-parmesan-crackers": {
   "pid": 3972485,
@@ -6595,8 +7056,13 @@
   "tags": "peanuts, nuts, food, snack, healthy, yummy, nutshell, roasted, kernels, shell, jute, material, still life"
  },
  "homemade-corn-nuts": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Cancha_corn_snack",
+  "by": "ProjectManhattan",
+  "link": "https://commons.wikimedia.org/wiki/File:Cancha_corn_snack.jpg",
+  "site": "commons",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "reviewed": "by eye"
  },
  "senbei-japanese-rice-crackers": {
   "pid": "commons:Senbei 005",
@@ -6812,8 +7278,13 @@
   "reviewed": "wrong dish"
  },
  "biscotti": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Cantuccini-Toscani",
+  "by": "Gwang17-Blog: intoafoodcoma.wordpress.com",
+  "link": "https://commons.wikimedia.org/wiki/File:Cantuccini-Toscani.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "french-macarons": {
   "pid": 2179198,
@@ -6853,12 +7324,22 @@
   "tags": "pie, crust, lattice, flaky, crispy, apple pie, dessert, sweets, fruit pie, homemade, baked, baking, delicious, food, baked goods, orange food, orange apple, orange fruits, orange candy, orange dessert, pie, pie, pie, pie, pie, apple pie, apple pie, apple pie, apple pie"
  },
  "wild-blueberry-pie": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Blueberry_Pie_with_Almond_Crumb_Topping,_May_2009",
+  "by": "Kelly Sue DeConnick",
+  "link": "https://commons.wikimedia.org/wiki/File:Blueberry_Pie_with_Almond_Crumb_Topping,_May_2009.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "sugar-pie-tarte-au-sucre": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Sugar_Cream_Pie_in_Indiana_-_Stierch",
+  "by": "Sarah Stierch",
+  "link": "https://commons.wikimedia.org/wiki/File:Sugar_Cream_Pie_in_Indiana_-_Stierch.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "pecan-pie": {
   "pid": 4858472,
@@ -6895,8 +7376,13 @@
   "reviewed": "by eye"
  },
  "banana-cream-pie": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Frank_Fat's_banana_cream_pie",
+  "by": "Cullen328",
+  "link": "https://commons.wikimedia.org/wiki/File:Frank_Fat%27s_banana_cream_pie.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "cherry-pie": {
   "pid": 2634207,
@@ -6934,7 +7420,13 @@
   "none": true
  },
  "nanaimo-bars": {
-  "none": true
+  "pid": "commons:Nanaimo_bar",
+  "by": "Stephanie Spencer",
+  "link": "https://commons.wikimedia.org/wiki/File:Nanaimo_bar.JPG",
+  "site": "commons",
+  "licence": "CC BY 2.5",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.5",
+  "reviewed": "by eye"
  },
  "fudgy-brownies": {
   "pid": 4020349,
@@ -6944,8 +7436,13 @@
   "tags": "brownie, cakes, pastries, birthday candle, blossoms, birthday cake, holiday, postcard, chocolate cake, chocolate, invitation card, cute, food, sweetness, baked, fresh, dessert, nourishment, greeting card, brownie, brownie, cakes, cakes, cakes, birthday cake, birthday cake, birthday cake, chocolate cake, chocolate cake, chocolate cake, chocolate, chocolate, chocolate, chocolate, chocolate"
  },
  "lemon-bars": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Lemon_Bar",
+  "by": "Kjp001",
+  "link": "https://commons.wikimedia.org/wiki/File:Lemon_Bar.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "rice-krispie-squares": {
   "none": true
@@ -7053,15 +7550,26 @@
   "tags": "cake, cakes, cream cake, cream, coffee, yummy, sweet dish, calories, piece of cake, sweetness, coffee cup, cup, cup of coffee, cute, enjoyment, cafe, black forest cake"
  },
  "tres-leches-cake": {
-  "none": true
+  "pid": "commons:Pastel_de_Tres_Leches",
+  "by": "@joefoodie",
+  "link": "https://commons.wikimedia.org/wiki/File:Pastel_de_Tres_Leches.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "angel-food-cake-with-berries": {
   "none": true,
   "reviewed": "wrong dish"
  },
  "boston-cream-pie": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Bostoncreampie",
+  "by": "cara fealy choate",
+  "link": "https://commons.wikimedia.org/wiki/File:Bostoncreampie.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "coffee-cake-with-streusel": {
   "pid": 1587090,
@@ -7123,8 +7631,13 @@
   "tags": "tiramisu, pastry, baked, sweets, dessert, food, cook, baking, italian, tiramisu, tiramisu, tiramisu, tiramisu, tiramisu, food, baking, baking"
  },
  "creme-brulee": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:2014_0531_Crème_brûlée_Doi_Mae_Salong_(cropped)",
+  "by": "Takeaway",
+  "link": "https://commons.wikimedia.org/wiki/File:2014_0531_Cr%C3%A8me_br%C3%BBl%C3%A9e_Doi_Mae_Salong_(cropped).jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "chocolate-avocado-mousse": {
   "pid": 3078581,
@@ -7162,8 +7675,13 @@
   "tags": "panna cotta, cream, dessert, yummy, sweet dish, cute, enjoyment, fruit, food, sugar, meal, sweet, glass, strawberries, strawberry sauce, wild berries, panna cotta, panna cotta, panna cotta, panna cotta, panna cotta"
  },
  "chocolate-pudding-from-scratch": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:2020-03-08_23_43_19_Jell-O_chocolate_pudding_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia",
+  "by": "Famartin",
+  "link": "https://commons.wikimedia.org/wiki/File:2020-03-08_23_43_19_Jell-O_chocolate_pudding_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "banana-pudding": {
   "pid": "commons:Banana foster bread pudding on a plate",
@@ -7175,10 +7693,22 @@
   "reviewed": "by eye"
  },
  "sticky-toffee-pudding": {
-  "none": true
+  "pid": "commons:Sticky_toffee_pudding_at_the_Black_Swan_-_Stierch",
+  "by": "Sarah Stierch",
+  "link": "https://commons.wikimedia.org/wiki/File:Sticky_toffee_pudding_at_the_Black_Swan_-_Stierch.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "pouding-chomeur": {
-  "none": true
+  "pid": "commons:Pouding_Chômeur",
+  "by": "TomMimo",
+  "link": "https://commons.wikimedia.org/wiki/File:Pouding_Ch%C3%B4meur.png",
+  "site": "commons",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "reviewed": "by eye"
  },
  "flan": {
   "pid": 1985515,
@@ -7198,7 +7728,13 @@
   "none": true
  },
  "trifle": {
-  "none": true
+  "pid": "commons:Trifle_4layer",
+  "by": "Dlublink",
+  "link": "https://commons.wikimedia.org/wiki/File:Trifle_4layer.jpg",
+  "site": "commons",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+  "reviewed": "by eye"
  },
  "lemon-posset": {
   "none": true
@@ -7342,7 +7878,13 @@
   "tags": "pavlova, desserts, pastries, raspberries, blueberries, food, sweets, meringue, fresh berries, baked, flat lay, food photography, pavlova, pavlova, pavlova, pavlova, pavlova"
  },
  "eton-mess": {
-  "none": true
+  "pid": "commons:Eton_Mess_2025-2_(cropped)",
+  "by": "Exx8",
+  "link": "https://commons.wikimedia.org/wiki/File:Eton_Mess_2025-2_(cropped).jpg",
+  "site": "commons",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "reviewed": "by eye"
  },
  "chocolate-dipped-strawberries": {
   "pid": 4330836,
@@ -7392,10 +7934,22 @@
   "reviewed": "by eye"
  },
  "peppermint-bark": {
-  "none": true
+  "pid": "commons:Peppermint_Bark_(3197351955)",
+  "by": "kake futon",
+  "link": "https://commons.wikimedia.org/wiki/File:Peppermint_Bark_(3197351955).jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "maple-taffy-on-snow": {
-  "none": true
+  "pid": "commons:Maple_toffee",
+  "by": "The original uploader was SimonP at English Wikipedia.",
+  "link": "https://commons.wikimedia.org/wiki/File:Maple_toffee.JPG",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "reviewed": "by eye"
  },
  "homemade-caramels": {
   "none": true,
@@ -7409,7 +7963,13 @@
   "tags": "chocolate, bars, cocoa, chocolate bars, bars of chocolate, chocolate barks, nuts, nutty chocolate, confections, sweets, desserts, calories, candies, food, treats, chocolate, chocolate, chocolate, chocolate, chocolate"
  },
  "rocky-road": {
-  "none": true
+  "pid": "commons:Rocky_Road_dessert",
+  "by": "Leon Brooks",
+  "link": "https://commons.wikimedia.org/wiki/File:Rocky_Road_dessert.jpg",
+  "site": "commons",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "reviewed": "by eye"
  },
  "english-toffee": {
   "none": true
@@ -7429,7 +7989,13 @@
   "reviewed": "wrong dish"
  },
  "puppy-chow-muddy-buddies": {
-  "none": true
+  "pid": "commons:Puppy_chow",
+  "by": "Zophar1",
+  "link": "https://commons.wikimedia.org/wiki/File:Puppy_chow.jpg",
+  "site": "commons",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "reviewed": "by eye"
  },
  "candy-apples": {
   "none": true,
@@ -7535,8 +8101,13 @@
   "tags": "cannoli, dessert, new york, market, italian, sweet, food, baked, sweetness, baking, pastry, cannoli, cannoli, cannoli, cannoli, cannoli"
  },
  "beignets": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Beignet_good_for_mouth",
+  "by": "Zoe",
+  "link": "https://commons.wikimedia.org/wiki/File:Beignet_good_for_mouth.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "paczki-polish-doughnuts": {
   "none": true
@@ -7569,7 +8140,13 @@
   "none": true
  },
  "kringle": {
-  "none": true
+  "pid": "commons:Kringle_2",
+  "by": "RhinoMind",
+  "link": "https://commons.wikimedia.org/wiki/File:Kringle_2.JPG",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "mexican-wedding-cookies": {
   "pid": 1886760,
@@ -7631,8 +8208,13 @@
   "reviewed": "by eye"
  },
  "chocolate-crinkle-cookies": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Chocolate_Cookies",
+  "by": "Astra8",
+  "link": "https://commons.wikimedia.org/wiki/File:Chocolate_Cookies.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "pumpkin-chocolate-chip-cookies": {
   "pid": 28423,
@@ -7663,14 +8245,26 @@
   "tags": "linzer, cake, sweet, cookies, baker, food, cookie, jam, handmade, sugar, kitchen, bakery, biscuits, tea, dessert, eating, eat, brown dessert, brown eating, linzer, linzer, linzer, linzer, linzer, cookie, cookie, biscuits, tea, eat"
  },
  "pfeffernusse": {
-  "none": true
+  "pid": "commons:Au_pfeffernuesse_01",
+  "by": "Pelagic",
+  "link": "https://commons.wikimedia.org/wiki/File:Au_pfeffernuesse_01.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "speculoos-cookies": {
   "none": true,
   "reviewed": "wrong dish"
  },
  "alfajores": {
-  "none": true
+  "pid": "commons:AlfajoresP1115215_02",
+  "by": "Alex Lozupone",
+  "link": "https://commons.wikimedia.org/wiki/File:AlfajoresP1115215_02.jpg",
+  "site": "commons",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+  "reviewed": "by eye"
  },
  "ranger-cookies": {
   "none": true,
@@ -7690,8 +8284,13 @@
   "reviewed": "wrong dish"
  },
  "bakewell-tart": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Bakewell_tart_on_a_plate",
+  "by": "Brynn",
+  "link": "https://commons.wikimedia.org/wiki/File:Bakewell_tart_on_a_plate.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "peach-pie": {
   "pid": "commons:Peach pie (6043640689)",
@@ -7743,7 +8342,13 @@
   "reviewed": "by eye"
  },
  "tarte-tatin": {
-  "none": true
+  "pid": "commons:Franse_tarte_tatin",
+  "by": "Djenghisz",
+  "link": "https://commons.wikimedia.org/wiki/File:Franse_tarte_tatin.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "mississippi-mud-pie": {
   "pid": "commons:Mississippi Mud Pie",
@@ -7812,7 +8417,13 @@
   "none": true
  },
  "butter-tart-squares": {
-  "none": true
+  "pid": "commons:ButtertartS1360020",
+  "by": "Alex Lozupone",
+  "link": "https://commons.wikimedia.org/wiki/File:ButtertartS1360020.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "chocolate-zucchini-brownies": {
   "pid": 4020334,
@@ -7856,8 +8467,13 @@
   "reviewed": "wrong dish"
  },
  "german-chocolate-cake": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:GermanChocolateCake",
+  "by": "Tracy Hunter",
+  "link": "https://commons.wikimedia.org/wiki/File:GermanChocolateCake.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "opera-cake": {
   "pid": 2213317,
@@ -7948,11 +8564,22 @@
   "none": true
  },
  "tapioca-pudding": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Tapioca_pudding-3",
+  "by": "Unknown author",
+  "link": "https://commons.wikimedia.org/wiki/File:Tapioca_pudding-3.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "reviewed": "by eye"
  },
  "kheer-cardamom-rice-pudding": {
-  "none": true
+  "pid": "commons:Kheer",
+  "by": "stu spivack",
+  "link": "https://commons.wikimedia.org/wiki/File:Kheer.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "lemon-curd-mousse": {
   "none": true
@@ -7967,8 +8594,13 @@
   "reviewed": "by eye"
  },
  "mint-chocolate-chip-ice-cream": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:2020-04-27_18_23_07_A_spoonful_of_Friendly's_Mint_Chocolate_Chip_Ice_Cream_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia",
+  "by": "Famartin",
+  "link": "https://commons.wikimedia.org/wiki/File:2020-04-27_18_23_07_A_spoonful_of_Friendly%27s_Mint_Chocolate_Chip_Ice_Cream_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "maple-walnut-ice-cream": {
   "none": true,
@@ -7989,8 +8621,13 @@
   "none": true
  },
  "neapolitan-ice-cream-bars": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:IceCreamSandwich",
+  "by": "Renee Comet",
+  "link": "https://commons.wikimedia.org/wiki/File:IceCreamSandwich.jpg",
+  "site": "commons",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "reviewed": "by eye"
  },
  "frozen-key-lime-bars": {
   "none": true,
@@ -8027,7 +8664,13 @@
   "none": true
  },
  "strawberries-romanoff": {
-  "none": true
+  "pid": "commons:Strawberries_Romanoff",
+  "by": "Nelo Hotsuma",
+  "link": "https://commons.wikimedia.org/wiki/File:Strawberries_Romanoff.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "watermelon-fruit-pizza": {
   "pid": 4799161,
@@ -8037,8 +8680,13 @@
   "tags": "kiwi, pizza, kivis pizza, kiwi pizza, fruit, food, green, nutrition, delicious, fruits, cut, freshness, dinner, italian, eat, eating, serving, pizza, pizza, pizza, pizza, pizza, kiwi pizza, food, food, food"
  },
  "caramelized-banana-splits": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Banana_split_1",
+  "by": "Edward Allen Lim",
+  "link": "https://commons.wikimedia.org/wiki/File:Banana_split_1.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "rhubarb-fool": {
   "none": true
@@ -8047,7 +8695,13 @@
   "none": true
  },
  "sucre-a-la-creme": {
-  "none": true
+  "pid": "commons:Sucre_a_la_creme",
+  "by": "Jeangagnon",
+  "link": "https://commons.wikimedia.org/wiki/File:Sucre_a_la_creme.JPG",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "chocolate-fudge": {
   "pid": 1081100,
@@ -8147,7 +8801,13 @@
   "tags": "profiteroles, baking, profiterole, patisserie, bakery, pastries, pastry, homemade, eclair, fresh, dessert, baked, cake, eclairs, cream, bake, delicious, food, custard, gourmet, eat, sugar, sweet, profiteroles, profiterole, profiterole, profiterole, profiterole, profiterole, patisserie, patisserie, patisserie"
  },
  "mille-feuille": {
-  "none": true
+  "pid": "commons:Mille-feuille_français_1",
+  "by": "Zantastik",
+  "link": "https://commons.wikimedia.org/wiki/File:Mille-feuille_fran%C3%A7ais_1.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "bomboloni": {
   "pid": "commons:Bomboloni Coklat",
@@ -8182,7 +8842,13 @@
   "reviewed": "by eye"
  },
  "sufganiyot-jelly-doughnuts": {
-  "none": true
+  "pid": "commons:Jelly-Donut",
+  "by": "Evan-Amos",
+  "link": "https://commons.wikimedia.org/wiki/File:Jelly-Donut.jpg",
+  "site": "commons",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "reviewed": "by eye"
  },
  "pumpkin-cheesecake": {
   "pid": 5838905,
@@ -8256,12 +8922,22 @@
   "none": true
  },
  "creamed-spinach": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Creamed_Spinach_with_Nueske's_Bacon",
+  "by": "Arnold Gatilao",
+  "link": "https://commons.wikimedia.org/wiki/File:Creamed_Spinach_with_Nueske%27s_Bacon.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "green-bean-casserole": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Green_bean_casserole",
+  "by": "Rick Kimpel",
+  "link": "https://commons.wikimedia.org/wiki/File:Green_bean_casserole.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "grilled-vegetable-platter": {
   "pid": 8027678,
@@ -8314,8 +8990,13 @@
   "reviewed": "wrong dish"
  },
  "garlic-mashed-potatoes": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Sous_vide_mashed_potatoes",
+  "by": "sousvideguy",
+  "link": "https://commons.wikimedia.org/wiki/File:Sous_vide_mashed_potatoes.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "scalloped-potatoes": {
   "none": true
@@ -8382,11 +9063,22 @@
   "tags": "steak, veal steak, grilling, grilled, garnish, salad, green salad, veal, flesh, pink, butter, herb butter, herbs, salt, pepper, spice up, spices, hasselback potatoes, baked, kitchen, cook, tomatoes, balsamic vinegar, oil, meal, enjoy the meal, food, steak, steak, steak, steak, steak"
  },
  "bombay-potatoes": {
-  "none": true
+  "pid": "commons:Anjum's_Indian_Vegetarian_Feast_-_Bombay_Potatoes",
+  "by": "Divya Kudua",
+  "link": "https://commons.wikimedia.org/wiki/File:Anjum%27s_Indian_Vegetarian_Feast_-_Bombay_Potatoes.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "steamed-jasmine-rice": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:2014_uncooked_Thai_jasmine_rice",
+  "by": "Takeaway",
+  "link": "https://commons.wikimedia.org/wiki/File:2014_uncooked_Thai_jasmine_rice.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "cumin-basmati-rice": {
   "none": true,
@@ -8451,7 +9143,13 @@
   "tags": "fried rice, thai food, thai cuisine, food, rice, crab meat, egg, cooking, restaurant, quick meal, dining, plate, thailand, fried rice, fried rice, fried rice, thai food, thai food, rice, rice, rice, rice, rice"
  },
  "dirty-rice": {
-  "none": true
+  "pid": "commons:Pork_chop_and_dirty_rice",
+  "by": "Kent Wang",
+  "link": "https://commons.wikimedia.org/wiki/File:Pork_chop_and_dirty_rice.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "jeera-rice": {
   "none": true
@@ -8507,8 +9205,13 @@
   "tags": "macaroni, food, salad, spaghetti, macaroni, macaroni, macaroni, macaroni, macaroni"
  },
  "three-bean-salad": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Colourful_bean_salad",
+  "by": "Paul Goyette",
+  "link": "https://commons.wikimedia.org/wiki/File:Colourful_bean_salad.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "arugula-salad-with-lemon-and-parmesan": {
   "pid": 1445041,
@@ -8638,8 +9341,13 @@
   "tags": "buns, dough, bread, snack, steamed, steamed buns, oven, preparation, baking, food"
  },
  "refried-black-beans": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Frijoles_refritos",
+  "by": "Karyn Christner",
+  "link": "https://commons.wikimedia.org/wiki/File:Frijoles_refritos.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "maple-baked-beans": {
   "pid": 4783866,
@@ -8670,10 +9378,22 @@
   "tags": "fish and chips, cod and chips, fish supper, meal, takeaway, fast food, takeout, tasty, mushy peas, fish and chips, fish and chips, fish and chips, fish and chips, fish and chips"
  },
  "cucumber-raita": {
-  "none": true
+  "pid": "commons:Cucumber-raita",
+  "by": "Sonia Goyal",
+  "link": "https://commons.wikimedia.org/wiki/File:Cucumber-raita.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "pico-de-gallo-and-guacamole": {
-  "none": true
+  "pid": "commons:Mmm..._Pico_de_Gallo_(5923456035)",
+  "by": "jeffreyw",
+  "link": "https://commons.wikimedia.org/wiki/File:Mmm..._Pico_de_Gallo_(5923456035).jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "cranberry-sauce": {
   "pid": "commons:Cranberry Sauce (3617909597)",
@@ -8689,8 +9409,13 @@
   "reviewed": "wrong dish"
  },
  "miso-soup": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Miso_Soup_001",
+  "by": "Ocdp",
+  "link": "https://commons.wikimedia.org/wiki/File:Miso_Soup_001.jpg",
+  "site": "commons",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "reviewed": "by eye"
  },
  "egg-drop-soup-side": {
   "pid": 9735931,
@@ -8730,7 +9455,13 @@
   "reviewed": "wrong dish"
  },
  "creamed-corn": {
-  "none": true
+  "pid": "commons:Creamed_corn",
+  "by": "Unknown author",
+  "link": "https://commons.wikimedia.org/wiki/File:Creamed_corn.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "southern-collard-greens": {
   "pid": "commons:Chili Beans, Collard Greens, & Veggie Pot Pie (4021606912)",
@@ -8801,16 +9532,34 @@
   "tags": "mashed sweet potato, food, dish, meal, yam, mashed potato, sweet potato puree, lunch, vegan, vegetable, healthy, nutrition, closeup, food photography, mashed sweet potato, mashed sweet potato, mashed sweet potato, yam, yam, yam, yam, yam, mashed potato, mashed potato, mashed potato, mashed potato, mashed potato, sweet potato puree"
  },
  "rosti": {
-  "none": true
+  "pid": "commons:Roesti",
+  "by": "Benutzer:Mussklprozz",
+  "link": "https://commons.wikimedia.org/wiki/File:Roesti.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "reviewed": "by eye"
  },
  "colcannon": {
-  "none": true
+  "pid": "commons:Colcannon",
+  "by": "Alison Cassidy",
+  "link": "https://commons.wikimedia.org/wiki/File:Colcannon.JPG",
+  "site": "commons",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "reviewed": "by eye"
  },
  "potatoes-dauphinoise": {
   "none": true
  },
  "patatas-bravas": {
-  "none": true
+  "pid": "commons:Patatas_bravas_madrid",
+  "by": "Krista",
+  "link": "https://commons.wikimedia.org/wiki/File:Patatas_bravas_madrid.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "twice-baked-potatoes": {
   "pid": "commons:Twice baked potato",
@@ -8822,7 +9571,13 @@
   "reviewed": "by eye"
  },
  "lyonnaise-potatoes": {
-  "none": true
+  "pid": "commons:Potatoes_lyonnaise",
+  "by": "Glane23",
+  "link": "https://commons.wikimedia.org/wiki/File:Potatoes_lyonnaise.JPG",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "brown-rice-pilaf": {
   "pid": 845111,
@@ -8928,7 +9683,13 @@
   "tags": "salad, avocado, starter, green, vegetable, mayonnaise, healthy, food, raw, avocado, avocado, avocado, avocado, avocado"
  },
  "ambrosia-salad": {
-  "none": true
+  "pid": "commons:Ambrosia_salad",
+  "by": "Marshall Astor",
+  "link": "https://commons.wikimedia.org/wiki/File:Ambrosia_salad.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "japanese-ginger-dressing-salad": {
   "pid": 6634990,
@@ -8953,7 +9714,13 @@
   "reviewed": "wrong dish"
  },
  "parker-house-rolls": {
-  "none": true
+  "pid": "commons:Parker_House_Rolls_--_2026-05-31",
+  "by": "Davidwbaker",
+  "link": "https://commons.wikimedia.org/wiki/File:Parker_House_Rolls_--_2026-05-31.jpg",
+  "site": "commons",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "reviewed": "by eye"
  },
  "whole-wheat-roti": {
   "pid": 10370573,
@@ -9040,8 +9807,13 @@
   "reviewed": "wrong dish"
  },
  "spiced-apple-cider": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Cider_and_apple_juice",
+  "by": "Unknown author",
+  "link": "https://commons.wikimedia.org/wiki/File:Cider_and_apple_juice.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "reviewed": "by eye"
  },
  "masala-chai": {
   "pid": 3681248,
@@ -9144,8 +9916,13 @@
   "none": true
  },
  "southern-sweet-tea": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Iced_Tea_from_flickr",
+  "by": "Melissa Doroquez",
+  "link": "https://commons.wikimedia.org/wiki/File:Iced_Tea_from_flickr.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "peach-iced-tea": {
   "pid": 3442812,
@@ -9165,8 +9942,13 @@
   "none": true
  },
  "horchata": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Horchata_de_chufa_2",
+  "by": "Photocapy",
+  "link": "https://commons.wikimedia.org/wiki/File:Horchata_de_chufa_2.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "virgin-mojito": {
   "pid": 698499,
@@ -9194,7 +9976,13 @@
   "none": true
  },
  "gado-gado-indonesian-salad-with-peanut-sauce": {
-  "none": true
+  "pid": "commons:Gado_gado_jakarta",
+  "by": "Piknikdong",
+  "link": "https://commons.wikimedia.org/wiki/File:Gado_gado_jakarta.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "goi-ga-vietnamese-chicken-cabbage-salad": {
   "pid": 6714965,
@@ -9213,7 +10001,13 @@
   "reviewed": "by eye"
  },
  "hiyashi-chuka-japanese-cold-ramen-salad": {
-  "none": true
+  "pid": "commons:Hiyashi_chuka_by_woinary_at_551_Horai_in_Osaka_Intl_Airport",
+  "by": "woinary",
+  "link": "https://commons.wikimedia.org/wiki/File:Hiyashi_chuka_by_woinary_at_551_Horai_in_Osaka_Intl_Airport.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "bibim-guksu-korean-spicy-cold-noodles": {
   "pid": "commons:Bibim guksu",
@@ -9270,7 +10064,13 @@
   "none": true
  },
  "choripan-argentine-chorizo-sandwiches": {
-  "none": true
+  "pid": "commons:Choripan",
+  "by": "SimpleFoodie",
+  "link": "https://commons.wikimedia.org/wiki/File:Choripan.jpg",
+  "site": "commons",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "reviewed": "by eye"
  },
  "chivito-uruguayan-steak-sandwich": {
   "none": true
@@ -9308,8 +10108,13 @@
   "reviewed": "by eye"
  },
  "chopped-cheese-sandwiches": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Chopped_cheese_Crotona_Bronx",
+  "by": "Unknown author",
+  "link": "https://commons.wikimedia.org/wiki/File:Chopped_cheese_Crotona_Bronx.jpg",
+  "site": "commons",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+  "reviewed": "by eye"
  },
  "musakhan-rolls-palestinian-sumac-chicken-rolls": {
   "none": true
@@ -9337,7 +10142,13 @@
   "none": true
  },
  "ribollita-tuscan-bean-and-bread-soup": {
-  "none": true
+  "pid": "commons:Ribollita_Siena",
+  "by": "Ta4e Negodue",
+  "link": "https://commons.wikimedia.org/wiki/File:Ribollita_Siena.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "irish-stew": {
   "pid": "commons:Irish stew",
@@ -9349,7 +10160,13 @@
   "reviewed": "by eye"
  },
  "chicken-paprikash-with-egg-noodles": {
-  "none": true
+  "pid": "commons:Chicken_Paprikash_(Csirke_Paprikás)",
+  "by": "Atilla the Great",
+  "link": "https://commons.wikimedia.org/wiki/File:Chicken_Paprikash_(Csirke_Paprik%C3%A1s).jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "sinigang-na-baboy-filipino-sour-pork-soup": {
   "pid": "commons:Sinigang na Baboy",
@@ -9361,7 +10178,13 @@
   "reviewed": "by eye"
  },
  "brunswick-stew": {
-  "none": true
+  "pid": "commons:Brunswick_stew",
+  "by": "Joe Loong",
+  "link": "https://commons.wikimedia.org/wiki/File:Brunswick_stew.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "stuffed-pepper-soup": {
   "none": true,
@@ -9371,29 +10194,70 @@
   "none": true
  },
  "caldo-de-res-mexican-beef-and-vegetable-soup": {
-  "none": true
+  "pid": "commons:Bowl_of_menudo_stew",
+  "by": "David Martin Davies",
+  "link": "https://commons.wikimedia.org/wiki/File:Bowl_of_menudo_stew.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "nikujaga-japanese-beef-and-potato-stew": {
-  "none": true
+  "pid": "commons:Braised_pork_and_potatoes_(3089327692)",
+  "by": "Yumi Kimura",
+  "link": "https://commons.wikimedia.org/wiki/File:Braised_pork_and_potatoes_(3089327692).jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "fasolada-greek-white-bean-soup": {
-  "none": true
+  "pid": "commons:Fasolada",
+  "by": "Miansari66",
+  "link": "https://commons.wikimedia.org/wiki/File:Fasolada.JPG",
+  "site": "commons",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "reviewed": "by eye"
  },
  "nasi-lemak-malaysian-coconut-rice-breakfast": {
-  "none": true
+  "pid": "commons:Nasi_Lemak_dengan_Chili_Nasi_Lemak_dan_Sotong_Pedas,_di_Penang_Summer_Restaurant",
+  "by": "Meandkancil2020",
+  "link": "https://commons.wikimedia.org/wiki/File:Nasi_Lemak_dengan_Chili_Nasi_Lemak_dan_Sotong_Pedas,_di_Penang_Summer_Restaurant.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "tapsilog-beef-tapa-garlic-rice-and-egg": {
   "none": true
  },
  "calentado-colombian-rice-and-bean-breakfast": {
-  "none": true
+  "pid": "commons:Rice_and_beans,_Hotel_in_Itatiaia",
+  "by": "Henrique Dante de Almeida",
+  "link": "https://commons.wikimedia.org/wiki/File:Rice_and_beans,_Hotel_in_Itatiaia.jpeg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "reviewed": "by eye"
  },
  "egg-bhurji-with-pav-indian-spiced-scrambled-eggs": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Scrambed_eggs",
+  "by": "Takeaway",
+  "link": "https://commons.wikimedia.org/wiki/File:Scrambed_eggs.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "machaca-con-huevo-shredded-beef-and-eggs": {
-  "none": true
+  "pid": "commons:Machaca_con_huevos,_frijol_refrito_(21154820554)",
+  "by": "T.Tseng",
+  "link": "https://commons.wikimedia.org/wiki/File:Machaca_con_huevos,_frijol_refrito_(21154820554).jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "sucuklu-yumurta-turkish-sausage-and-eggs": {
   "none": true
@@ -9408,11 +10272,22 @@
   "reviewed": "by eye"
  },
  "banh-mi-op-la-vietnamese-fried-egg-baguette": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Bánh_mì_thịt_nướng",
+  "by": "nsaum75¡שיחת!‎",
+  "link": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_m%C3%AC_th%E1%BB%8Bt_n%C6%B0%E1%BB%9Bng.png",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "kedgeree-curried-smoked-haddock-rice": {
-  "none": true
+  "pid": "commons:Kedgeree",
+  "by": "User:Justinc",
+  "link": "https://commons.wikimedia.org/wiki/File:Kedgeree.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "mangu-con-los-tres-golpes-dominican-breakfast": {
   "none": true
@@ -9499,7 +10374,13 @@
   "none": true
  },
  "dal-makhani-with-rice": {
-  "none": true
+  "pid": "commons:Punjabi_style_Dal_Makhani",
+  "by": "Radhikamprabhu82",
+  "link": "https://commons.wikimedia.org/wiki/File:Punjabi_style_Dal_Makhani.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "japanese-beef-curry-kare-raisu": {
   "pid": "commons:Beef curry rice at a Japanese restaurant in Vancouver by sillygwailo",
@@ -9518,8 +10399,13 @@
   "tags": "nasi goreng, fried rice, rice, fried egg, egg, asian food, indonesian food, meal, dish, plate, isolated, white background, savory, homemade, lunch, dinner, top view, closeup, pea, scrambled egg"
  },
  "chicken-mee-goreng": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Kampung_Bukit_Jagong,_Pendang_20240917_172701",
+  "by": "Wiki Farazi",
+  "link": "https://commons.wikimedia.org/wiki/File:Kampung_Bukit_Jagong,_Pendang_20240917_172701.jpg",
+  "site": "commons",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "reviewed": "by eye"
  },
  "chicken-madras-with-rice": {
   "none": true
@@ -9537,7 +10423,13 @@
   "reviewed": "by eye"
  },
  "arroz-chaufa-peruvian-chicken-fried-rice": {
-  "none": true
+  "pid": "commons:Arroz_Chaufa_(2663617900)",
+  "by": "Arnold Gatilao",
+  "link": "https://commons.wikimedia.org/wiki/File:Arroz_Chaufa_(2663617900).jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "kabuli-pulao": {
   "pid": 7137523,
@@ -9599,7 +10491,13 @@
   "reviewed": "wrong dish"
  },
  "crepes-suzette": {
-  "none": true
+  "pid": "commons:Crépe_Suzette_001",
+  "by": "Ocdp",
+  "link": "https://commons.wikimedia.org/wiki/File:Cr%C3%A9pe_Suzette_001.jpg",
+  "site": "commons",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "reviewed": "by eye"
  },
  "turkey-sausage-patties-with-scrambled-eggs": {
   "none": true,
@@ -9635,7 +10533,13 @@
   "none": true
  },
  "huevos-a-la-mexicana": {
-  "none": true
+  "pid": "commons:Huevos_a_la_mexicana_y_quesadillas_(cropped)",
+  "by": "Jluisdrv",
+  "link": "https://commons.wikimedia.org/wiki/File:Huevos_a_la_mexicana_y_quesadillas_(cropped).png",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "microwave-mug-omelette": {
   "none": true
@@ -9676,10 +10580,22 @@
   "reviewed": "wrong dish"
  },
  "pesarattu-andhra-green-mung-bean-crepes": {
-  "none": true
+  "pid": "commons:Pesarattu",
+  "by": "Ryallabandi at en.wikipedia",
+  "link": "https://commons.wikimedia.org/wiki/File:Pesarattu.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "thalipeeth-maharashtrian-multigrain-flatbread": {
-  "none": true
+  "pid": "commons:Maharashtrian_Thalipith_-_1",
+  "by": "Satyajit Dhawale",
+  "link": "https://commons.wikimedia.org/wiki/File:Maharashtrian_Thalipith_-_1.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "misal-pav-spicy-sprouted-bean-curry-with-buns": {
   "pid": "commons:Misal pav and Bhakri Pithla",
@@ -9691,7 +10607,13 @@
   "reviewed": "by eye"
  },
  "lablabi-tunisian-chickpea-and-bread-soup": {
-  "none": true
+  "pid": "commons:Bol_de_Leblabi_de_Tunisie,_21_mars_2017",
+  "by": "Habib M'henni",
+  "link": "https://commons.wikimedia.org/wiki/File:Bol_de_Leblabi_de_Tunisie,_21_mars_2017.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "fattet-hummus-crispy-pita-with-chickpeas-and-garlicky-yogurt": {
   "pid": "commons:فتة حمص Fattet hummus (Las Siete Orillas project)",
@@ -9703,13 +10625,25 @@
   "reviewed": "by eye"
  },
  "bubur-kacang-hijau-indonesian-mung-bean-coconut-porridge": {
-  "none": true
+  "pid": "commons:Bubur_kacang_hijau",
+  "by": "Midori",
+  "link": "https://commons.wikimedia.org/wiki/File:Bubur_kacang_hijau.JPG",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "reviewed": "by eye"
  },
  "breakfast-poutine": {
   "none": true
  },
  "toad-in-the-hole": {
-  "none": true
+  "pid": "commons:Toad_in_the_hole",
+  "by": "Robert Gibert",
+  "link": "https://commons.wikimedia.org/wiki/File:Toad_in_the_hole.jpg",
+  "site": "commons",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "reviewed": "by eye"
  },
  "galette-complete-buckwheat-crepes-with-ham-cheese-and-egg": {
   "pid": "commons:Galette complete sur billig",
@@ -9721,15 +10655,26 @@
   "reviewed": "by eye"
  },
  "newfoundland-fish-and-brewis": {
-  "none": true
+  "pid": "commons:FishAndBrewisWithScrunchions",
+  "by": "Keith Pomakis",
+  "link": "https://commons.wikimedia.org/wiki/File:FishAndBrewisWithScrunchions.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "ham-and-cheddar-egg-bread-bowls": {
   "none": true,
   "reviewed": "wrong dish"
  },
  "new-zealand-bacon-and-egg-pie": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Bacon&egg_pie",
+  "by": "Ottomachin",
+  "link": "https://commons.wikimedia.org/wiki/File:Bacon%26egg_pie.jpg",
+  "site": "commons",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "reviewed": "by eye"
  },
  "impossible-ham-and-cheese-pie": {
   "none": true,
@@ -9782,7 +10727,13 @@
   "reviewed": "by eye"
  },
  "pav-bhaji-mumbai-vegetable-mash-with-buttered-buns": {
-  "none": true
+  "pid": "commons:Bambayya_Pav_bhaji",
+  "by": "Rupali Banarase",
+  "link": "https://commons.wikimedia.org/wiki/File:Bambayya_Pav_bhaji.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "matar-paneer-with-basmati-rice": {
   "none": true
@@ -9800,7 +10751,13 @@
   "none": true
  },
  "tortang-talong-filipino-eggplant-omelette-with-rice": {
-  "none": true
+  "pid": "commons:EGGPLANT_TORTA",
+  "by": "whologwhy",
+  "link": "https://commons.wikimedia.org/wiki/File:EGGPLANT_TORTA.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "vegetable-maqluba-palestinian-upside-down-rice": {
   "none": true
@@ -9835,8 +10792,13 @@
   "tags": "korean-food, bibim-guksu, spicy-noodle, cold-noodle, noodle, gochujang, sesame, cucumber, kimchi, bowl, korean-cuisine, asian-food, chili-paste, seasoning, homemade, meal, lunch, closeup, savory, traditional"
  },
  "tomato-and-egg-stir-fry-xihongshi-chao-jidan": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:番茄炒蛋2",
+  "by": "三島堂",
+  "link": "https://commons.wikimedia.org/wiki/File:%E7%95%AA%E8%8C%84%E7%82%92%E8%9B%8B2.PNG",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "oyakodon-japanese-chicken-and-egg-rice-bowl": {
   "pid": 72285,
@@ -9895,8 +10857,13 @@
   "reviewed": "wrong dish"
  },
  "peanut-butter-and-jelly-french-toast": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:ElvisSandwich",
+  "by": "AnticoMu90",
+  "link": "https://commons.wikimedia.org/wiki/File:ElvisSandwich.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "breakfast-egg-boats": {
   "none": true,
@@ -9924,7 +10891,13 @@
   "tags": "muffin, chocolate, chip, bakery, dessert, sweet, baked, snack, breakfast, homemade, golden, paper-cup, closeup, fresh, pastry, treat, sponge, food, cocoa, tea-time"
  },
  "ackee-and-saltfish-with-boiled-green-bananas": {
-  "none": true
+  "pid": "commons:Ackee_and_Saltfish",
+  "by": "gailf548",
+  "link": "https://commons.wikimedia.org/wiki/File:Ackee_and_Saltfish.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "jamaican-cornmeal-porridge": {
   "none": true
@@ -10019,7 +10992,13 @@
   "reviewed": "wrong dish"
  },
  "pate-chinois-quebec-beef-corn-and-potato-pie": {
-  "none": true
+  "pid": "commons:Paté_chinois",
+  "by": "Marie-Jean42",
+  "link": "https://commons.wikimedia.org/wiki/File:Pat%C3%A9_chinois.png",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "nova-scotia-hodge-podge": {
   "none": true
@@ -10032,7 +11011,13 @@
   "tags": "burger, veggie-burger, vegetarian, avocado, onion, cheese, sesame-bun, patty, lettuce, tomato, basil, sauce, ketchup, meal, fast-food, snack, grilled, gourmet, fresh, plate"
  },
  "ragout-de-boulettes-quebec-pork-meatball-stew": {
-  "none": true
+  "pid": "commons:Ragout",
+  "by": "Idéalités",
+  "link": "https://commons.wikimedia.org/wiki/File:Ragout.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "newfoundland-cod-au-gratin": {
   "none": true
@@ -10080,7 +11065,13 @@
   "none": true
  },
  "enfrijoladas": {
-  "none": true
+  "pid": "commons:Desayuno_Veracruzano",
+  "by": "SofiTrini",
+  "link": "https://commons.wikimedia.org/wiki/File:Desayuno_Veracruzano.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "spaghetti-pomodoro": {
   "none": true
@@ -10154,7 +11145,13 @@
   "reviewed": "by eye"
  },
  "bacalhau-a-bras-portuguese-salt-cod-with-eggs-and-potatoes": {
-  "none": true
+  "pid": "commons:Bacalhau_a_Bras",
+  "by": "Fpenteado at en.wikipedia",
+  "link": "https://commons.wikimedia.org/wiki/File:Bacalhau_a_Bras.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "one-pan-cod-with-chorizo-and-chickpeas": {
   "none": true
@@ -10169,14 +11166,31 @@
   "none": true
  },
  "moqueca-brazilian-coconut-fish-stew": {
-  "none": true
+  "pid": "commons:Moqueca",
+  "by": "BR",
+  "link": "https://commons.wikimedia.org/wiki/File:Moqueca.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "british-fish-pie": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Fish_Pie",
+  "by": "Atelier Joly",
+  "link": "https://commons.wikimedia.org/wiki/File:Fish_Pie.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "reviewed": "by eye"
  },
  "honey-walnut-shrimp": {
-  "none": true
+  "pid": "commons:Li_Wah_CNY-44_(6786597983)",
+  "by": "Edsel Little",
+  "link": "https://commons.wikimedia.org/wiki/File:Li_Wah_CNY-44_(6786597983).jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "maple-glazed-salmon": {
   "none": true
@@ -10225,7 +11239,13 @@
   "reviewed": "by eye"
  },
  "lu-rou-fan-taiwanese-braised-pork-rice": {
-  "none": true
+  "pid": "commons:04.28_總統陪同法國參議院副議長暨友臺小組主席李察訪團用餐",
+  "by": "總統府",
+  "link": "https://commons.wikimedia.org/wiki/File:04.28_%E7%B8%BD%E7%B5%B1%E9%99%AA%E5%90%8C%E6%B3%95%E5%9C%8B%E5%8F%83%E8%AD%B0%E9%99%A2%E5%89%AF%E8%AD%B0%E9%95%B7%E6%9A%A8%E5%8F%8B%E8%87%BA%E5%B0%8F%E7%B5%84%E4%B8%BB%E5%B8%AD%E6%9D%8E%E5%AF%9F%E8%A8%AA%E5%9C%98%E7%94%A8%E9%A4%90.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "chicken-nanban-japanese-fried-chicken-with-tartar-sauce": {
   "pid": "commons:Chicken nanban don by rhosoi in Cupertino, CA",
@@ -10247,7 +11267,13 @@
   "none": true
  },
  "chicken-inasal-filipino-grilled-chicken-with-rice": {
-  "none": true
+  "pid": "commons:Olympus_EP3_-_Mang_Inasal_Roasted_Chicken_(14456257212)",
+  "by": "michael reyes",
+  "link": "https://commons.wikimedia.org/wiki/File:Olympus_EP3_-_Mang_Inasal_Roasted_Chicken_(14456257212).jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "pork-giniling-filipino-ground-pork-with-potatoes": {
   "none": true
@@ -10271,10 +11297,22 @@
   "reviewed": "by eye"
  },
  "lomo-saltado-peruvian-beef-stir-fry": {
-  "none": true
+  "pid": "commons:Lomo_Saltado_-_Lima,_Peru_Miraflores_(Tiendecita_Blanca)",
+  "by": "Chasqui",
+  "link": "https://commons.wikimedia.org/wiki/File:Lomo_Saltado_-_Lima,_Peru_Miraflores_(Tiendecita_Blanca).jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "pastel-de-choclo-chilean-beef-and-corn-pie": {
-  "none": true
+  "pid": "commons:Pastel_de_choclo",
+  "by": "Paloma Baytelman",
+  "link": "https://commons.wikimedia.org/wiki/File:Pastel_de_choclo.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "kiymali-pide-turkish-beef-flatbread-boats": {
   "pid": "commons:Nazilli-kiymali-pide-20201023 143731",
@@ -10343,7 +11381,13 @@
   "none": true
  },
  "strapatsada-greek-scrambled-eggs-with-tomato-and-feta": {
-  "none": true
+  "pid": "commons:Strapatsada",
+  "by": "Saintfevrier",
+  "link": "https://commons.wikimedia.org/wiki/File:Strapatsada.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "tiganites-greek-pancakes-with-honey-and-walnuts": {
   "none": true
@@ -10364,7 +11408,13 @@
   "none": true
  },
  "baghrir-moroccan-thousand-hole-pancakes-with-honey-butter": {
-  "none": true
+  "pid": "commons:بغرير",
+  "by": "فاطمة الزهراء",
+  "link": "https://commons.wikimedia.org/wiki/File:%D8%A8%D8%BA%D8%B1%D9%8A%D8%B1.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "huevos-a-la-flamenca-spanish-baked-eggs-with-chorizo-and-peas": {
   "none": true
@@ -10399,7 +11449,13 @@
   "reviewed": "wrong dish"
  },
  "ogura-toast-japanese-red-bean-butter-toast": {
-  "none": true
+  "pid": "commons:モーニング名古屋セットの小倉トースト_(8923375578)",
+  "by": "akira yamada",
+  "link": "https://commons.wikimedia.org/wiki/File:%E3%83%A2%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E5%90%8D%E5%8F%A4%E5%B1%8B%E3%82%BB%E3%83%83%E3%83%88%E3%81%AE%E5%B0%8F%E5%80%89%E3%83%88%E3%83%BC%E3%82%B9%E3%83%88_(8923375578).jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "bacon-egg-and-gruyere-puff-pastry-tarts": {
   "pid": 5315723,
@@ -10539,7 +11595,13 @@
   "tags": "idli, sambar, chutney, breakfast, south-indian, indian-food, steamed, rice-cake, savory, vegetarian, curry-leaf, mustard-seed, lentil, spicy, plate, bowl, traditional, meal, cuisine, food"
  },
  "puri-bhaji-puffed-fried-bread-with-potato-curry": {
-  "none": true
+  "pid": "commons:Puri_Bhajji_in_Mumbai_Restaurant",
+  "by": "Ask27",
+  "link": "https://commons.wikimedia.org/wiki/File:Puri_Bhajji_in_Mumbai_Restaurant.JPG",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "egg-paratha-anda-paratha": {
   "none": true
@@ -10554,8 +11616,13 @@
   "none": true
  },
  "mohinga-burmese-fish-noodle-soup": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Mohnga",
+  "by": "Charles Haynes",
+  "link": "https://commons.wikimedia.org/wiki/File:Mohnga.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "cheung-fun-steamed-rice-noodle-rolls-with-dried-shrimp-and-scallions": {
   "none": true
@@ -10704,16 +11771,40 @@
   "none": true
  },
  "toum-lebanese-garlic-sauce": {
-  "none": true
+  "pid": "commons:Aioli_mit_Oliven",
+  "by": "Robert Kindermann aka RobertK. User RobertK on de.wikipedia",
+  "link": "https://commons.wikimedia.org/wiki/File:Aioli_mit_Oliven.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0 de",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+  "reviewed": "by eye"
  },
  "roasted-tomatillo-salsa-verde": {
-  "none": true
+  "pid": "commons:Salsa_verde",
+  "by": "stu_spivack",
+  "link": "https://commons.wikimedia.org/wiki/File:Salsa_verde.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "chicken-liver-pate": {
-  "none": true
+  "pid": "commons:Leverpostej_01",
+  "by": "RhinoMind",
+  "link": "https://commons.wikimedia.org/wiki/File:Leverpostej_01.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "bacon-jam": {
-  "none": true
+  "pid": "commons:Bacon_jam",
+  "by": "Navaro",
+  "link": "https://commons.wikimedia.org/wiki/File:Bacon_jam.JPG",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "hot-reuben-dip": {
   "none": true
@@ -10728,11 +11819,22 @@
   "none": true
  },
  "toasted-ravioli": {
-  "none": true
+  "pid": "commons:Toasted_Ravioli",
+  "by": "Timothy Boyd",
+  "link": "https://commons.wikimedia.org/wiki/File:Toasted_Ravioli.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "fried-green-tomatoes": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Fried_green_tomatoes",
+  "by": "ninjapoodles",
+  "link": "https://commons.wikimedia.org/wiki/File:Fried_green_tomatoes.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "corn-fritters": {
   "pid": 10370583,
@@ -10756,7 +11858,13 @@
   "tags": "coxinha, salted, party, food, chicken, meals, eat, goodies, coxinha, coxinha, coxinha, coxinha, coxinha"
  },
  "aloo-tikki-indian-potato-patties": {
-  "none": true
+  "pid": "commons:Aloo_Tikki_served_with_chutneys",
+  "by": "Raveesh Vyas",
+  "link": "https://commons.wikimedia.org/wiki/File:Aloo_Tikki_served_with_chutneys.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "crispy-polenta-fries": {
   "none": true
@@ -10870,18 +11978,35 @@
   "none": true
  },
  "skordalia-greek-garlic-potato-dip": {
-  "none": true
+  "pid": "commons:Μπακαλιάρος_-_Σκορδαλιά_(4463505646)",
+  "by": "Klearchos Kapoutsis",
+  "link": "https://commons.wikimedia.org/wiki/File:%CE%9C%CF%80%CE%B1%CE%BA%CE%B1%CE%BB%CE%B9%CE%AC%CF%81%CE%BF%CF%82_-_%CE%A3%CE%BA%CE%BF%CF%81%CE%B4%CE%B1%CE%BB%CE%B9%CE%AC_(4463505646).jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "tamarind-date-chutney-khajur-imli": {
   "none": true,
   "reviewed": "wrong dish"
  },
  "liptauer-paprika-cheese-spread": {
-  "none": true
+  "pid": "commons:Liptauer",
+  "by": "Unknown author",
+  "link": "https://commons.wikimedia.org/wiki/File:Liptauer.jpg",
+  "site": "commons",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "reviewed": "by eye"
  },
  "ajvar-roasted-pepper-and-eggplant-spread": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Ajvar1_bright",
+  "by": "Off-shell",
+  "link": "https://commons.wikimedia.org/wiki/File:Ajvar1_bright.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "korean-corn-cheese-dip": {
   "none": true,
@@ -10901,7 +12026,13 @@
   "reviewed": "wrong dish"
  },
  "southern-cheese-straws": {
-  "none": true
+  "pid": "commons:Cheese_straws_-_Skipton,_North_Yorkshire,_England_-_DSC01040",
+  "by": "Daderot",
+  "link": "https://commons.wikimedia.org/wiki/File:Cheese_straws_-_Skipton,_North_Yorkshire,_England_-_DSC01040.jpg",
+  "site": "commons",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "reviewed": "by eye"
  },
  "swedish-rye-crispbread-knackebrod": {
   "pid": 817562,
@@ -10933,7 +12064,13 @@
   "tags": "nacho, tortilla, chip, corn, snack, crispy, crunchy, salty, fried, seasoned, orange, closeup, texture, savory, junk-food, fast-food, appetizer, bagged, triangle, food"
  },
  "gebrannte-mandeln-german-candied-almonds": {
-  "none": true
+  "pid": "commons:Gebrannte_Mandeln",
+  "by": "User:Mattes",
+  "link": "https://commons.wikimedia.org/wiki/File:Gebrannte_Mandeln.JPG",
+  "site": "commons",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "reviewed": "by eye"
  },
  "baked-parsnip-chips": {
   "none": true,
@@ -10989,7 +12126,13 @@
   "reviewed": "wrong dish"
  },
  "papas-rellenas-peruvian-stuffed-potatoes": {
-  "none": true
+  "pid": "commons:Peru_PapasRellenas2",
+  "by": "Håkan Svensson.",
+  "link": "https://commons.wikimedia.org/wiki/File:Peru_PapasRellenas2.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "reviewed": "by eye"
  },
  "colombian-bunuelos-cheese-fritters": {
   "none": true
@@ -11013,7 +12156,13 @@
   "reviewed": "by eye"
  },
  "bacalaitos-puerto-rican-cod-fritters": {
-  "none": true
+  "pid": "commons:Bacalaíto_and_fried_pork",
+  "by": "stuart_spivack",
+  "link": "https://commons.wikimedia.org/wiki/File:Bacala%C3%ADto_and_fried_pork.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "ukoy-filipino-shrimp-fritters": {
   "none": true
@@ -11051,7 +12200,13 @@
   "none": true
  },
  "clam-dip": {
-  "none": true
+  "pid": "commons:Chunky_clam_dip_with_various_dipping_foods",
+  "by": "martine_michelle",
+  "link": "https://commons.wikimedia.org/wiki/File:Chunky_clam_dip_with_various_dipping_foods.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "chocolate-chip-cheese-ball": {
   "none": true,
@@ -11070,7 +12225,13 @@
   "reviewed": "wrong dish"
  },
  "green-tomato-chow-chow": {
-  "none": true
+  "pid": "commons:Chow_Chow",
+  "by": "Geoff",
+  "link": "https://commons.wikimedia.org/wiki/File:Chow_Chow.JPG",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "bacon-cheddar-ranch-dip": {
   "pid": 3265208,
@@ -11207,7 +12368,13 @@
   "reviewed": "wrong dish"
  },
  "gambas-al-ajillo-spanish-garlic-shrimp": {
-  "none": true
+  "pid": "commons:Gambas_al_ajillo",
+  "by": "Javier Lastras",
+  "link": "https://commons.wikimedia.org/wiki/File:Gambas_al_ajillo.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "pesto-puff-pastry-christmas-tree": {
   "none": true,
@@ -11254,7 +12421,13 @@
   "reviewed": "by eye"
  },
  "chili-crisp": {
-  "none": true
+  "pid": "commons:Chili_crisp_(cropped)",
+  "by": "Valereee",
+  "link": "https://commons.wikimedia.org/wiki/File:Chili_crisp_(cropped).jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "sambal-oelek-indonesian-chili-paste": {
   "none": true
@@ -11323,7 +12496,13 @@
   "none": true
  },
  "korokke-japanese-beef-and-potato-croquettes": {
-  "none": true
+  "pid": "commons:Potato_croquettes_001",
+  "by": "Ocdp",
+  "link": "https://commons.wikimedia.org/wiki/File:Potato_croquettes_001.jpg",
+  "site": "commons",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "reviewed": "by eye"
  },
  "savoury-granola": {
   "none": true
@@ -11333,8 +12512,13 @@
   "reviewed": "wrong dish"
  },
  "baked-banana-chips": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Chips_de_bananes_de_São_Tomé-et-Príncipe",
+  "by": "Ji-Elle",
+  "link": "https://commons.wikimedia.org/wiki/File:Chips_de_bananes_de_S%C3%A3o_Tom%C3%A9-et-Pr%C3%ADncipe.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "chickpea-cookie-dough-bites": {
   "none": true,
@@ -11366,7 +12550,13 @@
   "none": true
  },
  "green-goddess-dip": {
-  "none": true
+  "pid": "commons:Green_goddess_dressing",
+  "by": "Foodista",
+  "link": "https://commons.wikimedia.org/wiki/File:Green_goddess_dressing.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "lumpia-shanghai": {
   "pid": "commons:Lumpia Shanghai Meal (Taichung), Feb 2025",
@@ -11420,11 +12610,22 @@
   "none": true
  },
  "malaysian-curry-puffs": {
-  "none": true
+  "pid": "commons:Karipap_Daging",
+  "by": "Mdsheth1986",
+  "link": "https://commons.wikimedia.org/wiki/File:Karipap_Daging.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "puff-puff-nigerian-fried-dough-balls": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Nigerian-puff-puff-recipe_cropped",
+  "by": "Afrolems ; cropped by Off-shell",
+  "link": "https://commons.wikimedia.org/wiki/File:Nigerian-puff-puff-recipe_cropped.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "akara-nigerian-black-eyed-pea-fritters": {
   "pid": "commons:Beans Ball-Akara",
@@ -11436,13 +12637,31 @@
   "reviewed": "by eye"
  },
  "dabo-kolo-ethiopian-spiced-bread-bites": {
-  "none": true
+  "pid": "commons:ASC_Leiden_-_Dabo_kolo_-_\"Elsa_kolo_Yegbes_Kolo_Belewez\"_-_A_bowl_of_bread_chunks_with_packaging,_Leiden_2022",
+  "by": "Jongenelen, R.G.L.",
+  "link": "https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_Dabo_kolo_-_%22Elsa_kolo_Yegbes_Kolo_Belewez%22_-_A_bowl_of_bread_chunks_with_packaging,_Leiden_2022.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "salchipapas-peruvian-sausage-and-fries": {
-  "none": true
+  "pid": "commons:Lima_salchipapas",
+  "by": "Jorge G. Mori",
+  "link": "https://commons.wikimedia.org/wiki/File:Lima_salchipapas.jpg",
+  "site": "commons",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "reviewed": "by eye"
  },
  "zapiekanka-polish-baguette-pizza": {
-  "none": true
+  "pid": "commons:Polish_zapiekanka,_June_2021",
+  "by": "MichalPL",
+  "link": "https://commons.wikimedia.org/wiki/File:Polish_zapiekanka,_June_2021.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "pasteis-de-bacalhau-portuguese-salt-cod-fritters": {
   "none": true
@@ -11486,7 +12705,13 @@
   "reviewed": "by eye"
  },
  "suya-nigerian-peanut-spiced-beef-skewers": {
-  "none": true
+  "pid": "commons:SuyavarietiesTX",
+  "by": "WhisperToMe",
+  "link": "https://commons.wikimedia.org/wiki/File:SuyavarietiesTX.JPG",
+  "site": "commons",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "reviewed": "by eye"
  },
  "khachapuri-georgian-cheese-bread-boats": {
   "none": true
@@ -11518,7 +12743,13 @@
   "none": true
  },
  "vetkoek-south-african-fried-bread": {
-  "none": true
+  "pid": "commons:Vetkoek_with_mince-001",
+  "by": "NJR ZA",
+  "link": "https://commons.wikimedia.org/wiki/File:Vetkoek_with_mince-001.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "msemen-moroccan-flaky-square-flatbread": {
   "none": true
@@ -11538,8 +12769,13 @@
   "tags": "korean, food, pancake, kimchi, seafood, scallion, savory, crispy, fried, dipping-sauce, restaurant, plate, appetizer, dinner, cuisine, asian, golden, closeup, traditional, hot"
  },
  "sev-puri": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Sev_puri_with_sweet_curd",
+  "by": "Dheerajk88",
+  "link": "https://commons.wikimedia.org/wiki/File:Sev_puri_with_sweet_curd.JPG",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "bean-and-cheese-sopes": {
   "none": true,
@@ -11553,7 +12789,13 @@
   "tags": "padron, pepper, chili, fried, sauteed, green, appetizer, snack, spanish, tapa, cuisine, vegetable, food, bowl, closeup, oily, cooked, savory, homemade, traditional"
  },
  "saganaki-greek-fried-cheese": {
-  "none": true
+  "pid": "commons:Grekiska_koket_02",
+  "by": "Scouten",
+  "link": "https://commons.wikimedia.org/wiki/File:Grekiska_koket_02.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "keftedes-greek-meatballs": {
   "none": true
@@ -11595,10 +12837,22 @@
   "tags": "pirozhki, pastry, fried, baked-good, dough, homemade, traditional, russian, snack, breakfast, meal, plate, glass, milk, dairy, golden, rustic, closeup, food, still-life"
  },
  "sfiha-lebanese-open-faced-meat-pies": {
-  "none": true
+  "pid": "commons:Sfiha2",
+  "by": "Bazel",
+  "link": "https://commons.wikimedia.org/wiki/File:Sfiha2.jpg",
+  "site": "commons",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "reviewed": "by eye"
  },
  "chebureki-crimean-fried-meat-turnovers": {
-  "none": true
+  "pid": "commons:Ayran+Çibörek",
+  "by": "Eaeeae",
+  "link": "https://commons.wikimedia.org/wiki/File:Ayran%2B%C3%87ib%C3%B6rek.jpg",
+  "site": "commons",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+  "reviewed": "by eye"
  },
  "lebanese-pickled-turnips": {
   "pid": "commons:Lebanese-style Pickled Turnips",
@@ -11616,11 +12870,22 @@
   "none": true
  },
  "langos-hungarian-fried-flatbread": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Langos_Eger_Hungary",
+  "by": "sikeri",
+  "link": "https://commons.wikimedia.org/wiki/File:Langos_Eger_Hungary.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "pkhali-georgian-spinach-walnut-balls": {
-  "none": true
+  "pid": "commons:Pkhali,_Badrijani_and_Ajika",
+  "by": "salvagekat",
+  "link": "https://commons.wikimedia.org/wiki/File:Pkhali,_Badrijani_and_Ajika.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "slow-cooker-cheeseburger-dip": {
   "none": true
@@ -11685,7 +12950,13 @@
   "none": true
  },
  "medu-vada": {
-  "none": true
+  "pid": "commons:Medu_Vada",
+  "by": "Lubnakarim06",
+  "link": "https://commons.wikimedia.org/wiki/File:Medu_Vada.JPG",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "khaman-dhokla": {
   "pid": 3131582,
@@ -11711,10 +12982,22 @@
   "tags": "chinese cutlet, food, dish, vegetable, cutlet, sri lankan, cuisine, meal, delicious, plate, closeup, cutlet, cutlet, cutlet, cutlet, cutlet"
  },
  "popiah": {
-  "none": true
+  "pid": "commons:LunBhia",
+  "by": "Sjschen.",
+  "link": "https://commons.wikimedia.org/wiki/File:LunBhia.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "murukku": {
-  "none": true
+  "pid": "commons:A_Traditional_Tamil_Snack_Murukku",
+  "by": "Thamizhpparithi Maari",
+  "link": "https://commons.wikimedia.org/wiki/File:A_Traditional_Tamil_Snack_Murukku.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "chicken-momo-with-tomato-achar": {
   "none": true
@@ -11780,7 +13063,13 @@
   "reviewed": "wrong dish"
  },
  "mathri": {
-  "none": true
+  "pid": "commons:Mathri",
+  "by": "Randhir",
+  "link": "https://commons.wikimedia.org/wiki/File:Mathri.JPG",
+  "site": "commons",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "reviewed": "by eye"
  },
  "tamari-almonds": {
   "none": true
@@ -11833,7 +13122,13 @@
   "reviewed": "wrong dish"
  },
  "pandesal": {
-  "none": true
+  "pid": "commons:Pinoy_Pandesal",
+  "by": "Jessartcam",
+  "link": "https://commons.wikimedia.org/wiki/File:Pinoy_Pandesal.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "gamjajeon-korean-potato-pancakes": {
   "none": true
@@ -11978,7 +13273,13 @@
   "reviewed": "wrong dish"
  },
  "zanahorias-en-escabeche-mexican-pickled-carrots": {
-  "none": true
+  "pid": "commons:Daikon-carrot_pickles_(4743661333)",
+  "by": "jeffreyw",
+  "link": "https://commons.wikimedia.org/wiki/File:Daikon-carrot_pickles_(4743661333).jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "chili-corn-chip-pie": {
   "none": true
@@ -12090,10 +13391,22 @@
   "reviewed": "wrong dish"
  },
  "zaalouk-moroccan-eggplant-and-tomato-dip": {
-  "none": true
+  "pid": "commons:Zaalouk-01",
+  "by": "Tamorlan",
+  "link": "https://commons.wikimedia.org/wiki/File:Zaalouk-01.JPG",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "caponata-sicilian-eggplant-relish": {
-  "none": true
+  "pid": "commons:Caponata_(14049113982)",
+  "by": "Karen and Brad Emerson",
+  "link": "https://commons.wikimedia.org/wiki/File:Caponata_(14049113982).jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "russian-eggplant-caviar-baklazhannaya-ikra": {
   "none": true,
@@ -12151,10 +13464,22 @@
   "reviewed": "by eye"
  },
  "pupusas-salvadoran-stuffed-corn-cakes": {
-  "none": true
+  "pid": "commons:Pupusas_El_Salvador_Centro_America",
+  "by": "JMRAFFi",
+  "link": "https://commons.wikimedia.org/wiki/File:Pupusas_El_Salvador_Centro_America.JPG",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "vada-pav-mumbai-potato-fritter-buns": {
-  "none": true
+  "pid": "commons:Vada_Pav-Indian_street_food",
+  "by": "Rutvi Mistry",
+  "link": "https://commons.wikimedia.org/wiki/File:Vada_Pav-Indian_street_food.JPG",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "bread-pakora-indian-stuffed-bread-fritters": {
   "pid": "commons:Bread Pakora (Stuffed with Mashed-Spicy Potatoes)",
@@ -12202,7 +13527,13 @@
   "reviewed": "by eye"
  },
  "ebi-fry-japanese-fried-shrimp": {
-  "none": true
+  "pid": "commons:Birra_&_Blues_4",
+  "by": "nikonvscanon",
+  "link": "https://commons.wikimedia.org/wiki/File:Birra_%26_Blues_4.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "mirchi-bajji-stuffed-chili-fritters": {
   "pid": "commons:Mirchi Bajji in making from Andhra Pradesh, India 03",
@@ -12398,7 +13729,13 @@
   "reviewed": "wrong dish"
  },
  "batata-harra-lebanese-spicy-potatoes": {
-  "none": true
+  "pid": "commons:Batata_harra",
+  "by": "secretlondon123",
+  "link": "https://commons.wikimedia.org/wiki/File:Batata_harra.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "tiropitakia-greek-cheese-triangles": {
   "none": true
@@ -12407,7 +13744,13 @@
   "none": true
  },
  "domatokeftedes-greek-tomato-fritters": {
-  "none": true
+  "pid": "commons:Tomato_fritters_of_Santorini_(Tomatokeftedes)",
+  "by": "Sam Holt",
+  "link": "https://commons.wikimedia.org/wiki/File:Tomato_fritters_of_Santorini_(Tomatokeftedes).jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "kuku-sabzi-persian-herb-frittata-squares": {
   "pid": "commons:Kuku Sabzi (Iranian food)",
@@ -12419,10 +13762,22 @@
   "reviewed": "by eye"
  },
  "makanek-lebanese-mini-sausages": {
-  "none": true
+  "pid": "commons:Makanek",
+  "by": "Bapak Alex",
+  "link": "https://commons.wikimedia.org/wiki/File:Makanek.jpg",
+  "site": "commons",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+  "reviewed": "by eye"
  },
  "arnabeet-mekle-lebanese-fried-cauliflower-with-tahini": {
-  "none": true
+  "pid": "commons:Israeli_fried_cauliflower",
+  "by": "Yallayallaletsgo",
+  "link": "https://commons.wikimedia.org/wiki/File:Israeli_fried_cauliflower.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "har-gow-crystal-shrimp-dumplings": {
   "pid": "commons:HK dim sum food - streamed 蝦餃 Har gow prawn dumping white flour Feb-2014 MCK",
@@ -12444,7 +13799,13 @@
   "none": true
  },
  "char-siu-bao-steamed-bbq-pork-buns": {
-  "none": true
+  "pid": "commons:Char_siu_bao",
+  "by": "Takeaway",
+  "link": "https://commons.wikimedia.org/wiki/File:Char_siu_bao.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "chinese-chive-pockets-jiu-cai-he-zi": {
   "none": true
@@ -12511,7 +13872,13 @@
   "reviewed": "wrong dish"
  },
  "bagna-cauda": {
-  "none": true
+  "pid": "commons:Bagna_Cauda_a_la_Champaquí_019",
+  "by": "Fernando Lopez Anido",
+  "link": "https://commons.wikimedia.org/wiki/File:Bagna_Cauda_a_la_Champaqu%C3%AD_019.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "peanut-butter-yogurt-dip": {
   "none": true,
@@ -12553,7 +13920,13 @@
   "none": true
  },
  "carimanolas-panamanian-beef-stuffed-yuca-fritters": {
-  "none": true
+  "pid": "commons:Barranquilla_-_Carimañolas",
+  "by": "Jdvillalobos",
+  "link": "https://commons.wikimedia.org/wiki/File:Barranquilla_-_Carima%C3%B1olas.jpg",
+  "site": "commons",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+  "reviewed": "by eye"
  },
  "maduros-cuban-fried-sweet-plantains": {
   "none": true
@@ -12574,7 +13947,13 @@
   "reviewed": "by eye"
  },
  "aborrajados-colombian-cheese-stuffed-plantain-fritters": {
-  "none": true
+  "pid": "commons:Aborrajados_de_plátano_maduro",
+  "by": "Ethnobotanical Historian",
+  "link": "https://commons.wikimedia.org/wiki/File:Aborrajados_de_pl%C3%A1tano_maduro.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "sausage-stuffed-mushrooms": {
   "pid": "commons:Sausage-stuffed mushrooms",
@@ -12617,10 +13996,22 @@
   "reviewed": "by eye"
  },
  "bialys-onion-and-poppy-seed-rolls": {
-  "none": true
+  "pid": "commons:KOSSAR_BIALY-18",
+  "by": "EGiniger1",
+  "link": "https://commons.wikimedia.org/wiki/File:KOSSAR_BIALY-18.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "karelian-pasties-karjalanpiirakka": {
-  "none": true
+  "pid": "commons:Karjalanpiirakka-20060227",
+  "by": "Jarno Elonen",
+  "link": "https://commons.wikimedia.org/wiki/File:Karjalanpiirakka-20060227.jpg",
+  "site": "commons",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "reviewed": "by eye"
  },
  "flammkuchen-squares-alsatian-onion-and-bacon-tart": {
   "none": true
@@ -12639,14 +14030,25 @@
   "reviewed": "wrong dish"
  },
  "lobiani-georgian-bean-stuffed-bread": {
-  "none": true
+  "pid": "commons:Lobiani,_Restaurant_Aragvi",
+  "by": "Sandra C",
+  "link": "https://commons.wikimedia.org/wiki/File:Lobiani,_Restaurant_Aragvi.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "olive-fougasse-provencal-olive-flatbread": {
   "none": true
  },
  "pan-de-jamon-venezuelan-ham-bread": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Pan_de_jamon,_Venezuelan_food",
+  "by": "Wilfredo Rodríguez",
+  "link": "https://commons.wikimedia.org/wiki/File:Pan_de_jamon,_Venezuelan_food.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "moong-dal-kachori": {
   "pid": "commons:Filling Moong dal ki kachori",
@@ -12665,7 +14067,13 @@
   "tags": "vada, dahi bhlle, sambar vada, food, dish, india, indian cusine, fried, vada, vada, vada, vada, vada"
  },
  "khandvi-gujarati-gram-flour-rolls": {
-  "none": true
+  "pid": "commons:Khandvi_(10497367994)",
+  "by": "Devika",
+  "link": "https://commons.wikimedia.org/wiki/File:Khandvi_(10497367994).jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "kelewele-ghanaian-spiced-fried-plantain": {
   "none": true
@@ -12674,16 +14082,34 @@
   "none": true
  },
  "kuli-kuli-nigerian-peanut-crisps": {
-  "none": true
+  "pid": "commons:Kulikuli",
+  "by": "Kwameghana",
+  "link": "https://commons.wikimedia.org/wiki/File:Kulikuli.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "masala-vada-south-indian-chana-dal-fritters": {
   "none": true
  },
  "dabeli-kutchi-potato-pav-buns": {
-  "none": true
+  "pid": "commons:Daabeli",
+  "by": "Kanikatwl",
+  "link": "https://commons.wikimedia.org/wiki/File:Daabeli.JPG",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "welsh-rarebit-toasts": {
-  "none": true
+  "pid": "commons:Welsh_rarebit",
+  "by": "Worm That Turned",
+  "link": "https://commons.wikimedia.org/wiki/File:Welsh_rarebit.JPG",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "gilda-pintxos-olive-anchovy-and-pepper-skewers": {
   "pid": "commons:Die Gilda bei La Bella Easo – der baskische Pintxo-Klassiker mit Sardelle, Olive und eingelegter",
@@ -12719,7 +14145,13 @@
   "tags": "raclette, cheese, ham, potato, mushroom, pickle, grill, melted, dinner, meal, table, plate, slice, savory, cured-ham, gourmet, comfort-food, swiss, kitchen, indoor"
  },
  "lefse-norwegian-potato-flatbread": {
-  "none": true
+  "pid": "commons:Lefse_on_a_griddle",
+  "by": "Lance Fisher",
+  "link": "https://commons.wikimedia.org/wiki/File:Lefse_on_a_griddle.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "glamorgan-sausages-welsh-cheese-and-leek-bites": {
   "none": true
@@ -12762,7 +14194,13 @@
   "tags": "salt and pepper squid, spicy, fried squid, chinese food, fast food, fried squid, fried squid, fried squid, fried squid, fried squid"
  },
  "clams-casino": {
-  "none": true
+  "pid": "commons:Clams_casino",
+  "by": "Photo by SheriW",
+  "link": "https://commons.wikimedia.org/wiki/File:Clams_casino.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "crab-stuffed-mushrooms": {
   "pid": 6826641,
@@ -12788,7 +14226,13 @@
   "none": true
  },
  "oysters-rockefeller": {
-  "none": true
+  "pid": "commons:Oysters_Rockefeller_at_Galatoires",
+  "by": "David Veksler",
+  "link": "https://commons.wikimedia.org/wiki/File:Oysters_Rockefeller_at_Galatoires.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "haydari-turkish-thick-yogurt-dip": {
   "pid": 812649,
@@ -12804,16 +14248,34 @@
   "none": true
  },
  "uzbek-samsa-flaky-baked-meat-pastries": {
-  "none": true
+  "pid": "commons:Albanian_Meat_Pie_-_Mish_me_Byrek",
+  "by": "Myalbanianfood",
+  "link": "https://commons.wikimedia.org/wiki/File:Albanian_Meat_Pie_-_Mish_me_Byrek.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "arayes-lebanese-meat-stuffed-pita": {
   "none": true
  },
  "mercimek-koftesi-turkish-red-lentil-kofte": {
-  "none": true
+  "pid": "commons:Mercimekkoftesi",
+  "by": "Ahzaryamed",
+  "link": "https://commons.wikimedia.org/wiki/File:Mercimekkoftesi.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "bolani-afghan-potato-stuffed-flatbread": {
-  "none": true
+  "pid": "commons:Bolani",
+  "by": "Tunshi",
+  "link": "https://commons.wikimedia.org/wiki/File:Bolani.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "baursak-kazakh-fried-dough-puffs": {
   "pid": "commons:Kazakh culture Baursak",
@@ -12849,8 +14311,13 @@
   "reviewed": "by eye"
  },
  "youtiao-chinese-fried-dough-sticks": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Youtiao",
+  "by": "Popo le Chien",
+  "link": "https://commons.wikimedia.org/wiki/File:Youtiao.jpg",
+  "site": "commons",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "reviewed": "by eye"
  },
  "daigaku-imo-japanese-candied-sweet-potato": {
   "none": true
@@ -12877,7 +14344,13 @@
   "none": true
  },
  "hiyayakko-japanese-chilled-tofu": {
-  "none": true
+  "pid": "commons:Hiyayakko_with_bonito_flakes_and_welsh_onion_2",
+  "by": "Dllu",
+  "link": "https://commons.wikimedia.org/wiki/File:Hiyayakko_with_bonito_flakes_and_welsh_onion_2.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "dubu-buchim-korean-pan-fried-tofu": {
   "none": true
@@ -12933,10 +14406,22 @@
   "none": true
  },
  "suppli-roman-fried-rice-balls": {
-  "none": true
+  "pid": "commons:Supplì",
+  "by": "FrederikBianko",
+  "link": "https://commons.wikimedia.org/wiki/File:Suppl%C3%AC.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "farinata-ligurian-chickpea-flatbread": {
-  "none": true
+  "pid": "commons:Farinata_di_ceci_01",
+  "by": "Alessio Sbarbaro User_talk:Yoggysot",
+  "link": "https://commons.wikimedia.org/wiki/File:Farinata_di_ceci_01.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "salmon-rillettes": {
   "none": true
@@ -12972,7 +14457,13 @@
   "reviewed": "by eye"
  },
  "salsa-macha": {
-  "none": true
+  "pid": "commons:Salsa_macha",
+  "by": "BurseraLinanoe",
+  "link": "https://commons.wikimedia.org/wiki/File:Salsa_macha.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "acuka-turkish-walnut-and-red-pepper-dip": {
   "pid": "commons:Acuka",
@@ -13029,16 +14520,34 @@
   "none": true
  },
  "papas-a-la-huancaina-peruvian-potatoes-in-spicy-cheese-sauce": {
-  "none": true
+  "pid": "commons:Papa_a_la_huancaina",
+  "by": "Feralbt",
+  "link": "https://commons.wikimedia.org/wiki/File:Papa_a_la_huancaina.jpg",
+  "site": "commons",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+  "reviewed": "by eye"
  },
  "causa-rellena-squares-peruvian-layered-potato-and-chicken": {
   "none": true
  },
  "saltenas-bolivian-style-baked-chicken-hand-pies": {
-  "none": true
+  "pid": "commons:Salteñas_de_Bolivia",
+  "by": "EEJCC",
+  "link": "https://commons.wikimedia.org/wiki/File:Salte%C3%B1as_de_Bolivia.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "bammy-jamaican-cassava-flatbread": {
-  "none": true
+  "pid": "commons:Bammies",
+  "by": "Jongleur100",
+  "link": "https://commons.wikimedia.org/wiki/File:Bammies.jpg",
+  "site": "commons",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "reviewed": "by eye"
  },
  "dadinhos-de-tapioca-brazilian-crispy-cheese-tapioca-cubes": {
   "none": true
@@ -13099,8 +14608,13 @@
   "none": true
  },
  "chicken-seekh-kebabs-spiced-indian-chicken-skewers": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Pakistani_Food_Beef_Kabobs",
+  "by": "Jess Lander",
+  "link": "https://commons.wikimedia.org/wiki/File:Pakistani_Food_Beef_Kabobs.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "filipino-pork-bbq-skewers": {
   "pid": 3196409,
@@ -13124,7 +14638,13 @@
   "tags": "barbecue, kebab, skewer, meat, beef, grill, charcoal, flame, fire, roasted, grilled, smoke, heat, cooking, outdoor, picnic, cookout, protein, savory, closeup"
  },
  "gai-tod-wings-thai-fried-chicken-wings": {
-  "none": true
+  "pid": "commons:Fried-Chicken-Set",
+  "by": "Evan-Amos",
+  "link": "https://commons.wikimedia.org/wiki/File:Fried-Chicken-Set.jpg",
+  "site": "commons",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "reviewed": "by eye"
  },
  "churro-popcorn": {
   "none": true
@@ -13167,7 +14687,13 @@
   "tags": "snack, chip, vegetable, root, taro, carrot, sweet-potato, cassava, fried, crispy, assorted, platter, plate, closeup, homemade, appetizer, food, orange, yellow, purple"
  },
  "mucver-turkish-zucchini-fritters": {
-  "none": true
+  "pid": "commons:Zucchini_Fritters_-_Lunch_at_Yanyali_Fehmi_Lokantasi_(6421047753)",
+  "by": "William Neuheisel",
+  "link": "https://commons.wikimedia.org/wiki/File:Zucchini_Fritters_-_Lunch_at_Yanyali_Fehmi_Lokantasi_(6421047753).jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "palak-pakora-indian-spinach-fritters": {
   "pid": "commons:Palak Pakora",
@@ -13198,7 +14724,13 @@
   "none": true
  },
  "banitsa-bulgarian-cheese-pie-coil": {
-  "none": true
+  "pid": "commons:Вкусна_домашна_баница",
+  "by": "Sheku80",
+  "link": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BA%D1%83%D1%81%D0%BD%D0%B0_%D0%B4%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B0_%D0%B1%D0%B0%D0%BD%D0%B8%D1%86%D0%B0.JPG",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "belyashi-russian-fried-meat-pies": {
   "none": true
@@ -13230,7 +14762,13 @@
   "none": true
  },
  "peinirli-greek-cheese-boats": {
-  "none": true
+  "pid": "commons:Pide_(meal)",
+  "by": "E4024",
+  "link": "https://commons.wikimedia.org/wiki/File:Pide_(meal).jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "korean-cream-cheese-garlic-bread": {
   "pid": "commons:Korean cream cheese garlic bread",
@@ -13306,7 +14844,13 @@
   "none": true
  },
  "ragda-pattice-potato-patties-with-white-pea-curry": {
-  "none": true
+  "pid": "commons:Delicious_Ragda_Patties_.HEIC",
+  "by": "Maskaravivek",
+  "link": "https://commons.wikimedia.org/wiki/File:Delicious_Ragda_Patties_.HEIC.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "chicken-kathi-roll-bites": {
   "none": true,
@@ -13418,7 +14962,13 @@
   "none": true
  },
  "harcha-moroccan-semolina-griddle-rounds": {
-  "none": true
+  "pid": "commons:Ary-7ercha",
+  "by": "Lucyin",
+  "link": "https://commons.wikimedia.org/wiki/File:Ary-7ercha.JPG",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "cypriot-halloumi-bread": {
   "none": true,
@@ -13431,7 +14981,13 @@
   "none": true
  },
  "hawawshi-egyptian-spiced-beef-stuffed-pita": {
-  "none": true
+  "pid": "commons:Egyptian_meatloaf",
+  "by": "Mkevy",
+  "link": "https://commons.wikimedia.org/wiki/File:Egyptian_meatloaf.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "za-atar-crackers": {
   "none": true
@@ -13468,10 +15024,22 @@
   "none": true
  },
  "dan-bing-taiwanese-egg-crepe-rolls": {
-  "none": true
+  "pid": "commons:CookbookEggrollTongs",
+  "by": "Unknown author",
+  "link": "https://commons.wikimedia.org/wiki/File:CookbookEggrollTongs.jpg",
+  "site": "commons",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "reviewed": "by eye"
  },
  "kakiage-japanese-mixed-vegetable-tempura-fritters": {
-  "none": true
+  "pid": "commons:Kakiage_tendon_by_chidorian",
+  "by": "chidorian",
+  "link": "https://commons.wikimedia.org/wiki/File:Kakiage_tendon_by_chidorian.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "chicken-enchilada-dip": {
   "none": true,
@@ -13550,7 +15118,13 @@
   "none": true
  },
  "sikil-pak-mayan-pumpkin-seed-dip": {
-  "none": true
+  "pid": "commons:Sikil_pak",
+  "by": "Edsel Little",
+  "link": "https://commons.wikimedia.org/wiki/File:Sikil_pak.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "green-pea-and-mint-dip": {
   "none": true,
@@ -13583,13 +15157,25 @@
   "none": true
  },
  "sfincione-squares-sicilian-focaccia-pizza": {
-  "none": true
+  "pid": "commons:Sfincione_palermitano",
+  "by": "Rino Porrovecchio",
+  "link": "https://commons.wikimedia.org/wiki/File:Sfincione_palermitano.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "focaccia-barese-bari-tomato-and-olive-focaccia": {
   "none": true
  },
  "kalitsounia-cretan-cheese-pies": {
-  "none": true
+  "pid": "commons:Restaurant_Erotokritos_(Almyrida)_-_beignets",
+  "by": "Benoît Prieur",
+  "link": "https://commons.wikimedia.org/wiki/File:Restaurant_Erotokritos_(Almyrida)_-_beignets.jpg",
+  "site": "commons",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "reviewed": "by eye"
  },
  "tarte-flambee-bites-alsatian-bacon-and-onion-flatbread": {
   "none": true,
@@ -13607,7 +15193,13 @@
   "none": true
  },
  "queso-frito-colombian-fried-cheese": {
-  "none": true
+  "pid": "commons:Queso_frito",
+  "by": "franzconde",
+  "link": "https://commons.wikimedia.org/wiki/File:Queso_frito.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "air-fryer-parmesan-asparagus-fries": {
   "none": true,
@@ -13903,7 +15495,13 @@
   "tags": "food, dish, meat, sausage, glazed, appetizer, banquet, catering, restaurant, plate, garnish, parsley, salad, asian, cuisine, savory, dining, menu, closeup, red"
  },
  "peanut-butter-blossoms": {
-  "none": true
+  "pid": "commons:2022-01-01_00_57_47_A_Hershey_Kiss_cookies_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia",
+  "by": "Famartin",
+  "link": "https://commons.wikimedia.org/wiki/File:2022-01-01_00_57_47_A_Hershey_Kiss_cookies_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "crispy-gingersnaps": {
   "none": true
@@ -13959,10 +15557,22 @@
   "tags": "cakes, lemon, food, fresh, meal, yummy, lavender, yellow, brown"
  },
  "caramel-pecan-sticky-buns": {
-  "none": true
+  "pid": "commons:Sticky_Bun_and_Nuts_Loaf_2300px",
+  "by": "Photo by and2006 Derek Ramsey",
+  "link": "https://commons.wikimedia.org/wiki/File:Sticky_Bun_and_Nuts_Loaf_2300px.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.5",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "reviewed": "by eye"
  },
  "buttermilk-pie": {
-  "none": true
+  "pid": "commons:Buttermilk_Pie_with_Pecan_Brittle_at_Dyron's_Lowcountry",
+  "by": "Ralph Daily",
+  "link": "https://commons.wikimedia.org/wiki/File:Buttermilk_Pie_with_Pecan_Brittle_at_Dyron%27s_Lowcountry.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "apple-brown-betty": {
   "pid": "commons:Brown Betty serving",
@@ -13974,8 +15584,13 @@
   "reviewed": "by eye"
  },
  "cookies-and-cream-ice-cream-no-churn": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Cookies_and_cream",
+  "by": "BrokenSphere",
+  "link": "https://commons.wikimedia.org/wiki/File:Cookies_and_cream.JPG",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "reviewed": "by eye"
  },
  "peanut-butter-fudge": {
   "pid": "commons:Vegan Peanut Butter Maple Fudge",
@@ -14067,7 +15682,13 @@
   "none": true
  },
  "shoofly-pie": {
-  "none": true
+  "pid": "commons:Wet-bottom_Shoofly_Pie",
+  "by": "Syounan Taji",
+  "link": "https://commons.wikimedia.org/wiki/File:Wet-bottom_Shoofly_Pie.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "no-bake-peanut-butter-pie": {
   "none": true,
@@ -14139,7 +15760,13 @@
   "reviewed": "by eye"
  },
  "malva-pudding": {
-  "none": true
+  "pid": "commons:Malva_Pudding",
+  "by": "Jon Mountjoy",
+  "link": "https://commons.wikimedia.org/wiki/File:Malva_Pudding.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "indian-pudding": {
   "none": true
@@ -14171,7 +15798,13 @@
   "none": true
  },
  "gooey-butter-bars": {
-  "none": true
+  "pid": "commons:Gooey_Butter_Cake_Photo",
+  "by": "Topher0128",
+  "link": "https://commons.wikimedia.org/wiki/File:Gooey_Butter_Cake_Photo.jpg",
+  "site": "commons",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "reviewed": "by eye"
  },
  "mars-bar-squares": {
   "none": true,
@@ -14197,7 +15830,13 @@
   "reviewed": "by eye"
  },
  "peach-melba": {
-  "none": true
+  "pid": "commons:Peach_Melba",
+  "by": "Robbie Sproule",
+  "link": "https://commons.wikimedia.org/wiki/File:Peach_Melba.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "apple-pandowdy": {
   "none": true
@@ -14206,8 +15845,13 @@
   "none": true
  },
  "old-fashioned-sour-cream-doughnuts": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Old_fashioned_doughnuts",
+  "by": "Arnold Gatilao",
+  "link": "https://commons.wikimedia.org/wiki/File:Old_fashioned_doughnuts.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "eccles-cakes": {
   "none": true
@@ -14232,8 +15876,13 @@
   "reviewed": "by eye"
  },
  "hot-milk-cake": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Hot_milk_cake01",
+  "by": "EAT&amp;ART TARO",
+  "link": "https://commons.wikimedia.org/wiki/File:Hot_milk_cake01.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "strawberry-cupcakes": {
   "pid": 1205153,
@@ -14243,7 +15892,13 @@
   "tags": "cupcake, chocolate, strawberry, dessert, sweet, icing, frosting, baked, pastry, cocoa, topping, paper-cup, homemade, gourmet, snack, confectionery, brown, red, closeup, food"
  },
  "banoffee-pie": {
-  "none": true
+  "pid": "commons:Banoffeepie",
+  "by": "Glen MacLarty",
+  "link": "https://commons.wikimedia.org/wiki/File:Banoffeepie.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "fresh-strawberry-pie": {
   "pid": 1015040,
@@ -14253,7 +15908,13 @@
   "tags": "strawberry, tart, pie, dessert, pastry, fruit, baked, homemade, sweet, red, glaze, crust, cream, filling, fresh, bakery, round, top-view, tablecloth, food"
  },
  "treacle-tart": {
-  "none": true
+  "pid": "commons:Mary_Berry_treacle_tart_(8131434026)",
+  "by": "Tony Hall",
+  "link": "https://commons.wikimedia.org/wiki/File:Mary_Berry_treacle_tart_(8131434026).jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "linzer-torte": {
   "pid": "commons:Linzer Torte serving",
@@ -14269,7 +15930,13 @@
   "reviewed": "wrong dish"
  },
  "coconut-ice": {
-  "none": true
+  "pid": "commons:Coconut_ice",
+  "by": "Peter",
+  "link": "https://commons.wikimedia.org/wiki/File:Coconut_ice.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "saltwater-taffy": {
   "none": true
@@ -14429,7 +16096,13 @@
   "tags": "fika, kladdkaka, cake, chocolate, dessert, coffee, cup, whipped-cream, slice, pastry, cafe, swedish, powdered-sugar, plate, fork, table, snack, sweet, beverage, indoor"
  },
  "chess-pie": {
-  "none": true
+  "pid": "commons:Buttermilk_Chess_Pie,_August_2009",
+  "by": "Kimberly Vardeman",
+  "link": "https://commons.wikimedia.org/wiki/File:Buttermilk_Chess_Pie,_August_2009.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "sour-cream-raisin-pie": {
   "none": true,
@@ -14475,7 +16148,13 @@
   "reviewed": "by eye"
  },
  "butterscotch-pie": {
-  "none": true
+  "pid": "commons:Butterscotch_pie",
+  "by": "Steve Rainwater",
+  "link": "https://commons.wikimedia.org/wiki/File:Butterscotch_pie.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "strawberry-pretzel-salad": {
   "none": true,
@@ -14489,10 +16168,22 @@
   "tags": "plums, crumble cake, pastry, streuselkuchen, food, sweet, pie, cake, fruit cake, plum cake, sweet dish, fruits, baked, baked goods, fruity, delicious, tasty, closeup, pie, pie, cake, cake, cake, cake, cake"
  },
  "mango-float": {
-  "none": true
+  "pid": "commons:Mango_float_(Crema_de_Mangga)_-_Philippines",
+  "by": "Obsidian Soul",
+  "link": "https://commons.wikimedia.org/wiki/File:Mango_float_(Crema_de_Mangga)_-_Philippines.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "cranachan": {
-  "none": true
+  "pid": "commons:Cranachan_(4332953688)",
+  "by": "Saskia van de Nieuwenhof",
+  "link": "https://commons.wikimedia.org/wiki/File:Cranachan_(4332953688).jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "blackberry-cobbler": {
   "none": true
@@ -14525,7 +16216,13 @@
   "tags": "croissant, pastry, breakfast, baked, bakery, butter, flaky, golden, fresh, food, bread, isolated, white-background, closeup, crust, french, viennoiserie, snack, crescent, plain"
  },
  "almond-bear-claws": {
-  "none": true
+  "pid": "commons:Bear_claw_pastry",
+  "by": "Glane23",
+  "link": "https://commons.wikimedia.org/wiki/File:Bear_claw_pastry.JPG",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "loukoumades-greek-honey-doughnuts": {
   "pid": 2680252,
@@ -14535,7 +16232,13 @@
   "tags": "loukoumade, loukoumades, doughnut, donut, fried-dough, dessert, pastry, sweet, syrup, honey, golden, brown, greek, traditional, snack, tray, closeup, food, confection, glazed"
  },
  "paris-brest": {
-  "none": true
+  "pid": "commons:Paris-Brest_IMG_0875",
+  "by": "Deror_avi",
+  "link": "https://commons.wikimedia.org/wiki/File:Paris-Brest_IMG_0875.JPG",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "orange-morning-buns": {
   "none": true,
@@ -14546,7 +16249,13 @@
   "reviewed": "wrong dish"
  },
  "mandazi-east-african-doughnuts": {
-  "none": true
+  "pid": "commons:Bowl_of_mandazi",
+  "by": "The original uploader was ChildofMidnight at English Wikipedia.",
+  "link": "https://commons.wikimedia.org/wiki/File:Bowl_of_mandazi.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "jalebi": {
   "pid": 818316,
@@ -14608,7 +16317,13 @@
   "none": true
  },
  "kaju-katli": {
-  "none": true
+  "pid": "commons:Kaju_katli_sweet",
+  "by": "najeeb shaik",
+  "link": "https://commons.wikimedia.org/wiki/File:Kaju_katli_sweet.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "pasteli-greek-sesame-honey-bars": {
   "pid": "commons:Kefalonian pasteli",
@@ -14620,7 +16335,13 @@
   "reviewed": "by eye"
  },
  "chocolate-salami": {
-  "none": true
+  "pid": "commons:Salame_de_chocolate_-_Chocolat_Salami",
+  "by": "jppaguilar",
+  "link": "https://commons.wikimedia.org/wiki/File:Salame_de_chocolate_-_Chocolat_Salami.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "peach-slump": {
   "none": true
@@ -14649,7 +16370,13 @@
   "tags": "concha, pan-dulce, sweet-bread, mexican-bread, pastry, bakery, baked, homemade, artisan, traditional, dessert, breakfast, snack, crust, sugar, brown, plate, closeup, food, bread"
  },
  "semlor-swedish-cream-buns": {
-  "none": true
+  "pid": "commons:Cream_bread_2",
+  "by": "최손",
+  "link": "https://commons.wikimedia.org/wiki/File:Cream_bread_2.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0 kr",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0/kr/deed.en",
+  "reviewed": "by eye"
  },
  "lussekatter-swedish-saffron-buns": {
   "pid": "commons:Lussekatter med parlsocker",
@@ -14661,7 +16388,13 @@
   "reviewed": "by eye"
  },
  "chrusciki-polish-angel-wings": {
-  "none": true
+  "pid": "commons:Faworki_(close-up)",
+  "by": "Marcin Floryan",
+  "link": "https://commons.wikimedia.org/wiki/File:Faworki_(close-up).jpg",
+  "site": "commons",
+  "licence": "CC BY 2.5",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.5",
+  "reviewed": "by eye"
  },
  "oliebollen-dutch-doughnuts": {
   "pid": 7013230,
@@ -14671,7 +16404,13 @@
   "tags": "oliebollen, dutch doughnuts, food, dutch beignet, dish, meal, cuisine, delicious, tasty, traditional, new year, party, currants, closeup, oliebollen, oliebollen, oliebollen, oliebollen, oliebollen"
  },
  "cream-horns": {
-  "none": true
+  "pid": "commons:Cream_horns_(15466292759)",
+  "by": "jeffreyw",
+  "link": "https://commons.wikimedia.org/wiki/File:Cream_horns_(15466292759).jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "portuguese-sweet-bread-massa-sovada": {
   "pid": 6166505,
@@ -14693,7 +16432,13 @@
   "reviewed": "by eye"
  },
  "fifteens": {
-  "none": true
+  "pid": "commons:Fifteens_pic_1",
+  "by": "Keithawilliamson",
+  "link": "https://commons.wikimedia.org/wiki/File:Fifteens_pic_1.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "peanut-butter-swirl-brownies": {
   "none": true
@@ -14719,13 +16464,25 @@
   "reviewed": "wrong dish"
  },
  "wacky-cake-depression-cake": {
-  "none": true
+  "pid": "commons:Depression_Cake",
+  "by": "Lee Khatchadourian-Reese",
+  "link": "https://commons.wikimedia.org/wiki/File:Depression_Cake.JPG",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "lazy-daisy-oatmeal-cake": {
   "none": true
  },
  "tarta-de-santiago-spanish-almond-cake": {
-  "none": true
+  "pid": "commons:Tarta_de_Santiago-2010",
+  "by": "Manel Zaera",
+  "link": "https://commons.wikimedia.org/wiki/File:Tarta_de_Santiago-2010.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "torta-caprese-chocolate-almond-cake": {
   "pid": "commons:Almond, Coconut, Chocolate cake - Lost in the Lanes 2025-07-08",
@@ -14744,7 +16501,13 @@
   "tags": "castella, sponge-cake, japanese-cake, dessert, sweet, slice, snack, pastry, confection, baked, yellow, brown, plate, closeup, soft, fluffy, traditional, japan, tea-time, food"
  },
  "madeira-cake": {
-  "none": true
+  "pid": "commons:Cherry_madeira_cake",
+  "by": "Jessica",
+  "link": "https://commons.wikimedia.org/wiki/File:Cherry_madeira_cake.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "brazilian-carrot-cake-bolo-de-cenoura": {
   "pid": 2360882,
@@ -14761,7 +16524,13 @@
   "tags": "chocolate cake, chocolate, bundt cake, bowl cake, close up, detail, overdrawn, coating, pot cake, cakes, to bake, food, sugar, yummy, meal, self baked, baked goods, chocolate brown, cute, celebration, baking pan, fixed, party, date of birth"
  },
  "muhallebi-rose-water-milk-pudding": {
-  "none": true
+  "pid": "commons:Mhallabiyyeh_(Arabic_milk_pudding)",
+  "by": "Jktab",
+  "link": "https://commons.wikimedia.org/wiki/File:Mhallabiyyeh_(Arabic_milk_pudding).jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "colombian-natilla": {
   "none": true
@@ -14776,7 +16545,13 @@
   "reviewed": "by eye"
  },
  "eve-s-pudding": {
-  "none": true
+  "pid": "commons:EvesPudding",
+  "by": "David Gilbert",
+  "link": "https://commons.wikimedia.org/wiki/File:EvesPudding.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "coffee-granita": {
   "pid": 2803279,
@@ -14842,7 +16617,13 @@
   "reviewed": "by eye"
  },
  "nankhatai": {
-  "none": true
+  "pid": "commons:Nankhatai",
+  "by": "S.M. Samee",
+  "link": "https://commons.wikimedia.org/wiki/File:Nankhatai.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "chokladsnittar-swedish-chocolate-slices": {
   "none": true
@@ -14855,7 +16636,13 @@
   "none": true
  },
  "torta-della-nonna": {
-  "none": true
+  "pid": "commons:Torta_della_Nonna",
+  "by": "Exilexi",
+  "link": "https://commons.wikimedia.org/wiki/File:Torta_della_Nonna.jpg",
+  "site": "commons",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+  "reviewed": "by eye"
  },
  "jam-crostata-crostata-di-marmellata": {
   "none": true
@@ -14932,8 +16719,13 @@
   "none": true
  },
  "cookie-dough-ice-cream": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Cookiedough",
+  "by": "Geraldine",
+  "link": "https://commons.wikimedia.org/wiki/File:Cookiedough.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "ice-cream-sandwich-cake": {
   "none": true,
@@ -15059,7 +16851,13 @@
   "none": true
  },
  "risalamande-danish-rice-pudding": {
-  "none": true
+  "pid": "commons:Risalamande,_a_Danish_Christmas_dessert",
+  "by": "Lorie Shaull",
+  "link": "https://commons.wikimedia.org/wiki/File:Risalamande,_a_Danish_Christmas_dessert.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "salted-caramel-pots-de-creme": {
   "none": true,
@@ -15077,8 +16875,13 @@
   "reviewed": "wrong dish"
  },
  "torrone-italian-honey-nougat": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Torrone_aquilano_a_pezzetti",
+  "by": "Lasacrasillaba",
+  "link": "https://commons.wikimedia.org/wiki/File:Torrone_aquilano_a_pezzetti.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "butterscotch-candies": {
   "pid": 2201896,
@@ -15105,8 +16908,13 @@
   "none": true
  },
  "vanilla-frozen-custard": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Frozen_Custard",
+  "by": "Pachiscool11",
+  "link": "https://commons.wikimedia.org/wiki/File:Frozen_Custard.jpg",
+  "site": "commons",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+  "reviewed": "by eye"
  },
  "strawberries-and-cream-paletas-paletas-de-fresa-con-crema": {
   "none": true,
@@ -15227,8 +17035,13 @@
   "none": true
  },
  "chocolate-haupia-pie": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Chocolate_Haupia_Pie",
+  "by": "Arnold Gatilao",
+  "link": "https://commons.wikimedia.org/wiki/File:Chocolate_Haupia_Pie.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "maple-walnut-pie": {
   "pid": 7279977,
@@ -15314,10 +17127,22 @@
   "reviewed": "by eye"
  },
  "chelsea-buns": {
-  "none": true
+  "pid": "commons:Tray_of_Chelsea_buns_in_Fitzbillies_Cambridge",
+  "by": "bryan...",
+  "link": "https://commons.wikimedia.org/wiki/File:Tray_of_Chelsea_buns_in_Fitzbillies_Cambridge.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "bibingka-filipino-coconut-rice-cake": {
-  "none": true
+  "pid": "commons:02545jfPlaza_Publika_de_Baliuag_Bulacanfvf_03",
+  "by": "Judgefloro",
+  "link": "https://commons.wikimedia.org/wiki/File:02545jfPlaza_Publika_de_Baliuag_Bulacanfvf_03.jpg",
+  "site": "commons",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "reviewed": "by eye"
  },
  "turon-filipino-fried-banana-rolls": {
   "none": true
@@ -15332,7 +17157,13 @@
   "reviewed": "by eye"
  },
  "quindim-brazilian-coconut-custards": {
-  "none": true
+  "pid": "commons:Quindim",
+  "by": "Leonardo \"Leguas\" Carvalho",
+  "link": "https://commons.wikimedia.org/wiki/File:Quindim.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.5",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "reviewed": "by eye"
  },
  "chin-chin-nigerian-fried-dough-bites": {
   "pid": "commons:A fried chin chin",
@@ -15344,7 +17175,13 @@
   "reviewed": "by eye"
  },
  "faloodeh-persian-rose-and-lime-granita-with-noodles": {
-  "none": true
+  "pid": "commons:Faloodeh1",
+  "by": "Rka11111",
+  "link": "https://commons.wikimedia.org/wiki/File:Faloodeh1.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "che-chuoi-vietnamese-banana-tapioca-pudding": {
   "none": true
@@ -15391,7 +17228,13 @@
   "tags": "semolina-cake, basbousa, revani, syrup, dessert, cake, orange, pistachio, coconut, syrup-soaked, golden-brown, pastry, Middle-Eastern, Mediterranean, sweet, food-photography, close-up, ceramic-plate, mint, homemade"
  },
  "arroz-doce-portuguese-rice-pudding": {
-  "none": true
+  "pid": "commons:Kheer_with_condensed_milk.",
+  "by": "Shivangisj",
+  "link": "https://commons.wikimedia.org/wiki/File:Kheer_with_condensed_milk..JPG",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "pisang-goreng-indonesian-fried-bananas": {
   "pid": "commons:Pisang Goreng Sambal Roa",
@@ -15425,7 +17268,13 @@
   "reviewed": "by eye"
  },
  "om-ali": {
-  "none": true
+  "pid": "commons:Umm_Ali",
+  "by": "Miansari66",
+  "link": "https://commons.wikimedia.org/wiki/File:Umm_Ali.JPG",
+  "site": "commons",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "reviewed": "by eye"
  },
  "dutch-appeltaart": {
   "none": true
@@ -15487,10 +17336,22 @@
   "reviewed": "by eye"
  },
  "baci-di-dama-italian-hazelnut-sandwich-cookies": {
-  "none": true
+  "pid": "commons:Baci_di_dama_casalinghi",
+  "by": "Caravita81",
+  "link": "https://commons.wikimedia.org/wiki/File:Baci_di_dama_casalinghi.jpg",
+  "site": "commons",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "reviewed": "by eye"
  },
  "grands-peres-au-sirop-d-erable-maple-syrup-dumplings": {
-  "none": true
+  "pid": "commons:Grand-Père_au_sirop_d'érable",
+  "by": "CoveyHill",
+  "link": "https://commons.wikimedia.org/wiki/File:Grand-P%C3%A8re_au_sirop_d%27%C3%A9rable.JPG",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "yorkshire-parkin": {
   "none": true
@@ -15524,13 +17385,31 @@
   "none": true
  },
  "capirotada-mexican-bread-pudding": {
-  "none": true
+  "pid": "commons:Capirotada,_Postre",
+  "by": "Alejandro Lugo",
+  "link": "https://commons.wikimedia.org/wiki/File:Capirotada,_Postre.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "sheer-khurma-vermicelli-and-date-pudding": {
-  "none": true
+  "pid": "commons:Sheer_Khurma",
+  "by": "Muhammad Adnan Asim linkadnan",
+  "link": "https://commons.wikimedia.org/wiki/File:Sheer_Khurma.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "crema-catalana": {
-  "none": true
+  "pid": "commons:Creme_catalane",
+  "by": "Popo le Chien",
+  "link": "https://commons.wikimedia.org/wiki/File:Creme_catalane.jpg",
+  "site": "commons",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "reviewed": "by eye"
  },
  "torrijas": {
   "none": true
@@ -15545,7 +17424,13 @@
   "reviewed": "by eye"
  },
  "bara-brith": {
-  "none": true
+  "pid": "commons:Bara_Brith_(3320696816)",
+  "by": "zingyyellow...!",
+  "link": "https://commons.wikimedia.org/wiki/File:Bara_Brith_(3320696816).jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "runeberg-cakes": {
   "none": true
@@ -15566,7 +17451,13 @@
   "none": true
  },
  "joe-froggers": {
-  "none": true
+  "pid": "commons:Joe_Froggers",
+  "by": "MopTop",
+  "link": "https://commons.wikimedia.org/wiki/File:Joe_Froggers.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "lemon-sponge-pie": {
   "pid": 6097441,
@@ -15582,7 +17473,13 @@
   "none": true
  },
  "vinegar-pie": {
-  "none": true
+  "pid": "commons:Old-Fashioned_Vinegar",
+  "by": "Michon Boston Group Ltd",
+  "link": "https://commons.wikimedia.org/wiki/File:Old-Fashioned_Vinegar.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "apple-stack-cake": {
   "pid": "commons:Apple Stack Cake",
@@ -15594,7 +17491,13 @@
   "reviewed": "by eye"
  },
  "applesauce-spice-cake": {
-  "none": true
+  "pid": "commons:Applesauce_cake",
+  "by": "John Fladd",
+  "link": "https://commons.wikimedia.org/wiki/File:Applesauce_cake.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "pennsylvania-dutch-funny-cake": {
   "none": true
@@ -15749,7 +17652,13 @@
   "reviewed": "wrong dish"
  },
  "japanese-coffee-jelly": {
-  "none": true
+  "pid": "commons:Coffee_jelly",
+  "by": "Jason Lam",
+  "link": "https://commons.wikimedia.org/wiki/File:Coffee_jelly.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "strawberry-cheesecake": {
   "pid": 1985666,
@@ -15876,8 +17785,13 @@
   "none": true
  },
  "chocolate-chip-cookie-cake": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Choco_chip_cookie",
+  "by": "brainloc on sxc.hu",
+  "link": "https://commons.wikimedia.org/wiki/File:Choco_chip_cookie.png",
+  "site": "commons",
+  "licence": "CC BY 2.5",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.5",
+  "reviewed": "by eye"
  },
  "magic-custard-cake": {
   "pid": 50936,
@@ -15887,7 +17801,13 @@
   "tags": "cake, dessert, baked, baking, pastry, custard, berry, cherry, raspberry, powdered-sugar, sweet, homemade, dish, ceramic, cooling-rack, sieve, food, oven-baked, golden, square"
  },
  "persimmon-pudding": {
-  "none": true
+  "pid": "commons:Persimmon_pudding_-_December_2023_-_Sarah_Stierch",
+  "by": "Missvain",
+  "link": "https://commons.wikimedia.org/wiki/File:Persimmon_pudding_-_December_2023_-_Sarah_Stierch.jpg",
+  "site": "commons",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+  "reviewed": "by eye"
  },
  "poached-quince": {
   "none": true
@@ -15999,7 +17919,13 @@
   "tags": "ricciarelli, ricciarello, almond, cookie, pastry, dessert, sweet, sugar, powdered-sugar, italian, tuscan, siena, traditional, confectionery, biscuit, baked, homemade, white, closeup, food"
  },
  "phirni-cardamom-ground-rice-pudding": {
-  "none": true
+  "pid": "commons:Firni_Or_Phirni",
+  "by": "Sumit Surai",
+  "link": "https://commons.wikimedia.org/wiki/File:Firni_Or_Phirni.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "cinnamon-ice-cream": {
   "pid": 5099481,
@@ -16035,8 +17961,13 @@
   "tags": "desserts, buffet, assorted, assortment, sweets, petit fours, pastries, cakes, buffet table, dessert buffet, eat, food, buffet, buffet, buffet, buffet, buffet, dessert buffet, dessert buffet"
  },
  "banana-bundt-cake": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Bundt_Cake_with_Grapes_001",
+  "by": "Katrin Morenz",
+  "link": "https://commons.wikimedia.org/wiki/File:Bundt_Cake_with_Grapes_001.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "cheese-blintzes-with-blueberry-sauce": {
   "none": true
@@ -16096,8 +18027,13 @@
   "tags": "creme caramel, sweet, dessert, custard, caramel, plate, food, delicious, tasty, yummy, eat, pudding, french, creme, milk, custard, caramel, pudding, pudding, pudding, pudding, pudding"
  },
  "bread-and-butter-pudding": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Bread_pudding_June_2020",
+  "by": "Philafrenzy",
+  "link": "https://commons.wikimedia.org/wiki/File:Bread_pudding_June_2020.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "strawberry-semifreddo": {
   "none": true
@@ -16161,7 +18097,13 @@
   "none": true
  },
  "mysore-pak": {
-  "none": true
+  "pid": "commons:Mysore_pak",
+  "by": "Charles Haynes",
+  "link": "https://commons.wikimedia.org/wiki/File:Mysore_pak.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "peanut-chikki": {
   "none": true
@@ -16175,7 +18117,13 @@
   "reviewed": "wrong dish"
  },
  "cocadas-mexican-coconut-candies": {
-  "none": true
+  "pid": "commons:Cocadas_ferrol",
+  "by": "Deparpor",
+  "link": "https://commons.wikimedia.org/wiki/File:Cocadas_ferrol.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "reviewed": "by eye"
  },
  "yema-filipino-custard-candies": {
   "none": true
@@ -16318,8 +18266,13 @@
   "reviewed": "wrong dish"
  },
  "strawberry-cheesecake-ice-cream": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Strawberry_ice_cream_cone_(5076899310)",
+  "by": "TheCulinaryGeek",
+  "link": "https://commons.wikimedia.org/wiki/File:Strawberry_ice_cream_cone_(5076899310).jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "dulce-de-leche-ice-cream": {
   "pid": 8419129,
@@ -16463,7 +18416,13 @@
   "tags": "rice pudding, dessert, cinnamon, bowl, creamy, homemade, food, delicious, milky, rich, spiced, traditional, white, aromatic, spoon, treat, something sweet, comfort, sweet, comfortable, snack"
  },
  "natillas": {
-  "none": true
+  "pid": "commons:Bowl_of_natillas_at_Madrid",
+  "by": "Ixfd64",
+  "link": "https://commons.wikimedia.org/wiki/File:Bowl_of_natillas_at_Madrid.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "lemon-blueberry-trifle": {
   "none": true
@@ -16508,7 +18467,13 @@
   "reviewed": "wrong dish"
  },
  "halo-halo-filipino-shaved-ice-sundae": {
-  "none": true
+  "pid": "commons:Halo-Halo",
+  "by": "Herbertkikoy",
+  "link": "https://commons.wikimedia.org/wiki/File:Halo-Halo.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "tangyuan-black-sesame-rice-balls-in-ginger-syrup": {
   "pid": 2056966,
@@ -16518,7 +18483,13 @@
   "tags": "tangyuan, glutinous-rice-ball, lantern-festival, chinese-festival, dessert, sweet-soup, bowl, spoon, red, traditional, celebration, festival, lunar-new-year, holiday, asian-food, round, symbolic, togetherness, still-life, top-view"
  },
  "mango-sago-mango-coconut-tapioca-pudding": {
-  "none": true
+  "pid": "commons:Mango_pomelo_sago",
+  "by": "relgar",
+  "link": "https://commons.wikimedia.org/wiki/File:Mango_pomelo_sago.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "almond-croissants": {
   "pid": 10379122,
@@ -16531,7 +18502,13 @@
   "none": true
  },
  "koeksisters-south-african-syrup-doughnuts": {
-  "none": true
+  "pid": "commons:Koeksisters",
+  "by": "Arnold Goodway",
+  "link": "https://commons.wikimedia.org/wiki/File:Koeksisters.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "classic-glazed-yeast-doughnuts": {
   "pid": 2201819,
@@ -16547,26 +18524,47 @@
   "none": true
  },
  "sata-andagi-okinawan-doughnuts": {
-  "none": true
+  "pid": "commons:Sata_andagi_001",
+  "by": "Ocdp",
+  "link": "https://commons.wikimedia.org/wiki/File:Sata_andagi_001.jpg",
+  "site": "commons",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "reviewed": "by eye"
  },
  "pineapple-buns-bolo-bao": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Pineapple_buns",
+  "by": "Party Lin",
+  "link": "https://commons.wikimedia.org/wiki/File:Pineapple_buns.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "chocolate-lasagna": {
   "none": true
  },
  "chocolate-icebox-cake": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Icebox_cake_is_chocolate_pudding_and_Graham_crackers_in_layers",
+  "by": "Dave Scelfo",
+  "link": "https://commons.wikimedia.org/wiki/File:Icebox_cake_is_chocolate_pudding_and_Graham_crackers_in_layers.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "no-bake-biscoff-cheesecake": {
   "none": true,
   "reviewed": "wrong dish"
  },
  "sugar-cookie-fruit-pizza": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:PXL_20210225_175911638~2",
+  "by": "Z.A.Kinnaird",
+  "link": "https://commons.wikimedia.org/wiki/File:PXL_20210225_175911638~2.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "microwave-mug-brownie": {
   "pid": 3470676,
@@ -16594,7 +18592,13 @@
   "none": true
  },
  "queen-elizabeth-cake": {
-  "none": true
+  "pid": "commons:Gâteau_Reine_Élisabeth_-_pointe",
+  "by": "Cantons-de-l'Est",
+  "link": "https://commons.wikimedia.org/wiki/File:G%C3%A2teau_Reine_%C3%89lisabeth_-_pointe.jpg",
+  "site": "commons",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "reviewed": "by eye"
  },
  "mandarin-orange-pig-pickin-cake": {
   "pid": 3526176,
@@ -16628,10 +18632,22 @@
   "tags": "cakes, cherrycake, to bake, food, cherries, kitchen, fruit, sugar, baked, flour, cute, stone fruit, meal, bake a cake, nourishment, powdered sugar"
  },
  "bolo-de-bolacha-portuguese-coffee-cookie-cake": {
-  "none": true
+  "pid": "commons:Bolo_de_bolacha",
+  "by": "Eu Amo Portugal",
+  "link": "https://commons.wikimedia.org/wiki/File:Bolo_de_bolacha.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "galatopita-greek-milk-pie": {
-  "none": true
+  "pid": "commons:Pie_Susu_Top_View",
+  "by": "Joseagush",
+  "link": "https://commons.wikimedia.org/wiki/File:Pie_Susu_Top_View.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "vanillekipferl-austrian-vanilla-crescents": {
   "pid": 623580,
@@ -16648,7 +18664,13 @@
   "tags": "aebleskiver, pancake, danish, breakfast, pastry, dessert, sweet, plate, homemade, golden, round, baked, fried, snack, traditional, scandinavian, food, treat, brunch, closeup"
  },
  "makowiec-polish-poppy-seed-roll": {
-  "none": true
+  "pid": "commons:Bejgli1",
+  "by": "Hu Totya",
+  "link": "https://commons.wikimedia.org/wiki/File:Bejgli1.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "gugelhupf-austrian-yeast-cake": {
   "pid": 3643259,
@@ -16706,8 +18728,13 @@
   "reviewed": "by eye"
  },
  "fried-ice-cream": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:FriedIceCream",
+  "by": "Diane",
+  "link": "https://commons.wikimedia.org/wiki/File:FriedIceCream.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "speculaas": {
   "pid": 952512,
@@ -16791,7 +18818,13 @@
   "tags": "cheesecake, lemon cake, cake slice, dessert, sweet, baked good, cream cheese, lemon, lime, citrus fruit, glaze, crust, red berry, plate, cafe, outdoor, bokeh, close-up, yellow, food photography"
  },
  "milk-tart-melktert": {
-  "none": true
+  "pid": "commons:Melktert",
+  "by": "DimiTalen",
+  "link": "https://commons.wikimedia.org/wiki/File:Melktert.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "maple-syrup-pie": {
   "pid": "commons:Maple pie (cropped)",
@@ -16803,7 +18836,13 @@
   "reviewed": "by eye"
  },
  "manchester-tart": {
-  "none": true
+  "pid": "commons:Manchester_tart",
+  "by": "Jamesjones79",
+  "link": "https://commons.wikimedia.org/wiki/File:Manchester_tart.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "cottage-pudding-with-vanilla-sauce": {
   "none": true,
@@ -16838,7 +18877,13 @@
   "tags": "trdelnik, chimney cake, pastry, baked good, cinnamon, sugar, dough, dessert, sweet, street food, bakery, food stall, display case, wooden tray, golden brown, traditional pastry, Czech cuisine, Hungarian, macro photography, bakery stall"
  },
  "soan-papdi-indian-flaky-gram-flour-sweet": {
-  "none": true
+  "pid": "commons:Son_papadi",
+  "by": "Neil.loamas",
+  "link": "https://commons.wikimedia.org/wiki/File:Son_papadi.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "rock-candy": {
   "pid": 4825602,
@@ -16883,8 +18928,13 @@
   "none": true
  },
  "oat-flour-banana-bread": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Banana_bread_slices",
+  "by": "Shisma",
+  "link": "https://commons.wikimedia.org/wiki/File:Banana_bread_slices.jpg",
+  "site": "commons",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+  "reviewed": "by eye"
  },
  "aquafaba-chocolate-mousse": {
   "none": true,
@@ -16926,7 +18976,13 @@
   "none": true
  },
  "gizzada-jamaican-coconut-tarts": {
-  "none": true
+  "pid": "commons:Jamaican_Gizzada",
+  "by": "Xaymacan",
+  "link": "https://commons.wikimedia.org/wiki/File:Jamaican_Gizzada.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "toto-jamaican-coconut-cake": {
   "none": true
@@ -17003,7 +19059,13 @@
   "none": true
  },
  "pandan-chiffon-cake": {
-  "none": true
+  "pid": "commons:Sifon_pandan",
+  "by": "Midori",
+  "link": "https://commons.wikimedia.org/wiki/File:Sifon_pandan.JPG",
+  "site": "commons",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+  "reviewed": "by eye"
  },
  "patbingsu-korean-red-bean-shaved-milk-ice": {
   "pid": "commons:Korean shaved ice-Patbingsu-10B",
@@ -17041,7 +19103,13 @@
   "reviewed": "by eye"
  },
  "irish-barmbrack-tea-fruit-loaf": {
-  "none": true
+  "pid": "commons:027_of_366_(6783085325)",
+  "by": "Pam loves pie",
+  "link": "https://commons.wikimedia.org/wiki/File:027_of_366_(6783085325).jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "irish-apple-cake-with-custard-sauce": {
   "pid": 3725985,
@@ -17066,7 +19134,13 @@
   "none": true
  },
  "ile-flottante-floating-island": {
-  "none": true
+  "pid": "commons:Ujuvad_saarekesed",
+  "by": "Juhan Harm.",
+  "link": "https://commons.wikimedia.org/wiki/File:Ujuvad_saarekesed.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "apple-charlotte": {
   "none": true
@@ -17244,7 +19318,13 @@
   "reviewed": "by eye"
  },
  "bolo-de-rolo-brazilian-guava-roll-cake": {
-  "none": true
+  "pid": "commons:Bolo_de_Rolo,_doce_brasileiro,_típico_de_Pernambuco",
+  "by": "Guilherme Jófili",
+  "link": "https://commons.wikimedia.org/wiki/File:Bolo_de_Rolo,_doce_brasileiro,_t%C3%ADpico_de_Pernambuco.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "pudim-de-leite-brazilian-caramel-flan": {
   "pid": "commons:Pudim de leite de Las vegas",
@@ -17284,8 +19364,13 @@
   "reviewed": "wrong dish"
  },
  "maple-cream-pie": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Maple_pie_(cropped)",
+  "by": "stu_spivack",
+  "link": "https://commons.wikimedia.org/wiki/File:Maple_pie_(cropped).jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "hello-dolly-bars-magic-bars": {
   "none": true
@@ -17328,7 +19413,13 @@
   "none": true
  },
  "basler-lackerli-swiss-honey-and-spice-cookies": {
-  "none": true
+  "pid": "commons:Basler_Läckerli_02",
+  "by": "Manuel Schneider",
+  "link": "https://commons.wikimedia.org/wiki/File:Basler_L%C3%A4ckerli_02.jpeg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "reviewed": "by eye"
  },
  "skoleboller-norwegian-school-buns": {
   "pid": "commons:Skoleboller",
@@ -17350,7 +19441,13 @@
   "none": true
  },
  "sekerpare-turkish-semolina-cookies-in-syrup": {
-  "none": true
+  "pid": "commons:Wasserweltfest_2012_-_Türkische_Mehlspeise",
+  "by": "Haeferl",
+  "link": "https://commons.wikimedia.org/wiki/File:Wasserweltfest_2012_-_T%C3%BCrkische_Mehlspeise.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "sholeh-zard-persian-saffron-rice-pudding": {
   "none": true
@@ -17485,7 +19582,13 @@
   "none": true
  },
  "sandesh": {
-  "none": true
+  "pid": "commons:Sandesh_3",
+  "by": "Miansari66",
+  "link": "https://commons.wikimedia.org/wiki/File:Sandesh_3.jpg",
+  "site": "commons",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "reviewed": "by eye"
  },
  "semiya-payasam": {
   "pid": "commons:Semiya payasam",
@@ -17497,7 +19600,13 @@
   "reviewed": "by eye"
  },
  "malpua": {
-  "none": true
+  "pid": "commons:Malpoa_pitha",
+  "by": "Ferdous",
+  "link": "https://commons.wikimedia.org/wiki/File:Malpoa_pitha.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "kokis": {
   "pid": 6314074,
@@ -17510,8 +19619,13 @@
   "none": true
  },
  "sri-lankan-love-cake": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Love_Cake",
+  "by": "Dan arndt",
+  "link": "https://commons.wikimedia.org/wiki/File:Love_Cake.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "peanut-butter-mug-cake": {
   "none": true,
@@ -17660,8 +19774,13 @@
   "reviewed": "by eye"
  },
  "jamaican-rice-and-peas": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Rice_and_Peas",
+  "by": "File:Rice and Peas.png: Whispyhistory conversion to jpg: Hike395",
+  "link": "https://commons.wikimedia.org/wiki/File:Rice_and_Peas.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "arroz-con-gandules": {
   "pid": "commons:Arroz con gandules",
@@ -17739,8 +19858,13 @@
   "reviewed": "by eye"
  },
  "moroccan-carrot-salad": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Nest_of_Carrot_Salad,_by_LadyofProcrastination",
+  "by": "Melinda",
+  "link": "https://commons.wikimedia.org/wiki/File:Nest_of_Carrot_Salad,_by_LadyofProcrastination.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "sukuma-wiki-kenyan-collard-greens": {
   "pid": "commons:Keki za Kaa na Sukuma Wiki",
@@ -17755,7 +19879,13 @@
   "none": true
  },
  "kosambari-moong-dal-cucumber-salad": {
-  "none": true
+  "pid": "commons:Cucumber_kosambri",
+  "by": "Pamri",
+  "link": "https://commons.wikimedia.org/wiki/File:Cucumber_kosambri.jpg",
+  "site": "commons",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "reviewed": "by eye"
  },
  "lebanese-vermicelli-rice": {
   "pid": "commons:Lebanese style rice",
@@ -17779,8 +19909,13 @@
   "none": true
  },
  "south-african-yellow-rice-geelrys": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Afghani_lamb_kebab",
+  "by": "rochelle hartman",
+  "link": "https://commons.wikimedia.org/wiki/File:Afghani_lamb_kebab.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "home-fries": {
   "pid": 10402671,
@@ -17897,14 +20032,25 @@
   "reviewed": "by eye"
  },
  "tartar-sauce": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Tartar_Sauce",
+  "by": "jeffreyw",
+  "link": "https://commons.wikimedia.org/wiki/File:Tartar_Sauce.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "italian-salsa-verde": {
   "none": true
  },
  "mint-sauce": {
-  "none": true
+  "pid": "commons:Mint_Sauce",
+  "by": "rjp",
+  "link": "https://commons.wikimedia.org/wiki/File:Mint_Sauce.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "peperonata": {
   "pid": 1645454,
@@ -17926,7 +20072,13 @@
   "reviewed": "by eye"
  },
  "gigantes-plaki-greek-baked-giant-beans": {
-  "none": true
+  "pid": "commons:Gigandes_plaki",
+  "by": "Hevesli",
+  "link": "https://commons.wikimedia.org/wiki/File:Gigandes_plaki.jpg",
+  "site": "commons",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "reviewed": "by eye"
  },
  "briam-greek-roasted-vegetables": {
   "none": true
@@ -17954,7 +20106,13 @@
   "none": true
  },
  "escalivada-catalan-roasted-vegetables": {
-  "none": true
+  "pid": "commons:Escalivada",
+  "by": "Emi Yañez",
+  "link": "https://commons.wikimedia.org/wiki/File:Escalivada.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "spanakorizo-greek-spinach-rice": {
   "pid": "commons:Spanakorizo",
@@ -18042,7 +20200,13 @@
   "reviewed": "wrong dish"
  },
  "fondant-potatoes": {
-  "none": true
+  "pid": "commons:Fondant_Potato_Plate",
+  "by": "Kamakou",
+  "link": "https://commons.wikimedia.org/wiki/File:Fondant_Potato_Plate.jpg",
+  "site": "commons",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "reviewed": "by eye"
  },
  "boulangere-potatoes": {
   "pid": "commons:Potatoes boulangere, 2013-(01)",
@@ -18057,10 +20221,22 @@
   "none": true
  },
  "aligot-french-cheesy-stretchy-mashed-potatoes": {
-  "none": true
+  "pid": "commons:Bol_d'aligot",
+  "by": "Slastic",
+  "link": "https://commons.wikimedia.org/wiki/File:Bol_d%27aligot.jpg",
+  "site": "commons",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "reviewed": "by eye"
  },
  "jeera-aloo-indian-cumin-potatoes": {
-  "none": true
+  "pid": "commons:Jeera_aloo_served_with_sprouts_and_dal",
+  "by": "Kanikatwl",
+  "link": "https://commons.wikimedia.org/wiki/File:Jeera_aloo_served_with_sprouts_and_dal.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "aloo-methi-potatoes-with-fenugreek-leaves": {
   "pid": "commons:Aloo Methi (Aaloo Methi)",
@@ -18091,11 +20267,22 @@
   "reviewed": "by eye"
  },
  "japanese-potato-salad": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Potato_salad_(1)",
+  "by": "SajjadF",
+  "link": "https://commons.wikimedia.org/wiki/File:Potato_salad_(1).jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "patatas-a-lo-pobre-spanish-poor-man-s-potatoes": {
-  "none": true
+  "pid": "commons:Patatas_a_lo_pobre_(7456975814)",
+  "by": "Lablascovegmenu",
+  "link": "https://commons.wikimedia.org/wiki/File:Patatas_a_lo_pobre_(7456975814).jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "parmentier-potatoes": {
   "none": true
@@ -18227,8 +20414,13 @@
   "tags": "soup, puree, vegetable, bowl, carrot, parsnip, leek, garlic, onion, olive-oil, ingredient, homemade, healthy, diet, vegan, vegetarian, wooden-board, rustic, orange, cooking"
  },
  "watercress-and-potato-soup": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:A_simple_watercress_soup",
+  "by": "Walter Lim",
+  "link": "https://commons.wikimedia.org/wiki/File:A_simple_watercress_soup.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "cream-of-celery-soup": {
   "pid": 5700592,
@@ -18299,11 +20491,22 @@
   "none": true
  },
  "hibiscus-iced-tea": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Hibiscus_tea",
+  "by": "Emna Mizouni",
+  "link": "https://commons.wikimedia.org/wiki/File:Hibiscus_tea.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "virgin-pina-colada": {
-  "none": true
+  "pid": "commons:Piña_Colada",
+  "by": "User Barmix on de.wikipedia",
+  "link": "https://commons.wikimedia.org/wiki/File:Pi%C3%B1a_Colada.jpg",
+  "site": "commons",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "reviewed": "by eye"
  },
  "virgin-strawberry-daiquiri": {
   "pid": "commons:Virgin strawberry daiquiri (8410672999)",
@@ -18325,7 +20528,13 @@
   "none": true
  },
  "italian-cream-soda": {
-  "none": true
+  "pid": "commons:Strawberry_Italian_soda",
+  "by": "Jeff Nelson",
+  "link": "https://commons.wikimedia.org/wiki/File:Strawberry_Italian_soda.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "frothy-orange-cream-shake": {
   "none": true
@@ -18345,7 +20554,13 @@
   "tags": "coffee, drink, iced, iced coffee, frappe, frappuccino, caffeine, beverage, coffee beans, iced coffee, iced coffee, iced coffee, frappe, frappe, frappe, frappe, frappe, frappuccino, frappuccino, frappuccino"
  },
  "cafe-de-olla": {
-  "none": true
+  "pid": "commons:Café_de_olla",
+  "by": "Luisalvaz",
+  "link": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_de_olla.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "lavender-lemonade": {
   "pid": 3175293,
@@ -18383,7 +20598,13 @@
   "none": true
  },
  "date-shake": {
-  "none": true
+  "pid": "commons:Pumpkin_Date_Shake_www.pineappleandcoconut.com_(15682000686)",
+  "by": "Shanna S",
+  "link": "https://commons.wikimedia.org/wiki/File:Pumpkin_Date_Shake_www.pineappleandcoconut.com_(15682000686).jpg",
+  "site": "commons",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "reviewed": "by eye"
  },
  "pumpkin-pie-smoothie": {
   "none": true
@@ -18400,8 +20621,13 @@
   "reviewed": "wrong dish"
  },
  "new-york-egg-cream": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Egg_cream",
+  "by": "Lkapit",
+  "link": "https://commons.wikimedia.org/wiki/File:Egg_cream.JPG",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "sparkling-cherry-limeade": {
   "none": true
@@ -18413,7 +20639,13 @@
   "none": true
  },
  "champurrado": {
-  "none": true
+  "pid": "commons:Champurrado_thenewplace_sf",
+  "by": "Tom White - Toboris at English Wikipedia",
+  "link": "https://commons.wikimedia.org/wiki/File:Champurrado_thenewplace_sf.jpg",
+  "site": "commons",
+  "licence": "CC BY 2.5",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.5",
+  "reviewed": "by eye"
  },
  "italian-hot-chocolate": {
   "pid": 5899497,
@@ -18553,8 +20785,13 @@
   "none": true
  },
  "ginger-lemongrass-iced-green-tea": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Ginger_tea",
+  "by": "congerdesign",
+  "link": "https://commons.wikimedia.org/wiki/File:Ginger_tea.jpg",
+  "site": "commons",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "reviewed": "by eye"
  },
  "spiced-orange-rooibos-iced-tea": {
   "pid": 1962388,
@@ -18662,7 +20899,13 @@
   "none": true
  },
  "teh-tarik-malaysian-pulled-tea": {
-  "none": true
+  "pid": "commons:Teh_Tarik_at_the_Iskandar_Curry_House_at_One_Riverside_(DSCF0286)",
+  "by": "Yu Chu Chin",
+  "link": "https://commons.wikimedia.org/wiki/File:Teh_Tarik_at_the_Iskandar_Curry_House_at_One_Riverside_(DSCF0286).jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "kashmiri-pink-chai-noon-chai": {
   "none": true
@@ -18926,8 +21169,13 @@
   "none": true
  },
  "vietnamese-coconut-coffee": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Viet-coffee",
+  "by": "Mike Verdone",
+  "link": "https://commons.wikimedia.org/wiki/File:Viet-coffee.jpg",
+  "site": "commons",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "reviewed": "by eye"
  },
  "iced-spanish-latte": {
   "pid": "commons:Iced Latte",
@@ -18978,7 +21226,13 @@
   "tags": "cocktail, spritzer, prosecco, lime, orange, mint, ice, glass, sparkling, citrus, refreshment, cold, summer, beverage, alcohol, slice, bubble, garnish, fresh, soda"
  },
  "jamaican-peanut-punch": {
-  "none": true
+  "pid": "commons:Peanut_punch",
+  "by": "Bedinek",
+  "link": "https://commons.wikimedia.org/wiki/File:Peanut_punch.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "mango-batido": {
   "pid": "commons:Batido de mango",
@@ -19012,7 +21266,13 @@
   "none": true
  },
  "chicha-morada-peruvian-purple-corn-drink": {
-  "none": true
+  "pid": "commons:Chicha_morada_y_pisco_sour_20100704",
+  "by": "Dtarazona",
+  "link": "https://commons.wikimedia.org/wiki/File:Chicha_morada_y_pisco_sour_20100704.JPG",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "atole-de-vainilla-mexican-vanilla-masa-drink": {
   "none": true
@@ -19024,10 +21284,22 @@
   "none": true
  },
  "aam-panna-raw-mango-cooler": {
-  "none": true
+  "pid": "commons:Keri_Ka_Sharbat",
+  "by": "Miansari66",
+  "link": "https://commons.wikimedia.org/wiki/File:Keri_Ka_Sharbat.JPG",
+  "site": "commons",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "reviewed": "by eye"
  },
  "ayran-turkish-yogurt-drink": {
-  "none": true
+  "pid": "commons:Fresh_ayran",
+  "by": "Mavigogun",
+  "link": "https://commons.wikimedia.org/wiki/File:Fresh_ayran.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "caribbean-sorrel-hibiscus-spice-drink": {
   "none": true
@@ -19124,7 +21396,13 @@
   "none": true
  },
  "bandrek-indonesian-ginger-spice-drink": {
-  "none": true
+  "pid": "commons:Bandrek_Bandung",
+  "by": "Midori",
+  "link": "https://commons.wikimedia.org/wiki/File:Bandrek_Bandung.JPG",
+  "site": "commons",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+  "reviewed": "by eye"
  },
  "cinderella-mocktail": {
   "none": true
@@ -19298,7 +21576,13 @@
   "reviewed": "by eye"
  },
  "flat-white": {
-  "none": true
+  "pid": "commons:Flat_white_coffee_with_pretty_feather_pattern",
+  "by": "GeorgeMichaelFarewell",
+  "link": "https://commons.wikimedia.org/wiki/File:Flat_white_coffee_with_pretty_feather_pattern.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "honey-lavender-latte": {
   "none": true,
@@ -19356,13 +21640,25 @@
   "tags": "smoothie, juice, fruit, kiwi, grapefruit, raspberry, kumquat, bottle, glass, straw, fresh, healthy, vegan, homemade, colorful, drink, beverage, organic, summer, vitamin"
  },
  "sekanjabin-persian-mint-vinegar-cooler": {
-  "none": true
+  "pid": "commons:Sekanjebin_(drink)",
+  "by": "Rye-96",
+  "link": "https://commons.wikimedia.org/wiki/File:Sekanjebin_(drink).jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "reviewed": "by eye"
  },
  "bandung-malaysian-rose-syrup-milk": {
   "none": true
  },
  "sujeonggwa-korean-cinnamon-ginger-punch": {
-  "none": true
+  "pid": "commons:Korean_fruit_punch-Sujeonggwa-02",
+  "by": "by gliuoo",
+  "link": "https://commons.wikimedia.org/wiki/File:Korean_fruit_punch-Sujeonggwa-02.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "jamaican-carrot-juice": {
   "pid": 5481387,
@@ -19378,14 +21674,31 @@
   "none": true
  },
  "taiwanese-hot-soy-milk-doujiang": {
-  "none": true
+  "pid": "commons:004-soymilk",
+  "by": "Kjokkenutstyr",
+  "link": "https://commons.wikimedia.org/wiki/File:004-soymilk.jpg",
+  "site": "commons",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "reviewed": "by eye"
  },
  "lebanese-white-coffee-ahweh-bayda": {
-  "none": true,
-  "reviewed": "wrong dish"
+  "pid": "commons:Coffee_cup",
+  "by": "Virginiambe",
+  "link": "https://commons.wikimedia.org/wiki/File:Coffee_cup.JPG",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "sbiten-russian-spiced-honey-drink": {
-  "none": true
+  "pid": "commons:Сбитень_(збитень)_ржаной",
+  "by": "Schekinov Alexey Victorovich",
+  "link": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B1%D0%B8%D1%82%D0%B5%D0%BD%D1%8C_(%D0%B7%D0%B1%D0%B8%D1%82%D0%B5%D0%BD%D1%8C)_%D1%80%D0%B6%D0%B0%D0%BD%D0%BE%D0%B9.JPG",
+  "site": "commons",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "reviewed": "by eye"
  },
  "butterfly-pea-flower-lemonade": {
   "none": true
