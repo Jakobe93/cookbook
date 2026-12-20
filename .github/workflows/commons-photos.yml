@@ -9,6 +9,10 @@ on:
         description: 'Only search this many dishes (blank for all)'
         required: false
         default: ''
+      wiki:
+        description: 'Second pass: Wikipedia article photos'
+        type: boolean
+        default: false
 
 concurrency:
   group: commons-photos
@@ -45,6 +49,7 @@ jobs:
       - name: Search Commons
         env:
           LIMIT: ${{ inputs.limit }}
+          WIKI: ${{ inputs.wiki && '1' || '' }}
         run: node scripts/commons-photos.mjs
 
       # Runs even if the search stopped early, so finished candidates aren't lost.

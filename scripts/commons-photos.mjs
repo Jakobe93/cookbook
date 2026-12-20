@@ -4,6 +4,7 @@
 //
 //   node scripts/commons-photos.mjs            search every dish without a photo
 //   LIMIT=50 node scripts/commons-photos.mjs   only the first 50 (for a test)
+//   WIKI=1 node scripts/commons-photos.mjs     second pass: each dish's Wikipedia article photo
 //
 // Only freely licensed files are kept (public domain, CC0, CC BY, CC BY-SA); the author, licence and
 // file page are saved so the app can credit them.
@@ -50,7 +51,33 @@ async function api(params) {
   return null;
 }
 
+// Second pass (WIKI=1): the lead photo of the dish's Wikipedia article, chosen by its editors.
+async function fromWikipedia(dish) {
+  for (const q of queries(dish.name)) {
+    const want = words(q);
+    if (!want.length) continue;
+    const r = await fetch(`https://en.wikipedia.org/w/api.php?${new URLSearchParams({ format: 'json', formatversion: '2', action: 'query', generator: 'search', gsrsearch: q, gsrlimit: '3', prop: 'pageimages', piprop: 'name' })}`, { headers: { 'User-Agent': UA } });
+    await sleep(250);
+    if (!r.ok) continue;
+    const pages = ((await r.json())?.query?.pages ?? []).sort((a, b) => a.index - b.index);
+    for (const p of pages) {
+      const have = new Set(words(p.title));
+      if (want.filter((w) => have.has(w)).length < Math.min(want.length, 2) || !p.pageimage) continue;
+      const j = await api({ action: 'query', titles: `File:${p.pageimage}`, prop: 'imageinfo', iiprop: 'url|extmetadata|mime|size', iiurlwidth: String(WIDTH) });
+      await sleep(250);
+      const ii = j?.query?.pages?.[0]?.imageinfo?.[0];
+      if (!ii || !/jpeg|png|webp/.test(ii.mime) || ii.width < 400) continue;
+      const em = ii.extmetadata ?? {};
+      const licence = strip(em.LicenseShortName?.value);
+      if (!LICENCE_OK.test(licence)) continue;
+      return { title: p.pageimage.replace(/\.[a-z]+$/i, ''), thumb: ii.thumburl, page: ii.descriptionurl, licence, licenceUrl: strip(em.LicenseUrl?.value), by: strip(em.Artist?.value).slice(0, 80) || 'Unknown author', query: q, article: p.title, others: [] };
+    }
+  }
+  return null;
+}
+
 async function find(dish) {
+  if (process.env.WIKI) return fromWikipedia(dish);
   for (const q of queries(dish.name)) {
     const want = words(q);
     if (!want.length) continue;
@@ -79,19 +106,20 @@ async function find(dish) {
 }
 
 const sharp = (await import('sharp')).default;
-const todo = dishes.filter((d) => !fs.existsSync(path.join(ROOT, 'assets/photos', `${d.id}.webp`)) && !(d.id in meta));
+const tried = process.env.WIKI ? (meta.__wiki ??= {}) : meta;
+const todo = dishes.filter((d) => !fs.existsSync(path.join(ROOT, 'assets/photos', `${d.id}.webp`)) && !(d.id in tried));
 const limit = Number(process.env.LIMIT || todo.length);
 let found = 0, n = 0;
 for (const d of todo.slice(0, limit)) {
   n++;
   try {
     const c = await find(d);
-    if (!c) { meta[d.id] = null; continue; }
+    if (!c) { tried[d.id] = null; continue; }
     const r = await fetch(c.thumb, { headers: { 'User-Agent': UA } });
-    if (!r.ok) { meta[d.id] = null; continue; }
+    if (!r.ok) { tried[d.id] = null; continue; }
     const buf = Buffer.from(await r.arrayBuffer());
     await sharp(buf).resize({ width: WIDTH, withoutEnlargement: true }).webp({ quality: 62 }).toFile(path.join(OUT, `${d.id}.webp`));
-    meta[d.id] = { name: d.name, ...c };
+    if (process.env.WIKI) { meta.__wiki[d.id] = true; meta[d.id] = { name: d.name, ...c }; } else meta[d.id] = { name: d.name, ...c };
     found++;
     await sleep(250);
   } catch (e) {
