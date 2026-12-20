@@ -13,9 +13,13 @@ on:
         description: 'Second pass: Wikipedia article photos'
         type: boolean
         default: false
+      pass:
+        description: 'Other pass: cat, wikidata or openverse (blank for the normal search)'
+        required: false
+        default: ''
 
 concurrency:
-  group: commons-photos
+  group: commons-photos-${{ inputs.pass }}
   cancel-in-progress: false
 
 permissions:
@@ -39,17 +43,22 @@ jobs:
       - run: npm install --no-save sharp@0.35.6
 
       # Pick up earlier results so a second run only searches what is left.
+      # Each pass keeps its own branch, so passes can run at the same time.
       - name: Restore earlier candidates
+        env:
+          BRANCH: photo-candidates${{ inputs.pass && format('-{0}', inputs.pass) || '' }}
         run: |
-          if git ls-remote --exit-code --heads origin photo-candidates >/dev/null; then
-            git fetch origin photo-candidates
-            git checkout origin/photo-candidates -- candidates || true
+          echo "BRANCH=$BRANCH" >> "$GITHUB_ENV"
+          if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null; then
+            git fetch origin "$BRANCH"
+            git checkout "origin/$BRANCH" -- candidates || true
           fi
 
       - name: Search Commons
         env:
           LIMIT: ${{ inputs.limit }}
           WIKI: ${{ inputs.wiki && '1' || '' }}
+          PASS: ${{ inputs.pass }}
         run: node scripts/commons-photos.mjs
 
       # Runs even if the search stopped early, so finished candidates aren't lost.
@@ -58,7 +67,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -B photo-candidates
+          git checkout -B "$BRANCH"
           git add candidates
-          git commit -m "Commons photo candidates (unreviewed)" || exit 0
-          git push -f origin photo-candidates
+          git commit -m "Photo candidates (unreviewed)" || exit 0
+          git push -f origin "$BRANCH"

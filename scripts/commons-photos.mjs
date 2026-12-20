@@ -4,7 +4,11 @@
 //
 //   node scripts/commons-photos.mjs            search every dish without a photo
 //   LIMIT=50 node scripts/commons-photos.mjs   only the first 50 (for a test)
-//   WIKI=1 node scripts/commons-photos.mjs     second pass: each dish's Wikipedia article photo
+//   PASS=wiki node scripts/commons-photos.mjs      second pass: each dish's Wikipedia article photo (WIKI=1 also works)
+//   PASS=cat ...                                   photos filed in the dish's own Commons category
+//   PASS=wikidata ...                              the image on the dish's Wikidata entry (finds non-English names)
+//   PASS=openverse ...                             Openverse (Flickr and other open collections); stops when its
+//                                                  free anonymous quota runs out, the next run carries on
 //
 // Only freely licensed files are kept (public domain, CC0, CC BY, CC BY-SA); the author, licence and
 // file page are saved so the app can credit them.
@@ -76,8 +80,103 @@ async function fromWikipedia(dish) {
   return null;
 }
 
+const PASS = process.env.PASS || (process.env.WIKI ? 'wiki' : '');
+
+// Licence and credit of one Commons file, or null if it is not a usable photo.
+async function commonsFile(file) {
+  const j = await api({ action: 'query', titles: `File:${file}`, prop: 'imageinfo', iiprop: 'url|extmetadata|mime|size', iiurlwidth: String(WIDTH) });
+  await sleep(250);
+  const ii = j?.query?.pages?.[0]?.imageinfo?.[0];
+  if (!ii || !/jpeg|png|webp/.test(ii.mime) || ii.width < 400) return null;
+  const em = ii.extmetadata ?? {};
+  const licence = strip(em.LicenseShortName?.value);
+  if (!LICENCE_OK.test(licence)) return null;
+  const title = file.replace(/\.[a-z]+$/i, '');
+  if (BAD_TITLE.test(title)) return null;
+  return { title, thumb: ii.thumburl, page: ii.descriptionurl, licence, licenceUrl: strip(em.LicenseUrl?.value), by: strip(em.Artist?.value).slice(0, 80) || 'Unknown author' };
+}
+
+const enough = (want, title) => { const have = new Set(words(title)); return want.filter((w) => have.has(w)).length >= Math.min(want.length, 2); };
+
+// Pass "cat": a Commons category named after the dish, then the first good photo filed in it.
+async function fromCategory(dish) {
+  for (const q of queries(dish.name)) {
+    const want = words(q);
+    if (!want.length) continue;
+    const j = await api({ action: 'query', list: 'search', srnamespace: '14', srsearch: q, srlimit: '3' });
+    await sleep(250);
+    for (const hit of j?.query?.search ?? []) {
+      const cat = hit.title.replace(/^Category:/, '');
+      if (!enough(want, cat) || BAD_TITLE.test(cat) || words(cat).length > want.length + 2) continue;
+      const m = await api({ action: 'query', list: 'categorymembers', cmtitle: hit.title, cmtype: 'file', cmlimit: '15' });
+      await sleep(250);
+      for (const f of m?.query?.categorymembers ?? []) {
+        if (!/\.(jpe?g|png|webp)$/i.test(f.title)) continue;
+        const c = await commonsFile(f.title.replace(/^File:/, ''));
+        if (c) return { ...c, query: q, category: cat, others: [] };
+      }
+    }
+  }
+  return null;
+}
+
+// Pass "wikidata": the entry for the dish (any language's name), if it is food and has an image.
+const FOODISH = /\b(dish|food|soup|stew|cake|bread|dessert|drink|beverage|pastry|cookie|biscuit|sauce|salad|snack|confection|pudding|sweet|noodle|curry|dumpling|pie|tart|candy|porridge|cuisine|sandwich|tea|coffee|condiment|dip|fritter|pancake|rice|meal|appetizer|street food|delicacy)\b/i;
+async function fromWikidata(dish) {
+  for (const q of queries(dish.name)) {
+    const want = words(q);
+    if (!want.length) continue;
+    const r = await fetch(`https://www.wikidata.org/w/api.php?${new URLSearchParams({ format: 'json', action: 'wbsearchentities', search: q, language: 'en', uselang: 'en', type: 'item', limit: '5' })}`, { headers: { 'User-Agent': UA } });
+    await sleep(250);
+    if (!r.ok) continue;
+    const hits = ((await r.json()).search ?? []).filter((h) => FOODISH.test(h.description ?? '') && enough(want, `${h.label} ${(h.aliases ?? []).join(' ')} ${h.match?.text ?? ''}`));
+    if (!hits.length) continue;
+    const e = await fetch(`https://www.wikidata.org/w/api.php?${new URLSearchParams({ format: 'json', action: 'wbgetentities', ids: hits.map((h) => h.id).join('|'), props: 'claims' })}`, { headers: { 'User-Agent': UA } });
+    await sleep(250);
+    if (!e.ok) continue;
+    const ents = (await e.json()).entities ?? {};
+    for (const h of hits) {
+      const file = ents[h.id]?.claims?.P18?.[0]?.mainsnak?.datavalue?.value;
+      if (!file) continue;
+      const c = await commonsFile(file);
+      if (c) return { ...c, query: q, article: `${h.label} (${h.id})`, others: [] };
+    }
+  }
+  return null;
+}
+
+// Pass "openverse": openly licensed photos from Flickr and other collections, credited to their source.
+let ovStopped = false;
+const OV_LIC = { cc0: 'CC0', pdm: 'Public domain', by: 'CC BY', 'by-sa': 'CC BY-SA' };
+async function fromOpenverse(dish) {
+  for (const q of queries(dish.name)) {
+    const want = words(q);
+    if (!want.length || ovStopped) continue;
+    const r = await fetch(`https://api.openverse.org/v1/images/?${new URLSearchParams({ q, license: 'cc0,pdm,by,by-sa', category: 'photograph', page_size: '20', mature: 'false' })}`, { headers: { 'User-Agent': UA } });
+    if (r.status === 429 || r.status === 401 || r.status === 403) { ovStopped = true; console.log(`Openverse quota reached (HTTP ${r.status}); stopping this pass.`); return null; }
+    await sleep(1500);
+    if (!r.ok) continue;
+    const scored = [];
+    for (const h of (await r.json()).results ?? []) {
+      const title = strip(h.title);
+      if (!title || BAD_TITLE.test(title) || !enough(want, `${title}`)) continue;
+      if ((h.width && h.width < 480) || (h.height && h.height < 320)) continue;
+      const have = new Set(words(title));
+      const licence = `${OV_LIC[h.license] ?? h.license.toUpperCase()}${h.license_version && !/^(cc0|pdm)$/.test(h.license) ? ' ' + h.license_version : ''}`;
+      const via = h.source === 'flickr' ? 'Flickr' : String(h.source || h.provider || 'Openverse').replace(/_/g, ' ').replace(/^./, (x) => x.toUpperCase());
+      scored.push({ score: want.filter((w) => have.has(w)).length * 10 - (h.width && h.height ? Math.abs(h.width / h.height - 1.4) : 1), title, thumb: h.thumbnail || h.url, page: h.foreign_landing_url, licence, licenceUrl: h.license_url, by: strip(h.creator).slice(0, 80) || 'Unknown author', site: 'cc', via, pid: `openverse:${h.id}` });
+    }
+    scored.sort((a, b) => b.score - a.score);
+    if (scored.length) { const { score, ...c } = scored[0]; return { ...c, query: q, others: scored.slice(1, 4).map((s) => s.page) }; }
+  }
+  return null;
+}
+
 async function find(dish) {
-  if (process.env.WIKI) return fromWikipedia(dish);
+  if (PASS === 'cat') return fromCategory(dish);
+  if (PASS === 'wikidata') return fromWikidata(dish);
+  if (PASS === 'openverse') return fromOpenverse(dish);
+  if (PASS === 'wiki') return fromWikipedia(dish);
   for (const q of queries(dish.name)) {
     const want = words(q);
     if (!want.length) continue;
@@ -106,20 +205,23 @@ async function find(dish) {
 }
 
 const sharp = (await import('sharp')).default;
-const tried = process.env.WIKI ? (meta.__wiki ??= {}) : meta;
+const tried = PASS ? (meta[`__${PASS}`] ??= {}) : meta;
 const todo = dishes.filter((d) => !fs.existsSync(path.join(ROOT, 'assets/photos', `${d.id}.webp`)) && !(d.id in tried));
 const limit = Number(process.env.LIMIT || todo.length);
 let found = 0, n = 0;
 for (const d of todo.slice(0, limit)) {
+  if (ovStopped) break;
   n++;
   try {
     const c = await find(d);
-    if (!c) { tried[d.id] = null; continue; }
+    if (!c) { if (!ovStopped) tried[d.id] = null; continue; }
     const r = await fetch(c.thumb, { headers: { 'User-Agent': UA } });
     if (!r.ok) { tried[d.id] = null; continue; }
+    if (!/^image\//.test(r.headers.get('content-type') ?? '')) { tried[d.id] = null; continue; }
     const buf = Buffer.from(await r.arrayBuffer());
     await sharp(buf).resize({ width: WIDTH, withoutEnlargement: true }).webp({ quality: 62 }).toFile(path.join(OUT, `${d.id}.webp`));
-    if (process.env.WIKI) { meta.__wiki[d.id] = true; meta[d.id] = { name: d.name, ...c }; } else meta[d.id] = { name: d.name, ...c };
+    if (PASS) tried[d.id] = true;
+    meta[d.id] = { name: d.name, ...c, pass: PASS || 'commons' };
     found++;
     await sleep(250);
   } catch (e) {
