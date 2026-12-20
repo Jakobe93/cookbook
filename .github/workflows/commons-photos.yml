@@ -14,9 +14,13 @@ on:
         type: boolean
         default: false
       pass:
-        description: 'Other pass: cat, wikidata or openverse (blank for the normal search)'
+        description: 'Other pass: wiki, cat, wikidata or openverse (blank for the normal search)'
         required: false
         default: ''
+      retry:
+        description: 'Search again dishes this pass found nothing for before'
+        type: boolean
+        default: false
 
 concurrency:
   group: commons-photos-${{ inputs.pass }}
@@ -59,6 +63,7 @@ jobs:
           LIMIT: ${{ inputs.limit }}
           WIKI: ${{ inputs.wiki && '1' || '' }}
           PASS: ${{ inputs.pass }}
+          RETRY: ${{ inputs.retry && '1' || '' }}
         run: node scripts/commons-photos.mjs
 
       # Runs even if the search stopped early, so finished candidates aren't lost.

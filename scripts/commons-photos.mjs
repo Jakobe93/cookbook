@@ -23,6 +23,9 @@ const OUT = path.join(ROOT, 'candidates');
 fs.mkdirSync(OUT, { recursive: true });
 const META = path.join(OUT, 'candidates.json');
 const meta = fs.existsSync(META) ? JSON.parse(fs.readFileSync(META, 'utf8')) : {};
+// Photos already turned down by eye for a dish, so no pass offers them again.
+const REJECTS = path.join(ROOT, 'data/photo-rejects.json');
+const rejects = fs.existsSync(REJECTS) ? JSON.parse(fs.readFileSync(REJECTS, 'utf8')) : {};
 
 const UA = 'ReadyMadeCookbook/1.0 (https://github.com/Jakobe93/cookbook; recipe app photo credits)';
 const API = 'https://commons.wikimedia.org/w/api.php';
@@ -33,7 +36,8 @@ const LICENCE_OK = /^(cc0|public domain|pd|cc by(-sa)? \d(\.\d)?( [a-z]+)?|cc by
 const BAD_TITLE = /\b(map|logo|diagram|chart|menu|sign|label|packag|poster|book|cover|stamp|coin|flag|drawing|illustration|clip ?art|icon|screenshot|advert|recipe card|restaurant front|storefront|shop front|market stall|vending|statue|painting|museum|frozen|swanson|hungry man|tv dinner|microwave|box(ed)? meal)\b/i;
 const STOP = new Set(['with', 'and', 'the', 'a', 'of', 'in', 'on', 'style', 'easy', 'classic', 'homemade', 'quick', 'simple', 'best', 'my', 'mini', 'big', 'batch', 'one', 'pan', 'sheet', 'skillet', 'instant', 'pot', 'slow', 'cooker', 'air', 'fryer', 'baked', 'freezer', 'make', 'ahead', 'prep', 'bowls', 'bowl', 'jars', 'kit', 'packs', 'boxes', 'box', 'for', 'two', 'or']);
 
-const stem = (w) => w.replace(/(ies)$/, 'y').replace(/(es|s)$/, '');
+// Same stem for singular and plural: joe/joes, pie/pies, berry/berries, sandwich/sandwiches, tomato/tomatoes.
+const stem = (w) => w.replace(/([^s])s$/, '$1').replace(/e$/, '').replace(/y$/, 'i');
 const words = (s) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9 ]+/g, ' ').split(/\s+/).filter((w) => w.length > 2 && !STOP.has(w)).map(stem);
 const strip = (html) => String(html ?? '').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
 
@@ -206,14 +210,17 @@ async function find(dish) {
 
 const sharp = (await import('sharp')).default;
 const tried = PASS ? (meta[`__${PASS}`] ??= {}) : meta;
-const todo = dishes.filter((d) => !fs.existsSync(path.join(ROOT, 'assets/photos', `${d.id}.webp`)) && !(d.id in tried));
+const ONLY = process.env.ONLY ? new Set(process.env.ONLY.split(',')) : null;
+// RETRY=1 searches again dishes this pass found nothing for before (after a matching fix).
+const todo = dishes.filter((d) => (!ONLY || ONLY.has(d.id)) && !fs.existsSync(path.join(ROOT, 'assets/photos', `${d.id}.webp`)) && (process.env.RETRY ? tried[d.id] !== true : !(d.id in tried)));
 const limit = Number(process.env.LIMIT || todo.length);
 let found = 0, n = 0;
 for (const d of todo.slice(0, limit)) {
   if (ovStopped) break;
   n++;
   try {
-    const c = await find(d);
+    let c = await find(d);
+    if (c && (rejects[d.id] ?? []).includes(c.title)) c = null;
     if (!c) { if (!ovStopped) tried[d.id] = null; continue; }
     const r = await fetch(c.thumb, { headers: { 'User-Agent': UA } });
     if (!r.ok) { tried[d.id] = null; continue; }
