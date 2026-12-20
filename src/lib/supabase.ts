@@ -73,6 +73,7 @@ export function authMessage(e: unknown): string {
   if (/email not confirmed/i.test(m)) return 'Confirm your email first, using the link we sent you.';
   if (/token has expired|invalid.*(otp|token)|otp.*(expired|invalid)/i.test(m)) return 'That code is wrong or has expired. Ask for a new one.';
   if (/rate limit|too many|security purposes/i.test(m)) return 'Too many tries. Wait a few minutes and try again.';
+  if (/address not authorized|email_address_not_authorized/i.test(m)) return 'Password reset emails aren\'t switched on yet. Email us and we\'ll reset it.';
   if (/could not find the function|delete_my_account/i.test(m)) return 'Deleting accounts isn\'t switched on yet. Email us and we\'ll delete it.';
   if (/network|fetch/i.test(m)) return 'No connection. Check your internet and try again.';
   return m;
