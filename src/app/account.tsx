@@ -7,6 +7,7 @@ import { Body, Button, Card, Divider, IconButton, Label, Row, Screen } from '@/c
 import { useApp, useTheme } from '@/lib/store';
 import { authMessage, deleteMyAccount, supabase, useAccount } from '@/lib/supabase';
 import { F } from '@/lib/theme';
+import { commitAutofill } from '../../modules/autofill';
 
 type Mode = 'up' | 'in' | 'reset';
 const MARK = { dark: require('../../assets/brand/mark-dark.png'), light: require('../../assets/brand/mark-light.png') };
@@ -109,6 +110,7 @@ function SignInOrUp({ mode, onMode }: { mode: 'up' | 'in'; onMode: (m: Mode) => 
         onMode('in');
         return;
       }
+      commitAutofill();
       router.replace(state.onboarded ? '/' : '/onboarding');
     } catch (e) {
       Alert.alert(up ? "Couldn't make the account" : "Couldn't sign in", authMessage(e));
@@ -186,6 +188,7 @@ function Reset({ initialEmail, signedIn, onDone }: { initialEmail: string; signe
       if (v.error) throw v.error;
       const u = await supabase.auth.updateUser({ password });
       if (u.error) throw u.error;
+      commitAutofill();
       Alert.alert('Password changed', signedIn ? 'Use the new one next time you sign in.' : "You're signed in.");
       if (signedIn) onDone();
       else router.replace('/');
