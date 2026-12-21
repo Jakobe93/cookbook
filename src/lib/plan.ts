@@ -1,5 +1,6 @@
 // The weekly meal plan: which week it is, filling it from the library, and turning
 // it into one merged grocery list.
+import finding from '@/data/finding.json';
 import { fitsDiet, fitsPrefs, library, proteinGroup, type Dish, type Prefs } from './library';
 import { searchTerm } from './flyerMatch';
 import { baseName } from './pantry';
@@ -100,6 +101,15 @@ function candidates(slot: Slot, date: string, prefs: Prefs) {
   const type = slot === 'breakfast' ? 'Breakfast' : slot === 'lunch' ? 'Lunch' : 'Dinner';
   return library.filter((d) => d.kind === 'meal' && d.mealTypes.includes(type) && fitsPrefs(d, p) && recipes[d.id]);
 }
+
+// Dishes with an ingredient rated 3 in data/availability.tsv (specialty or import only). The planner
+// leaves them out so a planned week can be bought in one shop; saving or liking one lets it back in.
+const hardToFind = new Set(
+  Object.entries(finding as unknown as Record<string, Record<string, [number, string, string]>>)
+    .filter(([, items]) => Object.values(items).some(([level]) => level === 3))
+    .map(([id]) => id),
+);
+const buyable = (d: Dish, ctx: Ctx) => !hardToFind.has(d.id) || ctx.saved.has(d.id) || ctx.liked.has(d.id);
 
 // Fresh things that go off, so sharing them across the week cuts waste.
 const perishable = (i: Ingredient) => !i.staple && (i.aisle === 'Produce' || i.aisle === 'Dairy' || i.aisle === 'Bakery');
@@ -220,6 +230,8 @@ const canTwice = (id: string) => !!prepTags[id]?.twice && (prepTags[id]?.keeps ?
 
 function choose(slot: Slot, date: string, prefs: Prefs, ctx: Ctx, prev?: Dish, maxMinutes?: number) {
   let pool = candidates(slot, date, prefs).filter((d) => !ctx.used.has(d.id) && !ctx.disliked.has(d.id));
+  const easy = pool.filter((d) => buyable(d, ctx));
+  if (easy.length) pool = easy;
   if (maxMinutes) {
     const quick = pool.filter((d) => d.minutes <= maxMinutes);
     if (quick.length) pool = quick;
@@ -240,7 +252,7 @@ function choose(slot: Slot, date: string, prefs: Prefs, ctx: Ctx, prev?: Dish, m
 function chooseSide(dinner: Dish, prefs: Prefs, ctx: Ctx, avoid?: string) {
   const options = dinner.pairs
     .map((id) => library.find((d) => d.id === id))
-    .filter((d): d is Dish => !!d && d.kind === 'side' && !!recipes[d.id] && fitsDiet(d, prefs.diets) && d.id !== avoid && !ctx.disliked.has(d.id));
+    .filter((d): d is Dish => !!d && d.kind === 'side' && !!recipes[d.id] && fitsDiet(d, prefs.diets) && d.id !== avoid && !ctx.disliked.has(d.id) && buyable(d, ctx));
   const fresh = options.filter((d) => !ctx.used.has(d.id));
   const pool = fresh.length ? fresh : options;
   const pick = pool[Math.floor(ctx.rand() * pool.length)];
