@@ -1,0 +1,37 @@
+name: Website photos
+# Fetches the larger (1280 px) version of a few Pixabay photos for ready-made.ca and pushes them to
+# the site-photos branch. The app keeps its small copies.
+on:
+  workflow_dispatch:
+    inputs:
+      ids: { description: 'dish-id:pixabay-id pairs, separated by spaces', required: true, type: string }
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+          IDS: ${{ inputs.ids }}
+        run: |
+          mkdir -p site-photos
+          cat > /tmp/f.mjs <<'JS'
+          import fs from 'fs';
+          for (const pair of process.env.IDS.trim().split(/\s+/)) {
+            const [name, id] = pair.split(':');
+            if (!/^[a-z0-9-]+$/.test(name) || !/^\d+$/.test(id)) { console.log('skipped a bad pair'); continue; }
+            const r = await fetch(`https://pixabay.com/api/?key=${process.env.PIXABAY_KEY}&id=${id}`);
+            if (!r.ok) { console.log(name, 'lookup failed', r.status); continue; }
+            const hit = (await r.json()).hits?.[0];
+            if (!hit) { console.log(name, 'not found'); continue; }
+            const p = await fetch(hit.largeImageURL);
+            fs.writeFileSync(`site-photos/${name}.jpg`, Buffer.from(await p.arrayBuffer()));
+            console.log(name, p.status);
+            await new Promise((r) => setTimeout(r, 800));
+          }
+          JS
+          node /tmp/f.mjs
+          git config user.name github-actions && git config user.email github-actions@users.noreply.github.com
+          git checkout --orphan site-photos && git rm -rfq --cached . && git add -f site-photos && git commit -qm "Website photos" && git push -qf origin site-photos
