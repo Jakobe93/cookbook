@@ -29,8 +29,24 @@ const publish = (session: Session | null) => {
   current = { session, ready: true };
   listeners.forEach((f) => f());
 };
-supabase.auth.getSession().then(({ data }) => publish(data.session)).catch(() => publish(null));
-supabase.auth.onAuthStateChange((_e, s) => publish(s));
+// Supabase's own getSession() answers "no session" when the hour-long token has run out and it
+// can't be reached (no signal in a store, or the project is down). That isn't a sign-out, so the
+// copy saved on the phone decides: Supabase deletes that copy itself when a sign-in really ends.
+const STORAGE_KEY = `sb-${new URL(SUPABASE_URL).hostname.split('.')[0]}-auth-token`;
+async function savedSession(): Promise<Session | null> {
+  try {
+    const s = JSON.parse((await AsyncStorage.getItem(STORAGE_KEY)) ?? 'null') as Session | null;
+    return s?.refresh_token && s.user?.id ? s : null;
+  } catch {
+    return null;
+  }
+}
+// Straight in from the saved copy, without waiting on the network.
+savedSession().then((s) => { if (!current.ready) publish(s); });
+supabase.auth.onAuthStateChange((event, s) => {
+  if (s || event === 'SIGNED_OUT') publish(s);
+  else savedSession().then(publish);
+});
 
 export function useSession(): SessionState {
   return useSyncExternalStore(
