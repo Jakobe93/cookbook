@@ -505,11 +505,14 @@ export function plannedServings(start: string, s: PlanSettings, household: numbe
   return Math.max(1, n);
 }
 
-/** Merges the week's recipes into grocery list items, one line per ingredient and unit.
+// Spoons, cups and millilitres of the same thing add up on one line, counted in teaspoons.
+const IN_TSP: Record<string, number> = { ml: 0.2, tsp: 1, tbsp: 3, cup: 48 };
+
+/** Merges the week's recipes into grocery list items, one line per ingredient and kind of unit.
  *  Pantry items (pantry.ts baseName form) are left off: they're assumed to be at home. */
 export function weekListItems(plan: WeekPlan, s: PlanSettings, household: number, imperial: boolean, pantry: string[] = []): ListItem[] {
   const stocked = new Set(pantry);
-  const merged = new Map<string, { ing: Ingredient; total: number; dishes: Set<string> }>();
+  const merged = new Map<string, { ing: Ingredient; total: number; dishes: Set<string>; units: Set<string> }>();
   for (const cook of plannedCooking(plan, s, household)) {
     const r = recipes[cook.dish];
     if (!r) continue;
@@ -518,18 +521,22 @@ export function weekListItems(plan: WeekPlan, s: PlanSettings, household: number
     if (cook.fromFreezer) continue;
     for (const ing of r.ingredients) {
       if (ing.staple || stocked.has(baseName(ing.name))) continue;
-      const k = `${ing.key}|${ing.unit}`;
-      const m = merged.get(k) ?? { ing, total: 0, dishes: new Set<string>() };
-      m.total += ing.amount * scale;
+      const k = `${ing.key}|${IN_TSP[ing.unit] ? 'volume' : ing.unit}`;
+      const m = merged.get(k) ?? { ing, total: 0, dishes: new Set<string>(), units: new Set<string>() };
+      m.total += ing.amount * scale * (IN_TSP[ing.unit] ?? 1);
+      m.units.add(ing.unit);
       m.dishes.add(name);
       merged.set(k, m);
     }
   }
   const stamp = Date.now();
-  return [...merged.values()].map(({ ing, total, dishes }, n) => {
-    // You can't buy 3¾ carrots: whole items round up.
-    const qty = ing.unit === '' || ing.unit === 'cloves' ? Math.ceil(total - 0.01) : total;
-    const amount = ing.unit === 'taste' ? '' : formatAmount(qty, ing.unit, 1, imperial);
+  return [...merged.values()].map(({ ing, total, dishes, units }, n) => {
+    // One unit: keep the recipe's. Mixed: millilitres if a recipe used them, then cups, then spoons.
+    const unit = units.size === 1 ? ing.unit : units.has('ml') ? 'ml' : units.has('cup') && total >= 12 ? 'cup' : total >= 3 ? 'tbsp' : 'tsp';
+    const sum = total / (IN_TSP[unit] ?? 1);
+    // You can't buy 3¾ carrots: whole items round up. Mixed spoons round up to a quarter, never short.
+    const qty = unit === '' || unit === 'cloves' ? Math.ceil(sum - 0.01) : units.size > 1 ? Math.ceil(sum * 4 - 0.01) / 4 : sum;
+    const amount = unit === 'taste' ? '' : formatAmount(qty, unit, 1, imperial);
     const list = [...dishes];
     return {
       id: `week-${plan.start}-${n}-${stamp}`,
