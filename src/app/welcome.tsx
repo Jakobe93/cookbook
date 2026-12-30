@@ -9,7 +9,7 @@ import { F } from '@/lib/theme';
 
 const MARK = { dark: require('../../assets/brand/mark-dark.png'), light: require('../../assets/brand/mark-light.png') };
 
-/** First screen for anyone not signed in: make an account, or sign in to one. */
+/** First screen for anyone not signed in: see a planned week first (the account comes at the end), or sign in. */
 export default function Welcome() {
   const c = useTheme();
   const { state } = useApp();
@@ -29,7 +29,7 @@ export default function Welcome() {
           </Body>
         </View>
         <View style={{ gap: 12 }}>
-          <Button label="Create account" icon="arrow-right" onPress={() => router.push({ pathname: '/account', params: { mode: 'up' } })} />
+          <Button label={state.onboarded ? 'Back to my week' : 'See my first week'} icon="arrow-right" onPress={() => router.push(state.onboarded ? '/first-week' : '/onboarding')} />
           <Button label="I already have an account" kind="secondary" onPress={() => router.push({ pathname: '/account', params: { mode: 'in' } })} />
         </View>
       </View>

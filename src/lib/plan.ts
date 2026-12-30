@@ -120,7 +120,7 @@ type Ctx = {
   sales: Record<string, string>; useUp: Set<string>; perServing: number | null;
   /** How many planned meals already use each sale item. */
   saleUsed: Map<string, number>;
-  meat: MeatMode; planOvers: boolean; overs: number;
+  meat: MeatMode; planOvers: boolean; overs: number; showcase: (id: string) => boolean;
   /** Day of the week being filled, counted from grocery day. */
   offset: number;
 };
@@ -141,6 +141,8 @@ export type Taste = {
   planOvers?: boolean;
   /** Freezer stash meals not already planned: dish id and servings. */
   stash?: { dish: string; servings: number }[];
+  /** Dinners to favour strongly: the first week shows ones with a photo. */
+  showcase?: (id: string) => boolean;
 };
 
 export function tasteOf(st: { saved: string[]; ratings?: Record<string, 1 | -1>; cooked?: { id: string; at: number }[] }, now = Date.now()): Taste {
@@ -155,6 +157,7 @@ export function tasteOf(st: { saved: string[]; ratings?: Record<string, 1 | -1>;
 
 function score(d: Dish, ctx: Ctx, slot: Slot, prev?: Dish) {
   let s = ctx.rand() * 6;
+  if (slot === 'dinner' && ctx.showcase(d.id)) s += 8;
   if (ctx.saved.has(d.id)) s += 4;
   if (ctx.liked.has(d.id)) s += 3;
   if (ctx.recent.has(d.id)) s -= 5;
@@ -265,7 +268,7 @@ function makeCtx(seed: number, taste: Taste): Ctx {
     used: new Set(), fresh: new Map(), cuisines: new Map(), rand: rng(seed),
     saved: new Set(taste.saved), liked: new Set(taste.liked), disliked: new Set(taste.disliked), recent: new Set(taste.recent),
     sales: taste.sales ?? {}, useUp: new Set(taste.useUp), saleUsed: new Map(), perServing: taste.budget && taste.budget.servings ? taste.budget.amount / taste.budget.servings : null,
-    meat: taste.meat ?? 'fresh', planOvers: !!taste.planOvers, overs: 0, offset: 0,
+    meat: taste.meat ?? 'fresh', planOvers: !!taste.planOvers, showcase: taste.showcase ?? (() => false), overs: 0, offset: 0,
   };
 }
 

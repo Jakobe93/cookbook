@@ -111,6 +111,8 @@ function SignInOrUp({ mode, onMode }: { mode: 'up' | 'in'; onMode: (m: Mode) => 
         return;
       }
       commitAutofill();
+      // Clear the first-run screens, so Back from Home doesn't return to them.
+      if (router.canDismiss()) router.dismissAll();
       router.replace(state.onboarded ? '/' : '/onboarding');
     } catch (e) {
       Alert.alert(up ? "Couldn't make the account" : "Couldn't sign in", authMessage(e));
@@ -123,12 +125,14 @@ function SignInOrUp({ mode, onMode }: { mode: 'up' | 'in'; onMode: (m: Mode) => 
     <Shell title={up ? 'Create account' : 'Sign in'}>
       {up ? (
         <View style={{ gap: 14 }}>
-          <View style={{ flexDirection: 'row', gap: 6 }}>
-            {Array.from({ length: 8 }, (_, n) => <View key={n} style={{ flex: 1, height: 4, borderRadius: 2, backgroundColor: n === 0 ? c.accent : c.line }} />)}
-          </View>
+          {state.onboarded ? (
+            <View style={{ flexDirection: 'row', gap: 6 }}>
+              {Array.from({ length: 7 }, (_, n) => <View key={n} style={{ flex: 1, height: 4, borderRadius: 2, backgroundColor: c.accent }} />)}
+            </View>
+          ) : null}
           <View style={{ gap: 6 }}>
-            <Label>Step 1</Label>
-            <Body>One account for ReadyMade. Next, a few quick questions so we suggest meals you'll actually cook.</Body>
+            {state.onboarded ? <Label>Last step</Label> : null}
+            <Body>{state.onboarded ? "Your week is ready. Make a free account and it's yours." : "One free account for ReadyMade. Next, a few quick questions so we suggest meals you'll actually cook."}</Body>
           </View>
         </View>
       ) : (

@@ -3,10 +3,10 @@ import { router, useLocalSearchParams } from 'expo-router';
 import { useMemo, useState, type ReactNode } from 'react';
 import { Pressable, ScrollView, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { DishTile } from '@/components/DishCard';
 import { Body, Button, Chip, Label, Screen, Title } from '@/components/ui';
-import { COLLECTIONS, dailyShuffle, DIETS, fitsPrefs, library, PROTEIN_GROUPS, type Prefs } from '@/lib/library';
+import { COLLECTIONS, DIETS, fitsPrefs, library, PROTEIN_GROUPS, type Prefs } from '@/lib/library';
 import { useApp, useTheme } from '@/lib/store';
+import { useSession } from '@/lib/supabase';
 import { F } from '@/lib/theme';
 
 const PROTEINS = [...Object.keys(PROTEIN_GROUPS), 'Plant & eggs'];
@@ -31,15 +31,14 @@ function Q({ eyebrow, title, body, children }: { eyebrow: string; title: string;
   );
 }
 
-type Step = 'diet' | 'protein' | 'household' | 'time' | 'budget' | 'styles' | 'picks';
+type Step = 'diet' | 'protein' | 'household' | 'time' | 'budget' | 'styles';
+const steps: Step[] = ['diet', 'protein', 'household', 'time', 'budget', 'styles'];
 
 export default function Onboarding() {
   const { edit } = useLocalSearchParams<{ edit?: string }>();
   const editing = edit === '1';
-  const steps: Step[] = editing
-    ? ['diet', 'protein', 'household', 'time', 'budget', 'styles']
-    : ['diet', 'protein', 'household', 'time', 'budget', 'styles', 'picks'];
   const { state, update } = useApp();
+  const { session } = useSession();
   const c = useTheme();
   const insets = useSafeAreaInsets();
   const [i, setI] = useState(0);
@@ -50,15 +49,11 @@ export default function Onboarding() {
     setP((x) => ({ ...x, [key]: x[key].includes(v) ? x[key].filter((y) => y !== v) : [...x[key], v] }));
 
   const matches = useMemo(() => library.filter((d) => d.kind === 'meal' && fitsPrefs(d, p)), [p]);
-  const preview = useMemo(() => {
-    const fav = matches.filter((d) => !p.styles.length || p.styles.includes(d.group));
-    return dailyShuffle(fav.length >= 6 ? fav : matches).slice(0, 6);
-  }, [matches, p.styles]);
 
   const finish = () => {
     update({ prefs: p, onboarded: true });
     if (editing) router.back();
-    else router.replace('/');
+    else router.replace('/first-week');
   };
   const next = () => (i === steps.length - 1 ? finish() : setI(i + 1));
 
@@ -68,11 +63,11 @@ export default function Onboarding() {
   return (
     <Screen>
       <View style={{ paddingHorizontal: 20, paddingTop: 12, flexDirection: 'row', gap: 6 }}>
-        {/* First run: the account was step 1, so it shows as already done. */}
-        {!editing ? <View style={{ flex: 1, height: 4, borderRadius: 2, backgroundColor: c.accent }} /> : null}
         {steps.map((s, n) => (
           <View key={s} style={{ flex: 1, height: 4, borderRadius: 2, backgroundColor: n <= i ? c.accent : c.line }} />
         ))}
+        {/* First run without an account: making one is the last step. */}
+        {!editing && !session ? <View style={{ flex: 1, height: 4, borderRadius: 2, backgroundColor: c.line }} /> : null}
       </View>
       <ScrollView contentContainerStyle={{ padding: 20, paddingBottom: 140, gap: 20 }}>
 
@@ -124,16 +119,8 @@ export default function Onboarding() {
         ) : null}
 
         {step === 'styles' ? (
-          <Q eyebrow="Style" title="What sounds good?" body="Pick your favourite styles. They shape your home screen.">
+          <Q eyebrow="Style" title="What sounds good?" body="Pick your favourite styles. They shape your home screen and your week.">
             {wrap(COLLECTIONS.map((d) => <Chip key={d} label={d} on={p.styles.includes(d)} onPress={() => toggle('styles', d)} />))}
-          </Q>
-        ) : null}
-
-        {step === 'picks' ? (
-          <Q eyebrow="All set" title="Your first picks" body={matches.length ? `${matches.length.toLocaleString()} meals fit your answers. Here are a few to start.` : 'Nothing fits every answer yet. Go back and loosen one, or start and browse everything.'}>
-            <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 12 }}>
-              {preview.map((d) => <DishTile key={d.id} dish={d} width={158} />)}
-            </View>
           </Q>
         ) : null}
       </ScrollView>
@@ -143,7 +130,7 @@ export default function Onboarding() {
           <Button label={i === 0 ? 'Cancel' : 'Back'} kind="secondary" icon={i === 0 ? 'x' : 'chevron-left'} onPress={() => (i === 0 ? router.back() : setI(i - 1))} style={{ flex: 1 }} />
         ) : null}
         <Button
-          label={i === steps.length - 1 ? (editing ? 'Save' : 'Start cooking') : 'Next'}
+          label={i === steps.length - 1 ? (editing ? 'Save' : 'See my week') : 'Next'}
           icon={i === steps.length - 1 ? 'check' : 'arrow-right'}
           onPress={next}
           style={{ flex: 2 }}
